@@ -14,7 +14,6 @@
   <url><loc>https://s0ftbase.github.io/es/prog/12-renault-can-clip-pyren.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://s0ftbase.github.io/es/prog/13-pcmflash-zagruzchik-ebu.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://s0ftbase.github.io/es/prog/14-bitbox-chip-tyuning.html</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://s0ftbase.github.io/es/prog/15-autocom-delphi-ds150e.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://s0ftbase.github.io/es/prog/16-skanmatik-2-pro-j2534.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://s0ftbase.github.io/es/prog/17-ftdi-cdm-drivers-k-dcan.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://s0ftbase.github.io/es/prog/18-ch340-ch341-usb-driver.html</loc><lastmod>2026-12-28</lastmod></url>
@@ -52,8 +51,6 @@
   <url><loc>https://s0ftbase.github.io/es/prog/52-autodata-3-45-baza-po-remontu-i-shemam.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://s0ftbase.github.io/es/prog/53-haynespro-workshopdata-vivid-workshop.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://s0ftbase.github.io/es/prog/54-tolerance-data-avtospravochnik.html</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://s0ftbase.github.io/es/prog/58-volvo-premium-tech-tool-ptt-2-8.html</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://s0ftbase.github.io/es/prog/59-cummins-insite-8-7-calterm.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://s0ftbase.github.io/es/prog/60-chipsoft-j2534-mid-pro-lite-drivers.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://s0ftbase.github.io/es/prog/61-vag-kkl-409-1-vas5054a-vnci-drivers.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://s0ftbase.github.io/es/prog/62-rufus-4-6-zapis-zagruzochnyh-fleshek.html</loc><lastmod>2026-12-28</lastmod></url>
@@ -66,10 +63,6 @@
   <url><loc>https://s0ftbase.github.io/es/prog/75-xgpro-tl866ii-plus-t48-t56.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://s0ftbase.github.io/es/prog/76-airbag-universal-repair-3-9.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://s0ftbase.github.io/es/prog/77-nyo4-full-kalkulyator-odometrov-i-magnitol.html</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://s0ftbase.github.io/es/prog/78-scania-sdp3-scania-diagnos-programmer.html</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://s0ftbase.github.io/es/prog/79-man-cats-ii-iii-gruzovaya-diagnostika.html</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://s0ftbase.github.io/es/prog/80-caterpillar-et-cat-electronic-technician.html</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://s0ftbase.github.io/es/prog/81-daf-davie4-gruzovoy-kompleks.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://s0ftbase.github.io/es/prog/82-bmw-hutool-fsc-generator-kody-navigacii.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://s0ftbase.github.io/es/prog/83-mercedes-ewa-net-wis-epc-standalone.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://s0ftbase.github.io/es/prog/84-prolific-pl2303-usb-to-serial-driver.html</loc><lastmod>2026-12-28</lastmod></url>
@@ -99,9 +92,6 @@
   <url><loc>https://s0ftbase.github.io/es/prog/108-cartool-v3-6-airbag-immo-dpf.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://s0ftbase.github.io/es/prog/110-mazda-ids-vcm-ii-j2534.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://s0ftbase.github.io/es/prog/111-ford-ids-fjds-j2534.html</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://s0ftbase.github.io/es/prog/112-jaltest-diagnostics-multimarochnyy-gruzovoy.html</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://s0ftbase.github.io/es/prog/113-wabco-knorr-bremse-trailer-diagnostics.html</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://s0ftbase.github.io/es/prog/114-allison-doc-diagnostika-akpp.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://s0ftbase.github.io/es/prog/115-bmw-coding-database-baza-kodirovok-f-g.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://s0ftbase.github.io/es/prog/116-dr-gini-b022-diagnostika-i-kodirovanie-bmw.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://s0ftbase.github.io/es/prog/117-vag-eeprom-programmer-1-19g.html</loc><lastmod>2026-12-28</lastmod></url>
@@ -123,19 +113,11 @@
   <url><loc>https://s0ftbase.github.io/es/prog/133-veracrypt-portable-shifrovanie.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://s0ftbase.github.io/es/prog/134-process-explorer-dispetcher-processov.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://s0ftbase.github.io/es/prog/135-autoruns-upravlenie-avtozagruzkoy.html</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://s0ftbase.github.io/es/prog/141-ac-stag-gas-synchro-nastroyka-gbo.html</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://s0ftbase.github.io/es/prog/142-lovato-easyfast-smart-gas.html</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://s0ftbase.github.io/es/prog/143-brc-calibration-tool-sequent-plug-drive.html</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://s0ftbase.github.io/es/prog/144-digitronic-dgi-maxi-2.html</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://s0ftbase.github.io/es/prog/145-launch-x431-diagzone-pro5-apk-bazy.html</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://s0ftbase.github.io/es/prog/146-thinkdiag-mucar-bt200-soft-i-obolochki.html</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://s0ftbase.github.io/es/prog/147-wow-wurth-5-00-12-5-00-3-multimarochnik.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://s0ftbase.github.io/es/prog/148-bosch-esi-tronic-2-0-baza-remonta-i-shem.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://s0ftbase.github.io/es/prog/149-mitchell-ondemand5-shopkey-pro.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://s0ftbase.github.io/es/prog/150-alldata-repair-baza-po-remontu-ssha-evropa.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://s0ftbase.github.io/es/prog/151-bmw-aicoder-bystroe-fdl-kodirovanie.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://s0ftbase.github.io/es/prog/152-bmw-e-sys-24-06-psdzdata-lite.html</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://s0ftbase.github.io/es/prog/153-carscanner-elm-obd2-versiya-dlya-pk.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://s0ftbase.github.io/es/prog/154-mercedes-das-standalone-dlya-staryh-kuzovov.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://s0ftbase.github.io/es/prog/155-els27-stn1170-obdlink-firmware-drivers.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://s0ftbase.github.io/es/prog/156-vas5054a-vnci-6154a-passthru-drivers.html</loc><lastmod>2026-12-28</lastmod></url>
@@ -156,11 +138,6 @@
   <url><loc>https://s0ftbase.github.io/es/prog/171-tango-key-programmer-software.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://s0ftbase.github.io/es/prog/172-effi-zed-bull-kalkulyator-klyuchey-po-dampu.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://s0ftbase.github.io/es/prog/173-ecu-pinout-wiring-collection-raspinovki-ebu.html</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://s0ftbase.github.io/es/prog/174-john-deere-service-advisor-5-3.html</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://s0ftbase.github.io/es/prog/175-jcb-servicemaster-4-spectehnika.html</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://s0ftbase.github.io/es/prog/176-perkins-est-electronic-service-tool.html</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://s0ftbase.github.io/es/prog/177-cnh-est-new-holland-case-iveco.html</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://s0ftbase.github.io/es/prog/178-allison-doc-zf-testman-diagnostika-kpp.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://s0ftbase.github.io/es/prog/179-bmw-tool32-ediabas-konfigurator.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://s0ftbase.github.io/es/prog/180-vag-helper-kalkulyator-kodirovok-sveta-pq-mqb.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://s0ftbase.github.io/es/prog/181-mercedes-comand-mbux-map-downloader.html</loc><lastmod>2026-12-28</lastmod></url>
