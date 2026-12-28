@@ -618,7 +618,7 @@ window.GUIDES = [
  intro: "Как установить VCDS 24.7 на Windows, подключить кабель, проверить интерфейс, активировать неофициальную сборку и безопасно делать кодировки и адаптации.",
  level: "Для начинающих",
  time: "20–40 мин",
- progIds: [7, 51],
+ progIds: [7],
  body: `
 <div class="gphotos"><figure class="gfig"><img src="img/guides/gh/vcds-main.png" alt="VCDS Release 21.9.0: главное окно — Select Control Module, Auto-Scan, OBD-II, Applications, Options"><figcaption><b>VCDS Release 21.9.0: главное окно</b> — Select Control Module, Auto-Scan, OBD-II, Applications, Options; 27601 кодов загружено (скриншот проекта VCDS-VAG-COM-Diagnosis-system-for-Linux, VCDS запущен под Wine).</figcaption></figure></div>
 <h2>Что понадобится</h2>
@@ -669,7 +669,7 @@ window.GUIDES = [
  intro: "Пошаговая установка ETKA 8.5 (каталог запчастей) и ELSAWin 6.0 (ремонт и электросхемы) на Windows 10/11: базы данных, обновления, активация и типовые ошибки.",
  level: "Средний",
  time: "1–2 ч",
- progIds: [37, 38],
+ progIds: [37],
  body: `
 <h2>ETKA 8.5 — каталог запчастей VAG</h2>
 <h3>Что нужно</h3>
@@ -728,7 +728,7 @@ window.GUIDES = [
  intro: "Установка Xentry PassThru 2024.09 и Xentry Diagnostics OpenShell (XDOS) на Windows 10 x64: патч, J2534-адаптер, VXDIAG/Scanmatik, DAS для старых кузовов и решение типовых ошибок.",
  level: "Средний",
  time: "1–2 ч",
- progIds: [8, 118, 154],
+ progIds: [8],
  body: `
 <h2>Что устанавливаем</h2>
 <ul>
@@ -781,7 +781,7 @@ window.GUIDES = [
  intro: "Инженерные инструменты Mercedes: установка Vediamo и DTS Monaco, подключение через D-PDU API/PassThru, CBF/SMR-D файлы, кодирование и меры предосторожности.",
  level: "Продвинутый",
  time: "1–2 ч",
- progIds: [9],
+ progIds: [],
  body: `
 <h2>Что это и что выбрать</h2>
 <ul>
@@ -827,7 +827,7 @@ window.GUIDES = [
  intro: "Как пользоваться калькулятором Seed-Key для Mercedes: получить Seed в Xentry/Vediamo/DTS, подобрать алгоритм ЭБУ, рассчитать Key и разблокировать блок.",
  level: "Средний",
  time: "10–20 мин",
- progIds: [49],
+ progIds: [],
  body: `
 <h2>Зачем нужен Seed Key Calculator</h2>
 <p>При кодировании, адаптации или записи вариантного кодирования Mercedes требует <b>Security Access</b>: блок выдаёт случайное число <b>Seed</b>, на которое нужно ответить правильным <b>Key</b>. Онлайн-доступ к серверу Mercedes закрыт, поэтому Key рассчитывается калькулятором по алгоритму конкретного ЭБУ.</p>
