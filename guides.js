@@ -6,7 +6,7 @@ window.GUIDES = [
  intro: "Разбираем все поколения мультимедиа BMW: где CarPlay включается кодированием и FSC-кодом, а где без замены железа или MMI-бокса его не получить.",
  level: "Средний",
  time: "30–90 мин",
- progIds: [1, 4, 82, 115, 151, 152],
+ progIds: [1, 82, 115, 152],
  body: `
 <div class="gphotos"><figure class="gfig"><img src="img/guides/gh/carplay-nbt-screen.jpg" alt="Apple CarPlay на экране BMW NBT: навигация Google Maps и Spotify"><figcaption><b>Apple CarPlay на штатном экране BMW</b> — навигация Google Maps и Spotify. Так выглядит интерфейс на голове NBT с установленным CarPlay (фото из проекта nbt-android-auto).</figcaption></figure><figure class="gfig"><img src="img/guides/gh/carplay-entrynav2.jpg" alt="CarPlay на экране BMW EntryNav2"><figcaption><b>CarPlay на экране BMW EntryNav2</b> без дополнительной приставки — превью видео из проекта EntryNav2-CarPlay.</figcaption></figure><figure class="gfig"><img src="img/guides/gh/nbt-carplay-app.png" alt="Окно программы NBT CarPlay v1.2.4 для активации CarPlay на BMW NBT"><figcaption><b>Утилита NBT CarPlay v1.2.4</b> для NBT (iDrive 4, 2013–2016) и NBT Evo: установка беспроводного CarPlay / Android Auto (скриншот проекта bmw-headunit-carplay).</figcaption></figure></div>
 <h2>Сначала определите поколение мультимедиа</h2>
@@ -53,7 +53,7 @@ window.GUIDES = [
  intro: "Пошаговая установка E-Sys на Windows 10/11 x64: Java, Launcher PRO, psdZData, настройка ENET-подключения и разбор частых ошибок.",
  level: "Средний",
  time: "30–60 мин",
- progIds: [1, 152, 4],
+ progIds: [1, 152],
  body: `
 <div class="gphotos"><figure class="gfig"><img src="img/guides/gh/esys-flash.png" alt="E-Sys: окно SVT/TAL прошивки с выбором I-Step"><figcaption><b>E-Sys 25.10: окно SVT–TAL</b> — список ЭБУ, выбор I-Step (ship/target) и расчёт TAL перед программированием (скриншот проекта fake-car).</figcaption></figure><figure class="gfig"><img src="img/guides/gh/esys-fdl-editor.png" alt="E-Sys: редактор FDL блока HU_NBT2"><figcaption><b>E-Sys: редактор FDL (CAFD)</b> — дерево функций блока HU_NBT2 и список параметров (скриншот проекта OpenCAFDMap).</figcaption></figure><figure class="gfig narrow"><img src="img/guides/gh/esys-caf-selection.png" alt="E-Sys: окно выбора CAFD (CAF Selection)"><figcaption><b>E-Sys: окно CAF Selection</b> — выбор файла CAFD для блока (скриншот проекта fake-car).</figcaption></figure></div>
 <h2>Что понадобится</h2>
@@ -95,7 +95,7 @@ window.GUIDES = [
  intro: "Пошаговая офлайн-установка ISTA+ 4.61.x Standalone на Windows 10/11 x64 с картинками: установщик, исключения Защитника, PSdZData, русская база, режим программирования, ENET/K+DCAN и типичные ошибки.",
  level: "Средний",
  time: "1–2 ч",
- progIds: [2, 201, 46],
+ progIds: [2, 201],
  body: `
 <h2>Требования</h2>
 <ul>
@@ -210,7 +210,7 @@ window.GUIDES = [
  intro: "Что такое CAFD/FDL, как безопасно менять скрытые функции в E-Sys (F/G) и NCS Expert (E), примеры доработок и откат изменений.",
  level: "Средний",
  time: "20–60 мин",
- progIds: [1, 3, 115, 151],
+ progIds: [1, 3, 115],
  body: `
 <div class="gphotos"><figure class="gfig"><img src="img/guides/gh/esys-fdl-editor.png" alt="E-Sys: редактор FDL блока HU_NBT2"><figcaption><b>E-Sys: редактор FDL (CAFD)</b> — так выглядит CAFD блока HU_NBT2 в E-Sys (скриншот проекта OpenCAFDMap).</figcaption></figure><figure class="gfig"><img src="img/guides/gh/fdl-editor-names.png" alt="Редактор CAFD с расшифровкой параметров блока HU_NBT_EVO"><figcaption><b>Редактор CAFD с расшифровкой параметров</b> — блок HU_NBT_EVO (iDrive): именованные FDL-параметры и готовые изменения (скриншот E-Sys MAX).</figcaption></figure><figure class="gfig"><img src="img/guides/gh/fa-helper.png" alt="Open CAFD Map: проверка FA и опций"><figcaption><b>Open CAFD Map: проверка FA</b> — список опций, конфликты и отсутствующие CAFD до применения изменений.</figcaption></figure><figure class="gfig"><img src="img/guides/gh/esys-code-ncd.png" alt="E-Sys: кодирование блоков (Code NCD)"><figcaption><b>E-Sys: кодирование блока</b> — после правки CAFD обязательно нажмите Code NCD (скриншот проекта fake-car).</figcaption></figure></div>
 <h2>Что такое FDL-кодирование</h2>
@@ -314,7 +314,7 @@ window.GUIDES = [
  intro: "Как безопасно прошить блок BMW: подготовка питания и интерфейса, работа в WinKFP Comfort Mode и ISTA-P, замена блока, восстановление после сбоя.",
  level: "Продвинутый",
  time: "40–120 мин",
- progIds: [46, 3],
+ progIds: [3],
  body: `
 <div class="gphotos"><figure class="gfig"><img src="img/guides/gh/winkfp-zb.png" alt="BimmerDaten: подбор ZB для WinKFP (ЭБУ DDE71, E90 320d)"><figcaption><b>Подбор ZB для WinKFP</b> — утилита BimmerDaten показывает новейший ZB 8510735 для ЭБУ DDE71 (E90 320d) и готовые параметры для Expert-режима WinKFP (скриншот проекта BimmerDaten).</figcaption></figure><figure class="gfig"><img src="img/guides/gh/esys-flash.png" alt="E-Sys: окно SVT/TAL перед прошивкой блока"><figcaption><b>Прошивка блока через E-Sys (SVT → TAL)</b> — выбор I-Step и расчёт TAL перед программированием; для F/G-серии E-Sys используют наравне с ISTA-P (скриншот проекта fake-car).</figcaption></figure></div>
 <h2>Когда это нужно</h2>
@@ -358,7 +358,7 @@ window.GUIDES = [
  intro: "Пробное руководство по «железу»: чем отличаются K+DCAN, ENET и ICOM, что нужно для каждого и как настроить подключение, чтобы INPA, E-Sys и ISTA+ увидели машину.",
  level: "Начальный",
  time: "20–40 мин",
- progIds: [1, 152, 2, 201, 3, 46, 179, 4, 116, 47, 17, 120],
+ progIds: [1, 152, 2, 201, 3, 179, 47, 17, 120],
  body: `
 <div class="gphotos"><figure class="gfig"><img src="img/guides/gh/icom-ista.png" alt="ICOM Next через Ethernet в ESeries Link"><figcaption><b>ICOM Next</b> — дилерский интерфейс BMW; ESeries Link показывает VIN, напряжение АКБ (KL30) и зажигание (KL15).</figcaption></figure><figure class="gfig"><img src="img/guides/gh/eseries-network.png" alt="ESeries Link: поиск ICOM в сети"><figcaption><b>Поиск ICOM в сети</b> — ESeries Link: сетевые адаптеры, автоадресация 169.254.x.x и причины, когда интерфейс не находится.</figcaption></figure><figure class="gfig narrow"><img src="img/guides/gh/enet-adapter.png" alt="ENET-адаптер OBD-II — Ethernet"><figcaption><b>ENET-адаптер</b> — OBD-II → Ethernet для F/G-серии (фото из проекта EDIABASLib).</figcaption></figure><figure class="gfig narrow"><img src="img/guides/gh/bt-adapter.png" alt="Bluetooth-адаптер OBD-II"><figcaption><b>Bluetooth-адаптер OBD-II</b> — беспроводная диагностика со смартфона (фото из проекта EDIABASLib).</figcaption></figure></div>
 <h2>Какой кабель под какой кузов</h2>
@@ -1152,7 +1152,7 @@ window.GUIDES = [
  intro: "Памятка для всей группы BMW: подготовка компьютера, безопасный доступ через AnyDesk, RustDesk или TeamViewer, что происходит во время сеанса и что сделать после него.",
  level: "Начальный",
  time: "20–60 мин",
- progIds: [1, 2, 3, 4, 46, 47, 82, 115, 116, 151, 152, 179, 201, 17, 120],
+ progIds: [1, 2, 3, 47, 82, 115, 152, 179, 201, 17, 120],
  body: `
 <div class="gphotos"><figure class="gfig"><img src="img/guides/gh/rustdesk-remote.jpg" alt="RustDesk: удалённое управление рабочим столом с планшета и телефона"><figcaption><b>RustDesk</b> — удалённый доступ к рабочему столу с другого ПК, планшета или телефона (демо из проекта RustDesk); так специалист подключается к вашему компьютеру для установки софта.</figcaption></figure></div>
 <h2>Когда нужна удалённая установка</h2>
@@ -1308,7 +1308,7 @@ window.GUIDES = [
  intro: "Неофициальная утилита для диагностики и кодирования BMW с понятным интерфейсом поверх платформы EDIABAS: как установить, подключить K+DCAN/ENET/ICOM, читать ошибки, проводить тесты и работать с FSC и FRM.",
  level: "Начальный",
  time: "20–40 мин",
- progIds: [116, 3, 1, 47],
+ progIds: [3, 1, 47],
  body: `
 <div class="gphotos"><figure class="gfig"><img src="img/guides/gh/klemme15-e90.png" alt="Klemme15: диагностика BMW E9x — карта блоков и ошибки"><figcaption><b>Неофициальный диагностический клиент для BMW</b> — Klemme15 на примере E9x 325i: опрос блоков, карта модулей и активные/сохранённые ошибки (скриншот проекта Klemme15).</figcaption></figure><figure class="gfig"><img src="img/guides/gh/ediabas-interfaces.png" alt="ESeries Link: интерфейсы EDIABAS, ICOM Next"><figcaption><b>EDIABAS-интерфейсы</b> — Dr. Gini, как и INPA, работает поверх EDIABAS; ESeries Link показывает ICOM Next и состояние EDIABAS.</figcaption></figure></div>
 <h2>Что такое Dr. Gini (B022)</h2>
