@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BMW Standard Tools 2.12: установка INPA, NCS Expert, WinKFP и Tool32 — Инструкции — SOFTBASE</title>
+<meta name="description" content="Пошаговая установка BMW Standard Tools 2.12 и INPA 5.0.6 с картинками: драйвер K+DCAN, COM-порт и Latency Timer, EDIABAS.INI и obd.ini, проверка INPA (Battery/…">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#1a68f0">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://s0ftbase.github.io/guides/bmw-standard-tools.html">
+<link rel="alternate" hreflang="ru" href="https://s0ftbase.github.io/guides/bmw-standard-tools.html">
+<link rel="alternate" hreflang="en" href="https://s0ftbase.github.io/en/guides/bmw-standard-tools.html">
+<link rel="alternate" hreflang="x-default" href="https://s0ftbase.github.io/guides/bmw-standard-tools.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="SOFTBASE">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="BMW Standard Tools 2.12: установка INPA, NCS Expert, WinKFP и Tool32 — SOFTBASE">
+<meta property="og:description" content="Пошаговая установка BMW Standard Tools 2.12 и INPA 5.0.6 с картинками: драйвер K+DCAN, COM-порт и Latency Timer, EDIABAS.INI и obd.ini, проверка INPA (Battery/…">
+<meta property="og:url" content="https://s0ftbase.github.io/guides/bmw-standard-tools.html">
+<meta property="og:image" content="https://s0ftbase.github.io/img/guides/inpa-01.svg">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="BMW Standard Tools 2.12: установка INPA, NCS Expert, WinKFP и Tool32 — SOFTBASE">
+<meta name="twitter:description" content="Пошаговая установка BMW Standard Tools 2.12 и INPA 5.0.6 с картинками: драйвер K+DCAN, COM-порт и Latency Timer, EDIABAS.INI и obd.ini, проверка INPA (Battery/…">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../pages.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"BMW Standard Tools 2.12: установка INPA, NCS Expert, WinKFP и Tool32","description":"Пошаговая установка BMW Standard Tools 2.12 и INPA 5.0.6 с картинками: драйвер K+DCAN, COM-порт и Latency Timer, EDIABAS.INI и obd.ini, проверка INPA (Battery/Ignition ON), NCS Expert и Tool32.","inLanguage":"ru","image":"https://s0ftbase.github.io/img/guides/inpa-01.svg","articleSection":"BMW","url":"https://s0ftbase.github.io/guides/bmw-standard-tools.html","mainEntityOfPage":{"@type":"WebPage","@id":"https://s0ftbase.github.io/guides/bmw-standard-tools.html"},"author":{"@type":"Organization","name":"SOFTBASE"},"publisher":{"@type":"Organization","name":"SOFTBASE"}}</script>
+</head>
+<body>
+<a class="skip" href="#main">Перейти к содержимому</a>
+<header><div class="head">
+<a class="logo" href="../index.html?lang=ru">SOFT<b>BASE</b></a>
+<form class="sf" action="../index.html" method="get" role="search">
+<label class="sr" for="q">Поиск по каталогу</label>
+<input id="q" type="search" name="q" placeholder="Поиск по каталогу..." autocomplete="off">
+<button type="button" id="qClear" class="q-clear" aria-label="Очистить поиск" title="Очистить поиск" data-list="../index.html?lang=ru&amp;sec=all">×</button>
+<input type="hidden" name="lang" value="ru">
+</form>
+<nav class="tabs" role="navigation" aria-label="Разделы каталога">
+<a class="tab" href="../index.html?lang=ru">Главная</a>
+<a class="tab" href="../index.html?lang=ru&amp;sec=all">Каталог</a>
+<a class="tab" href="../index.html?lang=ru&amp;sec=auto">Автодиагностика</a>
+<a class="tab" href="../index.html?lang=ru&amp;sec=pc">Софт для ПК</a>
+<a class="tab" href="../index.html?lang=ru&amp;sec=drv">Драйверы</a>
+<a class="tab gtab active" href="../guides/index.html">📘 Инструкции</a>
+<a class="tab etab" href="../ecu/index.html">🔌 ЭБУ</a>
+</nav>
+<a class="auth-btn" href="../index.html?lang=ru">Войти / Регистрация</a>
+<div class="langs" aria-label="Язык сайта"><a href="../guides/bmw-standard-tools.html" hreflang="ru" lang="ru" class="cur">Русский</a><a href="../en/guides/bmw-standard-tools.html" hreflang="en" lang="en">English</a></div>
+</div></header>
+<div class="wrap">
+<aside class="side" aria-label="Фильтры и категории"><div class="side-head"><span>ФИЛЬТРЫ</span><a class="side-reset" href="../index.html?lang=ru">Сбросить</a></div><a class="cat" href="../index.html?lang=ru&amp;sec=all"><span>Все программы</span><b>1094</b></a><a class="fsec" href="../index.html?lang=ru&amp;sec=auto"><i></i><span>Автодиагностика</span><b>40</b></a><a class="fsec" href="../index.html?lang=ru&amp;sec=pc"><i></i><span>Софт для ПК</span><b>1039</b></a><a class="fsec" href="../index.html?lang=ru&amp;sec=drv"><i></i><span>Драйверы адаптеров</span><b>15</b></a><div class="cat-h">Автодиагностика по маркам</div><a class="cat" href="../index.html?lang=ru&amp;cat=bmw"><span>BMW / MINI</span><b>9</b></a><a class="cat" href="../index.html?lang=ru&amp;cat=mb"><span>Mercedes-Benz</span><b>1</b></a><a class="cat" href="../index.html?lang=ru&amp;cat=vag"><span>VAG (VW/Audi/Skoda/Seat)</span><b>4</b></a><a class="cat" href="../index.html?lang=ru&amp;cat=toyota"><span>Toyota / Lexus</span><b>1</b></a><a class="cat" href="../index.html?lang=ru&amp;cat=ford"><span>Ford / Lincoln</span><b>2</b></a><a class="cat" href="../index.html?lang=ru&amp;cat=mazda"><span>Mazda</span><b>1</b></a><a class="cat" href="../index.html?lang=ru&amp;cat=renault"><span>Renault / Dacia</span><b>2</b></a><a class="cat" href="../index.html?lang=ru&amp;cat=psa"><span>Peugeot / Citroen</span><b>1</b></a><div class="cat-h">Универсальный автософт</div><a class="cat" href="../index.html?lang=ru&amp;cat=tuning"><span>Чип-тюнинг и прошивка ЭБУ</span><b>12</b></a><a class="cat" href="../index.html?lang=ru&amp;cat=bases"><span>Ремонтные базы и справочники</span><b>7</b></a><div class="cat-h">Драйверы и ПК</div><a class="cat" href="../index.html?lang=ru&amp;cat=drv"><span>Драйверы адаптеров</span><b>15</b></a><a class="cat" href="../index.html?lang=ru&amp;cat=pc"><span>Программы для ПК</span><b>1039</b></a><div class="adw ad-side" style="border:0;background:transparent;padding:0"><div style="text-align:center;width:100%"><script>atOptions = {"key":"5d66aa10582c73b966e3945726ed7ac4","format":"iframe","height":600,"width":160,"params":{}};</script><script data-cfasync="false" src="https://bellnewyork.org/22/5d66aa10582c73b966e3945726ed7ac4"></script></div></div></aside>
+<main id="main">
+<nav class="crumbs" aria-label="Инструкции"><a href="../index.html?lang=ru">Главная</a> › <a href="index.html">Инструкции</a> › <span>BMW Standard Tools 2.12: установка INPA, NCS Expert, WinKFP и T…</span></nav>
+<article class="box">
+<div class="gd-top"><span class="gbadge">BMW</span></div><h1>BMW Standard Tools 2.12: установка INPA, NCS Expert, WinKFP и Tool32</h1><div class="gd-meta"><span>Уровень: Для начинающих</span><span>•</span><span>Время: 30–45 мин</span></div><p class="gd-intro">Пошаговая установка BMW Standard Tools 2.12 и INPA 5.0.6 с картинками: драйвер K+DCAN, COM-порт и Latency Timer, EDIABAS.INI и obd.ini, проверка INPA (Battery/Ignition ON), NCS Expert и Tool32.</p><div class="adw" style="max-width:728px;margin:14px auto;text-align:center"><script data-cfasync="false" src="https://bellnewyork.org/14/550c51d90435dcac06204f6961cab512"></script></div><div class="gd">
+<h2>Состав комплекта</h2>
+<p>BMW Standard Tools 2.12 включает EDIABAS (ядро связи), INPA (диагностика), NCS Expert (кодирование E-серии), WinKFP (прошивка), Tool32 (низкоуровневые задачи) и EDIABAS Konfigurator. Это основной набор для E-серии (E46, E60, E90 и др.) и частично F-серии по K+DCAN/ICOM. Для кодирования F/G-серии используйте E-Sys.</p>
+<h2>Что понадобится</h2>
+<ul>
+<li>Windows 10/11 x64.</li>
+<li>Сборка «BMW Inpa» (INPA 5.0.6): папка <code>DRIVER</code> с драйвером FTDI, установщик <code>BMW_Standard_Tools_Setup_2.12.0.exe</code>, папка «Скопировать на диск С», по желанию NCS Dummy и BMW Coding Tool.</li>
+<li>Кабель K+DCAN (FTDI или CH340) либо ICOM.</li>
+</ul>
+<div class="warn">Антивирус часто блокирует установщик и патченые INPA/NCS — добавьте папку с архивом и будущие <code>C:\\EDIABAS</code>, <code>C:\\EC-Apps</code>, <code>C:\\NCSEXPER</code> в исключения. На Windows 10/11 установщик Standard Tools может требовать режим совместимости Windows 7.</div>
+<h2>Пошаговая установка с картинками</h2>
+<p>Шаги 1–17 — от установки драйвера до проверки INPA, Tool32 и NCS Expert. Красной рамкой на схемах выделено то, что нужно нажать или выбрать.</p>
+<div class="gsteps">
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">1</span><b>Откройте сборку и запустите DRIVER</b></div><figure class="gfig"><img loading="lazy" decoding="async" src="../img/guides/inpa-01.svg" alt="Папка сборки BMW Inpa: DRIVER, установщик Standard Tools, папка «Скопировать на диск С»" width="760" height="420"><figcaption>Сначала ставим драйвер USB-кабеля (DRIVER), затем Standard Tools.</figcaption></figure><p>Распакуйте сборку, например в <code>C:\\BMW_Inpa</code>. Сначала установите драйвер кабеля: запустите <code>DRIVER</code>. Кабель K+DCAN при этом подключать не обязательно — можно подключить после установки драйвера.</p></div>
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">2</span><b>Установите драйвер FTDI (USB Serial Port)</b></div><figure class="gfig"><img loading="lazy" decoding="async" src="../img/guides/inpa-02.svg" alt="Окно установки драйвера: принятие соглашения, кнопка «Далее»" width="760" height="420"><figcaption>Extract → принять соглашение → «Далее» → зелёные галочки → «Готово».</figcaption></figure><p>В окне установки нажмите Extract, примите соглашение («Я принимаю это соглашение») и нажмите «Далее». Установщик поставит два драйвера — USB Serial Converter и USB Serial Port. Дождитесь зелёных галочек и нажмите «Готово».</p></div>
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">3</span><b>Найдите COM-порт кабеля в Диспетчере устройств</b></div><figure class="gfig"><img loading="lazy" decoding="async" src="../img/guides/inpa-03.svg" alt="Диспетчер устройств: Порты (COM и LPT) → USB Serial Port (COM3) → Свойства" width="760" height="420"><figcaption>ПКМ по USB Serial Port (COMx) → «Свойства».</figcaption></figure><p>Подключите кабель к USB. Откройте Диспетчер устройств (Win+X → Диспетчер устройств) → «Порты (COM и LPT)». Там появится <b>USB Serial Port (COMx)</b> — запомните номер, он понадобится на всех следующих шагах. ПКМ → «Свойства».</p></div>
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">4</span><b>Вкладка «Параметры порта» → «Дополнительно…»</b></div><figure class="gfig"><img loading="lazy" decoding="async" src="../img/guides/inpa-04.svg" alt="Свойства USB Serial Port: вкладка «Параметры порта», кнопка «Дополнительно…»" width="760" height="420"><figcaption>Открываем вкладку «Параметры порта» и жмём «Дополнительно…».</figcaption></figure><p>В свойствах порта перейдите на вкладку «Параметры порта» и нажмите кнопку «Дополнительно…». Скорость и остальные параметры не меняйте.</p></div>
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">5</span><b>Задайте номер COM-порта и Latency Timer = 1 мс</b></div><figure class="gfig"><img loading="lazy" decoding="async" src="../img/guides/inpa-05.svg" alt="Дополнительные параметры COM3: номер порта COM3, таймер ожидания USB 1 мс" width="760" height="420"><figcaption>«Номер COM-порта» — COM1–COM4 (чащё COM3), «Таймер ожидания USB-передатчика» — 1 мс.</figcaption></figure><p>В дополнительных параметрах выберите «Номер COM-порта» от COM1 до COM4 (чаще всего COM3 — некоторые сборки INPA плохо работают с портами выше COM4/COM9) и «Таймер ожидания USB-передатчика» — 1 мс. Нажмите ОК в обоих окнах. Запомните номер порта — он же нужен в установщике, в <code>obd.ini</code> и в переключателе DCAN для ISTA.</p></div>
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">6</span><b>Запустите установщик BMW Standard Tools 2.12</b></div><figure class="gfig"><img loading="lazy" decoding="async" src="../img/guides/inpa-06.svg" alt="BMW Standard Tools 2.12 Setup: выбор языка English" width="760" height="420"><figcaption>Выбор языка установщика: оставляем English → OK.</figcaption></figure><p>Запустите <code>BMW_Standard_Tools_Setup_2.12.0.exe</code> от имени администратора. Если установщик не открывается или падает — ПКМ → Свойства → Совместимость → «Запускать в режиме совместимости с Windows 7». В окне выбора языка оставьте English → OK.</p></div>
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">7</span><b>Примите лицензионное соглашение</b></div><figure class="gfig"><img loading="lazy" decoding="async" src="../img/guides/inpa-07.svg" alt="Setup: License Agreement, выбран пункт «I accept the agreement»" width="760" height="420"><figcaption>Отмечаем «I accept the agreement» → Next.</figcaption></figure><p>Выберите «I accept the agreement» и нажмите Next.</p></div>
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">8</span><b>Укажите COM-порт и нажмите Install</b></div><figure class="gfig"><img loading="lazy" decoding="async" src="../img/guides/inpa-08.svg" alt="Setup: Select COM Port, указан COM3" width="760" height="420"><figcaption>На шаге Select COM Port указываем номер порта из шага 5.</figcaption></figure><p>На шаге «Select COM Port» укажите тот же порт, что задали в Диспетчере устройств (например, COM3) → Next → Install. На всплывающие предупреждения Windows о подписи драйверов отвечайте «Skip» / «Пропустить».</p></div>
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">9</span><b>Finish и перезагрузка</b></div><figure class="gfig"><img loading="lazy" decoding="async" src="../img/guides/inpa-09.svg" alt="Setup: завершение установки, галочка перезагрузки и кнопка Finish" width="760" height="420"><figcaption>Отмечаем «Yes, restart the computer now» → Finish.</figcaption></figure><p>После копирования файлов отметьте «Yes, restart the computer now», нажмите Finish и дождитесь перезагрузки ПК.</p></div>
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">10</span><b>Скопируйте папку «Скопировать на диск С» в корень C:</b></div><figure class="gfig"><img loading="lazy" decoding="async" src="../img/guides/inpa-copy-c.svg" alt="Корень диска C: папки EDIABAS, EC-Apps, NCSEXPER, INPA" width="760" height="420"><figcaption>В корне C: должны появиться EDIABAS, EC-Apps, NCSEXPER и INPA.</figcaption></figure><p>Если в сборке есть папка «Скопировать на диск С» — скопируйте её содержимое в корень диска <code>C:\\</code> с заменой. В корне должны появиться (или обновиться) папки <code>C:\\EDIABAS</code>, <code>C:\\EC-Apps</code> (INPA), <code>C:\\NCSEXPER</code>, а также NCS Dummy и BMW Coding Tool. Их ярлыки можно вынести на рабочий стол.</p></div>
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">11</span><b>Проверьте Interface = STD:OBD в EDIABAS.INI</b></div><figure class="gfig"><img loading="lazy" decoding="async" src="../img/guides/inpa-10.svg" alt="Блокнот: EDIABAS.INI, строка Interface = STD:OBD выделена" width="760" height="420"><figcaption>В [Configuration] должно быть Interface = STD:OBD, Simulation = 0.</figcaption></figure><p>Откройте Блокнотом от администратора файл <code>C:\\EDIABAS\\Bin\\EDIABAS.INI</code>. В секции <code>[Configuration]</code> должно быть <code>Interface = STD:OBD</code> — это режим K+DCAN через obd.ini. Строки REMOTE и ENET закомментируйте символом #. <code>Simulation = 0</code> — работа с реальной машиной.</p></div>
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">12</span><b>Пропишите свой COM-порт в obd.ini</b></div><figure class="gfig"><img loading="lazy" decoding="async" src="../img/guides/inpa-11.svg" alt="Блокнот: obd.ini, строка Port=Com3 выделена" width="760" height="420"><figcaption>В секции [OBD] файла C:\\EDIABAS\\Bin\\obd.ini указываем Port=Com3.</figcaption></figure><p>В файле <code>C:\\EDIABAS\\Bin\\obd.ini</code> в секции <code>[OBD]</code> укажите <code>Port=Com3</code> (ваш номер COM-порта из шага 5; регистр не важен). Строки <code>Hardware=OBD</code> и <code>RETRY=ON</code> оставьте как есть. Сохраните файл.</p></div>
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">13</span><b>Запустите INPA: Battery ON и Ignition ON</b></div><figure class="gfig"><img loading="lazy" decoding="async" src="../img/guides/inpa-12.svg" alt="INPA: индикаторы Battery : ON и Ignition : ON" width="760" height="420"><figcaption>При включённом зажигании оба индикатора зелёные.</figcaption></figure><p>Подключите кабель к разъёму OBD, включите зажигание (двигатель заводить не нужно). Запустите INPA (<code>C:\\EC-Apps\\INPA\\BIN\\INPALOAD.exe</code> или ярлык) от администратора. При старте должны появиться <b>Battery : ON</b> и <b>Ignition : ON</b>.</p></div>
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">14</span><b>Выберите кузов автомобиля</b></div><figure class="gfig"><img loading="lazy" decoding="async" src="../img/guides/inpa-13.svg" alt="INPA: список кузовов, выделен E90 / E91 / E92 / E93" width="760" height="420"><figcaption>Выбираем кузов, например E90.</figcaption></figure><p>Выберите серию/кузов — например, E90 / E91 / E92 / E93. Для F-серии по K+DCAN INPA работает ограниченно: используйте ISTA+ или E-Sys.</p></div>
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">15</span><b>Functional Jobs: идентификация и память ошибок</b></div><figure class="gfig"><img loading="lazy" decoding="async" src="../img/guides/inpa-14.svg" alt="INPA E90: список Functional Jobs, пункт Read identification" width="760" height="420"><figcaption>Functional Jobs → Read identification (список блоков) и Read error memory (ошибки).</figcaption></figure><p>Откройте <b>Functional Jobs</b> → <code>Read identification</code> (список блоков с номерами) и <code>Read error memory</code> (ошибки). Если блоки читаются и выводятся ошибки — связь и EDIABAS настроены правильно.</p></div>
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">16</span><b>Tool32: проверка задач напрямую</b></div><figure class="gfig"><img loading="lazy" decoding="async" src="../img/guides/ediabas-05.svg" alt="Tool32: выбран SGBD CAS.prg, задача STATUS_LESEN, кнопка Job ausführen" width="760" height="420"><figcaption>Tool32 → Datei → SGBD laden → CAS.prg → STATUS_LESEN → Job ausführen.</figcaption></figure><p>Tool32 (<code>C:\\EDIABAS\\Bin\\Tool32.exe</code>) запускает задачи EDIABAS напрямую: Datei → SGBD laden → выберите <code>.prg</code> блока (CAS.prg, DME.prg…) → в поле задачи введите <code>STATUS_LESEN</code> → Job ausführen. Ответ <code>JOB_STATUS = OKAY</code> означает, что связь с блоком есть. Ошибка в задаче может изменить состояние блока — работайте только с проверенными задачами и с бэкапами.</p></div>
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">17</span><b>NCS Expert: кодирование E-серии</b></div><figure class="gfig"><img loading="lazy" decoding="async" src="../img/guides/ncs-01.svg" alt="NCS Expert: профиль Expertenmodus, кнопки F1 VIN, F2 FA, Process ECU, список блоков" width="760" height="420"><figcaption>NCS Expert: профиль Expertenmodus, F1 VIN, F2 FA, Process ECU.</figcaption></figure><p>Запустите NCS Expert от администратора: <code>File → Load profile → Expertenmodus</code>. Нажмите <b>F1 (VIN)</b> и <b>F2 (FA)</b> — данные прочитаются из машины. Затем <code>Process ECU</code> → выберите блок (CAS, FRM/NFRM, KOMBI, HU_NBT и т. д.) → <code>Read ECU</code>. В папке <code>C:\\NCSEXPER\\WORK</code> появится <code>FSW_PSW.MAN</code> — сохраните его копию. Отредактируйте значения в Блокноте (например, <code>nicht_aktiv</code> → <code>aktiv</code>; расшифровка параметров — в NCS Dummy), затем <code>Process ECU → Code ECU</code>. После записи выключите и включите зажигание, проверьте ошибки в INPA.</p></div>
+</div>
+<h2>WinKFP и прошивка</h2>
+<p>WinKFP (<code>C:\\EC-APPS\\NFS\\BIN\\winkfpt.exe</code>) — прошивка ЭБУ. Для работы нужны SP-Daten (заливаются через BMW Coding Tool в EDIABAS) и зарядное устройство; порядок прошивки описан в отдельной инструкции по прошивке BMW (WinKFP/ISTA-P).</p>
+<h2>Типичные ошибки</h2>
+<table>
+<tr><th>Проблема</th><th>Причина и решение</th></tr>
+<tr><td>INPA: «EDIABAS не найден» или не запускается</td><td>Повреждена установка или путь. Переустановите Standard Tools в <code>C:\\EDIABAS</code> и скопируйте папку «Скопировать на диск С».</td></tr>
+<tr><td>INPA: «Ignition off» / «Battery off»</td><td>Неверный COM-порт в <code>obd.ini</code>, нет драйвера FTDI, кабель не видит зажигание, плохой контакт в OBD.</td></tr>
+<tr><td>«Cannot find ECU» / таймаут</td><td>В <code>EDIABAS.INI</code> не <code>STD:OBD</code>, COM-порт выше COM4, USB-хаб, дешёвый кабель.</td></tr>
+<tr><td>NCS Expert не читает блок</td><td>F-серия по K+DCAN как E-серия не кодируется — нужен E-Sys; либо не загружен профиль Expertenmodus.</td></tr>
+<tr><td>Установщик не запускается на Windows 10/11</td><td>Запуск от администратора, режим совместимости Windows 7, отключение проверки подписи драйверов.</td></tr>
+<tr><td>После установки нет NcsDummy / BMW Coding Tool</td><td>Содержимое папки «Скопировать на диск С» не скопировано в корень C:.</td></tr>
+<tr><td>Номер COM-порта не сохраняется или порт выше COM4</td><td>Переназначьте номер на COM3 в «Дополнительных параметрах» порта — и продублируйте его в obd.ini и переключателе DCAN.</td></tr>
+</table>
+<div class="note"><b>Совет:</b> всегда сохраняйте исходные <code>FSW_PSW.MAN</code> / <code>.TRC</code> перед кодированием — ими можно вернуть заводские значения тем же способом.</div>
+<div class="gphotos"><figure class="gfig"><img loading="lazy" decoding="async" src="../img/guides/gh/ediabas-interfaces.png" alt="ESeries Link: интерфейсы EDIABAS, ICOM Next"><figcaption><b>Интерфейсы EDIABAS (ICOM Next)</b> — мониторинг подключения в ESeries Link: напряжение АКБ 11.82 В, зажигание, переключатель EDIABAS.</figcaption></figure></div>
+<h2>Видеоинструкции</h2>
+<ul class="gvids"><li><a class="gv-search" href="https://www.youtube.com/results?search_query=BMW%20Standard%20Tools%20INPA%20%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0" target="_blank" rel="noopener nofollow"><span class="gv-ico">&#8599;</span><span><span class="gv-t">Поиск видео: установка BMW Standard Tools (INPA, NCS Expert, WinKFP)</span><span class="gv-d">Установка комплекта и настройка EDIABAS (YouTube)</span></span></a></li><li><a class="gv-search" href="https://www.youtube.com/results?search_query=INPA%20EDIABAS%20%D0%B4%D0%B8%D0%B0%D0%B3%D0%BD%D0%BE%D1%81%D1%82%D0%B8%D0%BA%D0%B0%20BMW" target="_blank" rel="noopener nofollow"><span class="gv-ico">&#8599;</span><span><span class="gv-t">Поиск видео: диагностика BMW в INPA</span><span class="gv-d">Чтение ошибок и живых данных через EDIABAS (YouTube)</span></span></a></li></ul>
+</div><div class="adw ad-banner" style="border:0;background:transparent;padding:0"><div style="text-align:center;width:100%"><script>atOptions = {"key":"dbbbaff3907babc695227ba72c434858","format":"iframe","height":250,"width":300,"params":{}};</script><script data-cfasync="false" src="https://bellnewyork.org/22/dbbbaff3907babc695227ba72c434858"></script></div></div><div class="gd-progs"><h3>Программы по теме</h3><div class="gd-pbtns"><a class="gd-pbtn" href="../prog/3-bmw-standard-tools-2-12-inpa-ncs.html">BMW Standard Tools 2.12 (INPA/NCS) →</a><a class="gd-pbtn" href="../prog/179-bmw-tool32-ediabas-konfigurator.html">BMW Tool32 + EDIABAS Konfigurator →</a></div></div><div class="esc-nav"><a class="gd-pbtn" href="index.html">← Все инструкции</a></div><div class="adw" style="max-width:728px;margin:14px auto;text-align:center"><script>atOptions = {"key":"31579a526843166893033d1c343403cb","format":"iframe","height":90,"width":728,"params":{}};</script><script data-cfasync="false" src="https://bellnewyork.org/22/31579a526843166893033d1c343403cb"></script></div>
+</article>
+</main>
+<aside class="rail" aria-label="Популярное и реклама"><div class="rbox"><div class="rb-head"><span class="rb-ico">★</span><b>Топ недели</b><span class="rb-live">LIVE</span></div><ol class="tweek"><li><a class="tw-item" href="../prog/1-bmw-e-sys-3-30-1-launcher-pro.html"><span class="tw-n tw-hot">1</span><img class="tw-ic" src="../icons/c_thesvg-color_bmw.svg" alt="" width="36" height="36" loading="lazy"><span class="tw-inf"><span class="tw-name">BMW E-Sys 3.30.1 + Launcher PRO</span><span class="tw-sub"><span>BMW / MINI</span><span class="tw-free">Бесплатно</span></span></span></a></li><li><a class="tw-item" href="../prog/2-bmw-ista-rheingold.html"><span class="tw-n tw-hot">2</span><img class="tw-ic" src="../icons/c_thesvg-color_bmw.svg" alt="" width="36" height="36" loading="lazy"><span class="tw-inf"><span class="tw-name">BMW ISTA+ (Rheingold)</span><span class="tw-sub"><span>BMW / MINI</span><span class="tw-free">Бесплатно</span></span></span></a></li><li><a class="tw-item" href="../prog/3-bmw-standard-tools-2-12-inpa-ncs.html"><span class="tw-n tw-hot">3</span><img class="tw-ic" src="../icons/c_thesvg-color_bmw.svg" alt="" width="36" height="36" loading="lazy"><span class="tw-inf"><span class="tw-name">BMW Standard Tools 2.12 (INPA/NCS)</span><span class="tw-sub"><span>BMW / MINI</span><span class="tw-free">Бесплатно</span></span></span></a></li><li><a class="tw-item" href="../prog/5-odis-service-postsetup.html"><span class="tw-n">4</span><img class="tw-ic" src="../icons/c_thesvg-color_volkswagen.svg" alt="" width="36" height="36" loading="lazy"><span class="tw-inf"><span class="tw-name">ODIS Service + PostSetup</span><span class="tw-sub"><span>VAG (VW/Audi/Skoda/Seat)</span><span class="tw-free">Бесплатно</span></span></span></a></li><li><a class="tw-item" href="../prog/6-odis-engineering.html"><span class="tw-n">5</span><img class="tw-ic" src="../icons/c_thesvg-color_volkswagen.svg" alt="" width="36" height="36" loading="lazy"><span class="tw-inf"><span class="tw-name">ODIS Engineering</span><span class="tw-sub"><span>VAG (VW/Audi/Skoda/Seat)</span><span class="tw-free">Бесплатно</span></span></span></a></li></ol><a class="rb-more" href="../index.html?lang=ru&amp;sec=all">Смотреть весь каталог →</a></div><div class="rbox tg-help"><span class="tg-ic">TG</span><b>Нужна помощь с выбором?</b><p>Подскажем в нашем Telegram-чате</p><p>Удалённая установка программ</p><a class="tg-btn" href="https://t.me/Igorjan29" target="_blank" rel="nofollow noopener">Написать в Telegram<small>@Igorjan29</small></a></div><div class="adw ad-sq" style="border:0;background:transparent;padding:0"><div style="text-align:center;width:100%"><script>atOptions = {"key":"e0dd73dfd14590753ad8d13188c677e9","format":"iframe","height":300,"width":160,"params":{}};</script><script data-cfasync="false" src="https://bellnewyork.org/22/e0dd73dfd14590753ad8d13188c677e9"></script></div></div><div class="adw ad-rail" style="border:0;background:transparent;padding:0"><div style="text-align:center;width:100%"><script>atOptions = {"key":"5d66aa10582c73b966e3945726ed7ac4","format":"iframe","height":600,"width":160,"params":{}};</script><script data-cfasync="false" src="https://bellnewyork.org/22/5d66aa10582c73b966e3945726ed7ac4"></script></div></div><div class="adw adw-btn" style="margin:10px 0;text-align:center"><a href="https://ardance.org/4/094a479a6d29122be803f9e934971a38" target="_blank" rel="nofollow noopener sponsored" style="display:block;width:100%;max-width:280px;margin:0 auto;padding:9px 12px;border:1px solid #dbe3ee;border-radius:8px;background:#f8fafc;color:#1a4fbf;font-weight:600;font-size:13px;line-height:1.3;text-decoration:none;box-sizing:border-box"><span style="display:block;font-size:10px;letter-spacing:.08em;color:#94a3b8;font-weight:700;margin-bottom:2px">РЕКЛАМА</span>Посмотреть предложения →</a></div></aside>
+</div>
+<footer><div class="f-in"><div><b>SOFTBASE © 2026</b> — Информационный каталог ПО и драйверов.</div><nav class="f-links" aria-label="Разделы сайта"><a href="../index.html?lang=ru">Главная</a><a href="../index.html?lang=ru&amp;sec=all">Каталог</a><a href="../guides/index.html">Инструкции</a><a href="../ecu/index.html">ЭБУ</a></nav></div></footer>
+<div id="ckBar" class="cookie" role="region" aria-label="Уведомление об использовании cookie"><span>Мы используем файлы cookie в соответствии с <a href="../index.html?lang=ru">Политикой конфиденциальности</a>.</span><button type="button" onclick="acceptCk()">Я согласен</button></div>
+<button type="button" id="toTop" class="to-top" aria-label="Наверх" title="Наверх">↑</button>
+<div id="imgZoom" role="dialog" aria-modal="true" aria-label="Просмотр изображения"><img alt=""></div>
+<script>
+(function(){
+var q=document.getElementById('q'),c=document.getElementById('qClear');
+if(q&&c){
+  function sq(){c.classList.toggle('on',q.value.length>0);}
+  q.addEventListener('input',sq);
+  c.addEventListener('click',function(){q.value='';sq();var u=c.getAttribute('data-list');if(u){location.href=u;}else{q.focus();}});
+  sq();
+}
+var btn=document.getElementById('toTop'),hdr=document.querySelector('header'),raf=0;
+var rm=!!(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+function upd(){raf=0;var y=window.pageYOffset||document.documentElement.scrollTop||0;if(btn)btn.classList.toggle('on',y>400);if(hdr)hdr.classList.toggle('hdr-mini',y>60);}
+function onScr(){if(!raf)raf=requestAnimationFrame(upd);}
+window.addEventListener('scroll',onScr,{passive:true});window.addEventListener('resize',onScr);upd();
+function goTop(){var s=window.pageYOffset||document.documentElement.scrollTop||0;if(rm||s<=0){window.scrollTo(0,0);return;}var t0=performance.now(),dur=Math.min(650,220+s*0.22);function st(t){var k=Math.min(1,Math.max(0,(t-t0)/dur));var e=1-Math.pow(1-k,3);window.scrollTo(0,Math.round(s*(1-e)));if(k<1)requestAnimationFrame(st);}requestAnimationFrame(st);}
+if(btn)btn.addEventListener('click',goTop);
+var zi=document.getElementById('imgZoom'),zimg=zi?zi.querySelector('img'):null;
+if(zi&&zimg){
+  document.addEventListener('click',function(e){var t=e.target;if(!t||t.nodeType!==1)return;if(t.id==='imgZoom'){zi.classList.remove('on');return;}if(t.tagName==='IMG'&&t.closest&&t.closest('.gfig,.edig')){zimg.src=t.currentSrc||t.src;zimg.alt=t.alt||'';zi.classList.add('on');}});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')zi.classList.remove('on');});
+}
+})();
+</script>
+<script>
+(function(){var c=document.getElementById('ckBar');if(!c)return;try{if(!localStorage.getItem('ck'))c.classList.add('on');}catch(e){c.classList.add('on');}})();
+window.acceptCk=function(){try{localStorage.setItem('ck','1');}catch(e){}var c=document.getElementById('ckBar');if(c)c.classList.remove('on');};
+</script>
+<script async fetchpriority="high" data-cfasync="false" src="https://bellnewyork.org/21/6f2f38be54ee7a8b0188dc1207d0b311"></script>
+<div id="container-6f2f38be54ee7a8b0188dc1207d0b311"></div>
+<!-- data-fitads -->
+<script>
+(function(){
+var OFF='adw-off';
+function fit(){var f=document.querySelectorAll('.adw iframe');for(var i=0;i<f.length;i++){var x=f[i],p=x.parentElement;if(!p||!x.offsetWidth)continue;if(!x.getAttribute('data-ow')){x.setAttribute('data-ow',x.offsetWidth);x.setAttribute('data-oh',x.offsetHeight);}var ow=+x.getAttribute('data-ow'),oh=+x.getAttribute('data-oh'),cw=p.clientWidth;if(!cw||cw<50)continue;if(ow>cw+2){var s=cw/ow;x.style.transformOrigin='top center';x.style.transform='scale('+s+')';x.style.marginBottom=Math.round(-oh*(1-s))+'px';}else{x.style.transform='';x.style.marginBottom='';}}}
+function filled(el){var f=el.querySelectorAll('iframe,[id^="container-"],ins');for(var i=0;i<f.length;i++){var x=f[i];if(getComputedStyle(x).display==='none')continue;var r=x.getBoundingClientRect();if(r.width>4&&r.height>4)return true;}return false;}
+function cnt(el){return el.querySelectorAll('iframe,[id^="container-"]').length;}
+function scan(hide){
+  var ads=document.querySelectorAll('.adw');
+  for(var i=0;i<ads.length;i++){
+    var el=ads[i];
+    if(el.classList.contains('adw-grid')||el.classList.contains('adw-btn'))continue;
+    var c=cnt(el);
+    if(filled(el)){el.classList.remove(OFF);}
+    else if(hide){el.setAttribute('data-ad-n',String(c));el.classList.add(OFF);}
+    else if(el.classList.contains(OFF)&&c>(parseInt(el.getAttribute('data-ad-n')||'0',10))){el.classList.remove(OFF);setTimeout(function(){scan(true);},2200);}
+  }
+  var grids=document.querySelectorAll('.adw-grid');
+  for(var g=0;g<grids.length;g++){
+    var grid=grids[g],kids=grid.children,n=0;
+    for(var k=0;k<kids.length;k++){
+      var ch=kids[k];
+      if(ch.classList.contains(OFF))continue;
+      if(ch.classList.contains('adw')&&!filled(ch))continue;
+      n++;
+    }
+    if(!n){grid.classList.add(OFF);}
+    else{grid.classList.remove(OFF);grid.style.gridTemplateColumns=(n===1?'1fr':'');}
+  }
+}
+var t;function sched(){clearTimeout(t);t=setTimeout(function(){fit();scan(false);},150);}
+window.addEventListener('resize',sched);window.addEventListener('load',sched);
+if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',sched);}else{sched();}
+try{new MutationObserver(sched).observe(document.body,{childList:true,subtree:true});}catch(e){}
+setTimeout(fit,1200);
+setTimeout(function(){fit();scan(false);},2500);
+setTimeout(function(){fit();scan(true);},6000);
+setTimeout(function(){fit();scan(true);},10000);
+setTimeout(function(){fit();scan(false);},15000);
+setTimeout(function(){fit();scan(false);},25000);
+setTimeout(function(){fit();scan(false);},40000);
+})();
+</script>
+</body>
+</html>
