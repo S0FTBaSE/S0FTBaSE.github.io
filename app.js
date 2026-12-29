@@ -257,10 +257,12 @@ function setSmartPic(img,x){
   img.src=src;
 }
 function toggleTop(){topOnly=!topOnly;page=1;var b=document.getElementById("topChip");if(b)b.classList.toggle("on",topOnly);if(!homeVisible())back();draw();if(!homeVisible())pushList();}
+function progHref(x){var f=x&&x.file;if(!f)return null;return ((LANG!=="ru")?"en/":"")+"prog/"+f;}
+function goProg(x){try{bumpStat(x.id,"v");}catch(e){}var h=progHref(x);if(h){location.href=h;}else{openItem(x.id,homeVisible());}}
 function makeCard(x){
   const d=el("div","card"+(TOP_IDS[x.id]?" card-top-item":""));d.tabIndex=0;d.setAttribute("role","button");d.setAttribute("aria-label",tr("Открыть описание: ")+x.title);
-  d.onclick=()=>openItem(x.id,homeVisible());
-  d.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();openItem(x.id,homeVisible());}};
+  d.onclick=()=>goProg(x);
+  d.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();goProg(x);}};
   const w=el("div");const ct=el("div","card-top");const im=el("img","app-pic");im.alt="";im.loading="lazy";im.decoding="async";setSmartPic(im,x);
   const inf=el("div");const _td=el("div","title",x.title);if(TOP_IDS[x.id]){_td.append(el("span","top-badge","★ ТОП"));}
   inf.append(_td,el("div","meta",tr(x.catName)+" • v"+x.ver+" • "+locSize(x.size)));
@@ -268,7 +270,7 @@ function makeCard(x){
   const cf=el("div","cfoot");cf.append(el("span","",tr("Источник: ")+getHost(x.link)),el("span","",tr("Скачать →")));
   d.append(w,cf);return d;
 }
-function normQ(s){return (s||"").toLowerCase().replace(/С‘/g,"Рµ").replace(/[^a-z0-9Р°-СЏ]+/g," ").trim();}
+function normQ(s){return (s||"").toLowerCase().replace(/ё/g,"е").replace(/[^a-z0-9а-я]+/g," ").trim();}
 function searchCross(q){
   var nq=normQ(q); if(!nq) return {ecu:[],guides:[]};
   var parts=nq.split(/\s+/).filter(Boolean);
@@ -299,10 +301,10 @@ function renderCrossResults(q){
   if(!q || !String(q).trim() || !has){ box.style.display="none"; box.innerHTML=""; return; }
   var pre=(LANG!=="ru")?"en/":"";
   box.style.display="block"; box.innerHTML="";
-  box.appendChild(el("div","xres-h",tr("РќР°Р№РґРµРЅРѕ РІ СЂР°СЃРїРёРЅРѕРІРєР°С… Р­Р‘РЈ Рё РёРЅСЃС‚СЂСѓРєС†РёСЏС…")));
+  box.appendChild(el("div","xres-h",tr("Найдено в распиновках ЭБУ и инструкциях")));
   if(r.ecu.length){
     var sec=el("div","xres-sec");
-    sec.appendChild(el("div","xres-l",tr("Р Р°СЃРїРёРЅРѕРІРєРё Р­Р‘РЈ / BCM")));
+    sec.appendChild(el("div","xres-l",tr("Распиновки ЭБУ / BCM")));
     var list=el("div","xres-list");
     var max=Math.min(r.ecu.length,12);
     for(var i=0;i<max;i++){
@@ -310,17 +312,17 @@ function renderCrossResults(q){
       var a=el("a","xres-a"); a.href=pre+"ecu/"+s.id+".html";
       a.appendChild(document.createTextNode(s.name||s.id));
       var sm=document.createElement("small");
-      var mname=m?(LANG==="en"?(m.en||m.ru||("Module "+m.n)):(m.ru||m.en||("РњРѕРґСѓР»СЊ "+m.n))):("Module "+s.n);
-      sm.textContent=" \u00B7 "+tr(mname);
+      var mname=m?(LANG==="en"?(m.en||m.ru||("Module "+m.n)):(m.ru||m.en||("Модуль "+m.n))):("Module "+s.n);
+      sm.textContent=" · "+tr(mname);
       a.appendChild(sm);
       list.appendChild(a);
     }
-    if(r.ecu.length>max){ list.appendChild(el("span","xres-more","+"+(r.ecu.length-max)+" "+tr("РµС‰С‘"))); }
+    if(r.ecu.length>max){ list.appendChild(el("span","xres-more","+"+(r.ecu.length-max)+" "+tr("ещё"))); }
     sec.appendChild(list); box.appendChild(sec);
   }
   if(r.guides.length){
     var sec2=el("div","xres-sec");
-    sec2.appendChild(el("div","xres-l",tr("РРЅСЃС‚СЂСѓРєС†РёРё")));
+    sec2.appendChild(el("div","xres-l",tr("Инструкции")));
     var list2=el("div","xres-list");
     var max2=Math.min(r.guides.length,8);
     for(var j=0;j<max2;j++){
@@ -329,7 +331,7 @@ function renderCrossResults(q){
       a2.appendChild(document.createTextNode(gTxt(gg,"title")));
       list2.appendChild(a2);
     }
-    if(r.guides.length>max2){ list2.appendChild(el("span","xres-more","+"+(r.guides.length-max2)+" "+tr("РµС‰С‘"))); }
+    if(r.guides.length>max2){ list2.appendChild(el("span","xres-more","+"+(r.guides.length-max2)+" "+tr("ещё"))); }
     sec2.appendChild(list2); box.appendChild(sec2);
   }
 }
@@ -346,9 +348,9 @@ function draw(){
   if(page>pages)page=pages;if(page<1)page=1;
   const start=(page-1)*PER;const view=items.slice(start,start+PER);
   view.forEach((x,i)=>{g.appendChild(makeCard(x));});
-  if(!items.length){const em=el("div","meta",tr("РќРёС‡РµРіРѕ РЅРµ РЅР°Р№РґРµРЅРѕ. РџРѕРїСЂРѕР±СѓР№С‚Рµ РґСЂСѓРіРѕР№ С„РёР»СЊС‚СЂ РёР»Рё РІС‹Р±РµСЂРёС‚Рµ РґСЂСѓРіСѓСЋ РІРєР»Р°РґРєСѓ."));em.style.gridColumn="1/-1";em.style.padding="18px 4px";g.appendChild(em);}
+  if(!items.length){const em=el("div","meta",tr("Ничего не найдено. Попробуйте другой фильтр или выберите другую вкладку."));em.style.gridColumn="1/-1";em.style.padding="18px 4px";g.appendChild(em);}
   const lc=document.getElementById("listCount");
-  if(lc)lc.textContent=items.length?(tr("РќР°Р№РґРµРЅРѕ РїСЂРѕРіСЂР°РјРј: ")+fmtNum(items.length)+(pages>1?(" \u00B7 "+tr("СЃС‚СЂР°РЅРёС†Р° ")+page+" "+tr("РёР· ")+pages):"")):"";
+  if(lc)lc.textContent=items.length?(tr("Найдено программ: ")+fmtNum(items.length)+(pages>1?(" · "+tr("страница ")+page+" "+tr("из ")+pages):"")):"";
   renderPager(pages);
 }
 function renderPager(pages){
@@ -613,8 +615,8 @@ function buildRail(){
   var ol=document.getElementById("railTop");if(!ol)return;ol.innerHTML="";
   topWeekList().forEach((x,i)=>{
     var li=el("li","tw-item");li.tabIndex=0;li.setAttribute("role","button");li.setAttribute("aria-label",tr("Открыть описание: ")+x.title);
-    li.onclick=()=>openItem(x.id,homeVisible());
-    li.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();openItem(x.id,homeVisible());}};
+    li.onclick=()=>goProg(x);
+    li.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();goProg(x);}};
     li.append(el("span","tw-n"+(i<3?" tw-hot":""),String(i+1)));
     var im=el("img","tw-ic");im.alt="";im.loading="lazy";setSmartPic(im,x);
     var inf=el("div","tw-inf");
@@ -662,7 +664,7 @@ function renderHome(){
     ov.append(el("h2","sl-title",x.title));
     ov.append(el("p","sl-desc",progDesc(x)));
     var m=el("div","sl-meta");m.textContent="v"+x.ver+" • "+locSize(x.size)+" • "+fmtK(statsOf(x).v)+" "+tr("просм.")+" • "+tr("Бесплатно");ov.append(m);
-    var b=el("button","sl-btn",tr("Смотреть →"));b.type="button";b.onclick=()=>openItem(x.id,true);ov.append(b);
+    var b=el("button","sl-btn",tr("Смотреть →"));b.type="button";b.onclick=()=>goProg(x);ov.append(b);
     s.append(im,ov);sl.appendChild(s);
     if(dots){var dt=el("button","sl-dot"+(i===0?" on":""));dt.type="button";dt.setAttribute("aria-label",tr("Слайд")+" "+(i+1));dt.onclick=()=>{heroIdx=i;updateHero();};dots.appendChild(dt);}
   });

@@ -319,3 +319,9 @@ a.glink{text-decoration:none}
 .guide ol.steps{margin:0 0 0 20px;padding:0}
 .guide ol.steps li{margin:6px 0}
 @media(max-width:560px){.req-k{flex:0 0 120px}}
+.smart-card{position:relative;border:1px solid #dbe3ee;background:#fff;border-radius:10px;padding:14px 12px 12px;text-align:center;max-width:280px;margin:0 auto}
+.smart-lab{position:absolute;top:6px;right:8px;font-size:9px;letter-spacing:.08em;color:#94a3b8;font-weight:700}
+.smart-ic{display:block;font-size:22px;line-height:1.2;margin-bottom:8px}
+.smart-btn{display:block;background:#1a68f0;color:#fff;font-weight:700;font-size:13px;line-height:1.35;text-decoration:none;border-radius:8px;padding:10px 12px;box-sizing:border-box}
+.smart-btn:hover{background:#1559c7}
+.smart-txt{display:block}
