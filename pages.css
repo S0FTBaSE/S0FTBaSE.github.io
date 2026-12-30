@@ -19,7 +19,8 @@ header{background:#0f172a;border-bottom:1px solid #1e293b;padding:10px 20px;posi
 .tab.active{background:#15803d;color:#fff}
 .tab.gtab{background:#17305e;color:#93c5fd}
 .tab.etab{background:#0c3a4a;color:#7dd3fc}
-.tab.gtab:hover,.tab.etab:hover{color:#fff}
+.tab.ftab{background:#451a03;color:#fcd34d}
+.tab.gtab:hover,.tab.etab:hover,.tab.ftab:hover{color:#fff}
 .auth-btn{display:inline-block;padding:8px 14px;border:1px solid #22c55e;border-radius:7px;background:transparent;color:#4ade80;font-weight:700;font-size:13px;text-decoration:none;white-space:nowrap}
 .auth-btn:hover{background:#14532d;color:#fff}
 .langs{display:flex;gap:5px;align-items:center;flex-wrap:wrap}
@@ -300,7 +301,7 @@ header.hdr-mini .sf input[type=search]{padding-top:7px;padding-bottom:7px}
 a.gcard{text-decoration:none;color:inherit}
 a.gd-pbtn{text-decoration:none;display:inline-block}
 a.glink{text-decoration:none}
-.tab.gtab.active,.tab.etab.active{background:#15803d;color:#fff}
+.tab.gtab.active,.tab.etab.active,.tab.ftab.active{background:#15803d;color:#fff}
 .sech{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin:24px 0 10px}
 .sech h2{margin:0}
 .sech small{font-size:13px;color:#64748b;font-weight:600}

@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fuses BMW X6 (E71) — SOFTBASE</title>
+<meta name="description" content="Interactive fuse and relay box diagrams for BMW X6 (E71): photos of the boxes, factory layout diagrams and a full assignment table. Type a consumer name into the search — matches from all boxes appear in one list.">
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="stylesheet" href="../../pages.css">
+<style>
+.ftab{background:#fef3c7;color:#92400e}.ftab.active{background:#f59e0b;color:#fff}
+.fuses-search{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:14px 0 6px}
+.fuses-search input{flex:1;min-width:220px;padding:11px 14px;border:1px solid #d5dce6;border-radius:8px;font-size:14px;font-family:inherit}
+.fchips{display:flex;gap:6px;flex-wrap:wrap;margin:4px 0 12px}
+.fchip{padding:6px 11px;border:1px solid #fcd34d;background:#fffbeb;color:#92400e;font-weight:700;font-size:12.5px;border-radius:999px;cursor:pointer;font-family:inherit}
+.fchip:hover{background:#fef3c7}
+.fq-wrap{position:relative;flex:1;min-width:220px;display:block}
+.fq-wrap input{width:100%;padding:13px 44px 13px 16px;font-size:16px}
+.fq-clear{position:absolute;right:6px;top:50%;transform:translateY(-50%);width:32px;height:32px;border-radius:50%;border:1px solid #d5dce6;background:#fff;color:#64748b;font-size:20px;line-height:1;cursor:pointer;font-family:inherit;padding:0}
+.fq-clear:hover{background:#f1f5f9;color:#1a68f0}
+.fresults{margin:4px 0 14px;border:1px solid #fcd34d;background:#fffbeb;border-radius:12px;padding:12px 14px}
+.fres-h{font-size:13px;font-weight:800;color:#92400e;margin:0 0 8px}
+.fres-row{display:flex;gap:8px;align-items:baseline;padding:7px 8px;border-radius:8px;cursor:pointer;font-size:13.5px;color:#1e293b}
+.fres-row:hover{background:#fef3c7}
+.fres-badge{flex:none;background:#92400e;color:#fff;font-weight:800;font-size:11px;padding:2px 8px;border-radius:999px}
+.fres-row mark{background:#fde68a;color:inherit;padding:0 1px;border-radius:3px}
+.fres-none{color:#92400e;font-size:13.5px}
+.ftabs{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px}
+.ftabbtn{padding:10px 16px;border:1px solid #d5dce6;border-radius:8px;background:#fff;font-weight:700;cursor:pointer;font-size:14px;font-family:inherit;color:#1e293b}
+.ftabbtn.on{background:#1a68f0;border-color:#1a68f0;color:#fff}
+.fhint{background:#fffbeb;border:1px solid #fcd34d;border-radius:10px;padding:12px 16px;font-size:13.5px;color:#92400e;margin:10px 0 14px;line-height:1.55}
+.flegend{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0 4px;font-size:12px;color:#475569}
+.flegend i{display:inline-block;width:14px;height:14px;border-radius:3px;border:1px solid #94a3b8;vertical-align:-2px;margin-right:4px}
+.ftable{width:100%;border-collapse:collapse;font-size:13.5px;margin:12px 0 6px}
+.ftable th,.ftable td{border:1px solid #e1e6ef;padding:8px 10px;text-align:left;vertical-align:top}
+.ftable th{background:#f8fafc}
+.ftable tbody tr{cursor:pointer}
+.ftable tbody tr:hover{background:#f0f7ff}
+.ftable tbody tr.sel{background:#fff7e6;box-shadow:inset 3px 0 0 #f59e0b}
+.ftable tbody tr.hitrow{background:#eff6ff}
+.famp{display:inline-block;min-width:44px;text-align:center;font-weight:800;font-size:12px;color:#fff;border-radius:6px;padding:2px 7px}
+.fcount{font-size:13px;color:#64748b;margin:6px 0}
+.fnote{font-size:13px;color:#64748b;line-height:1.55;margin:10px 0}
+.tweek{margin:4px 0 0;padding-left:20px;font-size:13.5px;line-height:1.9}
+.tweek a{color:#1a4fbf;text-decoration:none;font-weight:600}
+.tweek a:hover{text-decoration:underline}
+.fprog-links{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.fprog-links a{display:inline-block;background:#1a68f0;color:#fff;text-decoration:none;font-weight:700;padding:11px 18px;border-radius:8px;font-size:14px}
+.fprog-links a:hover{background:#1559c7}
+.fcrumbs{font-size:12.5px;color:#64748b;margin-bottom:8px}
+.fcrumbs a{color:#1a68f0;text-decoration:none;font-weight:600}
+.ffoto{margin:0}
+.ffoto img,.fdiag img{width:100%;height:auto;max-height:260px;object-fit:contain;display:block;border:1px solid #e1e6ef;border-radius:12px;background:#fff;cursor:zoom-in}
+.faccess{display:flex;gap:12px;flex-wrap:wrap;margin:0 0 14px}
+.faccess .ffoto{flex:1 1 220px;max-width:340px}
+.fuse-row{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:14px;align-items:start;margin-bottom:6px}
+@media(max-width:900px){.fuse-row{grid-template-columns:1fr}}
+#fzoom{position:fixed;inset:0;background:rgba(15,23,42,.92);display:none;overflow:hidden;z-index:9998;padding:16px}
+#fzoom.on{display:flex;align-items:center;justify-content:center}
+#fzoom img{max-width:90vw;max-height:82vh;object-fit:contain;width:auto;height:auto;display:block;margin:0 auto}
+#fzoomClose{position:fixed;top:14px;right:14px;width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:#1e293b;font-size:28px;line-height:1;cursor:pointer;z-index:9999;font-family:inherit;box-shadow:0 2px 10px rgba(0,0,0,.35)}
+#fzoomClose:hover{background:#fee2e2}
+.fcar-head{display:flex;gap:18px;align-items:flex-start}
+.fcar-txt{flex:1;min-width:0}
+.fcar-photo{width:210px;max-width:38%;height:auto;flex:none;border:1px solid #e1e6ef;border-radius:12px;background:#fff}
+.fcar-engines{font-size:12.5px;color:#64748b;margin-top:8px;font-weight:600}
+@media(max-width:700px){.fcar-head{flex-direction:column}.fcar-photo{width:100%;max-width:320px}}
+.fcar-thumb{width:100%;height:150px;object-fit:cover;border-radius:8px;border:1px solid #e1e6ef;margin-bottom:10px;background:#fff;display:block}
+.fcar-cap{display:block;font-size:12px;color:#64748b;font-weight:700;margin-bottom:6px}
+.fsoon{opacity:.65}
+</style>
+</head>
+<body>
+<header><div class="head"><a class="logo" href="../../index.html?lang=en">SOFT<b>BASE</b></a><form class="search-wrap" action="../../index.html?lang=en" method="get"><label class="sr" for="q">Search the catalog</label><input id="q" type="search" name="q" placeholder="Search the catalog..." autocomplete="off"><input type="hidden" name="lang" value="en"></form><nav class="tabs" aria-label="nav"><a class="tab" href="../../index.html?lang=en">Home</a><a class="tab" href="../../index.html?lang=en?sec=all&lang=en">Catalog</a><a class="tab" href="../../index.html?lang=en?sec=auto&lang=en">Auto diagnostics</a><a class="tab" href="../../index.html?lang=en?sec=pc&lang=en">PC software</a><a class="tab" href="../../index.html?lang=en?sec=drv&lang=en">Drivers</a><a class="tab gtab" href="../guides/index.html">📘 Guides</a><a class="tab etab" href="../ecu/index.html">🔌 ECUs</a><a class="tab ftab active" href="./index.html">⚡ Fuses</a></nav><a class="lang-sel" href="../../fuses/bmw-x6-e71.html" style="text-decoration:none;display:inline-flex;align-items:center">RU</a></div></header>
+<div class="wrap">
+<aside class="side" aria-label="nav"><div class="cat-h">Sections</div><a class="cat" href="../guides/index.html" style="text-decoration:none;color:inherit"><span>📘 Guides</span></a><a class="cat" href="../ecu/index.html" style="text-decoration:none;color:inherit"><span>🔌 ECUs &amp; pinouts</span></a><a class="cat active" href="./index.html" style="text-decoration:none"><span>⚡ Fuses</span></a><div class="cat-h">Models</div><a class="cat active" href="./bmw-x6-e71.html" style="text-decoration:none"><span>BMW X6 (E71) 2008-2014</span></a><a class="cat" href="./bmw-x5-e53.html" style="text-decoration:none;color:inherit"><span>BMW X5 (E53) 1999-2006</span></a><a class="cat" href="./bmw-x5-e70.html" style="text-decoration:none;color:inherit"><span>BMW X5 (E70) 2006-2013</span></a><a class="cat" href="./bmw-x5-f15.html" style="text-decoration:none;color:inherit"><span>BMW X5 (F15) 2013-2018</span></a><a class="cat" href="./bmw-x6-f16.html" style="text-decoration:none;color:inherit"><span>BMW X6 (F16) 2014-2019</span></a><a class="cat" href="./bmw-x3-e83.html" style="text-decoration:none;color:inherit"><span>BMW X3 (E83) 2003-2010</span></a><a class="cat" href="./bmw-x3-f25.html" style="text-decoration:none;color:inherit"><span>BMW X3 (F25) 2010-2017</span></a><a class="cat" href="./bmw-x1-e84.html" style="text-decoration:none;color:inherit"><span>BMW X1 (E84) 2009-2015</span></a><a class="cat" href="./bmw-5-e39.html" style="text-decoration:none;color:inherit"><span>BMW 5 Series (E39) 1995-2003</span></a><a class="cat" href="./bmw-5-e60.html" style="text-decoration:none;color:inherit"><span>BMW 5 Series (E60/E61) 2003-2010</span></a><a class="cat" href="./bmw-5-f10.html" style="text-decoration:none;color:inherit"><span>BMW 5 Series (F10/F11) 2010-2017</span></a><a class="cat" href="./bmw-3-e46.html" style="text-decoration:none;color:inherit"><span>BMW 3 Series (E46) 1998-2006</span></a><a class="cat" href="./bmw-3-e90.html" style="text-decoration:none;color:inherit"><span>BMW 3 Series (E90/E91/E92) 2005-2012</span></a><a class="cat" href="./bmw-3-f30.html" style="text-decoration:none;color:inherit"><span>BMW 3 Series (F30/F31) 2011-2019</span></a><a class="cat" href="./bmw-3-g20.html" style="text-decoration:none;color:inherit"><span>BMW 3 Series (G20/G21) 2019-2026</span></a><a class="cat" href="./bmw-1-e87.html" style="text-decoration:none;color:inherit"><span>BMW 1 Series (E87/E81) 2004-2011</span></a><a class="cat" href="./bmw-1-f20.html" style="text-decoration:none;color:inherit"><span>BMW 1 Series (F20/F21) 2011-2019</span></a><a class="cat" href="./bmw-7-e65.html" style="text-decoration:none;color:inherit"><span>BMW 7 Series (E65/E66) 2001-2008</span></a><a class="cat" href="./bmw-7-f01.html" style="text-decoration:none;color:inherit"><span>BMW 7 Series (F01/F02) 2008-2015</span></a><a class="cat" href="./bmw-5-g30.html" style="text-decoration:none;color:inherit"><span>BMW 5 Series (G30/G31) 2017-2023</span></a><a class="cat" href="./bmw-x5-g05.html" style="text-decoration:none;color:inherit"><span>BMW X5 (G05) 2018-2026</span></a><a class="cat" href="./bmw-x4-g02.html" style="text-decoration:none;color:inherit"><span>BMW X4 (G02) 2018-2026</span></a><a class="cat" href="./bmw-x2-f39.html" style="text-decoration:none;color:inherit"><span>BMW X2 (F39) 2018-2023</span></a><a class="cat" href="./bmw-x1-f48.html" style="text-decoration:none;color:inherit"><span>BMW X1 (F48) 2015-2022</span></a><a class="cat" href="./bmw-x7-g07.html" style="text-decoration:none;color:inherit"><span>BMW X7 (G07) 2018-2026</span></a><a class="cat" href="./bmw-2-f22.html" style="text-decoration:none;color:inherit"><span>BMW 2 Series (F22/F23/F45) 2014-2021</span></a><a class="cat" href="./bmw-4-f32.html" style="text-decoration:none;color:inherit"><span>BMW 4 Series (F32/F33/F36) 2013-2020</span></a><a class="cat" href="./bmw-4-g22.html" style="text-decoration:none;color:inherit"><span>BMW 4 Series (G22/G23/G26) 2020-2026</span></a><a class="cat" href="./bmw-6-e63.html" style="text-decoration:none;color:inherit"><span>BMW 6 Series (E63/E64) 2003-2010</span></a><a class="cat" href="./bmw-6-f12.html" style="text-decoration:none;color:inherit"><span>BMW 6 Series (F12/F13/F06 Gran Coupe) 2011-2018</span></a><a class="cat" href="./bmw-7-g11.html" style="text-decoration:none;color:inherit"><span>BMW 7 Series (G11/G12) 2015-2022</span></a><a class="cat" href="./bmw-x4-f26.html" style="text-decoration:none;color:inherit"><span>BMW X4 (F26) 2014-2018</span></a><a class="cat" href="./bmw-8-g14.html" style="text-decoration:none;color:inherit"><span>BMW 8 Series (G14/G15/G16) 2018-2026</span></a><a class="cat" href="./bmw-z4-e85.html" style="text-decoration:none;color:inherit"><span>BMW Z4 (E85/E86) 2002-2008</span></a><a class="cat" href="./bmw-z4-e89.html" style="text-decoration:none;color:inherit"><span>BMW Z4 (E89) 2009-2016</span></a><a class="cat" href="./bmw-3-e36.html" style="text-decoration:none;color:inherit"><span>BMW 3 Series (E36) 1990-2000</span></a><a class="cat" href="./bmw-5-e28.html" style="text-decoration:none;color:inherit"><span>BMW 5 Series (E28) 1981-1988</span></a><a class="cat" href="./bmw-7-e38.html" style="text-decoration:none;color:inherit"><span>BMW 7 Series (E38) 1994-2001</span></a><a class="cat" href="./bmw-x3-g01.html" style="text-decoration:none;color:inherit"><span>BMW X3 (G01) 2017-2024</span></a><a class="cat" href="./bmw-x6-g06.html" style="text-decoration:none;color:inherit"><span>BMW X6 (G06) 2019-2026</span></a><a class="cat" href="./bmw-2-g42.html" style="text-decoration:none;color:inherit"><span>BMW 2 Series (G42/G87 M2) 2021-2026</span></a><a class="cat" href="./bmw-g80.html" style="text-decoration:none;color:inherit"><span>BMW M3/M4 (G80/G81/G82) 2020-2026</span></a><a class="cat" href="./bmw-x1-u11.html" style="text-decoration:none;color:inherit"><span>BMW X1 (U11) 2022-2026</span></a><a class="cat" href="./bmw-i4.html" style="text-decoration:none;color:inherit"><span>BMW i4 (G26) 2021-2026</span></a><a class="cat" href="./bmw-1-f40.html" style="text-decoration:none;color:inherit"><span>BMW 1 Series (F40) 2019-2024</span></a><a class="cat" href="./bmw-2-f44.html" style="text-decoration:none;color:inherit"><span>BMW 2 Series Gran Coupe (F44) 2020-2024</span></a><a class="cat" href="./bmw-i3.html" style="text-decoration:none;color:inherit"><span>BMW i3 (I01) 2013-2022</span></a><a class="cat" href="./bmw-3-e30.html" style="text-decoration:none;color:inherit"><span>BMW 3 Series (E30) 1982-1994</span></a><a class="cat" href="./bmw-7-e32.html" style="text-decoration:none;color:inherit"><span>BMW 7 Series (E32) 1986-1994</span></a><a class="cat" href="./bmw-5-e34.html" style="text-decoration:none;color:inherit"><span>BMW 5 Series (E34) 1987-1996</span></a><a class="cat" href="./bmw-z3-e36.html" style="text-decoration:none;color:inherit"><span>BMW Z3 (E36/7) 1995-2002</span></a><a class="cat" href="./bmw-i8.html" style="text-decoration:none;color:inherit"><span>BMW i8 (I12) 2014-2020</span></a><div class="adw ad-side" style="margin-top:16px;border:0;background:transparent;padding:0"><div style="text-align:center;width:100%"><script>atOptions = {"key":"5d66aa10582c73b966e3945726ed7ac4","format":"iframe","height":600,"width":160,"params":{}};</script><script data-cfasync="false" src="https://bellnewyork.org/22/5d66aa10582c73b966e3945726ed7ac4"></script></div></div></aside>
+<main id="main">
+<div class="fcrumbs"><a href="../../index.html?lang=en">Home</a> / <a href="./index.html">⚡ Fuses</a> / BMW X6 (E71)</div>
+<div class="fcar-head"><div class="fcar-txt"><h1>Fuses BMW X6 (E71), 2008-2014</h1><p style="font-size:14px;color:#475569;line-height:1.6;margin-top:8px">Interactive fuse and relay box diagrams for BMW X6 (E71): photos of the boxes, factory layout diagrams and a full assignment table. Type a consumer name into the search — matches from all boxes appear in one list.</p><p class="fcar-engines">Engines: N54 · N55 · N63 · S63 · M57 · N57</p></div><img class="fcar-photo" src="../../images/fuses/cars/bmw-x6-e71.jpg" alt="BMW X6 (E71) 2008-2014" width="210"></div>
+<div class="adw ad-banner" style="border:0;background:transparent;padding:0;margin-top:14px"><script data-cfasync="false" src="https://bellnewyork.org/14/550c51d90435dcac06204f6961cab512"></script></div>
+<div class="fuses-search"><label for="fq" style="font-weight:700;font-size:14px">Fuse search:</label><span class="fq-wrap"><input id="fq" type="search" placeholder="E.g.: cigarette lighter, fuel pump, heater, OBD, air suspension, headlight..." autocomplete="off"><button type="button" id="fqClear" class="fq-clear" aria-label="Clear search" title="Clear search" hidden>×</button></span></div>
+<div id="fresults" class="fresults" style="display:none"></div>
+<div class="fchips"><button type="button" class="fchip" data-q="cigarette lighter">Cigarette lighter</button><button type="button" class="fchip" data-q="fuel pump">Fuel pump</button><button type="button" class="fchip" data-q="heater">Heater / AC</button><button type="button" class="fchip" data-q="OBD">OBD</button><button type="button" class="fchip" data-q="headlight">Headlights</button><button type="button" class="fchip" data-q="air suspension">Air suspension</button><button type="button" class="fchip" data-q="wiper">Wipers</button></div>
+<div class="ftabs" role="tablist" aria-label="blocks"><button type="button" class="ftabbtn on" data-block="cabin" role="tab">Cabin box</button><button type="button" class="ftabbtn" data-block="trunk" role="tab">Luggage box</button><button type="button" class="ftabbtn" data-block="battery" role="tab">Battery cover box</button><button type="button" class="ftabbtn" data-block="engine" role="tab">Engine bay box</button></div>
+<section id="panel-cabin"><div class="fhint">Box in the front passenger footwell under the glove compartment: unscrew the three cover screws, then the green screw on the right — the box drops down.</div><div class="faccess"><figure class="ffoto"><img src="../../images/fuses/bmw-x6-e71-front-access.jpg" alt="access" loading="lazy"><figcaption>Step 1: cover in the front passenger footwell.</figcaption></figure><figure class="ffoto"><img src="../../images/fuses/bmw-x6-e71-front-access2.jpg" alt="green screw" loading="lazy"><figcaption>Step 2: the green screw on the right.</figcaption></figure></div><div class="fuse-row"><figure class="ffoto"><img src="../../images/fuses/bmw-x6-e71-front.jpg" alt="Cabin box BMW X6 (E71)" loading="lazy"><figcaption>Click the photo to enlarge.</figcaption></figure><figure class="ffoto fdiag"><img src="../../images/fuses/Diagram-1.jpg" alt="Cabin box BMW X6 (E71)" loading="lazy"><figcaption>Factory fuse-position diagram. Click to enlarge.</figcaption></figure></div><div class="flegend"><span><i style="background:#e6d7b8"></i>5A</span><span><i style="background:#8b5a2b"></i>7.5A</span><span><i style="background:#d32f2f"></i>10A</span><span><i style="background:#1565c0"></i>15A</span><span><i style="background:#f9a825"></i>20A</span><span><i style="background:#f5f5f5"></i>25A</span><span><i style="background:#2e7d32"></i>30A</span><span><i style="background:#ef6c00"></i>40A</span><span><i style="background:#37474f"></i>relay / high-current</span></div><div class="fcount" id="count-cabin"></div><table class="ftable" id="tbl-cabin"><thead><tr><th style="width:90px">Fuse</th><th style="width:110px">Amperage</th><th>What it powers / circuit</th></tr></thead><tbody></tbody></table><p class="fnote">Ratings may vary by model year, engine and equipment — always cross-check with the brochure in your fuse box.</p></section><section id="panel-trunk" style="display:none"><div class="fhint">Box in the luggage compartment on the right under the side trim.</div><div class="faccess"><figure class="ffoto"><img src="../../images/fuses/bmw-x6-e71-rear-access.jpg" alt="rear box in place" loading="lazy"><figcaption>Rear box in place, right side (red arrow: brochure).</figcaption></figure></div><div class="fuse-row"><figure class="ffoto"><img src="../../images/fuses/bmw-x6-e71-rear.jpg" alt="Luggage box BMW X6 (E71)" loading="lazy"><figcaption>Click the photo to enlarge.</figcaption></figure><figure class="ffoto fdiag"><img src="../../images/fuses/Diagram-2-1.jpg" alt="Luggage box BMW X6 (E71)" loading="lazy"><figcaption>Factory fuse-position diagram. Click to enlarge.</figcaption></figure></div><div class="flegend"><span><i style="background:#e6d7b8"></i>5A</span><span><i style="background:#8b5a2b"></i>7.5A</span><span><i style="background:#d32f2f"></i>10A</span><span><i style="background:#1565c0"></i>15A</span><span><i style="background:#f9a825"></i>20A</span><span><i style="background:#f5f5f5"></i>25A</span><span><i style="background:#2e7d32"></i>30A</span><span><i style="background:#ef6c00"></i>40A</span><span><i style="background:#37474f"></i>relay / high-current</span></div><div class="fcount" id="count-trunk"></div><table class="ftable" id="tbl-trunk"><thead><tr><th style="width:90px">Fuse</th><th style="width:110px">Amperage</th><th>What it powers / circuit</th></tr></thead><tbody></tbody></table><p class="fnote">Ratings may vary by model year, engine and equipment — always cross-check with the brochure in your fuse box.</p></section><section id="panel-battery" style="display:none"><div class="fhint">High-current distributor on the battery cover in the luggage compartment. Work only de-energised.</div><div class="fuse-row"><figure class="ffoto"><img src="../../images/fuses/bmw-x6-e71-battery.jpg" alt="Battery cover box BMW X6 (E71)" loading="lazy"><figcaption>Click the photo to enlarge.</figcaption></figure><figure class="ffoto fdiag"><img src="../../images/fuses/Diagram-3-1.jpg" alt="Battery cover box BMW X6 (E71)" loading="lazy"><figcaption>Factory fuse-position diagram. Click to enlarge.</figcaption></figure></div><div class="flegend"><span><i style="background:#e6d7b8"></i>5A</span><span><i style="background:#8b5a2b"></i>7.5A</span><span><i style="background:#d32f2f"></i>10A</span><span><i style="background:#1565c0"></i>15A</span><span><i style="background:#f9a825"></i>20A</span><span><i style="background:#f5f5f5"></i>25A</span><span><i style="background:#2e7d32"></i>30A</span><span><i style="background:#ef6c00"></i>40A</span><span><i style="background:#37474f"></i>relay / high-current</span></div><div class="fcount" id="count-battery"></div><table class="ftable" id="tbl-battery"><thead><tr><th style="width:90px">Fuse</th><th style="width:110px">Amperage</th><th>What it powers / circuit</th></tr></thead><tbody></tbody></table><p class="fnote">Ratings may vary by model year, engine and equipment — always cross-check with the brochure in your fuse box.</p></section><section id="panel-engine" style="display:none"><div class="fhint">Engine bay box on the right. Contents depend on the engine — table shows the diesel (M57/N57) version.</div><div class="fuse-row"><figure class="ffoto"><img src="../../images/fuses/bmw-x6-e71-engine.jpg" alt="Engine bay box BMW X6 (E71)" loading="lazy"><figcaption>Click the photo to enlarge.</figcaption></figure><figure class="ffoto fdiag"><img src="../../images/fuses/Diagram-4-1.jpg" alt="Engine bay box BMW X6 (E71)" loading="lazy"><figcaption>Factory fuse-position diagram. Click to enlarge.</figcaption></figure></div><div class="flegend"><span><i style="background:#e6d7b8"></i>5A</span><span><i style="background:#8b5a2b"></i>7.5A</span><span><i style="background:#d32f2f"></i>10A</span><span><i style="background:#1565c0"></i>15A</span><span><i style="background:#f9a825"></i>20A</span><span><i style="background:#f5f5f5"></i>25A</span><span><i style="background:#2e7d32"></i>30A</span><span><i style="background:#ef6c00"></i>40A</span><span><i style="background:#37474f"></i>relay / high-current</span></div><div class="fcount" id="count-engine"></div><table class="ftable" id="tbl-engine"><thead><tr><th style="width:90px">Fuse</th><th style="width:110px">Amperage</th><th>What it powers / circuit</th></tr></thead><tbody></tbody></table><p class="fnote">Ratings may vary by model year, engine and equipment — always cross-check with the brochure in your fuse box.</p></section>
+<div class="box" style="margin-top:22px"><h3 style="font-size:16px;margin-bottom:6px">BMW diagnostics in our catalog</h3><p style="font-size:13.5px;color:#475569;line-height:1.55">Programs for diagnostics, coding and flashing of BMW X6 (E71):</p><div class="fprog-links"><a href="../prog/2-bmw-ista-rheingold.html">BMW ISTA+ (Rheingold)</a><a href="../prog/1-bmw-e-sys-3-30-1-launcher-pro.html">BMW E-Sys + Launcher PRO</a><a href="../prog/3-bmw-standard-tools-2-12-inpa-ncs.html">BMW Standard Tools (INPA, NCS Expert)</a></div></div>
+</main>
+<aside class="rail" aria-label="rail"><div class="rbox"><div class="rb-head"><span class="rb-ico">★</span><b>Top of the week</b><span class="rb-live">LIVE</span></div><ol class="tweek"><li><a href="../prog/2-bmw-ista-rheingold.html">BMW ISTA+</a></li><li><a href="../prog/1-bmw-e-sys-3-30-1-launcher-pro.html">BMW E-Sys</a></li><li><a href="../prog/3-bmw-standard-tools-2-12-inpa-ncs.html">BMW Standard Tools</a></li><li><a href="../prog/13-pcmflash-zagruzchik-ebu.html">PCMflash</a></li><li><a href="../prog/5-odis-service.html">ODIS Service</a></li></ol></div><div class="rbox tg-help"><span class="tg-ic">TG</span><b>Need help choosing?</b><p>Ask in our Telegram chat</p><p>Remote software installation</p><a class="tg-btn" href="https://t.me/Igorjan29" target="_blank" rel="nofollow noopener">Message us on Telegram<small>@Igorjan29</small></a></div><div style="margin:10px 0;text-align:center"><div class="smart-card"><span class="smart-lab">AD</span><span class="smart-ic" aria-hidden="true">⚡</span><a class="smart-btn" href="https://ardance.org/4/094a479a6d29122be803f9e934971a38" target="_blank" rel="nofollow noopener sponsored" data-smart><span class="smart-txt">OBD2 scanners &amp; adapters on sale →</span></a></div></div><div class="adw ad-sq" style="border:0;background:transparent;padding:0"><div style="text-align:center;width:100%"><script>atOptions = {"key":"e0dd73dfd14590753ad8d13188c677e9","format":"iframe","height":300,"width":160,"params":{}};</script><script data-cfasync="false" src="https://bellnewyork.org/22/e0dd73dfd14590753ad8d13188c677e9"></script></div></div><div class="adw ad-rail" style="border:0;background:transparent;padding:0"><div style="text-align:center;width:100%"><script>atOptions = {"key":"5d66aa10582c73b966e3945726ed7ac4","format":"iframe","height":600,"width":160,"params":{}};</script><script data-cfasync="false" src="https://bellnewyork.org/22/5d66aa10582c73b966e3945726ed7ac4"></script></div></div></aside>
+</div>
+<footer><div class="f-in"><div><b>SOFTBASE © 2026</b> — Information catalog of software and drivers.</div><nav class="f-links" aria-label="Site sections"><a href="../guides/index.html">Guides</a><a href="../ecu/index.html">ECUs</a><a href="./index.html">Fuses</a><a href="mailto:admin@s0ftbase.github.io">Contacts</a></nav></div></footer>
+<div style="margin:10px 0;text-align:center"><div class="smart-card"><span class="smart-lab">AD</span><span class="smart-ic" aria-hidden="true">⚡</span><a class="smart-btn" href="https://ardance.org/4/094a479a6d29122be803f9e934971a38" target="_blank" rel="nofollow noopener sponsored" data-smart><span class="smart-txt">OBD2 scanners &amp; adapters on sale →</span></a></div></div>
+<script>(function(){var lg=(document.documentElement.lang||"").toLowerCase();if(lg.indexOf("en")!==0){try{var q=new URLSearchParams(location.search).get("lang");if(q)lg=q;else{var sl=localStorage.getItem("sblang");if(sl)lg=sl;}}catch(e){}}var en=(lg==="en");var v=[["Автосканеры и адаптеры со скидкой →","OBD2 scanners & adapters on sale →"],["Полезный софт и драйверы для ПК →","Useful PC software & drivers →"],["Спецпредложения для наших пользователей →","Special offers for our users →"]];var t=v[Math.floor(Math.random()*v.length)][en?1:0];var els=document.querySelectorAll("[data-smart] .smart-txt");for(var i=0;i<els.length;i++)els[i].textContent=t;var lbs=document.querySelectorAll(".smart-lab");for(var j=0;j<lbs.length;j++)lbs[j].textContent=en?"AD":"РЕКЛАМА";})();</script>
+<script>
+var LANG_PAGE='en';
+var BLOCKS=[{key:'cabin',label:'Cabin box',labelShort:'Cabin'},{key:'trunk',label:'Luggage box',labelShort:'Luggage'},{key:'battery',label:'Battery cover box',labelShort:'Battery'},{key:'engine',label:'Engine bay box',labelShort:'Engine bay'}];
+var BLOCKDATA={cabin:[{"n":"F1","a":20,"relay":false,"ru":"Мотор регулировки рулевой колонки, отопитель и кондиционер","en":"Steering column adjustment motor, heating and air conditioning"},{"n":"F2","a":10,"relay":false,"ru":"Замок бардачка, подсветка бардачка (с 10.2009)","en":"Glove box lock, glove box lighting (from 10.2009)"},{"n":"F3","a":7.5,"relay":false,"ru":"Сирена противоугонной системы, датчик наклона","en":"Anti-theft siren, tilt sensor"},{"n":"F4","a":10,"relay":false,"ru":"Блок управления двигателем DME (кроме N55); на N55 — встроенный силовой модуль","en":"Engine control unit (DME), except N55; on N55 — integrated supply module"},{"n":"F5","a":10,"relay":false,"ru":"Потолочная консоль","en":"Roof console"},{"n":"F6","a":10,"relay":false,"ru":"Джойстик iDrive, DVD-чейнджер, CD-чейнджер, видеоселектор","en":"iDrive controller, DVD changer, CD changer, video switch"},{"n":"F7","a":5,"relay":false,"ru":"Активный круиз-контроль, система контроля давления в шинах RDC","en":"Active cruise control, tyre pressure monitoring (RDC)"},{"n":"F8","a":7.5,"relay":false,"ru":"Система изменения динамики: передние демпферы (левая/правая стойки)","en":"Vertical dynamics management: front damper satellites"},{"n":"F9","a":15,"relay":false,"ru":"Реле звукового сигнала: левый и правый сигналы","en":"Horn relay: left and right horns"},{"n":"F10","a":5,"relay":false,"ru":"Стояночный тормоз, система доступа в автомобиль","en":"Parking brake, vehicle access system"},{"n":"F11","a":20,"relay":false,"ru":"Дополнительный отопитель","en":"Auxiliary heater"},{"n":"F12","a":10,"relay":false,"ru":"Переключатель в рулевой колонке (SZL)","en":"Steering column switch centre (SZL)"},{"n":"F13","a":15,"relay":false,"ru":"Управление коробкой передач","en":"Transmission control system"},{"n":"F14","a":10,"relay":false,"ru":"Dynamic Drive: активные стабилизаторы поперечной устойчивости","en":"Dynamic Drive active suspension system"},{"n":"F15","a":10,"relay":false,"ru":"Селектор коробки передач","en":"Gear selector"},{"n":"F17","a":5,"relay":false,"ru":"Центральный информационный дисплей, отопитель и кондиционер","en":"Central information display, heating and air conditioning"},{"n":"F18","a":7.5,"relay":false,"ru":"Проекционный дисплей (HUD), вентилятор блока электроники, клапан вентиляции бака","en":"Head-up display, electronics box fan, fuel tank vent valve"},{"n":"F19","a":5,"relay":false,"ru":"DSC — система стабилизации, потолочная консоль без люка","en":"DSC stability control, overhead console without sunroof"},{"n":"F20","a":10,"relay":false,"ru":"ICM — управление ходовой частью, Servotronic","en":"Integrated Chassis Management (ICM), Servotronic"},{"n":"F21","a":30,"relay":false,"ru":"Обогрев заднего стекла","en":"Heated rear window"},{"n":"F22","a":5,"relay":false,"ru":"Фара левая","en":"Left headlight"},{"n":"F23","a":40,"relay":false,"ru":"Модуль в ногах (FRM): свет, стеклоподъёмники, центральный замок","en":"Footwell module (FRM)"},{"n":"F24","a":40,"relay":false,"ru":"Активное рулевое управление","en":"Active steering system"},{"n":"F25","a":5,"relay":false,"ru":"Фара правая","en":"Right headlight"},{"n":"F26","a":15,"relay":false,"ru":"Насос омывателя фар (30A до 08.2008)","en":"Headlight washer pump (30A until 08.2008)"},{"n":"F27","a":20,"relay":false,"ru":"Центральный замок (15A до 03.2010)","en":"Central locking system (15A until 03.2010)"},{"n":"F28","a":15,"relay":false,"ru":"Центральный замок","en":"Central locking system"},{"n":"F29","a":40,"relay":false,"ru":"Стеклоподъёмник задний левый","en":"Rear left power window"},{"n":"F30","a":30,"relay":false,"ru":"Центральный замок","en":"Central locking system"},{"n":"F31","a":40,"relay":false,"ru":"Стеклоподъёмник задний правый","en":"Rear right power window"},{"n":"F32","a":40,"relay":false,"ru":"Компрессор пневмоподвески","en":"Air suspension compressor"},{"n":"F33","a":30,"relay":false,"ru":"Модуль в ногах (FRM)","en":"Footwell module (FRM)"},{"n":"F34","a":30,"relay":false,"ru":"Модуль в ногах (FRM)","en":"Footwell module (FRM)"},{"n":"F35","a":30,"relay":false,"ru":"Лямбда-зонды (только N63, S63, ActiveHybrid)","en":"Lambda probes (N63, S63, ActiveHybrid only)"},{"n":"F36","a":30,"relay":false,"ru":"VANOS №2 (N63, ActiveHybrid): соленоиды, датчик коленвала","en":"VANOS #2 (N63, ActiveHybrid): solenoid valves, crankshaft sensor"},{"n":"F37","a":30,"relay":false,"ru":"Нагрузочное реле SCR (только дизель N57)","en":"SCR load relay (diesel N57 only)"},{"n":"F38","a":30,"relay":false,"ru":"Нагрузочное реле SCR, вторая цепь (только дизель N57)","en":"SCR load relay, second circuit (diesel N57 only)"},{"n":"F39","a":40,"relay":false,"ru":"Система доступа в автомобиль (Comfort Access)","en":"Vehicle access system (Comfort Access)"},{"n":"F40","a":30,"relay":false,"ru":"DSC — система стабилизации","en":"Dynamic Stability Control (DSC)"},{"n":"F41","a":7.5,"relay":false,"ru":"Помпа охлаждения воздуха наддува №2 (N63, S63), привод шторок радиатора; на N54 — клапан вторичного воздуха","en":"Charge-air cooler pump #2 (N63, S63), radiator shutter drive; on N54 — secondary air valve"},{"n":"F42","a":30,"relay":false,"ru":"Блок управления двигателем DME (N63, S63, ActiveHybrid)","en":"Engine control module (DME) (N63, S63, ActiveHybrid)"},{"n":"F43","a":30,"relay":false,"ru":"Датчики положения распредвалов, датчик качества масла (N63, S63)","en":"Camshaft position sensors, oil condition sensor (N63, S63)"},{"n":"F44","a":30,"relay":false,"ru":"Передние стеклоочистители (дворники)","en":"Front wiper motor"},{"n":"F45","a":60,"relay":false,"ru":"Необслуживаемый предохранитель: реле вентилятора охлаждения двигателя","en":"Non-serviceable fuse: engine cooling fan relay"},{"n":"F46","a":40,"relay":false,"ru":"DSC — система стабилизации","en":"Dynamic Stability Control (DSC)"},{"n":"F47","a":40,"relay":false,"ru":"Подогрев топлива (дизель N57, M57US)","en":"Fuel heating system (diesel N57, M57US)"},{"n":"F48","a":40,"relay":false,"ru":"Вентилятор отопителя, выходной каскад (печка)","en":"Heater blower fan output stage (heater fan)"},{"n":"F49","a":0,"relay":false,"ru":"Свободное место","en":"Empty slot"},{"n":"R1","a":0,"relay":true,"ru":"Реле мотора передних стеклоочистителей","en":"Windshield wiper motor relay"},{"n":"R2","a":0,"relay":true,"ru":"Реле компрессора пневмоподвески","en":"Air suspension compressor relay"},{"n":"R3","a":0,"relay":true,"ru":"Реле заднего стеклоочистителя","en":"Rear window wiper relay"}],trunk:[{"n":"F91","a":30,"relay":false,"ru":"Дополнительный электрический отопитель, задний правый","en":"Rear right auxiliary electric heater"},{"n":"F92","a":30,"relay":false,"ru":"Блок управления раздаточной коробкой (25A до 03.2011)","en":"Transfer case control unit (25A until 03.2011)"},{"n":"F93","a":30,"relay":false,"ru":"Распределение крутящего момента на заднюю ось (QMVH)","en":"Rear axle torque distribution (QMVH)"},{"n":"F94","a":30,"relay":false,"ru":"Блок управления стояночным тормозом","en":"Parking brake control unit"},{"n":"F95","a":30,"relay":false,"ru":"Дополнительный электрический отопитель, задний левый","en":"Rear left auxiliary electric heater"},{"n":"F96","a":40,"relay":false,"ru":"Модуль в ногах (FRM)","en":"Footwell module (FRM)"},{"n":"F97","a":20,"relay":false,"ru":"Бензонасос: реле и блок управления EKPS (только до 09.2008; далее смотрите F105)","en":"Fuel pump relay and EKPS control unit (until 09.2008 only; see F105 later)"},{"n":"F98","a":15,"relay":false,"ru":"Вентилятор заднего отопителя (задняя печка)","en":"Rear heater fan motor"},{"n":"F99","a":40,"relay":false,"ru":"Электропривод двери багажника","en":"Tailgate lift"},{"n":"F100","a":20,"relay":false,"ru":"Подогрев заднего левого сиденья","en":"Rear left seat heating module"},{"n":"F101","a":30,"relay":false,"ru":"Модуль водительского сиденья, регулировки и поясничной опоры","en":"Driver seat module, seat adjustment and lumbar support"},{"n":"F102","a":30,"relay":false,"ru":"Модуль пассажирского сиденья, регулировки и поясничной опоры","en":"Front passenger seat module, adjustment and lumbar support"},{"n":"F103","a":40,"relay":false,"ru":"Усилитель аудиосистемы (30A до 09.2009)","en":"Audio system amplifier (30A until 09.2009)"},{"n":"F104","a":25,"relay":false,"ru":"Электрический фаркоп (тягово-сцепное устройство)","en":"Power hitch (trailer tow hitch)"},{"n":"F105","a":20,"relay":false,"ru":"Бензонасос: реле и блок управления EKPS (с 10.2008)","en":"Fuel pump relay and EKPS control unit (from 10.2008)"},{"n":"F106","a":7.5,"relay":false,"ru":"Система изменения динамики: задние демпферы (левая/правая стойки)","en":"Vertical dynamics control: rear damper satellites"},{"n":"F107","a":10,"relay":false,"ru":"Электронное регулирование клиренса, контроль давления в шинах RDC","en":"Electronic ride-height control, tyre pressure monitoring (RDC)"},{"n":"F108","a":5,"relay":false,"ru":"Камера заднего вида, задняя развлекательная система, наушники","en":"Rear-view camera, rear entertainment system, headset module"},{"n":"F109","a":10,"relay":false,"ru":"Спутниковый приёмник, цифровой тюнер, RDC","en":"Satellite receiver, digital tuner, tyre pressure monitoring (RDC)"},{"n":"F110","a":5,"relay":false,"ru":"Освещение багажника, USB-концентратор, телефонный интерфейс (7.5A до 02.2009)","en":"Luggage compartment lighting, USB hub, phone interface (7.5A until 02.2009)"},{"n":"F111","a":20,"relay":false,"ru":"Прикуриватель передний, розетка в центральной консоли сзади","en":"Front cigarette lighter, rear centre-console charging port"},{"n":"F112","a":5,"relay":false,"ru":"Питание модулей подогрева сидений, реле разгрузки клеммы 15","en":"Seat heating modules supply, terminal-15 energy-saving relay"},{"n":"F113","a":20,"relay":false,"ru":"Розетка 12В в багажнике, розетка в центральной консоли","en":"Charging socket in luggage compartment, 12V socket in centre console"},{"n":"F114","a":5,"relay":false,"ru":"Парктроник (PDC), камеры кругового обзора, ассистенты водителя","en":"Parking Assist (PDC), Around View camera, driver assistance systems"},{"n":"F115","a":20,"relay":false,"ru":"Прикуриватель задний, задняя розетка","en":"Rear cigarette lighter, rear socket"},{"n":"F116","a":20,"relay":false,"ru":"Розетка прицепа","en":"Trailer socket"},{"n":"F117","a":20,"relay":false,"ru":"Потолочный блок управления (сдвижная панель люка)","en":"Roof function control centre (sunroof)"},{"n":"F118","a":0,"relay":false,"ru":"Свободное место (предохранитель не установлен)","en":"Empty slot (no fuse installed)"},{"n":"F119","a":5,"relay":false,"ru":"Видеомодуль (10A до 09.2009)","en":"Video module (10A until 09.2009)"},{"n":"F120","a":5,"relay":false,"ru":"Система изменения динамики (задняя электроника)","en":"Vertical dynamics control (rear electronics)"},{"n":"F121","a":5,"relay":false,"ru":"Электропривод двери багажника, сигнальная цепь","en":"Tailgate lift signal circuit"},{"n":"F122","a":5,"relay":false,"ru":"Модуль диагностики утечки топливного бака","en":"Fuel tank leak diagnosis module"},{"n":"F123","a":5,"relay":false,"ru":"Распределение момента на заднюю ось (QMVH), сигнальная цепь","en":"Rear axle torque distribution (QMVH) signal circuit"},{"n":"F124","a":5,"relay":false,"ru":"Электроника распределительной коробки (JBE)","en":"Junction box electronics (JBE)"},{"n":"F125","a":5,"relay":false,"ru":"Блок управления раздаточной коробкой, сигнальная цепь","en":"Transfer case control unit signal circuit"},{"n":"F126","a":5,"relay":false,"ru":"Блок управления задним кондиционером","en":"Rear air conditioning control unit"},{"n":"F127","a":5,"relay":false,"ru":"Реле отключения электрического вентилятора","en":"Electric fan shut-off relay"},{"n":"F128","a":5,"relay":false,"ru":"Клапан выхлопной системы","en":"Exhaust valve"},{"n":"F129","a":5,"relay":false,"ru":"Стояночный тормоз, антенный диверсити-модуль","en":"Parking brake control unit, antenna diversity"},{"n":"F130","a":15,"relay":false,"ru":"Помпа охлаждения воздуха наддува №2 (S63, N63; на N57 — помпа интеркулера)","en":"Charge-air cooler pump #2 (S63, N63; on N57 — charge-air cooler coolant pump)"},{"n":"F131","a":15,"relay":false,"ru":"Комбинация приборов, диагностический разъём OBD (до 09.2009; далее смотрите F134)","en":"Instrument cluster, OBD II diagnostic connector (until 09.2009; see F134 later)"},{"n":"F132","a":7.5,"relay":false,"ru":"Усилитель ASD (Active Sound Design), Comfort Access, ручки дверей","en":"ASD sound amplifier, Comfort Access control unit, door handle electronics"},{"n":"F133","a":5,"relay":false,"ru":"Интерфейсный блок (только ActiveHybrid)","en":"Interface box (ActiveHybrid only)"},{"n":"F134","a":5,"relay":false,"ru":"Комбинация приборов, диагностический разъём OBD (с 10.2009)","en":"Instrument cluster, OBD II diagnostic socket (from 10.2009)"},{"n":"F135","a":20,"relay":false,"ru":"Дверь багажника с автоматическим закрыванием","en":"Tailgate / rear door with automatic closing"},{"n":"F136","a":5,"relay":false,"ru":"Телематика TCU / Combox, блок телефона","en":"Telematics (TCU) / Combox, phone extraction box"},{"n":"F137","a":5,"relay":false,"ru":"Навигационная система","en":"Navigation system"},{"n":"F138","a":10,"relay":false,"ru":"Электрический фаркоп, сигнальная цепь","en":"Power hitch signal circuit"},{"n":"F139","a":20,"relay":false,"ru":"Подогрев заднего правого сиденья","en":"Rear right seat heating module"},{"n":"F140","a":20,"relay":false,"ru":"Подогрев водительского сиденья","en":"Driver seat heating module"},{"n":"F141","a":20,"relay":false,"ru":"Подогрев пассажирского сиденья","en":"Front passenger seat heating module"},{"n":"F142","a":20,"relay":false,"ru":"Блок CCC/M-ASK или CHAMP; с 10.2009 — Car Information Computer (CIC)","en":"CCC/M-ASK or CHAMP unit; from 10.2009 — Car Information Computer (CIC)"},{"n":"F143","a":20,"relay":false,"ru":"Модуль прицепа (25A до 03.2010)","en":"Trailer module (25A until 03.2010)"},{"n":"F144","a":20,"relay":false,"ru":"Модуль прицепа, второй выход (25A до 03.2010)","en":"Trailer module, second output (25A until 03.2010)"},{"n":"F146","a":10,"relay":false,"ru":"Автодоводчик пассажирской двери","en":"Automatic passenger door closer"},{"n":"F147","a":10,"relay":false,"ru":"Автодоводчик задней левой двери","en":"Automatic rear left door closer"},{"n":"F148","a":10,"relay":false,"ru":"Автодоводчик задней правой двери","en":"Automatic rear right door closer"},{"n":"F149","a":7.5,"relay":false,"ru":"Переключатель регулировки водительского сиденья","en":"Driver seat adjustment switch"},{"n":"F150","a":7.5,"relay":false,"ru":"Переключатель регулировки пассажирского сиденья","en":"Front passenger seat adjustment switch"},{"n":"R1","a":0,"relay":true,"ru":"Реле клеммы 15","en":"Terminal 15 relay"},{"n":"R2","a":0,"relay":true,"ru":"Бистабильное реле","en":"Bistable relay"},{"n":"R3","a":0,"relay":true,"ru":"Реле клеммы 30G","en":"Terminal 30G relay"}],battery:[{"n":"171","a":100,"relay":false,"ru":"Вентилятор охлаждения двигателя (до 02.2007); с 03.2007 — реле отключения вентилятора, вентилятор с модулем прицепа","en":"Engine cooling fan (until 02.2007); from 03.2007 — fan cut-off relay, fan with trailer module"},{"n":"172","a":100,"relay":false,"ru":"Задний распределитель питания (блок предохранителей в багажнике)","en":"Rear power distribution box (luggage compartment fuse box)"},{"n":"173","a":250,"relay":false,"ru":"Распределитель питания переднего блока (блок в салоне)","en":"Power distributor for the front (passenger compartment) fuse box"},{"n":"176","a":80,"relay":false,"ru":"Бензиновые двигатели (кроме N55) и ActiveHybrid — реле разгрузки клеммы 15; дизель — главное реле DDE; на N55 — встроенный силовой модуль (100A)","en":"Petrol engines except N55 and ActiveHybrid — terminal 15 relief relay; diesel — DDE main relay; on N55 — integrated supply module (100A)"},{"n":"177","a":100,"relay":false,"ru":"Дополнительный электрический отопитель (100A до 09.2008; с 10.2008 — PTC отопитель 80A)","en":"Auxiliary electric heater (100A until 09.2008; from 10.2008 — PTC heater 80A)"},{"n":"504","a":100,"relay":false,"ru":"Разделительное реле (только ActiveHybrid)","en":"Isolating relay (ActiveHybrid only)"}],engine:[{"n":"1","a":20,"relay":false,"ru":"M57: регулятор давления наддува, датчики Холла распредвалов, клапан давления в рампе, клапан количества топлива, дроссель. N57: датчик NOx до SCR, актуаторы турбин, клапан EGR низкого давления, датчик положения коленвала №1","en":"M57: boost pressure actuator, camshaft Hall sensors, rail pressure valve, quantity control valve, throttle. N57: pre-SCR NOx sensor, turbo actuators, low-pressure EGR valve, crankshaft sensor #1"},{"n":"2","a":20,"relay":false,"ru":"M57: клапан EGR, подогрев вентиляции картера, клапан опор двигателя, вихревые заслонки, лямбда до катализатора, блок свечей накаливания. N57: wastegate, клапан bypass, клапан EGR, датчик NOx после SCR","en":"M57: EGR valve, crankcase ventilation heater, engine mount valve, swirl flaps, pre-cat lambda, glow plug unit. N57: wastegate valve, bypass valve, EGR valve, post-SCR NOx sensor"},{"n":"3","a":30,"relay":false,"ru":"Блок управления двигателем DDE (только дизель M57, N57). На бензиновых версиях состав блока другой — см. примечание под таблицей","en":"Engine control unit DDE (diesel M57, N57 only). Petrol variants differ — see the note under the table"},{"n":"4","a":30,"relay":false,"ru":"M57: привод шторок радиатора. N57: подогрев вентиляции картера, нагрузочное реле SCR, шторки радиатора, датчик NOx после SCR, насос подачи, модуль SCR (10A)","en":"M57: radiator shutter drive. N57: crankcase ventilation heater, SCR load relay, radiator shutter, post-SCR NOx sensor, delivery pump, SCR module (10A)"},{"n":"5","a":10,"relay":false,"ru":"Реле помпы охлаждающей жидкости, клапан рециркуляции воздуха, преобразователь давления клапана bypass, клапан турбины","en":"Coolant pump relay, air recirculation flap changeover valve, bypass valve pressure converter, turbine valve"},{"n":"SCR","a":0,"relay":true,"ru":"Реле SCR K2085 (система очистки выхлопа, дизель)","en":"SCR relay K2085 (exhaust aftertreatment, diesel)"}]};
+var activeBlock='cabin';
+var COLORS={5:'#e6d7b8',7.5:'#8b5a2b',10:'#d32f2f',15:'#1565c0',20:'#f9a825',25:'#f5f5f5',30:'#2e7d32',40:'#ef6c00',60:'#546e7a',100:'#455a64',250:'#263238'};
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+function buildTable(key,items){
+  var tbl=document.getElementById('tbl-'+key);
+  var cnt=document.getElementById('count-'+key);
+  if(!tbl)return;
+  var tb=tbl.querySelector('tbody');
+  var html='';
+  for(var j=0;j<items.length;j++){
+    var f=items[j];
+    var badge=f.relay?'<span class="famp" style="background:#37474f">RELAY</span>':(f.a?'<span class="famp" style="background:'+(COLORS[f.a]||'#546e7a')+';'+(f.a===20||f.a===25||f.a===5?'color:#263238':'')+'">'+String(f.a).replace('.',',')+'A</span>':'<span class="famp" style="background:#eceff1;color:#607d8b">—</span>');
+    html+='<tr data-block="'+key+'" data-fuse="'+esc(f.n)+'"><td><b>'+esc(f.n)+'</b></td><td>'+badge+'</td><td>'+esc(f[LANG_PAGE])+'</td></tr>';
+  }
+  tb.innerHTML=html;
+  if(cnt)cnt.textContent='';
+}
+function normQ(s){return (s||'').toLowerCase().replace(/ё/g,'е').replace(/[^a-z0-9а-я]+/g,' ').trim();}
+function itemHay(it){return normQ(it.n+' '+(it.a||'')+' '+it.ru+' '+it.en);}
+function escapeRegExp(s){return s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');}
+function highlightText(text,parts){
+  var s=esc(text);
+  parts.forEach(function(p){
+    if(p.length<2)return;
+    s=s.replace(new RegExp('('+escapeRegExp(p)+')','ig'),'<mark>$1</mark>');
+  });
+  return s;
+}
+function renderResults(matches,parts){
+  var box=document.getElementById('fresults');
+  if(!box)return;
+  box.innerHTML='';
+  var h=document.createElement('div');
+  h.className='fres-h';
+  h.textContent=(LANG_PAGE==='en'?'Found across all boxes: ':'Найдено по всем блокам: ')+matches.length;
+  box.appendChild(h);
+  if(!matches.length){
+    var n=document.createElement('div');
+    n.className='fres-none';
+    n.textContent=(LANG_PAGE==='en')?'Nothing found. Try another word or a fuse number (e.g. F111).':'Ничего не нашлось. Попробуйте другое слово или номер предохранителя (например, F111).';
+    box.appendChild(n);
+    return;
+  }
+  matches.forEach(function(m){
+    var row=document.createElement('div');
+    row.className='fres-row';
+    row.setAttribute('role','button');
+    row.tabIndex=0;
+    var badge=document.createElement('span');
+    badge.className='fres-badge';
+    badge.textContent=m.block.label;
+    var body=document.createElement('span');
+    body.innerHTML='<b>'+esc(m.it.n)+'</b>'+(m.it.a?' | '+String(m.it.a).replace('.',',')+'A':'')+' | '+highlightText(m.it[LANG_PAGE]||m.it.ru||m.it.en,parts);
+    row.appendChild(badge);
+    row.appendChild(body);
+    row.addEventListener('click',function(){
+      setBlock(m.block.key);
+      selectFuse(m.block.key,m.it.n,true);
+    });
+    row.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();setBlock(m.block.key);selectFuse(m.block.key,m.it.n,true);}});
+    box.appendChild(row);
+  });
+}
+function applyQuery(){
+  var inp=document.getElementById('fq');
+  var q=inp?inp.value:'';
+  var clearBtn=document.getElementById('fqClear');
+  if(clearBtn)clearBtn.hidden=!q;
+  var nq=normQ(q);
+  var parts=nq?nq.split(/\s+/).filter(Boolean):[];
+  var map=BLOCKDATA;
+  var box=document.getElementById('fresults');
+  if(parts.length && q.trim().length>=2){
+    var matches=[];
+    BLOCKS.forEach(function(b){
+      (map[b.key]||[]).forEach(function(it){
+        var hay=itemHay(it);
+        var ok=true;
+        for(var i=0;i<parts.length;i++){ if(hay.indexOf(parts[i])===-1){ ok=false; break; } }
+        if(ok)matches.push({block:b,it:it});
+      });
+    });
+    if(box){box.style.display='';renderResults(matches,parts);}
+  }else if(box){
+    box.style.display='none';box.innerHTML='';
+  }
+  var items=map[activeBlock]||[];
+  var panel=document.getElementById('panel-'+activeBlock);
+  if(!panel)return;
+  var matched=0;
+  items.forEach(function(it){
+    var hay=itemHay(it);
+    var ok=true;
+    for(var i=0;i<parts.length;i++){ if(hay.indexOf(parts[i])===-1){ ok=false; break; } }
+    if(parts.length&&ok) matched++;
+    var tr=panel.querySelector('tr[data-fuse="'+it.n+'"]');
+    if(tr){
+      tr.style.display=(!parts.length||ok)?'':'none';
+      tr.classList.toggle('hitrow',!!(parts.length&&ok));
+      tr.classList.remove('sel');
+    }
+  });
+  var cnt=document.getElementById('count-'+activeBlock);
+  if(cnt){
+    if(!parts.length) cnt.textContent='';
+    else cnt.textContent=(LANG_PAGE==='en'?'Found in this box: ':'Найдено в блоке: ')+matched+(LANG_PAGE==='en'?' (only matching table rows are shown)':' (показаны только подходящие строки таблицы)');
+  }
+}
+function selectFuse(block,num,scroll){
+  var panel=document.getElementById('panel-'+block);
+  if(!panel)return;
+  panel.querySelectorAll('tr.sel').forEach(function(e){e.classList.remove('sel');});
+  var tr=panel.querySelector('tr[data-fuse="'+num+'"]');
+  if(tr){
+    tr.classList.add('sel');
+    if(scroll)tr.scrollIntoView({behavior:'smooth',block:'center'});
+  }
+}
+function setBlock(key){
+  activeBlock=key;
+  document.querySelectorAll('.ftabbtn').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-block')===key);});
+  BLOCKS.forEach(function(b){document.getElementById('panel-'+b.key).style.display=(key===b.key)?'':'none';});
+  applyQuery();
+}
+BLOCKS.forEach(function(b){buildTable(b.key,BLOCKDATA[b.key]||[]);});
+document.querySelectorAll('.ftabbtn').forEach(function(b){
+  b.addEventListener('click',function(){setBlock(b.getAttribute('data-block'));});
+});
+document.getElementById('fq').addEventListener('input',applyQuery);
+document.querySelectorAll('.fchip').forEach(function(c){
+  c.addEventListener('click',function(){
+    var inp=document.getElementById('fq');
+    inp.value=c.getAttribute('data-q');
+    applyQuery();
+    inp.focus();
+  });
+});
+document.querySelectorAll('.ftable tbody tr').forEach(function(tr){
+  tr.addEventListener('click',function(){selectFuse(tr.getAttribute('data-block'),tr.getAttribute('data-fuse'),false);});
+});
+(function(){
+  var c=document.getElementById('fqClear');
+  if(c)c.addEventListener('click',function(){
+    var inp=document.getElementById('fq');
+    if(inp)inp.value='';
+    applyQuery();
+    if(inp)inp.focus();
+  });
+})();
+try{var _bq=new URLSearchParams(location.search).get('block');if(_bq&&document.getElementById('panel-'+_bq)){setBlock(_bq);}}catch(e){}
+</script>
+<div id="fzoom" role="dialog" aria-modal="true" aria-label="Fuse box photo enlarged"><button type="button" id="fzoomClose" aria-label="Close" title="Close">×</button><img alt="Fuse box photo enlarged"></div>
+<script>(function(){var z=document.getElementById('fzoom');if(!z)return;var zi=z.querySelector('img');var zb=document.getElementById('fzoomClose');function openF(src){zi.src=src;z.classList.add('on');}function closeF(){z.classList.remove('on');zi.removeAttribute('src');}document.querySelectorAll('.ffoto img').forEach(function(im){im.addEventListener('click',function(){openF(im.currentSrc||im.src);});});if(zb)zb.addEventListener('click',function(e){e.stopPropagation();closeF();});z.addEventListener('click',function(e){if(e.target===z){closeF();}});document.addEventListener('keydown',function(e){if(e.key==='Escape')closeF();});})();</script>
+<script data-cfasync="false" src="https://bellnewyork.org/21/6f2f38be54ee7a8b0188dc1207d0b311"></script>
+<div id="container-6f2f38be54ee7a8b0188dc1207d0b311"></div>
+<!-- data-fitads -->
+<script>
+(function(){
+var OFF='adw-off';
+function fit(){var f=document.querySelectorAll('.adw iframe');for(var i=0;i<f.length;i++){var x=f[i],p=x.parentElement;if(!p||!x.offsetWidth)continue;if(!x.getAttribute('data-ow')){x.setAttribute('data-ow',x.offsetWidth);x.setAttribute('data-oh',x.offsetHeight);}var ow=+x.getAttribute('data-ow'),oh=+x.getAttribute('data-oh'),cw=p.clientWidth;if(!cw||cw<50)continue;if(ow>cw+2){var s=cw/ow;x.style.transformOrigin='top center';x.style.transform='scale('+s+')';x.style.marginBottom=Math.round(-oh*(1-s))+'px';}else{x.style.transform='';x.style.marginBottom='';}}}
+function filled(el){var f=el.querySelectorAll('iframe,[id^="container-"],ins');for(var i=0;i<f.length;i++){var x=f[i];if(getComputedStyle(x).display==='none')continue;var r=x.getBoundingClientRect();if(r.width>4&&r.height>4)return true;}return false;}
+function cnt(el){return el.querySelectorAll('iframe,[id^="container-"]').length;}
+function scan(hide){
+  var ads=document.querySelectorAll('.adw');
+  for(var i=0;i<ads.length;i++){
+    var el=ads[i];
+    if(el.classList.contains('adw-grid')||el.classList.contains('adw-btn'))continue;
+    var c=cnt(el);
+    if(filled(el)){el.classList.remove(OFF);}
+    else if(hide){el.setAttribute('data-ad-n',String(c));el.classList.add(OFF);}
+    else if(el.classList.contains(OFF)&&c>(parseInt(el.getAttribute('data-ad-n')||'0',10))){el.classList.remove(OFF);setTimeout(function(){scan(true);},2200);}
+  }
+  var grids=document.querySelectorAll('.adw-grid');
+  for(var g=0;g<grids.length;g++){
+    var grid=grids[g],kids=grid.children,n=0;
+    for(var k=0;k<kids.length;k++){
+      var ch=kids[k];
+      if(ch.classList.contains(OFF))continue;
+      if(ch.classList.contains('adw')&&!filled(ch))continue;
+      n++;
+    }
+    if(!n){grid.classList.add(OFF);}
+    else{grid.classList.remove(OFF);grid.style.gridTemplateColumns=(n===1?'1fr':'');}
+  }
+}
+var t;function sched(){clearTimeout(t);t=setTimeout(function(){fit();scan(false);},150);}
+window.addEventListener('resize',sched);window.addEventListener('load',sched);
+if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',sched);}else{sched();}
+try{new MutationObserver(sched).observe(document.body,{childList:true,subtree:true});}catch(e){}
+setTimeout(fit,1200);
+setTimeout(function(){fit();scan(false);},2500);
+setTimeout(function(){fit();scan(true);},6000);
+setTimeout(function(){fit();scan(true);},10000);
+setTimeout(function(){fit();scan(false);},15000);
+setTimeout(function(){fit();scan(false);},25000);
+setTimeout(function(){fit();scan(false);},40000);
+})();
+</script>
+</body>
+</html>

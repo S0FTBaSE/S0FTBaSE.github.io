@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Предохранители BMW X3 (E83) — SOFTBASE</title>
+<meta name="description" content="Интерактивные схемы блоков предохранителей и реле BMW X3 (E83): фото блоков, заводские схемы расположения и полная расшифровка. Введите в поиск потребителя — совпадения по всем блокам появятся одним списком.">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="stylesheet" href="../pages.css">
+<style>
+.ftab{background:#fef3c7;color:#92400e}.ftab.active{background:#f59e0b;color:#fff}
+.fuses-search{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:14px 0 6px}
+.fuses-search input{flex:1;min-width:220px;padding:11px 14px;border:1px solid #d5dce6;border-radius:8px;font-size:14px;font-family:inherit}
+.fchips{display:flex;gap:6px;flex-wrap:wrap;margin:4px 0 12px}
+.fchip{padding:6px 11px;border:1px solid #fcd34d;background:#fffbeb;color:#92400e;font-weight:700;font-size:12.5px;border-radius:999px;cursor:pointer;font-family:inherit}
+.fchip:hover{background:#fef3c7}
+.fq-wrap{position:relative;flex:1;min-width:220px;display:block}
+.fq-wrap input{width:100%;padding:13px 44px 13px 16px;font-size:16px}
+.fq-clear{position:absolute;right:6px;top:50%;transform:translateY(-50%);width:32px;height:32px;border-radius:50%;border:1px solid #d5dce6;background:#fff;color:#64748b;font-size:20px;line-height:1;cursor:pointer;font-family:inherit;padding:0}
+.fq-clear:hover{background:#f1f5f9;color:#1a68f0}
+.fresults{margin:4px 0 14px;border:1px solid #fcd34d;background:#fffbeb;border-radius:12px;padding:12px 14px}
+.fres-h{font-size:13px;font-weight:800;color:#92400e;margin:0 0 8px}
+.fres-row{display:flex;gap:8px;align-items:baseline;padding:7px 8px;border-radius:8px;cursor:pointer;font-size:13.5px;color:#1e293b}
+.fres-row:hover{background:#fef3c7}
+.fres-badge{flex:none;background:#92400e;color:#fff;font-weight:800;font-size:11px;padding:2px 8px;border-radius:999px}
+.fres-row mark{background:#fde68a;color:inherit;padding:0 1px;border-radius:3px}
+.fres-none{color:#92400e;font-size:13.5px}
+.ftabs{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px}
+.ftabbtn{padding:10px 16px;border:1px solid #d5dce6;border-radius:8px;background:#fff;font-weight:700;cursor:pointer;font-size:14px;font-family:inherit;color:#1e293b}
+.ftabbtn.on{background:#1a68f0;border-color:#1a68f0;color:#fff}
+.fhint{background:#fffbeb;border:1px solid #fcd34d;border-radius:10px;padding:12px 16px;font-size:13.5px;color:#92400e;margin:10px 0 14px;line-height:1.55}
+.flegend{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0 4px;font-size:12px;color:#475569}
+.flegend i{display:inline-block;width:14px;height:14px;border-radius:3px;border:1px solid #94a3b8;vertical-align:-2px;margin-right:4px}
+.ftable{width:100%;border-collapse:collapse;font-size:13.5px;margin:12px 0 6px}
+.ftable th,.ftable td{border:1px solid #e1e6ef;padding:8px 10px;text-align:left;vertical-align:top}
+.ftable th{background:#f8fafc}
+.ftable tbody tr{cursor:pointer}
+.ftable tbody tr:hover{background:#f0f7ff}
+.ftable tbody tr.sel{background:#fff7e6;box-shadow:inset 3px 0 0 #f59e0b}
+.ftable tbody tr.hitrow{background:#eff6ff}
+.famp{display:inline-block;min-width:44px;text-align:center;font-weight:800;font-size:12px;color:#fff;border-radius:6px;padding:2px 7px}
+.fcount{font-size:13px;color:#64748b;margin:6px 0}
+.fnote{font-size:13px;color:#64748b;line-height:1.55;margin:10px 0}
+.tweek{margin:4px 0 0;padding-left:20px;font-size:13.5px;line-height:1.9}
+.tweek a{color:#1a4fbf;text-decoration:none;font-weight:600}
+.tweek a:hover{text-decoration:underline}
+.fprog-links{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.fprog-links a{display:inline-block;background:#1a68f0;color:#fff;text-decoration:none;font-weight:700;padding:11px 18px;border-radius:8px;font-size:14px}
+.fprog-links a:hover{background:#1559c7}
+.fcrumbs{font-size:12.5px;color:#64748b;margin-bottom:8px}
+.fcrumbs a{color:#1a68f0;text-decoration:none;font-weight:600}
+.ffoto{margin:0}
+.ffoto img,.fdiag img{width:100%;height:auto;max-height:260px;object-fit:contain;display:block;border:1px solid #e1e6ef;border-radius:12px;background:#fff;cursor:zoom-in}
+.faccess{display:flex;gap:12px;flex-wrap:wrap;margin:0 0 14px}
+.faccess .ffoto{flex:1 1 220px;max-width:340px}
+.fuse-row{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:14px;align-items:start;margin-bottom:6px}
+@media(max-width:900px){.fuse-row{grid-template-columns:1fr}}
+#fzoom{position:fixed;inset:0;background:rgba(15,23,42,.92);display:none;overflow:hidden;z-index:9998;padding:16px}
+#fzoom.on{display:flex;align-items:center;justify-content:center}
+#fzoom img{max-width:90vw;max-height:82vh;object-fit:contain;width:auto;height:auto;display:block;margin:0 auto}
+#fzoomClose{position:fixed;top:14px;right:14px;width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:#1e293b;font-size:28px;line-height:1;cursor:pointer;z-index:9999;font-family:inherit;box-shadow:0 2px 10px rgba(0,0,0,.35)}
+#fzoomClose:hover{background:#fee2e2}
+.fcar-head{display:flex;gap:18px;align-items:flex-start}
+.fcar-txt{flex:1;min-width:0}
+.fcar-photo{width:210px;max-width:38%;height:auto;flex:none;border:1px solid #e1e6ef;border-radius:12px;background:#fff}
+.fcar-engines{font-size:12.5px;color:#64748b;margin-top:8px;font-weight:600}
+@media(max-width:700px){.fcar-head{flex-direction:column}.fcar-photo{width:100%;max-width:320px}}
+.fcar-thumb{width:100%;height:150px;object-fit:cover;border-radius:8px;border:1px solid #e1e6ef;margin-bottom:10px;background:#fff;display:block}
+.fcar-cap{display:block;font-size:12px;color:#64748b;font-weight:700;margin-bottom:6px}
+.fsoon{opacity:.65}
+</style>
+</head>
+<body>
+<header><div class="head"><a class="logo" href="../index.html">SOFT<b>BASE</b></a><form class="search-wrap" action="../index.html" method="get"><label class="sr" for="q">Поиск по каталогу</label><input id="q" type="search" name="q" placeholder="Поиск по каталогу..." autocomplete="off"></form><nav class="tabs" aria-label="nav"><a class="tab" href="../index.html">Главная</a><a class="tab" href="../index.html?sec=all">Каталог</a><a class="tab" href="../index.html?sec=auto">Автодиагностика</a><a class="tab" href="../index.html?sec=pc">Софт для ПК</a><a class="tab" href="../index.html?sec=drv">Драйверы</a><a class="tab gtab" href="../guides/index.html">📘 Инструкции</a><a class="tab etab" href="../ecu/index.html">🔌 ЭБУ</a><a class="tab ftab active" href="./index.html">⚡ Предохранители</a></nav><a class="lang-sel" href="../en/fuses/bmw-x3-e83.html" style="text-decoration:none;display:inline-flex;align-items:center">EN</a></div></header>
+<div class="wrap">
+<aside class="side" aria-label="nav"><div class="cat-h">Разделы</div><a class="cat" href="../guides/index.html" style="text-decoration:none;color:inherit"><span>📘 Инструкции</span></a><a class="cat" href="../ecu/index.html" style="text-decoration:none;color:inherit"><span>🔌 ЭБУ и распиновки</span></a><a class="cat active" href="./index.html" style="text-decoration:none"><span>⚡ Предохранители</span></a><div class="cat-h">Модели</div><a class="cat" href="./bmw-x6-e71.html" style="text-decoration:none;color:inherit"><span>BMW X6 (E71) 2008-2014</span></a><a class="cat" href="./bmw-x5-e53.html" style="text-decoration:none;color:inherit"><span>BMW X5 (E53) 1999-2006</span></a><a class="cat" href="./bmw-x5-e70.html" style="text-decoration:none;color:inherit"><span>BMW X5 (E70) 2006-2013</span></a><a class="cat" href="./bmw-x5-f15.html" style="text-decoration:none;color:inherit"><span>BMW X5 (F15) 2013-2018</span></a><a class="cat" href="./bmw-x6-f16.html" style="text-decoration:none;color:inherit"><span>BMW X6 (F16) 2014-2019</span></a><a class="cat active" href="./bmw-x3-e83.html" style="text-decoration:none"><span>BMW X3 (E83) 2003-2010</span></a><a class="cat" href="./bmw-x3-f25.html" style="text-decoration:none;color:inherit"><span>BMW X3 (F25) 2010-2017</span></a><a class="cat" href="./bmw-x1-e84.html" style="text-decoration:none;color:inherit"><span>BMW X1 (E84) 2009-2015</span></a><a class="cat" href="./bmw-5-e39.html" style="text-decoration:none;color:inherit"><span>BMW 5 серии (E39) 1995-2003</span></a><a class="cat" href="./bmw-5-e60.html" style="text-decoration:none;color:inherit"><span>BMW 5 серии (E60/E61) 2003-2010</span></a><a class="cat" href="./bmw-5-f10.html" style="text-decoration:none;color:inherit"><span>BMW 5 серии (F10/F11) 2010-2017</span></a><a class="cat" href="./bmw-3-e46.html" style="text-decoration:none;color:inherit"><span>BMW 3 серии (E46) 1998-2006</span></a><a class="cat" href="./bmw-3-e90.html" style="text-decoration:none;color:inherit"><span>BMW 3 серии (E90/E91/E92) 2005-2012</span></a><a class="cat" href="./bmw-3-f30.html" style="text-decoration:none;color:inherit"><span>BMW 3 серии (F30/F31) 2011-2019</span></a><a class="cat" href="./bmw-3-g20.html" style="text-decoration:none;color:inherit"><span>BMW 3 серии (G20/G21) 2019-2026</span></a><a class="cat" href="./bmw-1-e87.html" style="text-decoration:none;color:inherit"><span>BMW 1 серии (E87/E81) 2004-2011</span></a><a class="cat" href="./bmw-1-f20.html" style="text-decoration:none;color:inherit"><span>BMW 1 серии (F20/F21) 2011-2019</span></a><a class="cat" href="./bmw-7-e65.html" style="text-decoration:none;color:inherit"><span>BMW 7 серии (E65/E66) 2001-2008</span></a><a class="cat" href="./bmw-7-f01.html" style="text-decoration:none;color:inherit"><span>BMW 7 серии (F01/F02) 2008-2015</span></a><a class="cat" href="./bmw-5-g30.html" style="text-decoration:none;color:inherit"><span>BMW 5 серии (G30/G31) 2017-2023</span></a><a class="cat" href="./bmw-x5-g05.html" style="text-decoration:none;color:inherit"><span>BMW X5 (G05) 2018-2026</span></a><a class="cat" href="./bmw-x4-g02.html" style="text-decoration:none;color:inherit"><span>BMW X4 (G02) 2018-2026</span></a><a class="cat" href="./bmw-x2-f39.html" style="text-decoration:none;color:inherit"><span>BMW X2 (F39) 2018-2023</span></a><a class="cat" href="./bmw-x1-f48.html" style="text-decoration:none;color:inherit"><span>BMW X1 (F48) 2015-2022</span></a><a class="cat" href="./bmw-x7-g07.html" style="text-decoration:none;color:inherit"><span>BMW X7 (G07) 2018-2026</span></a><a class="cat" href="./bmw-2-f22.html" style="text-decoration:none;color:inherit"><span>BMW 2 серии (F22/F23/F45) 2014-2021</span></a><a class="cat" href="./bmw-4-f32.html" style="text-decoration:none;color:inherit"><span>BMW 4 серии (F32/F33/F36) 2013-2020</span></a><a class="cat" href="./bmw-4-g22.html" style="text-decoration:none;color:inherit"><span>BMW 4 серии (G22/G23/G26) 2020-2026</span></a><a class="cat" href="./bmw-6-e63.html" style="text-decoration:none;color:inherit"><span>BMW 6 серии (E63/E64) 2003-2010</span></a><a class="cat" href="./bmw-6-f12.html" style="text-decoration:none;color:inherit"><span>BMW 6 серии (F12/F13/F06 Gran Coupe) 2011-2018</span></a><a class="cat" href="./bmw-7-g11.html" style="text-decoration:none;color:inherit"><span>BMW 7 серии (G11/G12) 2015-2022</span></a><a class="cat" href="./bmw-x4-f26.html" style="text-decoration:none;color:inherit"><span>BMW X4 (F26) 2014-2018</span></a><a class="cat" href="./bmw-8-g14.html" style="text-decoration:none;color:inherit"><span>BMW 8 серии (G14/G15/G16) 2018-2026</span></a><a class="cat" href="./bmw-z4-e85.html" style="text-decoration:none;color:inherit"><span>BMW Z4 (E85/E86) 2002-2008</span></a><a class="cat" href="./bmw-z4-e89.html" style="text-decoration:none;color:inherit"><span>BMW Z4 (E89) 2009-2016</span></a><a class="cat" href="./bmw-3-e36.html" style="text-decoration:none;color:inherit"><span>BMW 3 серии (E36) 1990-2000</span></a><a class="cat" href="./bmw-5-e28.html" style="text-decoration:none;color:inherit"><span>BMW 5 серии (E28) 1981-1988</span></a><a class="cat" href="./bmw-7-e38.html" style="text-decoration:none;color:inherit"><span>BMW 7 серии (E38) 1994-2001</span></a><a class="cat" href="./bmw-x3-g01.html" style="text-decoration:none;color:inherit"><span>BMW X3 (G01) 2017-2024</span></a><a class="cat" href="./bmw-x6-g06.html" style="text-decoration:none;color:inherit"><span>BMW X6 (G06) 2019-2026</span></a><a class="cat" href="./bmw-2-g42.html" style="text-decoration:none;color:inherit"><span>BMW 2 серии (G42/G87 M2) 2021-2026</span></a><a class="cat" href="./bmw-g80.html" style="text-decoration:none;color:inherit"><span>BMW M3/M4 (G80/G81/G82) 2020-2026</span></a><a class="cat" href="./bmw-x1-u11.html" style="text-decoration:none;color:inherit"><span>BMW X1 (U11) 2022-2026</span></a><a class="cat" href="./bmw-i4.html" style="text-decoration:none;color:inherit"><span>BMW i4 (G26) 2021-2026</span></a><a class="cat" href="./bmw-1-f40.html" style="text-decoration:none;color:inherit"><span>BMW 1 серии (F40) 2019-2024</span></a><a class="cat" href="./bmw-2-f44.html" style="text-decoration:none;color:inherit"><span>BMW 2 Gran Coupe (F44) 2020-2024</span></a><a class="cat" href="./bmw-i3.html" style="text-decoration:none;color:inherit"><span>BMW i3 (I01) 2013-2022</span></a><a class="cat" href="./bmw-3-e30.html" style="text-decoration:none;color:inherit"><span>BMW 3 серии (E30) 1982-1994</span></a><a class="cat" href="./bmw-7-e32.html" style="text-decoration:none;color:inherit"><span>BMW 7 серии (E32) 1986-1994</span></a><a class="cat" href="./bmw-5-e34.html" style="text-decoration:none;color:inherit"><span>BMW 5 серии (E34) 1987-1996</span></a><a class="cat" href="./bmw-z3-e36.html" style="text-decoration:none;color:inherit"><span>BMW Z3 (E36/7) 1995-2002</span></a><a class="cat" href="./bmw-i8.html" style="text-decoration:none;color:inherit"><span>BMW i8 (I12) 2014-2020</span></a><div class="adw ad-side" style="margin-top:16px;border:0;background:transparent;padding:0"><div style="text-align:center;width:100%"><script>atOptions = {"key":"5d66aa10582c73b966e3945726ed7ac4","format":"iframe","height":600,"width":160,"params":{}};</script><script data-cfasync="false" src="https://bellnewyork.org/22/5d66aa10582c73b966e3945726ed7ac4"></script></div></div></aside>
+<main id="main">
+<div class="fcrumbs"><a href="../index.html">Главная</a> / <a href="./index.html">⚡ Предохранители</a> / BMW X3 (E83)</div>
+<div class="fcar-head"><div class="fcar-txt"><h1>Предохранители BMW X3 (E83), 2003-2010</h1><p style="font-size:14px;color:#475569;line-height:1.6;margin-top:8px">Интерактивные схемы блоков предохранителей и реле BMW X3 (E83): фото блоков, заводские схемы расположения и полная расшифровка. Введите в поиск потребителя — совпадения по всем блокам появятся одним списком.</p><p class="fcar-engines">Двигатели: M54, N46, M57, N52</p></div><img class="fcar-photo" src="../images/fuses/cars/bmw-x3-e83.jpg" alt="BMW X3 (E83) 2003-2010" width="210"></div>
+<div class="adw ad-banner" style="border:0;background:transparent;padding:0;margin-top:14px"><script data-cfasync="false" src="https://bellnewyork.org/14/550c51d90435dcac06204f6961cab512"></script></div>
+<div class="fuses-search"><label for="fq" style="font-weight:700;font-size:14px">Поиск предохранителя:</label><span class="fq-wrap"><input id="fq" type="search" placeholder="Например: прикуриватель, бензонасос, печка, OBD, пневмоподвеска, фары..." autocomplete="off"><button type="button" id="fqClear" class="fq-clear" aria-label="Очистить поиск" title="Очистить поиск" hidden>×</button></span></div>
+<div id="fresults" class="fresults" style="display:none"></div>
+<div class="fchips"><button type="button" class="fchip" data-q="прикуриватель">Прикуриватель</button><button type="button" class="fchip" data-q="бензонасос">Бензонасос</button><button type="button" class="fchip" data-q="печка">Печка / климат</button><button type="button" class="fchip" data-q="OBD">OBD</button><button type="button" class="fchip" data-q="фар">Фары</button><button type="button" class="fchip" data-q="пневмоподвеска">Пневмоподвеска</button><button type="button" class="fchip" data-q="стеклоочистител">Стеклоочистители</button></div>
+<div class="ftabs" role="tablist" aria-label="blocks"><button type="button" class="ftabbtn on" data-block="engine" role="tab">Блок под капотом</button><button type="button" class="ftabbtn" data-block="cabin" role="tab">Блок в салоне</button><button type="button" class="ftabbtn" data-block="trunk" role="tab">Блок в багажнике</button></div>
+<section id="panel-engine"><div class="fhint">Блок под капотом. Состав зависит от двигателя — сверяйтесь со схемой и брошюрой вашего автомобиля.</div><div class="fuse-row"><figure class="ffoto"><img src="../images/fuses/bmw-x3-e83-engine-photo.jpg" alt="Блок под капотом BMW X3 (E83)" loading="lazy"><figcaption>Нажмите на фото, чтобы увеличить.</figcaption></figure></div><div class="flegend"><span><i style="background:#e6d7b8"></i>5A</span><span><i style="background:#8b5a2b"></i>7.5A</span><span><i style="background:#d32f2f"></i>10A</span><span><i style="background:#1565c0"></i>15A</span><span><i style="background:#f9a825"></i>20A</span><span><i style="background:#f5f5f5"></i>25A</span><span><i style="background:#2e7d32"></i>30A</span><span><i style="background:#ef6c00"></i>40A</span><span><i style="background:#37474f"></i>реле / силовые</span></div><div class="fcount" id="count-engine"></div><table class="ftable" id="tbl-engine"><thead><tr><th style="width:90px">Предохранитель</th><th style="width:110px">Ампераж</th><th>За что отвечает / цепь питания</th></tr></thead><tbody></tbody></table><p class="fnote">Номиналы могут отличаться по годам выпуска, двигателям и комплектации — сверяйтесь с брошюрой в вашем блоке предохранителей.</p></section><section id="panel-cabin" style="display:none"><div class="fhint">Блок в салоне автомобиля. Точное расположение зависит от исполнения: уточняйте по фото и брошюре в блоке.</div><div class="fuse-row"><figure class="ffoto"><img src="../images/fuses/bmw-x3-e83-cabin-photo.jpg" alt="Блок в салоне BMW X3 (E83)" loading="lazy"><figcaption>Нажмите на фото, чтобы увеличить.</figcaption></figure><figure class="ffoto fdiag"><img src="../images/fuses/bmw-x3-e83-cabin-diagram.jpg" alt="Блок в салоне BMW X3 (E83)" loading="lazy"><figcaption>Заводская схема расположения номеров. Нажмите, чтобы увеличить.</figcaption></figure></div><div class="flegend"><span><i style="background:#e6d7b8"></i>5A</span><span><i style="background:#8b5a2b"></i>7.5A</span><span><i style="background:#d32f2f"></i>10A</span><span><i style="background:#1565c0"></i>15A</span><span><i style="background:#f9a825"></i>20A</span><span><i style="background:#f5f5f5"></i>25A</span><span><i style="background:#2e7d32"></i>30A</span><span><i style="background:#ef6c00"></i>40A</span><span><i style="background:#37474f"></i>реле / силовые</span></div><div class="fcount" id="count-cabin"></div><table class="ftable" id="tbl-cabin"><thead><tr><th style="width:90px">Предохранитель</th><th style="width:110px">Ампераж</th><th>За что отвечает / цепь питания</th></tr></thead><tbody></tbody></table><p class="fnote">Номиналы могут отличаться по годам выпуска, двигателям и комплектации — сверяйтесь с брошюрой в вашем блоке предохранителей.</p></section><section id="panel-trunk" style="display:none"><div class="fhint">Блок в багажнике (обычно справа под боковой обшивкой). Точное расположение зависит от исполнения.</div><div class="fuse-row"><figure class="ffoto"><img src="../images/fuses/bmw-x3-e83-trunk-photo.jpg" alt="Блок в багажнике BMW X3 (E83)" loading="lazy"><figcaption>Нажмите на фото, чтобы увеличить.</figcaption></figure></div><div class="flegend"><span><i style="background:#e6d7b8"></i>5A</span><span><i style="background:#8b5a2b"></i>7.5A</span><span><i style="background:#d32f2f"></i>10A</span><span><i style="background:#1565c0"></i>15A</span><span><i style="background:#f9a825"></i>20A</span><span><i style="background:#f5f5f5"></i>25A</span><span><i style="background:#2e7d32"></i>30A</span><span><i style="background:#ef6c00"></i>40A</span><span><i style="background:#37474f"></i>реле / силовые</span></div><div class="fcount" id="count-trunk"></div><table class="ftable" id="tbl-trunk"><thead><tr><th style="width:90px">Предохранитель</th><th style="width:110px">Ампераж</th><th>За что отвечает / цепь питания</th></tr></thead><tbody></tbody></table><p class="fnote">Номиналы могут отличаться по годам выпуска, двигателям и комплектации — сверяйтесь с брошюрой в вашем блоке предохранителей.</p></section>
+<div class="box" style="margin-top:22px"><h3 style="font-size:16px;margin-bottom:6px">Диагностика BMW в нашем каталоге</h3><p style="font-size:13.5px;color:#475569;line-height:1.55">Программы для диагностики, кодирования и прошивки BMW X3 (E83):</p><div class="fprog-links"><a href="../prog/2-bmw-ista-rheingold.html">BMW ISTA+ (Rheingold)</a><a href="../prog/1-bmw-e-sys-3-30-1-launcher-pro.html">BMW E-Sys + Launcher PRO</a><a href="../prog/3-bmw-standard-tools-2-12-inpa-ncs.html">BMW Standard Tools (INPA, NCS Expert)</a></div></div>
+</main>
+<aside class="rail" aria-label="rail"><div class="rbox"><div class="rb-head"><span class="rb-ico">★</span><b>Топ недели</b><span class="rb-live">LIVE</span></div><ol class="tweek"><li><a href="../prog/2-bmw-ista-rheingold.html">BMW ISTA+</a></li><li><a href="../prog/1-bmw-e-sys-3-30-1-launcher-pro.html">BMW E-Sys</a></li><li><a href="../prog/3-bmw-standard-tools-2-12-inpa-ncs.html">BMW Standard Tools</a></li><li><a href="../prog/13-pcmflash-zagruzchik-ebu.html">PCMflash</a></li><li><a href="../prog/5-odis-service.html">ODIS Service</a></li></ol></div><div class="rbox tg-help"><span class="tg-ic">TG</span><b>Нужна помощь с выбором?</b><p>Подскажем в нашем Telegram-чате</p><p>Удалённая установка программ</p><a class="tg-btn" href="https://t.me/Igorjan29" target="_blank" rel="nofollow noopener">Написать в Telegram<small>@Igorjan29</small></a></div><div style="margin:10px 0;text-align:center"><div class="smart-card"><span class="smart-lab">РЕКЛАМА</span><span class="smart-ic" aria-hidden="true">⚡</span><a class="smart-btn" href="https://ardance.org/4/094a479a6d29122be803f9e934971a38" target="_blank" rel="nofollow noopener sponsored" data-smart><span class="smart-txt">Автосканеры и адаптеры со скидкой →</span></a></div></div><div class="adw ad-sq" style="border:0;background:transparent;padding:0"><div style="text-align:center;width:100%"><script>atOptions = {"key":"e0dd73dfd14590753ad8d13188c677e9","format":"iframe","height":300,"width":160,"params":{}};</script><script data-cfasync="false" src="https://bellnewyork.org/22/e0dd73dfd14590753ad8d13188c677e9"></script></div></div><div class="adw ad-rail" style="border:0;background:transparent;padding:0"><div style="text-align:center;width:100%"><script>atOptions = {"key":"5d66aa10582c73b966e3945726ed7ac4","format":"iframe","height":600,"width":160,"params":{}};</script><script data-cfasync="false" src="https://bellnewyork.org/22/5d66aa10582c73b966e3945726ed7ac4"></script></div></div></aside>
+</div>
+<footer><div class="f-in"><div><b>SOFTBASE © 2026</b> — Информационный каталог ПО и драйверов.</div><nav class="f-links" aria-label="Разделы сайта"><a href="../guides/index.html">Инструкции</a><a href="../ecu/index.html">ЭБУ</a><a href="./index.html">Предохранители</a><a href="mailto:admin@s0ftbase.github.io">Контакты</a></nav></div></footer>
+<div style="margin:10px 0;text-align:center"><div class="smart-card"><span class="smart-lab">РЕКЛАМА</span><span class="smart-ic" aria-hidden="true">⚡</span><a class="smart-btn" href="https://ardance.org/4/094a479a6d29122be803f9e934971a38" target="_blank" rel="nofollow noopener sponsored" data-smart><span class="smart-txt">Автосканеры и адаптеры со скидкой →</span></a></div></div>
+<script>(function(){var lg=(document.documentElement.lang||"").toLowerCase();if(lg.indexOf("en")!==0){try{var q=new URLSearchParams(location.search).get("lang");if(q)lg=q;else{var sl=localStorage.getItem("sblang");if(sl)lg=sl;}}catch(e){}}var en=(lg==="en");var v=[["Автосканеры и адаптеры со скидкой →","OBD2 scanners & adapters on sale →"],["Полезный софт и драйверы для ПК →","Useful PC software & drivers →"],["Спецпредложения для наших пользователей →","Special offers for our users →"]];var t=v[Math.floor(Math.random()*v.length)][en?1:0];var els=document.querySelectorAll("[data-smart] .smart-txt");for(var i=0;i<els.length;i++)els[i].textContent=t;var lbs=document.querySelectorAll(".smart-lab");for(var j=0;j<lbs.length;j++)lbs[j].textContent=en?"AD":"РЕКЛАМА";})();</script>
+<script>
+var LANG_PAGE='ru';
+var BLOCKS=[{key:'engine',label:'Блок под капотом',labelShort:'Под капотом'},{key:'cabin',label:'Блок в салоне',labelShort:'Салон'},{key:'trunk',label:'Блок в багажнике',labelShort:'Багажник'}];
+var BLOCKDATA={engine:[{"n":"F1","a":0,"relay":false,"ru":"Электронный блок управления двигателем","en":"Engine management components"},{"n":"F2","a":0,"relay":false,"ru":"Электронный блок управления КПП","en":"Engine management"},{"n":"R3","a":0,"relay":true,"ru":"Реле катушки зажигания — 2,0 бензин (N46)","en":"Реле катушки зажигания — 2,0 бензин (N46)"},{"n":"R4","a":0,"relay":true,"ru":"Реле системы управления двигателем — бензин","en":"Реле системы управления двигателем — бензин"},{"n":"R5","a":0,"relay":true,"ru":"Реле фонарей заднего хода","en":"Реле фонарей заднего хода"},{"n":"F6","a":0,"relay":false,"ru":"—","en":"–"},{"n":"R7","a":0,"relay":true,"ru":"Реле системы управления двигателем — Diesel","en":"Реле системы управления двигателем — Diesel"},{"n":"R8","a":0,"relay":true,"ru":"Реле электродвигателя очистителя лобового стекла","en":"Реле электродвигателя очистителя лобового стекла"},{"n":"F1","a":20,"relay":false,"ru":"Компоненты системы управления двигателем","en":"Engine management components"},{"n":"F2","a":20,"relay":false,"ru":"Управление двигателем","en":"Engine management"},{"n":"F3","a":20,"relay":false,"ru":"Компоненты системы управления двигателем, реле фонаря(ей) заднего хода- 2,5 бензин (М54","en":"Engine management system components, reverse lamp (s) relay – 2.5 petrol (M54"},{"n":"F4","a":10,"relay":false,"ru":"Система управления двигателем, система ABS","en":"Engine management system, ABS system"},{"n":"F5","a":30,"relay":true,"ru":"Реле катушки зажигания- 2,0 бензин(N46","en":"Ignition coil relay – 2.0 petrol (N46"},{"n":"F102","a":80,"relay":false,"ru":"Разъем (джампер) — 2,0/2,5 бензин (М54, N46","en":"Connector (jumper) – 2.0 / 2.5 petrol (M54, N46"},{"n":"F105","a":50,"relay":false,"ru":"Замок зажигания","en":"Ignition switch"},{"n":"F106","a":50,"relay":false,"ru":"Замок зажигания, блок управления освещением","en":"Ignition switch, lighting control module"},{"n":"F107","a":50,"relay":false,"ru":"Блок управления освещением, блок управления электрооборудованием прицепа","en":"Lighting control module, trailer control module"}],cabin:[{"n":"F1","a":0,"relay":false,"ru":"—","en":"–"},{"n":"F2","a":0,"relay":false,"ru":"—","en":"–"},{"n":"F3","a":0,"relay":false,"ru":"—","en":"–"},{"n":"F4","a":0,"relay":false,"ru":"—","en":"–"},{"n":"F5","a":5,"relay":false,"ru":"Звуковой сигнал","en":"Horn"},{"n":"F6","a":5,"relay":false,"ru":"Лампы подсветки косметических зеркалец","en":"Vanity mirror lamps"},{"n":"F7","a":5,"relay":false,"ru":"Аудиосистема/навигационная система /телефон, аудиосистема (09/05—\u003e","en":"Audio system / navigation system / telephone, audio system (09/05 -\u003e"},{"n":"F8","a":0,"relay":false,"ru":"—","en":"–"},{"n":"F9","a":5,"relay":false,"ru":"Выключатель стоп-сигналов (датчик положения педали тормоза), датчик положения педали сцепления, выключатель освещения, много функциональный блок управления, блок управления электрооборудованием рулевой колонки","en":"Brake light switch (brake pedal position sensor), clutch pedal position sensor, light switch, multi-function control unit, steering column electronics control unit"},{"n":"F10","a":5,"relay":false,"ru":"Блок управления комбинацией приборов","en":"Instrument cluster control module"},{"n":"F11","a":5,"relay":false,"ru":"Электронный блок управления SRS","en":"SRS electronic control unit"},{"n":"F12","a":7.5,"relay":false,"ru":"Многофункциональный переключатель — центральная консоль","en":"Multifunction Switch – Center Console"},{"n":"F13","a":0,"relay":false,"ru":"—","en":"–"},{"n":"F14","a":5,"relay":false,"ru":"Электронный блок управления иммобилайзером","en":"Electronic immobilizer control module"},{"n":"F15","a":5,"relay":false,"ru":"Датчик солнечного света, датчик дождя, очиститель/ омыватель заднего стекла","en":"Sun sensor, rain sensor, rear window wiper / washer"},{"n":"F16","a":0,"relay":false,"ru":"—","en":"–"},{"n":"F17","a":0,"relay":false,"ru":"—","en":"–"},{"n":"F18","a":0,"relay":false,"ru":"—","en":"–"},{"n":"F19","a":0,"relay":false,"ru":"—","en":"–"},{"n":"F20","a":0,"relay":false,"ru":"—","en":"–"},{"n":"F21","a":0,"relay":false,"ru":"—","en":"–"},{"n":"F22","a":5,"relay":false,"ru":"Электронный блок управления двигателем — Дизель","en":"Engine control module (ECM) – Diesel"},{"n":"F23","a":5,"relay":false,"ru":"Блок управления корректором фар","en":"Headlamp leveling control module"},{"n":"F24","a":5,"relay":false,"ru":"Внутреннее зеркало заднего вида, блок управления системы парковки","en":"Interior rearview mirror, parking aid control module"},{"n":"F25","a":5,"relay":false,"ru":"Электропривод зеркала заднего вида на дверни (со стороны пассажира), обогреватель и форсунок омывателя лобового стекла (03/04","en":"Power door mirrors (passenger side), heater and windshield washer nozzles (03/04"},{"n":"F26","a":5,"relay":false,"ru":"Прикуриватель, блок управления раздаточной коробкой","en":"Cigarette lighter, transfer case control unit"},{"n":"F27","a":10,"relay":false,"ru":"Датчик включения передачи заднего хода, реле фонарей заднего хода","en":"Reverse gear engaged sensor, reverse light relay"},{"n":"F28","a":5,"relay":false,"ru":"Система кондиционирования/ отопления,реле обогревателя заднего стекла","en":"Air conditioning / heating system, rear defogger relay"},{"n":"F29","a":5,"relay":false,"ru":"Электронный блок управления двигателем, реле катушки зажигания","en":"ECM, ignition coil relay"},{"n":"F30","a":7.5,"relay":false,"ru":"Диагностический разъем, датчик уровня моторного масла, подогреватель топлива (Дизель), электронный блок управления КПП","en":"Diagnostic connector, engine oil level sensor, fuel heater (Diesel), electronic gearbox control unit"},{"n":"F31","a":5,"relay":false,"ru":"Блок управления электрооборудованием, двери водителя","en":"ECM, driver’s door"},{"n":"F32","a":5,"relay":false,"ru":"Выключатель освещения (09/06","en":"Light switch (09/06"},{"n":"F33","a":5,"relay":false,"ru":"Многофункциональный переключатель центральной консоли","en":"Center console multifunction switch"},{"n":"F34","a":5,"relay":false,"ru":"Блок управления комбинацией приборов, блок управления топливным насосом","en":"Instrument cluster control module, fuel pump control module"},{"n":"F35","a":40,"relay":false,"ru":"Электронный блок управления ABS — с системой DSC","en":"ABS control module – with DSC"},{"n":"F36","a":60,"relay":false,"ru":"Подогреватель топлива, реле насоса системы подачи воздуха навыпуск","en":"Fuel heater, exhaust air pump relay"},{"n":"F37","a":60,"relay":false,"ru":"Электродвигатель вентилятора системы охлаждения","en":"Cooling fan motor"},{"n":"R38","a":15,"relay":true,"ru":"Реле противотуманных фар","en":"Реле противотуманных фар"},{"n":"F39","a":5,"relay":false,"ru":"Блок управления телефоном, блок управления интерфейсом телефона, телефонная антенна(^09/05","en":"Telephone control unit, telephone interface control unit, telephone antenna (^ 09/05"},{"n":"F40","a":5,"relay":false,"ru":"Датчик пол ожения рулевого колеса, лампа подсветки селектора АКПП","en":"Steering wheel position sensor, automatic transmission selector lever lamp"},{"n":"F41","a":30,"relay":false,"ru":"Аудиосистема, усилитель аудиосистемы","en":"Audio system, audio system amplifier"},{"n":"F42","a":10,"relay":false,"ru":"Аудиосистема/ навигационная система, CD-чейнджер, многофункциональный дисплей, TV-тюнер","en":"Audio / navigation system, CD changer, multifunction display, TV tuner"},{"n":"F43","a":5,"relay":false,"ru":"Диагностический разъем(DLC), многофункциональный блок управления","en":"Diagnostic connector (DLC), multifunction control unit"},{"n":"F44","a":20,"relay":false,"ru":"Разъем электрооборудования прицепа","en":"Trailer electrical connector"},{"n":"F45","a":20,"relay":false,"ru":"Очиститель с прерывистым режимом работы (задний","en":"Intermittent wiper (rear"},{"n":"F46","a":20,"relay":false,"ru":"Блок управления электроприводом люка","en":"Sunroof control module"},{"n":"F47","a":20,"relay":false,"ru":"Предохранитель прикуривателя bmw e83 , разъем питания дополнительного оборудования","en":"BMW e83 cigarette lighter fuse , bodywork power connector"},{"n":"F48","a":30,"relay":false,"ru":"Многофункциональный блок управления","en":"Multifunction control module"},{"n":"F49","a":5,"relay":false,"ru":"Блок антенны, многофункциональный блок управления","en":"Antenna unit, multifunction control unit"},{"n":"F50","a":40,"relay":false,"ru":"Электродвигатель вентилятора кондиционера/ отопителя","en":"Air conditioner / heater blower motor"},{"n":"R51","a":30,"relay":true,"ru":"Реле насоса омывателя фар","en":"Реле насоса омывателя фар"},{"n":"F52","a":30,"relay":false,"ru":"Многофункциональный блок управления","en":"Multifunction control module"},{"n":"F53","a":25,"relay":false,"ru":"Электронный блок управления ABS — с системой DSC","en":"ABS control module – with DSC"},{"n":"F54","a":20,"relay":false,"ru":"Блок управления топливным насосом, реле топливного насоса","en":"Fuel pump control module, fuel pump relay"},{"n":"R55","a":15,"relay":true,"ru":"Реле звукового сигнала","en":"Реле звукового сигнала"},{"n":"F56","a":5,"relay":false,"ru":"Электронный блок управления КПП (^03/07","en":"Electronic gearbox control unit (^ 03/07"},{"n":"F57","a":7.5,"relay":false,"ru":"Блок управления электрооборудованием двери (со стороны водителя), датчик положения зеркал заднего вида, выключатель стекло подъемника","en":"Door control unit (driver’s side), rear-view mirror position sensor, lift glass switch"},{"n":"F58","a":7.5,"relay":false,"ru":"Блок управления корректором фар(^03/07","en":"Headlight range control unit (^ 03/07"},{"n":"R59","a":30,"relay":true,"ru":"Реле электродвигателя очистителя лобового стекла","en":"Реле электродвигателя очистителя лобового стекла"},{"n":"F60","a":25,"relay":false,"ru":"Многофункциональный блок управления","en":"Multifunction control module"},{"n":"F61","a":30,"relay":false,"ru":"Многофункциональный переключатель центральной консоли","en":"Center console multifunction switch"},{"n":"F62","a":7.5,"relay":false,"ru":"Дополнительный отопитель","en":"Additional heater"},{"n":"R63","a":7.5,"relay":true,"ru":"Реле электромагнитной муфты компрессора кондиционера","en":"Реле электромагнитной муфты компрессора кондиционера"},{"n":"F64","a":0,"relay":false,"ru":"—","en":"–"},{"n":"F65","a":30,"relay":false,"ru":"Блок управления электроприводом сиденья водителя, выключатель насоса регулировки поясничного упора сиденья водителя (03/07","en":"Driver’s seat power control module, driver’s seat lumbar pump switch (03/07"},{"n":"F66","a":10,"relay":false,"ru":"Замок зажигания","en":"Ignition lock"},{"n":"F67","a":5,"relay":false,"ru":"Датчик наклона автомобиля (противоугонная система), звуковой сигнал противоугонной системы, датчик изменения объема (противоугонная система), иммобилайзер, внутреннее зеркало заднего вида","en":"Vehicle tilt sensor (anti-theft system), anti-theft alarm horn, volume change sensor (anti-theft system), immobilizer, interior rearview mirror"},{"n":"R68","a":30,"relay":true,"ru":"Реле обогревателя заднего стекла","en":"Реле обогревателя заднего стекла"},{"n":"F69","a":5,"relay":false,"ru":"Блок управления усилителем рулевого управления, блок управления системы контроля давления в шинах","en":"Power steering control unit, tire pressure monitor control unit"},{"n":"F70","a":30,"relay":false,"ru":"Блок управления электроприводом сиденья пассажира, выключатель насоса регулировки поясничного упора сиденья пассажира (^03/07","en":"Passenger seat power control module, passenger lumbar pump switch (^ 03/07"},{"n":"F71","a":30,"relay":false,"ru":"Много функциональный блок управления","en":"Multi-function control unit"},{"n":"R1","a":0,"relay":true,"ru":"Реле звукового сигнала","en":"Реле звукового сигнала"},{"n":"R2","a":0,"relay":true,"ru":"Реле противотуманных фар","en":"Реле противотуманных фар"},{"n":"R3","a":0,"relay":true,"ru":"Реле электромагнитной муфты компрессора кондиционера","en":"Реле электромагнитной муфты компрессора кондиционера"},{"n":"R4","a":0,"relay":true,"ru":"Реле топливного насоса","en":"Реле топливного насоса"},{"n":"F5","a":0,"relay":false,"ru":"—","en":"Horn"},{"n":"R6","a":0,"relay":true,"ru":"Реле насоса системы подачи воздуха навыпуск","en":"Реле насоса системы подачи воздуха навыпуск"},{"n":"R7","a":0,"relay":true,"ru":"Реле насоса омывателя фар","en":"Реле насоса омывателя фар"},{"n":"F8","a":0,"relay":false,"ru":"Блок управления корректором фар","en":"–"},{"n":"F9","a":0,"relay":false,"ru":"Блок управления усилителем рулевого управления","en":"Brake light switch (brake pedal position sensor), clutch pedal position sensor, light switch, multi-function control unit, steering column electronics control unit"},{"n":"F10","a":0,"relay":false,"ru":"Многофункциональный блок управления 1 — функции: Противоугонная система, омыватели фар, внутреннее зеркало заднего вида, очиститель /омыватель заднего стекла, очиститель/ омыватель лобового стекла","en":"Instrument cluster control module"}],trunk:[{"n":"F108","a":250,"relay":false,"ru":"Dashboard fuse / relay box 1 – F35-F63 / F65-F71 fuses / relay box 2 – F102 / F104-F107 fuses","en":"Dashboard fuse / relay box 1 – F35-F63 / F65-F71 fuses / relay box 2 – F102 / F104-F107 fuses"},{"n":"F109","a":40,"relay":false,"ru":"Luggage compartment fuse / relay box 2- fuse F80- without audio amplifier with stereo speakers","en":"Luggage compartment fuse / relay box 2- fuse F80- without audio amplifier with stereo speakers"},{"n":"F203","a":100,"relay":false,"ru":"Engine management relay – Diesel","en":"Engine management relay – Diesel"},{"n":"F80","a":40,"relay":false,"ru":"Transfer case control module","en":"Transfer case control module"},{"n":"F81","a":30,"relay":false,"ru":"Audio system output amplifier","en":"Audio system output amplifier"}]};
+var activeBlock='engine';
+var COLORS={5:'#e6d7b8',7.5:'#8b5a2b',10:'#d32f2f',15:'#1565c0',20:'#f9a825',25:'#f5f5f5',30:'#2e7d32',40:'#ef6c00',60:'#546e7a',100:'#455a64',250:'#263238'};
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+function buildTable(key,items){
+  var tbl=document.getElementById('tbl-'+key);
+  var cnt=document.getElementById('count-'+key);
+  if(!tbl)return;
+  var tb=tbl.querySelector('tbody');
+  var html='';
+  for(var j=0;j<items.length;j++){
+    var f=items[j];
+    var badge=f.relay?'<span class="famp" style="background:#37474f">RELAY</span>':(f.a?'<span class="famp" style="background:'+(COLORS[f.a]||'#546e7a')+';'+(f.a===20||f.a===25||f.a===5?'color:#263238':'')+'">'+String(f.a).replace('.',',')+'A</span>':'<span class="famp" style="background:#eceff1;color:#607d8b">—</span>');
+    html+='<tr data-block="'+key+'" data-fuse="'+esc(f.n)+'"><td><b>'+esc(f.n)+'</b></td><td>'+badge+'</td><td>'+esc(f[LANG_PAGE])+'</td></tr>';
+  }
+  tb.innerHTML=html;
+  if(cnt)cnt.textContent='';
+}
+function normQ(s){return (s||'').toLowerCase().replace(/ё/g,'е').replace(/[^a-z0-9а-я]+/g,' ').trim();}
+function itemHay(it){return normQ(it.n+' '+(it.a||'')+' '+it.ru+' '+it.en);}
+function escapeRegExp(s){return s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');}
+function highlightText(text,parts){
+  var s=esc(text);
+  parts.forEach(function(p){
+    if(p.length<2)return;
+    s=s.replace(new RegExp('('+escapeRegExp(p)+')','ig'),'<mark>$1</mark>');
+  });
+  return s;
+}
+function renderResults(matches,parts){
+  var box=document.getElementById('fresults');
+  if(!box)return;
+  box.innerHTML='';
+  var h=document.createElement('div');
+  h.className='fres-h';
+  h.textContent=(LANG_PAGE==='en'?'Found across all boxes: ':'Найдено по всем блокам: ')+matches.length;
+  box.appendChild(h);
+  if(!matches.length){
+    var n=document.createElement('div');
+    n.className='fres-none';
+    n.textContent=(LANG_PAGE==='en')?'Nothing found. Try another word or a fuse number (e.g. F111).':'Ничего не нашлось. Попробуйте другое слово или номер предохранителя (например, F111).';
+    box.appendChild(n);
+    return;
+  }
+  matches.forEach(function(m){
+    var row=document.createElement('div');
+    row.className='fres-row';
+    row.setAttribute('role','button');
+    row.tabIndex=0;
+    var badge=document.createElement('span');
+    badge.className='fres-badge';
+    badge.textContent=m.block.label;
+    var body=document.createElement('span');
+    body.innerHTML='<b>'+esc(m.it.n)+'</b>'+(m.it.a?' | '+String(m.it.a).replace('.',',')+'A':'')+' | '+highlightText(m.it[LANG_PAGE]||m.it.ru||m.it.en,parts);
+    row.appendChild(badge);
+    row.appendChild(body);
+    row.addEventListener('click',function(){
+      setBlock(m.block.key);
+      selectFuse(m.block.key,m.it.n,true);
+    });
+    row.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();setBlock(m.block.key);selectFuse(m.block.key,m.it.n,true);}});
+    box.appendChild(row);
+  });
+}
+function applyQuery(){
+  var inp=document.getElementById('fq');
+  var q=inp?inp.value:'';
+  var clearBtn=document.getElementById('fqClear');
+  if(clearBtn)clearBtn.hidden=!q;
+  var nq=normQ(q);
+  var parts=nq?nq.split(/\s+/).filter(Boolean):[];
+  var map=BLOCKDATA;
+  var box=document.getElementById('fresults');
+  if(parts.length && q.trim().length>=2){
+    var matches=[];
+    BLOCKS.forEach(function(b){
+      (map[b.key]||[]).forEach(function(it){
+        var hay=itemHay(it);
+        var ok=true;
+        for(var i=0;i<parts.length;i++){ if(hay.indexOf(parts[i])===-1){ ok=false; break; } }
+        if(ok)matches.push({block:b,it:it});
+      });
+    });
+    if(box){box.style.display='';renderResults(matches,parts);}
+  }else if(box){
+    box.style.display='none';box.innerHTML='';
+  }
+  var items=map[activeBlock]||[];
+  var panel=document.getElementById('panel-'+activeBlock);
+  if(!panel)return;
+  var matched=0;
+  items.forEach(function(it){
+    var hay=itemHay(it);
+    var ok=true;
+    for(var i=0;i<parts.length;i++){ if(hay.indexOf(parts[i])===-1){ ok=false; break; } }
+    if(parts.length&&ok) matched++;
+    var tr=panel.querySelector('tr[data-fuse="'+it.n+'"]');
+    if(tr){
+      tr.style.display=(!parts.length||ok)?'':'none';
+      tr.classList.toggle('hitrow',!!(parts.length&&ok));
+      tr.classList.remove('sel');
+    }
+  });
+  var cnt=document.getElementById('count-'+activeBlock);
+  if(cnt){
+    if(!parts.length) cnt.textContent='';
+    else cnt.textContent=(LANG_PAGE==='en'?'Found in this box: ':'Найдено в блоке: ')+matched+(LANG_PAGE==='en'?' (only matching table rows are shown)':' (показаны только подходящие строки таблицы)');
+  }
+}
+function selectFuse(block,num,scroll){
+  var panel=document.getElementById('panel-'+block);
+  if(!panel)return;
+  panel.querySelectorAll('tr.sel').forEach(function(e){e.classList.remove('sel');});
+  var tr=panel.querySelector('tr[data-fuse="'+num+'"]');
+  if(tr){
+    tr.classList.add('sel');
+    if(scroll)tr.scrollIntoView({behavior:'smooth',block:'center'});
+  }
+}
+function setBlock(key){
+  activeBlock=key;
+  document.querySelectorAll('.ftabbtn').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-block')===key);});
+  BLOCKS.forEach(function(b){document.getElementById('panel-'+b.key).style.display=(key===b.key)?'':'none';});
+  applyQuery();
+}
+BLOCKS.forEach(function(b){buildTable(b.key,BLOCKDATA[b.key]||[]);});
+document.querySelectorAll('.ftabbtn').forEach(function(b){
+  b.addEventListener('click',function(){setBlock(b.getAttribute('data-block'));});
+});
+document.getElementById('fq').addEventListener('input',applyQuery);
+document.querySelectorAll('.fchip').forEach(function(c){
+  c.addEventListener('click',function(){
+    var inp=document.getElementById('fq');
+    inp.value=c.getAttribute('data-q');
+    applyQuery();
+    inp.focus();
+  });
+});
+document.querySelectorAll('.ftable tbody tr').forEach(function(tr){
+  tr.addEventListener('click',function(){selectFuse(tr.getAttribute('data-block'),tr.getAttribute('data-fuse'),false);});
+});
+(function(){
+  var c=document.getElementById('fqClear');
+  if(c)c.addEventListener('click',function(){
+    var inp=document.getElementById('fq');
+    if(inp)inp.value='';
+    applyQuery();
+    if(inp)inp.focus();
+  });
+})();
+try{var _bq=new URLSearchParams(location.search).get('block');if(_bq&&document.getElementById('panel-'+_bq)){setBlock(_bq);}}catch(e){}
+</script>
+<div id="fzoom" role="dialog" aria-modal="true" aria-label="Фото блока предохранителей крупным планом"><button type="button" id="fzoomClose" aria-label="Закрыть" title="Закрыть">×</button><img alt="Фото блока предохранителей крупным планом"></div>
+<script>(function(){var z=document.getElementById('fzoom');if(!z)return;var zi=z.querySelector('img');var zb=document.getElementById('fzoomClose');function openF(src){zi.src=src;z.classList.add('on');}function closeF(){z.classList.remove('on');zi.removeAttribute('src');}document.querySelectorAll('.ffoto img').forEach(function(im){im.addEventListener('click',function(){openF(im.currentSrc||im.src);});});if(zb)zb.addEventListener('click',function(e){e.stopPropagation();closeF();});z.addEventListener('click',function(e){if(e.target===z){closeF();}});document.addEventListener('keydown',function(e){if(e.key==='Escape')closeF();});})();</script>
+<script data-cfasync="false" src="https://bellnewyork.org/21/6f2f38be54ee7a8b0188dc1207d0b311"></script>
+<div id="container-6f2f38be54ee7a8b0188dc1207d0b311"></div>
+<!-- data-fitads -->
+<script>
+(function(){
+var OFF='adw-off';
+function fit(){var f=document.querySelectorAll('.adw iframe');for(var i=0;i<f.length;i++){var x=f[i],p=x.parentElement;if(!p||!x.offsetWidth)continue;if(!x.getAttribute('data-ow')){x.setAttribute('data-ow',x.offsetWidth);x.setAttribute('data-oh',x.offsetHeight);}var ow=+x.getAttribute('data-ow'),oh=+x.getAttribute('data-oh'),cw=p.clientWidth;if(!cw||cw<50)continue;if(ow>cw+2){var s=cw/ow;x.style.transformOrigin='top center';x.style.transform='scale('+s+')';x.style.marginBottom=Math.round(-oh*(1-s))+'px';}else{x.style.transform='';x.style.marginBottom='';}}}
+function filled(el){var f=el.querySelectorAll('iframe,[id^="container-"],ins');for(var i=0;i<f.length;i++){var x=f[i];if(getComputedStyle(x).display==='none')continue;var r=x.getBoundingClientRect();if(r.width>4&&r.height>4)return true;}return false;}
+function cnt(el){return el.querySelectorAll('iframe,[id^="container-"]').length;}
+function scan(hide){
+  var ads=document.querySelectorAll('.adw');
+  for(var i=0;i<ads.length;i++){
+    var el=ads[i];
+    if(el.classList.contains('adw-grid')||el.classList.contains('adw-btn'))continue;
+    var c=cnt(el);
+    if(filled(el)){el.classList.remove(OFF);}
+    else if(hide){el.setAttribute('data-ad-n',String(c));el.classList.add(OFF);}
+    else if(el.classList.contains(OFF)&&c>(parseInt(el.getAttribute('data-ad-n')||'0',10))){el.classList.remove(OFF);setTimeout(function(){scan(true);},2200);}
+  }
+  var grids=document.querySelectorAll('.adw-grid');
+  for(var g=0;g<grids.length;g++){
+    var grid=grids[g],kids=grid.children,n=0;
+    for(var k=0;k<kids.length;k++){
+      var ch=kids[k];
+      if(ch.classList.contains(OFF))continue;
+      if(ch.classList.contains('adw')&&!filled(ch))continue;
+      n++;
+    }
+    if(!n){grid.classList.add(OFF);}
+    else{grid.classList.remove(OFF);grid.style.gridTemplateColumns=(n===1?'1fr':'');}
+  }
+}
+var t;function sched(){clearTimeout(t);t=setTimeout(function(){fit();scan(false);},150);}
+window.addEventListener('resize',sched);window.addEventListener('load',sched);
+if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',sched);}else{sched();}
+try{new MutationObserver(sched).observe(document.body,{childList:true,subtree:true});}catch(e){}
+setTimeout(fit,1200);
+setTimeout(function(){fit();scan(false);},2500);
+setTimeout(function(){fit();scan(true);},6000);
+setTimeout(function(){fit();scan(true);},10000);
+setTimeout(function(){fit();scan(false);},15000);
+setTimeout(function(){fit();scan(false);},25000);
+setTimeout(function(){fit();scan(false);},40000);
+})();
+</script>
+</body>
+</html>

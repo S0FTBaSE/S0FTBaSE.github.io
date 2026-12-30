@@ -45,7 +45,7 @@ function updateHeading(){
   if(ab)h.textContent=ab.textContent;
 }
 function refreshViewForLang(){
-  updateHeading();updateGuidesTab();updateEcuTab();setSearchPh();updateAuthUI();
+  updateHeading();updateGuidesTab();updateEcuTab();updateFusesTab();setSearchPh();updateAuthUI();
   if(ecuRedrawCurrent())return;
   const _hv=document.getElementById("homeView");if(_hv&&_hv.style.display!=="none"){renderHome();buildRail();setSearchPh();document.title=tr("SOFTBASE — Каталог автодиагностики и софта для ПК");return;}
   const gv=document.getElementById("guideView");if(gv&&gv.style.display!=="none"){if(curGuideId)openGuide(curGuideId,guideFrom);return;}
@@ -187,7 +187,7 @@ function renderRelated(x){
   const g=el("div","grid relgrid");out.forEach(i=>g.appendChild(makeCard(i)));box.appendChild(g);
 }
 function el(t,c,tx){const e=document.createElement(t);if(c)e.className=c;if(tx!==undefined)e.textContent=tx;return e;}
-function init(){const uq=new URLSearchParams(location.search).get("q");if(uq)document.getElementById("q").value=uq;syncClearBtn();document.querySelectorAll(".cat b").forEach(b=>{const k=b.id.slice(2);b.textContent=k==="all"?DB.length:DB.filter(x=>x.cat===k).length});document.querySelectorAll(".fsec b").forEach(b=>{const k=b.id.slice(3);b.textContent=DB.filter(x=>x.sec===k).length});buildRail();setSearchPh();try{if(!localStorage.getItem("ck")){var _ckb=document.getElementById("ckBar");if(_ckb)_ckb.classList.add("on");}}catch(e){}updateGuidesTab();updateEcuTab();draw();{const uc=new URLSearchParams(location.search).get("cat");if(uc){const cb=Array.prototype.find.call(document.querySelectorAll(".cat"),x=>x.getAttribute("onclick")==="setCat('"+uc+"',this)");if(cb)setCat(uc,cb);}}var _sr=sectionHit(location.hash);if(_sr){location.replace(_sr);return;}if(location.hash.indexOf("#item/")===0){const _id=parseInt(location.hash.slice(6),10);if(DB.some(x=>x.id===_id))openItem(_id);}else if(!location.hash&&!new URLSearchParams(location.search).get("cat")&&!uq){const _us=new URLSearchParams(location.search).get("sec");const _tb=(_us==="all")?document.getElementById("tabAll"):(_us==="auto")?document.getElementById("tabAuto"):(_us==="pc")?document.getElementById("tabPc"):(_us==="drv")?document.getElementById("tabDrv"):null;if(_tb)setSec(_us,_tb);else goHome();}else if(uq&&!location.hash&&!new URLSearchParams(location.search).get("cat")){document.getElementById("homeView").style.display="none";document.querySelectorAll(".tab").forEach(x=>x.classList.remove("active"));const _ta=document.getElementById("tabAll");if(_ta)_ta.classList.add("active");document.getElementById("listView").style.display="block";page=1;draw();}}
+function init(){const uq=new URLSearchParams(location.search).get("q");if(uq)document.getElementById("q").value=uq;syncClearBtn();document.querySelectorAll(".cat b").forEach(b=>{const k=b.id.slice(2);b.textContent=k==="all"?DB.length:DB.filter(x=>x.cat===k).length});document.querySelectorAll(".fsec b").forEach(b=>{const k=b.id.slice(3);b.textContent=DB.filter(x=>x.sec===k).length});buildRail();setSearchPh();try{if(!localStorage.getItem("ck")){var _ckb=document.getElementById("ckBar");if(_ckb)_ckb.classList.add("on");}}catch(e){}updateGuidesTab();updateEcuTab();updateFusesTab();draw();{const uc=new URLSearchParams(location.search).get("cat");if(uc){const cb=Array.prototype.find.call(document.querySelectorAll(".cat"),x=>x.getAttribute("onclick")==="setCat('"+uc+"',this)");if(cb)setCat(uc,cb);}}var _sr=sectionHit(location.hash);if(_sr){location.replace(_sr);return;}if(location.hash.indexOf("#item/")===0){const _id=parseInt(location.hash.slice(6),10);if(DB.some(x=>x.id===_id))openItem(_id);}else if(!location.hash&&!new URLSearchParams(location.search).get("cat")&&!uq){const _us=new URLSearchParams(location.search).get("sec");const _tb=(_us==="all")?document.getElementById("tabAll"):(_us==="auto")?document.getElementById("tabAuto"):(_us==="pc")?document.getElementById("tabPc"):(_us==="drv")?document.getElementById("tabDrv"):null;if(_tb)setSec(_us,_tb);else goHome();}else if(uq&&!location.hash&&!new URLSearchParams(location.search).get("cat")){document.getElementById("homeView").style.display="none";document.querySelectorAll(".tab").forEach(x=>x.classList.remove("active"));const _ta=document.getElementById("tabAll");if(_ta)_ta.classList.add("active");document.getElementById("listView").style.display="block";page=1;draw();}}
 function setSec(s,b){sec=s;cat="all";page=1;fromHome=false;const hv=document.getElementById("homeView");if(hv)hv.style.display="none";document.querySelectorAll(".tab").forEach(x=>x.classList.remove("active"));b.classList.add("active");document.querySelectorAll(".cat").forEach(x=>x.classList.remove("active"));const fc=document.querySelector(".cat");if(fc)fc.classList.add("active");const hd=(s==="all")?tr("Весь каталог программ"):b.textContent;document.getElementById("heading").textContent=hd;syncSecBtns(s);back();draw();pushList();document.title=hd+" — SOFTBASE";setCanonical(SITE+"/");setMetaDesc(null);setItemJsonLd(null);}
 function setCat(c,b){sec="all";cat=c;page=1;fromHome=false;const hv=document.getElementById("homeView");if(hv)hv.style.display="none";document.querySelectorAll(".tab").forEach(x=>x.classList.remove("active"));const ft=document.getElementById("tabAll");if(ft)ft.classList.add("active");document.querySelectorAll(".cat").forEach(x=>x.classList.remove("active"));b.classList.add("active");const hd=b.querySelector("span").textContent;document.getElementById("heading").textContent=hd;syncSecBtns("all");back();draw();pushList();document.title=hd+" — SOFTBASE";setCanonical(SITE+"/");setMetaDesc(null);setItemJsonLd(null);}
 function resetAll(){sec="all";cat="all";page=1;sortBy="pop";topOnly=false;fromHome=false;var _tc=document.getElementById("topChip");if(_tc)_tc.classList.remove("on");var _ss=document.getElementById("sortSel");if(_ss)_ss.value="pop";document.getElementById("q").value="";syncClearBtn();syncSecBtns("");goHome();draw();}
@@ -292,12 +292,21 @@ function searchCross(q){
     var ok2=true; for(var k2=0;k2<parts.length;k2++){ if(hay2.indexOf(parts[k2])===-1){ok2=false;break;} }
     if(ok2) guides.push(g);
   }
-  return {ecu:ecu,guides:guides};
+  var fuses=[];
+  var fs=(typeof FUSES_SEARCH!=="undefined"&&FUSES_SEARCH)?FUSES_SEARCH:[];
+  for(var fi=0;fi<fs.length;fi++){
+    var fe0=fs[fi];
+    var hayF=normQ((fe0[0]||'')+' '+(fe0[2]||'')+' '+(fe0[4]||'')+' '+(fe0[5]||''));
+    var okF=true;
+    for(var fk=0;fk<parts.length;fk++){ if(hayF.indexOf(parts[fk])===-1){ okF=false; break; } }
+    if(okF) fuses.push(fe0);
+  }
+  return {ecu:ecu,guides:guides,fuses:fuses};
 }
 function renderCrossResults(q){
   var box=document.getElementById("crossResults"); if(!box) return;
   var r=searchCross(q);
-  var has=(r.ecu.length||r.guides.length);
+  var has=(r.ecu.length||r.guides.length||(r.fuses&&r.fuses.length));
   if(!q || !String(q).trim() || !has){ box.style.display="none"; box.innerHTML=""; return; }
   var pre=(LANG!=="ru")?"en/":"";
   box.style.display="block"; box.innerHTML="";
@@ -333,6 +342,25 @@ function renderCrossResults(q){
     }
     if(r.guides.length>max2){ list2.appendChild(el("span","xres-more","+"+(r.guides.length-max2)+" "+tr("ещё"))); }
     sec2.appendChild(list2); box.appendChild(sec2);
+  }
+  if(r.fuses&&r.fuses.length){
+    var sec3=el("div","xres-sec");
+    sec3.appendChild(el("div","xres-l",tr("Предохранители")));
+    var list3=el("div","xres-list");
+    var max3=Math.min(r.fuses.length,10);
+    var blab={front:(LANG==="en"?"Cabin":"Салон"),rear:(LANG==="en"?"Luggage":"Багажник"),battery:(LANG==="en"?"Battery":"АКБ"),engine:(LANG==="en"?"Engine bay":"Под капотом")};
+    for(var f3=0;f3<max3;f3++){
+      var fe=r.fuses[f3];
+      var a3=el("a","xres-a"); a3.href=pre+"fuses/"+fe[0]+".html?block="+fe[1];
+      var fdesc=(LANG==="en"?(fe[5]||fe[4]):(fe[4]||fe[5]));
+      a3.appendChild(document.createTextNode(fe[2]+(fe[3]?" | "+String(fe[3]).replace(".",",")+"A":"")+" — "+fdesc));
+      var sm3=document.createElement("small");
+      sm3.textContent=" · "+(blab[fe[1]]||fe[1])+" · "+String(fe[0]).replace(/-/g," ").toUpperCase();
+      a3.appendChild(sm3);
+      list3.appendChild(a3);
+    }
+    if(r.fuses.length>max3){ list3.appendChild(el("span","xres-more","+"+(r.fuses.length-max3)+" "+tr("ещё"))); }
+    sec3.appendChild(list3); box.appendChild(sec3);
   }
 }
 function draw(){
@@ -966,6 +994,8 @@ function sectionHit(h){
 }
 function pluralG(n,a,b,c){const n1=n%10,n2=n%100;if(n1===1&&n2!==11)return a;if(n1>=2&&n1<=4&&(n2<10||n2>=20))return b;return c;}
 function updateEcuTab(){const et=document.getElementById("ecuTab");if(et)et.textContent="🔌 "+tr("ЭБУ");}
+function updateFusesTab(){const ft=document.getElementById("fusesTab");if(ft)ft.textContent="⚡ "+tr("Предохранители");}
+function showFuses(){location.href=(LANG!=="ru")?"en/fuses/index.html":"fuses/index.html";}
 function showGuides(){location.href=(LANG!=="ru")?"en/guides/index.html":"guides/index.html";}
 function openGuide(gid){location.href=((LANG!=="ru")?"en/guides/":"guides/")+gid+".html";}
 function showEcu(){location.href=(LANG!=="ru")?"en/ecu/index.html":"ecu/index.html";}
