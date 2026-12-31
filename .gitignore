@@ -1,0 +1,22 @@
+# SOFTBASE — исключения из синхронизации и коммитов
+# Резервные копии и дампы данных
+*.bak*
+*.backup*
+*.backup-*.json
+fuses-data.backup-*.json
+
+# Временные файлы парсинга и отладки
+_fb_page-sitemap*
+_x3_en.html
+_*
+
+# Скрипты сборки и утилиты
+*.ps1
+*.py
+*.mjs
+
+# Документация и отчёты (не для публикации)
+AGENTS.md
+*_REPORT.md
+*-registry.txt
+stop-server.cmd
