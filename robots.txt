@@ -1,6 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://s0ftbase.github.io/sitemap-fuses.xml
-Sitemap: https://s0ftbase.github.io/sitemap-guides.xml
-Sitemap: https://s0ftbase.github.io/sitemap-progs.xml
+Sitemap: https://s0ftbase.github.io/sitemap-all.txt
