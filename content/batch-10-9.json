@@ -1,0 +1,362 @@
+{
+"1035": {
+ "s": "Bandizip 8.03 (Bandisoft): быстрый архиватор с поддержкой ZIP, RAR/RAR5, 7z, ALZ, EGG, TAR, ISO и десятков других форматов, многопоточным сжатием, автоопределением кодировки, просмотром архивов и восстановлением; бесплатная редакция с рекламой и платный Professional; 7,0 МБ",
+ "f": [
+  "Bandizip — архиватор от корейской Bandisoft, известный прежде всего скоростью распаковки. Понимает ZIP, 7Z, RAR и RAR5, ALZ, EGG, TAR, GZ, BZ2, XZ, ZST, LZH, CAB, ISO, IMG и другие форматы, умеет создавать многотомные и самораспаковывающиеся архивы, шифровать паролем и подписывать архивы.",
+  "Удобные мелочи: многопоточное сжатие ZIP и 7Z, автоопределение кодировки имён файлов (помогает со старыми архивами из Азии), встроенный просмотр изображений и текста прямо в архиве, перетаскивание и контекстное меню, обозреватель архива как папки и восстановление повреждённых архивов ALZ/EGG/ZIP.",
+  "Лицензия и нюансы: бесплатная редакция Bandizip Free разрешена только для личного использования и показывает рекламный баннер, коммерческое применение требует платной лицензии Professional (или Enterprise). Версия в каталоге — 8.03, x64-установщик BANDIZIP-SETUP-STD-X64.EXE; поддерживаются Windows 7–11, интерфейс переведён на многие языки, включая русский."
+ ],
+ "g": [
+  "Запустите скачанный BANDIZIP-SETUP-STD-X64.EXE и пройдите установку, приняв соглашение.",
+  "При ассоциациях выберите форматы архивов, которые Bandizip должен открывать по умолчанию (ZIP, RAR, 7Z).",
+  "Откройте архив двойным щелчком — файлы отобразятся встроенным проводником; текст и картинки можно посмотреть без распаковки.",
+  "Для упаковки выделите файлы в проводнике, нажмите правой кнопкой → Bandizip → «Сжать» и выберите формат (ZIP, 7Z) и уровень сжатия.",
+  "Пароль задаётся в окне создания архива: отметьте «Шифровать имена файлов», если нужно скрыть содержимое.",
+  "Если архив не открывается, нажмите «Восстановить архив» (Repair Archive) в меню — для ALZ, EGG и ZIP.",
+  "Рекламный баннер в бесплатной версии не отключается, но всплывающие напоминания можно скрыть; для коммерческого использования введите ключ Professional."
+ ],
+ "es": "Bandizip 8.03 (Bandisoft): a fast archiver supporting ZIP, RAR/RAR5, 7z, ALZ, EGG, TAR, ISO and dozens of other formats, multithreaded compression, code page detection, archive preview and repair; free edition with ads and paid Professional; 7.0 MB",
+ "ef": [
+  "Bandizip is an archiver from Korean Bandisoft, best known for unpacking speed. It handles ZIP, 7Z, RAR and RAR5, ALZ, EGG, TAR, GZ, BZ2, XZ, ZST, LZH, CAB, ISO, IMG and more, and can create multi-volume and self-extracting archives, encrypt with passwords and sign archives.",
+  "Nice extras: multithreaded ZIP and 7Z compression, automatic code page detection for file names (helps with old Asian archives), a built-in image and text viewer inside archives, drag-and-drop and a context menu, browsing archives like folders and repairing damaged ALZ/EGG/ZIP archives.",
+  "Licence and caveats: Bandizip Free is for personal use only and shows an ad banner; commercial use requires a paid Professional (or Enterprise) licence. The catalog version is 8.03, the x64 installer is BANDIZIP-SETUP-STD-X64.EXE; Windows 7–11 are supported and the UI is translated into many languages including Russian."
+ ],
+ "eg": [
+  "Run the downloaded BANDIZIP-SETUP-STD-X64.EXE and complete the setup, accepting the agreement.",
+  "On the associations page tick the archive formats Bandizip should open by default (ZIP, RAR, 7Z).",
+  "Double-click an archive — files appear in the built-in browser; text and images can be viewed without extracting.",
+  "To pack files select them in Explorer, right-click → Bandizip → Compress, and choose the format (ZIP, 7Z) and compression level.",
+  "Set a password in the archive creation window; tick “Encrypt file names” if the content should be hidden.",
+  "If an archive fails to open use Repair Archive in the menu — for ALZ, EGG and ZIP.",
+  "In Settings you cannot turn the ad banner off, but you can hide reminders; enter your Professional key for commercial use."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x86 и x64 (x64-установщик в каталоге)",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 256 МБ",
+  "disk": "Около 50 МБ",
+  "extra": "Бесплатная редакция с рекламой для личного использования; для коммерческого — платная лицензия Professional",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "256 MB or more",
+  "diskEn": "About 50 MB",
+  "extraEn": "Free edition with ads for personal use; a paid Professional licence is required for commercial use"
+ },
+ "shot": {"action": "keep"}
+},
+"1036": {
+ "s": "Media Creation Tool 26H2: официальная утилита Microsoft для загрузки Windows 11 и 10 и записи загрузочной флешки или ISO-образа для чистой установки либо обновления системы; требует флешку от 8 ГБ и стабильный интернет; 20,6 МБ",
+ "f": [
+  "Media Creation Tool — официальная утилита Microsoft для загрузки Windows 11 (в каталоге сборка 26H2) и записи загрузочного носителя. Она сама скачивает актуальный образ системы, форматирует USB-флешку или сохраняет ISO-файл, а также умеет обновить текущий компьютер до новой версии с сохранением файлов и программ.",
+  "Сценарии использования: чистая установка Windows на новый или очищенный ПК, переустановка после сбоя, обновление до свежей версии и создание загрузочного USB для восстановления системы. Выбор «Upgrade this PC now» позволяет поставить новую версию без смены носителя.",
+  "Нюансы: утилита проверяет наличие интернета и места на диске (около 8 ГБ для загрузки и флешка от 8 ГБ), а при записи полностью стирает флешку. Запускается на Windows 10 и 11; сама по себе бесплатна, лицензия Windows приобретается отдельно. Версия в каталоге — 26H2, файл MediaCreationTool.exe."
+ ],
+ "g": [
+  "Подключите USB-флешку от 8 ГБ (всё её содержимое будет стёрто) или освободите около 8 ГБ на диске для ISO.",
+  "Запустите скачанный MediaCreationTool.exe от имени администратора.",
+  "Примите лицензионное соглашение Microsoft и дождитесь проверки системы и загрузки лицензий.",
+  "Выберите язык и редакцию Windows, затем тип носителя: «USB-устройство флэш-памяти» или «ISO-файл».",
+  "Укажите нужную флешку в списке (или путь для сохранения ISO) и нажмите «Далее».",
+  "Дождитесь скачивания и записи — процесс занимает от 15 минут до часа в зависимости от интернета.",
+  "Для установки загрузитесь с флешки через меню BIOS/UEFI, а для обновления выберите «Обновить этот компьютер сейчас» при запуске утилиты."
+ ],
+ "es": "Media Creation Tool 26H2: Microsoft's official tool to download Windows 11 and 10 and write a bootable USB drive or ISO image for a clean install or upgrade; needs an 8 GB+ USB drive and a stable internet connection; 20.6 MB",
+ "ef": [
+  "Media Creation Tool is Microsoft's official utility for downloading Windows 11 (build 26H2 in the catalog) and writing bootable media. It downloads the current system image, formats a USB flash drive or saves an ISO file, and can also upgrade the current PC to the new version while keeping files and apps.",
+  "Use cases: a clean install on a new or wiped PC, reinstall after a failure, upgrading to the latest version, and making a bootable USB for system recovery. The “Upgrade this PC now” option installs the new version without swapping media.",
+  "Caveats: the tool checks internet access and free disk space (about 8 GB for the download, an 8 GB+ flash drive), and writing completely erases the stick. It runs on Windows 10 and 11 and is free itself; a Windows licence is bought separately. The catalog version is 26H2, file MediaCreationTool.exe."
+ ],
+ "eg": [
+  "Plug in an 8 GB+ USB flash drive (all its content will be erased) or free about 8 GB on disk for an ISO.",
+  "Run the downloaded MediaCreationTool.exe as administrator.",
+  "Accept the Microsoft licence terms and wait for the check and download of licences.",
+  "Choose the language and edition of Windows, then the media type: USB flash drive or ISO file.",
+  "Pick the target flash drive in the list (or the path to save the ISO) and click Next.",
+  "Wait for download and writing — it takes 15 to 60 minutes depending on the internet speed.",
+  "To install, boot from the USB via the BIOS/UEFI menu; to upgrade, pick “Upgrade this PC now” when the tool starts."
+ ],
+ "spec": {
+  "os": "Windows 10 и Windows 11 (обновляет до актуальной версии; в каталоге сборка 26H2)",
+  "bit": "x86 и x64",
+  "cpu": "Любой x86-совместимый процессор (для Windows 11 — 64-битный)",
+  "ram": "От 2 ГБ (для Windows 11 — 4 ГБ)",
+  "disk": "Около 8 ГБ свободно на диске для загрузки ISO; флешка от 8 ГБ",
+  "extra": "Стабильный доступ в интернет; права администратора; флешка от 8 ГБ стирается полностью",
+  "cpuEn": "Any x86-compatible CPU (a 64-bit one for Windows 11)",
+  "ramEn": "2 GB or more (4 GB for Windows 11)",
+  "diskEn": "About 8 GB free for the ISO download; an 8 GB+ USB flash drive",
+  "extraEn": "Stable internet access; administrator rights; an 8 GB+ flash drive, completely erased"
+ },
+ "shot": {"action": "keep"}
+},
+"1037": {
+ "s": "Hamachi 2.4.0.79 (LogMeIn): сервис виртуальных частных сетей (VPN) — объединяет компьютеры в защищённую локальную сеть через интернет для игр по LAN, общих папок и удалённого доступа; шифрование AES-256; бесплатный тариф до 5 устройств; 14,1 МБ",
+ "f": [
+  "LogMeIn Hamachi — сервис, создающий виртуальную локальную сеть поверх интернета: компьютеры в разных сетях получают адреса одной LAN и видят друг друга, как в одной квартире или офисе. Это нужно для сетевых игр по локальной сети, общих папок, печати, удалённого рабочего стола и теста приложений.",
+  "Как работает: клиент подключается к серверам Hamachi, обмен данными идёт напрямую между участниками или через ретрансляторы, трафик шифруется AES-256. Можно создавать сети, приглашать участников по имени сети и паролю, настраивать доступ к ресурсам и права администратора сети.",
+  "Лицензия и ограничения: бесплатный тариф предназначен для личного некоммерческого использования и допускает до 5 устройств в сети; для организаций и большего числа участников есть платные тарифы. Версия в каталоге — 2.4.0.79 (ссылка на secure.logmein.com, файл hamachi.msi); поддерживаются Windows 7–11 (x86 и x64), интерфейс на русском."
+ ],
+ "g": [
+  "Запустите скачанный hamachi.msi, примите соглашение и установите LogMeIn Hamachi.",
+  "При первом запуске нажмите «Вкл.» (Power on), чтобы подключиться к серверам Hamachi и получить виртуальный IP.",
+  "Выберите «Сеть → Создать новую сеть», задайте имя сети и пароль — под этим именем к вам подключатся друзья.",
+  "Чтобы присоединиться к чужой сети выберите «Сеть → Войти в существующую сеть» и введите имя и пароль.",
+  "Проверьте связь: у участников зелёный индикатор и адрес 25.x.x.x, попробуйте ping или открыть общую папку.",
+  "Для игр запустите игру и создайте матч по локальной сети — сервер будет виден участникам Hamachi.",
+  "Если соединение через ретранслятор медленное (жёлтый индикатор), откройте порты или включите проброс для прямого подключения."
+ ],
+ "es": "Hamachi 2.4.0.79 (LogMeIn): a virtual private network (VPN) service that links computers into a secure LAN over the internet for LAN play, shared folders and remote access; AES-256 encryption; free tier up to 5 devices; 14.1 MB",
+ "ef": [
+  "LogMeIn Hamachi creates a virtual local area network over the internet: computers in different locations get addresses on one LAN and see each other as if they were in the same room. It is used for LAN multiplayer games, shared folders, printing, Remote Desktop and app testing.",
+  "How it works: the client connects to Hamachi servers, traffic flows directly between peers or via relays and is encrypted with AES-256. You can create networks, invite members by network name and password, and control access and network admin rights.",
+  "Licence and limits: the free plan is for personal non-commercial use and allows up to 5 devices in a network; paid plans cover organisations and larger networks. The catalog version is 2.4.0.79 (link to secure.logmein.com, file hamachi.msi); Windows 7–11 are supported (x86 and x64), the UI is in Russian."
+ ],
+ "eg": [
+  "Run the downloaded hamachi.msi, accept the agreement and install LogMeIn Hamachi.",
+  "On the first launch click Power on to connect to Hamachi servers and get a virtual IP.",
+  "Choose Network → Create a new network, set the network name and password — friends will join with them.",
+  "To join someone else's network pick Network → Join an existing network and enter its name and password.",
+  "Check connectivity: peers show a green light and a 25.x.x.x address; try ping or opening a shared folder.",
+  "For gaming start the game and create a LAN match — the server becomes visible to Hamachi peers.",
+  "If a relayed connection is slow (yellow light), open ports or set up port forwarding for direct peer-to-peer links."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x86 и x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 256 МБ",
+  "disk": "Около 50 МБ",
+  "extra": "Доступ в интернет; права администратора; бесплатный тариф до 5 устройств для личного использования",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "256 MB or more",
+  "diskEn": "About 50 MB",
+  "extraEn": "Internet access; administrator rights; a free plan up to 5 devices for personal use"
+ },
+ "shot": {"action": "keep"}
+},
+"1038": {
+ "s": "AdGuard VPN 2.10.3: VPN от разработчиков AdGuard — шифрует трафик, скрывает IP-адрес, обходит блокировки, есть раздельное туннелирование по сайтам и приложениям и серверы в десятках стран; бесплатный тариф 3 ГБ в месяц, далее подписка; онлайн-установщик 0,2 МБ",
+ "f": [
+  "AdGuard VPN — сервис виртуальной частной сети от команды AdGuard. Он шифрует трафик, скрывает реальный IP-адрес, обходит блокировки сайтов и сервисов и защищает соединение в публичных Wi-Fi сетях. Собственный протокол работает поверх HTTPS, поэтому VPN труднее заблокировать, чем классические OpenVPN или WireGuard.",
+  "Удобные функции: раздельное туннелирование (исключения по сайтам и приложениям — например, российские банки и госуслуги идут напрямую, а остальное через VPN), выбор расположения серверов в десятках стран, автоподбор быстрого сервера, защита от утечек DNS, kill switch и работа без ограничений по трафику на платной подписке.",
+  "Лицензия и нюансы: бесплатный тариф даёт 3 ГБ трафика в месяц, платная подписка снимает лимит и открывает больше стран; в каталоге — онлайн-установщик adguardVPNInstaller.exe с зеркала SoftPortal (0,2 МБ), который докачивает программу. Поддерживаются Windows 7–11 (x64), интерфейс на русском; в отдельных странах установка может требовать обхода блокировок сайта AdGuard."
+ ],
+ "g": [
+  "Запустите скачанный adguardVPNInstaller.exe от имени администратора и установите программу.",
+  "Войдите в аккаунт AdGuard или зарегистрируйте новый (бесплатный тариф доступен сразу).",
+  "На главном экране нажмите кнопку подключения — программа сама подберёт быстрый сервер.",
+  "В списке «Расположение» выберите нужную страну или город, если автоподбор не подходит.",
+  "В «Исключениях» настройте раздельное туннелирование: укажите сайты и приложения, которые должны работать без VPN.",
+  "Во вкладке «Настройки» включите Kill Switch и защиту от утечек DNS, при необходимости выберите протокол.",
+  "Следите за остатком трафика в профиле на бесплатном тарифе (3 ГБ в месяц) или оформите подписку для безлимита."
+ ],
+ "es": "AdGuard VPN 2.10.3: a VPN from the AdGuard developers — encrypts traffic, hides your IP, bypasses blocks, offers split tunnelling by websites and apps and servers in dozens of countries; free plan is 3 GB per month, then a subscription; 0.2 MB online installer",
+ "ef": [
+  "AdGuard VPN is a virtual private network service from the AdGuard team. It encrypts traffic, hides your real IP address, bypasses blocks on websites and services and protects connections on public Wi-Fi. Its own protocol runs over HTTPS, making the VPN harder to block than classic OpenVPN or WireGuard.",
+  "Useful features: split tunnelling (exclusions by website and app — for example local banking and government sites go direct while the rest goes through the VPN), server locations in dozens of countries, automatic fastest-server selection, DNS leak protection, kill switch and unlimited traffic on a paid subscription.",
+  "Licence and caveats: the free plan provides 3 GB per month; a paid subscription lifts the cap and unlocks more countries. The catalog ships the online installer adguardVPNInstaller.exe from a SoftPortal mirror (0.2 MB) that downloads the program itself. Windows 7–11 are supported (x64), the UI is in Russian; installing in Russia may require bypassing blocks on the AdGuard site itself."
+ ],
+ "eg": [
+  "Run the downloaded adguardVPNInstaller.exe as administrator and install.",
+  "Sign in to an AdGuard account or create a new one (the free plan works right away).",
+  "On the main screen press the connect button — the app picks the fastest server automatically.",
+  "In the Location list pick the country or city you need if auto-selection does not fit.",
+  "Under Exclusions configure split tunnelling: list the websites and apps that should bypass the VPN.",
+  "In Settings enable Kill Switch and DNS leak protection and pick the protocol if needed.",
+  "Watch your remaining traffic in the profile on the free plan (3 GB per month) or subscribe for unlimited use."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 512 МБ",
+  "disk": "Около 150 МБ",
+  "extra": "Доступ в интернет; права администратора; бесплатный тариф 3 ГБ в месяц, платная подписка снимает лимит",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "512 MB or more",
+  "diskEn": "About 150 MB",
+  "extraEn": "Internet access; administrator rights; a free plan of 3 GB per month, a paid subscription lifts the cap"
+ },
+ "shot": {"action": "keep"}
+},
+"1039": {
+ "s": "Proton VPN 5.1.8: приватный VPN от швейцарской Proton — шифрование, защита от утечек DNS, технология Secure Core и бесплатный тариф без ограничения трафика; платные тарифы открывают больше стран, скорость и Stealth-протокол; 124,1 МБ",
+ "f": [
+  "Proton VPN — VPN-сервис швейцарской компании Proton AG (создатели Proton Mail). Клиент шифрует соединение, скрывает IP, блокирует утечки DNS и IPv6, имеет встроенный Kill Switch и выбор протоколов (WireGuard, OpenVPN, собственный Stealth для обхода блокировок).",
+  "Что выделяет: бесплатный тариф без ограничения трафика — редкость для VPN — с серверами в нескольких странах (США, Нидерланды, Япония, Румыния, Польша) и средней скоростью; платные тарифы VPN Plus добавляют десятки стран, высокую скорость, Secure Core (трафик идёт через несколько серверов в «приватных» странах), P2P, Tor и выделенные IP.",
+  "Лицензия и нюансы: freemium — базовый функционал бесплатен, расширенный по подписке; в каталоге установщик ProtonVPN_v5.1.8_x64.exe с зеркала SoftPortal. Для регистрации нужен аккаунт Proton; поддерживаются Windows 7–11 (x64), интерфейс на русском."
+ ],
+ "g": [
+  "Запустите скачанный ProtonVPN_v5.1.8_x64.exe от имени администратора и установите программу.",
+  "Зарегистрируйте аккаунт Proton или войдите в существующий.",
+  "Нажмите «Быстрое подключение» (Quick connect) — программа выберет сервер в одной из бесплатных стран.",
+  "Для выбора конкретной страны откройте список стран и щёлкните по серверу; в платной подписке доступны все локации.",
+  "В настройках выберите протокол (Smart — авто, WireGuard, OpenVPN, Stealth при блокировках) и включите Kill Switch.",
+  "При необходимости настройте раздельное туннелирование (Split Tunneling), чтобы часть приложений работала без VPN.",
+  "Проверьте IP на странице Proton в браузере — он должен смениться на страну выбранного сервера."
+ ],
+ "es": "Proton VPN 5.1.8: a private VPN from Swiss Proton — encryption, DNS leak protection, the Secure Core technology and a free plan with no traffic limit; paid plans unlock more countries, speed and the Stealth protocol; 124.1 MB",
+ "ef": [
+  "Proton VPN is a VPN service by the Swiss company Proton AG (makers of Proton Mail). The client encrypts the connection, hides your IP, blocks DNS and IPv6 leaks, includes a Kill Switch and offers protocol choice (WireGuard, OpenVPN and its own Stealth for bypassing blocks).",
+  "What stands out: a free plan with no traffic limit — rare among VPNs — with servers in several countries (USA, Netherlands, Japan, Romania, Poland) at medium speed; paid VPN Plus plans add dozens of countries, high speed, Secure Core (traffic routed through several servers in privacy-friendly countries), P2P, Tor and dedicated IPs.",
+  "Licence and caveats: freemium — the basic set is free, extended features need a subscription; the catalog ships the ProtonVPN_v5.1.8_x64.exe installer from a SoftPortal mirror. A Proton account is required; Windows 7–11 are supported (x64), with a Russian interface."
+ ],
+ "eg": [
+  "Run the downloaded ProtonVPN_v5.1.8_x64.exe as administrator and install.",
+  "Register a Proton account or sign in to an existing one.",
+  "Click Quick connect — the app picks a server in one of the free countries.",
+  "To pick a specific country open the country list and click a server; paid plans unlock every location.",
+  "In settings choose the protocol (Smart auto, WireGuard, OpenVPN, Stealth for strict blocks) and enable Kill Switch.",
+  "Optionally configure Split Tunneling so certain apps bypass the VPN.",
+  "Check your IP on a Proton page in the browser — it should now show the server's country."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 1 ГБ",
+  "disk": "Около 400 МБ",
+  "extra": "Доступ в интернет; права администратора; аккаунт Proton; бесплатный тариф без лимита трафика, платные тарифы расширяют возможности",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "1 GB or more",
+  "diskEn": "About 400 MB",
+  "extraEn": "Internet access; administrator rights; a Proton account; a free plan with no traffic limit, paid plans add features"
+ },
+ "shot": {"action": "keep"}
+},
+"1040": {
+ "s": "1.1.1.1 + WARP 2026.9.4083.0 (Cloudflare): бесплатный шифрованный DNS 1.1.1.1 и VPN-режим WARP на протоколе WireGuard — ускоряет и шифрует соединение, защищает трафик в публичных Wi-Fi; WARP+ — платное ускорение; 65,4 МБ",
+ "f": [
+  "1.1.1.1 + WARP — бесплатное приложение Cloudflare, объединяющее два сервиса: быстрый публичный DNS 1.1.1.1 с шифрованием запросов (DNS-over-HTTPS/TLS) и WARP — упрощённый VPN на протоколе WireGuard, который шифрует весь трафик и защищает данные в открытых Wi-Fi сетях.",
+  "Зачем нужно: DNS-режим ускоряет открытие сайтов и не даёт провайдеру видеть, какие домены вы запрашиваете; режим WARP (режим 1.1.1.1 с WARP) скрывает IP-адрес от сайтов, шифрует соединение и нередко ускоряет загрузку, а также обходит блокировки отдельных сайтов у провайдера. Режим «1.1.1.1 для семей» блокирует контент для взрослых и вредоносные сайты.",
+  "Лицензия и нюансы: базовые режимы бесплатны; WARP+ и WARP+ Unlimited — платная подписка, добавляющая приоритетную маршрутизацию через сеть Argo. Сервис — не полноценный геолокационный VPN: выбрать страну нельзя, IP будет менять на ближайший узел Cloudflare. Версия в каталоге — 2026.9.4083.0; Windows 7–11 (x64), интерфейс на русском."
+ ],
+ "g": [
+  "Запустите скачанный установщик Cloudflare WARP и дождитесь установки; примите соглашение.",
+  "На первом экране включите переключатель — соединение установится через ближайший сервер Cloudflare.",
+  "Чтобы использовать только DNS, перейдите «Настройки → Настройки подключения» и выберите «1.1.1.1» (DNS only).",
+  "Режим «1.1.1.1 с WARP» включает и DNS, и шифрование трафика — выберите его для защиты в Wi-Fi.",
+  "Если сайт не открывается, переключитесь в режим «Только WARP» (без фильтрации DNS).",
+  "Проверьте IP на сайте Cloudflare — адрес должен измениться на ближайший к вам узел сети Cloudflare.",
+  "Для ускорения оформите WARP+ в «Настройках → Учётная запись», бесплатный режим работает без ограничений по трафику."
+ ],
+ "es": "1.1.1.1 + WARP 2026.9.4083.0 (Cloudflare): free encrypted DNS 1.1.1.1 plus the WARP VPN mode on WireGuard — faster and encrypted connections, traffic protection on public Wi-Fi; WARP+ is paid acceleration; 65.4 MB",
+ "ef": [
+  "1.1.1.1 + WARP is a free Cloudflare app combining two services: the fast public DNS 1.1.1.1 with encrypted queries (DNS-over-HTTPS/TLS) and WARP, a simplified WireGuard-based VPN that encrypts all traffic and protects data on open Wi-Fi.",
+  "What it is for: DNS mode speeds up website opening and stops your ISP from seeing which domains you query; WARP mode hides your IP from sites, encrypts the connection, often speeds up loading and bypasses some provider blocks. The “1.1.1.1 for Families” mode blocks adult content and malicious sites.",
+  "Licence and caveats: the base modes are free; WARP+ and WARP+ Unlimited are paid subscriptions adding priority routing through the Argo network. It is not a full location-based VPN: you cannot choose a country, the IP changes to the nearest Cloudflare node. The catalog version is 2026.9.4083.0; Windows 7–11 (x64), with a Russian interface."
+ ],
+ "eg": [
+  "Run the downloaded Cloudflare WARP installer and finish setup; accept the agreement.",
+  "Flip the switch on the first screen — the connection is established through the nearest Cloudflare server.",
+  "To use DNS only go to Settings → Connection settings and pick “1.1.1.1” (DNS only).",
+  "The “1.1.1.1 with WARP” mode enables both DNS and traffic encryption — pick it for public Wi-Fi protection.",
+  "If a site fails to open switch to “WARP only” mode (no DNS filtering).",
+  "Check your IP on a Cloudflare page — it should change to the Cloudflare node closest to you.",
+  "For speed-up subscribe to WARP+ under Settings → Account; the free mode has no traffic limits."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 512 МБ",
+  "disk": "Около 200 МБ",
+  "extra": "Доступ в интернет; права администратора; бесплатный тариф без ограничений трафика, WARP+ — по подписке",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "512 MB or more",
+  "diskEn": "About 200 MB",
+  "extraEn": "Internet access; administrator rights; a free plan without traffic limits, WARP+ is a subscription"
+ },
+ "shot": {"action": "keep"}
+},
+"1041": {
+ "s": "Download Master 7.3: многопоточный загрузчик файлов — докачка после обрыва связи, планировщик, перехват ссылок в браузерах, загрузка по HTTP/FTP/HTTPS, разбиение файла на потоки и встроенный мини-браузер; бесплатно, интерфейс на русском; 9,2 МБ",
+ "f": [
+  "Download Master от WestByte — классический русскоязычный менеджер загрузок: разбивает файл на несколько потоков и качает части одновременно, возобновляет загрузку после обрыва связи или перезагрузки компьютера, поддерживает HTTP, HTTPS и FTP, а также протоколы с авторизацией.",
+  "Возможности: интеграция во все популярные браузеры (Chrome, Firefox, Edge, Opera и другие) для перехвата ссылок и видео, планировщик загрузок по расписанию, ограничение скорости, категории файлов, докачка по расписанию, встроенный мини-браузер и поиск файлов по зеркалам, автоотключение компьютера после завершения загрузки.",
+  "Лицензия и нюансы: программа бесплатная, но её развивает небольшая команда, а интерфейс содержит рекламные блоки и предложения партнёрских программ; для стабильной работы отключите ненужные предложения в мастере установки. Версия в каталоге — 7.3 (ссылка на зеркало SoftPortal, файл dmaster.exe); поддерживаются Windows 7–11, интерфейс на русском."
+ ],
+ "g": [
+  "Запустите скачанный dmaster.exe и пройдите установку, снимая галочки с дополнительных предложений.",
+  "После запуска мастера выберите интеграцию с браузерами (Chrome, Firefox, Edge), чтобы перехватывать ссылки.",
+  "В настройках укажите папку для загрузок, количество потоков (например, 4–8) и максимальную скорость при необходимости.",
+  "Для загрузки файла просто перетащите ссылку в окно Download Master или нажмите «Добавить загрузку».",
+  "Если загрузка оборвалась, нажмите «Продолжить» — файл докачается с места обрыва.",
+  "В «Планировщике» настройте расписание и автоотключение компьютера после завершения всех загрузок.",
+  "Проверьте раздел «Категории», чтобы файлы раскладывались по папкам автоматически."
+ ],
+ "es": "Download Master 7.3: a multi-threaded download manager — resume after connection loss, a scheduler, link capture in browsers, HTTP/FTP/HTTPS downloads, splitting files into streams and a built-in mini browser; free, Russian UI; 9.2 MB",
+ "ef": [
+  "Download Master by WestByte is a classic Russian-language download manager: it splits a file into several streams and downloads parts simultaneously, resumes downloads after a dropped connection or reboot, and supports HTTP, HTTPS and FTP, including authenticated protocols.",
+  "Features: integration with popular browsers (Chrome, Firefox, Edge, Opera and others) to capture links and videos, a download scheduler, speed limits, file categories, scheduled resume, a built-in mini browser and mirror search, and shutting down the PC after downloads finish.",
+  "Licence and caveats: the program is free, but it is maintained by a small team and the UI contains ad blocks and partner offers; untick unneeded offers in the setup wizard. The catalog version is 7.3 (link to a SoftPortal mirror, file dmaster.exe); Windows 7–11 are supported, the UI is in Russian."
+ ],
+ "eg": [
+  "Run the downloaded dmaster.exe and complete setup, unticking extra offers.",
+  "In the first-run wizard enable browser integration (Chrome, Firefox, Edge) to capture links.",
+  "In settings pick the download folder, the number of streams (say 4–8) and a speed limit if needed.",
+  "To download a file just drag a link into the Download Master window or click “Add download”.",
+  "If a download breaks click “Resume” — the file continues from the break point.",
+  "In the Scheduler set a timetable and automatic shutdown after all downloads finish.",
+  "Check the Categories section so files are sorted into folders automatically."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x86 и x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 256 МБ",
+  "disk": "Около 50 МБ плюс место под загрузки",
+  "extra": "Доступ в интернет; права администратора для интеграции с браузерами; бесплатно, в интерфейсе есть реклама и предложения",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "256 MB or more",
+  "diskEn": "About 50 MB plus space for downloads",
+  "extraEn": "Internet access; administrator rights for browser integration; free, the UI shows ads and offers"
+ },
+ "shot": {"action": "keep"}
+},
+"1042": {
+ "s": "MediaGet 3.01.4350: загрузчик и медиакаталог — поиск музыки, видео и фильмов по каталогу, загрузка с докачкой и встроенным плеером; бесплатно, но с навязчивыми предложениями и рекламой; 3,1 МБ",
+ "f": [
+  "MediaGet — русскоязычный «медиакаталог с загрузчиком»: в одном окне ищет фильмы, музыку, видео и программы по каталогу сервиса, скачивает файлы с докачкой и проигрывает их встроенным плеером. Рассчитан на пользователей, которым нужен простой поиск и загрузка медиа без браузера.",
+  "Возможности: поиск по каталогу и категориям (фильмы, сериалы, музыка, игры и программы), загрузка с несколькими потоками и докачкой, просмотр видео и прослушивание музыки во встроенном плеере, история загрузок, интеграция с браузером для перехвата медиафайлов.",
+  "Честно о минусах: MediaGet давно известна навязчивыми установками — мастер предлагает дополнительные программы и рекламу, поэтому снимайте галочки; сам каталог неоднократно критиковали за распространение нелицензионного контента, а качество выдаваемых ссылок и наличие файлов зависит от сторонних источников. Версия в каталоге — 3.01.4350 (ссылка на зеркало SoftPortal); поддерживаются Windows 7–11, интерфейс на русском."
+ ],
+ "g": [
+  "Запустите скачанный MediaGet_install.exe и на всех экранах мастера снимите галочки с дополнительных программ и рекламных предложений.",
+  "Установите программу, отменив смену стартовой страницы браузера, если такое предложение появится.",
+  "Запустите MediaGet и в строке поиска введите название фильма, песни или программы.",
+  "Выберите подходящий результат из каталога и нажмите «Скачать» (или «Смотреть» для онлайн-просмотра).",
+  "Следите за загрузкой во вкладке «Загрузки»: при обрыве нажмите «Продолжить».",
+  "Откройте скачанный файл во встроенном плеере или через кнопку папки — перейдите к файлу на диске.",
+  "Если программа слишком навязчива, удалите её через «Программы и компоненты» — для загрузок лучше подойдут Download Master или qBittorrent."
+ ],
+ "es": "MediaGet 3.01.4350: a downloader and media catalogue — search music, videos and movies in a catalogue, download with resume and a built-in player; free, but with pushy offers and ads; 3.1 MB",
+ "ef": [
+  "MediaGet is a Russian-language “media catalogue with a downloader”: one window searches films, music, videos and apps in the service's catalogue, downloads files with resume and plays them in a built-in player. It targets users who want simple media search and downloads without a browser.",
+  "Features: catalogue and category search (films, TV series, music, games and software), multi-stream downloads with resume, video playback and music listening in the built-in player, download history and browser integration for capturing media files.",
+  "Honest drawbacks: MediaGet has long been known for pushy installs — its wizard offers extra programs and ads, so untick everything; the catalogue itself has been repeatedly criticised for distributing unlicensed content, and link quality and availability depend on third-party sources. The catalog version is 3.01.4350 (link to a SoftPortal mirror); Windows 7–11 are supported, the UI is in Russian."
+ ],
+ "eg": [
+  "Run the downloaded MediaGet_install.exe and untick extra programs and ad offers on every wizard screen.",
+  "Install the program, declining any offer to change your browser homepage.",
+  "Launch MediaGet and type a film, song or app title into the search box.",
+  "Pick a matching catalogue result and click “Download” (or “Watch” for online viewing).",
+  "Track the job in the Downloads tab: on a break click “Resume”.",
+  "Open the downloaded file in the built-in player or use the folder button to locate it on disk.",
+  "If the program feels too intrusive uninstall it via Programs and Features — Download Master or qBittorrent are better downloaders."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x86 и x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 512 МБ",
+  "disk": "Около 100 МБ плюс место под загрузки",
+  "extra": "Доступ в интернет; права администратора; бесплатно, в мастере установки снимайте галочки дополнительного ПО",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "512 MB or more",
+  "diskEn": "About 100 MB plus space for downloads",
+  "extraEn": "Internet access; administrator rights; free, untick extra software in the setup wizard"
+ },
+ "shot": {"action": "keep"}
+}
+}

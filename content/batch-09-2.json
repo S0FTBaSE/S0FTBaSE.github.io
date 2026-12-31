@@ -1,0 +1,346 @@
+{
+"879": {
+ "s": "WindowTabs: вкладки в стиле браузера для любых окон Windows — группировка окон из разных программ (по приложению, заголовку, классу, командной строке), переключение кликом, колесом, жестами и Alt+Tab, split view, рабочие пространства, командная палитра",
+ "f": [
+  "WindowTabs (leafOfTree/WindowTabs) — бесплатное приложение с открытым кодом (лицензия в репозитории; сайт windowtabs.app): «WindowTabs brings browser-style tabs for your desktop windows» — группируйте окна любых программ и переключайтесь между ними кликом или горячей клавишей.",
+  "Возможности (по README, v2026.11.20): гибкая группировка по приложению, заголовку, классу окна или командной строке с правилами сразу для нескольких программ; переключение горячими клавишами, колесом мыши, жестами, поиском по окнам и заменой Alt+Tab; split view — окна рядом или стопкой внутри группы; командная палитра для действий и настроек; групповая правка — выделение, перемещение и закрытие нескольких вкладок; рабочие пространства — сохранение групп и позиций окон с восстановлением и запуском недостающих программ.",
+  "WindowTabs.exe (2026.11.20, 5,36 МБ, Windows 10/11 x64 — один exe, живёт в системном трее). Права администратора не нужны; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте WindowTabs.exe со страницы релизов GitHub (leafOfTree/WindowTabs) и запустите — установка не нужна.",
+  "Приложение появится в системном трее; наведите на панель вкладок и нажмите «+», чтобы открыть ещё одно окно текущей программы.",
+  "Правой кнопкой по «+» найдите существующее окно по заголовку или имени программы и добавьте его в группу.",
+  "В настройках задайте правила группировки (по приложению, заголовку, классу, командной строке) и способы переключения.",
+  "Используйте горячие клавиши, колесо мыши, жесты, поиск по окнам или замену Alt+Tab; попробуйте split view.",
+  "Сохраняйте группы и позиции окон как рабочие пространства; открывайте командную палитру для быстрых действий."
+ ],
+ "es": "WindowTabs: browser-style tabs for any Windows desktop windows — group windows from different apps (by app, title, class, command line), switch by click, wheel, gestures and Alt+Tab, split view, workspaces, command palette",
+ "ef": [
+  "WindowTabs (leafOfTree/WindowTabs) is a free open-source (licence in repo; website windowtabs.app) app: WindowTabs brings browser-style tabs for your desktop windows — group windows from any apps and switch between them with a click or a shortcut.",
+  "Features (per README, v2026.11.20): flexible grouping by app, title, window class or command line with rules spanning multiple apps; switching via hotkeys, mouse wheel, gestures, window search and an Alt+Tab replacement; split view — windows side by side or stacked within a group; a command palette for actions and settings; group editing — select, move and close multiple tabs; workspaces — save groups and window positions and restore them, launching missing apps.",
+  "WindowTabs.exe (2026.11.20, 5.36 MB, Windows 10/11 x64, single exe, lives in the system tray). No admin rights; English UI."
+ ],
+ "eg": [
+  "Download WindowTabs.exe from the GitHub releases page (leafOfTree/WindowTabs) and run it: no installation needed.",
+  "The app sits in the system tray; hover over the tab bar and click + to open another window of the current app.",
+  "Right-click + to find an existing window by title or app name and add it to the group.",
+  "In Settings set grouping rules (by app, title, class, command line) and switching methods.",
+  "Use hotkeys, the mouse wheel, gestures, window search or the Alt+Tab replacement; try split view.",
+  "Save groups and window positions as workspaces; open the command palette for quick actions."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "200 МБ (рекомендуется 512 МБ)",
+  "disk": "50 МБ свободного места",
+  "extra": "Права администратора не нужны; интернет не нужен; интерфейс английский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "200 MB (512 MB recommended)",
+  "diskEn": "50 MB free space",
+  "extraEn": "No admin rights; no internet needed; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"880": {
+ "s": "MifareOneTool (M1T): графическая утилита для карт Mifare Classic под Windows — работа с дампами, секторами и ключами; проект больше не обновляется; интерфейс китайский",
+ "f": [
+  "MifareOneTool (xcicode/MifareOneTool) — бесплатная GUI-утилита с открытым кодом (лицензия в репозитории): «A GUI Mifare Classic tool on Windows» — работа с картами Mifare Classic 1K/4K.",
+  "Возможности (по репозиторию): графическая оболочка для операций с Mifare Classic — чтение и анализ дампа, работа с секторами и ключами, встроенные функции восстановления ключей (по README); авторы отмечают, что из-за занятости проект больше не обновляется.",
+  "M1T-Release.zip (1.7.0, 3,68 МБ, Windows 10/11 x64). Нужен совместимый RFID-ридер (по README); используйте только на своих картах и с разрешения владельца; интерфейс китайский."
+ ],
+ "g": [
+  "Скачайте M1T-Release.zip со страницы релизов GitHub (xcicode/MifareOneTool) и распакуйте в отдельную папку.",
+  "Подключите совместимый RFID/NFC-ридер (по README репозитория).",
+  "Запустите M1T и укажите устройство и порт в настройках.",
+  "Выполните чтение карты или загрузите дамп; просмотрите секторы, ключи и данные.",
+  "Для своих карт при необходимости используйте встроенные функции восстановления ключей и редактирования дампа.",
+  "Помните, что проект больше не обновляется; применяйте только к собственным картам и законным задачам."
+ ],
+ "es": "MifareOneTool (M1T): a GUI tool for Mifare Classic cards on Windows — dumps, sectors and keys; the project is no longer updated; Chinese UI",
+ "ef": [
+  "MifareOneTool (xcicode/MifareOneTool) is a free open-source (licence in repo) GUI tool: A GUI Mifare Classic tool on Windows — working with Mifare Classic 1K/4K cards.",
+  "Features (per repository): a graphical shell for Mifare Classic operations — reading and analysing dumps, working with sectors and keys, built-in key recovery functions (per README); the authors note that the project is no longer updated.",
+  "M1T-Release.zip (1.7.0, 3.68 MB, Windows 10/11 x64). A compatible RFID reader is required (per README); use it only on your own cards and with the owner's permission; Chinese UI."
+ ],
+ "eg": [
+  "Download M1T-Release.zip from the GitHub releases page (xcicode/MifareOneTool) and unpack it into a separate folder.",
+  "Connect a compatible RFID/NFC reader (per the repository README).",
+  "Run M1T and select the device and port in the settings.",
+  "Read a card or load a dump; inspect sectors, keys and data.",
+  "For your own cards use the built-in key recovery and dump editing functions if needed.",
+  "Remember the project is no longer updated; use it only on your own cards and for lawful tasks."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "100 МБ (рекомендуется 256 МБ)",
+  "disk": "50 МБ свободного места",
+  "extra": "Совместимый RFID-ридер (по README); только свои карты; проект не обновляется; интерфейс китайский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "100 MB (256 MB recommended)",
+  "diskEn": "50 MB free space",
+  "extraEn": "A compatible RFID reader (per README); your own cards only; project unmaintained; Chinese UI"
+ },
+ "shot": {"action": "keep"}
+},
+"881": {
+ "s": "WinUtil CN: китайская локализация Windows Utility от Chris Titus Tech — управление программами через WinGet и Chocolatey, оптимизация системы с историей и откатом, настройка обновлений, правка Windows 10/11 ISO и запись на USB",
+ "f": [
+  "WinUtil CN (yasewang1337-svg/winutil-cn) — бесплатная утилита с открытым кодом (лицензия в репозитории): китайская локализация и доработка Windows Utility от Chris Titus Tech для Windows 10/11.",
+  "Возможности (по README): программный менеджер — детект установленного, фильтр по результатам и выбранному списку, поиск по названию, назначению или ID пакета, установка через WinGet и Chocolatey; оптимизация — базовые, стандартные и продвинутые схемы с проверкой и откатом поддерживаемых настроек реестра и служб по истории; системные инструменты Windows; настройка обновлений (восстановить, отложить, отключить) — в рамках политик инструмента; образы Windows — чтение версий из официального ISO Windows 10/11 x64, изменения и экспорт ISO или запись на USB; экспорт и импорт списков и история изменений; тёмная и светлая темы с золотыми акцентами, Ctrl+F — поиск, Esc — очистка.",
+  "WinUtil-CN.exe (cn-2026.10.13-40, 854 КБ, Windows 10/11 x64 — один exe). Требует интернет для загрузки пакетов и обновлений и прав администратора для системных изменений; создавайте точку восстановления перед оптимизациями; интерфейс китайский."
+ ],
+ "g": [
+  "Скачайте WinUtil-CN.exe со страницы релизов GitHub (yasewang1337-svg/winutil-cn) и запустите от имени администратора.",
+  "Сделайте точку восстановления системы перед любыми оптимизациями.",
+  "Откройте страницу управления программами, отметьте нужные приложения и установите их через WinGet или Chocolatey.",
+  "На странице оптимизации выберите базовую, стандартную или продвинутую схему, проверьте список и примените; при необходимости откатите изменения по истории.",
+  "Для настройки обновлений выберите режим (восстановить, отложить, отключить) в рамках политик инструмента.",
+  "Для образов откройте официальный ISO Windows 10/11 x64, измените и экспортируйте ISO или запишите на USB; списки настроек можно экспортировать и импортировать."
+ ],
+ "es": "WinUtil CN: a Chinese-localised fork of Chris Titus Tech's Windows Utility — program management via WinGet and Chocolatey, system tweaks with history and rollback, update settings, Windows 10/11 ISO editing and USB writing",
+ "ef": [
+  "WinUtil CN (yasewang1337-svg/winutil-cn) is a free open-source (licence in repo) utility: a Chinese localisation and fork of Chris Titus Tech's Windows Utility for Windows 10/11.",
+  "Features (per README): a program manager — detect installed apps, filter by detection results or the selected list, search by name, purpose or package ID, install via WinGet and Chocolatey; system tweaks — basic, standard and advanced schemes with review and rollback of supported registry and service settings from history; Windows admin tools; update settings (restore, defer, disable) within the tool's policies; Windows images — read editions from an official Windows 10/11 x64 ISO, modify and export an ISO or write a USB stick; export and import of lists and change history; dark and light themes with gold accents, Ctrl+F search, Esc to clear.",
+  "WinUtil-CN.exe (cn-2026.10.13-40, 854 KB, Windows 10/11 x64, single exe). Needs internet for packages and updates and admin rights for system changes; create a restore point before tweaking; Chinese UI."
+ ],
+ "eg": [
+  "Download WinUtil-CN.exe from the GitHub releases page (yasewang1337-svg/winutil-cn) and run it as administrator.",
+  "Create a System Restore point before any tweaks.",
+  "Open the program management page, tick the apps you need and install them via WinGet or Chocolatey.",
+  "On the tweaks page pick a basic, standard or advanced scheme, review the list and apply it; roll back from history if needed.",
+  "For updates choose a mode (restore, defer, disable) within the tool's policies.",
+  "For images open an official Windows 10/11 x64 ISO, modify it and export the ISO or write a USB stick; setting lists can be exported and imported."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "300 МБ (рекомендуется 512 МБ)",
+  "disk": "200 МБ + место под ISO",
+  "extra": "Права администратора; интернет для WinGet/Chocolatey и ISO; точка восстановления перед оптимизациями; интерфейс китайский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "300 MB (512 MB recommended)",
+  "diskEn": "200 MB + room for ISOs",
+  "extraEn": "Admin rights; internet for WinGet/Chocolatey and ISOs; a restore point before tweaking; Chinese UI"
+ },
+ "shot": {"action": "keep"}
+},
+"882": {
+ "s": "BugChecker: отладочное ядро и user-mode отладчик в духе SoftICE для Windows XP–11 (x86/x64, SMP) — JavaScript-выражения QuickJS, условные точки останова, символы PDB, окно лога DbgPrint; нужна клавиатура PS/2",
+ "f": [
+  "BugChecker (vitoplantamura/BugChecker) — бесплатный отладчик с открытым кодом (лицензия в репозитории): «SoftICE-like kernel and user debugger for Windows 11» — поддерживаются Windows от XP до 11, x86 и x64, SMP-ядра и WOW64 на x64.",
+  "Возможности (по README): перехват KdSendPacket и KdReceivePacket в ядре — отладчик представлен системе как второй уровень; встроенный QuickJS (QuickJSPP): команды принимают JS-выражения (например, U rip+rax*4), свои функции в окне скриптов, условия на точках останова (Logpoints и изменение хода выполнения); поддержка PDB-символов и загрузка с сервера символов через Symbol Loader; асинхронные функции WriteReg, ReadMem, WriteMem; окно лога DbgPrint и JS-окно с подсветкой; Tab перебирает числа в hex или символы по начальным буквам; требуется клавиатура PS/2 и линейный фреймбуфер.",
+  "BcRelease.0.1.zip (0.1, 1,93 МБ, Windows XP–11 x86/x64). Версия 0.1; встроенные клавиатуры многих современных ноутбуков не подходят — нужна клавиатура PS/2; запуск на реальном ПК или в ВМ (VirtualBox, QEMU) по README; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте BcRelease.0.1.zip со страницы релизов GitHub (vitoplantamura/BugChecker) и распакуйте.",
+  "Подготовьте машину: реальный ПК с клавиатурой PS/2 и линейным фреймбуфером или ВМ (VirtualBox, QEMU) по README.",
+  "Установите отладчик в тестовой системе по разделу Installation Instructions (загрузчик и драйвер).",
+  "Загрузите Windows с отладчиком — появится консоль BugChecker.",
+  "Вводите команды с JS-выражениями (например, U rip+rax*4), задавайте точки останова с условиями; для символов подключите PDB или Symbol Loader.",
+  "Смотрите окно лога DbgPrint и окно JS-скриптов; для асинхронных операций используйте WriteReg, ReadMem, WriteMem."
+ ],
+ "es": "BugChecker: a SoftICE-like kernel and user-mode debugger for Windows XP–11 (x86/x64, SMP) — QuickJS JavaScript expressions, conditional breakpoints, PDB symbols, a DbgPrint log window; a PS/2 keyboard is required",
+ "ef": [
+  "BugChecker (vitoplantamura/BugChecker) is a free open-source (licence in repo) debugger: SoftICE-like kernel and user debugger for Windows 11 — it supports Windows from XP to 11, x86 and x64, SMP kernels and WOW64 processes on x64.",
+  "Features (per README): it intercepts KdSendPacket and KdReceivePacket in the kernel, presenting itself as a second-level debugger; built-in QuickJS (QuickJSPP): commands accept JS expressions (for example U rip+rax*4), custom functions in the script window, breakpoint conditions (Logpoints and execution flow changes); PDB symbol support with Symbol Loader downloading from a symbol server; async functions WriteReg, ReadMem, WriteMem; a DbgPrint log window and a JS window with syntax highlighting; Tab cycles hex numbers or symbols by prefix; a PS/2 keyboard and a linear framebuffer are required.",
+  "BcRelease.0.1.zip (0.1, 1.93 MB, Windows XP–11 x86/x64). Version 0.1; the built-in keyboards of many modern laptops do not work — a PS/2 keyboard is needed; run on bare metal or in a VM (VirtualBox, QEMU) per README; English UI."
+ ],
+ "eg": [
+  "Download BcRelease.0.1.zip from the GitHub releases page (vitoplantamura/BugChecker) and unpack it.",
+  "Prepare the machine: a real PC with a PS/2 keyboard and a linear framebuffer, or a VM (VirtualBox, QEMU) per README.",
+  "Install the debugger in the test system following the Installation Instructions (loader and driver).",
+  "Boot Windows with the debugger: the BugChecker console appears.",
+  "Type commands with JS expressions (for example U rip+rax*4) and set conditional breakpoints; for symbols attach PDB files or use Symbol Loader.",
+  "Watch the DbgPrint log window and the JS script window; use WriteReg, ReadMem and WriteMem for async operations."
+ ],
+ "spec": {
+  "os": "Windows XP–11 (x86 и x64)",
+  "bit": "x86 / x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "512 МБ (рекомендуется 1 ГБ)",
+  "disk": "20 МБ свободного места",
+  "extra": "Клавиатура PS/2 и линейный фреймбуфер (встроенные клавиатуры ноутбуков часто не подходят); тестовая ВМ или ПК; права администратора; интерфейс английский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "512 MB (1 GB recommended)",
+  "diskEn": "20 MB free space",
+  "extraEn": "A PS/2 keyboard and a linear framebuffer (laptop built-in keyboards often do not work); a test VM or PC; admin rights; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"883": {
+ "s": "Win11DisableOrRestoreRoundedCorners: выключает скруглённые углы окон в Windows 11 холодным патчем uDWM.dll — запустили и выключили, запустили ещё раз и вернули; нужно одно окно dwm.exe и интернет для скачивания символов",
+ "f": [
+  "Win11DisableOrRestoreRoundedCorners (valinet/Win11DisableRoundedCorners) — бесплатная утилита с открытым кодом (лицензия в репозитории): «A simple utility that cold patches the Desktop Window Manager (uDWM.dll) in order to disable window rounded corners in Windows 11».",
+  "Как работает (по README): холодно патчит uDWM.dll (проверено на сборке 22000.194); для патча нужен интернет — скачиваются символы uDWM.dll; во время работы временно кладёт uDWM.dll и uDWM.pdb в свою папку; оригинал сохраняется как uDWM_win11drc.bak в %windir%\\System32; повторный запуск возвращает скругления; после удаления рекомендуется выполнить sfc /scannow.",
+  "Win11DisableOrRestoreRoundedCorners.exe (1.0.0.3, 150 КБ, Windows 11 x64). Запускать лучше из отдельной папки и от имени администратора; убедитесь, что запущен только один процесс dwm.exe (без RDP-сессий); используйте на свой риск и сначала сделайте копию uDWM.dll; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте Win11DisableOrRestoreRoundedCorners.exe со страницы релизов GitHub (valinet/Win11DisableRoundedCorners) и положите в отдельную папку.",
+  "Убедитесь, что запущен только один процесс dwm.exe (не подключайтесь через удалённый рабочий стол).",
+  "Сделайте копию %windir%\\System32\\uDWM.dll и точку восстановления на всякий случай.",
+  "Запустите утилиту от имени администратора при наличии интернета — она скачает символы и пропатчит uDWM.dll.",
+  "Перезапустите dwm или выйдите из сеанса, чтобы скругления исчезли.",
+  "Чтобы вернуть скругления, запустите утилиту ещё раз; после удаления выполните sfc /scannow в командной строке администратора."
+ ],
+ "es": "Win11DisableOrRestoreRoundedCorners: disables rounded window corners in Windows 11 by cold-patching uDWM.dll — run once to disable, run again to restore; needs a single dwm.exe process and internet for symbols",
+ "ef": [
+  "Win11DisableOrRestoreRoundedCorners (valinet/Win11DisableRoundedCorners) is a free open-source (licence in repo) utility: A simple utility that cold patches the Desktop Window Manager (uDWM.dll) in order to disable window rounded corners in Windows 11.",
+  "How it works (per README): it cold-patches uDWM.dll (tested on build 22000.194); internet is required while patching to download symbols for uDWM.dll; it temporarily places uDWM.dll and uDWM.pdb into its own directory; the original is backed up as uDWM_win11drc.bak in %windir%\\System32; running it again restores rounded corners; after uninstalling run sfc /scannow.",
+  "Win11DisableOrRestoreRoundedCorners.exe (1.0.0.3, 150 KB, Windows 11 x64). Best run from a separate folder and as administrator; make sure only one dwm.exe process is running (no RDP sessions); use at your own risk and back up uDWM.dll first; English UI."
+ ],
+ "eg": [
+  "Download Win11DisableOrRestoreRoundedCorners.exe from the GitHub releases page (valinet/Win11DisableRoundedCorners) and put it in a separate folder.",
+  "Make sure only one dwm.exe process is running (do not connect over Remote Desktop).",
+  "Back up %windir%\\System32\\uDWM.dll and create a restore point just in case.",
+  "Run the utility as administrator with internet access: it downloads symbols and patches uDWM.dll.",
+  "Restart dwm or sign out so the rounded corners disappear.",
+  "To restore rounded corners run the utility again; after uninstalling run sfc /scannow in an elevated command prompt."
+ ],
+ "spec": {
+  "os": "Windows 11 (x64; проверено на сборке 22000.194)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ свободной памяти",
+  "disk": "5 МБ свободного места",
+  "extra": "Одно окно dwm.exe; интернет при патче для символов; права администратора; интерфейс английский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB of free memory",
+  "diskEn": "5 MB free space",
+  "extraEn": "A single dwm.exe process; internet while patching for symbols; admin rights; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"884": {
+ "s": "PiBot: команда ИИ-ботов на вашем компьютере — говорит, планирует и выполняет задачи в песочнице, каждый рискованный шаг ждёт вашего одобрения (даже с телефона); подключение Claude Code, Codex, Cursor, OpenCode, Antigravity; Apache-2.0",
+ "f": [
+  "PiBot (pibotspace/PiBot) — бесплатное приложение с открытым кодом (Apache-2.0) для macOS, Windows и Linux: «Tell Pi what you need. A team of AI Bots plans it and does it on your own computer, and every risky step waits for your OK, even from your phone».",
+  "Возможности (по README): безопасность по умолчанию — команды выполняются в песочнице, каждый вызов инструмента проходит через единый движок политик, каждое изменение показывается на проверку; одобрение откуда угодно — Android-приложение связывается с компьютером по сквозному шифрованию, и шаг можно одобрить с телефона; ваши агенты — Claude Code, Codex, Cursor, OpenCode и Antigravity подключаются как боты рядом с вашими в личных и групповых чатах за теми же согласованиями; без телеметрии, локальные модели через Ollama или собственные API-ключи; построено на ядре pi.",
+  "PiBot-Runner-0.3.0-win-x64.exe (0.3.0, 44,9 МБ, Windows 10/11 x64). Права администратора для установки; для локальных моделей — Ollama или собственный API-ключ; есть README на английском, китайском, японском и турецком; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте PiBot-Runner-0.3.0-win-x64.exe со страницы релизов GitHub (pibotspace/PiBot) и установите.",
+  "Подключите модель: локальную через Ollama или свой API-ключ (по README).",
+  "При желании добавьте своих агентов (Claude Code, Codex, Cursor, OpenCode, Antigravity) как ботов.",
+  "Создайте бота или групповой чат, дайте им рабочую папку и опишите задачу.",
+  "Следите за планом и проверяйте каждое рискованное действие — боты ждут вашего одобрения.",
+  "Установите Android-приложение по README, чтобы одобрять шаги с телефона через сквозное шифрование."
+ ],
+ "es": "PiBot: a team of AI bots on your own computer — it plans and does tasks in a sandbox, every risky step waits for your approval (even from your phone); brings in Claude Code, Codex, Cursor, OpenCode, Antigravity; Apache-2.0",
+ "ef": [
+  "PiBot (pibotspace/PiBot) is a free open-source (Apache-2.0) app for macOS, Windows and Linux: Tell Pi what you need. A team of AI Bots plans it and does it on your own computer, and every risky step waits for your OK, even from your phone.",
+  "Features (per README): safe by default — commands run in a sandbox, every tool call goes through one policy engine and every change is listed for review; approve from anywhere — the Android app links to your computer over an end-to-end encrypted connection and you can approve a step from the phone; bring your agents — Claude Code, Codex, Cursor, OpenCode and Antigravity join as Bots in direct and group chats behind the same approvals; no telemetry, local models via Ollama or your own API keys; built on the pi agent kernel.",
+  "PiBot-Runner-0.3.0-win-x64.exe (0.3.0, 44.9 MB, Windows 10/11 x64). Admin rights for installation; local models via Ollama or your own API key; READMEs in English, Chinese, Japanese and Turkish; English UI."
+ ],
+ "eg": [
+  "Download PiBot-Runner-0.3.0-win-x64.exe from the GitHub releases page (pibotspace/PiBot) and install it.",
+  "Connect a model: a local one via Ollama or your own API key (per README).",
+  "Optionally add your own agents (Claude Code, Codex, Cursor, OpenCode, Antigravity) as bots.",
+  "Create a bot or a group chat, give them a working folder and describe the task.",
+  "Watch the plan and review every risky action: the bots wait for your approval.",
+  "Install the Android app (per README) to approve steps from your phone over the end-to-end encrypted link."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также macOS, Linux)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый (2+ ядра)",
+  "ram": "1 ГБ (рекомендуется 2 ГБ)",
+  "disk": "500 МБ свободного места",
+  "extra": "Локальная модель через Ollama или API-ключ; права администратора для установки; Android-приложение для одобрений (по README); интерфейс английский",
+  "cpuEn": "Any x86-compatible (2+ cores)",
+  "ramEn": "1 GB (2 GB recommended)",
+  "diskEn": "500 MB free space",
+  "extraEn": "A local model via Ollama or an API key; admin rights for installation; the Android app for approvals (per README); English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"885": {
+ "s": "MCLauncher (Minecraft Windows 10 Version Launcher): установка нескольких версий Minecraft Bedrock (релизы и беты) рядом друг с другом — без переустановки игры; нужны лицензия, режим разработчика и права администратора",
+ "f": [
+  "MCLauncher (MCMrARM/mc-w10-version-launcher) — бесплатный лаунчер с открытым кодом (лицензия в репозитории): «This tool allows you to install several versions of Minecraft: Windows 10 Edition (Bedrock) side-by-side» — удобно тестировать бета-версии и релизы рядом без переустановки.",
+  "Что нужно (по README): аккаунт Microsoft с купленной Minecraft for Windows 10 в Microsoft Store; права администратора; включённый режим разработчика для установки приложений; для бета-версий — подписка на Minecraft Beta в Xbox Insider Hub; Microsoft Visual C++ Redistributable. Автор предупреждает: после перехода на GDK лаунчер стал менее надёжным, часть ошибок связана с самим Windows.",
+  "MCLauncher.zip (0.7.0, 1,92 МБ, Windows 10/11 x64 — распаковать и запустить MCLauncher.exe; при ошибке Invalid argument переместите лаунчер в путь покороче и запустите игру из него хотя бы раз). Не помогает пиратить игру; интерфейс английский."
+ ],
+ "g": [
+  "Убедитесь, что у вас есть лицензия Minecraft for Windows 10 и установлен Visual C++ Redistributable.",
+  "Включите режим разработчика в «Параметры → Для разработчиков» и подготовьте права администратора.",
+  "Для бета-версий подпишитесь на Minecraft Beta через Xbox Insider Hub.",
+  "Скачайте MCLauncher.zip со страницы релизов GitHub (MCMrARM/mc-w10-version-launcher) и распакуйте в короткий путь.",
+  "Запустите MCLauncher.exe и установите нужные версии игры.",
+  "Запускайте нужную версию из лаунчера; при ошибке Invalid argument перенесите лаунчер в более короткий путь и запустите игру из него."
+ ],
+ "es": "MCLauncher (Minecraft Windows 10 Version Launcher): install several versions of Minecraft Bedrock (releases and betas) side by side — without reinstalling the game; requires a licence, developer mode and admin rights",
+ "ef": [
+  "MCLauncher (MCMrARM/mc-w10-version-launcher) is a free open-source (licence in repo) launcher: This tool allows you to install several versions of Minecraft: Windows 10 Edition (Bedrock) side-by-side — handy for testing betas and releases without uninstalling and reinstalling.",
+  "Requirements (per README): a Microsoft account that owns Minecraft for Windows 10 in the Microsoft Store; administrator permissions; developer mode enabled for app installation; for betas a subscription to the Minecraft Beta program in Xbox Insider Hub; Microsoft Visual C++ Redistributable. The author warns that after the GDK migration the launcher became less reliable and some issues come from Windows itself.",
+  "MCLauncher.zip (0.7.0, 1.92 MB, Windows 10/11 x64 — unpack and run MCLauncher.exe; on an Invalid argument error move the launcher to a shorter path and launch the game from it at least once). It will not help pirate the game; English UI."
+ ],
+ "eg": [
+  "Make sure you own Minecraft for Windows 10 and have the Visual C++ Redistributable installed.",
+  "Enable Developer Mode in Settings, For developers, and have administrator rights ready.",
+  "For beta versions subscribe to the Minecraft Beta program via Xbox Insider Hub.",
+  "Download MCLauncher.zip from the GitHub releases page (MCMrARM/mc-w10-version-launcher) and unpack it to a short path.",
+  "Run MCLauncher.exe and install the game versions you need.",
+  "Launch the version you want from the launcher; on an Invalid argument error move the launcher to a shorter path and start the game from it."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "512 МБ (рекомендуется 1 ГБ)",
+  "disk": "100 МБ + место под версии игры",
+  "extra": "Лицензия Minecraft for Windows 10; режим разработчика; Visual C++ Redistributable; права администратора; интерфейс английский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "512 MB (1 GB recommended)",
+  "diskEn": "100 MB + room for game versions",
+  "extraEn": "A Minecraft for Windows 10 licence; developer mode; Visual C++ Redistributable; admin rights; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"886": {
+ "s": "Tablecruncher: сверхбыстрый редактор CSV для огромных файлов — открывает 2 ГБ и 16 млн строк за полминуты, встроенные JavaScript-макросы, кодировки UTF-8/UTF-16/Latin-1/Windows-1252, четыре темы; GPL v3",
+ "f": [
+  "Tablecruncher (Tablecruncher/tablecruncher) — бесплатный редактор CSV с открытым кодом (GPL v3 или новее) для macOS, Windows и Linux: «a blazing-fast CSV editor built to handle massive files with ease» — 2 ГБ с 16 млн строк открываются за десятки секунд.",
+  "Возможности (по README): работа с огромными CSV; встроенный язык макросов на JavaScript; кодировки UTF-8, UTF-16LE, UTF-16BE, Latin-1 (ISO-8859-1) и Windows-1252; четыре цветовые темы; изначально коммерческое приложение 2017 года, теперь полностью открытое.",
+  "Tablecruncher_v1.8.1_Win64_installer.exe (1.8.1, 2,71 МБ, Windows 10/11 x64). Права администратора для установки; интернет не нужен; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте Tablecruncher_v1.8.1_Win64_installer.exe со страницы релизов GitHub (Tablecruncher/tablecruncher) и установите.",
+  "Запустите Tablecruncher и откройте большой CSV-файл (File → Open).",
+  "Дождитесь загрузки — файл в сотни мегабайт открывается за секунды.",
+  "Проверьте выбор кодировки (UTF-8, UTF-16, Latin-1, Windows-1252), если символы отображаются неправильно.",
+  "Правьте ячейки и используйте встроенные JavaScript-макросы для массовых операций.",
+  "Смените цветовую тему при желании и сохраните файл в нужной кодировке."
+ ],
+ "es": "Tablecruncher: a blazing-fast CSV editor for huge files — opens 2 GB and 16 million rows in about half a minute, built-in JavaScript macros, UTF-8/UTF-16/Latin-1/Windows-1252 encodings, four themes; GPL v3",
+ "ef": [
+  "Tablecruncher (Tablecruncher/tablecruncher) is a free open-source (GPL v3 or later) CSV editor for macOS, Windows and Linux: a blazing-fast CSV editor built to handle massive files with ease — 2 GB with 16 million rows opens in tens of seconds.",
+  "Features (per README): work with huge CSV files; a built-in JavaScript macro language; encodings UTF-8, UTF-16LE, UTF-16BE, Latin-1 (ISO-8859-1) and Windows-1252; four colour themes; originally a commercial app from 2017, now fully open source.",
+  "Tablecruncher_v1.8.1_Win64_installer.exe (1.8.1, 2.71 MB, Windows 10/11 x64). Admin rights for installation; no internet needed; English UI."
+ ],
+ "eg": [
+  "Download Tablecruncher_v1.8.1_Win64_installer.exe from the GitHub releases page (Tablecruncher/tablecruncher) and install it.",
+  "Launch Tablecruncher and open a large CSV file (File, Open).",
+  "Wait for it to load: files of hundreds of megabytes open in seconds.",
+  "Check the encoding (UTF-8, UTF-16, Latin-1, Windows-1252) if characters look wrong.",
+  "Edit cells and use the built-in JavaScript macros for bulk operations.",
+  "Switch the colour theme if you like and save the file in the encoding you need."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "100 МБ (рекомендуется 256 МБ)",
+  "disk": "50 МБ + место под файлы",
+  "extra": "Права администратора для установки; интернет не нужен; интерфейс английский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "100 MB (256 MB recommended)",
+  "diskEn": "50 MB + room for files",
+  "extraEn": "Admin rights for installation; no internet needed; English UI"
+ },
+ "shot": {"action": "keep"}
+}
+}

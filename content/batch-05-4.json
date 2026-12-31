@@ -1,0 +1,1127 @@
+{
+"546": {
+ "s": "Antigravity Context Viewer: панель контекста и квот для Google Antigravity — заполнение окна, лимиты 5Ч/7Д, мультиаккаунт, токены",
+ "f": [
+  "Antigravity Context Viewer (elvisc06/Antigravity-Context-Viewer) — бесплатное приложение с открытым кодом для Windows: «context window inspector + 5H/7D quota tracker + multi-account switcher + token analytics для Google Antigravity» — наглядная панель для разработчиков, работающих в ИИ-среде Google Antigravity (агентное программирование на базе Gemini).",
+  "Возможности: инспектор контекстного окна (сколько токенов/сообщений занято в текущей сессии и что съедает больше всего), отслеживание квот 5-часового и 7-дневного лимитов (прогресс-бары и время сброса), переключатель нескольких Google-аккаунтов (какой аккаунт активен, остаток лимитов по каждому), аналитика токенов (расход по сессиям/моделям, история), уведомления о приближении лимитов и 21 язык интерфейса (включая русский).",
+  "Antigravity Context Viewer бесплатен (открытый код, лицензия в репозитории), Windows-сборка antigravity-context-viewer_1.1.99_windows_amd64.zip (1.1.99, Windows 10/11 x64, распаковать). Полезен тем, кто активно использует Antigravity и упирается в лимиты/контекст: видно, когда закончится квота и куда уходят токены. Требует установленного Google Antigravity с активными сессиями (локальные данные приложения), а для переключения аккаунтов — доступа к их учётным данным (приложение работает с локальными файлами/профилями Antigravity); неофициальный инструмент (не связан с Google) — используйте только с собственными аккаунтами и скачивайте из официального репозитория; права администратора не требуются."
+ ],
+ "g": [
+  "Скачайте antigravity-context-viewer_1.1.99_windows_amd64.zip со страницы релизов GitHub (elvisc06/Antigravity-Context-Viewer) и распакуйте в папку; запустите exe.",
+  "При первом запуске приложение найдёт локальные данные Antigravity (сессии/аккаунты); если нет — укажите путь в настройках.",
+  "Выберите язык интерфейса (русский — в списке 21 языка) и тему в настройках.",
+  "Откройте раздел «Контекст/Context»: посмотрите заполнение контекстного окна текущей сессии и вклад вклада (файлы/сообщения/инструменты).",
+  "Откройте раздел «Квоты/Quota»: посмотрите прогресс 5-часового и 7-дневного лимитов и время сброса.",
+  "Если у вас несколько аккаунтов — добавьте/подключите их в «Аккаунты/Accounts» и переключайтесь; проверьте остаток лимитов по каждому.",
+  "Включите уведомления о приближении лимита; периодически смотрите аналитику токенов; обновляйтесь через релизы (проект молодой)."
+ ],
+ "es": "Antigravity Context Viewer: context and quota panel for Google Antigravity — window fill, 5H/7D limits, multi-account, tokens",
+ "ef": [
+  "Antigravity Context Viewer (elvisc06/Antigravity-Context-Viewer) is a free open-source app for Windows: a context window inspector + 5H/7D quota tracker + multi-account switcher + token analytics for Google Antigravity — a visual panel for developers using Google's agentic coding environment (Gemini-based).",
+  "Features: a context window inspector (how many tokens/messages are used in the current session and what eats the most), 5-hour and 7-day quota tracking (progress bars and reset time), a multi-account switcher (which Google account is active, remaining limits per account), token analytics (spend per session/model, history), limit warnings and 21 UI languages (Russian included).",
+  "Antigravity Context Viewer is free (open source, licence in repo), Windows build antigravity-context-viewer_1.1.99_windows_amd64.zip (1.1.99, Windows 10/11 x64, unpack). Useful for active Antigravity users hitting limits/context: see when quota runs out and where tokens go. Needs installed Google Antigravity with local sessions; account switching uses local Antigravity files/profiles; unofficial (not affiliated with Google) — use with your own accounts only and download from the official repo; no admin rights."
+ ],
+ "eg": [
+  "Download antigravity-context-viewer_1.1.99_windows_amd64.zip from GitHub releases (elvisc06/Antigravity-Context-Viewer), unpack and run the exe.",
+  "On first start it finds local Antigravity data (sessions/accounts); if not, set the path in settings.",
+  "Choose the UI language (Russian is among 21) and theme in settings.",
+  "Open the Context section: see the context window fill of the current session and top contributors (files/messages/tools).",
+  "Open the Quota section: check the 5-hour and 7-day limits progress and reset time.",
+  "With several accounts add/connect them in Accounts and switch; check remaining limits per account.",
+  "Enable near-limit notifications; review token analytics now and then; update via releases (young project)."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "100 МБ (рекомендуется 256 МБ)",
+  "disk": "80 МБ свободного места",
+  "extra": "Установленный Google Antigravity с локальными сессиями; собственные аккаунты Google; неофициальный инструмент; права администратора не требуются; интернет не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "100 MB (256 MB recommended)",
+  "diskEn": "80 MB free space",
+  "extraEn": "Installed Google Antigravity with local sessions; your own Google accounts; unofficial tool; no admin rights; no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"547": {
+ "s": "AirPodsDesktop: AirPods на Windows — заряд батарей, обнаружение в ушах, всплывающая анимация подключения",
+ "f": [
+  "AirPodsDesktop (SpriteOvO/AirPodsDesktop) — бесплатное приложение с открытым кодом для Windows 10/11, которое добавляет к AirPods (и совместимым наушникам) функции «как на iPhone/Mac»: показывает заряд батареи наушников и кейса (в трее/всплывающем окне), определяет, надет ли наушник в ухо (in-ear detection — авто-пауза при снятии), и показывает анимацию подключения/смены режима шумоподавления.",
+  "Возможности: отображение батареи левого/правого наушника и кейса в значке трея и в окне, детектирование в/из ушей (с паузой/воспроизведением в плеерах, поддерживающих медиа-клавиши), всплывающая анимация в стиле Apple при подключении наушников, переключение режимов шумоподавления/прозрачности (если поддерживается наушниками — по возможностям), а также настройки анимации/языка и автозапуск при входе в систему.",
+  "AirPodsDesktop бесплатен (GPL-3.0), Windows-сборка AirPodsDesktop-0.7.0-win64.exe (64-бит; также win32-bridge.exe для 32-бит). Полезен владельцам AirPods (1/2/3/Pro) на Windows-ПК: видеть заряд, не заходя в телефон, и получать «нативную» анимацию. Требует Bluetooth-адаптер (BLE 4.0+ для AirPods 2+/Pro) и сопряжения AirPods с Windows; для некоторых функций (определение в ушах) нужна поддержка со стороны наушников/драйвера; неофициальное приложение (не связано с Apple) — поведение может отличаться в зависимости от модели/прошивки; права администратора для установки."
+ ],
+ "g": [
+  "Убедитесь, что Bluetooth на ПК включён и AirPods сопряжены с Windows (Параметры → Bluetooth → добавить устройство; наушники — в режиме сопряжения).",
+  "Скачайте AirPodsDesktop-0.7.0-win64.exe со страницы релизов GitHub (SpriteOvO/AirPodsDesktop) и установите; запустите приложение.",
+  "Проверьте, что наушники определены: в значке трея появятся батарея и статус; откройте окно — батарея левого/правого наушника и кейса (кейс отображается при открытой крышке/подключении).",
+  "Наденьте/снимите наушник — проверьте индикатор in-ear и авто-паузу в плеере (медиа-клавиши); при необходимости включите функцию в настройках.",
+  "Включите всплывающую анимацию при подключении (Settings → Animation/Show popup) и выберите язык/тему.",
+  "Включите автозапуск при входе в систему (Settings → Start with Windows) и закрепите значок в области уведомлений.",
+  "При проблемах: переподключите AirPods (удалить/добавить в Bluetooth), обновите прошивку через iPhone, проверьте драйвер Bluetooth; на 32-битной Windows используйте win32-bridge.exe."
+ ],
+ "es": "AirPodsDesktop: AirPods on Windows — battery levels, in-ear detection, connection animation popup",
+ "ef": [
+  "AirPodsDesktop (SpriteOvO/AirPodsDesktop) is a free open-source app for Windows 10/11 that brings iPhone/Mac-like features to AirPods (and compatible earbuds): shows battery of earbuds and case (tray/popup), detects whether an earbud is in the ear (in-ear detection — auto-pause on removal) and shows a connection/mode-switch animation.",
+  "Features: left/right/case battery in the tray icon and window, in/out-of-ear detection (pause/play via media keys in supporting players), Apple-style popup animation on connect, noise control mode switching where the earbuds support it, animation/language settings and autostart.",
+  "AirPodsDesktop is free (GPL-3.0), Windows build AirPodsDesktop-0.7.0-win64.exe (64-bit; win32-bridge.exe for 32-bit). Useful for AirPods (1/2/3/Pro) owners on Windows PCs: see the charge without the phone and get the native-looking animation. Needs a Bluetooth adapter (BLE 4.0+ for AirPods 2+/Pro) and AirPods paired with Windows; some features depend on earbud/firmware support; unofficial (not affiliated with Apple) — behaviour may vary by model/firmware; admin rights for setup."
+ ],
+ "eg": [
+  "Make sure Bluetooth is on and the AirPods are paired with Windows (Settings → Bluetooth → Add device; earbuds in pairing mode).",
+  "Download AirPodsDesktop-0.7.0-win64.exe from GitHub releases (SpriteOvO/AirPodsDesktop), install and launch it.",
+  "Check detection: battery and status appear in the tray; open the window for left/right/case battery (case shows with the lid open/connected).",
+  "Put in/remove an earbud — check the in-ear indicator and auto-pause in your player; toggle the feature in settings if needed.",
+  "Enable the connection popup animation (Settings → Animation/Show popup) and pick the language/theme.",
+  "Enable Start with Windows and pin the tray icon.",
+  "On problems: re-pair the AirPods (remove/add in Bluetooth), update firmware via iPhone, check the Bluetooth driver; on 32-bit Windows use win32-bridge.exe."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; есть win32-bridge для x86)",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ (рекомендуется 128 МБ)",
+  "disk": "30 МБ свободного места",
+  "extra": "Bluetooth-адаптер (BLE 4.0+ для AirPods 2+/Pro); сопряжённые AirPods; права администратора для установки; интернет не требуется; неофициальное приложение",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB (128 MB recommended)",
+  "diskEn": "30 MB free space",
+  "extraEn": "Bluetooth adapter (BLE 4.0+ for AirPods 2+/Pro); paired AirPods; admin rights for setup; no internet needed; unofficial app"
+ },
+ "shot": {"action": "keep"}
+},
+"548": {
+ "s": "RemoteApp Tool: создание и управление RemoteApp для RDP — публикация приложений Windows как удалённых окон",
+ "f": [
+  "RemoteApp Tool (kimmknight/remoteapptool) — бесплатная утилита с открытым кодом для Windows: «create and manage RemoteApp entries» — она превращает обычные программы Windows в RemoteApp: приложение запускается на удалённом компьютере/сервере, а пользователь видит его как отдельное окно на своём рабочем столе (через RDP), не видя весь рабочий стол целиком.",
+  "Возможности: создание RemoteApp-записей (.rdp с параметрами remoteapplicationmode, сгенерированный .rdp-файл и установщик для клиента), упаковка в MSI для распространения, настройка RDP-параметров (адрес, порт, сертификат/безопасность), управление списком RemoteApp-программ на сервере (реестр/группы), а также экспорт/импорт конфигураций и журнал. Работает совместно с Remote Desktop Services (RDS)/Windows-политиками публикации приложений.",
+  "RemoteApp Tool бесплатен (открытый код, лицензия в репозитории), Windows-сборка RemoteApp.Tool.6100.msi (6.1.0.0, Windows 10/11 x64/x86; на сервере — Windows Server/RDS). Полезен администраторам и продвинутым пользователям: опубликовать 1С/бухгалтерию/специализированную программу с сервера так, чтобы сотрудники запускали её как обычное окно (экономия лицензий/настройки рабочих мест). Требует соответствующей настройки на сервере: включённые Remote Desktop Services (служба удалённых рабочих столов), членство в группе «Remote Desktop Users», публикация через реестр/Server Manager и DNS/сертификат — а также лицензии RDS/CAL при многопользовательском сценарии; права администратора на сервере; соблюдайте лицензионные условия Microsoft/ПО."
+ ],
+ "g": [
+  "На сервере (ПК, где будут запускаться программы) включите Remote Desktop Services/удалённые рабочие столы и подготовьте учётные записи (группа Remote Desktop Users); откройте порт 3389 в брандмауэре.",
+  "Установите RemoteApp Tool (RemoteApp.Tool.6100.msi) на сервере/машине, где будете настраивать публикацию; запустите от имени администратора.",
+  "Нажмите «Add/New» → выберите программу (путь к exe, например C:\\Program Files\\App\\app.exe), задайте имя/иконку и параметры окна.",
+  "Настройте RDP-соединение: сервер (IP/имя), порт, «Use Remote Desktop Secure Settings/сертификат» — следуйте подсказкам мастера, укажите, что RemoteApp запускается с сервера.",
+  "Сохраните/сгенерируйте .rdp-файл (или MSI-установщик) для клиента и передайте его пользователю — двойной клик откроет приложение как отдельное окно после входа по логину/паролю.",
+  "Раздайте .rdp-файлы/ярлыки пользователям; при необходимости через Group Policy/реестр опубликуйте в «Пуск» клиента (RemoteApp And Desktop Connections).",
+  "Проверьте подключение с клиентского ПК: окно программы открывается без полного рабочего стола; при ошибке сертификата/входа — проверьте группу пользователей, порт и политики; соблюдайте лицензии RDS/CAL."
+ ],
+ "es": "RemoteApp Tool: create and manage RemoteApp entries for RDP — publish Windows apps as remote windows",
+ "ef": [
+  "RemoteApp Tool (kimmknight/remoteapptool) is a free open-source utility for Windows: create and manage RemoteApp entries — it turns ordinary Windows programs into RemoteApps: the app runs on a remote PC/server while the user sees it as a separate window on their desktop (over RDP), without the whole remote desktop.",
+  "Features: creating RemoteApp entries (.rdp with remoteapplicationmode, generated .rdp file and client installer), packaging into an MSI for distribution, RDP parameters (address, port, certificate/security), managing the RemoteApp list on the server (registry/groups), export/import of configs and logs. Works with Remote Desktop Services (RDS)/Windows app publishing policies.",
+  "RemoteApp Tool is free (open source, licence in repo), Windows build RemoteApp.Tool.6100.msi (6.1.0.0, Windows 10/11 x64/x86; server — Windows Server/RDS). Useful for admins/power users: publish 1C/accounting/specialised software from a server so employees launch it as a normal window. Needs server-side RDS setup (Remote Desktop Services, Remote Desktop Users group, publishing via registry/Server Manager, DNS/certificate) and RDS CAL licensing for multi-user; admin rights on the server; follow Microsoft/software licences."
+ ],
+ "eg": [
+  "On the server (PC hosting the apps) enable Remote Desktop Services and prepare accounts (Remote Desktop Users group); open port 3389 in the firewall.",
+  "Install RemoteApp Tool (RemoteApp.Tool.6100.msi) on the server/PC where you publish; run as administrator.",
+  "Press Add/New → pick the program (exe path, e.g. C:\\Program Files\\App\\app.exe), set the name/icon and window options.",
+  "Configure the RDP connection: server (IP/name), port, secure settings/certificate — follow the wizard, mark that the RemoteApp runs from the server.",
+  "Save/generate the .rdp file (or MSI installer) for the client and hand it to the user — double-click opens the app as a separate window after login.",
+  "Distribute .rdp files/shortcuts; optionally publish to the client Start menu via Group Policy/registry (RemoteApp And Desktop Connections).",
+  "Test from a client PC: the app window opens without the full desktop; on certificate/login errors check the user group, port and policies; follow RDS CAL licences."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (клиент); Windows Server/10/11 с RDS (сервер)",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "128 МБ (инструмент); на сервере — по нагрузке RDS",
+  "disk": "20 МБ свободного места",
+  "extra": "Включённые Remote Desktop Services на сервере, порт 3389, группа Remote Desktop Users, сертификат/DNS; права администратора на сервере; лицензии RDS/CAL; интернет не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "128 MB (tool); server RAM per RDS load",
+  "diskEn": "20 MB free space",
+  "extraEn": "Remote Desktop Services enabled on the server, port 3389, Remote Desktop Users group, certificate/DNS; admin rights on the server; RDS/CAL licences; no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"549": {
+ "s": "WinAppDriver: WebDriver для Windows-приложений (UI Automation) — автоматизация тестов с Appium/Selenium",
+ "f": [
+  "WinAppDriver (microsoft/WinAppDriver) — бесплатный драйвер с открытым кодом от Microsoft: «Windows Application Driver» — реализация протокола WebDriver (Selenium/Appium) для Windows-приложений: он позволяет автоматизировать Windows-приложения (WinForms, WPF, Win32, UWP) через UI Automation так же, как браузеры автоматизируются WebDriver-ом — находить элементы по имени/ID/типу и выполнять клики/ввод/чтение.",
+  "Как работает: WinAppDriver запускается как служба (по умолчанию http://127.0.0.1:4723), а тесты (на C#/Java/Python/JS — через Appium-Python-Client/Selenium/Appium Windows Driver или WinAppDriver-клиенты) отправляют ему WebDriver-команды: capabilities (app — путь к exe, appArguments), поиск элементов (FindElement по AutomationId/Name/ClassName/ControlType), действия (Click, SendKeys, GetText), скриншоты. Есть также инспектор/примеры и поддержка приложений из Store/классических.",
+  "WinAppDriver бесплатен (MIT), Windows-сборка WindowsApplicationDriver_1.2.1.msi (1.2.1, Windows 10 1809+/11 x64/x86). Полезен QA-инженерам и разработчикам для автотестов desktop-приложений Windows (в т.ч. совместно с Appium/Selenium Grid). ВАЖНО: Microsoft перевёл проект в архив/режим поддержки (новые функции не развиваются, последний релиз 1.2.1) — для новых проектов смотрите актуальные альтернативы/форки (Appium Windows Driver, FlaUI и др.); требуется Windows Developer Mode (для установки через средство разработки) и запуск от администратора (служба); UAC-приложения/защищённые окна могут быть недоступны для автоматизации."
+ ],
+ "g": [
+  "Включите «Режим разработчика» в Windows (Параметры → Для разработчиков) и убедитесь, что установлены драйверы/среда для вашего стека тестов (Python/C#/Java + Appium/Selenium-клиент).",
+  "Скачайте WindowsApplicationDriver_1.2.1.msi со страницы релизов GitHub (microsoft/WinAppDriver) и установите; запустите WinAppDriver.exe от имени администратора (или как службу: WinAppDriver.exe 127.0.0.1 4723/wd/hub).",
+  "Проверьте, что драйвер слушает порт: откройте http://127.0.0.1:4723/status в браузере — ответ JSON о готовности.",
+  "Напишите простой тест: в Python установите Appium-Python-Client/Selenium, создайте сессию с capabilities {«platformName»: «Windows», «app»: «C:\\\\Windows\\\\System32\\\\notepad.exe», «deviceName»: «WindowsPC»} на http://127.0.0.1:4723.",
+  "В тесте найдите элемент (driver.find_element(by=..., value=...)) — используйте инспекторы (Accessibility Insights/Inspect.exe) для AutomationId/Name; выполните click/send_keys и проверьте результат.",
+  "Завершите сессию (driver.quit()); для параллельных тестов запускайте отдельные экземпляры WinAppDriver на разных портах или через Appium/Selenium Grid.",
+  "Если элемент не находится/приложение не запускается: проверьте права (приложение и драйвер на одном уровне UAC), разрядность и то, что окно не защищено (UAC-экраны не автоматизируются); проект в режиме поддержки — оцените альтернативы."
+ ],
+ "es": "WinAppDriver: WebDriver for Windows apps (UI Automation) — test automation with Appium/Selenium",
+ "ef": [
+  "WinAppDriver (microsoft/WinAppDriver) is a free open-source driver from Microsoft: Windows Application Driver — a WebDriver (Selenium/Appium) protocol implementation for Windows applications: it automates Windows apps (WinForms, WPF, Win32, UWP) via UI Automation the way browsers are automated with WebDriver — find elements by name/ID/type and click/type/read.",
+  "How it works: WinAppDriver runs as a service (default http://127.0.0.1:4723), and tests (C#/Java/Python/JS via Appium-Python-Client/Selenium/Appium Windows Driver or WinAppDriver clients) send WebDriver commands: capabilities (app — exe path, appArguments), element lookup (AutomationId/Name/ClassName/ControlType), actions (Click, SendKeys, GetText), screenshots; inspector/examples and Store/classic app support included.",
+  "WinAppDriver is free (MIT), Windows build WindowsApplicationDriver_1.2.1.msi (1.2.1, Windows 10 1809+/11 x64/x86). Useful for QA engineers and developers writing Windows desktop app tests (also with Appium/Selenium Grid). IMPORTANT: Microsoft archived/maintenance-moded the project (last release 1.2.1) — for new projects consider current alternatives/forks (Appium Windows Driver, FlaUI etc.); needs Developer Mode and admin launch (service); UAC apps/protected windows may not be automatable."
+ ],
+ "eg": [
+  "Enable Developer Mode in Windows (Settings → For developers) and install the drivers/runtime for your test stack (Python/C#/Java + Appium/Selenium client).",
+  "Download WindowsApplicationDriver_1.2.1.msi from GitHub releases (microsoft/WinAppDriver), install and run WinAppDriver.exe as administrator (or as a service: WinAppDriver.exe 127.0.0.1 4723/wd/hub).",
+  "Check the port: open http://127.0.0.1:4723/status in a browser — a ready JSON reply.",
+  "Write a simple test: in Python install Appium-Python-Client/Selenium and create a session with capabilities {platformName: Windows, app: C:\\\\Windows\\\\System32\\\\notepad.exe, deviceName: WindowsPC} at http://127.0.0.1:4723.",
+  "Find elements (driver.find_element) — use inspectors (Accessibility Insights/Inspect.exe) for AutomationId/Name; click/send_keys and verify.",
+  "End the session (driver.quit()); for parallel tests run separate WinAppDriver instances on different ports or via Appium/Selenium Grid.",
+  "If elements are missing/apps do not start: check rights (app and driver at the same UAC level), bitness and that the window is not protected (UAC screens cannot be automated); the project is maintenance-mode — evaluate alternatives."
+ ],
+ "spec": {
+  "os": "Windows 10 1809+ / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (рекомендуется 512 МБ)",
+  "disk": "50 МБ свободного места",
+  "extra": "Режим разработчика Windows; .NET Framework/соответствующая среда для тестов (Python/C#/Java + Appium/Selenium); права администратора (служба/запуск); локальный порт 4723; интернет не требуется; проект в режиме поддержки",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (512 MB recommended)",
+  "diskEn": "50 MB free space",
+  "extraEn": "Windows Developer Mode; .NET Framework/appropriate test runtime (Python/C#/Java + Appium/Selenium); admin rights (service/launch); local port 4723; no internet needed; maintenance-mode project"
+ },
+ "shot": {"action": "keep"}
+},
+"550": {
+ "s": "psmux: нативный tmux для Windows (Rust) — сессии, окна, панели, мышь, конфиг tmux",
+ "f": [
+  "psmux (psmux/psmux) — бесплатный «нативный tmux для Windows», написанный на Rust с открытым кодом: полноценный мультиплексор терминала (как tmux в Linux/macOS), который работает в Windows-терминале (Windows Terminal, cmd, PowerShell) без WSL/Cygwin — сессии сохраняются в фоне, окна и панели делятся, а управление идёт привычными tmux-командами.",
+  "Возможности: сессии (create/detach/attach — отключился, вернулся, процесс живёт), окна и панели (разделение по горизонтали/вертикали, переключение, изменение размера), поддержка мыши (выделение/прокрутка/переключение панелей), конфигурация в стиле tmux.conf (включая темы/статус-бар), более 90 tmux-команд (split-window, new-window, send-keys, copy-mode, resize-pane и др.), копи-режим, а также скриптовый/CLI-интерфейс и работа с PowerShell/cmd/WSL-шеллами внутри панелей.",
+  "psmux бесплатен (открытый код, лицензия в репозитории), Windows-сборка psmux-v3.4.0-x64-setup.exe (3.4.0, Windows 10/11 x64; есть x86). Полезен разработчикам/админам, работающим в терминале: несколько панелей с логами/сборкой/SSH в одном окне, сессии, которые не пропадают при закрытии окна. Требует Windows Terminal (рекомендуется) или другой терминал с поддержкой ANSI/VT; привыкание к tmux-клавишам (префикс по умолчанию Ctrl+B); права администратора для установки; при работе с Unicode/кириллицей используйте Windows Terminal; на старых консолях возможны артефакты отображения."
+ ],
+ "g": [
+  "Скачайте psmux-v3.4.0-x64-setup.exe со страницы релизов GitHub (psmux/psmux) и установите; откройте Windows Terminal (рекомендуется).",
+  "Запустите psmux — создастся новая сессия с шеллом (PowerShell/cmd); проверьте команды: psmux list-sessions, psmux new -s work.",
+  "Освойте префикс Ctrl+B: Ctrl+B затем % (разделить вертикально), \" (горизонтально), o/стрелки — переключение панелей, x — закрыть панель, z — зум панели.",
+  "Создавайте окна: Ctrl+B c (новое окно), n/p — переключение, , — переименовать; запускайте в панелях разные задачи (сборка, логи, ssh).",
+  "Отключитесь: Ctrl+B d (detach) — сессия остаётся в фоне; вернитесь: psmux attach -t work (или psmux a).",
+  "Настройте ~/.psmux.conf (или tmux.conf-совместимый): тема/цвета статус-бара, mouse on, клавиши, обновление статуса — перезагрузите конфиг (psmux source-file ...).",
+  "Проверьте мышь (выделение/прокрутка) и копи-режим; при проблемах отображения переключитесь на Windows Terminal и обновитесь через релизы."
+ ],
+ "es": "psmux: native tmux for Windows (Rust) — sessions, windows, panes, mouse, tmux config",
+ "ef": [
+  "psmux (psmux/psmux) is a free «native tmux for Windows» written in Rust and open source: a full terminal multiplexer (like tmux on Linux/macOS) that runs in Windows terminals (Windows Terminal, cmd, PowerShell) without WSL/Cygwin — sessions persist in the background, windows and panes split, and control uses familiar tmux commands.",
+  "Features: sessions (create/detach/attach — detach and come back, the process stays alive), windows and panes (horizontal/vertical splits, switching, resizing), mouse support (selection/scrolling/pane switching), tmux.conf-style configuration (themes/status bar), 90+ tmux commands (split-window, new-window, send-keys, copy-mode, resize-pane etc.), copy mode, a scriptable CLI and PowerShell/cmd/WSL shells inside panes.",
+  "psmux is free (open source, licence in repo), Windows build psmux-v3.4.0-x64-setup.exe (3.4.0, Windows 10/11 x64; x86 too). Useful for developers/admins working in the terminal: panes with logs/builds/SSH in one window, sessions that survive closing the window. Needs Windows Terminal (recommended) or another ANSI/VT terminal; tmux keys to learn (prefix Ctrl+B by default); admin rights for setup; use Windows Terminal for Unicode/Cyrillic."
+ ],
+ "eg": [
+  "Download psmux-v3.4.0-x64-setup.exe from GitHub releases (psmux/psmux), install it and open Windows Terminal (recommended).",
+  "Run psmux — a new session with a shell (PowerShell/cmd) starts; check: psmux list-sessions, psmux new -s work.",
+  "Learn the Ctrl+B prefix: Ctrl+B then % (vertical split), \" (horizontal), o/arrows — switch panes, x — close, z — zoom.",
+  "Create windows: Ctrl+B c (new window), n/p — switch, , — rename; run tasks in panes (build, logs, ssh).",
+  "Detach: Ctrl+B d — the session stays in the background; reattach: psmux attach -t work (or psmux a).",
+  "Configure ~/.psmux.conf (tmux.conf-compatible): status bar theme/colours, mouse on, keys, status interval — reload (psmux source-file ...).",
+  "Check mouse (selection/scroll) and copy mode; on rendering glitches switch to Windows Terminal and update via releases."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "32 МБ (рекомендуется 64 МБ)",
+  "disk": "15 МБ свободного места",
+  "extra": "Windows Terminal (рекомендуется) или другой терминал с поддержкой ANSI/VT; права администратора для установки; интернет не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "32 MB (64 MB recommended)",
+  "diskEn": "15 MB free space",
+  "extraEn": "Windows Terminal (recommended) or another ANSI/VT terminal; admin rights for setup; no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"551": {
+ "s": "Open Science: открытая AI-рабочая среда для исследований — навыки (skills), MCP, Python/R, воспроизводимые артефакты",
+ "f": [
+  "Open Science (aipoch/open-science) — бесплатное приложение с открытым кодом: «open-source AI research workbench» — рабочая среда для исследователей/аналитиков с ИИ-агентами: локальная (local-first) и независимая от модели (model-agnostic — можно подключить OpenAI/Anthropic/локальные LLM), с «навыками» (skills), MCP-инструментами и выполнением кода Python/R.",
+  "Возможности: чаты/задачи с ИИ-агентами в рамках исследовательского проекта, библиотека навыков (skills — готовые инструкции/инструменты для ревью литературы, анализа данных, статистики, визуализации, написания отчётов), подключение MCP-серверов и выполнение Python/R-кода в среде проекта, а также трассируемые артефакты: результаты/графики/скрипты сохраняются с историей и связью с шагами агента (что и как получено), повторяемые пайплайны и экспорт.",
+  "Open Science бесплатна (открытый код, лицензия в репозитории), Windows-сборка aipoch-open-science-1.4.7-win-x64-setup.exe (1.4.7, Windows 10/11 x64; также macOS/Linux). Полезна студентам/аспирантам/биоинформатикам/аналитикам: провести обзор, посчитать статистику, построить графики и оформить отчёт в одном месте с проверяемыми шагами. Требует API-ключи LLM (или локальную модель через Ollama/OpenAI-совместимый endpoint) и интернета для облачных моделей; для Python/R-анализа — установленные Python/R (или их окружения ставятся по инструкции); место на диске — несколько ГБ; права администратора для установки; проверяйте результаты ИИ (особенно статистику/цитирования)."
+ ],
+ "g": [
+  "Скачайте aipoch-open-science-1.4.7-win-x64-setup.exe со страницы релизов GitHub (aipoch/open-science) и установите; запустите Open Science.",
+  "В настройках (Settings → Models) выберите провайдера LLM: введите API-ключ (OpenAI/Anthropic/др.) или локальный endpoint (Ollama); проверьте подключение.",
+  "Создайте проект/рабочее пространство и папку для артефактов; при необходимости установите/укажите Python и R (версии) в настройках исполнения кода.",
+  "Установите/включите нужные навыки (Skills) из библиотеки: обзор литературы, EDA/статистика, построение графиков, отчёт; подключите MCP-серверы (по желанию) в разделе MCP.",
+  "Сформулируйте задачу агенту (например, «проанализируй data.csv, проверь гипотезу, построй графики и напиши отчёт»); следите за шагами — агент запускает код и создаёт артефакты.",
+  "Проверьте получившиеся артефакты (скрипты/графики/отчёты) и трассировку: каждый шаг должен ссылаться на данные/код; при ошибке поправьте запрос/код и повторите.",
+  "Экспортируйте отчёт/артефакты в свою папку проекта; делайте бэкапы; не загружайте чувствительные данные в облачные модели (используйте локальную LLM); обновляйтесь через релизы."
+ ],
+ "es": "Open Science: an open AI research workbench — skills, MCP, Python/R, traceable artifacts",
+ "ef": [
+  "Open Science (aipoch/open-science) is a free open-source app: an open-source AI research workbench — an environment for researchers/analysts with AI agents: local-first and model-agnostic (connect OpenAI/Anthropic/local LLMs), with skills, MCP tools and Python/R code execution.",
+  "Features: AI agent chats/tasks within a research project, a skills library (ready instructions/tools for literature review, data analysis, statistics, visualisation, report writing), MCP server connections and Python/R execution in the project environment, plus traceable artifacts: results/charts/scripts saved with history linked to agent steps (what and how was produced), repeatable pipelines and export.",
+  "Open Science is free (open source, licence in repo), Windows build aipoch-open-science-1.4.7-win-x64-setup.exe (1.4.7, Windows 10/11 x64; macOS/Linux too). Useful for students/PhD researchers/bioinformaticians/analysts: review, statistics, charts and a report in one place with verifiable steps. Needs LLM API keys (or a local model via Ollama/OpenAI-compatible endpoint) and internet for cloud models; Python/R installed for analysis; several GB of disk; admin rights for setup; verify AI results (especially statistics/citations)."
+ ],
+ "eg": [
+  "Download aipoch-open-science-1.4.7-win-x64-setup.exe from GitHub releases (aipoch/open-science), install and launch Open Science.",
+  "In Settings → Models choose the LLM provider: enter an API key (OpenAI/Anthropic etc.) or a local endpoint (Ollama); test the connection.",
+  "Create a project/workspace and an artifacts folder; install/point to Python and R (versions) in the code execution settings.",
+  "Install/enable the needed skills from the library: literature review, EDA/statistics, plotting, report; connect MCP servers (optional) in the MCP section.",
+  "Ask the agent a task (e.g. «analyse data.csv, test the hypothesis, plot charts and write a report»); watch the steps — the agent runs code and creates artifacts.",
+  "Review the artifacts (scripts/charts/reports) and the trace: each step should link to data/code; on errors fix the prompt/code and retry.",
+  "Export the report/artifacts to your project folder; back up; do not send sensitive data to cloud models (use a local LLM); update via releases."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также macOS/Linux)",
+  "bit": "x64",
+  "cpu": "4-ядерный (анализ данных/локальная LLM — по нагрузке)",
+  "ram": "8 ГБ (рекомендуется 16 ГБ)",
+  "disk": "2+ ГБ свободного места + окружения Python/R",
+  "extra": "API-ключ LLM или локальная модель (Ollama/OpenAI-совместимый endpoint); Python/R (по задаче); интернет для облачных моделей; права администратора для установки",
+  "cpuEn": "Quad-core (data analysis/local LLM per load)",
+  "ramEn": "8 GB (16 GB recommended)",
+  "diskEn": "2+ GB free space + Python/R environments",
+  "extraEn": "LLM API key or local model (Ollama/OpenAI-compatible endpoint); Python/R as needed; internet for cloud models; admin rights for setup"
+ },
+ "shot": {"action": "keep"}
+},
+"552": {
+ "s": "fsql: SQL-подобные запросы к файлам — выгружайте данные из CSV/JSON/логов и фильтруйте их как таблицу",
+ "f": [
+  "fsql (kashav/fsql) — бесплатная консольная утилита с открытым кодом: «search through your filesystem with SQL-esque queries» — она позволяет искать информацию в файлах (лог-файлах, CSV, текстовых/конфигурационных файлах, JSON — по поддержке парсеров) не грепом, а SQL-подобными выражениями: SELECT, FROM, WHERE, LIKE, ORDER BY, LIMIT и т.д.",
+  "Как работает: fsql принимает запрос вида «SELECT line FROM ./logs/*.txt WHERE line LIKE '%error%'» или «SELECT name, size FROM ./data/*.csv WHERE ...» — сканирует указанные файлы/папки (в т.ч. рекурсивно), разбирает содержимое (строки/колонки/JSON-поля — в зависимости от парсеров и расширения), отфильтровывает и выводит в табличном/текстовом виде. Понимает пути/glob-шаблоны, поддерживает строковые/числовые операторы, выводит списки столбцов и хелп по синтаксису.",
+  "fsql бесплатен (MIT/открытый код — см. репозиторий), Windows-сборка fsql-0.5.2-fsql-windows-amd64.zip (0.5.2, Windows 10/11 x64, распаковать — один exe). Полезен для быстрого разбора логов, выгрузки интересных строк из CSV/больших текстовых файлов и поиска по файлам без Excel/PowerShell-скриптов: fsql «select * from *.log where line like '%timeout%'». Требует работы из командной строки (PowerShell/cmd/Windows Terminal), понимания базового SQL; проект давно не обновляется (0.5.2) — сложные форматы (вложенный JSON, бинарные файлы) могут не поддерживаться; права администратора не требуются."
+ ],
+ "g": [
+  "Скачайте fsql-0.5.2-fsql-windows-amd64.zip со страницы релизов GitHub (kashav/fsql) и распакуйте; добавьте папку с fsql.exe в PATH или запускайте по полному пути.",
+  "Откройте Windows Terminal/PowerShell и перейдите в папку с данными (или укажите пути в запросе).",
+  "Попробуйте простой запрос: fsql \"SELECT line FROM ./app.log WHERE line LIKE '%ERROR%' LIMIT 20\" — убедитесь, что выборка работает.",
+  "Для CSV (с заголовком): fsql \"SELECT name, price FROM ./data/*.csv WHERE price > 100 ORDER BY price\" — проверьте имена колонок.",
+  "Используйте glob-шаблоны для папок/масок (./logs/**/*.txt) и рекурсию; уточняйте условия AND/OR, LIKE, сравнения чисел/строк.",
+  "Выводите результат в файл (перенаправление > result.txt) для дальнейшего разбора; при необходимости конвертируйте таблицу в Excel.",
+  "Если запрос не выполняется — проверьте кавычки (в PowerShell используйте двойные кавычки/экранирование для %, $), формат файла и версию fsql (проект не обновляется с 0.5.2)."
+ ],
+ "es": "fsql: SQL-like queries over files — pull data from CSV/JSON/logs and filter it like a table",
+ "ef": [
+  "fsql (kashav/fsql) is a free open-source console utility: search through your filesystem with SQL-esque queries — it searches information in files (logs, CSV, text/config files, JSON per parsers) not with grep but with SQL-like expressions: SELECT, FROM, WHERE, LIKE, ORDER BY, LIMIT etc.",
+  "How it works: fsql takes a query like «SELECT line FROM ./logs/*.txt WHERE line LIKE '%error%'» or «SELECT name, size FROM ./data/*.csv WHERE ...» — scans the given files/folders (recursively), parses content (lines/columns/JSON fields per parsers and extension), filters and prints a table/text result. Supports paths/globs, string/numeric operators, column listing and syntax help.",
+  "fsql is free (open source, licence in repo), Windows build fsql-0.5.2-fsql-windows-amd64.zip (0.5.2, Windows 10/11 x64, unpack — one exe). Useful for quick log digging, extracting rows from CSV/large text files and file search without Excel/PowerShell scripts. Needs the command line (PowerShell/cmd/Windows Terminal) and basic SQL; the project is not updated (0.5.2) — exotic formats (nested JSON, binaries) may not work; no admin rights."
+ ],
+ "eg": [
+  "Download fsql-0.5.2-fsql-windows-amd64.zip from GitHub releases (kashav/fsql), unpack; add the folder to PATH or call fsql.exe by full path.",
+  "Open Windows Terminal/PowerShell and cd to the data folder (or use paths in the query).",
+  "Try a simple query: fsql \"SELECT line FROM ./app.log WHERE line LIKE '%ERROR%' LIMIT 20\" — make sure it works.",
+  "For CSV (with a header): fsql \"SELECT name, price FROM ./data/*.csv WHERE price > 100 ORDER BY price\" — check column names.",
+  "Use glob patterns for folders/masks (./logs/**/*.txt) and recursion; refine AND/OR, LIKE, numeric/string comparisons.",
+  "Redirect output to a file (> result.txt) for further review; convert the table to Excel if needed.",
+  "If a query fails — check quoting (in PowerShell use double quotes/escaping for %, $), the file format and the fsql version (no updates since 0.5.2)."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также Linux/macOS — по релизам)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "32 МБ (на больших файлах — больше)",
+  "disk": "10 МБ свободного места",
+  "extra": "Терминал (PowerShell/cmd/Windows Terminal); базовое знание SQL; права администратора не требуются; интернет не требуется; проект давно не обновляется (0.5.2)",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "32 MB (more for large files)",
+  "diskEn": "10 MB free space",
+  "extraEn": "Terminal (PowerShell/cmd/Windows Terminal); basic SQL; no admin rights; no internet needed; project old (0.5.2)"
+ },
+ "shot": {"action": "keep"}
+},
+"553": {
+ "s": "GithubDesktopZhTool: локализация GitHub Desktop на китайский язык — русификация/китаизация интерфейса (zh-CN)",
+ "f": [
+  "GithubDesktopZhTool (robotze/GithubDesktopZhTool) — бесплатный инструмент с открытым кодом для Windows: китайский локализатор GitHub Desktop — он добавляет в GitHub Desktop (официальный клиент GitHub для Windows/macOS) китайский перевод интерфейса (zh-CN): меню, кнопки, подсказки, диалоги — на китайском языке.",
+  "Как работает: утилита автоматически находит установленный GitHub Desktop (стандартные пути/реестр), делает резервную копию оригинальных файлов локализации (resources/app/.../main.js и др.) и подменяет/патчит строки интерфейса на китайские из своего словаря; есть режим восстановления («Restore/Восстановить») — вернуть оригинальные файлы, чтобы обновления GitHub Desktop не конфликтовали; также можно указать путь вручную, если GitHub Desktop установлен в нестандартное место.",
+  "GithubDesktopZhTool бесплатен (открытый код, лицензия в репозитории), Windows-сборка GithubDesktopZhTool.7z (3.6.6, Windows 10/11 x64/x86, распаковать 7-Zip; интерфейс на китайском). Полезна пользователям GitHub Desktop, которым удобнее китайский интерфейс (студентам/разработчикам из КНР). Требует установленного GitHub Desktop и прав администратора (запись в папку установки программы); после обновлений GitHub Desktop патч может слетать/ломать запуск — запускайте «Восстановить» перед обновлением и применяйте заново; из-за правки файлов приложения возможны предупреждения антивируса/проверок целостности; для русского языка этот инструмент не подходит (он про zh-CN). Полезен только если вы действительно хотите китайский интерфейс GitHub Desktop."
+ ],
+ "g": [
+  "Установите официальный GitHub Desktop (https://desktop.github.com) и при желании закройте его.",
+  "Скачайте GithubDesktopZhTool.7z со страницы релизов GitHub (robotze/GithubDesktopZhTool) и распакуйте 7-Zip; запустите exe от имени администратора (интерфейс китайский).",
+  "Программа должна автоматически найти путь GitHub Desktop; если нет — нажмите кнопку выбора пути и укажите папку установки (например, %LocalAppData%\\GitHubDesktop).",
+  "Нажмите «Применить/Localise» — утилита создаст резервную копию и заменит строки на китайские; дождитесь сообщения об успехе.",
+  "Запустите GitHub Desktop — меню/кнопки/подсказки должны стать на китайском (проверьте, что приложение стартует).",
+  "Перед обновлением GitHub Desktop нажмите «Восстановить/Restore» (вернуть оригинальные файлы), обновите программу и при необходимости примените локализацию снова.",
+  "Если GitHub Desktop не запускается после патча — восстановите оригинал (или переустановите GitHub Desktop); скачивайте только из официального репозитория; помните, что инструмент не для русского языка."
+ ],
+ "es": "GithubDesktopZhTool: Chinese localisation tool for GitHub Desktop — translates the UI to zh-CN",
+ "ef": [
+  "GithubDesktopZhTool (robotze/GithubDesktopZhTool) is a free open-source tool for Windows: a Chinese localisation tool for GitHub Desktop — it adds a Chinese (zh-CN) UI translation to GitHub Desktop (the official GitHub client for Windows/macOS): menus, buttons, tooltips and dialogs in Chinese.",
+  "How it works: the utility locates the installed GitHub Desktop (default paths/registry), backs up the original localisation files (resources/app/.../main.js etc.) and replaces/patches UI strings with Chinese ones from its dictionary; a restore mode returns the original files so GitHub Desktop updates do not conflict; you can also point to a custom install path.",
+  "GithubDesktopZhTool is free (open source, licence in repo), Windows build GithubDesktopZhTool.7z (3.6.6, Windows 10/11 x64/x86, unpack with 7-Zip; Chinese UI). Useful for GitHub Desktop users who prefer Chinese. Needs GitHub Desktop installed and admin rights (writing to the install folder); after GitHub Desktop updates the patch may be lost — restore before updating and re-apply; antivirus may warn on patched files; this tool is for zh-CN, not Russian."
+ ],
+ "eg": [
+  "Install the official GitHub Desktop (https://desktop.github.com) and close it if running.",
+  "Download GithubDesktopZhTool.7z from GitHub releases (robotze/GithubDesktopZhTool), unpack with 7-Zip and run the exe as administrator (Chinese UI).",
+  "The tool should find the GitHub Desktop path automatically; if not, press the path button and set the install folder (e.g. %LocalAppData%\\GitHubDesktop).",
+  "Press the localise/apply button — it backs up the originals and replaces the strings with Chinese; wait for success.",
+  "Launch GitHub Desktop — menus/buttons/tooltips should be Chinese (check it starts).",
+  "Before updating GitHub Desktop press restore (return the original files), update, then re-apply localisation if needed.",
+  "If GitHub Desktop does not start after patching — restore the originals (or reinstall GitHub Desktop); download only from the official repo; this tool is not for Russian."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "32 МБ",
+  "disk": "20 МБ свободного места",
+  "extra": "Установленный GitHub Desktop; 7-Zip для распаковки; права администратора (запись в папку программы); интерфейс китайский; инструмент для языка zh-CN (не русский)",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "32 MB",
+  "diskEn": "20 MB free space",
+  "extraEn": "Installed GitHub Desktop; 7-Zip to unpack; admin rights (write to app folder); Chinese UI; the tool is for zh-CN (not Russian)"
+ },
+ "shot": {"action": "keep"}
+},
+"554": {
+ "s": "ContextMenuManager Plus: управление контекстным меню Windows — включение/отключение пунктов правого клика, чистка «Новый» и «Отправить»",
+ "f": [
+  "ContextMenuManager Plus (PLFJY/ContextMenuMgr) — бесплатная утилита с открытым кодом для Windows: «Context Menu Manager — manage Windows right-click context menus» — она показывает всё, что открывается по правому клику в Проводнике (файлы, папки, фон, диски, «Создать», «Отправить», значки и др.), и позволяет отключать, удалять, переставлять и создавать пункты без ручного редактирования реестра.",
+  "Возможности: дерево/вкладки меню (File, Directory, Directory Background, Desktop Background, Drive, SendTo, New), список пунктов с источником (реестр/COM-обработчик Shell Extension/DLL), включение/отключение (галочка) и удаление ненужных (например, «Поделиться», «Отправить в Telegram», AI-пункты), переименование/добавление своего пункта (команда/аргументы/иконка), управление Shell Extension (COM-расширения) и значками, поиск по пунктам и импорт/экспорт конфигурации (чтобы вернуть как было), а также режим «Показать/скрыть расширенные пункты». Классический Проводник Windows 10/11.",
+  "ContextMenuManager Plus бесплатен (открытый код, лицензия в репозитории), Windows-сборка ContextMenuMgrPlus-1.9.1-x64-framework-dependent-Setup.exe (1.9.1, Windows 10/11 x64; есть x86; «framework-dependent» — нужен .NET Desktop Runtime, см. README). Полезен тем, у кого правый клик «раздут» программами/архиваторами/облаками: отключить лишнее, оставить нужное, добавить полезное (например, «Открыть в VS Code»). Требует прав администратора для системных изменений (HKLM/COM) и осторожности: удаление Shell Extension может затронуть установленные программы — сначала отключайте (обратимо), делайте экспорт конфигурации/точку восстановления; изменения вступают в силу после перезапуска Проводника (кнопка «Перезапустить»); для Windows 11 с новым меню часть пунктов отображается в «Показать дополнительные параметры»."
+ ],
+ "g": [
+  "Создайте точку восстановления; убедитесь, что установлен .NET Desktop Runtime (сборка framework-dependent — см. README).",
+  "Скачайте ContextMenuMgrPlus-1.9.1-x64-framework-dependent-Setup.exe со страницы релизов GitHub (PLFJY/ContextMenuMgr) и установите; запустите от имени администратора.",
+  "На главном экране выберите вкладку меню: «File» (файл), «Directory» (папка), «Directory Background» (фон папки), «Desktop», «Drive», «SendTo», «New». Проверьте, что список заполнился (при необходимости нажмите «Обновить/Refresh»).",
+  "Найдите ненужный пункт (поиск вверху) — снимите галочку «Включён» (отключить, обратимо) или нажмите «Удалить» (с бэкапом/экспортом).",
+  "Чтобы добавить свой пункт: «Создать/Новый» → укажите название, команду (exe), аргументы (например, «%1» — путь к файлу), иконку и раздел меню.",
+  "Нажмите «Применить/Перезапустить Проводник» — проверьте правый клик в Проводнике (для Windows 11 — «Показать дополнительные параметры»).",
+  "Если что-то сломалось — вернитесь к экспорту конфигурации (импорт) или точке восстановления; перед обновлениями/удалением расширений сохраняйте экспорт."
+ ],
+ "es": "ContextMenuManager Plus: manage Windows right-click context menus — enable/disable entries, clean New and SendTo",
+ "ef": [
+  "ContextMenuManager Plus (PLFJY/ContextMenuMgr) is a free open-source utility for Windows: a Context Menu Manager — it lists everything shown on right-click in Explorer (files, folders, background, drives, New, SendTo, icons etc.) and lets you disable, delete, reorder and create entries without manual registry editing.",
+  "Features: menu tabs (File, Directory, Directory Background, Desktop Background, Drive, SendTo, New), entry list with source (registry/COM Shell Extension DLL), enable/disable (toggle) and delete of unneeded items (Share, Send to Telegram, AI entries etc.), rename/add your own entry (command/arguments/icon), Shell Extension (COM) and icon management, search and config import/export (to restore as before) and an extended-items toggle. Classic Windows 10/11 Explorer.",
+  "ContextMenuManager Plus is free (open source, licence in repo), Windows build ContextMenuMgrPlus-1.9.1-x64-framework-dependent-Setup.exe (1.9.1, Windows 10/11 x64; x86 too; framework-dependent — .NET Desktop Runtime per README). Useful when the right-click menu is bloated by apps/archivers/clouds. Needs admin rights (HKLM/COM) and care: deleting a shell extension may affect installed apps — disable (reversible) first, export config/make a restore point; changes apply after an Explorer restart; on Windows 11 some items live under Show more options."
+ ],
+ "eg": [
+  "Create a restore point; make sure .NET Desktop Runtime is installed (framework-dependent build — see README).",
+  "Download ContextMenuMgrPlus-1.9.1-x64-framework-dependent-Setup.exe from GitHub releases (PLFJY/ContextMenuMgr), install and run as administrator.",
+  "Pick a menu tab on the main screen: File, Directory, Directory Background, Desktop, Drive, SendTo, New. Make sure the list loads (press Refresh if needed).",
+  "Find an unwanted entry (search at the top) — untick Enabled (disable, reversible) or press Delete (with backup/export).",
+  "To add your own entry: New/Create → title, command (exe), arguments (e.g. %1 for the file path), icon and menu section.",
+  "Press Apply/Restart Explorer — check the right-click menu in Explorer (Windows 11: Show more options).",
+  "If something breaks — restore from the config export (import) or the restore point; keep exports before updates/removals."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (классический Проводник; Win11 — «Показать дополнительные параметры»)",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "128 МБ (рекомендуется 256 МБ)",
+  "disk": "30 МБ свободного места",
+  "extra": ".NET Desktop Runtime (framework-dependent сборка — см. README); права администратора; точка восстановления/экспорт конфигурации; интернет не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "128 MB (256 MB recommended)",
+  "diskEn": "30 MB free space",
+  "extraEn": ".NET Desktop Runtime (framework-dependent build — see README); admin rights; restore point/config export; no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"555": {
+ "s": "abtop: «htop для ИИ-агентов» — мониторинг сессий Claude Code и Codex CLI: токены, контекст, лимиты, порты",
+ "f": [
+  "abtop (graykode/abtop) — бесплатная консольная утилита с открытым кодом: «htop for AI coding agents» — монитор для ИИ-агентов программирования (Claude Code и Codex CLI): в одном текстовом «как htop» экране видно активные сессии агентов, расход токенов, заполнение контекста, приближение лимитов и занятые порты.",
+  "Возможности: список активных процессов/сессий Claude Code и Codex CLI (PID, проект/папка, модель, время работы), расход токенов (input/output/cache) и оценка стоимости, процент заполнения контекстного окна, индикаторы лимитов/рейт-лимитов (5-часовые/недельные окна — по доступным данным), открытые порты/dev-серверы, запущенные агентом, а также обновление в реальном времени, сортировка/фильтры и минималистичный TUI (Rust) с цветами/статусами.",
+  "abtop бесплатен (MIT/открытый код — см. репозиторий), Windows-сборка abtop-x86_64-pc-windows-msvc.zip (0.5.5, Windows 10/11 x64, распаковать; один exe). Полезен тем, кто параллельно гоняет несколько ИИ-агентов/субагентов: видно, кто ест токены/контекст, не упираетесь ли вы в лимит, и какие локальные серверы/порты заняты сессиями. Требует Windows Terminal с поддержкой цветов/Unicode (рекомендуется), запуска из терминала; для получения данных о сессиях Claude Code/Codex CLI приложение читает их локальные логи/процессы (наличие установленных агентов); сеть не требуется; права администратора не нужны; версия 0.x — мониторинг может меняться с обновлениями CLI."
+ ],
+ "g": [
+  "Скачайте abtop-x86_64-pc-windows-msvc.zip со страницы релизов GitHub (graykode/abtop), распакуйте и положите abtop.exe в удобную папку (добавьте в PATH).",
+  "Откройте Windows Terminal (рекомендуется) — запустите abtop в проекте, где работают Claude Code/Codex CLI: abtop",
+  "Посмотрите таблицу: сессии агентов (проект, модель, время, PID), токены (input/output/cache) и заполнение контекста.",
+  "Обратите внимание на индикаторы лимитов/рейт-лимитов и предупреждения о приближении квоты; при необходимости запустите/перезапустите агент.",
+  "Проверьте занятые порты: какие dev-серверы/локальные сервисы подняты сессиями — освободите ненужные.",
+  "Отсортируйте/отфильтруйте (клавиши — см. справку в TUI, клавиша h) и оставьте abtop работать во втором окне/панели рядом с агентами.",
+  "Обновляйте abtop через релизы вслед за обновлениями Claude Code/Codex CLI; если данные пустые — убедитесь, что агент запущен в том же пользователе/сессии и логи доступны."
+ ],
+ "es": "abtop: «htop for AI agents» — monitor Claude Code and Codex CLI sessions: tokens, context, limits, ports",
+ "ef": [
+  "abtop (graykode/abtop) is a free open-source console utility: «htop for AI coding agents» — a monitor for AI coding agents (Claude Code and Codex CLI): one text «htop-like» screen shows active agent sessions, token spend, context fill, approaching limits and busy ports.",
+  "Features: a list of active Claude Code and Codex CLI processes/sessions (PID, project/folder, model, uptime), token usage (input/output/cache) with a cost estimate, context window fill percentage, limit/rate-limit indicators (5-hour/weekly windows where data is available), open ports/dev servers started by agents, real-time refresh, sorting/filters and a minimal Rust TUI with colours/statuses.",
+  "abtop is free (open source, licence in repo), Windows build abtop-x86_64-pc-windows-msvc.zip (0.5.5, Windows 10/11 x64, unpack; one exe). Useful when running several AI agents/subagents in parallel: see who eats tokens/context, whether you are hitting a limit and which local servers/ports sessions hold. Needs Windows Terminal with colours/Unicode (recommended), launched from the terminal; it reads local logs/processes of installed agents; no network; no admin rights; version 0.x — monitoring may change with CLI updates."
+ ],
+ "eg": [
+  "Download abtop-x86_64-pc-windows-msvc.zip from GitHub releases (graykode/abtop), unpack and put abtop.exe in a convenient folder (add to PATH).",
+  "Open Windows Terminal (recommended) and run abtop in the project where Claude Code/Codex CLI run: abtop",
+  "Review the table: agent sessions (project, model, uptime, PID), tokens (input/output/cache) and context fill.",
+  "Watch limit/rate-limit indicators and near-quota warnings; start/restart an agent if needed.",
+  "Check busy ports: which dev servers/local services sessions started — free the unneeded ones.",
+  "Sort/filter (keys per the TUI help: key h) and keep abtop running in a second window/pane next to the agents.",
+  "Update abtop via releases following Claude Code/Codex CLI updates; if data is empty, make sure the agent runs under the same user/session and logs are readable."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "32 МБ",
+  "disk": "15 МБ свободного места",
+  "extra": "Windows Terminal (рекомендуется); установленные Claude Code/Codex CLI с активными сессиями; права администратора не требуются; интернет не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "32 MB",
+  "diskEn": "15 MB free space",
+  "extraEn": "Windows Terminal (recommended); installed Claude Code/Codex CLI with active sessions; no admin rights; no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"556": {
+ "s": "TaskExplorer: продвинутый диспетчер задач и обозреватель процессов (дерево процессов, потоки, хендлы, модули, сеть)",
+ "f": [
+  "TaskExplorer (DavidXanatos/TaskExplorer) — бесплатный «продвинутый диспетчер задач» с открытым кодом для Windows от автора Sandboxie-Plus: «TaskExplorer — a powerful task manager» — он даёт гораздо больше, чем штатный Диспетчер задач: подробную информацию о процессах, потоках, модулях, хендлах, сетевых соединениях, автозагрузке и системе безопасности.",
+  "Возможности: дерево процессов (родители/дети, командные строки, пути, пользователь, целостность/подпись), детали процесса (потоки/стеки, модули DLL, хендлы файлов/ключей/событий, память, TCP/UDP-соединения), графики CPU/памяти/диска/сети, диспетчер служб и драйверов, автозагрузка/задачи, обзор системы и «безопасность» (подписанность модулей, подозрительные процессы, Virustotal-интеграция — по настройке), а также действия над процессами (завершить, приостановить, снизить приоритет, закрыть хендл, исследовать в Virustotal/Properties).",
+  "TaskExplorer бесплатен (GPL-3.0), Windows-сборка TaskExplorer-v2.1.1.exe (2.1.1, Windows 10/11 x64/x86; портативно/установщик). Полезен администраторам, разработчикам и борцам с «тяжёлыми»/подозрительными процессами: кто держит файл, что грузит сеть, какие потоки/хендлы висят, кто автозапускается. Требует прав администратора для полного доступа (загрузка драйвера/службы OrKernel для хендлов/стека — при запросе разрешите; без него часть данных недоступна), драйвер/подпись могут вызвать вопросы антивируса — скачивайте только из официального репозитория; встроенные «знания» о системе-процессе помогают не завершить критичный процесс — будьте осторожны с действиями «Kill/Terminate»."
+ ],
+ "g": [
+  "Скачайте TaskExplorer-v2.1.1.exe со страницы релизов GitHub (DavidXanatos/TaskExplorer) и запустите от имени администратора (для полного доступа к хендлам/сети/драйверам).",
+  "Если приложение попросит установить/загрузить драйвер OrKernel (для получения стеков/хендлов) — согласитесь (это компонент TaskExplorer; при отказе часть вкладок будет пустой).",
+  "На главном экране изучите дерево процессов: найдите нужный процесс (поиск/сортировка по CPU/памяти/имени), раскройте и посмотрите свойства (путь, командная строка, пользователь, подпись).",
+  "Откройте вкладки процесса: «Threads» (потоки/стеки), «Modules» (DLL), «Handles» (файлы/ключи/события), «Network» (TCP/UDP), «Memory» — найдите, кто держит файл/соединение.",
+  "Проверьте разделы «Services/Drivers», «Autostart», «Tasks» — какие службы/автозапуски есть, их подписанность и источник.",
+  "Используйте действия: приостановить/завершить процесс (осторожно!), закрыть хендл (может освободить файл), снять дамп, перейти к свойствам/папке или проверить в Virustotal (правый клик).",
+  "Следите за графиками CPU/памяти/сети; обновляйтесь через релизы; перед завершением системных процессов убедитесь, что это безопасно (используйте встроенные описания)."
+ ],
+ "es": "TaskExplorer: advanced task manager and process explorer (process tree, threads, handles, modules, network)",
+ "ef": [
+  "TaskExplorer (DavidXanatos/TaskExplorer) is a free open-source advanced task manager for Windows by the Sandboxie-Plus author: TaskExplorer — a powerful task manager — it offers far more than the stock Task Manager: detailed info on processes, threads, modules, handles, network connections, autostart and system security.",
+  "Features: process tree (parents/children, command lines, paths, user, integrity/signature), process details (threads/stacks, DLL modules, file/key/event handles, memory, TCP/UDP connections), CPU/memory/disk/network graphs, services and drivers manager, autostart/tasks, system overview and «security» (module signing, suspicious processes, VirusTotal integration where configured), plus process actions (terminate, suspend, lower priority, close handle, inspect in VirusTotal/Properties).",
+  "TaskExplorer is free (GPL-3.0), Windows build TaskExplorer-v2.1.1.exe (2.1.1, Windows 10/11 x64/x86; portable/installer). Useful for admins, developers and anyone fighting heavy/suspicious processes: who holds a file, what loads the network, which threads/handles hang, what auto-starts. Needs admin rights for full access (OrKernel driver/service for handles/stacks — allow on prompt; some tabs stay empty without it); the driver/signature may raise antivirus questions — download only from the official repo; be careful with Kill/Terminate on system processes."
+ ],
+ "eg": [
+  "Download TaskExplorer-v2.1.1.exe from GitHub releases (DavidXanatos/TaskExplorer) and run it as administrator (full access to handles/network/drivers).",
+  "If the app asks to install/load the OrKernel driver (for stacks/handles) — allow it (a TaskExplorer component; otherwise some tabs stay empty).",
+  "On the main screen review the process tree: find a process (search/sort by CPU/memory/name), expand and view properties (path, command line, user, signature).",
+  "Open process tabs: Threads (stacks), Modules (DLLs), Handles (files/keys/events), Network (TCP/UDP), Memory — find who holds the file/connection.",
+  "Check Services/Drivers, Autostart, Tasks sections — which services/startups exist, their signing and origin.",
+  "Use actions: suspend/terminate a process (careful!), close a handle (may release a file), take a dump, open Properties/folder or check VirusTotal (right-click).",
+  "Watch CPU/memory/network graphs; update via releases; before killing system processes make sure it is safe (use the built-in descriptions)."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (рекомендуется 512 МБ)",
+  "disk": "80 МБ свободного места",
+  "extra": "Права администратора (полный доступ, драйвер OrKernel при запросе); интернет для Virustotal (по желанию); подпись драйвера может вызывать вопросы антивируса — только официальный репозиторий",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (512 MB recommended)",
+  "diskEn": "80 MB free space",
+  "extraEn": "Admin rights (full access, OrKernel driver on prompt); internet for VirusTotal (optional); driver signing may raise antivirus questions — official repo only"
+ },
+ "shot": {"action": "keep"}
+},
+"557": {
+ "s": "Domoticz: открытая система домашней автоматизации — датчики, реле, сценарии, веб-интерфейс (Windows/Linux/Raspberry)",
+ "f": [
+  "Domoticz (domoticz/domoticz) — бесплатная система домашней автоматизации с открытым кодом (GPL-3.0): «lightweight Home Automation system» — она работает на Windows, Linux, Raspberry Pi, Docker и объединяет датчики, выключатели, реле, камеры и другие устройства (Z-Wave, Zigbee через плагины/шлюзы, MQTT, HTTP/JSON, Modbus, 1-Wire, RFXtrx, EnOcean, KNX и др.) в одном веб-интерфейсе с правилами и сценариями.",
+  "Возможности: веб-панель (дашборды с виджетами: температура/влажность, освещение, розетки, камеры, графики истории), события/сценарии (automation: по времени, датчикам, переключателям — блоки «if/then»), уведомления (email, Telegram и др.), журналы и графики (потребление, климат), поддержка нескольких «железных» шлюзов и протоколов через аппаратные модули и плагины Python (Zigbee4Domoticz, MQTT, Home Assistant-совместимые устройства через MQTT и др.), а также API (JSON/REST) для интеграции.",
+  "Domoticz бесплатна (GPL-3.0), Windows-сборка domoticz_windows_x86.zip (2026.4 — распаковать, запустить domoticz.exe; Windows 10/11 x64/x86). Полезна для DIY-автоматизации дома: управление светом/отоплением/поливом/вентиляцией, контроль протечки/движения, сбор показаний. Требует открытия локального порта (по умолчанию 8080, HTTPS 443/2443 — по настройкам) и устройства/шлюзов для взаимодействия оборудования; для Z-Wave/Zigbee/1-Wire — соответствующие адаптеры и настройка; хранит данные в папке (SQLite/база); права администратора не обязательны (портативно), для службы — по желанию; сложность — начальная настройка оборудования и правил."
+ ],
+ "g": [
+  "Скачайте domoticz_windows_x86.zip со страницы релизов GitHub (domoticz/domoticz) и распакуйте в папку (например, C:\\Domoticz); запустите domoticz.exe (или через bat-файл).",
+  "Откройте веб-интерфейс: http://localhost:8080 (или http://IP_ПК:8080 с другого устройства в сети); при первом входе задайте пароль администратора (Setup → Users).",
+  "Подключите оборудование: Setup → Hardware — добавьте нужный шлюз/протокол (RFXtrx, Zigbee-плагин/MQTT, Z-Wave-контроллер, 1-Wire, Modbus и т.п.) и выполните его настройку (порт/адрес/ключи).",
+  "Добавьте устройства: Setup → Devices — появившиеся в сети датчики/реле нажмите «Add»; отредактируйте имя/тип/иконку; включите/выключите по кнопке.",
+  "Настройте дашборд (Setup → Dashboard/дизайн): сгруппируйте виджеты (климат, свет, камеры), настройте графики и историю.",
+  "Создайте автоматизацию: Setup → More Options → Scenes/Events (dzVents Lua или блоки Automation) — правило «если датчик X < Y в время Z → включить реле/уведомление»; сохраните и протестируйте.",
+  "Настройте уведомления (email/Telegram), резервные копии базы и обновляйтесь через релизы; для доступа извне — не открывайте порт в интернет без HTTPS/обратного прокси и пароля."
+ ],
+ "es": "Domoticz: an open home automation system — sensors, relays, scenes, web UI (Windows/Linux/Raspberry)",
+ "ef": [
+  "Domoticz (domoticz/domoticz) is a free open-source (GPL-3.0) home automation system: a lightweight Home Automation system — it runs on Windows, Linux, Raspberry Pi and Docker and unites sensors, switches, relays, cameras and other devices (Z-Wave, Zigbee via plugins/gateways, MQTT, HTTP/JSON, Modbus, 1-Wire, RFXtrx, EnOcean, KNX etc.) in one web interface with rules and scenes.",
+  "Features: a web dashboard (widgets: temperature/humidity, lights, sockets, cameras, history graphs), events/scenes (automation by time, sensors, switches — if/then blocks), notifications (email, Telegram etc.), logs and charts (energy, climate), many hardware gateways/protocols via hardware modules and Python plugins, and a JSON/REST API for integration.",
+  "Domoticz is free (GPL-3.0), Windows build domoticz_windows_x86.zip (2026.4 — unpack, run domoticz.exe; Windows 10/11 x64/x86). Useful for DIY home automation: light/heating/irrigation/ventilation, leak/motion control, sensor logging. Needs a local port (8080 by default, HTTPS 443/2443 per settings) and hardware/gateways for real devices; Z-Wave/Zigbee/1-Wire need matching adapters; data lives in its folder (SQLite); no admin rights (portable); the effort is in tuning hardware and rules."
+ ],
+ "eg": [
+  "Download domoticz_windows_x86.zip from GitHub releases (domoticz/domoticz), unpack (e.g. C:\\Domoticz) and run domoticz.exe (or the bat launcher).",
+  "Open the web UI: http://localhost:8080 (or http://PC_IP:8080 from another device); set the admin password on first entry (Setup → Users).",
+  "Add hardware: Setup → Hardware — add the needed gateway/protocol (RFXtrx, Zigbee plugin/MQTT, Z-Wave controller, 1-Wire, Modbus etc.) and configure it (port/address/keys).",
+  "Add devices: Setup → Devices — press Add on discovered sensors/relays; edit name/type/icon; toggle them.",
+  "Arrange the dashboard (Setup → Dashboard/design): group widgets (climate, lights, cameras), tune graphs and history.",
+  "Create automation: Setup → More Options → Scenes/Events (dzVents Lua or Automation blocks) — if sensor X < Y at time Z then switch relay/notify; save and test.",
+  "Set up notifications (email/Telegram), back up the database and update via releases; do not expose the port to the internet without HTTPS/reverse proxy and a password."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также Linux/Raspberry Pi/Docker)",
+  "bit": "x86/x64",
+  "cpu": "Любой x86-совместимый (для Raspberry — ARM)",
+  "ram": "128 МБ (рекомендуется 256 МБ)",
+  "disk": "200 МБ свободного места + база/история",
+  "extra": "Локальный порт 8080 (и HTTPS 443/2443 по настройкам) — открыть в брандмауэре; шлюзы/адаптеры для оборудования (Z-Wave/Zigbee/1-Wire и др.); браузер; права администратора не требуются (портативно); интернет для уведомлений — по желанию",
+  "cpuEn": "Any x86-compatible (ARM for Raspberry)",
+  "ramEn": "128 MB (256 MB recommended)",
+  "diskEn": "200 MB free space + database/history",
+  "extraEn": "Local port 8080 (and HTTPS 443/2443 per settings) open in the firewall; gateways/adapters for hardware (Z-Wave/Zigbee/1-Wire etc.); browser; no admin rights (portable); internet for notifications optional"
+ },
+ "shot": {"action": "keep"}
+},
+"558": {
+ "s": "Kiota: генератор API-клиентов и SDK по спецификациям OpenAPI (C#, Go, Java, Python, TypeScript и др.) — CLI от Microsoft",
+ "f": [
+  "Kiota (microsoft/kiota) — бесплатный инструмент с открытым кодом от Microsoft: «OpenAPI-based HTTP client code generator» — по описанию API (OpenAPI/Swagger 3.x) он генерирует типизированный клиент/SDK на одном из поддерживаемых языков (C#, Go, Java, PHP, Python, Ruby, TypeScript/JavaScript и др.), чтобы вызывать API из кода без ручного написания HTTP-обёрток.",
+  "Возможности: генерация клиента из локального файла OpenAPI или URL (в т.ч. нескольких спецификаций/«API-описаний»), выбор языка/namespace/папки вывода, модели данных, сериализация/десериализация, повторные попытки с ретраями и обработка ошибок (по спецификации), middleware-цепочка (аутентификация/логирование), а также команды kiota search (поиск описаний API), kiota show (дерево ресурсов), kiota update (обновление клиента) и плагины для IDE (VS Code/C# Dev Kit — по версии).",
+  "Kiota бесплатен (MIT), Windows-сборка kiota-win-x64.zip / kiota-win-x86.zip (1.40.0, Windows 10/11 x64/x86, распаковать; один exe kiota.exe). Полезен разработчикам интеграций: быстро получить клиент к REST API (своему сервису, Microsoft Graph, сторонним OpenAPI-сервисам) с типами и повторами вместо ручных запросов. Требует знание командной строки и соответствующего языка/SDK для сборки сгенерированного кода (dotnet/go/java/python/tsc — устанавливаются отдельно); права администратора не требуются; интернет — для загрузки спецификации по URL/поиска kiota search."
+ ],
+ "g": [
+  "Скачайте kiota-win-x64.zip (или x86) со страницы релизов GitHub (microsoft/kiota), распакуйте и добавьте папку в PATH; проверьте: kiota --version.",
+  "Найдите/подготовьте описание API: локальный openapi.yaml/json или URL спецификации; можно проверить ресурсы: kiota show -d https://.../openapi.json (или -f openapi.yaml).",
+  "Сгенерируйте клиент: kiota generate -l CSharp -d openapi.yaml -c ApiClient -n MyApp.Client -o ./generated (для других языков: -l Go/Java/Python/TypeScript и т.д.).",
+  "Соберите сгенерированный код в своём проекте (dotnet build/go mod tidy/mvn/pip/tsc — по языку) и создайте экземпляр клиента.",
+  "Настройте аутентификацию/базовый URL: в коде создайте request adapter (например, HttpClientRequestAdapter) и middleware для токена (Bearer/API key); передайте в ApiClient.",
+  "Вызовите нужный метод API (например, client.users.get()) — проверьте типы/ответ; при изменении спецификации обновите клиент: kiota update -o ./generated.",
+  "Если генерация падает — проверьте версию OpenAPI (3.x), корректность спецификации и параметры -c/-n/-o; документация и примеры — в репозитории microsoft/kiota."
+ ],
+ "es": "Kiota: API client and SDK generator from OpenAPI specs (C#, Go, Java, Python, TypeScript etc.) — Microsoft CLI",
+ "ef": [
+  "Kiota (microsoft/kiota) is a free open-source tool from Microsoft: an OpenAPI-based HTTP client code generator — from an API description (OpenAPI/Swagger 3.x) it generates a typed client/SDK in a supported language (C#, Go, Java, PHP, Python, Ruby, TypeScript/JavaScript etc.) so you call the API from code without hand-written HTTP wrappers.",
+  "Features: client generation from a local OpenAPI file or URL (multiple descriptions too), language/namespace/output selection, data models, serialisation/deserialisation, retries and error handling per spec, a middleware chain (auth/logging), plus kiota search (find API descriptions), kiota show (resource tree), kiota update (refresh the client) and IDE plugins (VS Code/C# Dev Kit per version).",
+  "Kiota is free (MIT), Windows build kiota-win-x64.zip / kiota-win-x86.zip (1.40.0, Windows 10/11 x64/x86, unpack; one exe kiota.exe). Useful for integration developers: get a client for a REST API (your service, Microsoft Graph, third-party OpenAPI) with types and retries instead of manual requests. Needs the command line and the target language SDK to build generated code (dotnet/go/java/python/tsc installed separately); no admin rights; internet for URL specs/kiota search."
+ ],
+ "eg": [
+  "Download kiota-win-x64.zip (or x86) from GitHub releases (microsoft/kiota), unpack and add the folder to PATH; check: kiota --version.",
+  "Prepare the API description: a local openapi.yaml/json or a URL; inspect resources: kiota show -d https://.../openapi.json (or -f openapi.yaml).",
+  "Generate: kiota generate -l CSharp -d openapi.yaml -c ApiClient -n MyApp.Client -o ./generated (other languages: -l Go/Java/Python/TypeScript etc.).",
+  "Build the generated code in your project (dotnet build/go mod tidy/mvn/pip/tsc per language) and create the client instance.",
+  "Configure auth/base URL: create a request adapter (e.g. HttpClientRequestAdapter) and middleware for a token (Bearer/API key); pass it to ApiClient.",
+  "Call the API method (e.g. client.users.get()) and verify types/response; when the spec changes refresh the client: kiota update -o ./generated.",
+  "If generation fails — check the OpenAPI version (3.x), spec validity and -c/-n/-o options; docs and samples are in the microsoft/kiota repository."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "128 МБ (рекомендуется 256 МБ; генерация — по спецификации)",
+  "disk": "60 МБ свободного места",
+  "extra": "SDK целевого языка для сборки сгенерированного кода (.NET SDK/Go/Java/Python/Node — по языку); интернет для спецификации по URL/kiota search; права администратора не требуются",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "128 MB (256 MB recommended; generation per spec size)",
+  "diskEn": "60 MB free space",
+  "extraEn": "Target language SDK to build generated code (.NET SDK/Go/Java/Python/Node per language); internet for URL specs/kiota search; no admin rights"
+ },
+ "shot": {"action": "keep"}
+},
+"559": {
+ "s": "Termora: терминал и SSH-клиент с вкладками, профилями подключений, SFTP и порт-форвардингом",
+ "f": [
+  "Termora (TermoraDev/termora) — бесплатный терминал и SSH-клиент с открытым кодом: «Terminal emulator and SSH client» — он совмещает эмулятор терминала (локальные оболочки PowerShell/cmd/WSL) и менеджер SSH-подключений: хранит хосты/ключи/пароли, открывает сессии во вкладках и разделённых панелях, поддерживает SFTP-браузер и туннели.",
+  "Возможности: список подключений с папками/тегами (имя, хост, порт, пользователь, ключ/пароль), вкладки и split-pane (несколько терминалов в окне), эмуляция xterm-256color/truecolor с шрифтами и темами, SSH-аутентификация по паролю/ключу (OpenSSH/PEM/PPK — по версии), SFTP-файловый менеджер (загрузка/скачивание, правка), локальный/удалённый/динамический (SOCKS) порт-форвардинг, сохранение истории/логов сессий, сниппеты/быстрый ввод и защищённое хранилище учётных данных (шифрование, мастер-пароль).",
+  "Termora бесплатна (открытый код, лицензия в репозитории), Windows-сборка termora-1.0.17-windows-x86-64.exe (1.0.17, Windows 10/11 x64). Полезна разработчикам/сисадминам, которые держат много серверов: один клиент для SSH/SFTP/туннелей с удобными вкладками. Требует интернета/доступа к серверам, учётных данных (пароль/SSH-ключ), для локальных шеллов — PowerShell/WSL; права администратора для установки; храните мастер-пароль надёжно (без него зашифрованные подключения не восстановить)."
+ ],
+ "g": [
+  "Скачайте termora-1.0.17-windows-x86-64.exe со страницы релизов GitHub (TermoraDev/termora) и установите; запустите Termora.",
+  "Откройте локальный терминал: «New Terminal/Local» — выберите PowerShell/cmd/WSL; проверьте ввод и отображение шрифтов (настройте шрифт/тему в Settings → Appearance).",
+  "Добавьте SSH-подключение: «New Session/SSH» → имя, хост, порт (22), пользователь, метод входа (пароль или ключ — укажите файл ключа/пароль); сохраните.",
+  "Подключитесь (двойной клик) — откроется вкладка сессии; при первом входе подтвердите ключ сервера (fingerprint).",
+  "Откройте SFTP-панель для сессии — загрузите/скачайте файл или отредактируйте конфиг; включите логирование сессии (по желанию).",
+  "Настройте туннели: свойства подключения → Port Forwarding — Local (localhost:порт → удалённый хост:порт), Remote или Dynamic (SOCKS); перезапустите сессию.",
+  "Задайте мастер-пароль/шифрование хранилища при первом запросе; организуйте подключения по папкам/тегам; обновляйтесь через релизы."
+ ],
+ "es": "Termora: a terminal and SSH client with tabs, connection profiles, SFTP and port forwarding",
+ "ef": [
+  "Termora (TermoraDev/termora) is a free open-source terminal emulator and SSH client: it combines a terminal emulator (local PowerShell/cmd/WSL shells) and an SSH connection manager: stores hosts/keys/passwords, opens sessions in tabs and split panes, supports an SFTP browser and tunnels.",
+  "Features: connection list with folders/tags (name, host, port, user, key/password), tabs and split panes, xterm-256color/truecolor emulation with fonts/themes, SSH auth by password/key (OpenSSH/PEM/PPK per version), SFTP file manager (upload/download/edit), local/remote/dynamic (SOCKS) port forwarding, session history/logs, snippets and an encrypted credential store (master password).",
+  "Termora is free (open source, licence in repo), Windows build termora-1.0.17-windows-x86-64.exe (1.0.17, Windows 10/11 x64). Useful for developers/sysadmins with many servers: one client for SSH/SFTP/tunnels with convenient tabs. Needs internet/server access and credentials; PowerShell/WSL for local shells; admin rights for setup; keep the master password safe."
+ ],
+ "eg": [
+  "Download termora-1.0.17-windows-x86-64.exe from GitHub releases (TermoraDev/termora), install and launch Termora.",
+  "Open a local terminal: New Terminal/Local — pick PowerShell/cmd/WSL; check input and fonts (Settings → Appearance).",
+  "Add an SSH connection: New Session/SSH → name, host, port (22), user, auth method (password or key — pick the key file/password); save.",
+  "Connect (double-click) — a session tab opens; on first entry accept the server key (fingerprint).",
+  "Open the SFTP panel for the session — upload/download a file or edit config; enable session logging if needed.",
+  "Set up tunnels: connection properties → Port Forwarding — Local (localhost:port → remote host:port), Remote or Dynamic (SOCKS); reconnect.",
+  "Set the master password/encryption when prompted; organise connections into folders/tags; update via releases."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "200 МБ (рекомендуется 512 МБ)",
+  "disk": "150 МБ свободного места",
+  "extra": "Доступ к серверам/интернету; учётные данные (пароль/SSH-ключ); PowerShell/WSL для локальных шеллов; права администратора для установки; мастер-пароль храните надёжно",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "200 MB (512 MB recommended)",
+  "diskEn": "150 MB free space",
+  "extraEn": "Server access/internet; credentials (password/SSH key); PowerShell/WSL for local shells; admin rights for setup; keep the master password safe"
+ },
+ "shot": {"action": "keep"}
+},
+"560": {
+ "s": "AmericasLauncher: запуск Xbox Series X|S-игр (GDK) на Windows через слои совместимости — установка, обновление, прогресс портов",
+ "f": [
+  "AmericasLauncher (isaac-btw/AmericasLauncher) — бесплатный лаунчер с открытым кодом для Windows: «Windows launcher that sets up, updates, builds and launches Xbox Series X|S GDK compatibility layers» — он помогает запускать игры, собранные под Xbox Series X|S (GDK), на обычном ПК с Windows, автоматизируя установку/обновление/сборку слоёв совместимости и запуск игр.",
+  "Как работает: AmericasLauncher находит установленную GDK-игру (или указывает её файлы), настраивает окружение совместимости (слои/библиотеки, эмуляцию Xbox GDK-вызовов — в рамках открытых проектов/решений сообщества), обновляет компоненты и запускает игру; интерфейс показывает прогресс совместимости игр (какие игры/функции работают) и статус сборки/запуска.",
+  "AmericasLauncher бесплатен (открытый код, лицензия в репозитории), Windows-сборка AmericasLauncher-v3.6.2-win-x64.zip (3.6.2, Windows 10/11 x64, распаковать). Полезен энтузиастам, которые исследуют запуск консольных GDK-сборок/портов на ПК (в т.ч. для тестирования/обратной разработки). ВАЖНО: запуск игр Xbox Series X|S на ПК — экспериментальная область, совместимость частичная, а сам образ игры должен быть законно вами получен (своя приобретённая копия/developer-сборка); распространение/обход DRM и загрузка чужих файлов — незаконны, соблюдайте законы об авторском праве и правила Microsoft; требуются современный GPU с DX12/Vulkan и актуальные драйверы, а также Microsoft Visual C++ Redistributable/.NET (по README); проект неофициальный (не связан с Microsoft)."
+ ],
+ "g": [
+  "Скачайте AmericasLauncher-v3.6.2-win-x64.zip со страницы релизов GitHub (isaac-btw/AmericasLauncher) и распакуйте в папку; установите зависимости по README (VC++ Redistributable, .NET Desktop Runtime при необходимости).",
+  "Убедитесь, что у вас есть законно полученная GDK-сборка игры (например, своя копия/developer-режим); папку игры разместите на быстром SSD.",
+  "Запустите AmericasLauncher.exe; откройте раздел игр/«Games» — выберите игру или добавьте её папку/файл.",
+  "Нажмите «Setup/Build/Update» — лаунчер настроит/обновит слои совместимости (сборка может дождаться компиляции/загрузки компонентов — следите за прогрессом).",
+  "Посмотрите статус совместимости игры (прогресс порта/известные проблемы) на странице игры/дашборде — оцените, стоит ли запускать.",
+  "Нажмите «Launch» — игра запустится; при вылетах/ошибках проверьте драйвер GPU (DX12), отсутствие античитов и логи лаунчера; при необходимости снизьте настройки/попробуйте другую версию слоя.",
+  "Обновляйте AmericasLauncher через релизы; не используйте для пиратских образов/обхода DRM (нарушение закона) — проект для совместимости и экспериментов, а не для распространения игр."
+ ],
+ "es": "AmericasLauncher: launch Xbox Series X|S (GDK) games on Windows via compatibility layers — setup, update, port progress",
+ "ef": [
+  "AmericasLauncher (isaac-btw/AmericasLauncher) is a free open-source launcher for Windows: a Windows launcher that sets up, updates, builds and launches Xbox Series X|S GDK compatibility layers — it helps run games built for Xbox Series X|S (GDK) on a regular Windows PC by automating setup/update/build of compatibility layers and game launch.",
+  "How it works: it finds an installed GDK game (or points to its files), configures the compatibility environment (layers/libraries emulating Xbox GDK calls within open community projects), updates components and launches the game; the UI shows port progress for games (what works) and build/launch status.",
+  "AmericasLauncher is free (open source, licence in repo), Windows build AmericasLauncher-v3.6.2-win-x64.zip (3.6.2, Windows 10/11 x64, unpack). Useful for enthusiasts exploring Xbox GDK builds/ports on PC (testing/reverse engineering). IMPORTANT: running Xbox Series X|S games on PC is experimental, compatibility is partial, and the game image must be legally obtained (your own copy/developer build); DRM circumvention or downloading others' files is illegal — respect copyright laws and Microsoft rules; needs a modern DX12/Vulkan GPU and VC++ Redistributable/.NET per README; unofficial (not affiliated with Microsoft)."
+ ],
+ "eg": [
+  "Download AmericasLauncher-v3.6.2-win-x64.zip from GitHub releases (isaac-btw/AmericasLauncher), unpack; install dependencies per README (VC++ Redistributable, .NET Desktop Runtime if needed).",
+  "Make sure you have a legally obtained GDK build (your own copy/developer mode); place the game folder on a fast SSD.",
+  "Run AmericasLauncher.exe; open the Games section — pick a game or add its folder/file.",
+  "Press Setup/Build/Update — the launcher configures/updates the compatibility layers (wait for build/component downloads — watch progress).",
+  "Check the game's port progress/known issues on the game page/dashboard — judge whether to launch.",
+  "Press Launch — the game starts; on crashes check the GPU driver (DX12), anti-cheats and launcher logs; lower settings/try another layer version.",
+  "Update AmericasLauncher via releases; do not use pirated images/DRM bypass (illegal) — the project is for compatibility and experiments, not game distribution."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "4-ядерный (желательно 6+ ядер с AVX2)",
+  "ram": "8 ГБ (рекомендуется 16 ГБ)",
+  "disk": "2+ ГБ (лаунчер/слои) + место под игру (50+ ГБ)",
+  "extra": "GPU с DirectX 12/Vulkan и актуальным драйвером; законно полученная GDK-игра; VC++ Redistributable/.NET по README; права администратора для установки зависимостей; проект неофициальный/экспериментальный",
+  "cpuEn": "Quad-core (6+ cores with AVX2 preferred)",
+  "ramEn": "8 GB (16 GB recommended)",
+  "diskEn": "2+ GB (launcher/layers) + game space (50+ GB)",
+  "extraEn": "GPU with DirectX 12/Vulkan and current drivers; legally obtained GDK game; VC++ Redistributable/.NET per README; admin rights for dependencies; unofficial/experimental"
+ },
+ "shot": {"action": "keep"}
+},
+"561": {
+ "s": "Metasequoia IME: китайская TSF-раскладка ввода для Windows — набор текста/пиньинь с кандидатами (zh-CN)",
+ "f": [
+  "Metasequoia IME (metasequoiaime/msime-windows) — бесплатная китайская система ввода (IME) с открытым кодом для Windows: китайская система ввода (название проекта — Metasequoia IME) — Text Services Framework (TSF) модуль ввода для китайского языка (упрощённые иероглифы): вы печатаете пиньинь, а над строкой ввода появляются кандидаты-иероглифы, из которых выбираете нужный.",
+  "Состав/возможности: TSF-текстовый сервис (интеграция в Windows/приложения), сервер/процесс IME, GUI-настройки (словарь/темы/шрифт/горячие клавиши) и установщик — мод.: ввод по пиньиню с базовым словарём и обработкой кандидатов, переключение китайского/английского (настраиваемая клавиша), режим английской пунктуации/полной ширины, настройки внешнего вида окна кандидатов и страницы/количества кандидатов. Проект нацелен на простую, прозрачную альтернативу встроенным IME.",
+  "Metasequoia IME бесплатна (открытый код, лицензия в репозитории), Windows-сборка MetasequoiaIME_Setup_v0.16.1.exe (0.16.1, Windows 10/11 x64/x86). Полезна пользователям, которым нужен китайский ввод (работа с китайскими документами/чатами) или энтузиастам альтернативных IME. Требует установки TSF-компонента (установщик регистрирует его; для приложений/игр с исключительным вводом может не работать), перезапуска/входа для регистрации языка, возможно — добавления китайского языка в настройках Windows (Параметры → Язык). Интерфейс и словарь — для китайского (пиньинь); проект молодой (0.16) — словарь/функции могут быть базовыми; для русскоязычных задач не предназначена."
+ ],
+ "g": [
+  "Скачайте MetasequoiaIME_Setup_v0.16.1.exe со страницы релизов GitHub (metasequoiaime/msime-windows) и запустите от имени администратора (регистрация TSF).",
+  "Завершите установку; перезагрузите компьютер или выйдите/войдите — Windows зарегистрирует текстовый сервис IME.",
+  "При необходимости добавьте китайский язык: Параметры → Время и язык → Язык → Добавить язык → Китайский (упрощённый), чтобы появилась переключаемая раскладка.",
+  "Активируйте ввод: нажмите на панели задач переключатель языка/IME (или настраиваемое сочетание клавиш) — выберите Metasequoia; убедитесь, что режим китайский (не английский).",
+  "Откройте Блокнот/браузер: наберите пиньинь (например, «nihao») — появится список кандидатов; выбирайте стрелками/цифрами, Enter — подтвердить; Esc — отменить.",
+  "Откройте настройки IME (значок/меню языка → Settings): размер страницы кандидатов, шрифт/тема окна кандидатов, клавиша переключения китайский/английский, английская пунктуация.",
+  "Если IME не появляется в приложении — проверьте переключение языка в Параметры → Язык, обновитесь через релизы; в некоторых играх/консолях TSF-ввод не поддерживается (используйте вставку текста)."
+ ],
+ "es": "Metasequoia IME: a Chinese TSF input method for Windows — pinyin typing with candidates (zh-CN)",
+ "ef": [
+  "Metasequoia IME (metasequoiaime/msime-windows) is a free open-source Chinese input method (IME) for Windows — a Text Services Framework (TSF) input module for Chinese (simplified characters): you type pinyin and candidates appear above the composition string to pick the right hanzi.",
+  "Components/features: TSF text service (integration into Windows/apps), IME server/process, GUI settings (dictionary/theme/font/hotkeys) and installer — pinyin typing with a base dictionary and candidate handling, Chinese/English toggle (configurable key), English punctuation/full-width mode, candidate window appearance and page/candidate count settings. Aimed as a simple, transparent alternative to built-in IMEs.",
+  "Metasequoia IME is free (open source, licence in repo), Windows build MetasequoiaIME_Setup_v0.16.1.exe (0.16.1, Windows 10/11 x64/x86). Useful for users needing Chinese input or alternative-IME enthusiasts. Needs the TSF component installed (the installer registers it; exclusive-input games may not support it), a restart/sign-in to register, possibly adding the Chinese language in Windows settings. Chinese (pinyin) UI/dictionary only; young project (0.16) — dictionary/features may be basic."
+ ],
+ "eg": [
+  "Download MetasequoiaIME_Setup_v0.16.1.exe from GitHub releases (metasequoiaime/msime-windows) and run it as administrator (TSF registration).",
+  "Finish setup; reboot or sign out/in — Windows registers the IME text service.",
+  "If needed add the Chinese language: Settings → Time & language → Language → Add a language → Chinese (Simplified), so a switchable keyboard appears.",
+  "Activate input: use the taskbar language/IME switcher (or the configured hotkey) — pick Metasequoia; make sure the mode is Chinese.",
+  "Open Notepad/a browser, type pinyin (e.g. «nihao») — the candidate list appears; pick with arrows/digits, Enter confirms, Esc cancels.",
+  "Open IME settings (tray/language menu → Settings): candidate page size, candidate font/theme, Chinese/English toggle key, English punctuation.",
+  "If the IME does not show in an app — check the language switcher in Settings → Language, update via releases; some games/consoles do not support TSF (paste text instead)."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ",
+  "disk": "50 МБ свободного места",
+  "extra": "Права администратора для установки/регистрации TSF; перезагрузка или повторный вход; при необходимости добавление китайского языка в Windows; интерфейс/словарь китайские (пиньинь); интернет не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB",
+  "diskEn": "50 MB free space",
+  "extraEn": "Admin rights for setup/TSF registration; reboot or re-login; possibly adding the Chinese language in Windows; Chinese UI/dictionary (pinyin); no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"562": {
+ "s": "NanUI: фреймворк для создания интерфейсов Windows-программ на HTML/CSS/JS (Chromium CEF + .NET/WinForms)",
+ "f": [
+  "NanUI (XuanchenLin/NanUI) — бесплатный фреймворк с открытым кодом (MIT) для .NET-разработчиков: «NanUI is an open source .NET project for developers who want to create Windows Forms applications with HTML5/Chromium» — он позволяет писать интерфейс приложения на HTML/CSS/JavaScript, а логику — на C#, встраивая Chromium (CEF) в WinForms-окно и предоставляя мост между JS и .NET.",
+  "Возможности: окно WinForms с Chromium-рендерингом (современный web UI без ограничений WebView2), двусторонний обмен: C# ↔ JS (JavaScript-объекты/функции, вызовы через NanUI API, события), несколько форм/окон с разными HTML-страницами, пользовательские ресурсные обработчики (загрузка HTML/ресурсов из встроенных ресурсов/памяти), настройки браузера (кэш, куки, DevTools, масштаб), поддержка .NET 6/8 и .NET Framework, примеры и шаблоны проектов (в т.ч. NanUI.Demo).",
+  "NanUI бесплатен (MIT), Windows-сборка NanUI.Demo.App.with.NET6.0-32Bit.exe (демо-приложение .NET 6 32-bit — для демонстрации возможностей; сам фреймворк подключается как NuGet-пакет/библиотека к вашему проекту, Windows 10/11 x64/x86). Полезен разработчикам, которые хотят современный веб-интерфейс в нативном .NET-приложении (панели, дашборды, инструменты) без Electron. Требует Visual Studio 2022 + .NET SDK для сборки своего проекта (демо exe — только пример); Chromium CEF увеличивает размер приложения (100+ МБ в зависимости от сборки); права администратора не требуются; это библиотека/фреймворк, а не готовая программа."
+ ],
+ "g": [
+  "Для разработки: установите Visual Studio 2022 с рабочей нагрузкой «Разработка классических приложений .NET» и .NET SDK (6.0/8.0).",
+  "Создайте WinForms-проект (.NET 6/8, x86 или x64 под вашу цель); добавьте NuGet-пакет NanUI (и CefGlue-зависимости по документации репозитория).",
+  "Запустите демо для знакомства: скачайте NanUI.Demo.App.with.NET6.0-32Bit.exe со страницы релизов GitHub (XuanchenLin/NanUI) и запустите — посмотрите, как работают окно, HTML-интерфейс и вызовы JS↔C#.",
+  "В своём проекте унаследуйте форму от NanUI-формы (Formium/ModernApp) и укажите стартовую страницу/ресурс (URL, файл или встроенный ресурс).",
+  "Опишите JS-мост: зарегистрируйте C#-объекты/функции, которые будут доступны из JavaScript (NanUI API), и обрабатывайте события (загрузка страницы, вызовы JS, закрытие формы).",
+  "Соберите HTML/JS-интерфейс (можно на React/Vue/обычном HTML) и упакуйте в ресурсы приложения; настройте кэш/DevTools/масштаб по необходимости.",
+  "Соберите проект (Build → Publish) и проверьте запуск на чистой машине (учтите размер CEF-библиотек); документацию/примеры смотрите в репозитории XuanchenLin/NanUI."
+ ],
+ "es": "NanUI: a framework for Windows app UIs in HTML/CSS/JS (Chromium CEF + .NET/WinForms)",
+ "ef": [
+  "NanUI (XuanchenLin/NanUI) is a free open-source (MIT) framework for .NET developers: NanUI is an open source .NET project for developers who want to create Windows Forms applications with HTML5/Chromium — you write the UI in HTML/CSS/JavaScript and the logic in C#, hosting Chromium (CEF) in a WinForms window with a JS↔.NET bridge.",
+  "Features: a WinForms window with Chromium rendering (modern web UI without WebView2 limits), two-way C# ↔ JS calls (JS objects/functions via the NanUI API, events), multiple forms/windows with different HTML pages, custom resource handlers (loading HTML/resources from embedded resources), browser settings (cache, cookies, DevTools, zoom), .NET 6/8 and .NET Framework support, samples and project templates (including NanUI.Demo).",
+  "NanUI is free (MIT), Windows build NanUI.Demo.App.with.NET6.0-32Bit.exe (a .NET 6 32-bit demo app showcasing the features; the framework itself is a NuGet package/library for your project, Windows 10/11 x64/x86). Useful for developers wanting a modern web UI inside a native .NET app without Electron. Needs Visual Studio 2022 + .NET SDK to build your own project (the demo exe is an example only); CEF adds app size (100+ MB); no admin rights; this is a library/framework, not a ready app."
+ ],
+ "eg": [
+  "For development: install Visual Studio 2022 with the .NET desktop development workload and the .NET SDK (6.0/8.0).",
+  "Create a WinForms project (.NET 6/8, x86 or x64 for your target); add the NanUI NuGet package (and CefGlue dependencies per the repo docs).",
+  "Try the demo first: download NanUI.Demo.App.with.NET6.0-32Bit.exe from GitHub releases (XuanchenLin/NanUI) and run it — see the window, HTML UI and JS↔C# calls.",
+  "In your project inherit the form from the NanUI form (Formium/ModernApp) and set the start page/resource (URL, file or embedded resource).",
+  "Describe the JS bridge: register C# objects/functions available from JavaScript (NanUI API) and handle events (page load, JS calls, form close).",
+  "Build the HTML/JS UI (React/Vue/plain HTML), embed it into app resources; tune cache/DevTools/zoom as needed.",
+  "Build/Publish the project and test on a clean machine (mind the CEF library size); docs/samples are in the XuanchenLin/NanUI repository."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (сборка и запуск; для разработки — Visual Studio 2022)",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "512 МБ (рекомендуется 1 ГБ+)",
+  "disk": "300 МБ + Chromium CEF (100+ МБ на приложение)",
+  "extra": "Для сборки своего проекта: Visual Studio 2022 + .NET SDK 6/8; CEF-библиотеки (100+ МБ) входят в приложение; демо-exe — пример; права администратора не требуются; интернет не требуется (кроме NuGet)",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "512 MB (1 GB+ recommended)",
+  "diskEn": "300 MB + Chromium CEF (100+ MB per app)",
+  "extraEn": "To build your project: Visual Studio 2022 + .NET SDK 6/8; CEF libraries (100+ MB) ship with the app; the demo exe is a sample; no admin rights; no internet (except NuGet)"
+ },
+ "shot": {"action": "keep"}
+},
+"563": {
+ "s": "Deepseek Harness Desktop: настольная оболочка для DeepSeek Harness — готовые плагины/пресеты, работа без настройки окружения",
+ "f": [
+  "Deepseek Harness Desktop (dsh-tauri) — бесплатное приложение с открытым кодом (Tauri/Rust + WebView2) для Windows: «DSH Tauri desktop — preset plugins, zero env setup» — настольная версия DeepSeek Harness: среды для работы с ИИ-моделями DeepSeek/LLM через «харнесс» (обвязку с инструментами, плагинами и сессиями), поставляемая с готовыми настройками — не нужно вручную поднимать окружение/CLI.",
+  "Возможности: подключение API-ключей (DeepSeek и OpenAI-совместимых провайдеров — в настройках), предустановленные плагины/пресеты (инструменты, шаблоны задач, харнессы), чат/задачи с инструментами и сохранением истории, файловые операции/рабочие папки, а также компактный настольный интерфейс (Tauri — небольшой размер, низкое потребление памяти), автообновление и хранение конфигурации локально.",
+  "Deepseek Harness Desktop бесплатен (открытый код, лицензия в репозитории), Windows-сборка Deepseek.Harness.Desktop_0.39.2_x64-setup.exe (0.39.2, Windows 10/11 x64). Полезен тем, кто хочет использовать DeepSeek/LLM-агентов на ПК без возни с терминалом/зависимостями: установил — ввёл ключ — работает. Требует API-ключ DeepSeek (или совместимого провайдера) и интернет; WebView2 Runtime (есть в Windows 10/11); права администратора для установки; версия 0.39.x — активная разработка: проверяйте, какие плагины/харнессы включены, и не давайте агенту лишних прав на файлы/команды; скачивайте только из официального репозитория."
+ ],
+ "g": [
+  "Скачайте Deepseek.Harness.Desktop_0.39.2_x64-setup.exe со страницы релизов GitHub (dsh-tauri) и установите; запустите приложение.",
+  "В настройках (Settings → Providers/API Keys) введите ключ DeepSeek (или другого OpenAI-совместимого провайдера: base URL + ключ) и проверьте подключение.",
+  "Выберите пресет/харнесс: откройте список пресетов/плагинов (Preset plugins) — включите нужные инструменты (чат, файлы, команды, поиск) и отключите лишние.",
+  "Укажите рабочую папку проекта (Workspace), если агент должен работать с файлами; ограничьте права доступа.",
+  "Начните задачу в чате: опишите цель — приложение выполнит шаги с выбранными плагинами; следите за журналом и подтверждениями действий.",
+  "Проверьте результаты/файлы; при необходимости отредактируйте пресет/добавьте ключ и повторите; настройте автообновление/уведомления.",
+  "Обновляйтесь через релизы (версия 0.39 — частые изменения); для чувствительных данных используйте локальные модели/ограничьте инструменты."
+ ],
+ "es": "Deepseek Harness Desktop: a desktop shell for DeepSeek Harness — preset plugins, zero environment setup",
+ "ef": [
+  "Deepseek Harness Desktop (dsh-tauri) is a free open-source app (Tauri/Rust + WebView2) for Windows: DSH Tauri desktop — preset plugins, zero env setup — the desktop edition of DeepSeek Harness: an environment for working with DeepSeek/LLM models through a «harness» (tools, plugins, sessions) shipped with ready settings — no manual environment/CLI setup.",
+  "Features: connecting API keys (DeepSeek and OpenAI-compatible providers in settings), preset plugins/harnesses (tools, task templates), chat/tasks with tools and saved history, file operations/workspaces and a compact desktop UI (Tauri — small size, low memory), auto-updates and local config storage.",
+  "Deepseek Harness Desktop is free (open source, licence in repo), Windows build Deepseek.Harness.Desktop_0.39.2_x64-setup.exe (0.39.2, Windows 10/11 x64). Useful to run DeepSeek/LLM agents on a PC without terminal/dependency hassle: install, enter the key, work. Needs a DeepSeek API key (or compatible provider) and internet; WebView2 Runtime (in Windows 10/11); admin rights for setup; version 0.39.x — active development: check which plugins/harnesses are enabled and do not give the agent excess file/command permissions; official repo only."
+ ],
+ "eg": [
+  "Download Deepseek.Harness.Desktop_0.39.2_x64-setup.exe from GitHub releases (dsh-tauri), install and launch it.",
+  "In Settings → Providers/API Keys enter the DeepSeek key (or another OpenAI-compatible provider: base URL + key) and test the connection.",
+  "Pick a preset/harness: open the preset plugins list — enable the needed tools (chat, files, commands, search) and disable the rest.",
+  "Set the project workspace folder if the agent works with files; limit access rights.",
+  "Start a task in chat: describe the goal — the app runs steps with the chosen plugins; watch the log and action confirmations.",
+  "Review results/files; edit the preset or keys and retry if needed; configure auto-update/notifications.",
+  "Update via releases (0.39 is fast-moving); for sensitive data use local models/restrict tools."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (рекомендуется 512 МБ)",
+  "disk": "200 МБ свободного места",
+  "extra": "API-ключ DeepSeek или OpenAI-совместимого провайдера; интернет; WebView2 Runtime (есть в Windows 10/11); права администратора для установки; ограничивайте права агента",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (512 MB recommended)",
+  "diskEn": "200 MB free space",
+  "extraEn": "DeepSeek or OpenAI-compatible provider API key; internet; WebView2 Runtime (in Windows 10/11); admin rights for setup; limit agent permissions"
+ },
+ "shot": {"action": "keep"}
+},
+"564": {
+ "s": "Discord Music Presence: показ текущей музыки (Spotify, Deezer и др.) в статусе Discord — Rich Presence без спама в чате",
+ "f": [
+  "Discord Music Presence (ungive/discord-music-presence) — бесплатное приложение с открытым кодом для Windows и macOS: «shows the music you are listening to in your Discord rich presence» — оно читает, что вы слушаете (Spotify, Deezer, Apple Music/iTunes, YouTube Music, foobar2000, локальные плееры — через источники/коннекторы), и отображает в вашем профиле Discord красивую карточку «Слушает …» с обложкой/названием/исполнителем/прогрессом.",
+  "Возможности: источники воспроизведения (Spotify Web/Desktop, Deezer, iTunes/Apple Music, YouTube Music, локальные — по поддерживаемым коннекторам), настройка отображаемых полей (название/исполнитель/альбом/обложка/таймкоды/ссылка), пауза/скрытие при остановке, работа в трее, автозапуск, автоматическое переподключение и настройки приватности (что показывать, когда скрывать).",
+  "Discord Music Presence бесплатен (MIT/открытый код — см. репозиторий), Windows-сборка musicpresence-2.3.6-windows-x64-installer.exe (2.3.6, Windows 10/11 x64; macOS тоже). Полезен тем, кто слушает музыку и хочет показывать её в Discord без ручных команд/ботов. Требует запущенного Discord (десктоп-приложение) и одного из поддерживаемых источников музыки (Spotify и др.); для Spotify — вход/авторизация (чтобы читать текущий трек) или локальный источник; права администратора для установки; проект неофициальный (не связан с Discord/Spotify) — при изменениях API обновляйтесь через релизы."
+ ],
+ "g": [
+  "Установите и запустите Discord (десктоп), войдите в аккаунт; включите в Discord «Activity Privacy → Share your activity» (если требуется).",
+  "Скачайте musicpresence-2.3.6-windows-x64-installer.exe со страницы релизов GitHub (ungive/discord-music-presence) и установите; запустите Music Presence.",
+  "В настройках выберите источник(и) музыки: Spotify (вход/авторизация по ссылке — следуйте подсказкам приложения), Deezer, iTunes/локальный плеер — включите галочки напротив используемых.",
+  "Начните воспроизведение трека в источнике; приложение должно показать его название в предпросмотре и подключиться к Discord.",
+  "Проверьте свой профиль в Discord: в карточке присутствия появится «Слушает …» с обложкой/исполнителем; при остановке — статус скрывается (настройка «Show paused/Hide when paused»).",
+  "Настройте отображение (поля/ссылки/обложка), автозапуск при входе и поведение в трее (Settings → General/Privacy).",
+  "Если статус не появляется: убедитесь, что Discord запущен и Rich Presence разрешён, перезапустите приложение/обновите источник; обновляйтесь через релизы."
+ ],
+ "es": "Discord Music Presence: show the music you are playing (Spotify, Deezer etc.) in Discord status — Rich Presence",
+ "ef": [
+  "Discord Music Presence (ungive/discord-music-presence) is a free open-source app for Windows and macOS: it shows the music you are listening to in your Discord rich presence — it reads what you play (Spotify, Deezer, Apple Music/iTunes, YouTube Music, foobar2000, local players via sources/connectors) and displays a «Listening to …» card with cover/title/artist/progress in your Discord profile.",
+  "Features: playback sources (Spotify Web/Desktop, Deezer, iTunes/Apple Music, YouTube Music, local per connectors), field settings (title/artist/album/cover/timestamps/link), hide when paused/stopped, tray operation, autostart, auto-reconnect and privacy settings (what to show when to hide).",
+  "Discord Music Presence is free (open source, licence in repo), Windows build musicpresence-2.3.6-windows-x64-installer.exe (2.3.6, Windows 10/11 x64; macOS too). Useful for people listening to music who want it in Discord without bots/commands. Needs running Discord (desktop app) and a supported music source (Spotify etc.); Spotify needs sign-in/authorisation to read the current track or use a local source; admin rights for setup; unofficial (not affiliated with Discord/Spotify) — update via releases on API changes."
+ ],
+ "eg": [
+  "Install and run Discord (desktop), sign in; enable Settings → Activity Privacy → Share your activity if required.",
+  "Download musicpresence-2.3.6-windows-x64-installer.exe from GitHub releases (ungive/discord-music-presence), install and launch Music Presence.",
+  "In settings pick music source(s): Spotify (sign in/authorise via the link as prompted), Deezer, iTunes/local player — tick the ones you use.",
+  "Start playing a track in the source; the app should preview its title and connect to Discord.",
+  "Check your Discord profile: a «Listening to …» card with cover/artist appears; on stop it hides (Show paused/Hide when paused setting).",
+  "Tune display (fields/links/cover), autostart and tray behaviour (Settings → General/Privacy).",
+  "If the status does not appear: make sure Discord runs and Rich Presence is allowed, restart the app/update the source; update via releases."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также macOS)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ (рекомендуется 128 МБ)",
+  "disk": "60 МБ свободного места",
+  "extra": "Запущенное десктоп-приложение Discord с разрешённой активностью; поддерживаемый источник музыки (Spotify и др.) и вход в него; права администратора для установки; интернет; неофициальное приложение",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB (128 MB recommended)",
+  "diskEn": "60 MB free space",
+  "extraEn": "Running Discord desktop app with activity sharing allowed; a supported music source (Spotify etc.) and its login; admin rights for setup; internet; unofficial app"
+ },
+ "shot": {"action": "keep"}
+},
+"565": {
+ "s": "Privatezilla: проверка и настройка приватности Windows 10 — аудит телеметрии/рекламы/обновлений и безопасные твики",
+ "f": [
+  "Privatezilla (builtbybel/privatezilla) — бесплатная утилита с открытым кодом от автора ThisIsWin11/SophiApp: «check your Windows 10 for privacy and security issues and fix them» — она сканирует систему на предмет «утечек приватности» (телеметрия, реклама, фоновые службы, обновления, геолокация, распознавание речи, история активности и др.) и позволяет одним кликом применить рекомендуемые «приватные» настройки.",
+  "Возможности: категории проверок (Privacy: телеметрия, рекламные ID, Cortana/поиск Bing, геолокация, активность, рукописный ввод; Security/Updates: автообновления драйверов, P2P-раздача обновлений, SmartScreen; Explorer/Cloud: OneDrive, история буфера), статус каждого пункта (приватно/нет), описание вреда/что меняется, пакетное применение выбранных исправлений (через PowerShell/реестр), однократный запуск и отмена/экспорт отчёта, а также постоянное обновление списков скриптов.",
+  "Privatezilla бесплатна (MIT/открытый код — см. репозиторий), Windows-сборка privatezilla.zip (0.60.0, Windows 10 x64/x86; ориентирована на Windows 10, на Windows 11 часть пунктов иная). Полезна для быстрой «приватизации» системы без ручного копания в параметрах/реестре. Требует прав администратора (изменения системных настроек), точки восстановления перед применением и понимания: отключение обновлений/защиты снижает безопасность; после крупных обновлений Windows настройки могут сбрасываться; некоторые функции (Store/Cortana) могут перестать работать — применяйте выборочно и проверяйте отчёт. Скачивайте только из официального репозитория."
+ ],
+ "g": [
+  "Создайте точку восстановления системы; скачайте privatezilla.zip со страницы релизов GitHub (builtbybel/privatezilla), распакуйте и запустите Privatezilla.exe от имени администратора.",
+  "Дождитесь окончания сканирования — появится список категорий с индикаторами статуса (какие пункты «не приватны»).",
+  "Разверните категории (Privacy, Security/Updates, Explorer и др.) и прочитайте описания — что именно меняет каждый пункт и относится ли он к вашей системе.",
+  "Отметьте галочками только те пункты, которые вы понимаете и хотите применить; не применяйте оптом «всё подряд» (особенно отключение обновлений/защиты).",
+  "Нажмите «Apply selected/Применить выбранные» — утилита выполнит исправления (возможно, потребуется перезагрузка); следите за сообщениями об ошибках.",
+  "Повторите сканирование — выбранные пункты должны стать «приватными»; посмотрите отчёт/журнал.",
+  "Проверьте систему (Store/обновления/поиск/печать); при проблемах откатитесь к точке восстановления; периодически обновляйте Privatezilla через релизы (Windows 10)."
+ ],
+ "es": "Privatezilla: check and tune Windows 10 privacy — audit telemetry/ads/updates and apply safe tweaks",
+ "ef": [
+  "Privatezilla (builtbybel/privatezilla) is a free open-source utility by the ThisIsWin11/SophiApp author: check your Windows 10 for privacy and security issues and fix them — it scans the system for «privacy leaks» (telemetry, ads, background services, updates, location, speech recognition, activity history etc.) and applies recommended private settings in one click.",
+  "Features: check categories (Privacy: telemetry, advertising ID, Cortana/Bing search, location, activity, inking; Security/Updates: driver auto-updates, update P2P sharing, SmartScreen; Explorer/Cloud: OneDrive, clipboard history), per-item status (private or not), harm/change description, batch apply of selected fixes (via PowerShell/registry), run and revert/report and continuously updated script lists.",
+  "Privatezilla is free (open source, licence in repo), Windows build privatezilla.zip (0.60.0, Windows 10 x64/x86; targeted at Windows 10, some items differ on Windows 11). Useful for quick «privatisation» without manual registry digging. Needs admin rights, a restore point and understanding: disabling updates/defences lowers security; big Windows updates may reset settings; some features (Store/Cortana) may stop working — apply selectively and review the report. Official repo only."
+ ],
+ "eg": [
+  "Create a restore point; download privatezilla.zip from GitHub releases (builtbybel/privatezilla), unpack and run Privatezilla.exe as administrator.",
+  "Wait for the scan — categories appear with status indicators (which items are not private).",
+  "Expand categories (Privacy, Security/Updates, Explorer etc.) and read descriptions — what each item changes and whether it applies to you.",
+  "Tick only the items you understand and want; do not apply everything in bulk (especially disabling updates/defences).",
+  "Press Apply selected — fixes run (a reboot may be needed); watch error messages.",
+  "Rescan — the selected items should be private; review the report/log.",
+  "Check the system (Store/updates/search/printing); on problems roll back the restore point; update Privatezilla via releases (Windows 10)."
+ ],
+ "spec": {
+  "os": "Windows 10 (x64/x86); для Windows 11 часть пунктов иная",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "128 МБ (рекомендуется 256 МБ)",
+  "disk": "30 МБ свободного места",
+  "extra": "Права администратора; точка восстановления (желательно); .NET Framework 4.8 (обычно встроен); интернет для обновления списков (по желанию); только официальный репозиторий",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "128 MB (256 MB recommended)",
+  "diskEn": "30 MB free space",
+  "extraEn": "Admin rights; restore point (recommended); .NET Framework 4.8 (usually built in); internet for list updates (optional); official repo only"
+ },
+ "shot": {"action": "keep"}
+},
+"566": {
+ "s": "Tubehaus: приватный YouTube-клиент — свой сервер (self-hosted, Docker) + нативные приложения без аккаунта Google и трекинга",
+ "f": [
+  "Tubehaus (biolend83/tubehaus) — бесплатное приложение с открытым кодом: «private YouTube client» — это связка «свой сервер + нативные приложения»: вы разворачиваете бэкенд у себя (self-hosted, через docker compose) и смотрите видео с YouTube в нативных приложениях для Android, Windows, macOS, Linux и iOS — без аккаунта Google, без рекламы и трекинга, без привязки к Google-профилю.",
+  "Как работает: серверная часть (Docker/Node) запрашивает и проксирует контент/потоки YouTube (обходящие/без пользовательского аккаунта), хранит подписки/историю на вашем сервере, а клиентские приложения подключаются к вашему адресу (URL сервера + ключ/вход) — получаете ленту, поиск, подписки, плейлисты, просмотр и фон/загрузки (по возможностям платформ) в приватной обёртке. Приложения не связаны с YouTube/Google и не требуют их аккаунта.",
+  "Tubehaus бесплатен (открытый код, лицензия в репозитории), Windows-сборка TubeHaus-3.1.0-win-x64-setup.exe (3.1.0, Windows 10/11 x64; также Android/macOS/Linux/iOS). Полезен тем, кто хочет смотреть YouTube без рекламы/трекинга и с личными подписками на своём сервере (домашний NAS/мини-ПК/VPS). Требует развёрнутого бэкенда Tubehaus (Docker на сервере — см. README: docker compose; адрес/ключ подключения), интернета и доступа к серверу (LAN/VPN/домен+HTTPS); запрашиваемый контент может быть недоступен в вашем регионе; не забудьте про авторские права и условия YouTube — это неофициальный клиент; права администратора для установки Windows-клиента."
+ ],
+ "g": [
+  "Разверните серверную часть Tubehaus: на машине с Docker (NAS/мини-ПК/VPS) скопируйте docker-compose из репозитория (biolend83/tubehaus, см. README) и выполните docker compose up -d; запомните адрес/порт и ключ/инструкцию подключения.",
+  "Проверьте, что сервер доступен из браузера в вашей сети (http://IP_сервера:порт); для внешнего доступа настройте HTTPS/домен/VPN.",
+  "На Windows скачайте TubeHaus-3.1.0-win-x64-setup.exe со страницы релизов GitHub, установите и запустите Tubehaus.",
+  "В приложении укажите адрес вашего сервера и ключ/учётные данные (Server URL/инвайт-код — по README) и подключитесь.",
+  "Войдите/создайте локальный профиль на сервере (без Google-аккаунта); подпишитесь на каналы, добавьте видео в плейлисты/«смотреть позже».",
+  "Попробуйте просмотр: поиск, лента, субтитры/качество, скачивание (если доступно на платформе); проверьте, что история/подписки сохраняются на вашем сервере.",
+  "Обновляйте сервер (git pull/docker compose pull) и клиенты через релизы; не открывайте сервер в интернет без пароля/HTTPS; соблюдайте авторские права и условия сервиса."
+ ],
+ "es": "Tubehaus: a private YouTube client — self-hosted server (Docker) + native apps with no Google account or tracking",
+ "ef": [
+  "Tubehaus (biolend83/tubehaus) is a free open-source app: a private YouTube client — a «your own server + native apps» bundle: you self-host the backend (via docker compose) and watch YouTube videos in native apps for Android, Windows, macOS, Linux and iOS — with no Google account, no ads or tracking and no tie to a Google profile.",
+  "How it works: the server side (Docker/Node) fetches and proxies YouTube content/streams (without a user account), keeps subscriptions/history on your server, and client apps connect to your address (server URL + key/login) — getting feed, search, subscriptions, playlists, playback and background/downloads per platform in a private wrapper. Not affiliated with YouTube/Google; no Google account needed.",
+  "Tubehaus is free (open source, licence in repo), Windows build TubeHaus-3.1.0-win-x64-setup.exe (3.1.0, Windows 10/11 x64; Android/macOS/Linux/iOS too). Useful to watch YouTube without ads/tracking with personal subscriptions on your own server (NAS/mini-PC/VPS). Needs a deployed Tubehaus backend (Docker per README: docker compose; connection address/key), internet and server access (LAN/VPN/domain+HTTPS); some content may be region-blocked; mind copyright and YouTube terms — an unofficial client; admin rights for the Windows client."
+ ],
+ "eg": [
+  "Deploy the Tubehaus backend: on a Docker machine (NAS/mini-PC/VPS) copy the docker-compose from the repo (biolend83/tubehaus, see README) and run docker compose up -d; note the address/port and the key/connection instructions.",
+  "Check the server is reachable from a browser in your network (http://SERVER_IP:port); for remote access set up HTTPS/domain/VPN.",
+  "On Windows download TubeHaus-3.1.0-win-x64-setup.exe from GitHub releases, install and launch Tubehaus.",
+  "In the app enter your server address and key/credentials (Server URL/invite code per README) and connect.",
+  "Sign in/create a local profile on the server (no Google account); subscribe to channels, add videos to playlists/watch later.",
+  "Try playback: search, feed, subtitles/quality, downloads where available; verify history/subscriptions are stored on your server.",
+  "Update the server (git pull/docker compose pull) and clients via releases; do not expose the server without a password/HTTPS; respect copyright and service terms."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (клиент; также Android/macOS/Linux/iOS); сервер — Docker/Linux/NAS/VPS",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый (сервер — 1–2 ядра)",
+  "ram": "256 МБ (клиент); сервер — 512 МБ+",
+  "disk": "150 МБ (клиент); сервер — 1+ ГБ + кэш",
+  "extra": "Развёрнутый сервер Tubehaus (Docker/docker compose), адрес/ключ подключения; интернет; доступ к серверу (LAN/VPN/HTTPS); права администратора для установки клиента; неофициальный клиент — авторские права/условия YouTube",
+  "cpuEn": "Any x86-compatible (server — 1–2 cores)",
+  "ramEn": "256 MB (client); server — 512 MB+",
+  "diskEn": "150 MB (client); server — 1+ GB + cache",
+  "extraEn": "A deployed Tubehaus server (Docker/docker compose), connection address/key; internet; server access (LAN/VPN/HTTPS); admin rights for the client; unofficial — copyright/YouTube terms apply"
+ },
+ "shot": {"action": "keep"}
+},
+"567": {
+ "s": "OSS Browser: графический клиент Alibaba Cloud OSS (облачное объектное хранилище) — загрузка/скачивание, папки, докачка",
+ "f": [
+  "OSS Browser (aliyun/oss-browser) — бесплатный официальный GUI-клиент от Alibaba Cloud с открытым кодом (Electron) для работы с сервисом OSS (Object Storage Service — объектное хранилище Alibaba Cloud): «OSS Browser — a graphical file manager for OSS» — он показывает бакеты и объекты как папки/файлы в Проводнике и позволяет загружать, скачивать, переименовывать, удалять и настраивать их.",
+  "Возможности: подключение по AccessKey ID/Secret (и STS-токену; настройка endpoint/региона — включая OSS-совместимые хранилища вроде MinIO/Aliyun-совместимых), просмотр бакетов как древовидных папок, загрузка/скачивание файлов и папок с очередью, докачкой (resume) и многопоточной передачей, предпросмотр (изображения/текст/видео — по возможностям), управление правами/ACL и метаданными, копирование/перемещение, генерация ссылки (URL с подписью), а также поиск и настройки. Интерфейс на английском/китайском (по версии).",
+  "OSS Browser бесплатен (MIT), Windows-сборка oss-browser-win32-ia32.zip (1.18.0, 32-бит Electron; Windows 10/11 x64/x86, распаковать; есть версии для macOS/Linux). Полезен разработчикам/администраторам, работающим с Alibaba Cloud OSS или S3-совместимым хранилищем: резервные копии, загрузка сайтов/медиа, разбор бакетов без консоли. Требует AccessKey/Secret (права на бакет — используйте минимальные RAM-политики, не храните ключи в открытом виде) и интернет/доступ к endpoint; 32-битная сборка старее — для новых версий OSS/больших объектов может понадобиться последний релиз; права администратора не требуются; соблюдайте лимиты/стоимость трафика OSS."
+ ],
+ "g": [
+  "Скачайте oss-browser-win32-ia32.zip со страницы релизов GitHub (aliyun/oss-browser) и распакуйте в папку; запустите oss-browser.exe (или установите по README).",
+  "Откройте «Add account/Добавить аккаунт»: введите AccessKey ID/Secret (создайте RAM-пользователя с минимальными правами в консоли Alibaba Cloud), при необходимости — Security Token (STS) и Endpoint (например, oss-cn-hangzhou.aliyuncs.com или ваш OSS-совместимый endpoint).",
+  "Подключитесь — слева появится список бакетов; откройте бакет и переходите по «папкам» (префиксам).",
+  "Загрузите файлы/папку: перетащите в окно или «Upload» — следите за очередью/скоростью; для больших файлов используется докачка (при обрыве нажмите «Resume»).",
+  "Скачайте объект/папку: выберите → «Download» → укажите локальную папку; проверьте целостность и размер.",
+  "Управляйте объектами: правый клик — «Rename/Copy/Move/Delete», «ACL/Set permission», «Copy URL» (подписанная ссылка с временем жизни); используйте поиск по префиксу/имени.",
+  "Проверьте, что ключи не попали в скриншоты/логи; настройте ограничения RAM-политик в Alibaba Cloud; обновляйтесь через релизы (1.18.0 — старая версия)."
+ ],
+ "es": "OSS Browser: GUI client for Alibaba Cloud OSS (object storage) — upload/download, folders, resume",
+ "ef": [
+  "OSS Browser (aliyun/oss-browser) is a free official open-source GUI client from Alibaba Cloud (Electron) for the OSS (Object Storage Service) object storage: OSS Browser — a graphical file manager for OSS — it shows buckets and objects as folders/files in a file manager and lets you upload, download, rename, delete and configure them.",
+  "Features: connection by AccessKey ID/Secret (and STS token; endpoint/region settings, including OSS-compatible storages like MinIO), buckets as folder trees, upload/download of files and folders with queue, resume and multithreaded transfer, preview (images/text/video where supported), ACL/metadata management, copy/move, signed URL generation, search and settings. English/Chinese UI per version.",
+  "OSS Browser is free (MIT), Windows build oss-browser-win32-ia32.zip (1.18.0, 32-bit Electron; Windows 10/11 x64/x86, unpack; macOS/Linux too). Useful for developers/admins working with Alibaba Cloud OSS or S3-compatible storage: backups, uploading sites/media, bucket browsing without the console. Needs an AccessKey/Secret (use minimal RAM policies, keep keys safe) and internet/endpoint access; the 32-bit build is old; no admin rights; mind OSS limits/traffic costs."
+ ],
+ "eg": [
+  "Download oss-browser-win32-ia32.zip from GitHub releases (aliyun/oss-browser), unpack and run oss-browser.exe (or install per README).",
+  "Open Add account: enter AccessKey ID/Secret (create a RAM user with minimal rights in the Alibaba Cloud console), a Security Token (STS) if needed and the Endpoint (e.g. oss-cn-hangzhou.aliyuncs.com or your compatible endpoint).",
+  "Connect — buckets appear on the left; open a bucket and browse the «folders» (prefixes).",
+  "Upload files/folders: drag into the window or press Upload — watch the queue/speed; large files use resume (on interruption press Resume).",
+  "Download an object/folder: select → Download → pick the local folder; verify integrity and size.",
+  "Manage objects: right-click — Rename/Copy/Move/Delete, ACL/Set permission, Copy URL (signed link with lifetime); use prefix/name search.",
+  "Make sure keys do not leak into screenshots/logs; tighten RAM policies in Alibaba Cloud; update via releases (1.18.0 is old)."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64/x86; также macOS/Linux — по релизам)",
+  "bit": "x86 (32-бит Electron; работает на x64)",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (рекомендуется 512 МБ)",
+  "disk": "300 МБ свободного места + место под файлы",
+  "extra": "AccessKey ID/Secret (RAM-пользователь с минимальными правами) и доступ к Alibaba Cloud OSS (или OSS-совместимому endpoint); интернет; права администратора не требуются; версия 1.18.0 — устаревшая",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (512 MB recommended)",
+  "diskEn": "300 MB free space + file space",
+  "extraEn": "AccessKey ID/Secret (minimal-rights RAM user) and Alibaba Cloud OSS (or compatible endpoint) access; internet; no admin rights; version 1.18.0 is old"
+ },
+ "shot": {"action": "keep"}
+},
+"568": {
+ "s": "Natively: ИИ-ассистент встреч и собеседований в реальном времени — без бота в звонке, BYOK или локальные модели",
+ "f": [
+  "Natively (Natively-AI-assistant/natively-cluely-ai-assistant) — бесплатное приложение с открытым кодом для Windows и macOS: «real-time AI meeting assistant, interview copilot and note taker — no bot» — оно слушает звук с вашего компьютера/микрофона (без подключения бота к звонку), расшифровывает речь в реальном времени и в отдельном окне выдаёт подсказки/ответы, конспект и заметки — приватно, с возможностью использовать собственные ключи API (BYOK) или локальные модели.",
+  "Возможности: режимы «встреча» (заметки/резюме по ходу разговора) и «интервью» (подсказки ответов на вопросы собеседника), захват системного звука и микрофона (Zoom/Meet/Teams/офлайн), расшифровка (Whisper-подобные модели/облако), ответы LLM с учётом вашего резюме/контекста (профиль, файлы, должность — загружаются в настройках), невидимость окна при демонстрации экрана (по возможности), история сессий/заметок, а также выбор провайдера: OpenAI/Anthropic/Gemini-совместимые ключи или локальные модели (Ollama — по версии).",
+  "Natively бесплатен (открытый код, лицензия в репозитории), Windows-сборка Natively-Setup-3.3.3.exe (3.3.3, 821 МБ — со встроенными моделями/рантаймом; Windows 10/11 x64; macOS тоже). Полезен специалистам, которые часто созваниваются/проводят собеседования: конспект и подсказки в реальном времени. Требует микрофон и захват системного звука (разрешения Windows), API-ключи (или локальную LLM через Ollama с мощным ПК) и интернета для облачных моделей; права администратора для установки; ЭТИКА/ЗАКОН: запись и ИИ-подсказки на собеседованиях могут нарушать правила компании/площадки — уведомляйте участников о записи и используйте согласно законам и политике; не загружайте в облачные модели чужие конфиденциальные данные без согласия."
+ ],
+ "g": [
+  "Скачайте Natively-Setup-3.3.3.exe со страницы релизов GitHub (Natively-AI-assistant/natively-cluely-ai-assistant) и установите; запустите Natively.",
+  "При первом запуске выдайте разрешения на микрофон и захват системного звука; проверьте устройства ввода в настройках (Settings → Audio).",
+  "Настройте модели: введите API-ключ провайдера (OpenAI/Anthropic/Gemini-совместимый) или подключите локальную LLM (Ollama endpoint); выберите модель для расшифровки и ответов — проверьте кнопкой теста.",
+  "Заполните профиль (CV/резюме/должность/контекст) — он используется для персонализации ответов (Settings → Profile/Resume).",
+  "Выберите режим: «Meeting» (заметки/резюме) или «Interview/Собеседование» (подсказки ответов); окно можно сделать поверх других окон и по возможности скрыть из демонстрации экрана.",
+  "Начните звонок/интервью: приложение показывает живой транскрипт и подсказки; по ходу можно задать вопрос текстом («что ответить на вопрос про…»).",
+  "По окончании сохраните/экспортируйте заметки и транскрипт; проверяйте ответы ИИ на факты; обновляйтесь через релизы (локальные модели требуют мощного GPU/CPU)."
+ ],
+ "es": "Natively: a real-time AI meeting and interview assistant — no bot in the call, BYOK or local models",
+ "ef": [
+  "Natively (Natively-AI-assistant/natively-cluely-ai-assistant) is a free open-source app for Windows and macOS: a real-time AI meeting assistant, interview copilot and note taker — no bot — it listens to your computer/mic audio (no bot joining the call), transcribes speech in real time and shows hints/answers, notes and summaries in a separate window — with your own API keys (BYOK) or local models.",
+  "Features: Meeting mode (live notes/summary) and Interview mode (answer hints to the interviewer's questions), system+mic audio capture (Zoom/Meet/Teams/offline), transcription (Whisper-like/cloud), LLM answers with your resume/context (profile, files, position in settings), hide-from-screen-share window where possible, session history and provider choice: OpenAI/Anthropic/Gemini-compatible keys or local models via Ollama per version.",
+  "Natively is free (open source, licence in repo), Windows build Natively-Setup-3.3.3.exe (3.3.3, 821 MB with bundled models/runtime; Windows 10/11 x64; macOS too). Useful for people in many calls/interviews. Needs a mic and system audio capture (Windows permissions), API keys (or a local LLM via Ollama on a strong PC) and internet for cloud models; admin rights for setup; ETHICS/LAW: recording and AI hints in interviews may violate company/platform rules — inform participants and comply with laws; do not upload others' confidential data without consent."
+ ],
+ "eg": [
+  "Download Natively-Setup-3.3.3.exe from GitHub releases (Natively-AI-assistant/natively-cluely-ai-assistant), install and launch Natively.",
+  "On first run allow microphone and system audio capture; check input devices in Settings → Audio.",
+  "Configure models: enter a provider API key (OpenAI/Anthropic/Gemini-compatible) or connect a local LLM (Ollama endpoint); pick transcription and answer models — test.",
+  "Fill your profile (CV/resume/position/context) used to personalise answers (Settings → Profile/Resume).",
+  "Choose the mode: Meeting (notes/summary) or Interview (answer hints); make the window always-on-top and hide it from screen share where possible.",
+  "Start the call/interview: the app shows a live transcript and hints; type a question if needed («what to answer about…»).",
+  "At the end save/export notes and transcript; verify AI answers for facts; update via releases (local models need a strong GPU/CPU)."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также macOS)",
+  "bit": "x64",
+  "cpu": "4-ядерный (локальные модели — GPU/CPU мощнее)",
+  "ram": "8 ГБ (рекомендуется 16 ГБ)",
+  "disk": "1,5–3 ГБ свободного места (установщик 821 МБ + модели)",
+  "extra": "Микрофон и захват системного звука (разрешения Windows); API-ключи LLM/расшифровки или локальная модель (Ollama); интернет для облачных моделей; права администратора для установки; соблюдение законов/этики записи",
+  "cpuEn": "Quad-core (local models need more GPU/CPU)",
+  "ramEn": "8 GB (16 GB recommended)",
+  "diskEn": "1.5–3 GB free space (821 MB installer + models)",
+  "extraEn": "Microphone and system audio capture (Windows permissions); LLM/transcription API keys or a local model (Ollama); internet for cloud models; admin rights for setup; recording laws/ethics apply"
+ },
+ "shot": {"action": "keep"}
+},
+"569": {
+ "s": "Cassowary: запуск Windows-программ в Linux «как родных» (Wine-обёртка с виртуальным рабочим столом) — проект для Linux; winsetup.zip — Windows-компоненты",
+ "f": [
+  "Cassowary (casualsnek/cassowary) — бесплатный проект с открытым кодом: «run Windows applications on Linux as if they are native» — он позволяет запускать Windows-приложения в Linux в отдельных окнах, как будто они «родные»: промежуточный слой (Wine + виртуальный рабочий стол/RDP-подобный просмотр) показывает каждую программу в своём окне, с иконками в меню приложений и ассоциациями файлов.",
+  "ВАЖНО про платформу: Cassowary — это решение ДЛЯ LINUX (хост — Linux-система с Wine; гостевой компонент — Windows-приложение/агент, которое обеспечивает «окно на приложение»), а не самостоятельная программа для Windows. Архив cassowary-0.6-winsetup.zip — это Windows-часть (гостевые компоненты/инсталлятор, которые ставятся внутрь Wine-окружения), а не приложение, которое можно поставить и использовать на обычной Windows как средство запуска. На Windows он не даёт никакого полезного эффекта — для запуска Windows-программ на Windows он не нужен.",
+  "Статус/требования (если устанавливать на Linux-хост): Linux с X11/Wayland, Wine (≥ 6/7), Python/зависимости и пакет cassowary (deb/rpm/исходники — по README/релизам), настроенный X-сервер/оконный менеджер; проект давно не обновляется (0.6), интеграция может требовать ручной настройки; лицензия — открытый код (см. репозиторий). В каталоге позиция присутствует как кроссплатформенная — устанавливайте только если вы понимаете, что это Linux-инструмент, и вам нужен запуск Windows-приложений в Linux."
+ ],
+ "g": [
+  "Определитесь с платформой: Cassowary ставится на LINUX (Ubuntu/Debian/Fedora/Arch и др.) с Wine; на Windows этот архив бесполезен (см. README проекта на GitHub — casualsnek/cassowary).",
+  "На Linux установите Wine и зависимости (x11/wayland-утилиты, python3, pip) согласно README; проверьте: wine --version.",
+  "Установите пакет Cassowary для вашего дистрибутива (deb/rpm/из исходников — ссылки в README/релизах GitHub) или распакуйте исходники и выполните установку по инструкции.",
+  "Запустите первичную настройку/инициализацию окружения (cassowary init/setup — по README): создаётся Wine-префикс для приложений.",
+  "Установите Windows-программу внутрь окружения Cassowary (cassowary install <установщик.exe> или через меню), при необходимости — с помощью cassowary-0.6-winsetup.zip (компоненты гостя) по инструкции.",
+  "Запустите установленное Windows-приложение — оно должно открыться в отдельном окне как обычное приложение Linux; проверьте иконку в меню и ассоциации файлов.",
+  "При проблемах смотрите README/Issues (проект 0.6, давно не обновляется); для современных задач запуска Windows-приложений в Linux рассмотрите актуальные альтернативы (Bottles, Wine/Proton, winetricks)."
+ ],
+ "es": "Cassowary: run Windows apps on Linux «as if native» (Wine wrapper with virtual desktop) — a Linux project; winsetup.zip holds Windows components",
+ "ef": [
+  "Cassowary (casualsnek/cassowary) is a free open-source project: run Windows applications on Linux as if they are native — it runs Windows apps on Linux in separate windows as if they were native: a layer (Wine + a virtual desktop/RDP-like view) shows each app in its own window, with menu icons and file associations.",
+  "IMPORTANT about the platform: Cassowary is a solution FOR LINUX (host — Linux with Wine; guest component — a Windows app/agent that provides one-window-per-app), not a standalone Windows program. The cassowary-0.6-winsetup.zip archive is the Windows-side part (guest components/installer placed inside the Wine environment), not an app you install on plain Windows as a launcher. On Windows it has no useful effect.",
+  "Status/requirements (for a Linux host): Linux with X11/Wayland, Wine (6/7+), Python/dependencies and the cassowary package (deb/rpm/sources per README/releases), a configured X server/window manager; the project is old (0.6) and may need manual tuning; open source licence (see repo). The catalogue entry is cross-platform — install only if you understand it is a Linux tool for running Windows apps on Linux."
+ ],
+ "eg": [
+  "Decide the platform: Cassowary installs on LINUX (Ubuntu/Debian/Fedora/Arch etc.) with Wine; on Windows the archive is useless (see the casualsnek/cassowary README).",
+  "On Linux install Wine and dependencies (x11/wayland utils, python3, pip) per README; check: wine --version.",
+  "Install the Cassowary package for your distro (deb/rpm/sources — links in README/releases) or unpack sources and follow the instructions.",
+  "Run the initial setup (cassowary init/setup per README): a Wine prefix for apps is created.",
+  "Install a Windows program into the Cassowary environment (cassowary install <setup.exe> or via menu), using cassowary-0.6-winsetup.zip (guest components) per instructions if needed.",
+  "Launch the installed Windows app — it should open in its own window like a native Linux app; check the menu icon and file associations.",
+  "On problems read README/Issues (0.6, old project); for current tasks consider active alternatives (Bottles, Wine/Proton, winetricks)."
+ ],
+ "spec": {
+  "os": "Linux (Ubuntu/Debian/Fedora/Arch и др.) с Wine; НЕ standalone-программа для Windows",
+  "bit": "Любая (Linux-хост; Wine-префикс — по дистрибутиву)",
+  "cpu": "Любой x86-совместимый",
+  "ram": "2 ГБ+ (Wine + приложения)",
+  "disk": "500 МБ + Wine-префикс и приложения",
+  "extra": "Wine (6/7+), X11/Wayland, Python и зависимости; cassowary-0.6-winsetup.zip — компоненты Windows-гостя для Wine-окружения; проект 0.6 давно не обновляется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "2 GB+ (Wine + apps)",
+  "diskEn": "500 MB + Wine prefix and apps",
+  "extraEn": "Wine (6/7+), X11/Wayland, Python and dependencies; cassowary-0.6-winsetup.zip — Windows guest components for the Wine environment; 0.6 is an old project"
+ },
+ "shot": {"action": "keep"}
+},
+"570": {
+ "s": "BilibiliVideoDownload: загрузчик видео Bilibili для ПК (Windows/macOS/Linux) — выбор качества, папки, пакетная загрузка",
+ "f": [
+  "BilibiliVideoDownload — бесплатное настольное приложение с открытым кодом (Electron/TypeScript) для Windows, macOS и Linux: «cross-platform Bilibili video downloader» — оно сохраняет видео с Bilibili (китайский видеохостинг) в выбранном качестве (до 1080p/4K — при наличии у аккаунта прав) в MP4, с возможностью пакетной загрузки по ссылкам/избранному.",
+  "Возможности: вставка ссылки на видео (BV/av) или пакетная обработка нескольких ссылок/списка избранного, выбор качества/кодека (H.264/HEVC — по доступному), выбор папки сохранения, прогресс/скорость загрузки, вход в аккаунт (QR/куки — для доступа к высоким качествам/подпискам; по версии), а также скачивание субтитров/обложек (если поддерживается), история загрузок и настройки параллельности. Интерфейс на китайском/английском (по версии).",
+  "BilibiliVideoDownload бесплатно (открытый код, лицензия в репозитории), Windows-сборка BilibiliVideoDownload.Setup.3.3.3.exe (3.3.3, Windows 10/11 x64; также macOS/Linux). Полезно для сохранения лекций/роликов/музыки для офлайн-просмотра (в т.ч. в дороге). Требует интернета и доступности Bilibili (часть контента ограничена регионом Китая — может понадобиться китайский IP/аккаунт), для качества 1080p+/4K — вход в аккаунт (SMS-подтверждение/QR); права администратора для установки; УЧТИТЕ авторские права: скачивайте только контент, который вам разрешён лицензией/автором, не распространяйте его; при изменениях API Bilibili обновляйтесь через релизы."
+ ],
+ "g": [
+  "Скачайте BilibiliVideoDownload.Setup.3.3.3.exe со страницы релизов GitHub (репозиторий BilibiliVideoDownload) и установите; запустите приложение.",
+  "При необходимости войдите в аккаунт Bilibili: нажмите «Войти/Login» → отсканируйте QR-код приложением Bilibili (даёт доступ к высоким качествам и подпискам); или оставайтесь гостем (качество обычно до 720p/480p).",
+  "Вставьте ссылку на видео Bilibili (например, https://www.bilibili.com/video/BV...) в поле ввода; для пакета добавьте несколько ссылок (по одной на строку).",
+  "Выберите качество/формат (H.264/HEVC, разрешение) и папку загрузки в настройках.",
+  "Нажмите «Скачать/Download» — следите за прогрессом/скоростью; при ошибках (регион/требуется вход) проверьте доступность Bilibili и аккаунт.",
+  "По завершении откройте файл в папке (проверьте воспроизведение и звук; при необходимости объединения дорожек — по возможностям версии).",
+  "Для пакетной загрузки из избранного используйте соответствующий раздел (если доступен); обновляйтесь через релизы при изменениях Bilibili; соблюдайте авторские права."
+ ],
+ "es": "BilibiliVideoDownload: a Bilibili video downloader for desktop (Windows/macOS/Linux) — quality choice, folders, batch",
+ "ef": [
+  "BilibiliVideoDownload is a free open-source (Electron/TypeScript) desktop app for Windows, macOS and Linux: a cross-platform Bilibili video downloader — it saves Bilibili (Chinese video hosting) videos in a chosen quality (up to 1080p/4K where your account allows) as MP4, with batch downloads by links/favourites.",
+  "Features: pasting a video link (BV/av) or batch processing several links/favourites, quality/codec choice (H.264/HEVC where available), output folder selection, progress/speed, account sign-in (QR/cookies per version for high quality/subscriptions), subtitle/cover download where supported, download history and parallelism settings. Chinese/English UI per version.",
+  "BilibiliVideoDownload is free (open source, licence in repo), Windows build BilibiliVideoDownload.Setup.3.3.3.exe (3.3.3, Windows 10/11 x64; macOS/Linux too). Useful to keep lectures/clips/music for offline viewing. Needs internet and Bilibili access (some content is China-region-restricted — a Chinese IP/account may be needed), account login for 1080p+/4K; admin rights for setup; COPYRIGHT: download only content you are allowed to by licence/author, do not redistribute; update via releases when Bilibili changes its API."
+ ],
+ "eg": [
+  "Download BilibiliVideoDownload.Setup.3.3.3.exe from the GitHub releases page of the BilibiliVideoDownload repo, install and launch it.",
+  "Sign in to Bilibili if needed: Login → scan the QR with the Bilibili app (unlocks high quality/subscriptions); or stay a guest (usually up to 720p/480p).",
+  "Paste a Bilibili video link (e.g. https://www.bilibili.com/video/BV...) into the input; for batches add several links (one per line).",
+  "Choose quality/format (H.264/HEVC, resolution) and the download folder in settings.",
+  "Press Download — watch progress/speed; on errors (region/login required) check Bilibili availability and your account.",
+  "When done open the file in the folder (check playback/audio; merge tracks per version if needed).",
+  "For favourite-list batch downloads use that section if available; update via releases when Bilibili changes; respect copyright."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также macOS/Linux)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (рекомендуется 512 МБ)",
+  "disk": "200 МБ свободного места + место под видео",
+  "extra": "Интернет и доступ к Bilibili; аккаунт Bilibili для высокого качества (QR/SMS); права администратора для установки; соблюдение авторских прав",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (512 MB recommended)",
+  "diskEn": "200 MB free space + video space",
+  "extraEn": "Internet and Bilibili access; Bilibili account for high quality (QR/SMS); admin rights for setup; respect copyright"
+ },
+ "shot": {"action": "keep"}
+}
+}

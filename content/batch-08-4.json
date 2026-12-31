@@ -1,0 +1,348 @@
+{
+"795": {
+ "s": "Compactor: графическая оболочка файловой компрессии Windows 10 (compact.exe) — сжатие NTFS с оценкой «Compresstimation», паузой и возобновлением; бета, без цифровой подписи",
+ "f": [
+  "Compactor (Freaky/Compactor) — бесплатное приложение с открытым кодом (лицензия в репозитории): «Compactor is an GUI for the Windows 10 CompactOS utility» — графический интерфейс к встроенной файловой компрессии Windows (compact.exe), которая прозрачно для приложений уменьшает размер файлов на томах NTFS.",
+  "Возможности (по README): «Compresstimation» — за доли секунды оценивает файлы и пропускает несжимаемые; пропуск по условиям и известных несжимаемых форматов; пропуск системных файлов, папка Windows исключена; реальный прогресс с паузой, возобновлением и остановкой; в 0.10 исправлено повреждение баз SQLite (блокировка файлов при сжатии); приложение не запрашивает UAC — запускайте от имени администратора.",
+  "Compactor-0.10.1-i686.zip (0.10.1, 568 КБ, Windows 10/11; в том же релизе есть 64-битная сборка Compactor-0.10.1.zip — рекомендуется x64). ВАЖНО: только NTFS (не FAT/exFAT); сжатые файлы читаются только в Windows 10 и новее; метод подходит для редко меняющихся файлов; бета без гарантий и без цифровой подписи — SmartScreen может предупредить; перед сжатием важных данных сделайте резервную копию; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте Compactor-0.10.1.zip (x64) со страницы релизов GitHub (Freaky/Compactor) и распакуйте.",
+  "Запустите Compactor от имени администратора (само приложение UAC не запрашивает).",
+  "Выберите диск или папку для анализа и запустите Compresstimation — оценка займёт секунды и отсеет несжимаемые файлы.",
+  "Просмотрите список кандидатов и запустите сжатие; прогресс можно ставить на паузу, возобновлять и останавливать.",
+  "Дождитесь завершения; перед сжатием важных данных убедитесь, что у вас есть резервная копия.",
+  "Для снятия сжатия используйте compact.exe /u или повторный запуск Compactor, убедившись, что том NTFS, а система Windows 10+."
+ ],
+ "es": "Compactor: a GUI over the Windows 10 filesystem compression (compact.exe) — NTFS compression with Compresstimation, pause and resume; beta, unsigned",
+ "ef": [
+  "Compactor (Freaky/Compactor) is a free open-source (licence in repo) app: Compactor is an GUI for the Windows 10 CompactOS utility — a graphical front-end to the built-in Windows filesystem compression (compact.exe), which transparently shrinks files on NTFS volumes.",
+  "Features (per README): Compresstimation evaluates files in a fraction of a second and skips incompressible ones; condition-based skipping and skipping of known incompressible files; system files are skipped, the Windows folder is excluded; real progress with pause, resume and stop; 0.10 fixed SQLite database corruption (file locking during compression); the app does not trigger UAC itself — run it as administrator.",
+  "Compactor-0.10.1-i686.zip (0.10.1, 568 KB, Windows 10/11; the same release has the 64-bit Compactor-0.10.1.zip — x64 recommended). NOTE: NTFS only (not FAT/exFAT); compressed files are readable only on Windows 10 and newer; best for rarely changing files; beta with no warranty and no digital signature — SmartScreen may warn; back up important data before compressing; English UI."
+ ],
+ "eg": [
+  "Download Compactor-0.10.1.zip (x64) from the GitHub releases page (Freaky/Compactor) and unpack it.",
+  "Run Compactor as administrator (the app itself does not trigger UAC).",
+  "Pick a disk or folder to analyse and start Compresstimation: it takes seconds and filters out incompressible files.",
+  "Review the candidate list and start compression; progress can be paused, resumed and stopped.",
+  "Wait for completion; before compressing important data make sure you have a backup.",
+  "To decompress use compact.exe /u or run Compactor again, making sure the volume is NTFS and the system is Windows 10+."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (рекомендуется x64)",
+  "bit": "x64 / x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "50 МБ (рекомендуется 128 МБ)",
+  "disk": "10 МБ + свободное место под сжимаемые данные",
+  "extra": "Том NTFS; запуск от имени администратора; бета без цифровой подписи; интернет не нужен; интерфейс английский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "50 MB (128 MB recommended)",
+  "diskEn": "10 MB + room for the data to compress",
+  "extraEn": "An NTFS volume; run as administrator; beta without a digital signature; no internet; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"796": {
+ "s": "RimSort: бесплатный открытый менеджер модов для RimWorld — управление списком активных модов, сортировка порядка загрузки, Steam Workshop, бэкапы; Windows-установщик MSI",
+ "f": [
+  "RimSort (RimSort/RimSort) — бесплатный кроссплатформенный менеджер модов для RimWorld с открытым кодом (лицензия в репозитории), написанный на Python: «A free, open source, community-centric mod manager for RimWorld» — управление модами без платных сервисов.",
+  "Возможности (по README и вики): управление списком активных модов, сортировка порядка загрузки с учётом правил сообщества, загрузка модов из Steam Workshop, резервные копии, проверка зависимостей и конфликтов, профили (по вики); кроссплатформенность — Windows, Linux, macOS, а также Nix flake.",
+  "RimSort-v1.17.4-Windows_x86_64.msi (1.17.4, 166 МБ — Python-приложение со всеми зависимостями; Windows 10/11 x64; права администратора для установки). ВАЖНО: в README релизы описываются как архивы (распаковать и запустить исполняемый файл) — если MSI не подходит, скачайте архив из того же релиза; нужен установленный RimWorld и интернет для Steam Workshop; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте RimSort-v1.17.4-Windows_x86_64.msi со страницы релизов GitHub (RimSort/RimSort) и установите (права администратора).",
+  "Запустите RimSort — при первом старте он найдёт установленный RimWorld и Steam Workshop (при необходимости укажите пути вручную).",
+  "Настройте список активных модов, включите нужные и проверьте зависимости и конфликты.",
+  "Запустите сортировку порядка загрузки — RimSort расставит моды по правилам сообщества.",
+  "Сохраните резервную копию списка модов/профиля, чтобы вернуться к рабочей конфигурации.",
+  "Периодически скачивайте обновления модов из Steam Workshop и обновляйте RimSort через релизы; архив из релиза можно использовать вместо MSI."
+ ],
+ "es": "RimSort: a free open-source mod manager for RimWorld — active mod list management, load-order sorting, Steam Workshop, backups; Windows MSI installer",
+ "ef": [
+  "RimSort (RimSort/RimSort) is a free cross-platform open-source (licence in repo) mod manager for RimWorld, written in Python: A free, open source, community-centric mod manager for RimWorld — mod management without paid services.",
+  "Features (per README and wiki): active mod list management, load-order sorting using community rules, downloading mods from Steam Workshop, backups, dependency and conflict checks, profiles (per wiki); cross-platform — Windows, Linux, macOS and a Nix flake.",
+  "RimSort-v1.17.4-Windows_x86_64.msi (1.17.4, 166 MB — a Python app with all dependencies; Windows 10/11 x64; admin rights for the installer). NOTE: the README describes releases as archives (unpack and run the executable) — if the MSI does not suit you, use the archive from the same release; an installed RimWorld and internet for Steam Workshop are required; English UI."
+ ],
+ "eg": [
+  "Download RimSort-v1.17.4-Windows_x86_64.msi from the GitHub releases page (RimSort/RimSort) and install (admin rights).",
+  "Launch RimSort; on first start it finds your installed RimWorld and Steam Workshop (set paths manually if needed).",
+  "Configure the active mod list, enable the mods you need and check dependencies and conflicts.",
+  "Run load-order sorting: RimSort arranges mods according to community rules.",
+  "Save a backup of the mod list or profile so you can return to a working setup.",
+  "Periodically update mods from Steam Workshop and update RimSort via releases; the release archive can be used instead of the MSI."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый (2+ ядра)",
+  "ram": "2 ГБ (рекомендуется 4 ГБ)",
+  "disk": "500 МБ свободного места (плюс место под моды)",
+  "extra": "Установленный RimWorld; интернет для Steam Workshop и обновлений; права администратора для MSI; интерфейс английский",
+  "cpuEn": "Any x86-compatible (2+ cores)",
+  "ramEn": "2 GB (4 GB recommended)",
+  "diskEn": "500 MB free space (plus room for mods)",
+  "extraEn": "An installed RimWorld; internet for Steam Workshop and updates; admin rights for the MSI; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"797": {
+ "s": "TeleDrive: резервное копирование и просмотр файлов с использованием приватного канала Telegram как хранилища — авто-бэкап папок, версии, AES-256-GCM, несколько дисков; Apache 2.0, Windows 10+",
+ "f": [
+  "TeleDrive (Mahmud0808/TeleDrive) — бесплатное приложение с открытым кодом (Apache 2.0): «Back up and browse your files using a private Telegram channel as storage» — собственный «облачный диск» на базе приватного канала Telegram. Платформы: Android 8.0+, Windows 10+, Linux x86_64, macOS Apple Silicon; стек — Kotlin 2.5 и Compose Multiplatform Material 3; в README есть русский и украинский переводы.",
+  "Возможности (по README): автоматический бэкап выбранных папок по расписанию с шаблонами исключений, на Android — правила «только по Wi-Fi / при зарядке», версии файлов по папкам; опциональное шифрование AES-256-GCM для содержимого файлов, имён, подписей и дерева папок (на каждый диск свой ключ и парольная фраза); управление папками, избранное, скрытые и архивные, корзина, массовые действия; несколько дисков (отдельные каналы); отправка файлов из меню «Поделиться» Android; идентичные байты не загружаются дважды.",
+  "TeleDrive-1.8.1.msi (1.8.1, 194 МБ, Windows 10+ x64; права администратора для установки). ВАЖНО: нужен аккаунт Telegram и приватный канал; лимиты и правила Telegram ограничивают размеры файлов и хранение; без шифрования файлы лежат на серверах Telegram в открытом виде, с шифрованием ключ остаётся только у вас, но потеря парольной фразы означает потерю данных; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте TeleDrive-1.8.1.msi со страницы релизов GitHub (Mahmud0808/TeleDrive) и установите.",
+  "Запустите приложение и войдите в аккаунт Telegram по инструкции приложения.",
+  "Создайте диск: укажите или создайте приватный канал Telegram, который будет хранилищем.",
+  "При необходимости включите шифрование AES-256-GCM и задайте парольную фразу (сохраните её — восстановление невозможно).",
+  "Добавьте папки для резервного копирования, расписание и шаблоны исключений (на Android — правила Wi-Fi и зарядки).",
+  "Запустите бэкап и следите за прогрессом; просматривайте файлы, версии, корзину и избранное в приложении.",
+  "Подключите дополнительные диски (отдельные каналы), если нужно разделить данные по направлениям."
+ ],
+ "es": "TeleDrive: back up and browse files using a private Telegram channel as storage — automatic folder backup, versions, AES-256-GCM, multiple drives; Apache 2.0, Windows 10+",
+ "ef": [
+  "TeleDrive (Mahmud0808/TeleDrive) is a free open-source (Apache 2.0) app: Back up and browse your files using a private Telegram channel as storage — your own cloud drive on top of a private Telegram channel. Platforms: Android 8.0+, Windows 10+, Linux x86_64, macOS Apple Silicon; stack: Kotlin 2.5 and Compose Multiplatform Material 3; the README has Russian and Ukrainian translations.",
+  "Features (per README): automatic backup of chosen folders on a schedule with exclusion patterns, on Android with Wi-Fi/charging rules, per-folder versions; optional AES-256-GCM encryption for file bodies, names, captions and the folder tree (each drive has its own key and passphrase); folder management, favourites, hidden and archived items, trash, bulk actions; multiple drives (separate channels); sharing files from the Android share sheet; identical bytes are never uploaded twice.",
+  "TeleDrive-1.8.1.msi (1.8.1, 194 MB, Windows 10+ x64; admin rights for the installer). NOTE: a Telegram account and a private channel are required; Telegram limits and rules constrain file sizes and storage; without encryption files sit on Telegram servers in plain form, with encryption only you hold the key, but losing the passphrase means losing the data; English UI."
+ ],
+ "eg": [
+  "Download TeleDrive-1.8.1.msi from the GitHub releases page (Mahmud0808/TeleDrive) and install.",
+  "Launch the app and sign in to your Telegram account following the instructions in the app.",
+  "Create a drive: pick or create a private Telegram channel to act as storage.",
+  "If needed, enable AES-256-GCM encryption and set a passphrase (save it: recovery is impossible).",
+  "Add folders to back up, a schedule and exclusion patterns (on Android also Wi-Fi/charging rules).",
+  "Start the backup and watch progress; browse files, versions, trash and favourites in the app.",
+  "Connect additional drives (separate channels) if you want to split your data."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также Android, Linux, macOS)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "512 МБ (рекомендуется 1 ГБ)",
+  "disk": "300 МБ + место под кэш резервных копий",
+  "extra": "Аккаунт Telegram и приватный канал; интернет; права администратора для установки; при шифровании — надёжное хранение парольной фразы; интерфейс английский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "512 MB (1 GB recommended)",
+  "diskEn": "300 MB + room for the backup cache",
+  "extraEn": "A Telegram account and a private channel; internet; admin rights for the installer; when encrypting, keep the passphrase safe; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"798": {
+ "s": "OpenBoard: компактный нативный менеджер проектов для одного пользователя — канбан и список, задачи с ID (WEB-12), историей изменений и экспортом JSON в один файл; без аккаунтов и облака",
+ "f": [
+  "OpenBoard (igorsyrbu/openboard) — бесплатный нативный менеджер проектов с открытым кодом (лицензия в репозитории) для macOS, Windows и Linux: «A small native single-user project manager with room for AI agents» — без аккаунтов, облака и лицензий на пользователей; все данные в одном файле, есть экспорт JSON.",
+  "Возможности (по README): канбан или список (первая колонка Backlog, свои дорожки; перетаскивание карточек, горячие клавиши, отметка о выполнении); рабочие элементы с идентификаторами вида WEB-12, четыре типа, пять приоритетов, цветные метки, сроки, модули, заметки, переименование на месте; панель задачи со вкладками Details и History (время, было/стало); в README приведены сочетания клавиш macOS, раскладка для Windows — в FEATURE_PARITY.md.",
+  "OpenBoard-0.2.0-windows-x64.zip (0.2.0, 67,7 МБ, Windows 10/11 x64 — распаковать и запустить, без установки). ВАЖНО: молодая версия 0.2.0 — часть функций может отличаться между платформами; все данные в одном файле — делайте резервные копии; права администратора не нужны; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте OpenBoard-0.2.0-windows-x64.zip со страницы релизов GitHub (igorsyrbu/openboard) и распакуйте в постоянную папку.",
+  "Запустите исполняемый файл OpenBoard — создайте проект или откройте существующий файл данных.",
+  "Выберите вид Kanban или List; колонка Backlog — первая, свои дорожки добавляются по кнопке.",
+  "Создайте рабочие элементы (ID вида WEB-12) и задайте тип, приоритет, метки, срок, модуль, заметки.",
+  "Перетаскивайте карточки между дорожками и отмечайте выполненные; откройте панель задачи и посмотрите вкладку History.",
+  "Делайте резервные копии файла проекта и периодически экспортируйте данные в JSON; сочетания клавиш смотрите в README и FEATURE_PARITY.md."
+ ],
+ "es": "OpenBoard: a small native single-user project manager — Kanban and list views, work items with IDs (WEB-12), change history and JSON export in one file; no accounts or cloud",
+ "ef": [
+  "OpenBoard (igorsyrbu/openboard) is a free native open-source (licence in repo) project manager for macOS, Windows and Linux: A small native single-user project manager with room for AI agents — no accounts, cloud or per-seat licences; all data lives in one file, with JSON export.",
+  "Features (per README): Kanban or List view (Backlog is the first column, custom lanes; drag cards, keyboard shortcuts, mark as done); work items with IDs like WEB-12, four types, five priorities, coloured labels, due dates, modules, notes, inline rename; a task panel with Details and History tabs (time, before/after); the README lists macOS shortcuts, Windows parity is tracked in FEATURE_PARITY.md.",
+  "OpenBoard-0.2.0-windows-x64.zip (0.2.0, 67.7 MB, Windows 10/11 x64 — unpack and run, no install). NOTE: a young 0.2.0 release — some features may differ between platforms; all data is in one file, so keep backups; no admin rights; English UI."
+ ],
+ "eg": [
+  "Download OpenBoard-0.2.0-windows-x64.zip from the GitHub releases page (igorsyrbu/openboard) and unpack it to a permanent folder.",
+  "Run the OpenBoard executable: create a project or open an existing data file.",
+  "Choose Kanban or List view; Backlog is the first column, add custom lanes with the button.",
+  "Create work items (IDs like WEB-12) and set type, priority, labels, due date, module, notes.",
+  "Drag cards between lanes and mark them done; open a task panel and check the History tab.",
+  "Keep backups of the project file and export to JSON from time to time; see README and FEATURE_PARITY.md for shortcuts."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также macOS, Linux)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (рекомендуется 512 МБ)",
+  "disk": "200 МБ свободного места",
+  "extra": "Только распаковать архив; права администратора не нужны; интернет не нужен; данные в одном файле — делайте резервные копии; интерфейс английский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (512 MB recommended)",
+  "diskEn": "200 MB free space",
+  "extraEn": "Just unpack the archive; no admin rights; no internet; data lives in one file, so keep backups; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"799": {
+ "s": "Antigravity Usage Monitor: локальный монитор использования Google Antigravity — скорость токенов, TTFT, стоимость шага, попадание в кэш, контекст, квоты 5-часовые и недельные, под-агенты; Windows/macOS/Linux",
+ "f": [
+  "Antigravity Usage Monitor (yuhuan-dev/antigravity-usage-monitor) — бесплатный инструмент с открытым кодом (лицензия в репозитории): локальный монитор использования, скорости, контекста и квот для Google Antigravity 2.0, Antigravity IDE, расширения VS Code и Antigravity CLI; Windows, macOS, Linux и WSL; без внешних npm-зависимостей.",
+  "Метрики (по README): скорость вывода tok/s, скорость стриминга, TTFT (время до первого токена), средняя скорость сессии, стоимость шага и сессии, попадание в кэш, токены сессии, использование контекста; разбивка контекста на 10 категорий (ответы ассистента, результаты инструментов, сообщения пользователя, уведомления под-агентов, сводки компакции, системные промпты и инструменты, MCP-инструменты, навыки и др.); пулы квот 5-часовые и недельные, таймеры сброса, расход цикла, значки Ultra 5x/20x (Gemini, Claude и др.); главные и под-агенты, Swarm и удалённая изоляция; детали вызовов, представления Steps и Analytics, графики LOESS по throughput и TTFT, сортировка, разбивка при наведении.",
+  "usage-monitor.zip (1.6.6, 1,98 МБ, Windows/macOS/Linux). ВАЖНО: проект неофициальный, читает локальные журналы Antigravity; данные никуда не отправляются; для запуска может понадобиться Node.js (см. README и релиз); README на английском и упрощённом китайском; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте usage-monitor.zip со страницы релизов GitHub (yuhuan-dev/antigravity-usage-monitor) и распакуйте.",
+  "Установите Node.js, если он нужен вашей версии (по README), и запустите монитор согласно инструкции релиза.",
+  "Откройте веб-интерфейс в браузере (адрес показывается при запуске).",
+  "Поработайте в Antigravity 2.0, IDE или CLI: в мониторе появятся скорость, TTFT, стоимость шага, кэш и контекст.",
+  "Перейдите в разделы Steps и Analytics — изучите графики LOESS и разбивку контекста по категориям.",
+  "Следите за квотами (5 часов и неделя), таймерами сброса и значками Ultra 5x/20x; помните, что инструмент неофициальный."
+ ],
+ "es": "Antigravity Usage Monitor: a local usage monitor for Google Antigravity — token speed, TTFT, step cost, cache hits, context breakdown, 5-hour and weekly quotas, subagents; Windows/macOS/Linux",
+ "ef": [
+  "Antigravity Usage Monitor (yuhuan-dev/antigravity-usage-monitor) is a free open-source (licence in repo) tool: a local usage, speed, context and quota monitor for Google Antigravity 2.0, Antigravity IDE, the VS Code extension and Antigravity CLI; Windows, macOS, Linux and WSL; no external npm dependencies.",
+  "Metrics (per README): output speed in tok/s, streaming speed, TTFT (time to first token), average session speed, step and session cost, cache hit rate, session tokens, context usage; a 10-category context breakdown (assistant replies, tool results, user messages, subagent notifications, compaction summaries, system prompts and tools, MCP tools, skills and more); 5-hour and weekly quota pools, reset timers, cycle consumption, Ultra 5x/20x badges (Gemini, Claude etc.); main and subagents, Swarm and remote isolation; call details, Steps and Analytics views, LOESS charts for throughput and TTFT, sorting, hover breakdowns.",
+  "usage-monitor.zip (1.6.6, 1.98 MB, Windows/macOS/Linux). NOTE: this is an unofficial project that reads local Antigravity logs; nothing is sent anywhere; Node.js may be needed to run it (see README and the release); README in English and Simplified Chinese; English UI."
+ ],
+ "eg": [
+  "Download usage-monitor.zip from the GitHub releases page (yuhuan-dev/antigravity-usage-monitor) and unpack it.",
+  "Install Node.js if your version requires it (per README) and start the monitor as described in the release.",
+  "Open the web UI in a browser (the address is shown at startup).",
+  "Work in Antigravity 2.0, the IDE or the CLI: speed, TTFT, step cost, cache and context appear in the monitor.",
+  "Open the Steps and Analytics views to study LOESS charts and the context breakdown by category.",
+  "Watch the quotas (5-hour and weekly), reset timers and Ultra 5x/20x badges; remember the tool is unofficial."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64), macOS, Linux, WSL",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (рекомендуется 512 МБ)",
+  "disk": "50 МБ свободного места",
+  "extra": "Локальные журналы Google Antigravity 2.0/IDE/CLI; Node.js (если требуется по README); права администратора не нужны; интерфейс английский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (512 MB recommended)",
+  "diskEn": "50 MB free space",
+  "extraEn": "Local Google Antigravity 2.0/IDE/CLI logs; Node.js (if required per README); no admin rights; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"800": {
+ "s": "RogueCleaner: чистильщик следов навязчивого ПО в Windows — контекстные меню Проводника, автозагрузка, службы, задачи планировщика, расширения браузеров, ассоциации файлов; бэкап и центр восстановления; C# WinForms, один exe",
+ "f": [
+  "RogueCleaner (aakk007/RogueCleaner) — бесплатная утилита с открытым кодом (лицензия в репозитории) для удаления остатков навязчивого ПО: проверяет пункты контекстных меню Проводника, записи «Этот компьютер» и Проводника, автозагрузку, службы, задачи планировщика, расширения браузеров и ассоциации файлов.",
+  "Версия 2 переписана на C# WinForms в один файл, без зависимости от старых PowerShell-скриптов и правил; каталог данных рядом с exe; многопоточное сканирование; резервная копия перед чисткой, повторная проверка и пересканирование; центр восстановления откатывает реестр, перемещённые файлы, состояния служб и задач пакетами; проверка обновлений со страницы GitHub Release только с подтверждением. В 2.0.16: при сбое бэкапа удаление отменяется, защищаются ключевые команды контекстного меню и системные команды (только предупреждение), поддерживается повторяемое частичное восстановление, запрещён второй экземпляр.",
+  "RogueCleaner-v2.0.16-20260813-085854.exe (2.0.16, 483 КБ, Windows 10/11 x64; права администратора; рекомендуется точка восстановления Windows). ВАЖНО: возможны ложные срабатывания — просматривайте список перед удалением; интерфейс китайский; среда выполнения .NET поставляется вместе с приложением (см. релиз)."
+ ],
+ "g": [
+  "Скачайте RogueCleaner-v2.0.16-20260813-085854.exe со страницы релизов GitHub (aakk007/RogueCleaner) и создайте точку восстановления Windows.",
+  "Запустите программу от имени администратора; каталог данных создаётся рядом с exe.",
+  "Запустите многопоточное сканирование и просмотрите найденные записи по категориям: меню, автозагрузка, службы, задачи, расширения браузеров, ассоциации.",
+  "Снимите галочки с сомнительных и системных пунктов (ключевые команды защищены и только предупреждают) и запустите очистку — перед удалением создаётся резервная копия.",
+  "Пересканируйте систему, чтобы убедиться в результате; при сбое бэкапа очистка отменяется автоматически.",
+  "При необходимости откройте центр восстановления и откатите изменения пакетом — поддерживается повторное частичное восстановление."
+ ],
+ "es": "RogueCleaner: a cleaner of unwanted-software leftovers on Windows — Explorer context menus, autoruns, services, scheduled tasks, browser extensions, file associations; backup and restore centre; C# WinForms single exe",
+ "ef": [
+  "RogueCleaner (aakk007/RogueCleaner) is a free open-source (licence in repo) utility that removes leftovers of unwanted software: it scans Explorer context-menu entries, This PC and Explorer entries, autoruns, services, scheduled tasks, browser extensions and file associations.",
+  "Version 2 is rewritten in C# WinForms as a single file with no dependency on the old PowerShell scripts and rules; data folder next to the exe; multithreaded scanning; backup before cleaning, re-verification and re-scan; a restore centre rolls back registry changes, moved files and service/task states in batches; update checks against the GitHub Release page run only with confirmation. In 2.0.16: a backup failure cancels deletion, core context-menu verbs and system commands are protected (warning only), partial restore is retryable, and a second instance is blocked.",
+  "RogueCleaner-v2.0.16-20260813-085854.exe (2.0.16, 483 KB, Windows 10/11 x64; admin rights; a Windows restore point is recommended). NOTE: false positives are possible — review the list before deleting; Chinese UI; the .NET runtime is bundled with the app (see release)."
+ ],
+ "eg": [
+  "Download RogueCleaner-v2.0.16-20260813-085854.exe from the GitHub releases page (aakk007/RogueCleaner) and create a Windows restore point.",
+  "Run the program as administrator; the data folder is created next to the exe.",
+  "Start the multithreaded scan and review findings by category: menus, autoruns, services, tasks, browser extensions, associations.",
+  "Untick suspicious and system items (core verbs are protected and only warn) and start cleaning: a backup is made before deletion.",
+  "Re-scan to confirm the result; if the backup fails, cleaning is cancelled automatically.",
+  "If needed, open the restore centre and roll back changes as a batch; partial restore can be retried."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (рекомендуется 512 МБ)",
+  "disk": "100 МБ свободного места",
+  "extra": "Права администратора; точка восстановления Windows перед чисткой; .NET-зависимости поставляются с приложением; интернет не нужен (кроме проверки обновлений); интерфейс китайский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (512 MB recommended)",
+  "diskEn": "100 MB free space",
+  "extraEn": "Admin rights; a Windows restore point before cleaning; .NET dependencies ship with the app; no internet (except update checks); Chinese UI"
+ },
+ "shot": {"action": "keep"}
+},
+"801": {
+ "s": "OmnySSH: все серверы в одном окне — дашборд, терминал, SFTP и сниппеты; есть TUI-версия для macOS/Linux; Apache-2.0, установщик x64",
+ "f": [
+  "OmnySSH (timhartmann7/omnyssh) — бесплатное приложение с открытым кодом (Apache-2.0): «Every server in one window: dashboard, terminal, SFTP and snippets» — единое окно для управления SSH-серверами.",
+  "Возможности (по README): дашборд со всеми серверами, встроенный терминал, файловый менеджер SFTP и сниппеты команд; существует и TUI-версия (запуск с флагом --tui) с однострочной установкой для macOS и Linux; проект молодой (1.1.5), функции активно развиваются.",
+  "OmnySSH-x86_64-setup.exe (1.1.5, 4,8 МБ, Windows 10/11 x64; права администратора для установки). Нужны собственные SSH-ключи и серверы, доступ по сети; храните ключи надёжно (используйте ключи с парольной фразой); интерфейс английский."
+ ],
+ "g": [
+  "Скачайте OmnySSH-x86_64-setup.exe со страницы релизов GitHub (timhartmann7/omnyssh) и установите (права администратора).",
+  "Запустите OmnySSH и добавьте серверы: адрес, пользователь, ключ или пароль.",
+  "Проверьте подключение на дашборде и откройте терминал к нужному серверу.",
+  "Пользуйтесь SFTP для просмотра и передачи файлов в том же окне.",
+  "Создайте сниппеты часто используемых команд и запускайте их на серверах.",
+  "Удалите лишние серверы и ключи из списка; обновляйтесь через релизы (версия 1.1.5 молодая — проверяйте, как хранятся ключи)."
+ ],
+ "es": "OmnySSH: every server in one window — dashboard, terminal, SFTP and snippets; a TUI version exists for macOS/Linux; Apache-2.0, x64 installer",
+ "ef": [
+  "OmnySSH (timhartmann7/omnyssh) is a free open-source (Apache-2.0) app: Every server in one window: dashboard, terminal, SFTP and snippets — a single window for managing SSH servers.",
+  "Features (per README): a dashboard with all servers, a built-in terminal, an SFTP file manager and command snippets; a TUI version also exists (launch with --tui) with one-command installation on macOS and Linux; a young project (1.1.5) with active development.",
+  "OmnySSH-x86_64-setup.exe (1.1.5, 4.8 MB, Windows 10/11 x64; admin rights for the installer). You need your own SSH keys and servers, plus network access; keep keys safe (use passphrase-protected keys); English UI."
+ ],
+ "eg": [
+  "Download OmnySSH-x86_64-setup.exe from the GitHub releases page (timhartmann7/omnyssh) and install (admin rights).",
+  "Launch OmnySSH and add servers: address, user, key or password.",
+  "Check connectivity on the dashboard and open a terminal to the needed server.",
+  "Use SFTP to browse and transfer files in the same window.",
+  "Create snippets for frequently used commands and run them on servers.",
+  "Remove unused servers and keys from the list; update via releases (1.1.5 is young: check how keys are stored)."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также macOS и Linux для TUI)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (рекомендуется 512 МБ)",
+  "disk": "100 МБ свободного места",
+  "extra": "SSH-серверы и ключи/пароли; доступ по сети; права администратора для установки; интерфейс английский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (512 MB recommended)",
+  "diskEn": "100 MB free space",
+  "extraEn": "SSH servers and keys/passwords; network access; admin rights for the installer; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"802": {
+ "s": "rsrc: консольная утилита на Go для встраивания Windows-ресурсов (иконка, манифест, версия) в .syso-объект, который подхватывает go build; rsrc_windows_amd64.exe",
+ "f": [
+  "rsrc (akavel/rsrc) — бесплатная утилита с открытым кодом (лицензия в репозитории): «rsrc is a tool to embed binary .syso resource files into Go programs on Windows» — генерирует COFF-объект .syso с ресурсами Windows, который автоматически линкуется при go build.",
+  "Ресурсы (по README): иконка (.ico), манифест приложения (.manifest), информация о версии (VERSIONINFO) и другие; пример: rsrc -ico app.ico -manifest app.manifest -o rsrc.syso; остальные флаги (-arch и др.) — в rsrc -h; результат подключается через go build или //go:generate; манифест избавляет от DPI-виртуализации и эвристик совместимости, задаёт requestedExecutionLevel и Common Controls.",
+  "rsrc_windows_amd64.exe (0.10.2, 2,88 МБ, Windows x64) — один исполняемый файл без установки. Версия 0.10.2 давняя, но стабильная; права администратора и интернет не нужны; .syso рассчитан на сборку под windows (GOOS=windows); интерфейс английский."
+ ],
+ "g": [
+  "Скачайте rsrc_windows_amd64.exe со страницы релизов GitHub (akavel/rsrc) в папку с вашим Go-проектом.",
+  "Подготовьте ресурсы: app.ico (иконка) и при необходимости app.manifest (манифест).",
+  "Сгенерируйте объект: rsrc -ico app.ico -manifest app.manifest -o rsrc.syso (флаги -arch и другие — в rsrc -h).",
+  "Просто запустите go build: .syso рядом с исходниками подхватывается автоматически для сборки под Windows.",
+  "Проверьте результат: иконка, манифест и версия видны в свойствах exe (Проводник или Resource Hacker).",
+  "Для воспроизводимости добавьте //go:generate с командой rsrc в файл пакета и коммитьте .syso или генерируйте его в CI."
+ ],
+ "es": "rsrc: a Go command-line tool that embeds Windows resources (icon, manifest, version info) into a .syso object picked up by go build; rsrc_windows_amd64.exe",
+ "ef": [
+  "rsrc (akavel/rsrc) is a free open-source (licence in repo) tool: rsrc is a tool to embed binary .syso resource files into Go programs on Windows — it generates a COFF .syso object with Windows resources that go build links automatically.",
+  "Resources (per README): icon (.ico), application manifest (.manifest), version info (VERSIONINFO) and more; example: rsrc -ico app.ico -manifest app.manifest -o rsrc.syso; other flags (-arch etc.) are listed in rsrc -h; the output is consumed by go build or //go:generate; a manifest avoids DPI virtualisation and compatibility heuristics and sets requestedExecutionLevel and Common Controls.",
+  "rsrc_windows_amd64.exe (0.10.2, 2.88 MB, Windows x64) is a single executable, no install. Version 0.10.2 is old but stable; no admin rights or internet needed; .syso targets windows builds (GOOS=windows); English UI."
+ ],
+ "eg": [
+  "Download rsrc_windows_amd64.exe from the GitHub releases page (akavel/rsrc) into your Go project folder.",
+  "Prepare resources: app.ico (icon) and app.manifest (manifest) if needed.",
+  "Generate the object: rsrc -ico app.ico -manifest app.manifest -o rsrc.syso (other flags such as -arch are in rsrc -h).",
+  "Just run go build: the .syso next to the sources is picked up automatically for Windows builds.",
+  "Verify the result: icon, manifest and version show up in the exe properties (Explorer or Resource Hacker).",
+  "For reproducibility add //go:generate with the rsrc command to the package file and commit the .syso or generate it in CI."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; утилита для Go-сборок под Windows)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ (рекомендуется 128 МБ)",
+  "disk": "10 МБ свободного места",
+  "extra": "Go-тулчейн для сборки целевой программы; права администратора не нужны; интернет не нужен; интерфейс английский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB (128 MB recommended)",
+  "diskEn": "10 MB free space",
+  "extraEn": "A Go toolchain to build the target program; no admin rights; no internet; English UI"
+ },
+ "shot": {"action": "keep"}
+}
+}

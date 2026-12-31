@@ -1,0 +1,41 @@
+<h2>What you need</h2>
+<ul>
+<li>Windows 10 x64 (exactly 10: on 11 the build is moody while installing components), 8 GB RAM.</li>
+<li>Installation to drive C: only; the program itself takes about 40 GB — keep 80 GB free counting add-ons.</li>
+<li>A J2534 adapter (OpenPort 2.0 and clones) or an original Mercedes C4/C5/C6.</li>
+<li>Secure Boot disabled in BIOS, antivirus and internet switched off during installation.</li>
+</ul>
+<div class="warn">Unpack the multi-volume archive only to a drive other than C: — the system drive runs out of space for temp files and the installation dies halfway.</div>
+<h2>Installation step by step</h2>
+<div class="gsteps">
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">1</span><b>Download every archive volume</b></div>
+<p>The Xentry PassThru distribution is split into volumes <code>XPT_21.6.3.part01 … part13</code> of ~1.7 GB each. Download ALL parts into one folder: without the last small volume WinRAR cannot assemble the archive and silently yields a broken folder.</p>
+<figure class="gfig"><img src="img/guides/xentry-install/parts-archive.jpg" alt="Windows Explorer: list of multi-volume archive parts XPT_21.6.3.part01 to part13"><figcaption><b>Folder with volumes:</b> part01…part13 side by side, the last volume is small — that is normal. Make sure all 13 downloaded.</figcaption></figure></div>
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">2</span><b>Open only part01 in WinRAR</b></div>
+<p>Double-click <code>XPT_21.6.3.part01.rar</code> — WinRAR pulls the remaining volumes itself. Inside there is a single folder <code>XPT_21.6.3</code> of ~21 GB. Do not open middle parts separately: you get “not an archive”.</p>
+<figure class="gfig"><img src="img/guides/xentry-install/winrar-part01.jpg" alt="WinRAR: volume part01 opened, inside a single folder XPT_21.6.3 of 21 GB"><figcaption><b>WinRAR, volume part01:</b> inside a single folder XPT_21.6.3 (21,416,955,459 bytes) — that is the installer.</figcaption></figure></div>
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">3</span><b>Extract the folder to a drive other than C:</b></div>
+<p>Select the folder and press “Extract” — in the dialog choose, for example, <code>D:\XPT</code>. Extracting 21 GB takes 10–20 minutes.</p>
+<figure class="gfig"><img src="img/guides/xentry-install/extract-path.jpg" alt="WinRAR: the Extract button highlighted with a red frame and arrow, same XPT_21.6.3 folder inside"><figcaption><b>The “Extract” button:</b> through it you set the target folder on a non-system drive.</figcaption></figure></div>
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">4</span><b>Installer: “US client” and “No Retail storage”</b></div>
+<p>Run setup from the extracted folder as administrator. In the configuration window tick “US client” and “No Retail storage” — the working offline variant for PassThru. Installation takes about two hours and ends with a mandatory reboot.</p></div>
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">5</span><b>Licence: check the state in ConfigAssist</b></div>
+<p>After the reboot launch ConfigAssist from the desktop: it shows the StartKey licence state, server availability and the XENTRY Update Service status (“Activated (without Retail Data Storage)”). Green ticks in the first two blocks mean a healthy install. Take a ready-made kit with a proper licence from the catalog: we do not publish third-party cracking utilities and do not recommend them — they damage Xentry files in random places.</p>
+<figure class="gfig"><img src="img/guides/xentry-install/config-assist.jpg" alt="Mercedes-Benz ConfigAssist: configuration overview, servers available, XENTRY Update Service activated without Retail Data Storage, StartKey valid"><figcaption><b>ConfigAssist:</b> servers available, Update Service activated without Retail Data Storage, StartKey with a validity period. “Server connection not always active” is normal for offline work — online is not needed.</figcaption></figure></div>
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">6</span><b>Register your J2534 adapter in PassThruServices.xml</b></div>
+<p>For J2534 operation open <code>C:\Program Files (x86)\Mercedes-Benz\Xentry\bin\PassThruServices.xml</code> in Notepad (as administrator) and at the end of the file leave active only the block of your adapter, commenting the rest out with <code>&lt;!-- --&gt;</code>. Do the same in <code>XentryServices.xml</code> in the same folder. After that Xentry sees the adapter in the interface list.</p></div>
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">7</span><b>Verify the version and put IgnitionEnabler on the desktop</b></div>
+<p>Checkpoint: Xentry → “System settings” → “XENTRY Diagnosis system and data version” — compare the build number and the data month (for example 29.8.2.0 / 06-2021). Put <code>IgnitionEnabler.exe</code> from the kit on the desktop: it switches ignition on during diagnostics without a key in the lock.</p>
+<figure class="gfig"><img src="img/guides/xentry-install/xentry-version.jpg" alt="Xentry: System settings section, XENTRY Diagnosis system and data version item listing 29.8.2.0, 06/2021, CAESAR 1.3.5.1, Softing 8.17.10"><figcaption><b>“System and data version”:</b> XENTRY Diagnosis build, database month and ASAM server versions (CAESAR/Softing). An empty list means the database did not install.</figcaption></figure></div>
+</div>
+<h2 id="trouble">Common errors and how to fix them</h2>
+<table>
+<tr><th>Symptom</th><th>Cause</th><th>Fix</th></tr>
+<tr><td>ConfigAssist complains about the licence key</td><td>Secure Boot enabled in BIOS</td><td>disable Secure Boot, regenerate the licence</td></tr>
+<tr><td>Licence drops after going online</td><td>licence files in <code>C:\ProgramData\LicDir</code> get rewritten</td><td>set the “Read-only” attribute on both licence files</td></tr>
+<tr><td>“Server connection not active”</td><td>offline mode, not an error</td><td>ignore it: diagnostics is unaffected</td></tr>
+<tr><td>Installation fails on missing space</td><td>archive unpacked to drive C:</td><td>unpack and assemble volumes on another drive (step 3)</td></tr>
+<tr><td>Xentry does not see the J2534 adapter</td><td>a foreign block active in PassThruServices.xml</td><td>leave only your adapter, comment the rest (step 6)</td></tr>
+<tr><td>Squares/garbage in the interface</td><td>missing language components</td><td>reinstall with the DE/EN/RU language set from the distribution</td></tr>
+</table>
+<div class="note">Get the Xentry PassThru (XDOS) build with a licence kit from the <a href="../prog/8-mercedes-xentry-passthru.html">SOFTBASE catalog</a>; engineering Vediamo and DTS Monaco are covered in a <a href="vediamo-dts.html">separate guide</a>. Installation help — Telegram <a href="https://t.me/Igorjan29">@Igorjan29</a>.</div>

@@ -1,0 +1,350 @@
+{
+"811": {
+ "s": "SubRenamer: пакетное переименование субтитров под имена видеофайлов в один клик — перетащить видео и субтитры, автосопоставление, предпросмотр; Windows x64",
+ "f": [
+  "SubRenamer (qwqcode/SubRenamer) — бесплатный инструмент с открытым кодом (лицензия в репозитории): «Batch rename subtitle files to match video names in one click» — пакетное переименование субтитров под имена видеофайлов в один клик.",
+  "Как работает (по README): перетащите видеофайлы и субтитры в окно, программа автоматически распознает пары «видео — субтитр», покажет предпросмотр и переименует за один клик; цель — чтобы плееры автоматически подгружали субтитры, когда имена файлов совпадают. README на английском, упрощённом, традиционном китайском и японском (README.en.md).",
+  "SubRenamer_windows_amd64.zip (2.4.0, 18,7 МБ, Windows 10/11 x64 — распаковать и запустить). ВАЖНО: делайте резервную копию и проверяйте предпросмотр до переименования — операция массовая; права администратора не нужны; интерфейс английский и китайский."
+ ],
+ "g": [
+  "Скачайте SubRenamer_windows_amd64.zip со страницы релизов GitHub (qwqcode/SubRenamer) и распакуйте.",
+  "Запустите SubRenamer.exe и перетащите в окно видеофайлы и файлы субтитров.",
+  "Проверьте автоматически распознанные пары «видео — субтитр» в предпросмотре; при необходимости поправьте сопоставление вручную.",
+  "Убедитесь, что имена субтитров станут совпадать с именами видео (с учётом языковых суффиксов, если они поддерживаются).",
+  "Нажмите кнопку переименования и дождитесь завершения.",
+  "Откройте видео в плеере — субтитры должны подхватиться автоматически; при проблемах восстановите имена из резервной копии."
+ ],
+ "es": "SubRenamer: batch-renames subtitles to match video file names in one click — drop videos and subtitles, auto-pairing, preview; Windows x64",
+ "ef": [
+  "SubRenamer (qwqcode/SubRenamer) is a free open-source (licence in repo) tool: Batch rename subtitle files to match video names in one click — it renames subtitles to match video file names in bulk.",
+  "How it works (per README): drop video files and subtitles into the window, the app automatically recognises video-subtitle pairs, shows a preview and renames in one click; the goal is for players to load subtitles automatically when file names match. README in English, Simplified and Traditional Chinese and Japanese (README.en.md).",
+  "SubRenamer_windows_amd64.zip (2.4.0, 18.7 MB, Windows 10/11 x64, unpack and run). NOTE: keep a backup and check the preview before renaming — it is a bulk operation; no admin rights; English and Chinese UI."
+ ],
+ "eg": [
+  "Download SubRenamer_windows_amd64.zip from the GitHub releases page (qwqcode/SubRenamer) and unpack it.",
+  "Run SubRenamer.exe and drag your video files and subtitle files into the window.",
+  "Review the automatically detected video-subtitle pairs in the preview; adjust the matching manually if needed.",
+  "Make sure the subtitle names will match the video names (including language suffixes if supported).",
+  "Click the rename button and wait for completion.",
+  "Open a video in your player: subtitles should load automatically; if not, restore the names from your backup."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (рекомендуется 512 МБ)",
+  "disk": "100 МБ свободного места",
+  "extra": "Только распаковать архив; права администратора не нужны; резервная копия субтитров перед переименованием; интерфейс английский и китайский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (512 MB recommended)",
+  "diskEn": "100 MB free space",
+  "extraEn": "Just unpack the archive; no admin rights; back up subtitles before renaming; English and Chinese UI"
+ },
+ "shot": {"action": "keep"}
+},
+"812": {
+ "s": "Lichtblick: открытый инструмент визуализации и диагностики робототехники (форк Foxglove Studio) — 3D, графики, изображения, логи, MCAP, User Scripts; Windows/Linux/macOS и браузер",
+ "f": [
+  "Lichtblick (lichtblick-suite/lichtblick) — бесплатный инструмент с открытым кодом (лицензия в репозитории): «Integrated visualization and diagnosis tool for robotics» — форк Foxglove Studio для визуализации и диагностики робототехнических данных в браузере или десктоп-приложении (Linux, Windows, macOS).",
+  "Возможности (по README): пользовательские раскладки и панели (3D, графики, изображения, логи, Raw Messages), воспроизведение MCAP, живые источники данных, User Scripts, импорт и экспорт раскладок; браузерная демо-версия на GitHub Pages; Docker-образ ghcr.io/lichtblick-suite/lichtblick; сборка из исходников (Node.js 24+ и yarn); телеметрия OpenTelemetry — по желанию, по умолчанию выключена, ограниченные именованные события без персональных данных.",
+  "lichtblick-1.32.1-win.exe (1.32.1, 291 МБ, Windows 10/11 x64; права администратора для установки). Для визуализации нужны ваши данные (MCAP-файлы или живые источники); интернет нужен для подключения к источникам; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте lichtblick-1.32.1-win.exe со страницы релизов GitHub (lichtblick-suite/lichtblick) и установите (права администратора).",
+  "Запустите Lichtblick и откройте MCAP-файл (File → Open) или подключите живой источник данных (по типам источников в приложении).",
+  "Создайте раскладку: добавьте панели 3D, графики, изображения, логи, Raw Messages и расположите их.",
+  "При необходимости включите User Scripts для преобразования данных, сохраните и экспортируйте раскладку.",
+  "Проверьте воспроизведение: скорость, шаг по времени, перемотка; при проблемах смотрите сообщения панелей.",
+  "Экспортируйте раскладку в файл для коллег; для браузерного варианта откройте демо на GitHub Pages или поднимите Docker-образ."
+ ],
+ "es": "Lichtblick: an open robotics visualization and diagnosis tool (Foxglove Studio fork) — 3D, plots, images, logs, MCAP, User Scripts; Windows/Linux/macOS and browser",
+ "ef": [
+  "Lichtblick (lichtblick-suite/lichtblick) is a free open-source (licence in repo) tool: Integrated visualization and diagnosis tool for robotics — a Foxglove Studio fork for visualising and diagnosing robotics data in a browser or as a desktop app (Linux, Windows, macOS).",
+  "Features (per README): custom layouts and panels (3D, plots, images, logs, Raw Messages), MCAP playback, live data sources, User Scripts, layout import and export; a browser demo on GitHub Pages; a Docker image ghcr.io/lichtblick-suite/lichtblick; building from source (Node.js 24+ and yarn); OpenTelemetry telemetry is opt-in, off by default, limited to named events without personal data.",
+  "lichtblick-1.32.1-win.exe (1.32.1, 291 MB, Windows 10/11 x64; admin rights for the installer). Visualisation needs your data (MCAP files or live sources); internet is needed to connect to live sources; English UI."
+ ],
+ "eg": [
+  "Download lichtblick-1.32.1-win.exe from the GitHub releases page (lichtblick-suite/lichtblick) and install (admin rights).",
+  "Launch Lichtblick and open an MCAP file (File, Open) or connect a live data source (per source types in the app).",
+  "Create a layout: add 3D, plots, images, logs and Raw Messages panels and arrange them.",
+  "If needed enable User Scripts to transform data, then save and export the layout.",
+  "Test playback: speed, time stepping, seeking; check panel messages if something looks wrong.",
+  "Export the layout to a file for colleagues; for the browser version open the GitHub Pages demo or run the Docker image."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также Linux, macOS, браузер)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый (2+ ядра)",
+  "ram": "4 ГБ (рекомендуется 8 ГБ для больших MCAP)",
+  "disk": "600 МБ + место под данные",
+  "extra": "Права администратора для установки; MCAP-файлы или живые источники данных; GPU рекомендуется для 3D-панели; интерфейс английский",
+  "cpuEn": "Any x86-compatible (2+ cores)",
+  "ramEn": "4 GB (8 GB recommended for large MCAP files)",
+  "diskEn": "600 MB + room for data",
+  "extraEn": "Admin rights for the installer; MCAP files or live data sources; a GPU recommended for the 3D panel; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"813": {
+ "s": "MSLab: PowerShell-скрипты для развёртывания учебных лабораторий Hyper-V — Windows 10/11 Pro/Enterprise или Server 2016/2019, Hydration, LabConfig.ps1, Hands-on-Labs 01–06; 8 ГБ ОЗУ, 40 ГБ на SSD",
+ "f": [
+  "MSLab (microsoft/MSLab) — бесплатный набор PowerShell-скриптов Microsoft с открытым кодом (лицензия в репозитории): «MSLab is a set of scripts that will deploy lab environments based on Hyper-V» — развёртывание лабораторных стендов на Hyper-V.",
+  "Возможности (по README): требования — Windows 10 Pro/Enterprise с Hyper-V или Windows Server 2016/2019, 8 ГБ ОЗУ, аппаратная виртуализация, SSD, 40 ГБ свободного места; Hydration занимает 1–2 часа; конфигурация задаётся в LabConfig.ps1 (хеш-таблица); сценарии Hands-on-Labs 01–06 (First Lab, Deploying Azure Local, Rack Level Nested Mirror S2D, Volumes, Simplified Machine Provisioning, Windows Server Insider Preview); архивные сценарии; применение — прототипирование, учебные лаборатории, воспроизведение проблем; есть уведомление о сборе данных (data collection notice).",
+  "mslab_v26.07.1.zip (26.07.1, 63,1 КБ, Windows 10 Pro/Enterprise или Server 2016/2019 x64, PowerShell 5.1). ВАЖНО: нужны права администратора и включённый Hyper-V (перезагрузка); на слабых дисках и без SSD время развёртывания резко растёт; не запускайте на рабочей машине, не понимая, что скрипты меняют конфигурацию Hyper-V и сети; интерфейс английский."
+ ],
+ "g": [
+  "Убедитесь в требованиях: Windows 10 Pro/Enterprise или Server 2016/2019, включённый Hyper-V, виртуализация в BIOS, 8 ГБ ОЗУ, SSD и 40 ГБ свободного места.",
+  "Скачайте mslab_v26.07.1.zip со страницы релизов GitHub (microsoft/MSLab) и распакуйте в отдельную папку.",
+  "Откройте PowerShell от имени администратора в папке MSLab и изучите README и LabConfig.ps1.",
+  "Отредактируйте LabConfig.ps1 (хеш-таблица): имена и количество ВМ, память, сети, образы — под вашу задачу.",
+  "Запустите Hydration (скрипты развёртывания из README) и дождитесь завершения — обычно 1–2 часа.",
+  "Подключитесь к созданным ВМ через Hyper-V Manager и проверьте стенд; при ошибках смотрите логи и README.",
+  "Для отката удалите созданные ВМ и виртуальные коммутаторы по инструкции либо восстановитесь из точки восстановления/резервной копии."
+ ],
+ "es": "MSLab: PowerShell scripts that deploy Hyper-V lab environments — Windows 10/11 Pro/Enterprise or Server 2016/2019, Hydration, LabConfig.ps1, Hands-on-Labs 01–06; 8 GB RAM, 40 GB on SSD",
+ "ef": [
+  "MSLab (microsoft/MSLab) is a free open-source (licence in repo) set of Microsoft PowerShell scripts: MSLab is a set of scripts that will deploy lab environments based on Hyper-V — it builds training and test labs on Hyper-V.",
+  "Features (per README): requirements — Windows 10 Pro/Enterprise with Hyper-V or Windows Server 2016/2019, 8 GB RAM, hardware virtualization, SSD, 40 GB free space; Hydration takes 1–2 hours; configuration lives in LabConfig.ps1 (a hashtable); Hands-on-Labs 01–06 scenarios (First Lab, Deploying Azure Local, Rack Level Nested Mirror S2D, Volumes, Simplified Machine Provisioning, Windows Server Insider Preview); archived scenarios; use cases: prototyping, hands-on labs, issue reproduction; there is a data collection notice.",
+  "mslab_v26.07.1.zip (26.07.1, 63.1 KB, Windows 10 Pro/Enterprise or Server 2016/2019 x64, PowerShell 5.1). NOTE: admin rights and enabled Hyper-V (a reboot) are required; on slow disks without an SSD deployment time grows sharply; do not run on a work machine without understanding that the scripts change Hyper-V and network configuration; English UI."
+ ],
+ "eg": [
+  "Check the requirements: Windows 10 Pro/Enterprise or Server 2016/2019, Hyper-V enabled, virtualization in BIOS, 8 GB RAM, an SSD and 40 GB free space.",
+  "Download mslab_v26.07.1.zip from the GitHub releases page (microsoft/MSLab) and unpack it into a separate folder.",
+  "Open PowerShell as administrator in the MSLab folder and study the README and LabConfig.ps1.",
+  "Edit LabConfig.ps1 (hashtable): VM names and counts, memory, networks, images for your scenario.",
+  "Run Hydration (deployment scripts from the README) and wait for completion, usually 1–2 hours.",
+  "Connect to the created VMs via Hyper-V Manager and verify the lab; check logs and the README on errors.",
+  "To roll back, delete the created VMs and virtual switches per the instructions, or restore from a restore point or backup."
+ ],
+ "spec": {
+  "os": "Windows 10 Pro/Enterprise (x64) или Windows Server 2016/2019 с Hyper-V",
+  "bit": "x64",
+  "cpu": "4+ ядра с аппаратной виртуализацией (VT-x/AMD-V)",
+  "ram": "8 ГБ (рекомендуется 16 ГБ)",
+  "disk": "40 ГБ свободного места на SSD",
+  "extra": "PowerShell 5.1+; права администратора; включённый Hyper-V; интернет для загрузки образов; интерфейс английский",
+  "cpuEn": "4+ cores with hardware virtualization (VT-x/AMD-V)",
+  "ramEn": "8 GB (16 GB recommended)",
+  "diskEn": "40 GB free space on an SSD",
+  "extraEn": "PowerShell 5.1+; admin rights; Hyper-V enabled; internet to download images; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"814": {
+ "s": "Pi-Bolt: агент кодирования Pi, скомпилированный AOT в нативный код — быстрее Pi на Node/Bun, конфигурация ~/.pi/agent не меняется; CLI для Windows/macOS/Linux/Android",
+ "f": [
+  "Pi-Bolt (opensec-git/Pi-Bolt) — бесплатный проект с открытым кодом (лицензия в репозитории): «Pi coding agent compiled AOT to native code» — агент кодирования Pi, заранее скомпилированный (AOT) в нативный код и потому значительно более быстрый, чем Pi на Node.js или Bun.",
+  "Возможности (по README): существующая конфигурация Pi (~/.pi/agent) продолжает работать без изменений; запуск командой pi-bolt в папке проекта; вход в провайдера LLM через /login; установка на Windows — скриптом PowerShell (irm https://pi-bolt.opensec.in/install.ps1 | iex) или из релизного архива; для macOS, Linux и Android — install.sh; интерфейс командной строки.",
+  "pi-bolt-runtime-win32-x64.zip (pi-bolt-v1.7.3, 67,9 МБ, Windows 10/11 x64 — архив для ручной распаковки). ВАЖНО: нужен доступ к провайдеру LLM и интернет; при установке скриптом через irm ... | iex вы выполняете код с сайта — при сомнениях скачайте и просмотрите скрипт; права администратора не требуются (установка в пользовательский каталог); интерфейс английский."
+ ],
+ "g": [
+  "Скачайте pi-bolt-runtime-win32-x64.zip со страницы релизов GitHub (opensec-git/Pi-Bolt) и распакуйте — либо установите скриптом PowerShell: irm https://pi-bolt.opensec.in/install.ps1 | iex.",
+  "Откройте терминал в папке проекта и запустите pi-bolt.",
+  "Выполните /login для подключения провайдера LLM (ключ или аккаунт по инструкции).",
+  "Проверьте, что подхватилась существующая конфигурация Pi из ~/.pi/agent (если она есть).",
+  "Дайте агенту задачу в проекте и наблюдайте выполнение; при желании сравните скорость с Pi на Node/Bun.",
+  "Обновляйтесь через релизы или повторный запуск установщика; ключи и конфигурацию держите в защищённом каталоге."
+ ],
+ "es": "Pi-Bolt: the Pi coding agent compiled AOT to native code — faster than Pi on Node/Bun, existing ~/.pi/agent config unchanged; CLI for Windows/macOS/Linux/Android",
+ "ef": [
+  "Pi-Bolt (opensec-git/Pi-Bolt) is a free open-source (licence in repo) project: Pi coding agent compiled AOT to native code — the Pi coding agent, ahead-of-time compiled to native code and therefore much faster than Pi on Node.js or Bun.",
+  "Features (per README): an existing Pi setup (~/.pi/agent) keeps working unchanged; start with the pi-bolt command in a project folder; connect an LLM provider via /login; on Windows install with a PowerShell script (irm https://pi-bolt.opensec.in/install.ps1 | iex) or from the release archive; install.sh for macOS, Linux and Android; command-line interface.",
+  "pi-bolt-runtime-win32-x64.zip (pi-bolt-v1.7.3, 67.9 MB, Windows 10/11 x64, manual-unpack archive). NOTE: an LLM provider and internet are required; installing via irm ... | iex runs code from the site — download and inspect the script if unsure; no admin rights (installs into a user folder); English UI."
+ ],
+ "eg": [
+  "Download pi-bolt-runtime-win32-x64.zip from the GitHub releases page (opensec-git/Pi-Bolt) and unpack it, or install with the PowerShell script: irm https://pi-bolt.opensec.in/install.ps1 | iex.",
+  "Open a terminal in your project folder and run pi-bolt.",
+  "Run /login to connect an LLM provider (key or account per the instructions).",
+  "Check that your existing Pi configuration from ~/.pi/agent is picked up (if present).",
+  "Give the agent a task in the project and watch it work; optionally compare speed with Pi on Node/Bun.",
+  "Update via releases or by re-running the installer; keep keys and config in a protected folder."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также macOS, Linux, Android)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (рекомендуется 512 МБ)",
+  "disk": "200 МБ свободного места",
+  "extra": "Доступ к провайдеру LLM и интернет; права администратора не нужны; интерфейс английский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (512 MB recommended)",
+  "diskEn": "200 MB free space",
+  "extraEn": "Access to an LLM provider and internet; no admin rights; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"815": {
+ "s": "Markeron: лёгкий (~3 МБ) экранный аннотатор, управляемый с клавиатуры — капсула в трее, Ctrl+Shift+D включает режим разметки, цифры выбирают инструменты, X делает разметку «сквозной»; для демонстраций и обучения",
+ "f": [
+  "Markeron (ifer47/markeron) — бесплатный экранный аннотатор с открытым кодом (лицензия в репозитории) весом около 3 МБ: «Lightweight, keyboard-first screen annotation» — рисование и пометки поверх любого содержимого экрана.",
+  "Как работает (по README): приложение живёт в трее без окна; Ctrl+Shift+D (в macOS Cmd) включает и выключает режим аннотации; цифровые клавиши и V выбирают инструменты; X делает разметку «сквозной» (клики проходят сквозь неё), пока аннотации остаются на экране; Esc — выход; Space — панель инструментов; рисование, выделение и пометки пригодятся для демонстраций, преподавания, встреч и записи экрана; настройки переносятся между установщиком, Microsoft Store (WinGet 9N6623X973JV, msstore) и портативным zip (*_x64_portable.zip); есть документация, сайт и видеоурок (на китайском).",
+  "MarkerOn_2.61.2_x64-setup.exe (2.61.2, 3,32 МБ, Windows 10/11 x64; права администратора для установки). Портативная версия не требует установки; интерфейс английский и китайский; интернет не требуется."
+ ],
+ "g": [
+  "Скачайте MarkerOn_2.61.2_x64-setup.exe со страницы релизов GitHub (ifer47/markeron) и установите (права администратора).",
+  "Запустите Markeron — приложение свернётся в трей, окна на экране нет.",
+  "Нажмите Ctrl+Shift+D — включится режим аннотации; цифровые клавиши или V выбирают инструменты.",
+  "Нарисуйте пометки поверх нужного окна; Space показывает и скрывает панель инструментов.",
+  "Нажмите X, чтобы клики проходили сквозь разметку (аннотации останутся на экране), Esc — полный выход из режима.",
+  "Для обновления используйте новую версию с GitHub или из Microsoft Store; настройки перенесутся автоматически."
+ ],
+ "es": "Markeron: a lightweight (~3 MB) keyboard-first screen annotator — tray capsule, Ctrl+Shift+D toggles annotation mode, number keys pick tools, X makes annotations click-through; for demos and teaching",
+ "ef": [
+  "Markeron (ifer47/markeron) is a free open-source (licence in repo) screen annotator weighing about 3 MB: Lightweight, keyboard-first screen annotation — draw and annotate over anything on the screen.",
+  "How it works (per README): the app lives in the tray with no window; Ctrl+Shift+D (Cmd on macOS) toggles annotation mode; number keys and V select tools; X makes annotations click-through (clicks pass through while annotations stay visible); Esc exits; Space shows the toolbar; drawing, highlighting and notes suit demos, teaching, meetings and screen recording; settings migrate between the installer, Microsoft Store (WinGet 9N6623X973JV, msstore) and the portable zip (*_x64_portable.zip); docs, a website and a video tutorial (in Chinese) are available.",
+  "MarkerOn_2.61.2_x64-setup.exe (2.61.2, 3.32 MB, Windows 10/11 x64; admin rights for the installer). The portable version needs no install; English and Chinese UI; no internet required."
+ ],
+ "eg": [
+  "Download MarkerOn_2.61.2_x64-setup.exe from the GitHub releases page (ifer47/markeron) and install (admin rights).",
+  "Launch Markeron: the app stays in the tray with no window on screen.",
+  "Press Ctrl+Shift+D to enable annotation mode; number keys or V select tools.",
+  "Draw annotations over the window you need; Space shows and hides the toolbar.",
+  "Press X so clicks pass through the annotations (they stay on screen); Esc leaves the mode entirely.",
+  "To update, use a newer version from GitHub or the Microsoft Store; settings carry over automatically."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "100 МБ (рекомендуется 256 МБ)",
+  "disk": "20 МБ свободного места",
+  "extra": "Права администратора для установщика (портативная версия — без установки); интернет не нужен; интерфейс английский и китайский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "100 MB (256 MB recommended)",
+  "diskEn": "20 MB free space",
+  "extraEn": "Admin rights for the installer (portable version needs no install); no internet; English and Chinese UI"
+ },
+ "shot": {"action": "keep"}
+},
+"816": {
+ "s": "Windows 11 Fixer: тонкая настройка Windows 11 — панель задач, контекстное меню, Проводник, параметры приватности и безопасности, удаление ненужных приложений (Cortana, Edge), установка полезных программ; portable/installer",
+ "f": [
+  "Windows 11 Fixer (99natmar99/Windows-11-Fixer) — бесплатное приложение с открытым кодом (лицензия в репозитории): «Windows 11 Fixer is an all-in-one program to customize and tweak Windows 11» — настройка облика и поведения системы в одном окне.",
+  "Возможности (по README): настройка панели задач, контекстного меню правого клика, Проводника и параметров файлов и папок, многих параметров Windows, включая приватность и безопасность; удаление нежелательных приложений Windows (в том числе Cortana и Microsoft Edge); установка дополнительных программ для кастомизации и типовых программ (браузеры, игровые лаунчеры, аудио и видео и т.п.).",
+  "Windows.11.Fixer.v2.1.0.Portable.zip (2.1.0, 58,8 МБ, Windows 11 x64; в релизе также есть установщик и Lite-версия). ВАЖНО: нужны права администратора; перед изменениями создайте точку восстановления; удаление системных компонентов (Edge, Cortana) может нарушить работу других функций и обновлений — делайте осознанно и фиксируйте изменения; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте Windows.11.Fixer.v2.1.0.Portable.zip (или установщик) со страницы релизов GitHub (99natmar99/Windows-11-Fixer) и распакуйте.",
+  "Создайте точку восстановления Windows перед любыми изменениями.",
+  "Запустите Windows 11 Fixer от имени администратора.",
+  "Просмотрите разделы: панель задач, контекстное меню, Проводник, параметры Windows (приватность и безопасность) — примените нужные переключатели.",
+  "При необходимости удалите ненужные приложения (Cortana, Edge и др.) и установите полезные программы из встроенных списков.",
+  "Перезагрузите систему и проверьте результат; при проблемах восстановитесь из точки восстановления."
+ ],
+ "es": "Windows 11 Fixer: fine-tuning for Windows 11 — taskbar, context menu, File Explorer, privacy and security settings, removing unwanted apps (Cortana, Edge), installing useful programs; portable/installer",
+ "ef": [
+  "Windows 11 Fixer (99natmar99/Windows-11-Fixer) is a free open-source (licence in repo) app: Windows 11 Fixer is an all-in-one program to customize and tweak Windows 11 — it tunes the look and behaviour of the system in one window.",
+  "Features (per README): tweaks for the taskbar, the right-click context menu, File Explorer and file/folder options, many Windows settings including privacy and security; removal of unwanted Windows apps (including Cortana and Microsoft Edge); installation of extra customization programs and common programs (browsers, game launchers, audio/video streaming etc.).",
+  "Windows.11.Fixer.v2.1.0.Portable.zip (2.1.0, 58.8 MB, Windows 11 x64; the release also offers an installer and a Lite version). NOTE: admin rights are required; create a restore point before any changes; removing system components (Edge, Cortana) may break other features and updates — do it deliberately and note what you changed; English UI."
+ ],
+ "eg": [
+  "Download Windows.11.Fixer.v2.1.0.Portable.zip (or the installer) from the GitHub releases page (99natmar99/Windows-11-Fixer) and unpack it.",
+  "Create a Windows restore point before making any changes.",
+  "Run Windows 11 Fixer as administrator.",
+  "Browse the sections: taskbar, context menu, File Explorer, Windows settings (privacy and security) and apply the toggles you need.",
+  "If needed remove unwanted apps (Cortana, Edge etc.) and install useful programs from the built-in lists.",
+  "Reboot and check the result; if problems appear, restore from the restore point."
+ ],
+ "spec": {
+  "os": "Windows 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "1 ГБ (рекомендуется 2 ГБ)",
+  "disk": "150 МБ свободного места",
+  "extra": "Права администратора; точка восстановления Windows; интернет для установки дополнительных программ; интерфейс английский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "1 GB (2 GB recommended)",
+  "diskEn": "150 MB free space",
+  "extraEn": "Admin rights; a Windows restore point; internet for installing extra programs; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"817": {
+ "s": "BetterClearTypeTuner: настройка сглаживания шрифтов ClearType в Windows 7 SP1/10/11 — включение и отключение, оттенки серого и субпиксельный RGB/BGR, контраст текста, живой предпросмотр через GDI и DirectWrite",
+ "f": [
+  "BetterClearTypeTuner (bp2008/BetterClearTypeTuner) — бесплатная утилита с открытым кодом (лицензия в репозитории): «Configure ClearType font smoothing on Windows 7, 10 and 11» — расширенная настройка сглаживания шрифтов по сравнению со стандартной панелью ClearType.",
+  "Возможности (по README): включение и отключение сглаживания, переключение между оттенками серого и субпиксельным сглаживанием (RGB/BGR), настройка контраста текста и других параметров рендеринга; предпросмотр текста в нескольких размерах и в увеличенном виде; живой предпросмотр через GDI, DirectWrite ClearType и DirectWrite grayscale; результат может отличаться между приложениями (совместимость различается).",
+  "BetterClearTypeTuner.1.7.zip (1.7, 80,6 КБ, Windows 7 SP1/10/11 x64/x86). В архиве две сборки: BetterClearTypeTuner.exe требует .NET Framework 4.7.2, вторая — автономная (self-contained); не удаляйте файл .exe.config рядом с exe; для применения системных настроек может потребоваться вход администратора и перезапуск приложений; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте BetterClearTypeTuner.1.7.zip со страницы релизов GitHub (bp2008/BetterClearTypeTuner) и распакуйте в папку.",
+  "Запустите нужный exe (требующий .NET Framework 4.7.2 или автономная сборка из архива); файл .exe.config держите рядом.",
+  "Выберите параметры: включение или отключение сглаживания, оттенки серого или субпиксельный RGB/BGR, контраст текста.",
+  "Сравните предпросмотр в нескольких размерах и в увеличенном виде (GDI, DirectWrite ClearType, DirectWrite grayscale).",
+  "Примените настройки (при необходимости с правами администратора) и перезапустите приложения или Проводник, чтобы увидеть эффект.",
+  "Если результат в каких-то приложениях не устраивает — верните прежние значения; DirectWrite-приложения (в том числе UWP) могут игнорировать часть настроек."
+ ],
+ "es": "BetterClearTypeTuner: ClearType font smoothing tuning on Windows 7 SP1/10/11 — on/off, grayscale vs subpixel RGB/BGR, text contrast, live preview via GDI and DirectWrite",
+ "ef": [
+  "BetterClearTypeTuner (bp2008/BetterClearTypeTuner) is a free open-source (licence in repo) utility: Configure ClearType font smoothing on Windows 7, 10 and 11 — a deeper font smoothing tuner than the standard ClearType panel.",
+  "Features (per README): enable or disable antialiasing, switch between grayscale and subpixel smoothing (RGB/BGR), tune text contrast and other rendering settings; preview text at several sizes and in a zoomed view; live preview via GDI, DirectWrite ClearType and DirectWrite grayscale; results can differ between apps (compatibility varies).",
+  "BetterClearTypeTuner.1.7.zip (1.7, 80.6 KB, Windows 7 SP1/10/11 x64/x86). The zip has two builds: BetterClearTypeTuner.exe needs .NET Framework 4.7.2, the other is self-contained; keep the .exe.config file next to the exe; applying system settings may need admin rights and an app restart; English UI."
+ ],
+ "eg": [
+  "Download BetterClearTypeTuner.1.7.zip from the GitHub releases page (bp2008/BetterClearTypeTuner) and unpack it into a folder.",
+  "Run the right exe (.NET Framework 4.7.2 build or the self-contained build from the zip); keep the .exe.config file next to it.",
+  "Choose options: on or off antialiasing, grayscale or subpixel RGB/BGR, text contrast.",
+  "Compare the preview at several sizes and in the zoomed view (GDI, DirectWrite ClearType, DirectWrite grayscale).",
+  "Apply the settings (as administrator if needed) and restart apps or Explorer to see the effect.",
+  "If some apps still look wrong, revert to the old values; DirectWrite apps (including UWP) may ignore part of the settings."
+ ],
+ "spec": {
+  "os": "Windows 7 SP1 / 10 / 11 (x64 и x86)",
+  "bit": "x64 / x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ (рекомендуется 128 МБ)",
+  "disk": "10 МБ свободного места",
+  "extra": ".NET Framework 4.7.2 (для одной из сборок в архиве; вторая автономная); права администратора для применения системных настроек; интернет не нужен; интерфейс английский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB (128 MB recommended)",
+  "diskEn": "10 MB free space",
+  "extraEn": ".NET Framework 4.7.2 (for one of the builds in the zip; the other is self-contained); admin rights to apply system settings; no internet; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"818": {
+ "s": "MoAI ADK: открытый набор для разработки, который запускает единый рабочий процесс (read → plan → run → verify → audit → sync) внутри Claude Code — карточки изменений, параллельные сессии в worktrees, проверка области записи; Apache-2.0",
+ "f": [
+  "MoAI ADK (modu-ai/moai-adk) — бесплатный набор для разработки с открытым кодом (Apache-2.0): «An open-source development kit that runs one workflow inside Claude Code» — общий навык moai и локальные карточки обеспечивают единый процесс: чтение → план → выполнение → проверка → аудит → синхронизация.",
+  "Возможности (по README): план → реализация → реальная проверка → независимое ревью другим сеансом для рискованных изменений → приземление (landing) изменений; параллельные сессии безопасно сливаются; каждое изменение — карточка в собственном worktree с проверкой области записи перед каждой записью, команда moai check affected; установка скриптом install.ps1 с adk.mo.ai.kr или бинарниками; документация на adk.mo.ai.kr; README на английском, корейском, японском и китайском.",
+  "moai-x86_64-pc-windows-msvc.zip (moai-adk-v4.2652.2, 16,3 МБ, Windows 10/11 x64 — распаковать). ВАЖНО: нужны Claude Code и доступ к выбранной LLM; для установки может понадобиться интернет; права администратора не требуются; интерфейс английский и корейский."
+ ],
+ "g": [
+  "Скачайте moai-x86_64-pc-windows-msvc.zip со страницы релизов GitHub (modu-ai/moai-adk) и распакуйте — либо установите скриптом install.ps1 с adk.mo.ai.kr.",
+  "Убедитесь, что установлен и настроен Claude Code (по документации adk.mo.ai.kr).",
+  "В папке проекта запустите рабочий процесс через навык moai в Claude Code: чтение → план → выполнение → проверка → аудит → синхронизация.",
+  "Для рискованных изменений включите независимое ревью другим сеансом до приземления изменений.",
+  "Работая параллельно, используйте отдельные worktree и карточки; перед записью проверяйте область через moai check affected.",
+  "Зафиксируйте результат в проекте и синхронизируйте состояние (sync) после завершения задач.",
+  "При обновлении скачивайте новый релиз; документация и примеры — на adk.mo.ai.kr."
+ ],
+ "es": "MoAI ADK: an open development kit that runs one workflow (read → plan → run → verify → audit → sync) inside Claude Code — change cards, parallel sessions in worktrees, write-scope checks; Apache-2.0",
+ "ef": [
+  "MoAI ADK (modu-ai/moai-adk) is a free open-source (Apache-2.0) development kit: An open-source development kit that runs one workflow inside Claude Code — a shared moai skill and local cards enforce a single process: read → plan → run → verify → audit → sync.",
+  "Features (per README): plan → implement → real verification → independent review by another session for risky changes → landing; parallel sessions merge safely; every change is a card in its own worktree with the write scope checked before each write, via the moai check affected command; installation with install.ps1 from adk.mo.ai.kr or with the binaries; docs at adk.mo.ai.kr; README in English, Korean, Japanese and Chinese.",
+  "moai-x86_64-pc-windows-msvc.zip (moai-adk-v4.2652.2, 16.3 MB, Windows 10/11 x64, unpack). NOTE: Claude Code and access to the chosen LLM are required; internet may be needed to install; no admin rights; English and Korean UI."
+ ],
+ "eg": [
+  "Download moai-x86_64-pc-windows-msvc.zip from the GitHub releases page (modu-ai/moai-adk) and unpack it, or install with install.ps1 from adk.mo.ai.kr.",
+  "Make sure Claude Code is installed and configured (per the adk.mo.ai.kr documentation).",
+  "In your project folder start the workflow through the moai skill in Claude Code: read → plan → run → verify → audit → sync.",
+  "For risky changes enable an independent review by another session before landing the changes.",
+  "When working in parallel use separate worktrees and cards; check the write scope with moai check affected before writing.",
+  "Commit the result in the project and sync state after tasks finish.",
+  "To update, download the newer release; docs and examples are at adk.mo.ai.kr."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также macOS, Linux)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый (2+ ядра)",
+  "ram": "512 МБ (рекомендуется 1 ГБ; плюс Claude Code)",
+  "disk": "200 МБ + место под репозитории",
+  "extra": "Claude Code и доступ к LLM-провайдеру; интернет; права администратора не нужны; интерфейс английский и корейский",
+  "cpuEn": "Any x86-compatible (2+ cores)",
+  "ramEn": "512 MB (1 GB recommended; plus Claude Code)",
+  "diskEn": "200 MB + room for repositories",
+  "extraEn": "Claude Code and access to an LLM provider; internet; no admin rights; English and Korean UI"
+ },
+ "shot": {"action": "keep"}
+}
+}

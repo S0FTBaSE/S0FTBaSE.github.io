@@ -1,0 +1,362 @@
+{
+"1087": {
+ "s": "Supermium 150.0.7871.323: веб-браузер на базе современного Chromium для устаревших Windows (XP, Vista, 7, 8, 8.1) и актуальных систем — сохраняет новые движок и расширения Chrome на старых ПК; бесплатно, открытый исходный код; 133,4 МБ",
+ "f": [
+  "Supermium (автор win32ss, проект на GitHub) — это сборка актуального Chromium для устаревших версий Windows: в отличие от Chrome, который давно не ставится на Windows XP, Vista, 7 и 8, Supermium запускается на них и при этом основан на современном ядре с поддержкой новых веб-стандартов и расширений из Chrome Web Store.",
+  "Возможности: поддержка Windows XP SP3, Vista, 7, 8, 8.1, 10 и 11 в одной линейке (x86 и x64), режим «Aero Glass» и классический интерфейс на старых системах, привычные функции Chrome (вкладки, пароли, синхронизация аккаунтов Google, закладки, расширения), блокировщик всплывающих окон, аппаратное ускорение на старых GPU, настройки производительности для слабых ПК, процедура быстрого обновления.",
+  "Лицензия и нюансы: бесплатно, с открытым исходным кодом (GitHub win32ss/supermium); в каталоге 64-битный установщик supermium_150_64_setup.exe. На очень старых ПК без SSE2 или с малым объёмом памяти браузер будет тяжеловат; часть сайтов с современной защитой всё равно может не открываться. Версия — 150.0.7871.323; интерфейс на многих языках, включая русский."
+ ],
+ "g": [
+  "Запустите скачанный supermium_150_64_setup.exe и установите браузер (для 32-битной Windows скачайте x86-сборку).",
+  "При первом запуске выберите профиль и при желании войти в аккаунт Google для синхронизации.",
+  "На старых Windows отключите аппаратное ускорение, если наблюдаются артефакты: «Настройки → Система → Использовать аппаратное ускорение».",
+  "Установите нужные расширения из Chrome Web Store (uBlock Origin, переводчик и другие).",
+  "Для экономии памяти отключите принудительную тёмную тему и лишние фоновые приложения в настройках.",
+  "Настройте стартовую страницу и поиск по умолчанию в «Настройках → При запуске».",
+  "Обновляйтесь через встроенную функцию обновления или устанавливайте новые версии вручную, сохраняя профиль."
+ ],
+ "es": "Supermium 150.0.7871.323: a modern Chromium-based web browser for legacy Windows (XP, Vista, 7, 8, 8.1) and current systems — keeps the new engine and Chrome extensions on old PCs; free and open source; 133.4 MB",
+ "ef": [
+  "Supermium (by win32ss, project on GitHub) is a build of current Chromium for legacy Windows: unlike Chrome, which no longer installs on Windows XP, Vista, 7 or 8, Supermium runs on them while based on a modern engine with new web standards and Chrome Web Store extensions.",
+  "Features: Windows XP SP3, Vista, 7, 8, 8.1, 10 and 11 support in one line (x86 and x64), Aero Glass and classic UI on old systems, familiar Chrome features (tabs, passwords, Google account sync, bookmarks, extensions), a pop-up blocker, hardware acceleration on old GPUs, performance settings for weak PCs and a quick-update procedure.",
+  "Licence and caveats: free and open source (GitHub win32ss/supermium); the catalog ships the 64-bit installer supermium_150_64_setup.exe. On very old PCs without SSE2 or with little RAM the browser is somewhat heavy; some sites with modern protection may still fail. Version 150.0.7871.323; the UI is available in many languages including Russian."
+ ],
+ "eg": [
+  "Run the downloaded supermium_150_64_setup.exe and install (for 32-bit Windows grab the x86 build).",
+  "On first launch choose a profile and optionally sign in to a Google account for sync.",
+  "On old Windows disable hardware acceleration if artefacts appear: Settings → System → Use hardware acceleration.",
+  "Install needed extensions from the Chrome Web Store (uBlock Origin, a translator and others).",
+  "To save memory turn off forced dark mode and unnecessary background apps in settings.",
+  "Set the startup page and default search engine under Settings → On startup.",
+  "Update via the built-in updater or install new builds manually while keeping your profile."
+ ],
+ "spec": {
+  "os": "Windows XP SP3, Vista, 7, 8, 8.1, 10, 11",
+  "bit": "x64 (в каталоге); есть x86-сборка",
+  "cpu": "x86 с поддержкой SSE2",
+  "ram": "От 512 МБ (на XP рекомендуется от 1 ГБ)",
+  "disk": "Около 300 МБ",
+  "extra": "Доступ в интернет; права администратора для установки; бесплатно, открытый исходный код",
+  "cpuEn": "x86 with SSE2 support",
+  "ramEn": "512 MB or more (1 GB or more recommended on XP)",
+  "diskEn": "About 300 MB",
+  "extraEn": "Internet access; administrator rights for installation; free and open source"
+ },
+ "shot": {"action": "keep"}
+},
+"1088": {
+ "s": "Windows 7 games for Windows 11/10/8 3.1: сборник классических игр Windows 7 (Косынка, Сапёр, Червы, Маджонг, Шахматы и другие) для установки на Windows 8/10/11 с установщиком и русской локализацией; бесплатно; 146,7 МБ",
+ "f": [
+  "Windows 7 games for Windows 11/10/8 — известная неофициальная сборка (сайт Winaero), которая возвращает на современные Windows классические игры из Windows 7: «Косынку», «Пасьянс Паук», «Червы», «Свободную ячейку», «Сапёр», «Махджонг», «Шахматы» и другие. Пригодится тем, кто скучает по родным играм после обновления системы и не любит рекламные новинки Microsoft Store.",
+  "Возможности: простой установщик, который сам копирует игры в нужную папку и создаёт ярлыки; русскоязычный интерфейс; сохранение игр в папке «Игры»; работа без интернета и аккаунтов; поддержка Windows 8, 8.1, 10 и 11 (x86 и x64); возможность удалить весь пакет одним деинсталлятором.",
+  "Лицензия и нюансы: сборка бесплатная, но неофициальная — сами игры принадлежат корпорации Microsoft, а сборка лишь переносит их на новые версии Windows; на некоторых системах антивирус может ругаться на изменение системных файлов. В каталоге архив Windows7Games_for_Windows_11_10_8.zip с зеркала SoftPortal, версия 3.1. Перед установкой создайте точку восстановления."
+ ],
+ "g": [
+  "Распакуйте скачанный архив Windows7Games_for_Windows_11_10_8.zip в папку.",
+  "Запустите установщик (Windows7Games_for_Windows_11_10_8.exe) от имени администратора.",
+  "Нажмите «Next» и отметьте игры, которые хотите установить (или оставьте все).",
+  "Выберите язык установки (русский) и завершите установку.",
+  "Запустите игры из меню «Пуск» → «Игры» или с рабочего стола.",
+  "Проверьте работу «Сапёра» и «Косынки»; при проблемах с речью или звуком включите нужные компоненты в параметрах системы.",
+  "Для удаления воспользуйтесь «Программы и компоненты» → «Windows 7 Games» или деинсталлятором из папки установки."
+ ],
+ "es": "Windows 7 games for Windows 11/10/8 3.1: a pack of classic Windows 7 games (Solitaire, Minesweeper, Hearts, Mahjong, Chess and others) for Windows 8/10/11 with an installer and Russian localisation; free; 146.7 MB",
+ "ef": [
+  "Windows 7 games for Windows 11/10/8 is a well-known unofficial pack (winaero.com) that brings classic Windows 7 games back to modern Windows: Solitaire, Spider Solitaire, Hearts, FreeCell, Minesweeper, Mahjong Titans, Chess and others. It suits people who miss the native games after upgrading and dislike the ad-driven Store releases.",
+  "Features: a simple installer that copies the games and creates shortcuts; Russian-language UI; games stored in a Games folder; no internet or accounts required; Windows 8, 8.1, 10 and 11 support (x86 and x64); a bundled uninstaller to remove the whole pack.",
+  "Licence and caveats: the pack is free but unofficial — the games belong to Microsoft, and the pack merely ports them to newer Windows; on some systems antivirus may flag changes to system files. The catalog ships Windows7Games_for_Windows_11_10_8.zip from a SoftPortal mirror, version 3.1. Create a restore point before installing."
+ ],
+ "eg": [
+  "Unpack the downloaded Windows7Games_for_Windows_11_10_8.zip into a folder.",
+  "Run the installer (Windows7Games_for_Windows_11_10_8.exe) as administrator.",
+  "Click Next and tick the games you want (or keep them all).",
+  "Choose the install language (Russian) and finish setup.",
+  "Launch the games from Start → Games or the desktop shortcuts.",
+  "Test Minesweeper and Solitaire; if speech or sound fails enable the needed Windows components.",
+  "To remove, use Programs and Features → Windows 7 Games or the uninstaller in the install folder."
+ ],
+ "spec": {
+  "os": "Windows 8, 8.1, 10, 11",
+  "bit": "x86 и x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 512 МБ",
+  "disk": "Около 500 МБ",
+  "extra": "Права администратора; точка восстановления перед установкой; сборка неофициальная, игры принадлежат Microsoft",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "512 MB or more",
+  "diskEn": "About 500 MB",
+  "extraEn": "Administrator rights; a restore point before installing; the pack is unofficial, the games belong to Microsoft"
+ },
+ "shot": {"action": "keep"}
+},
+"1089": {
+ "s": "Acronis True Image 30.2.1.42902: мощное средство резервного копирования — полные образы дисков и разделов, инкрементные и дифференциальные копии, клонирование дисков, загрузочные носители и защита от шифровальщиков; условно-бесплатная (пробная версия, полная — по подписке); 745,3 МБ",
+ "f": [
+  "Acronis True Image (сегодня также Acronis Cyber Protect Home Office) — флагманское решение для резервного копирования и восстановления: создаёт полные образы дисков и разделов, инкрементные и дифференциальные копии, копии отдельных файлов и папок, а также клонирует диски при переходе на SSD или новый накопитель.",
+  "Возможности: расписание резервного копирования, копии на внешний диск, NAS, сетевые папки и в облако Acronis, создание загрузочных носителей для восстановления системы вне Windows, защита от программ-вымогателей (Acronis Active Protection — блокирует шифрование личных файлов), Try&Decide (тестовый режим с откатом изменений), инструменты очистки дисков и управления дисками, универсальное восстановление на другое железо.",
+  "Лицензия и нюансы: программа платная; в каталоге установщик AcronisTrueImage.exe с зеркала SoftPortal (745,3 МБ), позволяющий поставить пробную версию, для постоянного использования нужна подписка или вечная лицензия. Версия — 30.2.1.42902; актуальные сборки 30.x требуют Windows 10 и 11 (x64), для старых систем (Windows 7) нужны более ранние издания. Интерфейс на русском."
+ ],
+ "g": [
+  "Запустите скачанный AcronisTrueImage.exe и установите программу.",
+  "При первом запуске примите соглашение и войдите в аккаунт Acronis.",
+  "Создайте новый план резервного копирования: «Добавить бэкап → Диски и разделы».",
+  "Выберите, что копировать (весь диск или конкретные разделы, включая загрузочные).",
+  "Укажите назначение: внешний диск, NAS или облако, и схему копирования (полная, инкрементная, дифференциальная).",
+  "Запустите задание и дождитесь создания образа; для проверки нажмите «Проверить целостность».",
+  "Создайте загрузочный носитель: «Средства → Создать загрузочный носитель Acronis» — он нужен для восстановления при незагружающейся системе."
+ ],
+ "es": "Acronis True Image 30.2.1.42902: a powerful backup suite — full disk and partition images, incremental and differential backups, disk cloning, bootable media and ransomware protection; shareware (trial, full subscription); 745.3 MB",
+ "ef": [
+  "Acronis True Image (today also Acronis Cyber Protect Home Office) is a flagship backup and recovery solution: it makes full disk and partition images, incremental and differential backups, file and folder copies, and clones drives when moving to an SSD or a new disk.",
+  "Features: backup schedules, copies to an external drive, NAS, network folders and Acronis Cloud, bootable media for system recovery outside Windows, ransomware protection (Acronis Active Protection blocks encryption of personal files), Try&Decide (a test sandbox with rollback), disk cleanup and disk management tools and universal restore onto different hardware.",
+  "Licence and caveats: paid software; the catalog ships AcronisTrueImage.exe from a SoftPortal mirror (745.3 MB) that installs a trial version, while continued use requires a subscription or perpetual licence. Version 30.2.1.42902; current 30.x builds require Windows 10 and 11 (x64), older systems such as Windows 7 need earlier releases. The UI is in Russian."
+ ],
+ "eg": [
+  "Run the downloaded AcronisTrueImage.exe and install.",
+  "On first launch accept the agreement and sign in to an Acronis account.",
+  "Create a new backup plan: Add backup → Disks and partitions.",
+  "Pick what to back up (a whole disk or specific partitions, including boot ones).",
+  "Choose the destination: an external drive, NAS or cloud, and the scheme (full, incremental, differential).",
+  "Run the job and wait for the image; click Validate to check its integrity.",
+  "Create rescue media: Tools → Create Acronis Bootable Media — needed to restore when Windows will not boot."
+ ],
+ "spec": {
+  "os": "Windows 10 и Windows 11 (x64); для Windows 7 нужны более ранние издания",
+  "bit": "x64",
+  "cpu": "Двухъядерный процессор или лучше",
+  "ram": "Минимум 4 ГБ",
+  "disk": "Около 2 ГБ плюс место под резервные копии",
+  "extra": "Доступ в интернет для активации и облака; права администратора; пробная версия, полная — по подписке или лицензии",
+  "cpuEn": "Dual-core CPU or better",
+  "ramEn": "4 GB minimum",
+  "diskEn": "About 2 GB plus space for backups",
+  "extraEn": "Internet access for activation and cloud; administrator rights; a trial version, full use needs a subscription or licence"
+ },
+ "shot": {"action": "keep"}
+},
+"1090": {
+ "s": "R-Studio 9.5 (R-Tools Technology): набор утилит для восстановления данных с жёстких дисков, SSD, флешек, карт памяти, CD/DVD и сетевых разделов, включая повреждённые и отформатированные носители; демо-версия и платные лицензии; 68,9 МБ",
+ "f": [
+  "R-Studio от канадской R-Tools Technology — один из самых мощных инструментов восстановления данных: сканирует жёсткие диски, SSD, USB-флешки, карты памяти, CD/DVD и сетевые диски, находит удалённые файлы и восстанавливает их даже после форматирования, повреждения таблиц разделов или файловой системы.",
+  "Возможности: поддержка файловых систем FAT, NTFS, exFAT, ext2/3/4, HFS+, APFS, UFS и других; восстановление по сигнатурам (raw search) для неизвестных или разрушенных файловых систем; создание образов и виртуальных дубликатов дисков, чтобы работать с копией; сборка RAID (0, 1, 5 и другие) из отдельных дисков; просмотр содержимого и предварительный просмотр файлов, фильтры по маске, мастера пошагового восстановления.",
+  "Лицензия и нюансы: программа условно-бесплатная — демо-версия позволяет сканировать, искать файлы и проверять их, но сохранять можно только файлы небольшого размера; для полноценного восстановления нужна платная лицензия (постоянная или подписка, редакции для дома и фирм). Версия в каталоге — 9.5 build 191733 (ссылка на зеркало SoftPortal, файл RStudio9.exe); поддерживаются Windows 7–11 (x86 и x64), интерфейс на русском."
+ ],
+ "g": [
+  "Запустите скачанный RStudio9.exe и установите программу.",
+  "Запустите R-Studio от имени администратора и найдите в списке накопитель, с которого нужно восстановить данные.",
+  "Не записывайте ничего на этот накопитель: для работы лучше сразу создать образ диска («Создать образ»).",
+  "Запустите «Сканировать» — программа проанализирует файловую систему и найдёт удалённые файлы и разделы.",
+  "Просмотрите результаты сканирования: дерево файлов, найденные файловые системы и сигнатуры.",
+  "Отметьте нужные файлы и нажмите «Восстановить» — сохраните их на другой диск или флешку, не на исходный носитель.",
+  "При сложных случаях используйте RAID-мастер и фильтры по маске имени, размеру и дате."
+ ],
+ "es": "R-Studio 9.5 (R-Tools Technology): a data recovery suite for hard drives, SSDs, flash drives, memory cards, CD/DVD and network shares, including damaged and formatted media; demo and paid licences; 68.9 MB",
+ "ef": [
+  "R-Studio by Canadian R-Tools Technology is one of the most powerful data recovery tools: it scans hard drives, SSDs, USB flash drives, memory cards, CD/DVD and network shares, finds deleted files and recovers them even after formatting, partition table damage or file system corruption.",
+  "Features: FAT, NTFS, exFAT, ext2/3/4, HFS+, APFS, UFS and other file systems; signature-based (raw) recovery for unknown or destroyed file systems; disk imaging and virtual copies so you work on a clone; RAID assembly (0, 1, 5 and others) from separate drives; content browsing and preview, mask filters and step-by-step wizards.",
+  "Licence and caveats: shareware — the demo scans, finds and previews files, but only small files can be saved; full recovery needs a paid licence (perpetual or subscription, home and business editions). The catalog version is 9.5 build 191733 (link to a SoftPortal mirror, file RStudio9.exe); Windows 7–11 are supported (x86 and x64), the UI is in Russian."
+ ],
+ "eg": [
+  "Run the downloaded RStudio9.exe and install.",
+  "Launch R-Studio as administrator and find the drive with the lost data in the list.",
+  "Write nothing to that drive: better create a disk image right away (Create image).",
+  "Click Scan — the program analyses the file system and finds deleted files and partitions.",
+  "Review the scan results: file tree, found file systems and signatures.",
+  "Tick the files you need and click Recover — save them to another disk or flash drive, never to the source drive.",
+  "For hard cases use the RAID wizard and filters by name mask, size and date."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x86 и x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "Минимум 2 ГБ",
+  "disk": "Около 200 МБ плюс место для копий и восстановленных файлов",
+  "extra": "Права администратора; демо-версия сохраняет только небольшие файлы, полная — по платной лицензии; восстанавливайте данные на другой диск",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "2 GB minimum",
+  "diskEn": "About 200 MB plus space for copies and recovered files",
+  "extraEn": "Administrator rights; the demo saves only small files, full recovery needs a paid licence; recover data to another disk"
+ },
+ "shot": {"action": "keep"}
+},
+"1091": {
+ "s": "Win32 Disk Imager 1.0.0: утилита для создания точных копий USB-флешек и карт памяти SD, сохранения их в образ и записи готовых образов (.img, .bin, .iso) на носитель с проверкой; бесплатно, открытый исходный код; 12,0 МБ",
+ "f": [
+  "Win32 Disk Imager — открытая (GPL) утилита-«порт dd» для Windows: она умеет считывать образ с USB-флешки или SD-карты в файл и, наоборот, записывать готовый образ на носитель байт в байт, с проверкой корректности записи. Незаменима для образов Raspberry Pi, роутеров, Android-прошивок и резервных копий загрузочных флешек.",
+  "Возможности: выбор образа и целевого устройства, форматы .img, .bin, .iso, создание образа с устройств («Read»), запись («Write») с проверкой («Verify Only» и проверка после записи), отображение прогресса и скорости, безопасное извлечение, работа с картами памяти и USB-накопителями; в версии 1.0.0 есть возможность указать размер образа и работу с большими носителями.",
+  "Лицензия и нюансы: программа бесплатная с открытым исходным кодом (GPL-2.0, проект на SourceForge); в каталоге установщик win32diskimager-1.0.0-install.exe с зеркала SoftPortal. Внимание: запись образа полностью уничтожает данные на выбранном носителе — перепроверьте букву диска. Нужны права администратора; поддерживаются Windows 7–11 (x64)."
+ ],
+ "g": [
+  "Запустите скачанный win32diskimager-1.0.0-install.exe и установите программу.",
+  "Вставьте флешку или карту памяти (для записи образа её содержимое не понадобится — всё будет стёрто).",
+  "Запустите Win32 Disk Imager от имени администратора.",
+  "Нажмите значок папки, выберите файл образа (.img, .bin или .iso) в поле Image File.",
+  "В списке Device выберите нужную флешку или карту — сверьтесь с буквой и объёмом.",
+  "Нажмите Write и подтвердите предупреждение; дождитесь окончания записи и проверки.",
+  "Для создания образа с флешки впишите путь к файлу и нажмите Read; затем нажмите Exit и безопасно извлеките носитель."
+ ],
+ "es": "Win32 Disk Imager 1.0.0: a tool to create exact copies of USB flash drives and SD cards, save them as images and write existing images (.img, .bin, .iso) to media with verification; free and open source; 12.0 MB",
+ "ef": [
+  "Win32 Disk Imager is an open-source (GPL) Windows “dd port”: it reads an image from a USB flash drive or SD card into a file and writes a ready image back to a device byte for byte, with verification. It is indispensable for Raspberry Pi, router and Android firmware images and for backing up bootable drives.",
+  "Features: selecting the image and target device, .img, .bin and .iso formats, creating images from devices (Read), writing (Write) with verification (Verify Only and verify after write), progress and speed display, safe eject and support for memory cards and USB drives; version 1.0.0 adds image size handling and large media support.",
+  "Licence and caveats: free and open source (GPL-2.0, project on SourceForge); the catalog ships win32diskimager-1.0.0-install.exe from a SoftPortal mirror. Caution: writing an image destroys all data on the chosen device — double-check the drive letter. Administrator rights are required; Windows 7–11 are supported (x64)."
+ ],
+ "eg": [
+  "Run the downloaded win32diskimager-1.0.0-install.exe and install.",
+  "Insert a flash drive or memory card (for writing an image its contents will be wiped).",
+  "Launch Win32 Disk Imager as administrator.",
+  "Click the folder icon and pick the image file (.img, .bin or .iso) in the Image File box.",
+  "Select the right flash drive or card in the Device list — double-check letter and capacity.",
+  "Click Write and confirm the warning; wait for writing and verification to finish.",
+  "To make an image from a drive type a file path and click Read; then click Exit and safely eject the device."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 256 МБ",
+  "disk": "Около 50 МБ плюс место под образы",
+  "extra": "Права администратора; запись образа полностью стирает данные на носителе; бесплатно (GPL-2.0)",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "256 MB or more",
+  "diskEn": "About 50 MB plus space for images",
+  "extraEn": "Administrator rights; writing an image completely erases the media; free (GPL-2.0)"
+ },
+ "shot": {"action": "keep"}
+},
+"1092": {
+ "s": "Universal USB Installer 2.0.4.0 (Pendrivelinux): создаёт загрузочные LiveUSB-флешки с дистрибутивами Linux, а также установочные флешки Windows, поддерживая множество образов и автоматическую загрузку ISO; бесплатно; 19,3 МБ",
+ "f": [
+  "Universal USB Installer (UUI) от Pendrivelinux — бесплатная программа для создания загрузочных USB-флешек: выбираете дистрибутив Linux из списка (Ubuntu, Mint, Debian, Fedora, Kali, Manjaro и десятки других), указываете ISO-файл и флешку — программа сама создаёт загрузочный LiveUSB с постоянным хранилищем (casper persist) при желании.",
+  "Возможности: поддержка сотен дистрибутивов Linux, а также загрузочных образов антивирусных сканеров, WinPE и установочных образов Windows (в режиме Windows installer); опция «Persistent» для сохранения изменений на флешке (размер casper-rw), автоматическая загрузка ISO с сайта разработчика, форматирование флешки в FAT32, отображение списка поддерживаемых дистрибутивов на сайте; простой интерфейс в три шага.",
+  "Лицензия и нюансы: программа бесплатная (freeware, сайт pendrivelinux.com); в каталоге файл Universal-USB-Installer-2.0.4.0.exe с зеркала SoftPortal. Создание флешки стирает её содержимое; для образов Windows крупнее 4 ГБ используйте Rufus или Ventoy, так как FAT32 не примет файл такого размера. Поддерживаются Windows 7–11; интерфейс на английском."
+ ],
+ "g": [
+  "Вставьте флешку (её данные будут стёрты) и скачайте ISO-образ дистрибутива.",
+  "Запустите скачанный Universal-USB-Installer-2.0.4.0.exe от имени администратора.",
+  "Шаг 1: в списке Select a Linux Distribution выберите дистрибутив (или «Windows installer» / «Try Unlisted ISO»).",
+  "Шаг 2: нажмите Browse и укажите скачанный ISO-файл, либо включите «Download the ISO automatically» для загрузки с сайта проекта.",
+  "Шаг 3: выберите букву флешки; при желании отметьте «Format» и задайте «Persistent» с размером хранилища.",
+  "Нажмите «Create» и подтвердите предупреждение об уничтожении данных.",
+  "Дождитесь окончания — программа сообщит об успехе; загрузитесь с флешки через меню BIOS/UEFI."
+ ],
+ "es": "Universal USB Installer 2.0.4.0 (Pendrivelinux): creates bootable LiveUSB drives with Linux distributions and Windows installers, supporting many images and automatic ISO download; free; 19.3 MB",
+ "ef": [
+  "Universal USB Installer (UUI) by Pendrivelinux is a free tool for bootable USB drives: pick a Linux distribution from the list (Ubuntu, Mint, Debian, Fedora, Kali, Manjaro and dozens more), point to the ISO file and the flash drive — the tool builds the LiveUSB, optionally with persistent storage (casper persist).",
+  "Features: support for hundreds of Linux distributions plus antivirus rescue and WinPE images and Windows installation images (Windows installer mode); a Persistent option to keep changes on the drive (casper-rw size); automatic ISO download from the project site; FAT32 formatting; a simple three-step UI.",
+  "Licence and caveats: freeware (pendrivelinux.com); the catalog ships Universal-USB-Installer-2.0.4.0.exe from a SoftPortal mirror. Creating the drive wipes its contents; for Windows images over 4 GB use Rufus or Ventoy, since FAT32 rejects such files. Windows 7–11 are supported; the UI is in English."
+ ],
+ "eg": [
+  "Insert a flash drive (its data will be erased) and download the ISO image of the distribution.",
+  "Run the downloaded Universal-USB-Installer-2.0.4.0.exe as administrator.",
+  "Step 1: pick the distribution in Select a Linux Distribution (or Windows installer / Try Unlisted ISO).",
+  "Step 2: click Browse and select the ISO file, or tick “Download the ISO automatically” to fetch it from the project site.",
+  "Step 3: pick the USB drive letter; optionally tick Format and set Persistent size.",
+  "Click Create and confirm the data-loss warning.",
+  "Wait for completion — the tool reports success; boot from the drive via the BIOS/UEFI menu."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x86 (запускается и в 64-битной Windows)",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 256 МБ",
+  "disk": "Около 100 МБ плюс место под ISO",
+  "extra": "Права администратора; флешка от 4–8 ГБ (её данные стираются); образ дистрибутива или интернет для его загрузки",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "256 MB or more",
+  "diskEn": "About 100 MB plus space for the ISO",
+  "extraEn": "Administrator rights; a 4–8 GB flash drive (its data is erased); a distribution image or internet to download it"
+ },
+ "shot": {"action": "keep"}
+},
+"1093": {
+ "s": "WinToUSB 10.9.0.2 (Hasleo Software): устанавливает и запускает Windows с USB-накопителя или внешнего диска — полноценная система работает прямо с портативного носителя, есть клонирование текущей Windows и режим Windows To Go; бесплатная редакция для личного использования, Pro платная; 61,4 МБ",
+ "f": [
+  "WinToUSB от Hasleo Software устанавливает Windows на USB-накопитель или внешний жёсткий диск и позволяет загружаться с него: получается полностью рабочая система в кармане — с программами, настройками и документами. Её можно носить с собой и запускать на разных компьютерах, не трогая их внутренние диски.",
+  "Возможности: установка Windows из ISO или DVD на USB-диск/SSD/флешку, клонирование текущей системы Windows на USB-носитель (Wizard-режим «Clone»), поддержка Windows 11, 10, 8.1, 8, 7 и Windows Server, режим Windows To Go, создание загрузочной флешки WinPE, выбор раздела EFI и стиля разделов (MBR/GPT), установка драйверов и оптимизация загрузки с USB, поддержка USB 3.0 и NVMe в новых версиях.",
+  "Лицензия и нюансы: бесплатная редакция предназначена для личного некоммерческого использования и имеет ограничения по сравнению с платными Professional, Enterprise и Technician (коммерческое применение, расширенные сценарии развёртывания и дополнительные мастера). Версия в каталоге — 10.9.0.2 (официальная ссылка easyuefi.com, файл WinToUSB_Free.exe); поддерживаются Windows 7–11 (x86 и x64); интерфейс на английском."
+ ],
+ "g": [
+  "Подготовьте USB-диск или внешний SSD (данные будут стёрты) и ISO-образ Windows.",
+  "Запустите скачанный WinToUSB_Free.exe от имени администратора и установите программу.",
+  "Подключите целевой накопитель; при необходимости разбейте его в WinToUSB: выберите «Clone current system» или «Installation source».",
+  "Нажмите «Select ISO» или «Select installation source» и укажите ISO или DVD с Windows.",
+  "В разделе «Select destination disk» выберите USB-накопитель и укажите системный раздел и раздел загрузки (EFI).",
+  "Нажмите «Proceed», согласитесь с форматированием и дождитесь установки; при необходимости выберите версию Windows и редакцию.",
+  "По завершении перезагрузитесь, выберите USB-диск в меню BIOS/UEFI (F12) и завершите первичную настройку Windows."
+ ],
+ "es": "WinToUSB 10.9.0.2 (Hasleo Software): installs and runs Windows from a USB drive or external disk — a full system works from portable media, with cloning of the current Windows and Windows To Go mode; free edition for personal use, paid Pro; 61.4 MB",
+ "ef": [
+  "WinToUSB by Hasleo Software installs Windows onto a USB drive or external hard disk and lets you boot from it: a fully working system in your pocket — programs, settings and documents included. You can carry it around and boot it on different computers without touching their internal disks.",
+  "Features: installing Windows from ISO or DVD to a USB disk/SSD/flash drive, cloning the current Windows to USB media (Clone wizard), Windows 11, 10, 8.1, 8, 7 and Windows Server support, Windows To Go mode, creating a WinPE boot drive, choosing the EFI partition and partition style (MBR/GPT), installing drivers and tuning USB boot, USB 3.0 and NVMe support in newer builds.",
+  "Licence and caveats: the free edition is meant for personal non-commercial use and is limited compared with the paid Professional, Enterprise and Technician editions (commercial use, advanced deployment scenarios and extra wizards). The catalog version is 10.9.0.2 (official easyuefi.com link, file WinToUSB_Free.exe); Windows 7–11 are supported (x86 and x64); the UI is in English."
+ ],
+ "eg": [
+  "Prepare a USB disk or external SSD (its data will be erased) and a Windows ISO image.",
+  "Run the downloaded WinToUSB_Free.exe as administrator and install.",
+  "Plug in the target drive; in WinToUSB pick “Clone current system” or “Installation source”.",
+  "Click “Select ISO” or “Select installation source” and point to the Windows ISO or DVD.",
+  "Under “Select destination disk” pick the USB drive and set the system and boot (EFI) partitions.",
+  "Click Proceed, accept formatting and wait for installation; choose the Windows version and edition if asked.",
+  "When finished reboot, pick the USB drive in the BIOS/UEFI boot menu (F12) and complete Windows setup."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11 (устанавливает Windows 7–11 и Windows Server на USB)",
+  "bit": "x86 и x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "Минимум 2 ГБ",
+  "disk": "Около 300 МБ плюс USB-накопитель от 32 ГБ",
+  "extra": "Права администратора; USB-диск или внешний SSD (данные стираются); ISO-образ Windows; бесплатная редакция ограничена, Pro — платная",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "2 GB minimum",
+  "diskEn": "About 300 MB plus a 32 GB+ USB drive",
+  "extraEn": "Administrator rights; a USB disk or external SSD (data erased); a Windows ISO; the free edition is limited, Pro is paid"
+ },
+ "shot": {"action": "keep"}
+},
+"1094": {
+ "s": "WinToFlash Lite 1.13.0000 (Novicorp): приложение для создания загрузочных USB-носителей с операционными системами Windows из обычных установочных образов, ISO и дисков; бесплатная Lite-версия с ограничениями; 9,1 МБ",
+ "f": [
+  "WinToFlash Lite от Novicorp — программа, которая переносит установочный диск или ISO-образ Windows на флешку и делает её загрузочной: получается установочная флешка Windows без оптического привода. Поддерживаются Windows XP, Vista, 7, 8, 8.1, 10 и Windows Server, а также загрузочные образы WinPE и некоторые антивирусные сканеры.",
+  "Возможности: мастер пошагового переноса («Мастер переноса установочного диска Windows»), работа из ISO-образа и с физического DVD, форматирование флешки в FAT32/NTFS, предупреждение о недостатке места, встроенная проверка образа, дополнительные инструменты (очистка флешки, изменение буквы, форматирование). Простой интерфейс на русском языке.",
+  "Лицензия и нюансы: бесплатная редакция Lite имеет ограничения (например, запрет на коммерческое использование и часть операций) — для полного набора функций предлагается платная Professional; продукт обновляется редко, поэтому для новых версий Windows 10/11 надёжнее Rufus, Ventoy или Media Creation Tool. Версия в каталоге — 1.13.0000 (файл Novicorp_WinToFlash_Lite_1.13.0000_Setup.exe с зеркала SoftPortal); поддерживаются Windows 7–11."
+ ],
+ "g": [
+  "Вставьте флешку (данные будут стёрты) и подготовьте ISO-образ Windows или установочный DVD.",
+  "Запустите скачанный Novicorp_WinToFlash_Lite_1.13.0000_Setup.exe и установите программу.",
+  "Запустите WinToFlash от имени администратора и нажмите «Мастер переноса установочного диска Windows».",
+  "Укажите источник: папку с файлами установки, ISO-образ или привод с DVD.",
+  "Выберите целевую флешку и тип USB-накопителя, согласитесь на форматирование.",
+  "Примите лицензионное соглашение Microsoft и нажмите «Далее»; дождитесь копирования файлов.",
+  "После завершения загрузитесь с флешки через BIOS/UEFI; если флешка не загружается, создайте её заново через Rufus."
+ ],
+ "es": "WinToFlash Lite 1.13.0000 (Novicorp): an app to create bootable USB drives with Windows from regular installation images, ISOs and discs; free Lite edition with limits; 9.1 MB",
+ "ef": [
+  "WinToFlash Lite by Novicorp moves a Windows installation disc or ISO image onto a flash drive and makes it bootable — an installation USB without an optical drive. Windows XP, Vista, 7, 8, 8.1, 10 and Windows Server are supported, along with WinPE images and some antivirus rescue disks.",
+  "Features: a step-by-step transfer wizard, working from an ISO image or a physical DVD, FAT32/NTFS formatting, free-space warnings, built-in image checks and extra tools (drive cleanup, drive letter change, formatting). A simple interface in Russian.",
+  "Licence and caveats: the free Lite edition has limits (non-commercial use, some operations disabled) and the paid Professional edition unlocks the full set; the product is rarely updated, so for recent Windows 10/11 Rufus, Ventoy or Media Creation Tool are more reliable. The catalog version is 1.13.0000 (file Novicorp_WinToFlash_Lite_1.13.0000_Setup.exe from a SoftPortal mirror); Windows 7–11 are supported."
+ ],
+ "eg": [
+  "Insert a flash drive (its data will be erased) and prepare a Windows ISO or installation DVD.",
+  "Run the downloaded Novicorp_WinToFlash_Lite_1.13.0000_Setup.exe and install.",
+  "Launch WinToFlash as administrator and click “Windows setup transfer wizard”.",
+  "Point to the source: a folder with setup files, an ISO image or a DVD drive.",
+  "Pick the target flash drive and USB type and accept formatting.",
+  "Accept the Microsoft licence agreement and click Next; wait for files to copy.",
+  "After completion boot from the drive via BIOS/UEFI; if it fails to boot, rebuild the drive with Rufus."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x86 и x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 256 МБ",
+  "disk": "Около 50 МБ плюс место под образ Windows",
+  "extra": "Права администратора; флешка от 8 ГБ (данные стираются); ISO-образ или DVD с Windows; Lite-версия с ограничениями",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "256 MB or more",
+  "diskEn": "About 50 MB plus space for the Windows image",
+  "extraEn": "Administrator rights; an 8 GB+ flash drive (data erased); a Windows ISO or DVD; the Lite edition has limits"
+ },
+ "shot": {"action": "keep"}
+}
+}

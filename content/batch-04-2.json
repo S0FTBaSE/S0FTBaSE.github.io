@@ -1,0 +1,1129 @@
+{
+"396": {
+ "s": "Spotifast: нативный и быстрый клиент Spotify на Rust (локальная фонотека + Spotify Connect)",
+ "f": [
+  "Spotifast (crmne/spotifast) — бесплатное приложение с открытым кодом (Rust), позиционируемое как «Spotify, нативный и быстрый»: один лёгкий клиент для всей вашей медиатеки, локального воспроизведения и Spotify Connect на Linux, macOS и Windows.",
+  "В отличие от официального клиента (Electron/Chromium, сотни МБ RAM), Spotifast — нативное приложение с низким потреблением памяти, быстрым запуском и поддержкой Spotify Connect: можно управлять воспроизведением с телефона/других устройств и воспроизводить локальные файлы фонотеки. Для работы нужен аккаунт Spotify (Free/Premium) и интернет.",
+  "Spotifast бесплатен (открытый код), работает на Windows 10/11 x64 (spotifast-v0.19.0-x86_64-pc-windows-msvc.msi), macOS/Linux. Полезен тем, кто устал от тяжёлого клиента Spotify: лёгкость, быстрый старт и минимальный интерфейс. Функциональность молодого проекта может быть уже официального клиента (нет всех плейлистов/подкастов — проверяйте актуальные возможности), а сервис требует учётной записи Spotify и соблюдения её правил."
+ ],
+ "g": [
+  "Установите/откройте аккаунт Spotify (Free/Premium) — он нужен для входа в приложение.",
+  "Скачайте spotifast-v0.19.0-x86_64-pc-windows-msvc.msi со страницы релизов GitHub (crmne/spotifast) и установите.",
+  "Запустите Spotifast и войдите: «Log in / Connect Spotify» — авторизация откроется в браузере (OAuth), подтвердите доступ.",
+  "Дождитесь загрузки библиотеки; выберите трек/альбом/плейлист и нажмите Play (воспроизведение через ваш аккаунт).",
+  "Для Spotify Connect: откройте Spotify на телефоне → «Устройства» → выберите Spotifast (устройство появится в сети) и управляйте с телефона.",
+  "Для локальной фонотеки укажите папку с музыкальными файлами в настройках (Library/Local files) — они появятся в списке.",
+  "При проблемах со входом проверьте системное время/сеть и обновитесь до последнего релиза (API Spotify меняется)."
+ ],
+ "es": "Spotifast: native fast Spotify client in Rust (local library + Spotify Connect)",
+ "ef": [
+  "Spotifast (crmne/spotifast) is a free open-source app (Rust), positioned as «Spotify, native and fast»: one lightweight client for your whole library, local playback and Spotify Connect on Linux, macOS and Windows.",
+  "Unlike the official Electron/Chromium client (hundreds of MB RAM), Spotifast is native with low memory use, fast startup and Spotify Connect support: control playback from your phone/other devices and play local library files. Needs a Spotify account (Free/Premium) and internet.",
+  "Spotifast is free (open source), runs on Windows 10/11 x64 (spotifast-v0.19.0-x86_64-pc-windows-msvc.msi), macOS/Linux. For users tired of the heavy Spotify client: light, fast start, minimal UI. A young project may lack some official features (playlists/podcasts — check current capabilities); requires a Spotify account and its rules."
+ ],
+ "eg": [
+  "Make sure you have a Spotify account (Free/Premium) — required to sign in.",
+  "Download spotifast-v0.19.0-x86_64-pc-windows-msvc.msi from GitHub releases (crmne/spotifast) and install it.",
+  "Launch Spotifast and sign in: Log in / Connect Spotify — OAuth opens in the browser, confirm access.",
+  "Wait for the library to load; pick a track/album/playlist and press Play.",
+  "For Spotify Connect: open Spotify on your phone → Devices → pick Spotifast and control from the phone.",
+  "For a local library set the music folder in settings (Library/Local files).",
+  "On sign-in issues check system time/network and update to the latest release (Spotify API changes)."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также macOS/Linux)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "128 МБ (рекомендуется 256 МБ)",
+  "disk": "50 МБ свободного места",
+  "extra": "Аккаунт Spotify (Free/Premium); интернет для потоковой музыки; права администратора для установки MSI; аудиоустройство Windows",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "128 MB (256 MB recommended)",
+  "diskEn": "50 MB free space",
+  "extraEn": "Spotify account (Free/Premium); internet for streaming; admin rights for MSI setup; Windows audio device"
+ },
+ "shot": {"action": "keep"}
+},
+"397": {
+ "s": "Toxiproxy: TCP-прокси для имитации плохих сетевых условий (задержки, обрывы, потери)",
+ "f": [
+  "Toxiproxy (Shopify/toxiproxy) — бесплатный инструмент с открытым кодом (Go) для тестирования отказоустойчивости приложений: это TCP-прокси, который стоит между вашим приложением и сервисом (БД, Redis, API) и позволяет программно «ломать» соединение — добавлять задержку (latency), ограничивать пропускную способность, терять/обрывать соединения, дублировать/искажать данные и временно «отключать» апстрим.",
+  "Он состоит из сервера toxiproxy-server (HTTP API управления прокси), CLI toxiproxy-cli (создание прокси, добавление «токсиков»: latency, bandwidth, slow_close, timeout, reset_peer, slicer) и клиентских библиотек (Go, Ruby и др.) для интеграции в тесты. В интерфейсе CLI можно включать/выключать прокси и токсики на лету.",
+  "Toxiproxy бесплатен (MIT), работает на Windows 7–11 x64 (toxiproxy-server-windows-amd64.exe 2.13.0 + toxiproxy-cli), Linux/macOS. Полезен разработчикам и QA для проверки, как программа ведёт себя при медленном интернете, обрывах и перегрузках, без реального отключения сети; не предназначен для production-трафика и не является средством обхода блокировок."
+ ],
+ "g": [
+  "Скачайте toxiproxy-server-windows-amd64.exe и toxiproxy-cli-windows-amd64.exe со страницы релизов GitHub (Shopify/toxiproxy) и распакуйте в папку.",
+  "Запустите сервер: toxiproxy-server-windows-amd64.exe (слушает 127.0.0.1:8474 для API; флаг -host/-port для изменения).",
+  "В другом окне создайте прокси: toxiproxy-cli-windows-amd64.exe create mydb -l 127.0.0.1:26379 -u 127.0.0.1:6379 (клиент подключается к 26379, трафик идёт на Redis 6379).",
+  "Добавьте «токсик» задержки: toxiproxy-cli toxic add -t latency -a latency=1000 -a jitter=50 mydb (задержка 1 с).",
+  "Добавьте ограничение скорости/обрыв: -t bandwidth -a rate=100 (КБ/с) или -t timeout -a timeout=5000; включите/выключите прокси: toxiproxy-cli toggle mydb.",
+  "Проверьте поведение приложения при работе через прокси (укажите в нём адрес 127.0.0.1:26379); посмотрите список: toxiproxy-cli list/inspect mydb.",
+  "После теста отключите прокси (toggle/delete) или остановите сервер; не направляйте на него реальные пользовательские подключения."
+ ],
+ "es": "Toxiproxy: TCP proxy to simulate bad network conditions (latency, drops, bandwidth)",
+ "ef": [
+  "Toxiproxy (Shopify/toxiproxy) is a free open-source Go tool for resilience testing: a TCP proxy between your app and a service (DB, Redis, API) that can programmatically «break» connections — add latency, limit bandwidth, drop/reset connections, corrupt data and temporarily disable upstreams.",
+  "It consists of toxiproxy-server (HTTP management API), toxiproxy-cli (create proxies, add toxicities: latency, bandwidth, slow_close, timeout, reset_peer, slicer) and client libraries (Go, Ruby etc.) for tests. Proxies and toxicities can be toggled on the fly.",
+  "Toxiproxy is free (MIT), runs on Windows 7–11 x64 (toxiproxy-server-windows-amd64.exe 2.13.0 + toxiproxy-cli), Linux/macOS. Useful for developers and QA to test slow internet, disconnects and overload without cutting the real network; not for production traffic and not a bypass tool."
+ ],
+ "eg": [
+  "Download toxiproxy-server-windows-amd64.exe and toxiproxy-cli-windows-amd64.exe from GitHub releases (Shopify/toxiproxy) and unpack them.",
+  "Start the server: toxiproxy-server-windows-amd64.exe (API on 127.0.0.1:8474; use -host/-port to change).",
+  "In another window create a proxy: toxiproxy-cli create mydb -l 127.0.0.1:26379 -u 127.0.0.1:6379 (client connects to 26379, traffic goes to Redis 6379).",
+  "Add a latency toxic: toxiproxy-cli toxic add -t latency -a latency=1000 -a jitter=50 mydb.",
+  "Add bandwidth/timeout: -t bandwidth -a rate=100 (KB/s) or -t timeout -a timeout=5000; toggle: toxiproxy-cli toggle mydb.",
+  "Test the app via the proxy address 127.0.0.1:26379; inspect: toxiproxy-cli list/inspect mydb.",
+  "Disable/delete proxies or stop the server after tests; never route real users through it."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11 (также Linux/macOS)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "32 МБ",
+  "disk": "20 МБ свободного места",
+  "extra": "Портативная сборка (не требует установки); локальные порты (8474 API + порты прокси); свободный порт для каждого прокси; права администратора не требуются",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "32 MB",
+  "diskEn": "20 MB free space",
+  "extraEn": "Portable build (no install); local ports (8474 API + proxy ports); a free port per proxy; no admin rights needed"
+ },
+ "shot": {"action": "keep"}
+},
+"398": {
+ "s": "TG WS Proxy: локальный WebSocket-прокси для Telegram Desktop (обход блокировок)",
+ "f": [
+  "TG WS Proxy (Flowseal/tg-ws-proxy) — бесплатный локальный прокси с открытым кодом (Rust), который помогает Telegram Desktop работать там, где обычное подключение к серверам Telegram ограничено: он принимает подключения от клиента локально и передаёт их через WebSocket (в том числе через Cloudflare/CDN-фронт), обходя блокировки на уровне IP/протокола.",
+  "Приложение запускается на 127.0.0.1 (порт по умолчанию 1443) и поддерживает два режима: MTProto-прокси (для Telegram Desktop: «Настройки → Продвинутые → Тип соединения → Прокси», SOCKS5/HTTP или MTProto) и WebSocket-режим для подключения клиента через прокси. Есть версии для 32/64-битной Windows (TgWsProxy_windows_7_64bit.exe / 32bit.exe), консольный/трей-интерфейс и настройка доменов/портов.",
+  "TG WS Proxy бесплатен (открытый код), работает на Windows 7–11 x64/x86 (TgWsProxy_windows_7_64bit.exe 1.12.0), Linux. Полезен для доступа к Telegram в сетях с блокировками без VPN (маршрутизирует только трафик Telegram через ваш прокси). Требует проверки актуальности (Telegram/CDN периодически меняет параметры, следите за новыми релизами) и соблюдения местных законов и правил сети; для стабильности подходит не во всех сетях."
+ ],
+ "g": [
+  "Скачайте TgWsProxy_windows_7_64bit.exe (или 32bit) со страницы релизов GitHub (Flowseal/tg-ws-proxy) и запустите (можно из папки — установка не обязательна).",
+  "Запустите приложение от имени администратора (если нужно) — оно поднимет локальные прокси на 127.0.0.1 (порт по умолчанию 1443; точные адреса показаны в консоли/окне).",
+  "Откройте Telegram Desktop → «Настройки → Продвинутые → Тип соединения → Прокси» (или «Использовать прокси»).",
+  "Добавьте прокси: тип MTProto или SOCKS5 (по подсказке приложения), адрес 127.0.0.1, порт из окна TG WS Proxy (например, 1443) — параметры зависят от режима.",
+  "Проверьте подключение: Telegram должен начать обновлять чаты; в окне прокси видны запросы/соединения.",
+  "Если не работает — проверьте, не блокирует ли сеть WebSocket/домены; обновите версию до последнего релиза (домены/CDN меняются).",
+  "Для автозапуска создайте ярлык в «Автозагрузке»; соблюдайте законодательство вашей страны и правила сети."
+ ],
+ "es": "TG WS Proxy: local WebSocket proxy for Telegram Desktop (bypassing blocks)",
+ "ef": [
+  "TG WS Proxy (Flowseal/tg-ws-proxy) is a free open-source local proxy (Rust) that helps Telegram Desktop where direct connections to Telegram servers are restricted: it accepts client connections locally and relays them over WebSocket (including via Cloudflare/CDN fronting), bypassing IP/protocol blocks.",
+  "The app runs on 127.0.0.1 (default port 1443) and supports MTProto/SOCKS5 proxy modes for Telegram Desktop («Settings → Advanced → Connection type → Proxy») and a WebSocket mode. There are 32/64-bit Windows builds (TgWsProxy_windows_7_64bit.exe / 32bit.exe), console/tray UI and configurable domains/ports.",
+  "TG WS Proxy is free, runs on Windows 7–11 x64/x86 (TgWsProxy_windows_7_64bit.exe 1.12.0), Linux. Useful to reach Telegram in restricted networks without a VPN (only Telegram traffic goes through). Check for fresh releases (Telegram/CDN parameters change) and obey local laws and network rules; stability varies by network."
+ ],
+ "eg": [
+  "Download TgWsProxy_windows_7_64bit.exe (or 32bit) from GitHub releases (Flowseal/tg-ws-proxy) and run it (no install needed).",
+  "Run it as administrator if required — local proxies start on 127.0.0.1 (default port 1443; exact addresses are shown in the window).",
+  "Open Telegram Desktop → Settings → Advanced → Connection type → Proxy.",
+  "Add a proxy: MTProto/SOCKS5 type (as prompted), address 127.0.0.1, port from the TG WS Proxy window (e.g. 1443).",
+  "Check: Telegram starts updating chats; the proxy window shows connections.",
+  "If it does not work, check whether the network blocks WebSocket/domains; update to the latest release (domains/CDN change).",
+  "Add a shortcut to Startup; obey your country's laws and network rules."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11 (также Linux)",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "32 МБ",
+  "disk": "15 МБ свободного места",
+  "extra": "Telegram Desktop; интернет (доступ к WebSocket/CDN-доменам); локальный порт 1443 (свободный); права администратора не требуются; соблюдайте законодательство и правила сети",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "32 MB",
+  "diskEn": "15 MB free space",
+  "extraEn": "Telegram Desktop; internet (WebSocket/CDN domains); local port 1443 (free); no admin rights; obey laws and network rules"
+ },
+ "shot": {"action": "keep"}
+},
+"399": {
+ "s": "PairDrop: локальный обмен файлами по Wi-Fi в духе AirDrop (браузер и CLI)",
+ "f": [
+  "PairDrop (schlagmichdoch/PairDrop) — бесплатный сервис и набор клиентов с открытым кодом для локальной передачи файлов между устройствами в одной сети, аналог Apple AirDrop для любых ОС (Windows, macOS, Linux, Android, iOS): устройства находят друг друга через браузер и обмениваются файлами, текстом и результатами буфера обмена без установки приложений.",
+  "PairDrop построен на WebRTC (DataChannel) — файлы передаются напрямую между устройствами (P2P) в локальной сети, а сервер нужен только для «рукопожатия» (сигналинга) и поиска пиров. В релизах есть pairdrop-cli.zip (CLI-клиент для Windows/Linux/macOS для обмена из терминала/скриптов), а также self-hosted сервер (Docker). Есть публичный экземпляр pairdrop.net.",
+  "PairDrop бесплатен (GPL-3.0), Windows-клиент поставляется как pairdrop-cli.zip 1.11.5 (портативный CLI). Полезен для быстрой передачи файлов между ПК и телефоном в одной Wi-Fi-сети без кабелей, флешек и мессенджеров: на одном устройстве откройте сайт/CLI, на другом примите файл. Для работы нужны устройства в одной сети (или via интернет для P2P-соединения) и открытые WebRTC-порты; для передачи в интернете через публичный сервер трафик идёт напрямую (шифрован DTLS), но метаданные контакта проходят через сервер — для приватности поднимите свой сервер."
+ ],
+ "g": [
+  "Скачайте pairdrop-cli.zip со страницы релизов GitHub (schlagmichdoch/PairDrop) и распакуйте в папку; добавьте её в PATH (по желанию).",
+  "Убедитесь, что оба устройства (ПК и телефон/другой ПК) подключены к одной Wi-Fi/локальной сети.",
+  "Проверьте работу через сайт: откройте https://pairdrop.net на обоих устройствах — устройства появятся в списке (или введите код/отсканируйте QR для пары).",
+  "Для передачи из терминала: выполните pairdrop (help) — укажите файл (например, pairdrop send myfile.zip) и выберите устройство/пару с кодом (по подсказкам CLI).",
+  "На принимающем устройстве подтвердите приём (в браузере — «Accept», в CLI — команду/Enter по подсказке); файл сохранится в папку загрузок/указанную.",
+  "Для текста/буфера используйте режим сообщения/текста в интерфейсе (Send message) — удобно для ссылок/кодов с ПК на телефон.",
+  "Для приватной/корпоративной сети поднимите собственный сервер PairDrop (Docker, см. README) и используйте его адрес вместо pairdrop.net."
+ ],
+ "es": "PairDrop: local AirDrop-style file sharing over Wi-Fi (browser and CLI)",
+ "ef": [
+  "PairDrop (schlagmichdoch/PairDrop) is a free open-source local file-sharing service and clients: AirDrop-like sharing between devices in the same network on any OS (Windows, macOS, Linux, Android, iOS) via a browser — files, text and clipboard without installing apps.",
+  "PairDrop uses WebRTC (DataChannel): files go directly P2P on the LAN; the server only handles signalling/discovery. Releases include pairdrop-cli.zip (CLI client for Windows/Linux/macOS for scripting), and a self-hosted server (Docker) is available. A public instance runs at pairdrop.net.",
+  "PairDrop is free (GPL-3.0); the Windows client is a portable CLI (pairdrop-cli.zip 1.11.5). Useful for quick PC↔phone transfers on one Wi-Fi without cables, flash drives or messengers. Needs devices on the same network (or internet for P2P) and WebRTC ports; for privacy self-host the server."
+ ],
+ "eg": [
+  "Download pairdrop-cli.zip from GitHub releases (schlagmichdoch/PairDrop) and unpack it; optionally add to PATH.",
+  "Make sure both devices (PC and phone/other PC) are on the same Wi-Fi/LAN.",
+  "Test in a browser: open https://pairdrop.net on both devices — they appear in the list (or pair via code/QR).",
+  "From the terminal: run pairdrop (help), pass the file (e.g. pairdrop send myfile.zip) and pick the device/pair by code.",
+  "On the receiving device accept (browser — Accept; CLI — the prompt command); the file is saved to downloads/the chosen folder.",
+  "Use the text/message mode (Send message) for links/codes from PC to phone.",
+  "For a private network run your own PairDrop server (Docker, see README) and use its address instead of pairdrop.net."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также macOS/Linux) + браузер на любом устройстве",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ",
+  "disk": "20 МБ + место под передаваемые файлы",
+  "extra": "Устройства в одной сети Wi-Fi/LAN; браузер с WebRTC (для веб-режима); интернет для публичного сервера/P2P; порты WebRTC/UDP в брандмауэре; самохостинг — Docker (опционально)",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB",
+  "diskEn": "20 MB + space for transferred files",
+  "extraEn": "Devices on the same Wi-Fi/LAN; WebRTC browser (web mode); internet for the public server/P2P; WebRTC/UDP ports in firewall; self-host — Docker (optional)"
+ },
+ "shot": {"action": "keep"}
+},
+"400": {
+ "s": "DeskBox: порядок на рабочем столе — «коробки»-группы для файлов и ярлыков",
+ "f": [
+  "DeskBox (Tianyu199509/DeskBox) — бесплатная утилита для Windows, которая наводит порядок на рабочем столе, группируя файлы и ярлыки в полупрозрачные «коробки» (boxes) на рабочем столе: перетащил файл в коробку — и он лежит в отдельной зоне (Документы, Программы, Скриншоты, Загрузки и т.п.), а не разбросан по всему экрану.",
+  "Возможности: создание/переименование коробок, перетаскивание файлов, настройка размера, прозрачности, цвета/иконки, закрепление «поверх окон», сворачивание/сворачивание в док, горячие клавиши для показа/скрытия, автозапуск и минималистичный дизайн. Коробки отображаются на рабочем столе поверх обоев и не мешают значкам.",
+  "DeskBox бесплатен (открытый код), работает на Windows 10/11 x64 (DeskBox_Setup_1.6.5_x64.exe). Полезен пользователям с захламлённым рабочим столом: всё нужное под рукой в аккуратных группах, файлы легко найти, а рабочий стол выглядит чисто. Утилита лёгкая и не требует настройки; для работы нужен .NET (в установщике) и права администратора при установке."
+ ],
+ "g": [
+  "Скачайте DeskBox_Setup_1.6.5_x64.exe со страницы релизов GitHub (Tianyu199509/DeskBox) и установите.",
+  "Запустите DeskBox — на рабочем столе появится первая «коробка» (по умолчанию) или панель управления.",
+  "Создайте коробку: правый клик по рабочему столу/области DeskBox → «New Box/Add Box»; задайте название (например, «Документы»).",
+  "Перетащите файлы/ярлыки с рабочего стола в коробку — они будут храниться/отображаться в ней.",
+  "Настройте внешний вид: правый клик по коробке → размер, цвет/прозрачность, прозрачность фона, «Always on top».",
+  "Включите автозапуск с Windows и горячую клавишу показа/скрытия в настройках (Settings/Tray).",
+  "Проверьте: файлы в коробках остаются на своих местах на рабочем столе (это виртуальные зоны), а ярлыки — доступны для запуска."
+ ],
+ "es": "DeskBox: desktop tidy-up — «boxes» grouping files and shortcuts",
+ "ef": [
+  "DeskBox (Tianyu199509/DeskBox) is a free Windows utility that tidies the desktop by grouping files and shortcuts into translucent «boxes»: drag a file into a box and it lives in a dedicated zone (Documents, Programs, Screenshots, Downloads...) instead of being scattered across the screen.",
+  "Features: create/rename boxes, drag files, size/opacity/colour/icon settings, always-on-top, collapse to dock, show/hide hotkey, autostart and a minimalist design. Boxes sit over the wallpaper and don't interfere with icons.",
+  "DeskBox is free (open source), runs on Windows 10/11 x64 (DeskBox_Setup_1.6.5_x64.exe). Useful for cluttered desktops: everything in neat groups, files easy to find. Lightweight, no setup needed; needs .NET (bundled) and admin rights for install."
+ ],
+ "eg": [
+  "Download DeskBox_Setup_1.6.5_x64.exe from GitHub releases (Tianyu199509/DeskBox) and install it.",
+  "Launch DeskBox — the first box appears on the desktop (by default) or a control panel opens.",
+  "Create a box: right-click the desktop/DeskBox area → New Box/Add Box; name it (e.g. «Documents»).",
+  "Drag desktop files/shortcuts into the box.",
+  "Adjust appearance: right-click the box → size, colour/transparency, always on top.",
+  "Enable autostart and the show/hide hotkey in Settings/Tray.",
+  "Check that files in boxes stay in place on the desktop (virtual zones) and shortcuts still launch."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ",
+  "disk": "50 МБ свободного места",
+  "extra": ".NET (в установщике); права администратора для установки; виртуальные зоны работают поверх рабочего стола (не заменяют его); интернет не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB",
+  "diskEn": "50 MB free space",
+  "extraEn": ".NET (bundled); admin rights for setup; virtual zones overlay the desktop (no replacement); no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"401": {
+ "s": "Chocolatey: менеджер пакетов для Windows (установка программ из командной строки)",
+ "f": [
+  "Chocolatey (chocolatey/choco) — бесплатный менеджер пакетов для Windows с открытым кодом, аналог apt/yum: устанавливает, обновляет и удаляет программы одной командой из консоли (PowerShell/cmd). Пакеты (choco install, choco upgrade) — сотни популярных приложений (браузеры, утилиты, среды разработки, драйверы) в виде .nupkg с автоматической загрузкой с официальных сайтов.",
+  "Возможности: choco install <пакет>, choco upgrade all, choco uninstall, choco search/list/outdated, установка в конкретную папку (--install-directory), тихая установка параметров пакета (--params), собственный внутренний репозиторий (Nexus/Artifactory/локальная папка), интеграция с PowerShell DSC, а также платная Chocolatey for Business для корпоративных функций (более подробные пакеты/поддержка).",
+  "Chocolatey бесплатен (Apache-2.0, CLI; сами пакеты — открытый форум community.chocolatey.org), работает на Windows 7–11 x64 (chocolatey-2.8.0.0.msi; для Windows 7/Server 2012 — отдельные требования PowerShell/.NET), требует PowerShell 5+ и прав администратора for установки. Полезен администраторам и разработчикам для быстрой настройки ПК, массовой установки/обновления программ и автоматизации. Некоторые пакеты платные/с кастомными лицензиями; проверяйте источник пакета."
+ ],
+ "g": [
+  "Откройте PowerShell от имени администратора (Запуск → PowerShell → «Запуск от имени администратора»).",
+  "Установите менеджер одной командой: Set-ExecutionPolicy Bypass -Scope Process -Force; iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1')) — или скачайте chocolatey-2.8.0.0.msi со страницы релизов GitHub (chocolatey/choco) и установите.",
+  "Проверьте установку в новом окне PowerShell: choco --version и choco list.",
+  "Найдите программу: choco search <имя>; установите: choco install <пакет> -y (флаг -y — без вопросов).",
+  "Обновляйте: choco outdated → choco upgrade <пакет> -y; всё сразу: choco upgrade all -y.",
+  "Удаляйте: choco uninstall <пакет> -y; параметры установки смотрите на community.chocolatey.org/packages/<имя> (флаг --params).",
+  "При ошибках смотрите логи в C:\\ProgramData\\chocolatey\\logs\\ и запускайте choco из PowerShell администратора; корпоративный прокси задайте через choco config set proxy."
+ ],
+ "es": "Chocolatey: package manager for Windows (installing software from the command line)",
+ "ef": [
+  "Chocolatey (chocolatey/choco) is a free open-source package manager for Windows, like apt/yum: installs, upgrades and removes software with one command in PowerShell/cmd. Packages (choco install, choco upgrade) — hundreds of popular apps (browsers, utilities, dev tools, drivers) as .nupkg downloaded from official sites.",
+  "Features: choco install <package>, choco upgrade all, choco uninstall, choco search/list/outdated, custom install folder (--install-directory), silent parameters (--params), a private repository (Nexus/Artifactory/local folder), PowerShell DSC integration and Chocolatey for Business for enterprise features.",
+  "Chocolatey is free (Apache-2.0 CLI; packages from community.chocolatey.org), runs on Windows 7–11 x64 (chocolatey-2.8.0.0.msi; Windows 7 needs extra PowerShell/.NET prerequisites), needs PowerShell 5+ and admin rights. Useful for admins and developers: quick PC setup, bulk install/upgrade, automation. Some packages are licensed; verify package sources."
+ ],
+ "eg": [
+  "Open PowerShell as Administrator.",
+  "Install with one command: Set-ExecutionPolicy Bypass -Scope Process -Force; iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1')) — or download chocolatey-2.8.0.0.msi from GitHub releases (chocolatey/choco) and install it.",
+  "In a new PowerShell window check: choco --version and choco list.",
+  "Find: choco search <name>; install: choco install <package> -y.",
+  "Upgrade: choco outdated → choco upgrade <package> -y; all: choco upgrade all -y.",
+  "Remove: choco uninstall <package> -y; package options on community.chocolatey.org/packages/<name> (--params).",
+  "On errors check C:\\ProgramData\\chocolatey\\logs\\ and run choco from an admin PowerShell; set proxy via choco config set proxy."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11 (Windows 7 — PowerShell 3+/.NET 4.5+)",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (рекомендуется 512 МБ)",
+  "disk": "200 МБ + место под устанавливаемые пакеты",
+  "extra": "PowerShell 5+; права администратора; интернет (community.chocolatey.org и сайты вендоров); при корпоративном прокси — настройка choco config set proxy; .NET 4.8 (в Windows 10/11)",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (512 MB recommended)",
+  "diskEn": "200 MB + space for installed packages",
+  "extraEn": "PowerShell 5+; admin rights; internet (community.chocolatey.org and vendor sites); behind a proxy run choco config set proxy; .NET 4.8 (Win10/11)"
+ },
+ "shot": {"action": "keep"}
+},
+"402": {
+ "s": "Listen1 Desktop: агрегатор музыки из нескольких источников в одном плеере",
+ "f": [
+  "Listen1 Desktop (listen1/listen1_desktop) — бесплатный музыкальный плеер с открытым кодом (Electron), который собирает поиск и воспроизведение треков из нескольких онлайн-источников (NetEase Cloud Music, QQ Music, KuGou, KuWo, Bilibili, Migudm и др.) в одном окне: один поиск — результаты со всех площадок, плейлисты, избранное, история.",
+  "Возможности: поиск по песне/исполнителю/альбому, воспроизведение без переключения приложений, плейлисты (в т.ч. импорт списка из ссылки/плейлиста), «Мои плейлисты»/«Избранное», тёмная тема, настройки источников (включить/отключить), мини-плеер и горячие клавиши. Скачивание треков не предусмотрено — только потоковое воспроизведение.",
+  "Listen1 Desktop бесплатен (MIT), работает на Windows 7–11 x64/x86 (listen1_2.33.0_win_x64.exe / ia32.exe), macOS, Linux. Полезен тем, кто слушает музыку в нескольких китайских/азиатских сервисах: не нужно ставить каждый клиент — один лёгкий плеер. Требует интернета; доступность источников зависит от региона и изменений API площадок (могут требоваться обновления/аккаунты), соблюдайте условия сервисов и авторские права."
+ ],
+ "g": [
+  "Скачайте listen1_2.33.0_win_x64.exe (или ia32 для 32-битной Windows) со страницы релизов GitHub (listen1/listen1_desktop) и установите.",
+  "Запустите Listen1; при первом запуске откроется главное окно с поиском и вкладками источников.",
+  "Введите название трека/исполнителя в строку поиска и нажмите Enter — результаты сгруппируются по источникам (вкладки NetEase/QQ/KuGou/KuWo/Bilibili...).",
+  "Нажмите на трек для воспроизведения (или «Play All» на альбом/плейлист); управление — внизу окна.",
+  "Добавьте трек в «Избранное»/плейлист (сердечко/«+»); создайте свой плейлист кнопкой «New Playlist».",
+  "В «Settings» включите/отключите нужные источники и выберите тему; горячие клавиши (Play/Pause/Next) можно настроить/использовать стандартные.",
+  "Если источник не играет — обновите приложение до последнего релиза (API площадок меняются) или проверьте регион/доступность сервиса."
+ ],
+ "es": "Listen1 Desktop: music aggregator from multiple sources in one player",
+ "ef": [
+  "Listen1 Desktop (listen1/listen1_desktop) is a free open-source music player (Electron) that aggregates search and playback from several online sources (NetEase Cloud Music, QQ Music, KuGou, KuWo, Bilibili, Migudm etc.) in one window: one search — results from all platforms, playlists, favourites, history.",
+  "Features: search by song/artist/album, playback without switching apps, playlists (including importing from a link), My Playlists/Favourites, dark theme, per-source toggles, mini player and hotkeys. No track downloading — streaming only.",
+  "Listen1 Desktop is free (MIT), runs on Windows 7–11 x64/x86 (listen1_2.33.0_win_x64.exe / ia32.exe), macOS, Linux. Useful for listeners of several Chinese/Asian services: one lightweight player instead of many clients. Needs internet; source availability depends on region and API changes (updates/accounts may be needed); respect service terms and copyright."
+ ],
+ "eg": [
+  "Download listen1_2.33.0_win_x64.exe (or ia32 for 32-bit Windows) from GitHub releases (listen1/listen1_desktop) and install it.",
+  "Launch Listen1; the main window with search and source tabs opens.",
+  "Type a song/artist and press Enter — results are grouped by source tabs (NetEase/QQ/KuGou/KuWo/Bilibili...).",
+  "Click a track to play (or Play All on an album/playlist); controls are at the bottom.",
+  "Add tracks to Favourites/playlists (heart/+); create a playlist with New Playlist.",
+  "In Settings enable/disable sources and pick a theme; use the standard hotkeys.",
+  "If a source fails, update to the latest release (APIs change) or check region/service availability."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11 (также macOS/Linux)",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (рекомендуется 512 МБ)",
+  "disk": "200 МБ свободного места",
+  "extra": "Electron встроен; интернет к музыкальным сервисам; права администратора для установки; аудиоустройство Windows; аккаунты сервисов — по желанию/требованию источника",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (512 MB recommended)",
+  "diskEn": "200 MB free space",
+  "extraEn": "Electron bundled; internet to music services; admin rights for setup; Windows audio device; service accounts as required"
+ },
+ "shot": {"action": "keep"}
+},
+"403": {
+ "s": "niubigeo: CLI для GEO/AI-видимости — проверка упоминаний бренда в ChatGPT, Perplexity, Claude, Gemini",
+ "f": [
+  "niubigeo (Albert-Weasker/niubigeo) — бесплатный open-source инструмент (CLI, TypeScript SDK и GitHub Action) для «GEO» (Generative Engine Optimization) и AI-видимости: он проверяет, как бренд/сайт упоминается и цитируется в ответах ИИ-поисковиков и чат-ботов (ChatGPT, Perplexity, Claude, Gemini и азиатские ИИ-сервисы), а также помогает находить B2B-лиды.",
+  "Утилита задаёт вопросы моделям от имени пользователя (например, «какие лучшие…», «где купить…») и анализирует ответы: упоминается ли бренд, в каком контексте, кто конкуренты, какие источники цитируются. Результаты можно получать в JSON/отчётах и автоматизировать в CI (GitHub Action) — удобно для мониторинга видимости бренда и SEO/GEO-аналитики.",
+  "niubigeo бесплатен (открытый код), запускается как niubigeo-windows-x64.exe (Windows 10/11 x64) или через Node.js/npm. Полезен маркетологам и SEO-специалистам для отслеживания присутствия бренда в ИИ-ответах и поиска новых клиентов. Для работы нужны API-ключи выбранных моделей (OpenAI/Anthropic/Google и др.) и интернет; часть моделей может быть платной — следите за расходом токенов."
+ ],
+ "g": [
+  "Получите API-ключи нужных провайдеров (OpenAI, Anthropic, Google и др.) на их сайтах.",
+  "Скачайте niubigeo-windows-x64.exe со страницы релизов GitHub (Albert-Weasker/niubigeo) или установите через npm (см. README).",
+  "Задайте ключи в переменных окружения (например, OPENAI_API_KEY, ANTHROPIC_API_KEY, GEMINI_API_KEY) или в конфиг-файле по инструкции README.",
+  "Откройте терминал и проверьте справку: niubigeo --help (или niubigeo-windows-x64.exe --help).",
+  "Запустите проверку видимости для своего бренда/домена (команда из README: например, niubigeo scan --brand «Название» --queries «...» --models ...).",
+  "Сохраните отчёт (JSON/текст) и проанализируйте: доля упоминаний, конкуренты, цитируемые страницы.",
+  "Для регулярного мониторинга настройте GitHub Action/планировщик (см. примеры в репозитории) и следите за расходом токенов API."
+ ],
+ "es": "niubigeo: GEO/AI-visibility CLI — checking brand mentions in ChatGPT, Perplexity, Claude, Gemini",
+ "ef": [
+  "niubigeo (Albert-Weasker/niubigeo) is a free open-source tool (CLI, TypeScript SDK and GitHub Action) for «GEO» (Generative Engine Optimization) and AI visibility: it checks how a brand/site is mentioned and cited in answers of AI search engines and chatbots (ChatGPT, Perplexity, Claude, Gemini and Asian AI services) and helps find B2B leads.",
+  "The tool asks questions to models on behalf of a user (e.g. «what are the best...», «where to buy...») and analyses answers: is the brand mentioned, in what context, who are competitors, which sources are cited. Results are available as JSON/reports and can be automated in CI (GitHub Action).",
+  "niubigeo is free (open source), runs as niubigeo-windows-x64.exe (Windows 10/11 x64) or via Node.js/npm. Useful for marketers and SEO specialists to track brand presence in AI answers and find leads. Needs API keys for chosen models (OpenAI/Anthropic/Google etc.) and internet; some models are paid — watch token usage."
+ ],
+ "eg": [
+  "Get API keys for the providers you need (OpenAI, Anthropic, Google etc.).",
+  "Download niubigeo-windows-x64.exe from GitHub releases (Albert-Weasker/niubigeo) or install via npm (see README).",
+  "Set keys in environment variables (e.g. OPENAI_API_KEY, ANTHROPIC_API_KEY, GEMINI_API_KEY) or the config file per README.",
+  "In a terminal check help: niubigeo --help (or niubigeo-windows-x64.exe --help).",
+  "Run a visibility scan for your brand/domain (see README command, e.g. niubigeo scan --brand ... --queries ... --models ...).",
+  "Save the report (JSON/text) and analyse: mention share, competitors, cited pages.",
+  "For regular monitoring set up a GitHub Action/scheduler (examples in the repo) and watch API token usage."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также macOS/Linux)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "128 МБ",
+  "disk": "50 МБ свободного места",
+  "extra": "API-ключи LLM-провайдеров (OpenAI/Anthropic/Google и др.); интернет; Node.js 18+ — только при установке через npm; права администратора не требуются",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "128 MB",
+  "diskEn": "50 MB free space",
+  "extraEn": "LLM provider API keys (OpenAI/Anthropic/Google etc.); internet; Node.js 18+ only for npm install; no admin rights needed"
+ },
+ "shot": {"action": "keep"}
+},
+"404": {
+ "s": "fff: сверхбыстрый поиск файлов (CLI и MCP-сервер для ИИ-агентов)",
+ "f": [
+  "fff (dmtrKovalenko/fff) — бесплатный сверхбыстрый поиск файлов с открытым кодом (Rust), который встраивается в ИИ-агентов через MCP (Model Context Protocol): бинарник fff-mcp позволяет Claude Code, Codex, Cursor и др. мгновенно находить файлы и содержимое по проекту, не «сжигая» контекст на перебор.",
+  "Инструмент индексирует имена файлов и (опционально) содержимое, поддерживает нечёткий (fuzzy) поиск, фильтры по расширению/пути и работу с .gitignore, отдаёт результаты в компактном виде для агента. В репозитории есть CLI, MCP-сервер и библиотека; скорость достигается за счёт Rust и параллельной индексации.",
+  "fff бесплатен (открытый код), Windows-сборка поставляется как fff-mcp-x86_64-pc-windows-msvc.exe 0.12.1 (Windows 10/11 x64; портативный). Полезен разработчикам, работающим с ИИ-агентами: агент быстро находит нужные файлы в больших репозиториях без долгих обходов. Требует настройки MCP в клиенте (конфиг с путём к exe) и указания рабочей папки проекта."
+ ],
+ "g": [
+  "Скачайте fff-mcp-x86_64-pc-windows-msvc.exe со страницы релизов GitHub (dmtrKovalenko/fff); при необходимости переименуйте в fff-mcp.exe и положите в удобную папку (например, C:\\Tools\\fff\\).",
+  "Проверьте запуск: откройте терминал и выполните fff-mcp.exe --help (или --version) — сверьтесь с README по флагам/режимам CLI.",
+  "Настройте MCP в вашем клиенте: добавьте сервер в конфиг (Claude Code/Codex/Cursor → mcp servers) с командой «C:\\Tools\\fff\\fff-mcp.exe» (см. README для точного формата: JSON с полями command/args).",
+  "Перезапустите клиент и убедитесь, что MCP-сервер подключён (ffe/find tools доступны агенту).",
+  "Проверьте запрос: попросите агента «найди файл settings по проекту» — он вызовет инструмент fff и получит быстрый результат.",
+  "Для CLI-режима (если используете бинарник напрямую) запускайте поиск в папке проекта по README (например, fff «pattern» --path .).",
+  "Обновляйте exe при выходе новых релизов и указывайте рабочую папку/корень проекта в настройках MCP."
+ ],
+ "es": "fff: ultra-fast file search (CLI and MCP server for AI agents)",
+ "ef": [
+  "fff (dmtrKovalenko/fff) is a free ultra-fast file search tool (Rust) that plugs into AI agents via MCP (Model Context Protocol): the fff-mcp binary lets Claude Code, Codex, Cursor etc. instantly find files and content in a project without wasting context.",
+  "It indexes file names and (optionally) content, supports fuzzy search, extension/path filters and .gitignore, and returns compact results for the agent. The repo includes a CLI, an MCP server and a library; speed comes from Rust and parallel indexing.",
+  "fff is free (open source); the Windows build is fff-mcp-x86_64-pc-windows-msvc.exe 0.12.1 (Windows 10/11 x64, portable). Useful for developers using AI agents: the agent finds the right files in big repositories quickly. Needs MCP setup in the client and the project folder."
+ ],
+ "eg": [
+  "Download fff-mcp-x86_64-pc-windows-msvc.exe from GitHub releases (dmtrKovalenko/fff); optionally rename to fff-mcp.exe and put it in C:\\Tools\\fff\\.",
+  "Check: run fff-mcp.exe --help (or --version) in a terminal; see README for flags/CLI modes.",
+  "Configure MCP in your client: add the server to the config (Claude Code/Codex/Cursor → mcp servers) with command «C:\\Tools\\fff\\fff-mcp.exe» (see README for the exact JSON format).",
+  "Restart the client and make sure the MCP server is connected (find tools available to the agent).",
+  "Test: ask the agent to «find the settings file in the project» — it calls fff and gets a fast result.",
+  "For CLI mode run the search in the project folder per README (e.g. fff \"pattern\" --path .).",
+  "Update the exe with new releases and set the project root in the MCP settings."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый (многоядерный ускоряет индексацию)",
+  "ram": "64 МБ (зависит от размера проекта)",
+  "disk": "15 МБ свободного места",
+  "extra": "MCP-клиент (Claude Code/Codex/Cursor и др.) для режима агента; портативный exe; права администратора не требуются; интернет не требуется",
+  "cpuEn": "Any x86-compatible (multi-core speeds indexing)",
+  "ramEn": "64 MB (depends on project size)",
+  "diskEn": "15 MB free space",
+  "extraEn": "MCP client (Claude Code/Codex/Cursor etc.) for agent mode; portable exe; no admin rights; no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"405": {
+ "s": "Mailpit: локальный SMTP-сервер и веб-интерфейс для тестирования почты (преемник MailHog)",
+ "f": [
+  "Mailpit (axllent/mailpit) — бесплатный инструмент с открытым кодом (Go) для разработчиков: локальный SMTP-сервер (порт 1025) и веб-интерфейс (порт 8025), которые перехватывают всю исходящую почту вашего приложения/сайта и показывают письма в удобном интерфейсе — без реальной отправки получателям.",
+  "Возможности: просмотр HTML/текста/исходника письма, вложений и заголовков, проверка SPF/DKIM/DMARC, поиск и фильтры, «Release» (повторная отправка письма на реальный SMTP), списки и теги, API (REST) для автоматизации тестов, встроенная защита от спама/проверка ссылок, тёмная тема и несколько ящиков. Mailpit быстро обрабатывает массовые рассылки и хранит сообщения в памяти/на диске (SQLite).",
+  "Mailpit бесплатен (MIT), работает на Windows 7–11 x64 (mailpit-windows-amd64.zip 1.35.1 — портативный бинарник), Linux/macOS/Docker. Полезен веб-разработчикам и тестировщикам для отладки писем (регистрация/подтверждение/восстановление пароля) на локальной машине или в CI: приложение отправляет письма на localhost:1025, а вы читаете их на http://localhost:8025. Является рекомендованной заменой устаревшего MailHog."
+ ],
+ "g": [
+  "Скачайте mailpit-windows-amd64.zip со страницы релизов GitHub (axllent/mailpit) и распакуйте mailpit.exe в папку (например, C:\\Tools\\Mailpit).",
+  "Запустите сервер в терминале: mailpit.exe (по умолчанию SMTP на 127.0.0.1:1025, веб-интерфейс на http://127.0.0.1:8025; параметры — mailpit.exe --help).",
+  "Откройте в браузере http://localhost:8025 — откроется веб-интерфейс почтового ящика.",
+  "Настройте ваше приложение/сайт отправлять почту через SMTP host 127.0.0.1, port 1025, без авторизации/TLS (для локальных тестов).",
+  "Отправьте тестовое письмо (регистрация/форма обратной связи) — оно появится в интерфейсе; кликните, чтобы увидеть HTML/текст/заголовки/вложения и исходник.",
+  "При необходимости нажмите «Release» и укажите реальный SMTP, чтобы отправить письмо настоящему получателю; для API используйте http://localhost:8025/api/v1/... (см. README).",
+  "Для CI/Docker запускайте mailpit в контейнере с теми же портами; сохраняйте дамп сообщений в файл (--database) при необходимости."
+ ],
+ "es": "Mailpit: local SMTP server and web UI for email testing (MailHog successor)",
+ "ef": [
+  "Mailpit (axllent/mailpit) is a free open-source Go tool for developers: a local SMTP server (port 1025) and web UI (port 8025) that intercepts all outgoing mail from your app/site and shows messages in a convenient interface — without sending to real recipients.",
+  "Features: HTML/text/raw view, attachments and headers, SPF/DKIM/DMARC checks, search and filters, Release (re-send a message to a real SMTP), lists/tags, a REST API for test automation, spam/link checks, dark theme and multiple mailboxes. Stores messages in memory/SQLite and handles bulk mail fast.",
+  "Mailpit is free (MIT), runs on Windows 7–11 x64 (mailpit-windows-amd64.zip 1.35.1 — portable binary), Linux/macOS/Docker. Useful for web developers and QA to debug emails (sign-up/confirmation/password reset) locally or in CI: app sends to localhost:1025, you read at http://localhost:8025. It is the recommended replacement for deprecated MailHog."
+ ],
+ "eg": [
+  "Download mailpit-windows-amd64.zip from GitHub releases (axllent/mailpit) and unpack mailpit.exe (e.g. C:\\Tools\\Mailpit).",
+  "Start it in a terminal: mailpit.exe (SMTP on 127.0.0.1:1025, web UI on http://127.0.0.1:8025 by default; see --help).",
+  "Open http://localhost:8025 in a browser — the mailbox UI opens.",
+  "Configure your app/site to send mail via SMTP host 127.0.0.1, port 1025, no auth/TLS (local tests).",
+  "Send a test email — it appears in the UI; click to view HTML/text/headers/attachments and raw source.",
+  "Use Release with a real SMTP to forward a message to a real recipient; for API use http://localhost:8025/api/v1/... (see README).",
+  "For CI/Docker run Mailpit in a container with the same ports; persist messages with --database if needed."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11 (также Linux/macOS/Docker)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ (рекомендуется 128 МБ при больших объёмах писем)",
+  "disk": "30 МБ свободного места",
+  "extra": "Портативная сборка (установка не нужна); свободные локальные порты 1025 и 8025; права администратора не требуются; интернет — только для Release на внешний SMTP",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB (128 MB recommended for heavy mail volumes)",
+  "diskEn": "30 MB free space",
+  "extraEn": "Portable build (no install); free local ports 1025 and 8025; no admin rights; internet only for Release to an external SMTP"
+ },
+ "shot": {"action": "keep"}
+},
+"406": {
+ "s": "FileCentipede: универсальный менеджер загрузок с торрентами, FTP и браузерной интеграцией",
+ "f": [
+  "FileCentipede (filecxx/FileCentipede) — бесплатный кроссплатформенный менеджер загрузок (Windows/Linux/macOS) с открытым кодом, который ускоряет скачивание файлов многопоточностью и поддерживает множество протоколов: HTTP/HTTPS, FTP/FTPS/SFTP, BitTorrent (в т.ч. magnet), Metalink, ed2k, а также загрузку видео/музыки с веб-сайтов через встроенный «перехват» медиа.",
+  "Возможности: сегментированная многопоточная загрузка с докачкой (resume), планировщик задач (запуск в заданное время), лимиты скорости, очередь и категории, захват ссылок из браузера (расширение/интеграция), парсер страниц (поиск файлов по ссылкам/плейлистам), загрузка HLS/m3u8-потоков, а также собственный браузер-перехватчик медиа и поддержка прокси/SOCKS. Интерфейс на нескольких языках (включая русский).",
+  "FileCentipede бесплатен (открытый код), работает на Windows 7–11 x64 (filecxx_2.91_win_x64.zip — портативная сборка), Linux, macOS. Полезен для больших файлов, где браузер слаб: докачка после обрыва, несколько потоков, очередь, торренты и FTP в одном клиенте. Некоторые продвинутые функции могут требовать регистрации/лицензии (см. сайт проекта); скачивайте только легальный контент и не нарушайте авторские права."
+ ],
+ "g": [
+  "Скачайте filecxx_2.91_win_x64.zip со страницы релизов GitHub (filecxx/FileCentipede) и распакуйте в папку (например, C:\\Tools\\FileCentipede).",
+  "Запустите FileCentipede.exe; при первом старте выберите язык интерфейса (русский) и папку загрузок по умолчанию.",
+  "Скопируйте ссылку на файл в браузере или нажмите «+» в FileCentipede → «New Task» → вставьте URL.",
+  "Выберите папку, число потоков (сегментов), при необходимости расписание/лимит скорости и нажмите «OK/Start».",
+  "Для торрентов/магнет-ссылок вставьте magnet или откройте .torrent — задача появится в разделе BitTorrent.",
+  "Для интеграции с браузером установите расширение/перехватчик (см. пункт меню «Browser integration/Extension») — ссылки и медиа будут перехватываться автоматически.",
+  "Следите за прогрессом в списке задач; прерванные загрузки продолжайте кнопкой Resume; для потокового видео используйте встроенный «Video parser/HLS»."
+ ],
+ "es": "FileCentipede: universal download manager with torrents, FTP and browser integration",
+ "ef": [
+  "FileCentipede (filecxx/FileCentipede) is a free open-source cross-platform download manager (Windows/Linux/macOS) that speeds downloads with multi-threading and supports many protocols: HTTP/HTTPS, FTP/FTPS/SFTP, BitTorrent (incl. magnet), Metalink, ed2k and media capture from websites via a built-in sniffer.",
+  "Features: segmented multi-threaded download with resume, task scheduler (start at a set time), speed limits, queue and categories, browser link capture (extension/integration), page parser (find files by links/playlists), HLS/m3u8 stream download and built-in media sniffer, proxy/SOCKS support. UI in several languages (incl. Russian).",
+  "FileCentipede is free (open source), runs on Windows 7–11 x64 (filecxx_2.91_win_x64.zip — portable), Linux, macOS. Useful for large files: resume, multiple threads, queue, torrents and FTP in one client. Some advanced features may need registration (see project site); download only legal content."
+ ],
+ "eg": [
+  "Download filecxx_2.91_win_x64.zip from GitHub releases (filecxx/FileCentipede) and unpack it (e.g. C:\\Tools\\FileCentipede).",
+  "Run FileCentipede.exe; pick the UI language (Russian) and default download folder.",
+  "Copy a file URL in the browser or press + → New Task → paste the URL.",
+  "Choose the folder, thread count (segments), optional schedule/speed limit and press OK/Start.",
+  "For torrents/magnets paste a magnet or open a .torrent — the task appears under BitTorrent.",
+  "For browser integration install the extension/sniffer (Browser integration/Extension menu) to capture links and media.",
+  "Watch progress; resume interrupted downloads with Resume; for streaming video use the built-in Video parser/HLS."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11 (также Linux/macOS)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (рекомендуется 512 МБ)",
+  "disk": "100 МБ свободного места + место под загрузки",
+  "extra": "Портативная сборка; интернет; права администратора не требуются; порты в брандмауэре для торрентов (по желанию); расширение для браузера — по желанию",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (512 MB recommended)",
+  "diskEn": "100 MB free space + download space",
+  "extraEn": "Portable build; internet; no admin rights; firewall ports for torrents (optional); browser extension (optional)"
+ },
+ "shot": {"action": "keep"}
+},
+"407": {
+ "s": "YunX Desktop: официальный Windows-клиент приложения «ЮньСи» (YunX)",
+ "f": [
+  "YunX Desktop (tidain/YunX-Desktop) — официальный настольный клиент для Windows (Kotlin/Compose Desktop) приложения/сервиса «YunX» (YunXi): интерфейс клиента преимущественно китайский, поэтому он подходит тем, кто пользуется сервисом YunX и предпочитает десктоп-версию веб-версии.",
+  "Клиент построен как связка веб-сервиса YunX в отдельном окне с нативными функциями Windows: вход по аккаунту, работа с вашими данными/задачами сервиса, уведомления и автозапуск. Он не требует установки браузерных расширений и удобнее, чем вкладка браузера на постоянной работе.",
+  "YunX Desktop бесплатен (открытый код), работает на Windows 10/11 x64 (YunX-Desktop-setup-1.3.5.exe; также есть сборки под macOS/Linux). Скачивайте только с официальной страницы релизов GitHub (tidain/YunX-Desktop); для входа нужен аккаунт сервиса YunX и интернет. Поскольку приложение китайское, часть текстов может быть на китайском — ориентируйтесь на иконки и документацию сервиса."
+ ],
+ "g": [
+  "Скачайте YunX-Desktop-setup-1.3.5.exe со страницы релизов GitHub (tidain/YunX-Desktop) и установите.",
+  "Запустите клиент и войдите в свой аккаунт YunX (логин/пароль или QR-код — по интерфейсу сервиса).",
+  "После входа откройте нужный раздел сервиса (рабочая область/данные) — содержимое загрузится из облака.",
+  "Настройте уведомления и автозапуск в настройках приложения (Settings) для постоянной работы.",
+  "Проверьте горячие клавиши/трей-иконку — клиент можно свернуть и вызывать по клику.",
+  "Обновляйте клиент через новые релизы на GitHub; при проблемах со входом проверьте сеть и доступность сервиса YunX.",
+  "Используйте аккаунт сервиса согласно его условиям; не вводите данные в непроверенные сборки (только официальный репозиторий)."
+ ],
+ "es": "YunX Desktop: official Windows client for the YunX (YunXi) service",
+ "ef": [
+  "YunX Desktop (tidain/YunX-Desktop) is the official Windows desktop client (Kotlin/Compose Desktop) for the YunX (YunXi) service: a desktop app wrapping the YunX web service in a dedicated window with native Windows features: account sign-in, work with your service data/tasks, notifications and autostart. Most UI text is Chinese.",
+  "It saves you from keeping a browser tab open and doesn't need browser extensions; convenient for users who use the YunX service all day.",
+  "YunX Desktop is free (open source), runs on Windows 10/11 x64 (YunX-Desktop-setup-1.3.5.exe; macOS/Linux builds also exist). Download only from the official GitHub releases (tidain/YunX-Desktop); sign-in needs a YunX account and internet. Part of the text is in Chinese — rely on icons and the service docs."
+ ],
+ "eg": [
+  "Download YunX-Desktop-setup-1.3.5.exe from GitHub releases (tidain/YunX-Desktop) and install it.",
+  "Launch the client and sign in to your YunX account (login/password or QR per the service UI).",
+  "Open the needed service section (workspace/data) — content loads from the cloud.",
+  "Enable notifications and autostart in Settings for daily use.",
+  "Check hotkeys/tray icon — the client can be minimised and recalled by click.",
+  "Update via new GitHub releases; on sign-in problems check the network and YunX service availability.",
+  "Use your service account per its terms; never enter data into unofficial builds (official repo only)."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также macOS/Linux)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (рекомендуется 512 МБ)",
+  "disk": "200 МБ свободного места",
+  "extra": "Java/Compose Desktop runtime (в установщике); аккаунт сервиса YunX; интернет; права администратора для установки; интерфейс преимущественно на китайском",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (512 MB recommended)",
+  "diskEn": "200 MB free space",
+  "extraEn": "Java/Compose Desktop runtime (bundled); YunX service account; internet; admin rights for setup; mostly Chinese UI"
+ },
+ "shot": {"action": "keep"}
+},
+"408": {
+ "s": "qrcp: передача файлов по Wi-Fi через QR-код (одна команда)",
+ "f": [
+  "qrcp (claudiodangelis/qrcp) — бесплатная утилита с открытым кодом (Go), которая передаёт файлы между компьютером и телефоном (или другим ПК) по Wi-Fi с помощью QR-кода: в терминале выполняется `qrcp send файл`, появляется QR-код в консоли, телефон сканирует его камерой — и файл скачивается в браузере; так же работает `qrcp receive` (принять файл с телефона).",
+  "Утилита поднимает встроенный веб-сервер на локальном IP, кодирует URL в QR-код (показывается прямо в терминале или открывается картинкой), поддерживает передачу нескольких файлов/архивов, приём файлов, а также настройку порта, интерфейса сети и дополнительных заголовков/шаблонов. Никаких аккаунтов, приложений и облаков — устройства должны быть в одной сети.",
+  "qrcp бесплатен (MIT), работает на Windows 7–11 x64 (qrcp_0.12.0_windows_amd64.zip), Linux/macOS. Полезен для быстрой передачи файлов между ПК и смартфоном без кабелей и мессенджеров: скриншоты, документы, фото, установщики. Требует, чтобы телефон и ПК были в одной Wi-Fi-сети и разрешения в брандмауэре Windows; на Android/iOS сканер QR можно открыть камерой или любым приложением."
+ ],
+ "g": [
+  "Скачайте qrcp_0.12.0_windows_amd64.zip со страницы релизов GitHub (claudiodangelis/qrcp) и распакуйте qrcp.exe в папку из PATH (например, C:\\Tools\\qrcp).",
+  "Разрешите qrcp.exe в брандмауэре Windows (при первом запуске — «Разрешить доступ») и убедитесь, что ПК и телефон в одной Wi-Fi-сети.",
+  "Отправка файла: в терминале выполните qrcp send myfile.pdf — появится QR-код в консоли (или окно с кодом).",
+  "Откройте камеру/сканер QR на телефоне и отсканируйте код — откроется страница загрузки; нажмите «Download» (для нескольких файлов — архив).",
+  "Приём файла с телефона: выполните qrcp receive --output C:\\Downloads — отсканируйте QR и загрузите файл со страницы на телефоне.",
+  "Полезные опции (см. qrcp --help): --port 8888 (порт сервера), --interface Wi-Fi (сетевой интерфейс), --zip (архивировать несколько файлов), --output (папка для receive).",
+  "После передачи сервер qrcp останавливается по Ctrl+C (или по завершении); для передачи в другую подсеть используйте VPN/общий hotspot."
+ ],
+ "es": "qrcp: transfer files over Wi-Fi via a QR code (one command)",
+ "ef": [
+  "qrcp (claudiodangelis/qrcp) is a free open-source Go utility that transfers files between a computer and a phone (or another PC) over Wi-Fi using a QR code: run `qrcp send file` in a terminal, a QR code appears, the phone scans it — and the file downloads in the browser; `qrcp receive` accepts files from the phone.",
+  "It starts an embedded web server on the local IP, encodes the URL into a QR code (shown right in the terminal or as an image), supports sending multiple files/archives and receiving files, custom port, network interface and extra headers/templates. No accounts, apps or clouds — devices must share a network.",
+  "qrcp is free (MIT), runs on Windows 7–11 x64 (qrcp_0.12.0_windows_amd64.zip), Linux/macOS. Useful for quick PC↔phone transfers without cables or messengers: screenshots, documents, photos, installers. Needs both devices on one Wi-Fi and a Windows firewall allow; scan the QR with the camera or any QR app."
+ ],
+ "eg": [
+  "Download qrcp_0.12.0_windows_amd64.zip from GitHub releases (claudiodangelis/qrcp) and unpack qrcp.exe to a PATH folder (e.g. C:\\Tools\\qrcp).",
+  "Allow qrcp.exe in Windows Firewall (on first run) and make sure the PC and phone are on the same Wi-Fi.",
+  "Send: run qrcp send myfile.pdf in a terminal — a QR code appears in the console.",
+  "Scan the code with the phone camera/QR scanner — a download page opens; press Download (multiple files — an archive).",
+  "Receive from phone: run qrcp receive --output C:\\Downloads — scan the QR and upload the file from the phone page.",
+  "Options (qrcp --help): --port 8888, --interface Wi-Fi, --zip (multiple files), --output (receive folder).",
+  "Stop the server with Ctrl+C after transfer; for another subnet use a VPN/shared hotspot."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11 (также Linux/macOS)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "32 МБ",
+  "disk": "15 МБ свободного места",
+  "extra": "Портативный exe; ПК и телефон в одной Wi-Fi/локальной сети; разрешение в брандмауэре Windows для порта (по умолчанию 8888/2020); права администратора не требуются; интернет не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "32 MB",
+  "diskEn": "15 MB free space",
+  "extraEn": "Portable exe; PC and phone on the same Wi-Fi/LAN; Windows firewall allow for the port; no admin rights; no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"409": {
+ "s": "Mac Precision Touchpad: драйвер Windows Precision Touchpad для тачпадов Apple (Boot Camp)",
+ "f": [
+  "Mac Precision Touchpad (imbushuo/mac-precision-touchpad) — бесплатный драйвер с открытым кодом для Windows, который заставляет тачпад Apple (в MacBook и Magic Trackpad) работать как Windows Precision Touchpad: жесты, инерциальная прокрутка, точность и работа через штатные настройки Windows, а не через рудиментарный драйвер Boot Camp.",
+  "Драйвер реализует SPI/USB-протокол тачпадов Apple и регистрирует устройство как HID Precision Touchpad: в «Параметры → Bluetooth и устройства → Сенсорная панель» появляются жесты (двумя/тремя/четырьмя пальцами, прокрутка, масштабирование), чувствительность и настройки. Обычно это даёт заметно лучший опыт, чем стандартный Boot Camp, и необходим для комфортной работы MacBook под Windows.",
+  "Mac Precision Touchpad бесплатен (открытый исходный код; условия — в файле LICENSE репозитория), работает на Windows 10 (1809+) / 11 x64 (Drivers-amd64-ReleaseMSSigned.zip 2105-3979 — подписанные Microsoft драйверы; есть также amd64 для Apple SPI и USB). Установка требует отключения проверки подписи/загрузки подписанного драйвера, прав администратора и перезагрузки; поддерживаются только тачпады Apple (Magic Trackpad 2/3 по USB/Bluetooth — с ограничениями). Полезен владельцам MacBook с Windows по Boot Camp или установленным на Mac Windows 10/11."
+ ],
+ "g": [
+  "Установите/загрузите Windows (Boot Camp или чистую установку) на Mac; скачайте Drivers-amd64-ReleaseMSSigned.zip со страницы релизов GitHub (imbushuo/mac-precision-touchpad).",
+  "Распакуйте архив; внутри найдите папку amd64 (файлы .inf/.sys/.cat) — для тачпада Apple SPI (MacBook Pro/Air 2018+ и др.) используйте ApplePrecisionTouchpadSPI, для USB — ApplePrecisionTouchpadUSB (см. README).",
+  "Откройте PowerShell/командную строку от имени администратора и перейдите в папку драйвера.",
+  "Установите сертификат/драйвер по README: обычно правый клик на .inf → «Установить» (Install) и подтверждение, или pnputil /add-driver ApplePrecisionTouchpad.inf /install.",
+  "Перезагрузите Windows; проверьте Диспетчер устройств → «Устройства интерфейса HID»/«Мыши и иные указывающие устройства» — появится «Apple Precision Touchpad» (HID-compliant).",
+  "Откройте «Параметры → Bluetooth и устройства → Сенсорная панель» — настройте жесты/скорость; проверьте прокрутку и клики.",
+  "Если драйвер не подхватился — проверьте подпись (Secure Boot не должен блокировать драйвер; при необходимости отключите Secure Boot/включите тестовый режим по README) и версию macOS/Boot Camp."
+ ],
+ "es": "Mac Precision Touchpad: Windows Precision Touchpad driver for Apple trackpads (Boot Camp)",
+ "ef": [
+  "Mac Precision Touchpad (imbushuo/mac-precision-touchpad) is a free open-source Windows driver that makes Apple trackpads (MacBook, Magic Trackpad) act as a Windows Precision Touchpad: gestures, inertial scrolling, precision and the stock Windows settings instead of the rudimentary Boot Camp driver.",
+  "It implements the Apple SPI/USB trackpad protocol and registers the device as a HID Precision Touchpad: «Settings → Bluetooth & devices → Touchpad» shows gestures (two/three/four fingers, scroll, pinch), sensitivity and options. Usually a much better experience than the stock Boot Camp driver.",
+  "Mac Precision Touchpad is free (open source), runs on Windows 10 (1809+)/11 x64 (Drivers-amd64-ReleaseMSSigned.zip 2105-3979 — Microsoft-signed drivers; Apple SPI and USB variants). Needs admin rights, driver signature per README and a reboot; supports Apple trackpads only (Magic Trackpad 2/3 via USB/Bluetooth with limits). Useful for MacBook owners running Windows via Boot Camp."
+ ],
+ "eg": [
+  "Install/boot Windows on the Mac; download Drivers-amd64-ReleaseMSSigned.zip from GitHub releases (imbushuo/mac-precision-touchpad).",
+  "Unpack it; inside pick the amd64 folder (ApplePrecisionTouchpadSPI for Apple SPI trackpads, ApplePrecisionTouchpadUSB for USB; see README).",
+  "Open PowerShell/cmd as Administrator and cd into the driver folder.",
+  "Install per README: right-click the .inf → Install, or pnputil /add-driver ApplePrecisionTouchpad.inf /install.",
+  "Reboot; check Device Manager → Human Interface Devices/Mice — «Apple Precision Touchpad» (HID-compliant) appears.",
+  "Open Settings → Bluetooth & devices → Touchpad — tune gestures/speed; test scrolling and clicks.",
+  "If not picked up, check signature/Secure Boot (may need test mode per README) and your macOS/Boot Camp version."
+ ],
+ "spec": {
+  "os": "Windows 10 (1809+) / 11 x64 (устанавливается на Mac через Boot Camp)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "32 МБ",
+  "disk": "20 МБ свободного места",
+  "extra": "Тачпад Apple (MacBook/Magic Trackpad); права администратора; установка подписанного драйвера (pnputil/Диспетчер устройств); перезагрузка; Secure Boot — по README; интернет только для скачивания",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "32 MB",
+  "diskEn": "20 MB free space",
+  "extraEn": "Apple trackpad (MacBook/Magic Trackpad); admin rights; signed driver install (pnputil/Device Manager); reboot; Secure Boot per README; internet only to download"
+ },
+ "shot": {"action": "keep"}
+},
+"410": {
+ "s": "Locally Uncensored: локальная ИИ-студия — чат, генерация изображений/видео и кодинг-агент",
+ "f": [
+  "Locally Uncensored (PurpleDoubleD/locally-uncensored) — бесплатное приложение с открытым кодом, «всё-в-одном» локальная ИИ-студия: чат с локальными моделями (LLM), генерация изображений и видео и кодинг-агент в одном приложении. Всё работает на вашем ПК без Docker, терминала, облака и без цензурных фильтров — «uncensored» означает отсутствие встроенных ограничений на темы/контент локальных моделей.",
+  "Приложение подключает локальные движки (Ollama/llama.cpp/GGUF-модели, Stable Diffusion/ComfyUI-подобные бэкенды, видеомодели) и даёт единый интерфейс: выбор/скачивание моделей, чат с историей, генерация картинок по промпту, видео, работа с кодом (coding agent). Также есть режим удалённого доступа к сервисам (OpenAI-совместимые API) — на ваш выбор.",
+  "Locally Uncensored бесплатен (открытый код), Windows-сборка — Locally.Uncensored_3.1.9_x64-setup.exe (Windows 10/11 x64; также Linux). Требует мощного железа: GPU NVIDIA (8+ ГБ VRAM, желательно 12–16 ГБ) для изображений/видео и LLM, 16+ ГБ RAM, много места под модели. Полезен энтузиастам приватного ИИ: всё локально, данные не уходят в интернет; учитывайте, что отсутствие фильтров — ваша ответственность за генерируемый контент."
+ ],
+ "g": [
+  "Проверьте железо: GPU NVIDIA с драйверами CUDA (8+ ГБ VRAM), 16+ ГБ RAM, 50+ ГБ свободного места; для видео-моделей — ещё больше.",
+  "Скачайте Locally.Uncensored_3.1.9_x64-setup.exe со страницы релизов GitHub (PurpleDoubleD/locally-uncensored) и установите.",
+  "Запустите приложение; при первом старте откройте раздел «Models/Downloads» и скачайте нужные модели (LLM GGUF, SD/видео) — или укажите локальную папку с моделями.",
+  "Настройте бэкенд: в Settings выберите движок (Ollama/llama.cpp/ComfyUI-совместимый) и пути; если Ollama не установлен — установите его или используйте встроенный (по подсказке приложения).",
+  "Откройте «Chat»: выберите LLM и начните диалог; проверьте скорость (GPU ускорение в настройках).",
+  "Откройте «Image/Video»: введите промпт, выберите модель/размер/шаги и сгенерируйте; для видео выберите видеомодель и параметры.",
+  "Для кодинг-агента откройте соответствующий раздел, укажите папку проекта и задачу; результаты проверяйте в git-diff.",
+  "Следите за температурой/памятью GPU; при нехватке VRAM используйте меньшие модели/квантизации (Q4/Q5) или offload на CPU."
+ ],
+ "es": "Locally Uncensored: local AI studio — chat, image/video generation and a coding agent",
+ "ef": [
+  "Locally Uncensored (PurpleDoubleD/locally-uncensored) is a free open-source all-in-one local AI studio: chat with local models (LLM), image and video generation and a coding agent in one app. Everything runs on your PC without Docker, terminal or cloud and without built-in content filters («uncensored» means no enforced restrictions on local models).",
+  "The app connects local engines (Ollama/llama.cpp/GGUF models, Stable Diffusion-like backends, video models) and gives one UI: model download/selection, chat history, text-to-image, video, coding agent, plus optional remote APIs (OpenAI-compatible).",
+  "Locally Uncensored is free (open source), Windows build Locally.Uncensored_3.1.9_x64-setup.exe (Windows 10/11 x64; also Linux). Needs strong hardware: NVIDIA GPU (8+ GB VRAM, 12–16 GB preferred) for images/video and LLM, 16+ GB RAM, lots of disk. Useful for private AI enthusiasts: all local, data never leaves; no filters means you are responsible for generated content."
+ ],
+ "eg": [
+  "Check hardware: NVIDIA GPU with CUDA drivers (8+ GB VRAM), 16+ GB RAM, 50+ GB free disk (more for video models).",
+  "Download Locally.Uncensored_3.1.9_x64-setup.exe from GitHub releases (PurpleDoubleD/locally-uncensored) and install it.",
+  "Launch the app; open Models/Downloads and fetch models (GGUF LLM, SD/video) or point to a local models folder.",
+  "Configure the backend: Settings → engine (Ollama/llama.cpp/ComfyUI-like) and paths; install Ollama if not present.",
+  "Open Chat: pick an LLM and start chatting; check GPU acceleration in settings.",
+  "Open Image/Video: enter a prompt, pick the model/size/steps and generate; for video choose a video model.",
+  "For the coding agent open its section, select the project folder and task; review results via git diff.",
+  "Watch GPU temperature/memory; with low VRAM use smaller models/quantisations (Q4/Q5) or CPU offload."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также Linux)",
+  "bit": "x64",
+  "cpu": "4-ядерный 2,5 ГГц+ (для offload и кодинг-агента)",
+  "ram": "16 ГБ (рекомендуется 32 ГБ)",
+  "disk": "50–100 ГБ свободного места (модели LLM/SD/видео)",
+  "extra": "GPU NVIDIA с CUDA и 8+ ГБ VRAM (настоятельно рекомендуется); права администратора для установки; интернет только для скачивания моделей; Ollama/бэкенды — по выбору (ставятся по подсказке)",
+  "cpuEn": "Quad-core 2.5 GHz+ (for offload and coding agent)",
+  "ramEn": "16 GB (32 GB recommended)",
+  "diskEn": "50–100 GB free space (LLM/SD/video models)",
+  "extraEn": "NVIDIA CUDA GPU with 8+ GB VRAM (strongly recommended); admin rights for setup; internet only for model downloads; Ollama/backends optional (installed on prompt)"
+ },
+ "shot": {"action": "keep"}
+},
+"411": {
+ "s": "WebTorrent Desktop: торрент-клиент со стримингом (смотрите видео, пока оно скачивается)",
+ "f": [
+  "WebTorrent Desktop (webtorrent/webtorrent-desktop) — бесплатный торрент-клиент с открытым кодом (Electron/JavaScript), особенность которого — потоковое воспроизведение: видео/аудио можно смотреть прямо во время загрузки (стриминг), не дожидаясь 100%. Он поддерживает обычные торренты (BitTorrent) и WebTorrent (WebRTC-пиры), magnet-ссылки, .torrent-файлы и DHT.",
+  "Возможности: добавление торрента по magnet/файлу/URL, список загрузок с прогрессом/скоростью/пирами, выбор файлов, встроенный плеер (видео/аудио с субтитрами/дорожками — на базе Electron/HTML5), мини-режим, «Open in player», сохранение в выбранную папку, сидирование и настройки портов/пиров, а также создание раздачи из папки/файла («Create torrent»).",
+  "WebTorrent Desktop бесплатен (MIT), работает на Windows 7–11 x64 (WebTorrentSetup-v0.24.0.exe), macOS, Linux. Полезен для просмотра/раздачи больших видеофайлов (обучающие курсы, архивы, образы дисков) без ручного ожидания: включаете стриминг и смотрите. Требует интернет и открытый входящий порт для лучшей скорости; раздача и скачивание контента — по вашему усмотрению и с соблюдением авторских прав."
+ ],
+ "g": [
+  "Скачайте WebTorrentSetup-v0.24.0.exe со страницы релизов GitHub (webtorrent/webtorrent-desktop) и установите.",
+  "Запустите WebTorrent Desktop; нажмите «+» (Add torrent) и вставьте magnet-ссылку или выберите .torrent-файл (можно перетащить).",
+  "В окне добавления отметьте нужные файлы и нажмите «Start Torrent» — начнётся загрузка.",
+  "Для видео нажмите на файл в списке — откроется встроенный плеер; воспроизведение начнётся, как только загрузятся первые куски (стриминг).",
+  "Выберите папку загрузок: Settings → Download location; настройте скорость/порт (Settings → Network).",
+  "Для раздачи: «Create torrent» → выберите папку/файл → Start seeding; скопируйте magnet-ссылку и поделитесь.",
+  "Если скорость низкая — проверьте, включён ли входящий порт/UPnP в роутере; закрывайте плеер после просмотра; соблюдайте авторские права."
+ ],
+ "es": "WebTorrent Desktop: torrent client with streaming (watch video while it downloads)",
+ "ef": [
+  "WebTorrent Desktop (webtorrent/webtorrent-desktop) is a free open-source torrent client (Electron/JavaScript) whose highlight is streaming: video/audio plays while downloading, without waiting for 100%. It supports standard BitTorrent torrents and WebTorrent (WebRTC peers), magnet links, .torrent files and DHT.",
+  "Features: add by magnet/file/URL, download list with progress/speed/peers, file selection, built-in player (video/audio with subtitles/tracks via Electron/HTML5), mini mode, Open in player, custom download folder, seeding and port/peer settings, plus Create torrent from a folder/file.",
+  "WebTorrent Desktop is free (MIT), runs on Windows 7–11 x64 (WebTorrentSetup-v0.24.0.exe), macOS, Linux. Useful for watching/seeding large videos (courses, archives, disk images) without waiting: enable streaming and watch. Needs internet and an open incoming port for best speed; download content legally."
+ ],
+ "eg": [
+  "Download WebTorrentSetup-v0.24.0.exe from GitHub releases (webtorrent/webtorrent-desktop) and install it.",
+  "Launch WebTorrent Desktop; press + (Add torrent) and paste a magnet link or pick a .torrent (drag-and-drop works).",
+  "In the add window select the files you need and press Start Torrent.",
+  "For video click the file in the list — the built-in player opens and starts as soon as the first pieces arrive (streaming).",
+  "Choose the folder: Settings → Download location; tune speed/port (Settings → Network).",
+  "To seed: Create torrent → pick folder/file → Start seeding; copy the magnet link and share.",
+  "If speed is low, check the incoming port/UPnP in the router; obey copyright."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11 (также macOS/Linux)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (рекомендуется 512 МБ)",
+  "disk": "250 МБ свободного места + место под загрузки",
+  "extra": "Electron встроен; интернет; входящий порт/UPnP в роутере для скорости; права администратора для установки; GPU/DirectX для видео",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (512 MB recommended)",
+  "diskEn": "250 MB free space + download space",
+  "extraEn": "Electron bundled; internet; incoming port/UPnP for speed; admin rights for setup; GPU/DirectX for video"
+ },
+ "shot": {"action": "keep"}
+},
+"412": {
+ "s": "Sophia Script for Windows: набор твиков Windows 10/11 на PowerShell (приватность, удобство, производительность)",
+ "f": [
+  "Sophia Script for Windows (farag2/Sophia-Script-for-Windows) — бесплатный скрипт для тонкой настройки Windows 10/11 с открытым кодом (PowerShell), самый популярный в мире набор твиков на PowerShell. Он аккуратно (через официальные API/реестр/политики) настраивает приватность (отключение телеметрии/рекламы/рекомендаций), интерфейс Проводника/панели задач, обновления, безопасность, очистку системы и удаление ненужных приложений.",
+  "Скрипт работает через интерактивное меню (или функции по отдельности): можно выбрать конкретные категории твиков, применить их разом, а также использовать «Sophia Script» в Windows Sandbox/после установки Windows. У каждой функции есть описание, а конфигурация сохраняется в профиле; изменения соответствуют документации Microsoft и без «взлома» системы.",
+  "Sophia Script бесплатен (MIT), поставляется для Windows 11 (Sophia.Script.for.Windows.11.v8.2.0_WinGet.exe — установка через WinGet/архив) и Windows 10 (отдельные релизы), распространяется в виде .exe/zip с PowerShell-модулем. Требует PowerShell 5.1+, прав администратора и выполнения политики execution policy (см. README); для запуска обычно нужно разрешить выполнение скрипта. Полезен тем, кто ставит Windows на чистый ПК и хочет быстро привести систему в удобное и приватное состояние; перед применением создайте точку восстановления."
+ ],
+ "g": [
+  "Создайте точку восстановления системы (Create a Restore Point) и убедитесь, что Windows активирована/обновлена.",
+  "Скачайте Sophia.Script.for.Windows.11.v8.2.0_WinGet.exe (или архив для вашей версии) со страницы релизов GitHub (farag2/Sophia-Script-for-Windows) и запустите от имени администратора.",
+  "Если используется WinGet-пакет, он скачает модуль Sophia Script; при ручной установке распакуйте архив в папку (например, C:\\Sophia Script).",
+  "Откройте PowerShell от имени администратора; при необходимости разрешите выполнение: Set-ExecutionPolicy -Scope Process Bypass.",
+  "Перейдите в папку скрипта и запустите Sophia.ps1 (или ярлык/WinGet-запуск — см. README): откроется интерактивное меню.",
+  "Выберите функции/категории для применения (Приватность, Персонализация, Обновления, Проводник, Очистка...) — можно применять выборочно; следите за подсказками (перезагрузка).",
+  "Проверьте результат в «Параметры Windows»; при нежелательном изменении откатите конкретную функцию или восстановите точку (не всё обратимо вручную)."
+ ],
+ "es": "Sophia Script for Windows: PowerShell tweak set for Windows 10/11 (privacy, convenience, performance)",
+ "ef": [
+  "Sophia Script for Windows (farag2/Sophia-Script-for-Windows) is a free open-source PowerShell script for fine-tuning Windows 10/11 — the most popular PowerShell tweak set. It carefully configures (via official APIs/registry/policies) privacy (telemetry/ads/recommendations off), Explorer/taskbar UI, updates, security, cleanup and removal of unneeded apps.",
+  "It offers an interactive menu (or individual functions): pick categories, apply them at once, or use it in Windows Sandbox/after clean install. Every function is described; changes follow Microsoft documentation without hacking the system.",
+  "Sophia Script is free (MIT), ships for Windows 11 (Sophia.Script.for.Windows.11.v8.2.0_WinGet.exe — WinGet/archive) and Windows 10 (separate releases) as .exe/zip with a PowerShell module. Needs PowerShell 5.1+, admin rights and execution policy per README. Useful for a fresh Windows PC; create a restore point first."
+ ],
+ "eg": [
+  "Create a System Restore Point and make sure Windows is activated/updated.",
+  "Download Sophia.Script.for.Windows.11.v8.2.0_WinGet.exe (or the archive for your version) from GitHub releases (farag2/Sophia-Script-for-Windows) and run it as administrator.",
+  "With the WinGet package it fetches the module; for manual install unpack the archive (e.g. C:\\Sophia Script).",
+  "Open PowerShell as Administrator; if needed: Set-ExecutionPolicy -Scope Process Bypass.",
+  "Go to the script folder and run Sophia.ps1 (or WinGet/shortcut per README) — the interactive menu opens.",
+  "Select functions/categories (Privacy, Personalisation, Updates, Explorer, Cleanup...) — apply selectively; follow prompts (reboot).",
+  "Check Windows Settings; to undo, revert a specific function or restore the point (not everything is reversible by hand)."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "512 МБ",
+  "disk": "200 МБ свободного места",
+  "extra": "PowerShell 5.1+; права администратора; точка восстановления перед запуском; WinGet (для WinGet-пакета); интернет только для скачивания",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "512 MB",
+  "diskEn": "200 MB free space",
+  "extraEn": "PowerShell 5.1+; admin rights; restore point before running; WinGet (for the WinGet package); internet only to download"
+ },
+ "shot": {"action": "keep"}
+},
+"413": {
+ "s": "Windows Auto Night Mode: автоматическое переключение светлой и тёмной темы Windows по расписанию",
+ "f": [
+  "Windows Auto Night Mode (AutoDarkMode/Windows-Auto-Night-Mode) — бесплатная утилита с открытым кодом для Windows 10/11, которая автоматически переключает систему между светлой и тёмной темой по расписанию: по времени (например, с 19:00 до 7:00) или по восходу/закату солнца для вашего города (геолокация/координаты).",
+  "Приложение меняет не только тему Windows и приложений (режим «Тёмная/Светлая» в параметрах), но и обои рабочего стола, акцентный цвет, тему Проводника, а при желании — курсор/звуки и даже браузер (через расширение). Есть «умное» переключение при запуске/блокировке, горячие клавиши, задержка/переход и исключения по приложениям.",
+  "Windows Auto Night Mode бесплатен (MIT), работает на Windows 10/11 x64/x86 (AutoDarkMode_Setup_11.1.1.1_x86.exe + портативный zip). Полезен тем, кто работает вечером/ночью: глаза не устают от белого экрана, а смена темы происходит сама без ручного переключения. Требует прав администратора для установки и разрешений на изменение персонализации; интернет нужен для определения восхода/заката (если не заданы координаты вручную)."
+ ],
+ "g": [
+  "Скачайте AutoDarkMode_Setup_11.1.1.1_x86.exe со страницы релизов GitHub (AutoDarkMode/Windows-Auto-Night-Mode) и установите.",
+  "Запустите приложение; в разделе «Time» выберите режим: по времени (Custom time) — задайте часы переключения на тёмную/светлую, или «Geolocation» — автоматически по закату/восходу.",
+  "В «App mode/System mode» включите переключение темы Windows и приложений; при желании включите смену обоев (Wallpaper) и акцентного цвета.",
+  "Настройте расписание/переходы в разделе «Time settings» (плавный переход, случайная задержка) и уведомления/горячие клавиши в «Other».",
+  "Проверьте: нажмите «Preview/Force dark/light» — тема меняется сразу; затем убедитесь, что в трее нет ошибок.",
+  "Разрешите автозапуск с Windows (включён по умолчанию) и (при желании) синхронизацию настроек; для браузера установите дополнительное расширение из приложения.",
+  "Если тема не меняется — проверьте, что служба/приложение запущено, а аккаунт имеет право менять персонализацию (не допускайте блокировок групповыми политиками)."
+ ],
+ "es": "Windows Auto Night Mode: automatic switching between Windows light and dark themes on a schedule",
+ "ef": [
+  "Windows Auto Night Mode (AutoDarkMode/Windows-Auto-Night-Mode) is a free open-source Windows 10/11 app that automatically switches the system between light and dark theme on a schedule: by time (e.g. 19:00–7:00) or by sunrise/sunset for your city (geolocation/coordinates).",
+  "It changes not only the Windows/apps theme, but also desktop wallpapers, accent colour, Explorer theme and optionally cursor/sounds and the browser (via an extension). Smart switching at sign-in/lock, hotkeys, delays/transitions and per-app exceptions are supported.",
+  "Windows Auto Night Mode is free (MIT), runs on Windows 10/11 x64/x86 (AutoDarkMode_Setup_11.1.1.1_x86.exe + portable zip). Useful for evening/night work: less eye strain, automatic theme changes. Needs admin rights for setup and personalisation access; internet for sunrise/sunset (unless coordinates are set manually)."
+ ],
+ "eg": [
+  "Download AutoDarkMode_Setup_11.1.1.1_x86.exe from GitHub releases (AutoDarkMode/Windows-Auto-Night-Mode) and install it.",
+  "Launch it; in Time choose the mode: Custom time (set hours for dark/light) or Geolocation (sunrise/sunset automatically).",
+  "In App mode/System mode enable switching the Windows and apps themes; optionally enable wallpaper and accent colour changes.",
+  "Set schedule/transitions in Time settings (smooth transition, random delay) and notifications/hotkeys in Other.",
+  "Test: press Preview/Force dark/light — the theme changes instantly; check the tray for errors.",
+  "Enable autostart (on by default) and optionally settings sync; install the browser extension from the app if needed.",
+  "If the theme does not change, check that the app/service is running and the account may change personalisation (no GPO blocks)."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "100 МБ",
+  "disk": "100 МБ свободного места",
+  "extra": ".NET Desktop Runtime (в установщике); права администратора для установки; доступ к персонализации Windows; интернет для геолокации восхода/заката (или координаты вручную)",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "100 MB",
+  "diskEn": "100 MB free space",
+  "extraEn": ".NET Desktop Runtime (bundled); admin rights for setup; Windows personalisation access; internet for sunrise/sunset (or manual coordinates)"
+ },
+ "shot": {"action": "keep"}
+},
+"414": {
+ "s": "Video Subtitle Extractor: извлечение «вшитых» субтитров из видео через OCR (в текст SRT)",
+ "f": [
+  "Video Subtitle Extractor (YaoFANGUK/video-subtitle-extractor, VSE) — бесплатный инструмент с открытым кодом (Python/AI) для извлечения жёстко вшитых субтитров (hardsub) из видео в текстовый файл SRT: он находит область субтитров, распознаёт текст нейросетью OCR (PaddleOCR/RapidOCR и др.) и сопоставляет с таймкодами.",
+  "Возможности: автоматическое определение области субтитров, выбор языка OCR (китайский/английский и др., включая мультиязычные модели), разные движки OCR (full — точнее, fast — быстрее), вывод SRT/TXT, пакетная обработка, работа на CPU или GPU (NVIDIA CUDA ускоряет в разы), а также интерфейс/CLI с предпросмотром найденной области. Есть режим «soft subtitles» — если субтитры текстовым потоком.",
+  "VSE бесплатен (MIT), Windows-сборка VSE_v2.2.0_windows_x64_cpu_Setup.exe (Windows 10/11 x64; есть GPU-сборки), Linux. Требует ресурсов: для длинных видео CPU-режим медленный, GPU NVIDIA предпочтителен; дистрибутив ~300–600 МБ из-за моделей. Полезен переводчикам/видеомейкерам для перевода и редактирования субтитров (извлечь → перевести → вставить в плеер), для архивации текста лекций/курсов. Распознавание не идеально — проверяйте текст; используйте свои/разрешённые материалы."
+ ],
+ "g": [
+  "Скачайте VSE_v2.2.0_windows_x64_cpu_Setup.exe (или GPU-сборку) со страницы релизов GitHub (YaoFANGUK/video-subtitle-extractor) и установите.",
+  "Запустите VSE; выберите видео (кнопка «Select Video» или перетаскивание файла).",
+  "Укажите язык OCR в настройках (Language: ch/en и др.) и режим: Fast (быстрее) или Full (точнее); при наличии NVIDIA GPU выберите GPU-режим.",
+  "Нажмите «Detect/Start» — VSE найдёт область субтитров и покажет предпросмотр маски; при необходимости поправьте границы области вручную.",
+  "Запустите распознавание (Start) — прогресс отображается по кадрам; дождитесь завершения (CPU — долго на длинных файлах).",
+  "Найдите результат в папке output/ — файл .srt/.txt; откройте его в Subtitle Edit/плеере и сверьте тайминги/текст.",
+  "Проверьте ошибки OCR и поправьте вручную; для перевода используйте Subtitle Edit (Auto-translate) или LLM; соблюдайте авторские права на видео."
+ ],
+ "es": "Video Subtitle Extractor: extracting hardcoded subtitles from video via OCR (to SRT)",
+ "ef": [
+  "Video Subtitle Extractor (YaoFANGUK/video-subtitle-extractor, VSE) is a free open-source Python/AI tool that extracts hardcoded subtitles (hardsub) from video into an SRT text file: it detects the subtitle area, recognises text with a neural OCR (PaddleOCR/RapidOCR etc.) and assigns timecodes.",
+  "Features: automatic subtitle area detection, OCR language choice (Chinese/English and others), different OCR engines (full — more accurate, fast — quicker), SRT/TXT output, batch processing, CPU or NVIDIA GPU (much faster), a UI/CLI with area preview and a soft-subtitle mode.",
+  "VSE is free (MIT), Windows build VSE_v2.2.0_windows_x64_cpu_Setup.exe (Windows 10/11 x64; GPU builds exist), Linux. Resource-heavy: CPU mode is slow on long videos, NVIDIA GPU preferred; 300–600 MB with models. Useful for translators/video makers (extract → translate → attach to player) and archiving lecture text. OCR is not perfect — proofread; use your own/allowed content."
+ ],
+ "eg": [
+  "Download VSE_v2.2.0_windows_x64_cpu_Setup.exe (or a GPU build) from GitHub releases (YaoFANGUK/video-subtitle-extractor) and install it.",
+  "Launch VSE and pick the video (Select Video button or drag-and-drop).",
+  "Set the OCR language (ch/en etc.) and mode: Fast or Full; with an NVIDIA GPU choose the GPU mode.",
+  "Press Detect/Start — VSE finds the subtitle area and previews the mask; adjust the area if needed.",
+  "Start recognition — progress is shown per frame; wait for completion (slow on CPU for long files).",
+  "Find the result in the output folder — .srt/.txt; open in Subtitle Edit/a player and check timings/text.",
+  "Fix OCR errors; translate with Subtitle Edit (Auto-translate) or an LLM; respect copyright."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также Linux)",
+  "bit": "x64",
+  "cpu": "4-ядерный 2,5 ГГц+ (CPU-режим медленный; рекомендуется NVIDIA GPU + CUDA)",
+  "ram": "4 ГБ (рекомендуется 8 ГБ)",
+  "disk": "1 ГБ свободного места (модели + временные файлы)",
+  "extra": "GPU NVIDIA с CUDA (желательно); VC++ runtime; права администратора для установки; интернет только для скачивания",
+  "cpuEn": "Quad-core 2.5 GHz+ (CPU mode is slow; NVIDIA GPU + CUDA recommended)",
+  "ramEn": "4 GB (8 GB recommended)",
+  "diskEn": "1 GB free space (models + temp files)",
+  "extraEn": "NVIDIA CUDA GPU (recommended); VC++ runtime; admin rights for setup; internet only to download"
+ },
+ "shot": {"action": "keep"}
+},
+"415": {
+ "s": "CompactGUI: прозрачное сжатие программ средствами Windows Compact OS (экономия места на SSD)",
+ "f": [
+  "CompactGUI (IridiumIO/CompactGUI) — бесплатная утилита с открытым кодом (C#/.NET), которая сжимает папки программ с помощью встроенной в Windows функции Compact OS (WOF/алгоритмы XPRESS4K/8K/16K, LZX): файлы занимают меньше места на диске, но программы продолжают работать как обычно — сжатие прозрачное для приложений и системы.",
+  "Утилита показывает список установленных программ с размером и потенциалом сжатия, позволяет сжать выбранную игру/приложение/папку (поддерживаются Steam, Epic, GOG и обычные папки), отображает прогресс и итоговую экономию. В отличие от NTFS-сжатия, Compact OS лучше подходит для программ/игр, а при изменении файлов Windows сама пересжимает их (фильтр WOF).",
+  "CompactGUI бесплатен (MIT), работает на Windows 10/11 x64 (CompactGUI.mono.exe 4.0.0-beta.12; для стабильной версии — 2.x/.NET). Полезен для экономии места на небольших SSD/ноутбуках: можно сжать игры/тяжёлые программы на 20–40% без потери функциональности. Распаковка/обновление файлов меняет сжатие, поэтому обновляйте повторно; не сжимайте системные папки Windows и файлы, критичные к скорости, без необходимости — прирост места может не окупать нагрузку на CPU при распаковке."
+ ],
+ "g": [
+  "Скачайте CompactGUI.mono.exe (или стабильную версию) со страницы релизов GitHub (IridiumIO/CompactGUI) и запустите от имени администратора.",
+  "Приложение просканирует установленные программы и покажет список с размерами и оценкой сжатия (Items: Steam/GOG/обычные).",
+  "Найдите нужную программу/игру в списке или перетащите папку в окно; выберите алгоритм сжатия: XPRESS4K (быстрее) / XPRESS8K / LZX (сильнее, но медленнее распаковка).",
+  "Нажмите «Compress» — утилита вызовет compact.exe и покажет прогресс/экономлю места (итог: Space saved).",
+  "Проверьте работу программы/игры после сжатия; при проблемах нажмите «Decompress» (возврат к несжатому состоянию).",
+  "Для повторной оптимизации после обновлений игры/программы откройте CompactGUI снова (статус сжатия показывается).",
+  "Вручную для проверки: compact /compactos:query в консоли администратора; не сжимайте C:\\Windows без необходимости."
+ ],
+ "es": "CompactGUI: transparent program compression via Windows Compact OS (SSD space saving)",
+ "ef": [
+  "CompactGUI (IridiumIO/CompactGUI) is a free open-source utility (C#/.NET) that compresses program folders using the built-in Windows Compact OS feature (WOF algorithms XPRESS4K/8K/16K, LZX): files take less disk space while programs keep working — compression is transparent to apps and the OS.",
+  "It lists installed programs with size and compression potential, lets you compress a selected game/app/folder (Steam, Epic, GOG and regular folders), shows progress and final savings. Unlike NTFS compression, Compact OS suits programs/games; Windows (WOF filter) keeps files compressed as they change.",
+  "CompactGUI is free (MIT), runs on Windows 10/11 x64 (CompactGUI.mono.exe 4.0.0-beta.12; 2.x/.NET for stable). Useful for small SSDs/laptops: compress games/heavy apps by 20–40% without losing functionality. Updates reset compression — re-run it; avoid compressing Windows folders or latency-critical files unnecessarily."
+ ],
+ "eg": [
+  "Download CompactGUI.mono.exe (or the stable version) from GitHub releases (IridiumIO/CompactGUI) and run it as administrator.",
+  "The app scans installed programs and lists them with sizes and compression estimates (Steam/GOG/regular items).",
+  "Find the program/game or drop a folder into the window; pick a compression algorithm: XPRESS4K (faster) / XPRESS8K / LZX (stronger, slower unpack).",
+  "Press Compress — it calls compact.exe and shows progress/savings (Space saved).",
+  "Check that the program/game still works; on problems press Decompress.",
+  "After game/app updates re-run CompactGUI (compression status is shown).",
+  "Manually check with compact /compactos:query in an admin console; do not compress C:\\Windows without need."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (Compact OS/compact.exe доступен с Windows 10 1709+)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый (сжатие LZX нагружает CPU)",
+  "ram": "256 МБ",
+  "disk": "50 МБ свободного места",
+  "extra": ".NET (в сборке mono/установщике); права администратора; NTFS-раздел с свободным местом; интернет не требуется",
+  "cpuEn": "Any x86-compatible (LZX compression loads CPU)",
+  "ramEn": "256 MB",
+  "diskEn": "50 MB free space",
+  "extraEn": ".NET (mono/installer build); admin rights; NTFS volume; no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"416": {
+ "s": "Twinkle Tray: управление яркостью мониторов прямо из панели задач Windows",
+ "f": [
+  "Twinkle Tray (xanderfrangos/twinkle-tray) — бесплатная утилита с открытым кодом (Electron), которая добавляет в системный трей Windows ползунки яркости для всех подключённых мониторов: один клик по иконке — и можно регулировать яркость каждого дисплея отдельно через DDC/CI, как на ноутбуке, но для внешних мониторов.",
+  "Возможности: отдельные слайдеры для каждого монитора (HDMI/DisplayPort/DVI/VGA через DDC/CI), привязка горячих клавиш/сочетаний, «dimming» (программное затемнение для мониторов без DDC/CI), расписание/автояркость по времени или датчику освещённости (опционально), управление контрастом, а также настройки значков/тем и несколько профилей.",
+  "Twinkle Tray бесплатен (MIT), работает на Windows 10/11 x64 (Twinkle.Tray.v1.17.2.exe). Полезен на многоэкранных рабочих местах (например, ПК с двумя-тремя мониторами для диагностики/работы): не нужно тянуться к кнопкам на мониторе — яркость меняется с клавиатуры/трея. Требуется поддержка DDC/CI монитором (включите её в OSD-меню; на некоторых мониторах она отключена по умолчанию), права администратора не нужны для работы."
+ ],
+ "g": [
+  "Скачайте Twinkle.Tray.v1.17.2.exe со страницы релизов GitHub (xanderfrangos/twinkle-tray) и установите.",
+  "Запустите Twinkle Tray — в трее появится иконка (солнце); клик по ней откроет панель яркости.",
+  "Если слайдеры мониторов не появились — включите DDC/CI в меню монитора (OSD → Settings → DDC/CI = On) и нажмите «Refresh/Detect monitors» в настройках.",
+  "Потяните ползунок яркости для нужного монитора; для общего — «link/All monitors» или задайте каждому свой уровень.",
+  "Назначьте горячие клавиши: Settings → Shortcuts → задайте Increase/Decrease brightness (например, Ctrl+Alt+Up/Down) или привязку к мультимедиа-клавишам.",
+  "Для мониторов без DDC/CI включите «Dimming» (программное затемнение через наложение) в настройках.",
+  "Настройте автозапуск и тему иконок в Settings; проверьте, что после перезагрузки яркость сохраняется."
+ ],
+ "es": "Twinkle Tray: monitor brightness control right from the Windows taskbar",
+ "ef": [
+  "Twinkle Tray (xanderfrangos/twinkle-tray) is a free open-source Electron utility that adds brightness sliders for all connected monitors to the Windows system tray: click the icon and adjust each display separately via DDC/CI — like a laptop, but for external monitors.",
+  "Features: separate sliders per monitor (HDMI/DisplayPort/DVI/VGA via DDC/CI), hotkey bindings, software dimming for monitors without DDC/CI, schedules/auto-brightness by time or light sensor (optional), contrast control, icon/theme settings and profiles.",
+  "Twinkle Tray is free (MIT), runs on Windows 10/11 x64 (Twinkle.Tray.v1.17.2.exe). Useful on multi-monitor desks: no reaching for monitor buttons — change brightness from keyboard/tray. Requires DDC/CI support (enable it in the monitor OSD menu; often off by default); no admin rights needed to run."
+ ],
+ "eg": [
+  "Download Twinkle.Tray.v1.17.2.exe from GitHub releases (xanderfrangos/twinkle-tray) and install it.",
+  "Launch Twinkle Tray — a sun icon appears in the tray; click it to open the brightness panel.",
+  "If monitor sliders are missing, enable DDC/CI in the monitor OSD (Settings → DDC/CI = On) and press Refresh/Detect monitors in settings.",
+  "Drag the brightness slider for the needed monitor; use link/All monitors or set each level individually.",
+  "Assign hotkeys: Settings → Shortcuts → set Increase/Decrease brightness (e.g. Ctrl+Alt+Up/Down).",
+  "For monitors without DDC/CI enable Dimming (software overlay) in settings.",
+  "Set autostart and icon theme in Settings; check that brightness persists after reboot."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "100 МБ",
+  "disk": "120 МБ свободного места",
+  "extra": "Electron встроен; мониторы с поддержкой DDC/CI (включить в OSD); права администратора для установки; интернет не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "100 MB",
+  "diskEn": "120 MB free space",
+  "extraEn": "Electron bundled; monitors with DDC/CI support (enable in OSD); admin rights for setup; no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"417": {
+ "s": "simplewall: простой файрвол Windows (WFP) с контролем доступа в интернет для программ",
+ "f": [
+  "simplewall (henrypp/simplewall) — бесплатный файрвол с открытым кодом (C/C++), построенный на Windows Filtering Platform (WFP): он перехватывает попытки программ выйти в интернет и спрашивает разрешение, позволяя гибко управлять сетевыми подключениями и блокировать телеметрию/рекламу/нежелательные приложения.",
+  "Возможности: список приложений и правил (Allow/Block), режимы (белый/чёрный список), всплывающие уведомления о новых соединениях, правила для портов/протоколов/адресов, группировка по пакетам Windows, подробная статистика трафика и лог, профили, экспорт/импорт настроек, тёмная тема и небольшая нагрузка. Работает независимо от встроенного Брандмауэра Windows (можно использовать вместе).",
+  "simplewall бесплатен (GPL-3.0), работает на Windows 7–11 x64/x86 (simplewall-3.8.7-setup.exe). Полезен для контроля, какие программы «стучатся в сеть» (телеметрия, автообновления, лицензионные проверки), и ограничения доступа к интернету отдельных приложений/игр. Требует понимания принципов файрвола: при неверных правилах можно лишить интернета нужную программу; перед установкой/настройкой создайте точку восстановления и учитывайте, что WFP-фильтры могут конфликтовать с другим ПО (VPN/антивирусы)."
+ ],
+ "g": [
+  "Скачайте simplewall-3.8.7-setup.exe со страницы релизов GitHub (henrypp/simplewall) и установите; при первом запуске включите «Windows Filtering Platform»/защиту, если предложит.",
+  "Откройте simplewall; на вкладке «Applications» увидите список установленных программ (сгруппировано по пакетам Windows).",
+  "Для нового приложения, которое просится в сеть, появится запрос (Allow/Block) — выберите разрешить или заблокировать (можно запомнить решение).",
+  "Настройте режим: «Settings → Filtering mode» — «Blacklist» (блокировать явно указанные) или «Whitelist» (разрешить только выбранным); для повседневного контроля удобнее Blacklist/уведомления.",
+  "Правый клик по приложению: «Allow/Block internet access/outbound», «Create rule» (порт/адрес/протокол) — задайте нужное.",
+  "Веб-адреса/домены (если нужно) добавляйте в «Rules → Web» или через плагин-фильтры; проверьте лог «Log/Connections» — что блокируется.",
+  "Сохраните конфигурацию: «File → Save settings as...» / экспорт; при потере интернета временно отключите фильтр (кнопка «Disable filtering») и поправьте правила."
+ ],
+ "es": "simplewall: simple Windows firewall (WFP) controlling program internet access",
+ "ef": [
+  "simplewall (henrypp/simplewall) is a free open-source firewall (C/C++) built on Windows Filtering Platform (WFP): it intercepts attempts of programs to reach the internet and asks permission, letting you manage connections and block telemetry/ads/unwanted apps.",
+  "Features: app and rule lists (Allow/Block), modes (whitelist/blacklist), popups for new connections, rules for ports/protocols/addresses, grouping by Windows packages, traffic statistics and logs, profiles, export/import, dark theme and low load. Works independently from the built-in Windows Firewall.",
+  "simplewall is free (GPL-3.0), runs on Windows 7–11 x64/x86 (simplewall-3.8.7-setup.exe). Useful to see which programs «phone home» (telemetry, auto-updates, licence checks) and to cut internet access for individual apps/games. Needs firewall understanding: wrong rules can cut a needed app; create a restore point and mind conflicts with VPN/antivirus."
+ ],
+ "eg": [
+  "Download simplewall-3.8.7-setup.exe from GitHub releases (henrypp/simplewall) and install it; enable «Windows Filtering Platform» protection on first run if prompted.",
+  "Open simplewall; the Applications tab lists installed programs (grouped by Windows packages).",
+  "When an app tries to connect, a prompt (Allow/Block) appears — decide and optionally remember.",
+  "Set the mode: Settings → Filtering mode — Blacklist (block explicitly listed) or Whitelist (allow only chosen); for everyday control Blacklist + notifications is convenient.",
+  "Right-click an app: Allow/Block internet access/outbound, Create rule (port/address/protocol) as needed.",
+  "Add web rules/domains under Rules → Web if required; check Log/Connections to see what is blocked.",
+  "Export settings: File → Save settings as...; on lost internet temporarily disable filtering and fix rules."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "32 МБ",
+  "disk": "20 МБ свободного места",
+  "extra": "Права администратора (служба WFP); .NET не требуется; точка восстановления перед настройкой; может конфликтовать с VPN/другими файрволами; интернет не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "32 MB",
+  "diskEn": "20 MB free space",
+  "extraEn": "Admin rights (WFP service); no .NET needed; restore point before tuning; may conflict with VPN/other firewalls; no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"418": {
+ "s": "Ladder: самохостинговый веб-прокси для обхода блокировок (открывай сайты через свой сервер)",
+ "f": [
+  "Ladder (everywall/ladder) — бесплатный инструмент с открытым кодом (Go) в духе 12ft.io/1ft.io: это самохостинговый веб-прокси, который загружает страницу с вашего сервера и отдаёт её вам, обходя ограничения по IP/геолокации, paywall-«заглушки» и блокировки на стороне клиента. Один бинарник: запускается на вашем VPS/домашнем сервере и открывает страницы по адресу вида https://ваш-сервер/https://example.com/.",
+  "Возможности: проксирование HTML/изображений/CSS/JS, подмена некоторых заголовков (Referer/User-Agent), поддержка правил (rules) для сайтов, базовая аутентификация/ограничения, кэширование и простой веб-интерфейс. Работает как HTTP-обратный прокси, может использоваться вместе с собственным доменом/TLS (Caddy/Nginx).",
+  "Ladder бесплатен (MIT), работает на Windows 7–11 x64 (ladder_windows_amd64.zip 0.0.23), Linux/macOS/Docker. Полезен для доступа к техническим материалам/документации, которые закрыты по региону, через собственный сервер (VPS), а также для тестирования сайтов из разных стран. Требует собственного сервера с публичным доступом; соблюдайте авторские права и условия сайтов — обход платного доступа может нарушать их правила; не используйте для незаконного контента."
+ ],
+ "g": [
+  "Подготовьте сервер/VPS (Linux) или Windows ПК с публичным доступом; скачайте ladder_windows_amd64.zip (для Windows) или бинарник для Linux со страницы релизов GitHub (everywall/ladder).",
+  "Запустите Ladder: ladder.exe --port 8080 (или ./ladder --port 8080); по умолчанию он слушает указанный порт.",
+  "Откройте в браузере http://IP_СЕРВЕРА:8080/ — увидите стартовую страницу; введите в поле адрес сайта (например, https://example.com).",
+  "Либо используйте прямую схему: http://IP_СЕРВЕРА:8080/https://example.com/ — страница загрузится через ваш прокси.",
+  "Для HTTPS/домена поставьте перед Ladder обратный прокси (Caddy/Nginx с Let's Encrypt) и проксируйте на 127.0.0.1:8080; настройте файрвол (открыть 80/443).",
+  "Проверьте настройки/правила: ladder --help (порт, host, правила); для приватности добавьте basic-auth на reverse proxy и не публикуйте URL широко.",
+  "Остановите/удалите прокси после использования; соблюдайте авторские права и правила сайтов (не обходите платный контент незаконно)."
+ ],
+ "es": "Ladder: self-hosted web proxy to bypass blocks (open sites through your own server)",
+ "ef": [
+  "Ladder (everywall/ladder) is a free open-source Go tool in the spirit of 12ft.io/1ft.io: a self-hosted web proxy that fetches a page from your server and serves it to you, bypassing IP/geo restrictions, paywall stubs and client-side blocks. One binary: run it on your VPS/home server and open pages like https://your-server/https://example.com/.",
+  "Features: HTML/images/CSS/JS proxying, some header rewriting (Referer/User-Agent), per-site rules, basic auth/limits, caching and a simple web UI. It is an HTTP reverse proxy that pairs with your domain/TLS (Caddy/Nginx).",
+  "Ladder is free (MIT), runs on Windows 7–11 x64 (ladder_windows_amd64.zip 0.0.23), Linux/macOS/Docker. Useful to reach region-locked documentation through your own VPS and to test sites from other countries. Needs your own public server; respect copyright and site terms — bypassing paid access may violate them; no illegal content."
+ ],
+ "eg": [
+  "Prepare a server/VPS (Linux) or a public Windows PC; download ladder_windows_amd64.zip (Windows) or Linux binary from GitHub releases (everywall/ladder).",
+  "Start Ladder: ladder.exe --port 8080; it listens on the given port.",
+  "Open http://SERVER_IP:8080/ in a browser — the start page appears; enter a site address (e.g. https://example.com).",
+  "Or use the direct scheme: http://SERVER_IP:8080/https://example.com/ — the page loads through your proxy.",
+  "For HTTPS/domain put a reverse proxy (Caddy/Nginx + Let's Encrypt) in front of 127.0.0.1:8080; open ports 80/443.",
+  "Check options: ladder --help (port, host, rules); add basic-auth on the reverse proxy for privacy.",
+  "Stop the proxy after use; respect copyright and site terms (do not bypass paid content illegally)."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11 (также Linux/macOS/Docker)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "32 МБ",
+  "disk": "15 МБ свободного места",
+  "extra": "Портативный бинарник; собственный сервер/VPS с публичным IP (или локально для тестов); открытый порт (8080) / 80,443 с reverse proxy; права администратора не требуются; интернет",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "32 MB",
+  "diskEn": "15 MB free space",
+  "extraEn": "Portable binary; your own server/VPS with public IP (or local for tests); open port (8080) / 80,443 with reverse proxy; no admin rights; internet"
+ },
+ "shot": {"action": "keep"}
+},
+"419": {
+ "s": "Snow Shot: лёгкий инструмент скриншотов с разметкой, OCR и загрузкой (Windows)",
+ "f": [
+  "Snow Shot (mg-chao/snow-shot) — бесплатное приложение для создания скриншотов с открытым кодом (Rust/Tauri), ориентированное на быстрые снимки экрана с настройкой области: выделение области (прямоугольник, окно, полный экран), разметка (стрелки, прямоугольники, текст, высокое разрешение/лупа), копирование в буфер или сохранение файла.",
+  "Возможности: горячие клавиши для захвата, история снимков, пиксельная линейка/привязка, размытие/мозаика для скрытия конфиденциальных данных, вставка текста, экспорт в PNG/JPG, а также дополнительные функции — OCR (распознавание текста на изображении, в «mini»-сборке доступны базовые опции), загрузка на хостинг изображений/облако (по настройке) и плагины. Интерфейс простой и быстрый.",
+  "Snow Shot бесплатен (открытый код), Windows-версия — snow-shot-mini-1.9.7-windows-x64-online.exe (Windows 10/11 x64; «online» означает загрузку доп. компонентов/OCR при первом запуске — нужен интернет), также есть сборки под Linux/macOS. Полезен для технической поддержки/документации: быстро сделать скриншот с выделением неисправности, стрелками и подписью, отправить клиенту или вставить в инструкцию. Для работы требуются WebView2 (в Windows 11/установщике) и при OCR — интернет для загрузки языковых моделей."
+ ],
+ "g": [
+  "Скачайте snow-shot-mini-1.9.7-windows-x64-online.exe со страницы релизов GitHub (mg-chao/snow-shot) и установите/запустите.",
+  "Запустите Snow Shot; при первом старте загрузите необходимые компоненты (OCR/модели — нужен интернет) и разрешите доступ.",
+  "Назначьте горячую клавишу скриншота в настройках (например, F1 или Ctrl+Alt+S).",
+  "Нажмите горячую клавишу — экран затемнится; выделите область мышью (или окно/весь экран).",
+  "Используйте панель инструментов: прямоугольник, стрелка, текст, размытие/мозаика, отменить шаг; для чтения текста нажмите OCR.",
+  "Сохраните (Ctrl+S) или скопируйте в буфер (Ctrl+C); настройте формат/папку сохранения и историю снимков в настройках.",
+  "При необходимости включите загрузку на хостинг/облако в настройках плагинов (используйте свой аккаунт/сервис) и проверьте ссылку; отключите автозагрузку, если данные конфиденциальны."
+ ],
+ "es": "Snow Shot: lightweight screenshot tool with annotations, OCR and upload (Windows)",
+ "ef": [
+  "Snow Shot (mg-chao/snow-shot) is a free open-source screenshot app (Rust/Tauri) focused on fast screen captures with area selection: rectangle, window, full screen; annotations (arrows, rectangles, text, magnifier), copy to clipboard or save to file.",
+  "Features: capture hotkeys, screenshot history, pixel ruler/snapping, blur/mosaic to hide sensitive data, text insertion, PNG/JPG export, plus extras — OCR (text recognition on the image, basic in the mini build), upload to image hosting/cloud (per settings) and plugins. The UI is simple and fast.",
+  "Snow Shot is free (open source); Windows build snow-shot-mini-1.9.7-windows-x64-online.exe (Windows 10/11 x64; «online» means extra components/OCR are downloaded on first run — needs internet); Linux/macOS builds exist. Useful for support/documentation: capture a fault with arrows and labels. Needs WebView2 (Win11/installer) and internet for OCR models."
+ ],
+ "eg": [
+  "Download snow-shot-mini-1.9.7-windows-x64-online.exe from GitHub releases (mg-chao/snow-shot) and install/run it.",
+  "Launch Snow Shot; on first start download the required components (OCR/models — internet needed) and grant access.",
+  "Assign a capture hotkey in settings (e.g. F1 or Ctrl+Alt+S).",
+  "Press the hotkey — the screen dims; select the area (or window/full screen).",
+  "Use the toolbar: rectangle, arrow, text, blur/mosaic, undo; press OCR to read text on the image.",
+  "Save (Ctrl+S) or copy (Ctrl+C); set format/output folder and history in settings.",
+  "Optionally enable upload to hosting/cloud in plugin settings (use your own account/service) and check the link; disable auto-upload for sensitive data."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также Linux/macOS)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "100 МБ (OCR — больше)",
+  "disk": "200 МБ свободного места (OCR-модели скачиваются)",
+  "extra": "WebView2 Runtime (в Windows 11/установщике); интернет для online-компонентов/OCR и загрузки на хостинг; права администратора для установки; GPU/DirectX для захвата",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "100 MB (more for OCR)",
+  "diskEn": "200 MB free space (OCR models downloaded)",
+  "extraEn": "WebView2 Runtime (Win11/installer); internet for online components/OCR and hosting upload; admin rights for setup; GPU/DirectX for capture"
+ },
+ "shot": {"action": "keep"}
+},
+"420": {
+ "s": "Throne: кроссплатформенный GUI-клиент прокси на базе sing-box (форк Nekoray)",
+ "f": [
+  "Throne (throneproj/Throne) — бесплатный графический прокси-клиент с открытым кодом (C++/Qt, «Powered by sing-box»), кроссплатформенный (Windows, Linux, macOS) и представляющий собой развитие проекта Nekoray: единый интерфейс для управления прокси-профилями и ядром sing-box (VLESS/Reality, VMess, Trojan, Shadowsocks, Hysteria2, TUIC, WireGuard и др.).",
+  "Возможности: профили подписок (URL подписки, обновление), ручное добавление серверов, группы/тесты задержки (URL test), маршрутизация (правила для доменов/IP/приложений — direct/proxy/block), системный прокси/TUN-режим, DNS-настройки, логи и статистика трафика, а также импорт из ссылок vless://, vmess://, trojan://, ss:// и QR-кодов.",
+  "Throne бесплатен (GPL-3.0), работает на Windows 10/11 x64 (Throne-1.4.7-windows-universal-installer.exe), Linux, macOS. Полезен пользователям, которым нужен один лёгкий GUI-клиент sing-box для управления подписками и маршрутизацией трафика (работа, удалённые серверы, приватность). Требует собственных серверов/подписок (Throne не предоставляет VPN-серверы) и соблюдения местных законов; не используйте для незаконной деятельности."
+ ],
+ "g": [
+  "Скачайте Throne-1.4.7-windows-universal-installer.exe со страницы релизов GitHub (throneproj/Throne) и установите.",
+  "Запустите Throne; при первом старте согласитесь с базовыми настройками (или откройте «Preferences → Core» — ядро sing-box встроено).",
+  "Добавьте профили: «Program → Add profile from clipboard» (вставьте vless://, vmess://, trojan://, ss:// или ссылку подписки) либо «Profiles → New → Subscription» (URL подписки).",
+  "Если используете подписку: «Update subscription» — профили загрузятся; выберите активный профиль (Set as active).",
+  "Проверьте задержку: правый клик по группе → «Test/URL Test»; отсортируйте серверы по пингу.",
+  "Включите режим: «System Proxy → Set system proxy» (или TUN-режим в настройках, если нужно для всех приложений); выберите «VPN/TUN mode» при необходимости.",
+  "Настройте маршрутизацию: «Routing → Rules» (bypass/block для доменов/IP/приложений) и DNS в «Preferences → DNS»; проверьте лог/соединения («Connections») и отключите прокси после работы при необходимости."
+ ],
+ "es": "Throne: cross-platform proxy GUI client powered by sing-box (Nekoray fork)",
+ "ef": [
+  "Throne (throneproj/Throne) is a free open-source graphical proxy client (C++/Qt, «Powered by sing-box»), cross-platform (Windows, Linux, macOS) and a continuation of Nekoray: one UI to manage proxy profiles and the sing-box core (VLESS/Reality, VMess, Trojan, Shadowsocks, Hysteria2, TUIC, WireGuard etc.).",
+  "Features: subscription profiles (URL, update), manual servers, groups/URL test latency checks, routing rules (domains/IP/apps — direct/proxy/block), system proxy/TUN mode, DNS settings, logs and traffic stats, import from vless://, vmess://, trojan://, ss:// links and QR codes.",
+  "Throne is free (GPL-3.0), runs on Windows 10/11 x64 (Throne-1.4.7-windows-universal-installer.exe), Linux, macOS. Useful for users wanting a light sing-box GUI for subscriptions and routing (work, remote servers, privacy). Needs your own servers/subscriptions (Throne provides none); follow local laws; no illegal activity."
+ ],
+ "eg": [
+  "Download Throne-1.4.7-windows-universal-installer.exe from GitHub releases (throneproj/Throne) and install it.",
+  "Launch Throne; accept basic settings on first start (Preferences → Core — sing-box is bundled).",
+  "Add profiles: Program → Add profile from clipboard (paste vless://, vmess://, trojan://, ss:// or a subscription link) or Profiles → New → Subscription.",
+  "For subscriptions press Update subscription; pick the active profile (Set as active).",
+  "Check latency: right-click the group → Test/URL Test; sort by ping.",
+  "Enable the mode: System Proxy → Set system proxy (or TUN mode in settings for all apps).",
+  "Configure routing (Routing → Rules: bypass/block domains/IP/apps) and DNS (Preferences → DNS); check Connections log and disable the proxy when not needed."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также Linux/macOS)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "128 МБ (рекомендуется 256 МБ в TUN-режиме)",
+  "disk": "100 МБ свободного места",
+  "extra": "Свои прокси-серверы/подписки (VLESS/VMess/Trojan/SS/Hysteria2 и др.); интернет; права администратора для TUN-режима/установки; согласие с местными законами и правилами сети",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "128 MB (256 MB recommended in TUN mode)",
+  "diskEn": "100 MB free space",
+  "extraEn": "Your own proxy servers/subscriptions (VLESS/VMess/Trojan/SS/Hysteria2 etc.); internet; admin rights for TUN mode/setup; obey local laws and network rules"
+ },
+ "shot": {"action": "keep"}
+}
+}

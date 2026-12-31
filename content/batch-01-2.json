@@ -1,0 +1,1123 @@
+{
+"29": {
+ "s": "Редактор калибровок ЭБУ с готовой базой карт и автоматическим поиском",
+ "f": [
+  "ECM Titanium 1.61 — редактор прошивок ЭБУ с обширной базой готовых карт (более 26 000 описаний драйверов): Bosch, Siemens, Delphi, Denso, Marelli, Magneti, Mitsubishi. Программа находит карты в считанном BIN-файле, подписывает оси, показывает 2D/3D-графики и позволяет править топливо, зажигание, наддув, EGR, DPF, лимитеры и другие калибровки.",
+  "В отличие от «пустых» hex-редакторов, ECM Titanium сразу подставляет названия карт и их размерности, пересчитывает контрольные суммы и сравнивает сток с тюнингом. Есть ручной режим создания карт, экспорт изменений и совместимость с популярными загрузчиками (KESS, PCMflash, BitBox).",
+  "Программа востребована у чип-тюнеров начального и среднего уровня: не требует глубоких знаний ассемблера, даёт понятный интерфейс и проверенные драйверы. Для работы нужен лицензионный ключ и, как всегда при тюнинге, сохранённый оригинал прошивки."
+ ],
+ "g": [
+  "Установите ECM Titanium 1.61 и запустите от имени администратора; проверьте наличие ключа/лицензии в меню Help → License.",
+  "Откройте считанный BIN-файл: File → Open, выберите драйвер ЭБУ (или нажмите Auto-detect).",
+  "Просмотрите список карт: дважды щёлкните по нужной (топливо, момент, буст, EGR), изучите 3D-график.",
+  "Отредактируйте значения или множители, при необходимости добавьте смещение ко всей карте.",
+  "Проверьте контрольные суммы (Checksum), сохраните модифицированный файл через File → Save as.",
+  "Сравните сток и результат в режиме сравнения, затем запишите файл загрузчиком."
+ ],
+ "es": "ECU calibration editor with a ready map database and automatic map search",
+ "ef": [
+  "ECM Titanium 1.61 is an ECU firmware editor with an extensive ready map database (over 26,000 driver descriptions): Bosch, Siemens, Delphi, Denso, Marelli, Magneti, Mitsubishi. It finds maps in a read BIN file, labels axes, displays 2D/3D graphs and lets you edit fuel, ignition, boost, EGR, DPF, limiters and other calibrations.",
+  "Unlike bare hex editors, ECM Titanium substitutes map names and units, recalculates checksums and compares stock with tuned files. It offers manual map creation, change export and compatibility with popular bootloaders (KESS, PCMflash, BitBox).",
+  "The program is popular among beginner and mid-level chip tuners: it needs no assembly skills, has a clear interface and tested drivers. A licence key is required, and as always with tuning, keep the original firmware."
+ ],
+ "eg": [
+  "Install ECM Titanium 1.61 and run it as administrator; check the key/licence in Help → License.",
+  "Open the read BIN via File → Open and choose the ECU driver (or press Auto-detect).",
+  "Browse the map list: double-click the required one (fuel, torque, boost, EGR) and study its 3D graph.",
+  "Edit values or multipliers and optionally apply an offset to the whole map.",
+  "Verify checksums and save the modified file via File → Save as.",
+  "Compare stock and result, then write the file with the bootloader."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x86/x64",
+  "cpu": "2-ядерный 1,8 ГГц и выше",
+  "ram": "2 ГБ (рекомендуется 4 ГБ)",
+  "disk": "500 МБ свободного места",
+  "extra": "Лицензионный ключ ECM Titanium; DirectX 9+; загрузчик для чтения/записи ЭБУ",
+  "cpuEn": "Dual-core 1.8 GHz or faster",
+  "ramEn": "2 GB (4 GB recommended)",
+  "diskEn": "500 MB free space",
+  "extraEn": "ECM Titanium licence key; DirectX 9+; ECU bootloader for reading/writing"
+ },
+ "shot": {"action": "keep"}
+},
+"30": {
+ "s": "Флешер ЭБУ для отечественных и импортных автомобилей через COM, USB и J2534",
+ "f": [
+  "CombiLoader 2.16 — российский загрузчик прошивок, заточенный под отечественные автомобили (ВАЗ, УАЗ, ГАЗ, ЗАЗ, Renault/Dacia, Hyundai/Kia) и популярные импортные ЭБУ. Он читает и записывает Flash и EEPROM через адаптеры ChipTuningPRO, COM/USB (J2534, K-Line, CAN, OpenPort).",
+  "Программа поддерживает модули Bosch M7.9.7/ME17/EDC16, Continental SIM2K, ЯНВАРЬ 5.1/7.2, Микас, VS-5, М74/М86/М75, Sirius, SID и др., а также режимы чтения, записи, восстановления и стирания ошибок. Есть проверка контрольных сумм, автоподбор модуля по идентификатору и работа с виртуальными приборами.",
+  "CombiLoader ценят за скорость, стабильность и подробную базу по отечественным ЭБУ. Для настольной работы используется переходник/шнур по схеме разъёма блока; перед записью обязательно сохраняйте сток и EEPROM и держите питание стабильным."
+ ],
+ "g": [
+  "Установите CombiLoader 2.16 и драйверы USB-адаптера (J2534, COM-порт, ChipTuningPRO).",
+  "В настройках выберите тип интерфейса, номер COM-порта и скорость.",
+  "Подключите адаптер к ОБД2 или к ЭБУ на столе по схеме выбранного авто/модуля.",
+  "Нажмите «Обновить» — программа определит ЭБУ и версию софта; выберите нужный модуль.",
+  "Считайте Flash и EEPROM, сохраните архив (сток) через «Сохранить как».",
+  "Откройте тюнинг-файл, нажмите «Записать» и дождитесь завершения записи.",
+  "Выключите/включите зажигание, проверьте ошибки и работу двигателя."
+ ],
+ "es": "ECU flasher for domestic and imported cars over COM, USB and J2534",
+ "ef": [
+  "CombiLoader 2.16 is a Russian firmware bootloader focused on domestic cars (Lada, UAZ, GAZ, ZAZ, Renault/Dacia, Hyundai/Kia) and popular imported ECUs. It reads and writes Flash and EEPROM via ChipTuningPRO, COM/USB, J2534, K-Line, CAN and OpenPort adapters.",
+  "The program supports Bosch M7.9.7/ME17/EDC16, Continental SIM2K, YANVAR 5.1/7.2, MIKAS, VS-5, M74/M86/M75, Sirius, SID and more, with read, write, recovery and clear-fault modes. It offers checksum verification, module auto-detection by identifier and virtual device support.",
+  "CombiLoader is valued for speed, stability and detailed domestic ECU coverage. Bench work uses an adapter wired to the ECU connector; always back up the stock file and EEPROM and keep power stable before writing."
+ ],
+ "eg": [
+  "Install CombiLoader 2.16 and the USB adapter drivers (J2534, COM port, ChipTuningPRO).",
+  "In settings choose the interface type, COM port and speed.",
+  "Connect the adapter to OBD2 or to the ECU on the bench per the car/module wiring.",
+  "Press Refresh to detect the ECU and software version, then choose the module.",
+  "Read Flash and EEPROM and save the stock archive via Save As.",
+  "Open the tuned file, press Write and wait for completion.",
+  "Cycle the ignition and check faults and engine operation."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x86/x64",
+  "cpu": "1-ядерный 1,5 ГГц и выше",
+  "ram": "1 ГБ (рекомендуется 2 ГБ)",
+  "disk": "200 МБ свободного места",
+  "extra": "Адаптер J2534/COM (ChipTuningPRO, OpenPort, Scanmatik, K-Line/CAN) и драйвер; стабилизированный блок питания 13,8 В",
+  "cpuEn": "1-core 1.5 GHz or faster",
+  "ramEn": "1 GB (2 GB recommended)",
+  "diskEn": "200 MB free space",
+  "extraEn": "J2534/COM adapter (ChipTuningPRO, OpenPort, Scanmatik, K-Line/CAN) with driver; stabilized 13.8 V power supply"
+ },
+ "shot": {"action": "keep"}
+},
+"31": {
+ "s": "Загрузчик прошивок Kefico, Siemens, Bosch и Delphi для корейских, европейских и отечественных авто",
+ "f": [
+  "ChipLoader NG (2.35) — загрузчик прошивок ЭБУ с поддержкой Kefico, Siemens/Continental, Bosch, Delphi, Абит, МИКАС, Январь и других блоков. Он читает и пишет Flash и EEPROM через адаптеры ChipTuningPRO, DiS, J2534 (OpenPort, Scanmatik), K-Line и CAN.",
+  "Ключевые возможности — автоматическое определение блока и ПО по идентификатору, чтение/запись в несколько режимов, проверка и пересчёт контрольных сумм, восстановление после сбоя записи, работа с виртуальными приборами. ChipLoader часто обновляется и добавляет свежие модули.",
+  "Программа удобна для работы с Hyundai/Kia (Kefico), Chevrolet/Daewoo, Volkswagen/Audi, ВАЗ/УАЗ и коммерческим транспортом. Требует лицензии (ключ) и стабильного питания; перед любыми изменениями сохраняйте полный сток и EEPROM."
+ ],
+ "g": [
+  "Установите ChipLoader NG 2.35, запустите от имени администратора и подключите USB-ключ лицензии.",
+  "Выберите интерфейс (COM/J2534) и адаптер в настройках, проверьте связь кнопкой «Тест».",
+  "Подключите адаптер к автомобилю (OBD2) или ЭБУ на столе; включите зажигание.",
+  "Нажмите «Читать» — программа определит ЭБУ и версию, выберите модуль и сохраните сток.",
+  "Откройте подготовленный тюнинг-файл, нажмите «Записать» и дождитесь окончания.",
+  "После записи выключите зажигание на 10–15 секунд, затем проверьте ошибки и двигатель."
+ ],
+ "es": "Firmware bootloader for Kefico, Siemens, Bosch and Delphi ECUs on Korean, European and domestic cars",
+ "ef": [
+  "ChipLoader NG (2.35) is an ECU firmware bootloader supporting Kefico, Siemens/Continental, Bosch, Delphi, ABIТ, MIKAS, YANVAR and other modules. It reads and writes Flash and EEPROM via ChipTuningPRO, DiS, J2534 (OpenPort, Scanmatik), K-Line and CAN adapters.",
+  "Key features include automatic module and software detection by identifier, multi-mode read/write, checksum verification and correction, recovery after a failed write and virtual device support. ChipLoader is updated frequently with new modules.",
+  "The program suits Hyundai/Kia (Kefico), Chevrolet/Daewoo, Volkswagen/Audi, Lada/UAZ and commercial vehicles. It needs a licence key and stable power; always save the full stock file and EEPROM before changes."
+ ],
+ "eg": [
+  "Install ChipLoader NG 2.35, run it as administrator and plug in the licence USB key.",
+  "Select the interface (COM/J2534) and adapter in settings and test the link.",
+  "Connect the adapter to the car (OBD2) or ECU on the bench and switch on the ignition.",
+  "Press Read: the program detects the ECU and version; select the module and save the stock file.",
+  "Open the tuned file, press Write and wait for completion.",
+  "Switch off the ignition for 10–15 seconds, then check faults and the engine."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x86/x64",
+  "cpu": "1-ядерный 1,5 ГГц и выше",
+  "ram": "1 ГБ (рекомендуется 2 ГБ)",
+  "disk": "200 МБ свободного места",
+  "extra": "USB-ключ лицензии ChipLoader; адаптер J2534/COM (OpenPort, Scanmatik, ChipTuningPRO) и драйвер",
+  "cpuEn": "1-core 1.5 GHz or faster",
+  "ramEn": "1 GB (2 GB recommended)",
+  "diskEn": "200 MB free space",
+  "extraEn": "ChipLoader licence USB key; J2534/COM adapter (OpenPort, Scanmatik, ChipTuningPRO) with driver"
+ },
+ "shot": {"action": "keep"}
+},
+"35": {
+ "s": "Дилерская диагностика Peugeot и Citroen через адаптер Lexia 3 с базой DiagBox",
+ "f": [
+  "DiagBox 9.150 — дилерская диагностическая программа PSA Peugeot Citroen (также DS и Opel частично). Она выполняет глобальный тест блоков, читает и удаляет ошибки, показывает живые параметры, проводит активные тесты, адаптации, кодирование, привязку ключей и сброс сервисных интервалов.",
+  "Программа работает через фирменный интерфейс Lexia 3 (Xiaomi/Actia) с драйвером, а также через совместимые J2534-адаптеры. Внутри есть тест-планы, электросхемы, описания кодов, процедуры инициализации ECU и база данных по моделям с 1990-х до 2020-х годов.",
+  "DiagBox выбирают из-за полного доступа к заводским функциям PSA: замена BSI, привязка ключей и чипов, отключение SCR/AdBlue, программирование блоков. Требует Windows x86 (или настройки совместимости), отключения Защитника и правильной установки драйвера Lexia."
+ ],
+ "g": [
+  "Установите драйвер Lexia 3 (USB) и подключите адаптер к ПК — в Диспетчере устройств должен появиться порт ACTIA.",
+  "Запустите установку DiagBox 9.150 от имени администратора (Win7/10 x86 или в режиме совместимости), отключив Защитник.",
+  "Запустите DiagBox, выберите марку Peugeot/Citroen/DS и введите VIN или модель/год.",
+  "Подключите адаптер к OBD2 и включите зажигание; DiagBox выполнит глобальный тест блоков.",
+  "Откройте блок (BSI, ECM, ABS, Airbag), читайте ошибки и параметры, выполняйте тесты и адаптации.",
+  "Для привязки ключей/кодирования следуйте тест-плану и сохраняйте резервные копии конфигураций.",
+  "После изменений удалите ошибки и проверьте работу систем на заведённом двигателе."
+ ],
+ "es": "Dealer diagnostics for Peugeot and Citroen through a Lexia 3 adapter with the DiagBox database",
+ "ef": [
+  "DiagBox 9.150 is the PSA Peugeot Citroen dealer diagnostic program (also DS and partly Opel). It runs a global module test, reads and clears faults, shows live parameters, performs active tests, adaptations, coding, key matching and service reset.",
+  "The program works with the genuine Lexia 3 interface and its driver, as well as compatible J2534 adapters. It includes test plans, wiring diagrams, fault descriptions, ECU initialization procedures and model coverage from the 1990s to the 2020s.",
+  "DiagBox is chosen for full access to PSA factory functions: BSI replacement, key and transponder matching, SCR/AdBlue disabling, module programming. It needs 32-bit Windows (or compatibility mode), disabled Defender and careful Lexia driver installation."
+ ],
+ "eg": [
+  "Install the Lexia 3 USB driver and connect the adapter; an ACTIA port should appear in Device Manager.",
+  "Run the DiagBox 9.150 installer as administrator (Win7/10 x86 or compatibility mode) with Defender disabled.",
+  "Start DiagBox, select Peugeot/Citroen/DS and enter the VIN or model/year.",
+  "Connect the adapter to OBD2, switch on the ignition and let DiagBox run the global module test.",
+  "Open a module (BSI, ECM, ABS, Airbag), read faults and live data, run tests and adaptations.",
+  "For key matching/coding follow the test plan and back up configurations.",
+  "Clear faults and verify systems on a running engine."
+ ],
+ "spec": {
+  "os": "Windows 7 / 10",
+  "bit": "x86/x64",
+  "cpu": "2-ядерный 1,8 ГГц и выше",
+  "ram": "4 ГБ",
+  "disk": "15 ГБ свободного места",
+  "extra": "Адаптер Lexia 3 с драйвером ACTIA (или совместимый J2534); .NET Framework 4.x, отключённый Защитник на время установки",
+  "cpuEn": "Dual-core 1.8 GHz or faster",
+  "ramEn": "4 GB",
+  "diskEn": "15 GB free space",
+  "extraEn": "Lexia 3 adapter with ACTIA driver (or compatible J2534); .NET Framework 4.x, Defender disabled during setup"
+ },
+ "shot": {"action": "keep"}
+},
+"37": {
+ "s": "Официальный каталог запчастей VAG с подбором по VIN и схемами узлов",
+ "f": [
+  "ETKA 8.5 — электронный каталог Volkswagen Group (VW, Audi, Skoda, Seat, Porsche, коммерческий транспорт), который позволяет подбирать оригинальные запчасти по VIN, модели, году или номеру детали. Он показывает схемы разборки узлов, аналоги, цены, замены и применимость деталей к конкретным комплектациям.",
+  "В базе собраны данные по всем современным платформам, есть поиск по рисунку и номеру, формирование заказа и экспорт списков. ETKA полезна мастерам, автомагазинам и владельцам, которые хотят точно знать артикул детали и не переплачивать за «похожую» замену.",
+  "Для установки нужна Windows 7–11, несколько гигабайт базы и стандартный набор зависимостей (SQL Server Compact/2012, .NET). Настройка идёт через конфигуратор (марки, язык, регион) и универсальный ключ активации."
+ ],
+ "g": [
+  "Распакуйте архивы ETKA 8.5 (программа + базы данных марок) на диск с 20+ ГБ свободного места.",
+  "Установите необходимые компоненты: .NET Framework 3.5/4.x и SQL Server (из папки Prerequisites).",
+  "Запустите установку ETKA, затем импортируйте базы нужных марок через менеджер каталогов.",
+  "Запустите ETKAData/ETKA и активируйте сборку (ключ или патч из архива по инструкции релиза).",
+  "В окне входа выберите марку (например, VW или Audi) и регион.",
+  "Введите VIN в поле поиска или вручную выберите модель, год и узел — программа покажет схему.",
+  "Щёлкните по номеру на схеме для просмотра детали, аналогов и количества; сформируйте список заказа."
+ ],
+ "es": "Official VAG parts catalog with VIN-based lookup and exploded diagrams",
+ "ef": [
+  "ETKA 8.5 is the Volkswagen Group electronic parts catalog (VW, Audi, Skoda, Seat, Porsche, commercial vehicles) for picking genuine parts by VIN, model, year or part number. It shows exploded diagrams, analogues, prices, replacements and fitment to specific equipment.",
+  "The database covers all modern platforms, offers search by drawing or number, order lists and exports. ETKA helps workshops, parts shops and owners know the exact part number and avoid paying for a wrong analogue.",
+  "Installation needs Windows 7–11, several gigabytes of database and standard dependencies (SQL Server Compact/2012, .NET). Configuration goes through the setup tool (brands, language, region) and a universal activation key."
+ ],
+ "eg": [
+  "Unpack the ETKA 8.5 archives (program + brand databases) to a drive with 20+ GB free.",
+  "Install the prerequisites: .NET Framework 3.5/4.x and SQL Server from the Prerequisites folder.",
+  "Run the ETKA installer, then import the required brand databases via the catalog manager.",
+  "Start ETKAData/ETKA and activate the build (key or patch from the archive per the release notes).",
+  "At the login window choose the brand (e.g. VW or Audi) and region.",
+  "Enter the VIN in the search box or select model, year and assembly manually — the diagram appears.",
+  "Click a number on the diagram to view the part, analogues and quantity; build the order list."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x86/x64",
+  "cpu": "2-ядерный 2 ГГц и выше",
+  "ram": "4 ГБ (рекомендуется 8 ГБ)",
+  "disk": "20 ГБ свободного места",
+  "extra": ".NET Framework 3.5/4.x, Microsoft SQL Server (Express/2012), Visual C++ 2008-2015; права администратора",
+  "cpuEn": "Dual-core 2 GHz or faster",
+  "ramEn": "4 GB (8 GB recommended)",
+  "diskEn": "20 GB free space",
+  "extraEn": ".NET Framework 3.5/4.x, Microsoft SQL Server (Express/2012), Visual C++ 2008-2015; administrator rights"
+ },
+ "shot": {"action": "keep"}
+},
+"39": {
+ "s": "Кодирование блоков, привязка ключей и сброс Airbag для Renault и Dacia",
+ "f": [
+  "RenoLink 2.11 — утилита для работы с блоками Renault и Dacia: кодирование ЭБУ и UCH, сброс и чтение Airbag (SRS), привязка ключей и карт, восстановление после аварий, чтение логинов и PIN-кодов, пересчёт EEPROM.",
+  "Программа работает через адаптеры Renault CAN Clip, ELM327 (для части функций) и J2534. Она полезна владельцам и мастерам при ремонте после ДТП, замене ключей, замене блоков UCH/EMS, сбросе ошибок SRS и настройке сервисных функций.",
+  "RenoLink имеет простой интерфейс на русском и английском, встроенные подсказки по подключению и резервное копирование перед изменением EEPROM. Перед любыми операциями с Airbag обязательно отключайте аккумулятор и сохраняйте дамп блока."
+ ],
+ "g": [
+  "Установите RenoLink 2.11 и подключите адаптер (CAN Clip или J2534) к ПК и к OBD2 автомобиля.",
+  "Включите зажигание (для Airbag — зажигание, для ключей — по подсказке программы).",
+  "Запустите RenoLink, выберите модель и раздел: Airbag, иммобилайзер/ключи, UCH, EMS.",
+  "Считайте данные блока и сохраните резервную копию EEPROM до любых изменений.",
+  "Выполните нужную операцию (сброс Crash, привязка ключа, кодирование) по шагам мастера.",
+  "После завершения выключите зажигание на 30 секунд, запустите двигатель и проверьте ошибки."
+ ],
+ "es": "Module coding, key matching and Airbag reset for Renault and Dacia",
+ "ef": [
+  "RenoLink 2.11 is a utility for Renault and Dacia modules: ECU and UCH coding, Airbag (SRS) reset and reading, key and card matching, crash recovery, login/PIN reading and EEPROM recalculation.",
+  "The program works through Renault CAN Clip, ELM327 (for some functions) and J2534 adapters. It helps owners and workshops after an accident, with key replacement, UCH/EMS replacement, SRS fault clearing and service function setup.",
+  "RenoLink has a simple Russian/English interface, built-in wiring hints and EEPROM backup before changes. Before any Airbag work always disconnect the battery and save the module dump."
+ ],
+ "eg": [
+  "Install RenoLink 2.11 and connect the adapter (CAN Clip or J2534) to the PC and OBD2.",
+  "Switch on the ignition (for Airbag — ignition on, for keys — as prompted).",
+  "Start RenoLink, choose the model and section: Airbag, immobilizer/keys, UCH, EMS.",
+  "Read the module data and save an EEPROM backup before any change.",
+  "Perform the required operation (crash reset, key matching, coding) using the wizard.",
+  "Switch off the ignition for 30 seconds, start the engine and check faults."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x86/x64",
+  "cpu": "1-ядерный 1,5 ГГц и выше",
+  "ram": "2 ГБ",
+  "disk": "200 МБ свободного места",
+  "extra": "Адаптер Renault CAN Clip или J2534/ELM327 с драйвером; .NET Framework 4.x",
+  "cpuEn": "1-core 1.5 GHz or faster",
+  "ramEn": "2 GB",
+  "diskEn": "200 MB free space",
+  "extraEn": "Renault CAN Clip or J2534/ELM327 adapter with driver; .NET Framework 4.x"
+ },
+ "shot": {"action": "keep"}
+},
+"40": {
+ "s": "Сборник драйверов J2534 PassThru для всех популярных диагностических адаптеров",
+ "f": [
+  "PassThru J2534 Driver Pack All-in-One (2025.1) — удобный набор официальных драйверов и DLL интерфейса SAE J2534 для популярных адаптеров: Tactrix OpenPort 2.0, Scanmatik 2 PRO, Chipsoft Mid/Pro/Lite, VXDIAG, Mini VCI, Mongoose, Toyota, Honda, GM и других.",
+  "Пакет избавляет от поиска драйверов по сайтам производителей: каждый ставится в отдельную папку с понятным описанием и утилитой проверки. Поддерживаются Windows 7/8/10/11 x86 и x64, а также возможность установки только нужного драйвера.",
+  "J2534 DLL нужны для ODIS, Techstream, Xentry PassThru, Ford IDS, Mazda IDS, Subaru SSM, Honda HDS, PCMflash, BitBox и десятков других программ. Набор удобен при настройке рабочего ноутбука диагноста с нуля."
+ ],
+ "g": [
+  "Распакуйте архив в отдельную папку (например, C:\\J2534) и откройте README.txt со списком драйверов.",
+  "Запустите install_all.bat или устанавливайте нужные драйверы по одному из папок (Scanmatik, OpenPort, Chipsoft и т.д.).",
+  "Подключите адаптер к USB и проверьте его в Диспетчере устройств (должно быть без восклицательных знаков).",
+  "Запомните путь к DLL выбранного адаптера — он нужен для настроек программ (ODIS, Techstream, PCMflash).",
+  "Запустите утилиту проверки J2534 (J2534 Tool/Scanmatik) и убедитесь, что адаптер определяется и открывает канал.",
+  "В целевой программе выберите соответствующий J2534-интерфейс и проверьте связь с автомобилем.",
+  "При смене адаптера повторите установку драйвера и перезагрузите ПК, если требуется."
+ ],
+ "es": "All-in-one collection of J2534 PassThru drivers for popular diagnostic adapters",
+ "ef": [
+  "PassThru J2534 Driver Pack All-in-One (2025.1) is a handy set of official SAE J2534 drivers and DLLs for popular adapters: Tactrix OpenPort 2.0, Scanmatik 2 PRO, Chipsoft Mid/Pro/Lite, VXDIAG, Mini VCI, Mongoose, Toyota, Honda, GM and others.",
+  "The pack saves hunting drivers on vendor websites: each installs into its own folder with clear notes and a check utility. Windows 7/8/10/11 x86 and x64 are supported and you can install only the driver you need.",
+  "J2534 DLLs are required by ODIS, Techstream, Xentry PassThru, Ford IDS, Mazda IDS, Subaru SSM, Honda HDS, PCMflash, BitBox and dozens of other tools. The pack is ideal when setting up a diagnostician's laptop from scratch."
+ ],
+ "eg": [
+  "Unpack the archive into a separate folder (e.g. C:\\J2534) and open README.txt with the driver list.",
+  "Run install_all.bat or install the needed drivers one by one from their folders (Scanmatik, OpenPort, Chipsoft etc.).",
+  "Plug the adapter into USB and check Device Manager (no warning icons).",
+  "Note the DLL path of your adapter — it is needed in software settings (ODIS, Techstream, PCMflash).",
+  "Run a J2534 check utility (J2534 Tool/Scanmatik) and confirm the adapter opens a channel.",
+  "In the target program select the matching J2534 interface and test vehicle communication.",
+  "When switching adapters reinstall the driver and reboot if required."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x86/x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "512 МБ",
+  "disk": "300 МБ свободного места",
+  "extra": "Установленный J2534-адаптер с USB-кабелем; права администратора",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "512 MB",
+  "diskEn": "300 MB free space",
+  "extraEn": "A J2534 adapter with USB cable; administrator rights"
+ },
+ "shot": {"action": "keep"}
+},
+"41": {
+ "s": "Бесплатная утилита тонкой настройки интерфейса, оформления и скрытых функций Windows",
+ "f": [
+  "Winaero Tweaker 1.65 — бесплатная портативная утилита для тонкой настройки Windows 7, 8.1, 10 и 11. Она собирает в одном окне сотни параметров, которые нельзя изменить через стандартную панель: поведение Проводника, контекстное меню, шрифты, значки, панель задач, обновления, телеметрию, UAC и многое другое.",
+  "Утилита позволяет отключить рекламные и рекомендательные блоки, вернуть классическое контекстное меню Windows 11, убрать «Cortana» и виджеты, настроить скорость анимаций, прозрачность, размеры шрифтов и скрытые настройки Edge. Каждое изменение можно откатить кнопкой Reset.",
+  "Winaero Tweaker не требует установки, работает от имени администратора, не содержит рекламы и поддерживает русский язык (частично). Перед массовыми изменениями полезно создать точку восстановления — утилита меняет реестр."
+ ],
+ "g": [
+  "Распакуйте архив и запустите WinaeroTweaker.exe от имени администратора.",
+  "На главной странице просмотрите категории: Appearance, Windows 10/11, Desktop, Taskbar, Context Menu, Privacy.",
+  "Найдите нужную настройку через поиск (строка Search) — например, «Windows 11 context menu» или «Start menu».",
+  "Измените значение и нажмите Apply/Change; при необходимости нажмите «Restart Explorer» для применения.",
+  "Создайте точку восстановления (Options → Create restore point) до больших изменений.",
+  "Для отката конкретного параметра нажмите Reset to default в его карточке.",
+  "После настройки перезагрузите компьютер, чтобы все изменения вступили в силу."
+ ],
+ "es": "Free tweaking tool for Windows interface, look and hidden settings",
+ "ef": [
+  "Winaero Tweaker 1.65 is a free portable utility for fine-tuning Windows 7, 8.1, 10 and 11. It brings together hundreds of settings unavailable in the standard Control Panel: Explorer behaviour, context menus, fonts, icons, taskbar, updates, telemetry, UAC and more.",
+  "The tool can disable ads and recommendations, restore the classic Windows 11 context menu, remove Cortana and widgets, tune animation speed, transparency, font sizes and hidden Edge options. Every change can be reverted with the Reset button.",
+  "Winaero Tweaker needs no installation, runs as administrator, is ad-free and partially translated to Russian. Creating a restore point before bulk changes is wise because the tool edits the registry."
+ ],
+ "eg": [
+  "Unpack the archive and run WinaeroTweaker.exe as administrator.",
+  "Browse the categories on the main page: Appearance, Windows 10/11, Desktop, Taskbar, Context Menu, Privacy.",
+  "Find the setting via the Search box, e.g. Windows 11 context menu or Start menu.",
+  "Change the value and press Apply/Change; press Restart Explorer to apply if needed.",
+  "Create a restore point (Options → Create restore point) before large changes.",
+  "To revert a single option press Reset to default on its card.",
+  "Reboot after tweaking so all changes take effect."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "512 МБ",
+  "disk": "20 МБ свободного места",
+  "extra": ".NET Framework 4.x; права администратора",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "512 MB",
+  "diskEn": "20 MB free space",
+  "extraEn": ".NET Framework 4.x; administrator rights"
+ },
+ "shot": {"action": "keep"}
+},
+"42": {
+ "s": "Автоматический поиск, установка и обновление драйверов устройств без интернета",
+ "f": [
+  "Snappy Driver Installer (SDI) — бесплатная программа для установки и обновления драйверов Windows. Она умеет определять отсутствующие драйверы по ID оборудования и подбирать их из локальных или скачанных баз, а также обновлять уже установленные версии.",
+  "SDI работает офлайн (есть версии Origin с полным набором драйверов и Lite с загрузкой по сети), поддерживает Windows XP–11 x86/x64, создаёт точку восстановления перед установкой, индексирует базы и показывает сравнение версий драйверов. Есть портативный режим с флешки.",
+  "Программа полезна после переустановки Windows, при отсутствии драйверов Wi-Fi, USB, чипсета или видеокарты. Как и с любым драйвер-паком, лучше выбирать драйверы от производителя и делать резервную копию системы перед массовой установкой."
+ ],
+ "g": [
+  "Скачайте SDI (Lite или полный набор) и распакуйте в папку или на флешку; запустите SDI_x64_Rxxx.exe от имени администратора.",
+  "Дождитесь индексации: программа покажет список устройств, для которых нет драйверов или есть обновления.",
+  "При необходимости включите в настройках создание точки восстановления и исключение нестабильных пакетов.",
+  "Отметьте нужные устройства (или «Выбрать все» → «Установка»).",
+  "Нажмите «Установить» и дождитесь завершения; при запросе перезагрузки перезагрузите ПК.",
+  "Для обновления базы используйте «Драйверпаки» → «Загрузить» или скачайте новый torrent/индекс с сайта.",
+  "Проверьте Диспетчер устройств: все устройства должны быть без жёлтых значков."
+ ],
+ "es": "Automatic driver search, installation and update without internet",
+ "ef": [
+  "Snappy Driver Installer (SDI) is a free tool for installing and updating Windows drivers. It detects missing drivers by hardware ID and matches them from local or downloaded packs, and updates already installed versions.",
+  "SDI works offline (Origin builds ship the full driver set, Lite downloads on demand), supports Windows XP–11 x86/x64, creates a restore point before install, indexes packs and compares driver versions. A portable USB mode is included.",
+  "The program is handy after reinstalling Windows or when Wi-Fi, USB, chipset or GPU drivers are missing. As with any driver pack, prefer vendor drivers and back up the system before bulk installation."
+ ],
+ "eg": [
+  "Download SDI (Lite or full pack), unpack it to a folder or USB stick and run SDI_x64_Rxxx.exe as administrator.",
+  "Wait for indexing: the list shows devices with missing or outdated drivers.",
+  "In settings enable restore point creation and exclusion of unstable packs if needed.",
+  "Tick the required devices (or Select all → Install).",
+  "Press Install and wait; reboot if prompted.",
+  "Update the index via Driverpacks → Download or grab a fresh torrent/index from the website.",
+  "Check Device Manager: no yellow warning icons should remain."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "1 ГБ (рекомендуется 2 ГБ)",
+  "disk": "200 МБ для Lite (до 20 ГБ для полного набора драйверов)",
+  "extra": "Права администратора; для полного набора — интернет или заранее скачанные драйверпаки",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "1 GB (2 GB recommended)",
+  "diskEn": "200 MB for Lite (up to 20 GB for the full driver pack)",
+  "extraEn": "Administrator rights; internet or pre-downloaded driver packs for the full set"
+ },
+ "shot": {"action": "keep"}
+},
+"43": {
+ "s": "Создание, редактирование и запись образов CD/DVD/ISO с загрузочных флешек",
+ "f": [
+  "UltraISO Premium Edition 9.7.6 — популярная программа для работы с образами дисков: создание ISO из папок и CD/DVD, редактирование содержимого образов, конвертация (ISO, BIN, NRG, MDF, IMG, CIF), монтирование в виртуальный привод и запись на болванки или USB-флешки.",
+  "В программе есть загрузочный менеджер (загрузка с CD/DVD, USB-HDD+, syslinux, grub), запись образов Windows/Linux на флешку, извлечение загрузочных секторов, работа с UDF и ISO-образами Blu-ray, а также создание мультизагрузочных сборок.",
+  "UltraISO поддерживает Windows 7–11, проста в использовании и подходит для создания загрузочных флешек с Windows, диагностических образов, резервных копий дисков. Платная версия снимает ограничение на размер образа; есть портативный вариант."
+ ],
+ "g": [
+  "Установите UltraISO (или запустите portable-версию) от имени администратора.",
+  "Для создания образа из папки: Файл → Новый → DVD/CD-образ, перетащите файлы, затем Файл → Сохранить как → ISO.",
+  "Чтобы отредактировать готовый ISO, откройте его через Файл → Открыть и меняйте файлы в окне программы.",
+  "Для записи на флешку: Самозагрузка → Записать образ жёсткого диска, выберите флешку и образ, нажмите «Записать».",
+  "Для записи на диск: Инструменты → Записать образ CD/DVD, выберите привод, скорость и нажмите «Записать».",
+  "Чтобы смонтировать образ, нажмите «Смонтировать» или Инструменты → Монтировать в виртуальный привод.",
+  "Проверьте загрузочную флешку в BIOS/UEFI (режим Legacy/UEFI) перед использованием."
+ ],
+ "es": "Creating, editing and burning CD/DVD/ISO images and bootable USB drives",
+ "ef": [
+  "UltraISO Premium Edition 9.7.6 is a popular disc image tool: creating ISO from folders and CDs/DVDs, editing image contents, converting (ISO, BIN, NRG, MDF, IMG, CIF), mounting to a virtual drive and burning to discs or USB sticks.",
+  "It includes a boot manager (CD/DVD, USB-HDD+, syslinux, grub), writing Windows/Linux images to USB, boot sector extraction, UDF and Blu-ray ISO support, and multi-boot compilation.",
+  "UltraISO supports Windows 7–11, is easy to use and suits Windows boot sticks, diagnostic images and disc backups. The paid licence removes the image size limit; a portable build is available."
+ ],
+ "eg": [
+  "Install UltraISO (or run the portable build) as administrator.",
+  "To create an image from a folder: File → New → DVD/CD image, drag the files in, then File → Save As → ISO.",
+  "To edit an ISO open it via File → Open and modify files in the window.",
+  "To write a USB stick: Bootable → Write disk image, pick the stick and image and press Write.",
+  "To burn a disc: Tools → Burn CD/DVD image, choose drive, speed and press Burn.",
+  "To mount an image press Mount or use Tools → Mount to virtual drive.",
+  "Test the bootable stick in BIOS/UEFI (Legacy/UEFI mode) before use."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x86/x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "1 ГБ",
+  "disk": "100 МБ свободного места",
+  "extra": "Права администратора для записи флешек/дисков; пишущий привод DVD или USB-флешка",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "1 GB",
+  "diskEn": "100 MB free space",
+  "extraEn": "Administrator rights for USB/disc writing; DVD burner or USB flash drive"
+ },
+ "shot": {"action": "keep"}
+},
+"44": {
+ "s": "Двухпанельный файловый менеджер с FTP, архиватором, сравнением и вкладками",
+ "f": [
+  "Total Commander 11.50 — легендарный двухпанельный файловый менеджер для Windows с поддержкой вкладок, FTP/SFTP/WebDAV-клиентом, встроенным архиватором (ZIP, RAR, 7z, TAR, GZ), просмотрщиком (Lister) с плагинами, редактором, поиском по содержимому и синхронизацией каталогов.",
+  "Программа умеет пакетно переименовывать файлы, сравнивать папки, работать с большими файлами и длинными путями, подключать плагины (FTP, WebDAV, облачные хранилища, декодеры, упаковщики), а также использовать горячие клавиши как в Norton Commander (F3, F4, F5, F6, F7, F8).",
+  "Total Commander 11.50 (x64) работает на Windows 7–11, поддерживает Unicode и тёмную тему, быстро индексирует и копирует файлы, умеет работать из portable-режима с флешки. Условно-бесплатная: после 30 дней просит регистрацию, но не блокирует работу."
+ ],
+ "g": [
+  "Скачайте установщик Total Commander 11.50 x64 (или portable-архив) и установите в удобную папку.",
+  "При первом запуске примите настройки языка и раскладки, выберите стиль клавиш (или свой).",
+  "Настройте панели: слева и справа откройте нужные диски/папки, создайте вкладки (Ctrl+T).",
+  "Подключитесь к FTP/SFTP: Ctrl+F → Новое соединение, введите хост, логин, пароль.",
+  "Для архивации выделите файлы и нажмите Alt+F5 («Упаковать») — выберите ZIP/RAR/7z.",
+  "Для синхронизации папок: Команды → Синхронизировать каталоги, отметьте направление копирования.",
+  "Включите встройку в контекстное меню при желании и сохраните настройки.",
+  "Пользуйтесь горячими клавишами: F3 просмотр, F4 правка, F5 копирование, F6 перемещение, F7 новая папка."
+ ],
+ "es": "Dual-pane file manager with FTP, built-in archiver, comparison and tabs",
+ "ef": [
+  "Total Commander 11.50 is a legendary dual-pane Windows file manager with tabs, an FTP/SFTP/WebDAV client, built-in archiver (ZIP, RAR, 7z, TAR, GZ), Lister viewer with plugins, editor, content search and directory synchronisation.",
+  "It supports batch renaming, folder comparison, large files and long paths, plugins (FTP, WebDAV, cloud storage, decoders, packers) and Norton Commander-style hotkeys (F3, F4, F5, F6, F7, F8).",
+  "Total Commander 11.50 (x64) runs on Windows 7–11, supports Unicode and a dark theme, copies files quickly and works in portable mode from a USB stick. It is shareware: after 30 days it asks for registration but keeps working."
+ ],
+ "eg": [
+  "Download the Total Commander 11.50 x64 installer (or portable archive) and install it to a folder.",
+  "On first launch accept the language and keyboard layout, pick the key scheme (or your own).",
+  "Set up panels: open drives/folders left and right and create tabs (Ctrl+T).",
+  "Connect to FTP/SFTP: Ctrl+F → New connection, enter host, login and password.",
+  "To archive select files and press Alt+F5 (Pack) and choose ZIP/RAR/7z.",
+  "To sync folders: Commands → Synchronize dirs and pick the copy direction.",
+  "Optionally integrate into the context menu and save the settings.",
+  "Use hotkeys: F3 view, F4 edit, F5 copy, F6 move, F7 new folder."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "512 МБ",
+  "disk": "100 МБ свободного места",
+  "extra": "Не требует дополнительных компонентов; для FTP/WebDAV — интернет",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "512 MB",
+  "diskEn": "100 MB free space",
+  "extraEn": "No extra components; internet for FTP/WebDAV"
+ },
+ "shot": {"action": "keep"}
+},
+"45": {
+ "s": "Единый установщик библиотек Microsoft Visual C++ и .NET Framework для Windows",
+ "f": [
+  "Visual C++ & .NET All-in-One — набор официальных распространяемых пакетов Microsoft: Visual C++ Redistributable 2005–2022 (x86 и x64), .NET Framework 2.0–4.8.1, DirectX End-User Runtime, а также вспомогательные компоненты (XNA, SQL Native Client, Universal CRT).",
+  "Пакет решает частую проблему запуска автософта и игр: ошибки «не найден MSVCP140.dll», «требуется .NET Framework 4.x», «0xc0000135» и т.п. Установщик сам определяет установленные версии и ставит только отсутствующие, поддерживая тихий режим и русский интерфейс.",
+  "Сборка полезна после чистой установки Windows или при переносе диагностического ноутбука: одним запуском закрываются зависимости ODIS, Xentry, Techstream, PCMflash, WinOLS, а также офисных и игровых программ. Все компоненты — оригинальные от Microsoft."
+ ],
+ "g": [
+  "Распакуйте архив и запустите установщик (install_all.bat / exe) от имени администратора.",
+  "Выберите компоненты: все пакеты Visual C++ (x86 и x64), .NET Framework, DirectX.",
+  "Нажмите «Установить» и дождитесь завершения — установка может занять 10–20 минут.",
+  "При запросе перезагрузки перезагрузите компьютер и запустите установщик снова для оставшихся пакетов.",
+  "Проверьте установленные версии в «Программы и компоненты» или через Панель управления → Программы.",
+  "Для тихой установки в скриптах используйте параметры /quiet /norestart у каждого установщика.",
+  "После переустановки зависимостей перезапустите программу, которая не запускалась."
+ ],
+ "es": "One-stop installer of Microsoft Visual C++ and .NET Framework libraries for Windows",
+ "ef": [
+  "Visual C++ & .NET All-in-One is a set of official Microsoft redistributables: Visual C++ Redistributable 2005–2022 (x86 and x64), .NET Framework 2.0–4.8.1, DirectX End-User Runtime and helper components (XNA, SQL Native Client, Universal CRT).",
+  "The pack solves the common problem of automotive software and games failing to start: missing MSVCP140.dll, .NET Framework 4.x required, 0xc0000135 and similar. The installer detects installed versions and adds only missing ones, with silent mode and Russian UI.",
+  "The collection is useful after a clean Windows install or when migrating a diagnostic laptop: one run closes the dependencies of ODIS, Xentry, Techstream, PCMflash, WinOLS as well as office and game apps. All components are genuine Microsoft packages."
+ ],
+ "eg": [
+  "Unpack the archive and run the installer (install_all.bat / exe) as administrator.",
+  "Select the components: all Visual C++ packages (x86 and x64), .NET Framework, DirectX.",
+  "Press Install and wait — it may take 10–20 minutes.",
+  "If prompted to reboot, restart and run the installer again for the remaining packages.",
+  "Check installed versions in Programs and Features.",
+  "For silent installs in scripts use /quiet /norestart on each installer.",
+  "After installing dependencies restart the program that failed to launch."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "1 ГБ (рекомендуется 2 ГБ)",
+  "disk": "2 ГБ свободного места",
+  "extra": "Права администратора; .NET Framework 4.x требует перезагрузки; интернет не обязателен",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "1 GB (2 GB recommended)",
+  "diskEn": "2 GB free space",
+  "extraEn": "Administrator rights; .NET Framework 4.x requires a reboot; no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"47": {
+ "s": "Кодирование скрытых функций и диагностика BMW F/G серий в интерфейсе BimmerCode/BimmerLink",
+ "f": [
+  "BimmerCode и BimmerLink — популярные приложения для кодирования и диагностики BMW F- и G-серий. BimmerCode позволяет включать скрытые функции (видео в движении, отключение старт-стоп, подсветка, память настроек, CarPlay-опции) через простой выбор опций, а BimmerLink читает ошибки, датчики и сервисные данные.",
+  "Хотя приложения изначально мобильные, на ПК их запускают через эмулятор Android (BlueStacks, LDPlayer, Nox) с USB-пробросом ENET/DCAN-адаптера или через официальную настольную версию BimmerCode Desktop. В комплекте — база кодировок для десятков моделей и экспертный режим для ручных FDL-параметров.",
+  "Такой набор удобен новичкам: понятные названия опций, автоматические резервные копии и подсказки исключают риск случайной порчи CAFD. Для экспертных изменений лучше комбинировать с E-Sys и всегда иметь бэкап исходного кодирования."
+ ],
+ "g": [
+  "Установите эмулятор Android (BlueStacks/LDPlayer) на Windows 10/11 x64 или скачайте BimmerCode Desktop.",
+  "В эмуляторе включите проброс USB (настройки → USB → подключить ENET-кабель или K+DCAN).",
+  "Установите APK BimmerCode/BimmerLink (из официального магазина или архива) в эмулятор.",
+  "Подключите адаптер к OBD2, включите зажигание и выдайте приложению доступ к USB-устройству.",
+  "В BimmerCode выберите модель и блок (например, Front Electronic Module) → отметьте нужные опции.",
+  "Нажмите «Активировать», дождитесь кодирования; приложение сохранит резервную копию.",
+  "Для диагностики запустите BimmerLink, проверьте ошибки и датчики; после изменений перезапустите зажигание."
+ ],
+ "es": "Coding hidden features and diagnosing BMW F/G series in the BimmerCode/BimmerLink interface",
+ "ef": [
+  "BimmerCode and BimmerLink are popular apps for coding and diagnostics of BMW F and G series. BimmerCode enables hidden features (video in motion, start-stop disable, lighting, memory settings, CarPlay options) by simply ticking options, while BimmerLink reads faults, sensors and service data.",
+  "Although the apps are mobile-first, on a PC they run through an Android emulator (BlueStacks, LDPlayer, Nox) with USB passthrough of an ENET/DCAN adapter, or via the official BimmerCode Desktop. The package includes a coding database for dozens of models and an expert mode for manual FDL parameters.",
+  "The set is beginner friendly: clear option names, automatic backups and hints prevent accidental CAFD corruption. For expert changes combine it with E-Sys and always keep a backup of the original coding."
+ ],
+ "eg": [
+  "Install an Android emulator (BlueStacks/LDPlayer) on Windows 10/11 x64 or download BimmerCode Desktop.",
+  "Enable USB passthrough in the emulator (Settings → USB → connect the ENET cable or K+DCAN).",
+  "Install the BimmerCode/BimmerLink APK into the emulator.",
+  "Connect the adapter to OBD2, switch on the ignition and grant the app USB access.",
+  "In BimmerCode select the model and module (e.g. Front Electronic Module) and tick the required options.",
+  "Press Activate and wait for coding; the app saves a backup.",
+  "For diagnostics launch BimmerLink and check faults and sensors; cycle the ignition afterwards."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11",
+  "bit": "x64",
+  "cpu": "4-ядерный 2,5 ГГц и выше",
+  "ram": "8 ГБ (рекомендуется 16 ГБ)",
+  "disk": "10 ГБ свободного места",
+  "extra": "Эмулятор Android (BlueStacks/LDPlayer) с поддержкой USB; адаптер ENET или K+DCAN; виртуализация включена в BIOS",
+  "cpuEn": "Quad-core 2.5 GHz or faster",
+  "ramEn": "8 GB (16 GB recommended)",
+  "diskEn": "10 GB free space",
+  "extraEn": "Android emulator (BlueStacks/LDPlayer) with USB support; ENET or K+DCAN adapter; virtualization enabled in BIOS"
+ },
+ "shot": {"action": "hide"}
+},
+"52": {
+ "s": "Справочник по ремонту: моменты затяжки ГРМ, заправочные объёмы, электросхемы и коды ошибок",
+ "f": [
+  "Autodata 3.45 — электронный справочник для автосервисов с данными по ремонту и обслуживанию легковых автомобилей с 1990-х по 2010-е годы: схемы ГРМ с метками, моменты затяжки, заправочные объёмы (масло, ОЖ, фреон, жидкости АКПП), регламенты ТО, электросхемы и коды ошибок.",
+  "Программа имеет удобный поиск по марке, модели, году и двигателю, печать регламентов и схем, а также разделы диагностики: расположение разъёмов и предохранителей, распиновки ЭБУ, последовательности проверки датчиков. Данные представлены в виде таблиц и картинок с понятной навигацией.",
+  "Autodata полезна механикам, диагностам и владельцам, которые обслуживают машину сами. Версия 3.45 не требует интернета, работает на Windows 7–11 x86/x64; для установки нужен установщик и ключ/патч из комплекта."
+ ],
+ "g": [
+  "Смонтируйте образ или распакуйте установщик Autodata 3.45, запустите Setup.exe от имени администратора.",
+  "Установите программу в папку по умолчанию, при запросе введите серийный номер/примените патч из папки Crack.",
+  "Скопируйте файл лицензии/ключ в папку установки согласно README.txt.",
+  "Запустите Autodata с ярлыка на рабочем столе.",
+  "Выберите марку → модель → год → двигатель; перейдите в раздел Repair Times, Timing Belt, Capacities или Wiring Diagrams.",
+  "Пользуйтесь поиском по разделу (Ctrl+F) и печатью регламента.",
+  "Для обновления данных скопируйте новые файлы базы из архива, если они есть."
+ ],
+ "es": "Repair reference: timing torques, fluid capacities, wiring diagrams and fault codes",
+ "ef": [
+  "Autodata 3.45 is an electronic workshop reference covering passenger cars from the 1990s to the 2010s: timing belt diagrams with marks, tightening torques, fluid capacities (oil, coolant, refrigerant, gearbox), service schedules, wiring diagrams and fault codes.",
+  "The program searches by make, model, year and engine, prints schedules and diagrams, and includes diagnostic sections: connector and fuse locations, ECU pinouts and sensor test procedures. Data is presented as clear tables and images.",
+  "Autodata helps mechanics, diagnosticians and owners who service their cars themselves. Version 3.45 needs no internet, runs on Windows 7–11 x86/x64 and installs from the included setup and key/patch."
+ ],
+ "eg": [
+  "Mount the image or unpack the Autodata 3.45 installer and run Setup.exe as administrator.",
+  "Install to the default folder and enter the serial or apply the patch from the Crack folder when prompted.",
+  "Copy the licence/key file into the install folder as described in README.txt.",
+  "Start Autodata from the desktop shortcut.",
+  "Choose make → model → year → engine and open Repair Times, Timing Belt, Capacities or Wiring Diagrams.",
+  "Use section search (Ctrl+F) and print schedules.",
+  "If newer database files are included, copy them into the data folder."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x86/x64",
+  "cpu": "2-ядерный 2 ГГц и выше",
+  "ram": "2 ГБ (рекомендуется 4 ГБ)",
+  "disk": "5 ГБ свободного места",
+  "extra": "Установщик + ключ/патч из комплекта; Visual C++ 2005-2010; разрешение экрана 1280x720+",
+  "cpuEn": "Dual-core 2 GHz or faster",
+  "ramEn": "2 GB (4 GB recommended)",
+  "diskEn": "5 GB free space",
+  "extraEn": "Included setup + key/patch; Visual C++ 2005-2010; screen resolution 1280x720+"
+ },
+ "shot": {"action": "keep"}
+},
+"53": {
+ "s": "База HaynesPro WorkshopData: руководства по ремонту, ведомая диагностика и схемы",
+ "f": [
+  "HaynesPro WorkshopData (Vivid WorkshopData) — профессиональная ремонтная база для СТО, охватывающая легковые и лёгкие коммерческие автомобили с 1990-х по 2020-е годы. В ней собраны пошаговые руководства по разборке и ремонту, моменты затяжки, регламенты ТО, электросхемы, расположение компонентов и коды ошибок.",
+  "В отличие от Autodata, WorkshopData делает упор на подробные «ведомые» диагностические процедуры (Diagnostic Trouble Codes с деревьями проверок), технические бюллетени, а также расчёт рабочего времени по нормо-часам и оценку ремонта. Есть печать инструкций и работа с VIN-фильтром.",
+  "База распространяется офлайн на DVD/образе с установщиком и базой данных, поддерживает Windows 7–11 x86/x64. Для установки нужны компоненты Vivid и SQL-база; после установки требуется активация или ключ из комплекта."
+ ],
+ "g": [
+  "Распакуйте все части архива WorkshopData (2023) на диск с 25+ ГБ свободного места.",
+  "Запустите установщик Vivid/HaynesPro WorkshopData от имени администратора и следуйте мастеру.",
+  "Установите SQL Server/базу данных из папки с компонентами, если мастер предложит.",
+  "Скопируйте файлы активации/ключ из папки Crack в папку установки по README.",
+  "Запустите WorkshopData, войдите с логином/паролем по умолчанию (если указаны в README).",
+  "Выберите автомобиль по марке, модели, году или VIN; откройте Repair Manual, Wiring Diagrams или DTC.",
+  "Пользуйтесь поиском по разделам и кнопкой печати для сохранения регламентов."
+ ],
+ "es": "HaynesPro WorkshopData: repair manuals, guided diagnostics and wiring diagrams",
+ "ef": [
+  "HaynesPro WorkshopData (Vivid WorkshopData) is a professional workshop database covering passenger cars and light commercial vehicles from the 1990s to the 2020s. It contains step-by-step repair guides, torques, service schedules, wiring diagrams, component locations and fault codes.",
+  "Unlike Autodata, WorkshopData focuses on detailed guided diagnostics (DTCs with test trees), technical bulletins, labour-time estimation and repair costing. It supports VIN filtering and printing of instructions.",
+  "The database ships offline on DVD/image with an installer and data, supporting Windows 7–11 x86/x64. Installation needs Vivid components and an SQL database; afterwards a key or activation from the package is required."
+ ],
+ "eg": [
+  "Unpack all WorkshopData (2023) archive parts to a drive with 25+ GB free.",
+  "Run the Vivid/HaynesPro WorkshopData installer as administrator and follow the wizard.",
+  "Install SQL Server/the database from the components folder if prompted.",
+  "Copy the activation files/key from the Crack folder into the install folder per README.",
+  "Start WorkshopData and log in with the default credentials if given in README.",
+  "Select the vehicle by make, model, year or VIN and open Repair Manual, Wiring Diagrams or DTC.",
+  "Use section search and print schedules for reference."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x86/x64",
+  "cpu": "2-ядерный 2 ГГц и выше",
+  "ram": "4 ГБ (рекомендуется 8 ГБ)",
+  "disk": "25 ГБ свободного места",
+  "extra": "SQL Server Express (или встроенная БД), Visual C++ 2005-2015, .NET Framework 4.x; ключ/активация из комплекта",
+  "cpuEn": "Dual-core 2 GHz or faster",
+  "ramEn": "4 GB (8 GB recommended)",
+  "diskEn": "25 GB free space",
+  "extraEn": "SQL Server Express (or bundled DB), Visual C++ 2005-2015, .NET Framework 4.x; included key/activation"
+ },
+ "shot": {"action": "keep"}
+},
+"54": {
+ "s": "Схемы электрооборудования, расположение предохранителей и реле, ремонтные данные",
+ "f": [
+  "Tolerance Data 2009.2 — автосправочник с данными по электрооборудованию легковых автомобилей: цветные электросхемы, расположение предохранителей и реле с назначением цепей, распиновки разъёмов, описания работы систем (зарядка, зажигание, ABS, SRS, свет), а также ремонтные таблицы и коды ошибок.",
+  "Программа ориентирована на автоэлектриков и диагностов: можно быстро найти нужный предохранитель, проследить цепь от разъёма до блока, посмотреть номиналы и цвет проводов. Есть поиск по модели, году, двигателю и системе, а также печать схем и таблиц.",
+  "Версия 2009.2 охватывает автомобили 1990–2009 годов и работает автономно без интернета на Windows 7–11 x86/x64. Для установки используется установщик с образом/базой; перед правками сохраняйте исходные данные."
+ ],
+ "g": [
+  "Смонтируйте образ или распакуйте архив Tolerance Data 2009.2 и запустите установщик от имени администратора.",
+  "Установите программу в папку по умолчанию, при запросе введите ключ/примените патч из комплекта.",
+  "Запустите Tolerance Data с ярлыка; при первом запуске выберите язык и регион.",
+  "Выберите марку → модель → год → двигатель/систему.",
+  "Откройте нужный раздел: Wiring Diagrams (схемы), Fuses & Relays, Component Locations, Repair.",
+  "Используйте поиск и масштабирование схемы, при необходимости распечатайте страницу.",
+  "Для быстрого доступа к часто используемым моделям добавляйте их в избранное."
+ ],
+ "es": "Electrical wiring diagrams, fuse and relay locations and repair data",
+ "ef": [
+  "Tolerance Data 2009.2 is an automotive reference for passenger car electrics: colour wiring diagrams, fuse and relay locations with circuit descriptions, connector pinouts, system operation descriptions (charging, ignition, ABS, SRS, lighting), repair tables and fault codes.",
+  "It targets auto electricians and diagnosticians: quickly find a fuse, trace a circuit from connector to module, check ratings and wire colours. Search is by model, year, engine and system, with printing of diagrams and tables.",
+  "Version 2009.2 covers cars from 1990 to 2009, works offline on Windows 7–11 x86/x64 and installs from the included image/database. Back up the source data before editing."
+ ],
+ "eg": [
+  "Mount the image or unpack the Tolerance Data 2009.2 archive and run the installer as administrator.",
+  "Install to the default folder and enter the key/apply the patch from the package when prompted.",
+  "Start Tolerance Data from the shortcut and choose language and region on first run.",
+  "Select make → model → year → engine/system.",
+  "Open the required section: Wiring Diagrams, Fuses & Relays, Component Locations, Repair.",
+  "Use search and diagram zoom, print pages if needed.",
+  "Add frequently used models to favourites for quick access."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x86/x64",
+  "cpu": "2-ядерный 2 ГГц и выше",
+  "ram": "2 ГБ (рекомендуется 4 ГБ)",
+  "disk": "6 ГБ свободного места",
+  "extra": "Установщик + ключ/патч из комплекта; Visual C++ 2005-2010; .NET Framework 3.5",
+  "cpuEn": "Dual-core 2 GHz or faster",
+  "ramEn": "2 GB (4 GB recommended)",
+  "diskEn": "6 GB free space",
+  "extraEn": "Included setup + key/patch; Visual C++ 2005-2010; .NET Framework 3.5"
+ },
+ "shot": {"action": "hide"}
+},
+"60": {
+ "s": "Официальные драйверы и утилита настройки адаптеров Chipsoft J2534 Mid / Pro / Lite",
+ "f": [
+  "Chipsoft J2534 Mid / Pro / Lite Drivers 1.34 — официальный пакет драйверов USB и J2534 DLL для линейки адаптеров Chipsoft. После установки адаптер работает как PassThru-интерфейс в PCMflash, BitBox, WinOLS, ODIS, Xentry, Techstream, Forscan и других программах.",
+  "Утилита Chipsoft J2534 Configuration позволяет обновлять прошивку адаптера, проверять его состояние, переключать режимы (CAN/ISO/K-Line), настраивать скорость и диагностировать подключение. В комплекте — драйверы для Windows 7–11 x86 и x64.",
+  "Адаптеры Chipsoft Mid/Pro поддерживают несколько каналов CAN, K-Line, ISO-TP и J2534, подходят для работы на столе и в автомобиле. Драйвер ставится от имени администратора; после обновления прошивки адаптер может требовать переподключения."
+ ],
+ "g": [
+  "Подключите адаптер Chipsoft к USB и запустите установщик драйверов от имени администратора.",
+  "Завершите установку, при запросе подтвердите драйвер USB (Windows 10/11 — доверять издателю).",
+  "Откройте утилиту Chipsoft J2534 Configuration и убедитесь, что адаптер определён.",
+  "Нажмите Update Firmware, если доступна новая версия, и не отключайте USB до завершения.",
+  "В настройках выберите режим канала (CAN/ISO/K-Line) и скорость по требованиям вашего ПО.",
+  "В целевой программе укажите J2534 DLL Chipsoft и проверьте связь с автомобилем.",
+  "При смене прошивки или порта перезапустите утилиту и ПК при необходимости."
+ ],
+ "es": "Official drivers and configuration tool for Chipsoft J2534 Mid / Pro / Lite adapters",
+ "ef": [
+  "Chipsoft J2534 Mid / Pro / Lite Drivers 1.34 is the official USB driver and J2534 DLL package for the Chipsoft adapter family. After installation the adapter works as a PassThru interface in PCMflash, BitBox, WinOLS, ODIS, Xentry, Techstream, Forscan and other tools.",
+  "The Chipsoft J2534 Configuration utility updates adapter firmware, checks status, switches channel modes (CAN/ISO/K-Line), sets speed and tests the connection. Drivers for Windows 7–11 x86 and x64 are included.",
+  "Chipsoft Mid/Pro adapters support multiple CAN, K-Line, ISO-TP and J2534 channels and suit bench and in-car work. Install the driver as administrator; after a firmware update the adapter may need replugging."
+ ],
+ "eg": [
+  "Plug the Chipsoft adapter into USB and run the driver installer as administrator.",
+  "Finish installation and confirm the USB driver when prompted.",
+  "Open the Chipsoft J2534 Configuration utility and confirm the adapter is detected.",
+  "Press Update Firmware if a newer version is available and do not unplug USB until done.",
+  "In settings choose the channel mode (CAN/ISO/K-Line) and speed required by your software.",
+  "In the target program point to the Chipsoft J2534 DLL and test vehicle communication.",
+  "After changing firmware or port, restart the utility and the PC if needed."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x86/x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "512 МБ",
+  "disk": "100 МБ свободного места",
+  "extra": "Адаптер Chipsoft J2534 Mid/Pro/Lite с USB-кабелем; права администратора",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "512 MB",
+  "diskEn": "100 MB free space",
+  "extraEn": "Chipsoft J2534 Mid/Pro/Lite adapter with USB cable; administrator rights"
+ },
+ "shot": {"action": "keep"}
+},
+"61": {
+ "s": "Комплект драйверов для шнурков VAG KKL 409.1 и диагностических головок VAS5054A / VNCI 6154",
+ "f": [
+  "Сборка драйверов для работы с диагностическим оборудованием VAG: USB-шнуры VAG KKL 409.1 (FTDI/CH340), дилерские головки VAS5054A, VAS6154, VNCI 6154A/6154B, переходники D-PDU API и J2534 PassThru.",
+  "В комплекте — драйверы USB-COM, D-PDU API (Softing/ACTIA), J2534 DLL, утилиты настройки VNCI (Update Tool, VCI Config), прошивки и инструкции по выбору интерфейса в ODIS Service/Engineering. Позволяет быстро подготовить ноутбук для работы с VAG без поиска драйверов по форумам.",
+  "Драйверы поддерживают Windows 7–11 x86/x64. Для VAS5054A важно правильно выбрать эмуляцию (VAS-PC/Softing), для VNCI 6154 — режим DoIP и настройки сети. После установки проверьте головку в «Диспетчере устройств» и утилите производителя."
+ ],
+ "g": [
+  "Определите своё оборудование: шнур KKL, головка VAS5054A или VNCI 6154A/B — откройте соответствующую папку архива.",
+  "Для KKL установите драйвер FTDI CDM или CH340 и запомните COM-порт.",
+  "Для VAS5054A установите драйвер Softing/VAS-PC (папка VAS5054) и утилиту VAS5054A Manager.",
+  "Для VNCI 6154 установите VNCI Driver и Update Tool, прошейте головку последней прошивкой из папки Firmware.",
+  "Настройте сетевой интерфейс головок (автоматический IP или 192.168.x.x/24 согласно README).",
+  "Проверьте связь утилитой производителя и в ODIS: выберите интерфейс VAS5054 / D-PDU / J2534.",
+  "При проблемах переустановите драйвер от имени администратора и перезагрузите ПК."
+ ],
+ "es": "Driver bundle for VAG KKL 409.1 cables and VAS5054A / VNCI 6154 diagnostic heads",
+ "ef": [
+  "A driver bundle for VAG diagnostic hardware: VAG KKL 409.1 USB cables (FTDI/CH340), dealer heads VAS5054A, VAS6154, VNCI 6154A/6154B, D-PDU API and J2534 PassThru adapters.",
+  "It contains USB-COM drivers, D-PDU API (Softing/ACTIA), J2534 DLLs, VNCI tools (Update Tool, VCI Config), firmware and instructions on selecting the interface in ODIS Service/Engineering. It lets you prepare a VAG laptop without hunting drivers on forums.",
+  "Drivers support Windows 7–11 x86/x64. For VAS5054A choose the proper emulation (VAS-PC/Softing); for VNCI 6154 use DoIP mode and network settings. After installation verify the head in Device Manager and the vendor utility."
+ ],
+ "eg": [
+  "Identify your hardware: KKL cable, VAS5054A head or VNCI 6154A/B and open the matching archive folder.",
+  "For KKL install the FTDI CDM or CH340 driver and note the COM port.",
+  "For VAS5054A install the Softing/VAS-PC driver (VAS5054 folder) and the VAS5054A Manager utility.",
+  "For VNCI 6154 install the VNCI Driver and Update Tool and flash the latest firmware from the Firmware folder.",
+  "Configure the head's network interface (automatic IP or 192.168.x.x/24 per README).",
+  "Test the link with the vendor utility and in ODIS: choose VAS5054 / D-PDU / J2534 interface.",
+  "If problems persist reinstall the driver as administrator and reboot."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x86/x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "1 ГБ",
+  "disk": "500 МБ свободного места",
+  "extra": "Оборудование VAG KKL / VAS5054A / VNCI 6154 с USB или Ethernet; права администратора; стабильное питание головки",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "1 GB",
+  "diskEn": "500 MB free space",
+  "extraEn": "VAG KKL / VAS5054A / VNCI 6154 hardware with USB or Ethernet; administrator rights; stable head power"
+ },
+ "shot": {"action": "keep"}
+},
+"62": {
+ "s": "Запись загрузочных USB-флешек с Windows, Linux и диагностическими образами",
+ "f": [
+  "Rufus 4.6 — компактная бесплатная утилита для создания загрузочных USB-флешек и установки операционных систем. Она записывает ISO-образы Windows, Linux, диагностических систем (Hiren's BootCD, WinPE) и умеет работать с уже существующими образами без переформатирования лишних разделов.",
+  "Rufus поддерживает схемы разделов GPT/MBR, файловые системы FAT32/NTFS/exFAT/UDF, режимы BIOS (CSM) и UEFI, а также специальные опции: обход проверки TPM/Secure Boot для Windows 11, создание локального аккаунта, пропуск OOBE, загрузка официального ISO с сайта Microsoft.",
+  "Программа не требует установки, весит около 1,5 МБ, проверяет контрольные суммы образов и пишет флешку быстрее большинства аналогов. Версия 4.6 поддерживает Windows 7–11 x86/x64 и частые обновления под новые ISO."
+ ],
+ "g": [
+  "Скачайте Rufus 4.6 (portable или установщик) и запустите от имени администратора.",
+  "Подключите USB-флешку (8 ГБ для Windows, 2+ ГБ для диагностики); проверьте, что данные на ней не нужны.",
+  "В поле «Устройство» выберите флешку, в «Схема раздела» — GPT для UEFI или MBR для старых ПК.",
+  "Нажмите «ВЫБРАТЬ» и укажите ISO-образ; файловая система и размер кластера подберутся автоматически.",
+  "При необходимости откройте «Параметры образа» и задайте имя метки, проверку бэд-блоков, обход требований Windows 11.",
+  "Нажмите «СТАРТ», подтвердите предупреждение о форматировании и дождитесь записи.",
+  "Проверьте флешку в BIOS/UEFI (Secure Boot может требовать отключения для некоторых образов)."
+ ],
+ "es": "Writing bootable USB drives with Windows, Linux and diagnostic images",
+ "ef": [
+  "Rufus 4.6 is a small free tool for creating bootable USB drives and installing operating systems. It writes ISO images of Windows, Linux, diagnostic systems (Hiren's BootCD, WinPE) and can work with existing images without extra partitioning.",
+  "Rufus supports GPT/MBR partition schemes, FAT32/NTFS/exFAT/UDF file systems, BIOS (CSM) and UEFI modes and special options: bypassing TPM/Secure Boot checks for Windows 11, local account creation, OOBE skip and downloading the official Microsoft ISO.",
+  "The program needs no installation, weighs about 1.5 MB, verifies image checksums and writes faster than most rivals. Version 4.6 supports Windows 7–11 x86/x64 and is frequently updated for new ISOs."
+ ],
+ "eg": [
+  "Download Rufus 4.6 (portable or installer) and run it as administrator.",
+  "Plug in a USB stick (8 GB for Windows, 2+ GB for diagnostics) and make sure its data is not needed.",
+  "Select the stick under Device and choose GPT for UEFI or MBR for older PCs under Partition scheme.",
+  "Press SELECT and pick the ISO image; file system and cluster size are filled automatically.",
+  "If needed open Image options and set the label, bad block check or Windows 11 requirement bypass.",
+  "Press START, confirm the formatting warning and wait for completion.",
+  "Test the stick in BIOS/UEFI (some images need Secure Boot disabled)."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "512 МБ",
+  "disk": "20 МБ свободного места",
+  "extra": "USB-флешка 2–16 ГБ; права администратора; ISO-образ ОС или диагностической системы",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "512 MB",
+  "diskEn": "20 MB free space",
+  "extraEn": "USB stick 2–16 GB; administrator rights; OS or diagnostic ISO image"
+ },
+ "shot": {"action": "keep"}
+},
+"63": {
+ "s": "Мониторинг состояния и температуры SSD/HDD с S.M.A.R.T. и прогнозом ресурса",
+ "f": [
+  "CrystalDiskInfo 9.9.5 — бесплатная программа для контроля здоровья жёстких дисков и SSD. Она считывает атрибуты S.M.A.R.T., показывает температуру, количество записанных/прочитанных байт, остаток ресурса (для NVMe), число ошибок и общий статус накопителя (Хорошо/Осторожно/Плохо).",
+  "Утилита поддерживает SATA, NVMe, USB-накопители, RAID-контроллеры Intel/AMD, умеет отправлять уведомления при перегреве, выполнять AAM/APM-настройки, тесты чтения и SMART-тесты. В трее показывает температуру и статус, работает с несколькими дисками одновременно.",
+  "CrystalDiskInfo полезна для профилактики: вовремя заметить сыплющиеся сектора, перегрев SSD или износ ячеек и заменить диск до потери данных. Portable-версия не требует установки, поддерживает Windows 7–11 x86/x64 и русский язык."
+ ],
+ "g": [
+  "Скачайте архив CrystalDiskInfo 9.9.5 (Standard или Portable) и распакуйте/установите.",
+  "Запустите DiskInfo (x64 для 64-битной системы) от имени администратора, чтобы был доступ к SMART всех дисков.",
+  "В главном окне выберите накопитель в списке слева — справа появится статус и таблица атрибутов.",
+  "Обратите внимание на атрибуты 05, C5, C6 (переназначенные/нестабильные сектора), температуру и «Остаток ресурса» для SSD.",
+  "Откройте Функции → Дополнительно → AAM/APM для настройки шума или производительности HDD.",
+  "Настройте уведомления: Функции → Настройки → Уведомления (температура, изменение статуса).",
+  "Для проверки запустите Функции → Тест диска (чтение/запись) и следите за результатом."
+ ],
+ "es": "Monitoring SSD/HDD health and temperature with S.M.A.R.T. and life forecast",
+ "ef": [
+  "CrystalDiskInfo 9.9.5 is a free tool for monitoring hard drive and SSD health. It reads S.M.A.R.T. attributes, shows temperature, bytes written/read, remaining life (NVMe), error counts and an overall drive status (Good/Caution/Bad).",
+  "The utility supports SATA, NVMe, USB drives, Intel/AMD RAID controllers, sends overheat notifications, adjusts AAM/APM and runs read and SMART tests. The tray icon shows temperature and status while several drives are monitored at once.",
+  "CrystalDiskInfo is a preventive tool: spot reallocated sectors, SSD overheating or cell wear in time and replace the drive before data loss. The portable build needs no install and supports Windows 7–11 x86/x64 with Russian UI."
+ ],
+ "eg": [
+  "Download the CrystalDiskInfo 9.9.5 archive (Standard or Portable) and unpack/install it.",
+  "Run DiskInfo (x64 on 64-bit Windows) as administrator for full SMART access.",
+  "Select a drive in the list on the left — status and attribute table appear on the right.",
+  "Watch attributes 05, C5, C6 (reallocated/unstable sectors), temperature and Remaining life for SSDs.",
+  "Open Function → Advanced Features → AAM/APM to tune HDD noise or performance.",
+  "Set notifications: Function → Settings → Notifications (temperature, status change).",
+  "For testing use Function → Disk Test (read/write) and check the result."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ",
+  "disk": "20 МБ свободного места",
+  "extra": "Права администратора для доступа к SMART; дополнительных компонентов не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB",
+  "diskEn": "20 MB free space",
+  "extraEn": "Administrator rights for SMART access; no extra components"
+ },
+ "shot": {"action": "keep"}
+},
+"64": {
+ "s": "Диагностика комплектующих ПК: температуры, напряжения, обороты вентиляторов и тесты AIDA64",
+ "f": [
+  "HWMonitor / AIDA64 Extreme — набор инструментов для полной диагностики компьютера. AIDA64 Extreme показывает подробные сведения о процессоре, материнской плате, памяти, видеоадаптере и накопителях, читает датчики температуры, напряжений, оборотов кулеров, а HWMonitor — лёгкий монитор этих же датчиков в реальном времени.",
+  "AIDA64 умеет проводить стресс-тесты стабильности (CPU/FPU/cache/memory), замерять пропускную способность памяти и кэша, тестировать накопители и видео, строить отчёты и выводить данные в OSD-панель. Есть раздел SPD для модулей памяти и база данных по устройствам.",
+  "Набор полезен для проверки ПК после сборки/апгрейда, диагностики перегрева и нестабильности, а также подбора параметров разгона. Работает на Windows 7–11 x86/x64, portable-версии не требуют установки."
+ ],
+ "g": [
+  "Распакуйте/установите AIDA64 Extreme (или HWMonitor) и запустите от имени администратора.",
+  "В AIDA64 откройте «Компьютер → Суммарная информация» — увидите основные узлы и температуры.",
+  "Чтобы прочитать датчики, перейдите в HWMonitor: там таблица напряжений, температур и оборотов.",
+  "Проверьте перегрев: откройте AIDA64 → Сервис → Тест стабильности системы, выберите CPU+FPU и следите за температурами 10–15 минут.",
+  "Запустите тест памяти: Сервис → Тест кэша и памяти (Cache & Memory Benchmark).",
+  "Сохраните отчёт: Отчёт → Мастер отчётов → HTML/текст, чтобы сравнить позже.",
+  "Настройте OSD-панель (Настройки → Аппаратный мониторинг → OSD) для вывода датчиков поверх игр."
+ ],
+ "es": "PC hardware diagnostics: temperatures, voltages, fan speeds and AIDA64 tests",
+ "ef": [
+  "HWMonitor / AIDA64 Extreme is a toolkit for full PC diagnostics. AIDA64 Extreme shows detailed CPU, motherboard, memory, GPU and storage information, reads temperature, voltage and fan sensors, while HWMonitor is a lightweight real-time sensor monitor.",
+  "AIDA64 runs stability stress tests (CPU/FPU/cache/memory), measures memory and cache bandwidth, tests disks and video, builds reports and shows an OSD panel. It includes an SPD section for memory modules and a device database.",
+  "The kit helps check a PC after assembly or upgrade, diagnose overheating and instability and tune overclocking. It runs on Windows 7–11 x86/x64 and portable builds need no installation."
+ ],
+ "eg": [
+  "Unpack/install AIDA64 Extreme (or HWMonitor) and run it as administrator.",
+  "In AIDA64 open Computer → Summary to see key components and temperatures.",
+  "For sensors open HWMonitor with its voltage, temperature and fan table.",
+  "Check overheating: AIDA64 → Tools → System Stability Test, select CPU+FPU and watch temperatures for 10–15 minutes.",
+  "Run the memory test: Tools → Cache & Memory Benchmark.",
+  "Save a report: Report → Report Wizard → HTML/text for later comparison.",
+  "Enable the OSD panel (Preferences → Hardware Monitoring → OSD) to show sensors over games."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "512 МБ (рекомендуется 1 ГБ)",
+  "disk": "100 МБ свободного места",
+  "extra": "Права администратора для чтения части датчиков; дополнительных компонентов не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "512 MB (1 GB recommended)",
+  "diskEn": "100 MB free space",
+  "extraEn": "Administrator rights for some sensors; no extra components"
+ },
+ "shot": {"action": "keep"}
+},
+"65": {
+ "s": "Шифрование разделов дисков, USB-флешек и контейнеров с AES/XChaCha20",
+ "f": [
+  "VeraCrypt 1.26.31 — бесплатная программа с открытым кодом для шифрования данных на лету: разделов, целых дисков, USB-флешек и виртуальных контейнеров. Она создаёт зашифрованный том, который подключается как обычный диск после ввода пароля, и использует стойкие алгоритмы AES-256, Serpent, Twofish, Camellia и каскады из них.",
+  "VeraCrypt — преемник TrueCrypt с усиленной защитой от брутфорса (большие итерации PBKDF2) и поддержкой скрытых томов (Hidden Volume), полного шифрования системы с pre-boot аутентификацией, ключевых файлов и режима «только чтение». Поддерживает Windows 7–11 x86/x64, а также Linux/macOS.",
+  "Программа пригодится для защиты рабочих данных, прошивок, баз клиентов и флешек с автософтом. Важно помнить пароль/ключевой файл: без них восстановить данные невозможно, а перед шифрованием системы нужно сделать полную резервную копию."
+ ],
+ "g": [
+  "Скачайте установщик VeraCrypt 1.26.31 и установите его (или используйте portable-версию) от имени администратора.",
+  "Чтобы создать контейнер: «Создать том» → «Зашифрованный файл-контейнер» → укажите путь и размер.",
+  "Выберите алгоритм шифрования (AES-256 или каскад) и хеш SHA-512/Whirlpool, затем перейдите к вводу пароля.",
+  "Перемешайте мышь для сбора энтропии, отформатируйте том (NTFS/exFAT/FAT) и дождитесь завершения.",
+  "Подключите том: «Подключить» → выберите файл/устройство, букву диска, введите пароль.",
+  "Копируйте данные на появившийся диск; после работы нажмите «Отключить», чтобы разблокировать том.",
+  "Для шифрования системы используйте «Система → Шифровать системный раздел» только после резервной копии и создания диска восстановления."
+ ],
+ "es": "Encrypting disk partitions, USB drives and containers with AES/XChaCha20",
+ "ef": [
+  "VeraCrypt 1.26.31 is a free open-source tool for on-the-fly data encryption: partitions, whole disks, USB drives and virtual containers. It creates an encrypted volume mounted as a regular drive after entering a password and uses strong AES-256, Serpent, Twofish, Camellia and cascaded algorithms.",
+  "VeraCrypt is the successor of TrueCrypt with stronger anti-brute-force protection (high PBKDF2 iterations), hidden volumes, full system encryption with pre-boot authentication, key files and read-only mode. It supports Windows 7–11 x86/x64 plus Linux/macOS.",
+  "The program protects work data, firmware, client databases and USB sticks with automotive software. Remember the password/key file: without them data cannot be recovered, and back up everything before encrypting the system drive."
+ ],
+ "eg": [
+  "Download the VeraCrypt 1.26.31 installer and install it (or use the portable build) as administrator.",
+  "To create a container: Create Volume → Encrypted file container → set the path and size.",
+  "Choose the encryption algorithm (AES-256 or cascade) and hash (SHA-512/Whirlpool), then enter the password.",
+  "Move the mouse to collect entropy, format the volume (NTFS/exFAT/FAT) and wait for completion.",
+  "Mount the volume: Mount → select file/device and drive letter and enter the password.",
+  "Copy data to the mounted drive; after work press Dismount to lock the volume.",
+  "For full system encryption use System → Encrypt System Partition only after a full backup and rescue disk creation."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "1 ГБ (рекомендуется 2 ГБ)",
+  "disk": "100 МБ свободного места",
+  "extra": "Права администратора; Visual C++ 2008/2010 для установки; для системного шифрования — резервная копия данных",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "1 GB (2 GB recommended)",
+  "diskEn": "100 MB free space",
+  "extraEn": "Administrator rights; Visual C++ 2008/2010 for setup; data backup before system encryption"
+ },
+ "shot": {"action": "keep"}
+},
+"82": {
+ "s": "Генератор FSC-кодов для активации навигации и платных опций BMW CIC, NBT, NBT EVO",
+ "f": [
+  "BMW HuTool / FSC Generator 2.6 — утилита для генерации и работы с FSC-кодами (Fahrzeugsoftware-Code) BMW Group. Она создаёт коды для карт навигации CIC, NBT, NBT EVO и EVO2, а также для активации опций (например, CarPlay, ConnectedDrive) по VIN и дате выпуска.",
+  "Программа позволяет сгенерировать 1-байтовый и 2-байтовый FSC, прочитать/записать код в head-unit через USB или E-Sys (FSC Extended), расшифровать и проверить уже имеющиеся коды, а также подготовить файлы для загрузки карт через USB-накопитель.",
+  "HuTool 2.6 — неофициальная утилита, решения только для личного использования и на свой риск. Работает на Windows 7–11 x86/x64, не требует подключения к автомобилю, поддерживает большинство навигационных поколений BMW 2008–2020 годов."
+ ],
+ "g": [
+  "Установите утилиту HuTool / FSC Generator 2.6 и запустите от имени администратора.",
+  "В главном окне введите 17-значный VIN автомобиля и выберите тип FSC: код карт (Map) или опция (Option).",
+  "Укажите поколение навигации (CIC, NBT, NBT EVO/EVO2) и версию/год карт или опцию.",
+  "Нажмите Generate — программа сгенерирует код, покажет делюк/описание и предложит сохранить файл .fsc.",
+  "Чтобы активировать карты, скопируйте файл FSC и карты на USB, вставьте в автомобиль и запустите обновление через меню навигации (вставка кода происходит автоматически).",
+  "Для опций скопируйте FSC-файл на USB и активируйте через E-Sys (FSC Extended) или USB-порт head-unit.",
+  "Перезапустите CIC/NBT (удерживайте кнопку громкости ~30 с), проверьте активацию и сохранение карт."
+ ],
+ "es": "FSC code generator for activating navigation and paid options on BMW CIC, NBT, NBT EVO",
+ "ef": [
+  "BMW HuTool / FSC Generator 2.6 is a utility for generating and managing BMW Group FSC codes (Fahrzeugsoftware-Code). It creates codes for navigation maps CIC, NBT, NBT EVO and EVO2 and for option activation (e.g. CarPlay, ConnectedDrive) by VIN and production date.",
+  "The program generates 1-byte and 2-byte FSC, reads/writes codes into the head unit via USB or E-Sys (FSC Extended), decodes and verifies existing codes and prepares USB map update files.",
+  "HuTool 2.6 is an unofficial tool for personal use at your own risk. It runs on Windows 7–11 x86/x64, needs no car connection and covers most BMW navigation generations from 2008 to 2020."
+ ],
+ "eg": [
+  "Install HuTool / FSC Generator 2.6 and start it as administrator.",
+  "Enter the 17-digit VIN in the main window and choose FSC type: map code or option.",
+  "Specify the navigation generation (CIC, NBT, NBT EVO/EVO2) and map version/year or the option.",
+  "Press Generate: the tool outputs the code, shows details and saves an .fsc file.",
+  "To activate maps copy the FSC and map data to USB, insert it into the car and start the navigation update (the code is applied automatically).",
+  "For options copy the FSC to USB and activate via E-Sys (FSC Extended) or the head unit USB port.",
+  "Reboot CIC/NBT (hold volume button ~30 s) and verify the activation and map loading."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x86/x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "1 ГБ",
+  "disk": "200 МБ свободного места",
+  "extra": ".NET Framework 4.x; USB-флешка FAT32; дополнительное оборудование не требуется (для активации опций — E-Sys или USB head-unit)",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "1 GB",
+  "diskEn": "200 MB free space",
+  "extraEn": ".NET Framework 4.x; FAT32 USB stick; no hardware needed (E-Sys or USB head-unit for option activation)"
+ },
+ "shot": {"action": "keep"}
+},
+"84": {
+ "s": "Драйвер USB-COM для диагностических кабелей и переходников на микросхемах Prolific PL2303",
+ "f": [
+  "Prolific PL2303 USB-to-Serial Driver 4.2.0 — официальный драйвер виртуального COM-порта для кабелей и переходников на микросхемах PL2303 (HX, HXA, XA, TA, TB). Такие чипы установлены во многих старых диагностических шнурах VAG KKL, Renault, Daewoo, мото- и грузовых адаптерах, а также в USB-RS232 переходниках.",
+  "После установки Windows создаёт порт Prolific USB-to-Serial Comm Port (COMx), который выбирают в диагностических программах. Драйвер поддерживает Windows 7, 8.1, 10 и 11 (x86/x64), корректно работает с подлинными чипами PL2303; для клонов может потребоваться версия 3.x.",
+  "В архиве есть установщик и утилита PL2303 CheckChipVersion, показывающая версию микросхемы и позволяющая проверить подмену. После установки проверьте порт в Диспетчере устройств и при необходимости понизьте Latency Timer."
+ ],
+ "g": [
+  "Подключите кабель с PL2303 к USB-порту компьютера.",
+  "Запустите установщик драйвера PL2303 от имени администратора и завершите установку.",
+  "Откройте Диспетчер устройств → Порты (COM и LPT) и найдите Prolific USB-to-Serial Comm Port (COMx).",
+  "Запустите CheckChipVersion, чтобы убедиться, что микросхема определяется и не является неподдерживаемым клоном.",
+  "В свойствах порта задайте нужную скорость (для диагностических шнуров обычно 9600/10400/38400) и номер COM1–COM4.",
+  "Проверьте связь в диагностической программе (VCDS, PyRen, ScanMaster и др.), указав этот COM-порт.",
+  "Если Windows 10/11 не даёт установить драйвер, установите его вручную через «Обновить драйвер» → папку с архивом."
+ ],
+ "es": "USB-COM driver for diagnostic cables and adapters based on Prolific PL2303 chips",
+ "ef": [
+  "Prolific PL2303 USB-to-Serial Driver 4.2.0 is the official virtual COM port driver for cables and adapters based on PL2303 chips (HX, HXA, XA, TA, TB). These chips are found in many older diagnostic leads — VAG KKL, Renault, Daewoo, motorcycle and truck adapters — and in USB-RS232 converters.",
+  "After installation Windows creates a Prolific USB-to-Serial Comm Port (COMx) used by diagnostic software. The driver supports Windows 7, 8.1, 10 and 11 (x86/x64) and works correctly with genuine PL2303 chips; clones may need version 3.x.",
+  "The package includes the installer and the PL2303 CheckChipVersion utility that shows the chip version and helps spot fakes. After installing, check the port in Device Manager and lower Latency Timer if needed."
+ ],
+ "eg": [
+  "Plug the PL2303 cable into a USB port.",
+  "Run the PL2303 driver installer as administrator and finish setup.",
+  "Open Device Manager → Ports (COM & LPT) and find Prolific USB-to-Serial Comm Port (COMx).",
+  "Run CheckChipVersion to confirm the chip is detected and is not an unsupported clone.",
+  "In port properties set the required baudrate (9600/10400/38400 for diagnostic leads) and COM1–COM4.",
+  "Test the link in your diagnostic program (VCDS, PyRen, ScanMaster etc.) using that COM port.",
+  "If Windows 10/11 refuses the driver, install it manually via Update driver → browse to the archive folder."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x86/x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "512 МБ",
+  "disk": "10 МБ свободного места",
+  "extra": "Кабель/переходник на чипе Prolific PL2303, USB-порт; права администратора",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "512 MB",
+  "diskEn": "10 MB free space",
+  "extraEn": "Prolific PL2303 cable/adapter, USB port; administrator rights"
+ },
+ "shot": {"action": "keep"}
+},
+"85": {
+ "s": "Официальный драйвер USB-UART для программаторов и адаптеров на чипах Silicon Labs CP210x",
+ "f": [
+  "Silicon Labs CP210x USB to UART Driver 11.3 — официальный драйвер виртуального COM-порта для микросхем CP2102, CP2102N, CP2104, CP2105, CP2108. Они используются в программаторах ЭБУ, адаптерах K-Line/CAN, отладочных платах, диагностических сканерах и USB-TTL переходниках.",
+  "После установки в системе появляется порт Silicon Labs CP210x USB to UART Bridge (COMx), совместимый с Windows 7–11 x86 и x64. Драйвер поддерживает высокие скорости, аппаратный flow control и корректно работает с программаторами (XProg, Orange5, KESS/VVDI, ChipTuningPRO).",
+  "В архиве — установщик и INF-файлы для ручной установки. Если устройство определяется как «неизвестное», установите драйвер вручную через Диспетчер устройств и укажите папку с INF; для старых Windows 7 подходит версия 6.x, для 10/11 — 11.x."
+ ],
+ "g": [
+  "Подключите устройство с чипом CP210x к USB-порту компьютера.",
+  "Запустите установщик CP210x Universal Windows Driver (или распакуйте архив с INF) от имени администратора.",
+  "Завершите установку; при запросе подтвердите установку драйвера.",
+  "Откройте Диспетчер устройств → Порты (COM и LPT): появится Silicon Labs CP210x USB to UART Bridge (COMx).",
+  "Запомните номер COM-порта и укажите его в программе-программаторе или диагностическом софте.",
+  "При необходимости измените скорость порта в свойствах (стандартно 115200 или по инструкции устройства).",
+  "Если порт не появился, нажмите «Обновить драйвер» → «Выбрать из списка» → установите драйвер из папки INF вручную."
+ ],
+ "es": "Official USB-UART driver for programmers and adapters based on Silicon Labs CP210x chips",
+ "ef": [
+  "Silicon Labs CP210x USB to UART Driver 11.3 is the official virtual COM port driver for CP2102, CP2102N, CP2104, CP2105 and CP2108 chips. They are used in ECU programmers, K-Line/CAN adapters, debug boards, diagnostic scanners and USB-TTL converters.",
+  "After installation Windows shows a Silicon Labs CP210x USB to UART Bridge (COMx) port compatible with Windows 7–11 x86 and x64. The driver supports high baudrates, hardware flow control and works correctly with programmers (XProg, Orange5, KESS/VVDI, ChipTuningPRO).",
+  "The package contains the installer and INF files for manual setup. If the device shows as unknown, install the driver manually via Device Manager and the INF folder; version 6.x suits Windows 7, 11.x suits 10/11."
+ ],
+ "eg": [
+  "Plug the CP210x device into a USB port.",
+  "Run the CP210x Universal Windows Driver installer (or unpack the INF archive) as administrator.",
+  "Finish setup and confirm the driver prompt.",
+  "Open Device Manager → Ports (COM & LPT): Silicon Labs CP210x USB to UART Bridge (COMx) appears.",
+  "Note the COM number and select it in your programmer or diagnostic software.",
+  "Change the baudrate in port properties if needed (typically 115200 or per device manual).",
+  "If the port does not appear, use Update driver → Let me pick → install the driver from the INF folder manually."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x86/x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "512 МБ",
+  "disk": "10 МБ свободного места",
+  "extra": "Устройство на чипе CP210x (USB-TTL, программатор, адаптер), USB-порт; права администратора",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "512 MB",
+  "diskEn": "10 MB free space",
+  "extraEn": "CP210x device (USB-TTL, programmer, adapter), USB port; administrator rights"
+ },
+ "shot": {"action": "keep"}
+}
+}

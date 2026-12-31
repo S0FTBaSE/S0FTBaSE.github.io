@@ -1,0 +1,182 @@
+{
+"967": {
+ "s": "HassWP (Home Assistant Windows Portable): портативная сборка Home Assistant для Windows 10/11 x64 — распаковать архив и запустить: внутри WinPython 3.14, Home Assistant 2026.10.4, HACS и Notepad++ для правки configuration.yaml; веб-интерфейс открывается на http://localhost:8123; установка, права администратора и Docker не нужны (но supervisor и аддонов нет)",
+ "f": [
+  "HassWP (AlexxIT/HassWP) — Portable version of Home Assistant for Windows: распакуйте архив HassWP_2026.10.4.zip (345 МБ), запустите hass.cmd, и Home Assistant заработает локально на http://localhost:8123 без установки, служб и Docker. Важная оговорка автора и README: прямая работа Home Assistant на Windows не поддерживается основной командой разработки, поэтому часть компонентов и интеграций может не работать вовсе — такие вопросы не стоит адресовать мейнтейнерам Home Assistant.",
+  "Что внутри (по README): WinPython v3.14.7 (64-bit), Home Assistant v2026.10.4, Notepad++ v7.8.5 (32-bit) и HACS v2.0.5 — магазин пользовательских интеграций. Полезные файлы: hass.cmd запускает Home Assistant и браузер, notepad.cmd открывает configuration.yaml в Notepad++, web.url открывает http://localhost:8123/ в браузере по умолчанию, config/reset.cmd сбрасывает Home Assistant, не трогая файлы конфигурации. Supervisor и аддонов Hass.io в HassWP нет и быть не может: supervisor ставится только поверх Docker, а нативно Docker работает лишь на Linux, поэтому для аддонов README советует виртуализацию. Конфигурацию легко перенести в любую другую установку Home Assistant (venv, Docker, hass.io, на Linux или Windows): достаточно остановить старую и новую установку и скопировать содержимое папки config.",
+  "Требования: Windows 10 или 11, 64 бита (WinPython 64-битный). Для Windows ARM64 в релизах 2026 года добавлена поддержка Python arm64 в пакет hass_win, но портативную сборку для ARM не выкладывают, потому что WinPython под arm64 отсутствует. Отдельного файла лицензии в репозитории нет: сборка объединяет компоненты на их собственных условиях, включая Home Assistant (Apache-2.0), HACS и Notepad++. Интерфейс Home Assistant переведён на русский язык; обновления и установка дополнений выполняются штатными средствами Home Assistant и HACS."
+ ],
+ "g": [
+  "Скачайте HassWP_2026.10.4.zip со страницы релизов AlexxIT/HassWP.",
+  "Распакуйте архив в любую постоянную папку.",
+  "Запустите hass.cmd — Home Assistant стартует, а в браузере откроется http://localhost:8123.",
+  "Пройдите начальную настройку в браузере: пользователь, регион, найденные устройства.",
+  "Для правки configuration.yaml запустите notepad.cmd из той же папки.",
+  "Заходите в интерфейс через файл web.url; пользовательские интеграции ставьте через предустановленный HACS.",
+  "Чтобы сбросить Home Assistant без потери конфигурации, запустите config/reset.cmd; для переноса на другую установку скопируйте папку config при остановленных обеих установках."
+ ],
+ "es": "HassWP (Home Assistant Windows Portable): a portable Home Assistant build for Windows 10/11 x64 — unzip and run: it bundles WinPython 3.14, Home Assistant 2026.10.4, HACS and Notepad++ for editing configuration.yaml; the web UI opens at http://localhost:8123; no installation, admin rights or Docker needed (but no supervisor and no add-ons)",
+ "ef": [
+  "HassWP (AlexxIT/HassWP) is the Portable version of Home Assistant for Windows: unpack HassWP_2026.10.4.zip (345 MB), run hass.cmd and Home Assistant works locally at http://localhost:8123 with no installation, services or Docker. Important caveat from the author and README: running Home Assistant directly on Windows is not supported by the core developers, so some components and integrations may not work at all; do not ask the Home Assistant maintainers about such issues.",
+  "What is inside (per README): WinPython v3.14.7 (64-bit), Home Assistant v2026.10.4, Notepad++ v7.8.5 (32-bit) and HACS v2.0.5, a store for custom integrations. Useful files: hass.cmd runs Home Assistant and the browser, notepad.cmd opens configuration.yaml in Notepad++, web.url opens http://localhost:8123/ in the default browser, config/reset.cmd resets Home Assistant without touching configuration files. HassWP has no supervisor and no Hass.io add-ons and cannot have them: supervisor installs only over Docker, and natively Docker works on Linux only, so the README recommends virtualisation if you need add-ons. Moving the configuration to any other Home Assistant installation (venv, Docker, hass.io, Linux or Windows) is easy: stop both installations and copy the contents of the config folder.",
+  "Requirements: Windows 10 or 11, 64-bit (WinPython is 64-bit). For Windows ARM64, 2026 releases added Python arm64 support to the hass_win package, but no portable ARM build is published because WinPython does not exist for arm64. There is no separate licence file in the repository: the bundle combines components under their own terms, including Home Assistant (Apache-2.0), HACS and Notepad++. The Home Assistant interface is translated into Russian; updates and add-on installation use Home Assistant's and HACS's own built-in tools."
+ ],
+ "eg": [
+  "Download HassWP_2026.10.4.zip from the AlexxIT/HassWP releases page.",
+  "Unpack the archive into a permanent folder.",
+  "Run hass.cmd: Home Assistant starts and the browser opens http://localhost:8123.",
+  "Complete the initial setup in the browser: user, region, discovered devices.",
+  "To edit configuration.yaml run notepad.cmd from the same folder.",
+  "Open the web.url file for the interface; install custom integrations through the bundled HACS.",
+  "To reset Home Assistant without losing the configuration run config/reset.cmd; to move to another installation copy the config folder with both installations stopped."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11",
+  "bit": "x64",
+  "cpu": "Любой x64",
+  "ram": "2 ГБ (рекомендуется 4 ГБ)",
+  "disk": "Около 1,5 ГБ после распаковки",
+  "extra": "Установка и права администратора не нужны; свободный порт 8123; интерфейс Home Assistant на русском; supervisor и аддонов нет (аддоны — только через виртуализацию)",
+  "cpuEn": "Any x64",
+  "ramEn": "2 GB (4 GB recommended)",
+  "diskEn": "About 1.5 GB unpacked",
+  "extraEn": "No installation or admin rights needed; port 8123 free; Russian UI in Home Assistant; no supervisor and no add-ons (add-ons only via virtualisation)"
+ },
+ "shot": {"action": "keep"}
+},
+"968": {
+ "s": "Quick Picture Viewer: лёгкий просмотрщик изображений для Windows (GPL-3.0) на .NET 8 — замена стандартному просмотрщику фотографий: PNG, JPEG, GIF, BMP, TIFF, ICO, WebP, SVG, DDS, TGA, PSD, RAW CR2 и другие, базовая правка (поворот, отражение, обрезка, смена типа), плагины эффектов (размытие, ч/б, инверсия), «картинка в картинке», слайд-шоу, печать и экспорт в PDF, тёмная тема; интерфейс, включая русский и украинский",
+ "f": [
+  "Quick Picture Viewer (ModuleArt/quick-picture-viewer) — лёгкий универсальный просмотрщик изображений для Windows, задуманный как лучшая замена стандартному «Просмотру фотографий»: быстрый просмотр и базовые операции с картинками без запуска тяжёлых графических редакторов.",
+  "Возможности (по README): форматы .png, .jpg, .jpeg, .jpe, .jfif, .exif, .gif, .bmp, .dib, .rle, .tiff, .tif, .ico, .webp, .svg, .dds, .tga, .psd, .cr2 и другие; базовая правка — поворот, отражение, обрезка (в том числе Ctrl+X с шахматным фоном), смена типа файла; готовая система плагинов со встроенными эффектами «Размытие или пикселизация», «Оттенки серого», «Инверсия цветов», «Радуга» и инструментом «Скриншот»; открытие изображения во внешнем приложении и показ файла в проводнике; режим «картинка в картинке»; шахматный фон; установка картинки фоном рабочего стола; печать или экспорт в PDF; просмотр сведений об изображении; безрамочный режим; режим «поверх всех окон»; слайд-шоу; тёмная тема.",
+  "Установщик QuickPictureViewer-Setup.exe (3.1.4, 3,36 МБ) собран в Inno Setup: ставится для всех пользователей в Program Files (нужны права администратора) с опциями контекстного меню; есть также версии в Microsoft Store, Chocolatey, Winget и Scoop. Приложение написано на C# под .NET 8 (net8.0-windows) и требует .NET 8 Desktop Runtime — в Windows 11 он обычно уже установлен, в Windows 10 может понадобиться доустановить. Интерфейс переведён на многие языки, включая русский и украинский (переводы ведутся в Crowdin). Лицензия GPL-3.0, автор Module Art; последний релиз — v3.1.4 от 9 мая 2021 года."
+ ],
+ "g": [
+  "Скачайте QuickPictureViewer-Setup.exe со страницы релизов ModuleArt/quick-picture-viewer и запустите его.",
+  "Выберите параметры установки, включая пункты контекстного меню, и завершите установку; если на компьютере нет .NET 8 Desktop Runtime, установите его с сайта Microsoft.",
+  "Откройте изображение двойным щелчком или через «Открыть с помощью» и убедитесь, что форматы вроде WebP, SVG, PSD и CR2 открываются.",
+  "Поворачивайте, отражайте, обрезайте картинку и меняйте тип файла кнопками панели инструментов.",
+  "Подключайте плагины эффектов: «Размытие или пикселизация», «Оттенки серого», «Инверсия цветов», «Радуга», «Скриншот».",
+  "Пользуйтесь режимом «картинка в картинке», безрамочным режимом, «поверх всех окон», слайд-шоу и тёмной темой.",
+  "Печатайте изображение или экспортируйте его в PDF, а через контекстное меню устанавливайте картинку фоном рабочего стола."
+ ],
+ "es": "Quick Picture Viewer: a lightweight image viewer for Windows (.NET 8, GPL-3.0) and a replacement for the default photo viewer: PNG, JPEG, GIF, BMP, TIFF, ICO, WebP, SVG, DDS, TGA, PSD, CR2 RAW and more, basic editing (rotate, flip, crop, change file type), effect plugins (blur, grayscale, invert), picture-in-picture, slideshow, printing and PDF export, dark theme; UI including Russian and Ukrainian",
+ "ef": [
+  "Quick Picture Viewer (ModuleArt/quick-picture-viewer) is a lightweight, versatile desktop image viewer for Windows positioned as the best replacement for the default Windows photo viewer: quick viewing and basic image operations without launching heavy graphics editors.",
+  "Features (per README): formats .png, .jpg, .jpeg, .jpe, .jfif, .exif, .gif, .bmp, .dib, .rle, .tiff, .tif, .ico, .webp, .svg, .dds, .tga, .psd, .cr2 and others; basic editing — rotate, flip, crop (including Ctrl+X with a checkerboard background) and change file type; a plugin system with built-in effects Blur or pixelate, Grayscale, Invert colours, Rainbow and a Screenshot tool; open an image in an external app or show the file in Explorer; picture-in-picture mode; checkerboard background; set the image as desktop wallpaper; print the image or export it to PDF; image details; frameless mode; always-on-top mode; slideshow; dark mode.",
+  "The installer QuickPictureViewer-Setup.exe (3.1.4, 3.36 MB) is built with Inno Setup: it installs for all users into Program Files (admin rights required) with context-menu options; it is also on Microsoft Store, Chocolatey, Winget and Scoop. The app is written in C# for .NET 8 (net8.0-windows) and needs the .NET 8 Desktop Runtime, which is usually already present on Windows 11 but may need installing on Windows 10. The UI is translated into many languages, including Russian and Ukrainian (translations via Crowdin). GPL-3.0 licence, author Module Art; the latest release is v3.1.4 from 9 May 2021."
+ ],
+ "eg": [
+  "Download QuickPictureViewer-Setup.exe from the ModuleArt/quick-picture-viewer releases page and run it.",
+  "Choose the install options, including the context-menu entries, and finish; if .NET 8 Desktop Runtime is missing, install it from the Microsoft website.",
+  "Open an image by double-clicking or via Open with and check that formats such as WebP, SVG, PSD and CR2 open.",
+  "Rotate, flip, crop the picture and change its file type with the toolbar buttons.",
+  "Enable effect plugins: Blur or pixelate, Grayscale, Invert colours, Rainbow, Screenshot.",
+  "Use picture-in-picture, frameless mode, always-on-top, slideshow and the dark theme.",
+  "Print the image or export it to PDF, and set it as desktop wallpaper via the context menu."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11",
+  "bit": "x64 / x86",
+  "cpu": "Любой",
+  "ram": "2 ГБ",
+  "disk": "Около 50 МБ (плюс .NET 8 Desktop Runtime)",
+  "extra": ".NET 8 Desktop Runtime; права администратора для установки; интерфейс с русским и украинским языками; сеть не нужна",
+  "cpuEn": "Any",
+  "ramEn": "2 GB",
+  "diskEn": "About 50 MB (plus .NET 8 Desktop Runtime)",
+  "extraEn": ".NET 8 Desktop Runtime; admin rights for installation; Russian and Ukrainian UI; no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"969": {
+ "s": "Moose: открытый торрент-клиент для потокового просмотра и трансляции (MIT) — смотреть видео сразу во время загрузки торрента, автоматически подхватывать субтитры из раздачи, открывать файлы в VLC, транслировать видео и музыку на Chromecast и DLNA-устройства, выбирать цвет интерфейса; ВАЖНО: официальные сборки есть только для macOS и Linux, сборки для Windows в релизах нет",
+ "f": [
+  "Moose (ritz078/moose) — торрент-клиент для скачивания, потокового просмотра и трансляции: приложение на Electron (nextron), в котором видео воспроизводится прямо внутри окна сразу после начала загрузки торрента, без ожидания полного скачивания раздачи.",
+  "Возможности (по README): Stream — видео из торрента смотрится в приложении по мере загрузки; Subtitles — субтитры загружаются автоматически, если они есть в раздаче; VLC — любой видеофайл можно открыть в VLC, как только он начал скачиваться; External apps — все файлы открываются приложением по умолчанию; Theme — в настройках выбирается любой цвет, интерфейс построен на полупрозрачностях и хорошо смотрится в большинстве оттенков; Cast — видео или аудио транслируется на любое устройство с Chromecast или DLNA; Music — аудио воспроизводится прямо в приложении.",
+  "Важно знать: в последнем релизе v0.6.2 (24 июня 2020 года) выложены только moose-0.6.2.dmg и moose-0.6.2-mac.zip для macOS, moose-0.6.2.AppImage для Linux и файлы автообновления — сборки для Windows нет (ссылка в каталоге ведёт на mac.zip). Последний коммит в репозитории датируется началом 2021 года, проект фактически заморожен. Технически приложение написано на TypeScript/Electron и может быть собрано под Windows из исходников через nextron и electron-builder: в README описана сборка под Mac, для других платформ нужно добавить скрипт в package.json. Лицензия MIT, автор Ritesh Kumar."
+ ],
+ "g": [
+  "Учтите, что готовой сборки для Windows нет: официальный релиз v0.6.2 содержит только .dmg и .zip для macOS и .AppImage для Linux.",
+  "На macOS скачайте moose-0.6.2.dmg и установите приложение; на Linux скачайте AppImage и сделайте файл исполняемым.",
+  "Откройте торрент-файл или magnet-ссылку и дождитесь начала загрузки метаданных.",
+  "Нажмите на видеофайл — он начнёт воспроизводиться внутри приложения по мере скачивания.",
+  "Включите субтитры, если они есть в раздаче, или откройте видео в VLC.",
+  "Кнопкой Cast отправьте видео или аудио на Chromecast или DLNA-устройство; музыку можно слушать прямо в приложении.",
+  "Если очень нужно на Windows, соберите приложение из исходников: клонируйте репозиторий, выполните yarn, добавьте скрипт сборки под Windows по документации nextron и соберите через electron-builder."
+ ],
+ "es": "Moose: an open-source torrent client for streaming and casting (MIT) — watch video inside the app while the torrent is still downloading, pick up subtitles from the torrent automatically, open files in VLC, cast video and music to Chromecast and DLNA devices, choose any UI accent colour; IMPORTANT: official builds exist only for macOS and Linux, there is no Windows build in the releases",
+ "ef": [
+  "Moose (ritz078/moose) is a torrent client to download, stream and cast torrents: an Electron (nextron) app that plays video right inside the window as soon as the torrent starts downloading, without waiting for the whole torrent.",
+  "Features (per README): Stream — video from the torrent plays inside the app while downloading; Subtitles — subtitles load automatically if they are present in the torrent; VLC — any video file can be opened in VLC as soon as it starts downloading; External apps — all files can be opened in the default app; Theme — any colour can be picked in preferences and the UI, built on opacities, looks good in most of them; Cast — video or audio is cast to any Chromecast or DLNA-enabled device; Music — audio plays inside the app.",
+  "Important: the latest release v0.6.2 (24 June 2020) ships only moose-0.6.2.dmg and moose-0.6.2-mac.zip for macOS, moose-0.6.2.AppImage for Linux and auto-update files — there is no Windows build (the catalogue link points to the mac.zip). The last commit dates back to early 2021, so the project is effectively frozen. Technically the app is TypeScript/Electron and can be built for Windows from source with nextron and electron-builder: the README describes the Mac build, other platforms need an extra script in package.json. MIT licence, author Ritesh Kumar."
+ ],
+ "eg": [
+  "Note that there is no ready Windows build: the official v0.6.2 release contains only .dmg and .zip for macOS and an .AppImage for Linux.",
+  "On macOS download moose-0.6.2.dmg and install the app; on Linux download the AppImage and make it executable.",
+  "Open a torrent file or a magnet link and wait for metadata to start downloading.",
+  "Click a video file: it starts playing inside the app as it downloads.",
+  "Turn on subtitles if the torrent contains them, or open the video in VLC.",
+  "Use the Cast button to send video or audio to a Chromecast or DLNA device; music can be played right in the app.",
+  "If you really need it on Windows, build from source: clone the repository, run yarn, add a Windows build script following the nextron docs and build with electron-builder."
+ ],
+ "spec": {
+  "os": "macOS / Linux (официальные сборки); сборки для Windows нет",
+  "bit": "x64 (для сборки из исходников)",
+  "cpu": "Любой",
+  "ram": "4 ГБ",
+  "disk": "Около 300 МБ",
+  "extra": "Готовая сборка только для macOS и Linux; для Windows потребуется самостоятельная сборка из исходников (Node.js, yarn); интерфейс английский",
+  "cpuEn": "Any",
+  "ramEn": "4 GB",
+  "diskEn": "About 300 MB",
+  "extraEn": "Prebuilt binaries for macOS and Linux only; Windows would require building from source (Node.js, yarn); English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"970": {
+ "s": "Flut Renamer: открытая программа пакетного переименования файлов и папок на Flutter (GPL-3.0) — цепочки правил (вставка, замена, удаление, нумерация, перестановка, транслитерация, усечение) с предпросмотром, даты и размеры, EXIF и аудиотеги, нумерация с шагом и дополнением нулями, смена регистра, кириллица в латиницу и обратно, YAML-наборы правил, импорт таблиц CSV/TSV, 12 языков интерфейса; портативный exe для Windows",
+ "f": [
+  "Flut Renamer (sun-jiao/flut-renamer) — мощный и простой инструмент пакетного переименования файлов и каталогов: вместо ручного переименования по одному приложение даёт наборы правил и предпросмотр. Название расшифровывается в README: «Flut» от Flutter, на котором написано приложение, и немецкое «поток» — намёк на массовое переименование.",
+  "Возможности (по README): цепочки правил с изменением порядка — вставка, замена, удаление, нумерация, перестановка, транслитерация, усечение, причём результат предпросматривается до применения. Вставка дат и размеров файлов, полей EXIF фотографий, аудиотегов (исполнитель, альбом, название, номер трека). Нумерация с настраиваемым началом, шагом, дополнением нулями, префиксом и суффиксом. Смена регистра, упрощённые и традиционные иероглифы, пиньинь, а также поддерживаемые кириллические языки в латиницу и обратно. Сортировка и фильтрация списка, переименование только отмеченных строк, сохранение и загрузка наборов правил в YAML, в том числе перетаскиванием файла на список правил. Импорт таблицы соответствий CSV/TSV: экспорт текущего предпросмотра, правка столбца new_name в таблице, импорт обратно; некорректные таблицы отклоняются целиком с указанием строки. Перед переименованием проверяются конфликты и существующие файлы, при сбое выполняется попытка отката, запрещённые в именах символы заменяются. Системная светлая и тёмная темы, 12 языков интерфейса, без рекламы и встроенных покупок.",
+  "Сборки: для Windows — портативный flut-renamer.exe (1.6.3, 38,1 МБ, x64), к релизу также приложены манифесты Scoop и Winget; есть версии для Android, Linux, macOS и iOS. Лицензия GPL-3.0. README честно предупреждает, что сборки подписаны не везде: например, сборка для macOS не подписана и не нотаризована. Языки интерфейса: арабский, немецкий, английский, испанский, французский, итальянский, японский, корейский, португальский, тайский, турецкий, китайский."
+ ],
+ "g": [
+  "Скачайте flut-renamer.exe со страницы релизов sun-jiao/flut-renamer; можно также поставить через Scoop или Winget манифестами из релиза.",
+  "Запустите exe — установка не нужна; перетащите файлы или папки в список либо добавьте их кнопкой Add files.",
+  "Выберите, что переименовывать: файлы, каталоги или и то и другое; при добавлении папки переименовывается сама папка, её содержимое не добавляется.",
+  "Добавляйте правила кнопкой Add Rule и перетаскивайте их за маркеры в нужном порядке — правила выполняются сверху вниз, каждое на результате предыдущего.",
+  "Сравните столбцы Current name и New name; при нумерации сначала задайте сортировку, затем проверьте шаг, дополнение нулями, префикс и суффикс.",
+  "Нажмите Rename — переименование выполнится точно по предпросмотру; полезный набор правил сохраните через Save Rules в YAML.",
+  "Для сложных случаев экспортируйте предпросмотр в CSV, отредактируйте столбец new_name в таблице и импортируйте файл через Import CSV / TSV mapping."
+ ],
+ "es": "Flut Renamer: an open-source batch file and folder renamer built with Flutter (GPL-3.0) — reorderable rule chains (insert, replace, remove, numbering, rearrangement, transliteration, truncation) with preview, file dates and sizes, EXIF and audio tags, numbering with step and zero padding, case conversion, Cyrillic to Latin and back, YAML rule sets, CSV/TSV mapping import, 12 UI languages; a portable exe for Windows",
+ "ef": [
+  "Flut Renamer (sun-jiao/flut-renamer) is a powerful yet easy-to-use tool for batch renaming files and directories: instead of renaming one by one, the app gives you rule sets and a live preview. The README explains the name: Flut comes from Flutter, the framework the app is written in, and means flood or tide in German, hinting at bulk renaming.",
+  "Features (per README): reorderable rule chains — insertion, replacement, removal, numbering, rearrangement, transliteration, truncation — with a preview of the resulting names before applying. Insert file dates and sizes, photo EXIF fields and audio tags (artist, album, title, track number). Numbering with configurable start, step, zero padding, prefix and suffix. Letter case conversion, simplified/traditional Chinese, pinyin, and supported Cyrillic languages to Latin characters and back. Sort and filter the list, rename only selected rows, and save or load reusable rule sets as YAML, including by dropping a file onto the rule list. CSV/TSV mapping import: export the current preview, edit the new_name column in a spreadsheet, import it back; malformed tables are rejected whole with the row number. Destination conflicts and existing files are checked before renaming, a failed operation triggers an attempted rollback, and forbidden filename characters are replaced. System light and dark themes, 12 UI languages, no ads and no in-app purchases.",
+  "Builds: for Windows a portable flut-renamer.exe (1.6.3, 38.1 MB, x64), with Scoop and Winget manifests attached to the release; Android, Linux, macOS and iOS builds also exist. GPL-3.0 licence. The README openly notes that not every build is signed: the macOS build, for example, is unsigned and not notarised. UI languages: Arabic, German, English, Spanish, French, Italian, Japanese, Korean, Portuguese, Thai, Turkish, Chinese."
+ ],
+ "eg": [
+  "Download flut-renamer.exe from the sun-jiao/flut-renamer releases page; you can also install it via the Scoop or Winget manifests attached to the release.",
+  "Run the exe: no installation needed; drag files or folders into the list or add them with Add files.",
+  "Choose what to rename: files, directories or both; adding a directory renames the directory itself and does not add its contents.",
+  "Add rules with Add Rule and drag them by the handles into the right order: rules run top to bottom, each on the previous rule's output.",
+  "Compare the Current name and New name columns; when numbering, sort the list first, then check step, zero padding, prefix and suffix.",
+  "Press Rename: files are renamed exactly as previewed; save the rules you like with Save Rules to YAML.",
+  "For tricky cases export the preview to CSV, edit the new_name column in a spreadsheet and import the file back through Import CSV / TSV mapping."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11",
+  "bit": "x64",
+  "cpu": "Любой",
+  "ram": "2 ГБ",
+  "disk": "Около 100 МБ",
+  "extra": "Права администратора не требуются (портативный exe); интерфейс на 12 языках, русского среди них нет; сеть не нужна",
+  "cpuEn": "Any",
+  "ramEn": "2 GB",
+  "diskEn": "About 100 MB",
+  "extraEn": "No admin rights needed (portable exe); 12 UI languages, Russian not among them; no internet needed"
+ },
+ "shot": {"action": "keep"}
+}
+}

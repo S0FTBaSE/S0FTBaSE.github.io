@@ -1,0 +1,1127 @@
+{
+"596": {
+ "s": "MovieBox TUI: терминальный кинотеатр — поиск, скачивание и просмотр фильмов, сериалов и ТВ-каналов через локальные плееры",
+ "f": [
+  "MovieBox TUI (mesamirh/MovieBox-Tui) — бесплатный консольный клиент с открытым кодом для Windows/Linux/macOS: «Terminal interface to find, download, and stream movies, TV shows, and live TV using local media players» — текстовый интерфейс (TUI), в котором можно искать фильмы и сериалы, выбирать качество/серии, скачивать файлы или сразу запускать потоковое воспроизведение во внешнем плеере (mpv, VLC, IINA и др.).",
+  "Возможности: поиск по каталогу фильмов/сериалов (название, год, жанр), просмотр страницы тайтла (описание, сезоны/эпизоды, качество/дорожки), потоковое воспроизведение через локальные плееры (передача URL/потока плееру), скачивание видео/серий в папку, live TV-разделы (каналы — по каталогу), история/избранное (по версии), настраиваемая тема/цвета TUI и управление с клавиатуры (стрелки/Enter/Esc/поиск /).",
+  "MovieBox TUI бесплатен (открытый код, лицензия в репозитории), Windows-сборка MovieBox_Windows_x64.zip (0.1.32, Windows 10/11 x64, распаковать; один exe; работает в Windows Terminal). Полезен тем, кто любит смотреть кино с клавиатуры/в терминале и через mpv/VLC. Требует интернет, установленный медиаплеер (mpv/VLC) для потокового просмотра и рабочую папку для загрузок; Windows Terminal с поддержкой Unicode/цветов; ВАЖНО: приложение получает контент из сторонних источников — соблюдайте авторские права и законы: скачивайте/смотрите только легальный контент, не распространяйте файлы; версия 0.1.x — ранняя/экспериментальная: интерфейс и источники могут меняться, при сбоях обновляйтесь через релизы; права администратора не требуются."
+ ],
+ "g": [
+  "Установите медиаплеер (mpv или VLC) и добавьте его в PATH (чтобы MovieBox мог запускать потоковое воспроизведение); откройте Windows Terminal.",
+  "Скачайте MovieBox_Windows_x64.zip со страницы релизов GitHub (mesamirh/MovieBox-Tui), распакуйте и запустите exe.",
+  "В TUI откройте поиск (клавиша /) и введите название фильма/сериала; стрелками выберите результат и нажмите Enter.",
+  "На странице тайтла выберите сезон/эпизод и источник/качество (по списку); нажмите Play/Stream — откроется mpv/VLC с потоком (или Download — файл сохранится в папку загрузок/указанную в настройках).",
+  "Проверьте воспроизведение и субтитры/дорожки в плеере (выбор дорожки/субтитров — средствами mpv/VLC); при буферизации выберите другое качество/источник.",
+  "Для скачанных файлов откройте папку загрузок и запустите локальным плеером; при необходимости измените папку/настройки в конфиге TUI (см. README).",
+  "Выход из TUI — q/Esc; при ошибках поиска/потока обновитесь до свежего релиза (источники меняются); соблюдайте авторские права."
+ ],
+ "es": "MovieBox TUI: a terminal cinema — search, download and stream movies, TV shows and live TV via local media players",
+ "ef": [
+  "MovieBox TUI (mesamirh/MovieBox-Tui) is a free open-source console client for Windows/Linux/macOS: a terminal interface to find, download, and stream movies, TV shows, and live TV using local media players — a text UI (TUI) to search films/series, pick quality/episodes, download files or launch streaming right in an external player (mpv, VLC, IINA etc.).",
+  "Features: catalog search (title, year, genre), a title page (description, seasons/episodes, quality/tracks), streaming via local players (hand a URL/stream to the player), downloading video/episodes to a folder, live TV sections (channels per catalog), history/favourites per version, a configurable TUI theme and keyboard control (arrows/Enter/Esc/search /).",
+  "MovieBox TUI is free (open source, licence in repo), Windows build MovieBox_Windows_x64.zip (0.1.32, Windows 10/11 x64, unpack; one exe; runs in Windows Terminal). Useful for keyboard/terminal cinema fans using mpv/VLC. Needs internet, an installed media player (mpv/VLC) for streaming and a downloads folder; Unicode/colour terminal; IMPORTANT: content comes from third-party sources — respect copyright and laws: watch/download legal content only, do not redistribute; 0.1.x is early/experimental — UI and sources may change; update via releases; no admin rights."
+ ],
+ "eg": [
+  "Install a media player (mpv or VLC) and add it to PATH (so MovieBox can start streaming); open Windows Terminal.",
+  "Download MovieBox_Windows_x64.zip from GitHub releases (mesamirh/MovieBox-Tui), unpack and run the exe.",
+  "In the TUI press / to search and type a movie/series title; pick a result with arrows and press Enter.",
+  "On the title page choose season/episode and source/quality; press Play/Stream — mpv/VLC opens with the stream (or Download — saved to the downloads folder per settings).",
+  "Check playback and subtitles/tracks in the player; on buffering pick another quality/source.",
+  "Open downloaded files from the downloads folder in a local player; change folder/settings in the TUI config (see README).",
+  "Quit the TUI with q/Esc; on search/stream errors update to the latest release (sources change); respect copyright."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также Linux/macOS)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ (рекомендуется 128 МБ)",
+  "disk": "40 МБ + место под загрузки",
+  "extra": "Windows Terminal (рекомендуется); медиаплеер mpv или VLC для потокового просмотра; интернет; права администратора не требуются; соблюдение авторских прав (источники сторонние)",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB (128 MB recommended)",
+  "diskEn": "40 MB + download space",
+  "extraEn": "Windows Terminal (recommended); mpv or VLC for streaming; internet; no admin rights; respect copyright (third-party sources)"
+ },
+ "shot": {"action": "keep"}
+},
+"597": {
+ "s": "Native Subtitle Quote Image: агент-навык для создания длинных «цитат-картинок» из видео — точные кадры с оригинальными субтитрами, склейка, проверка",
+ "f": [
+  "Native Subtitle Quote Image (chengyi-ai/native-subtitle-quote-image) — бесплатный инструмент/навык для ИИ-агентов с открытым кодом (MIT): «Agent Skill для длинных картинок-цитат с субтитрами видео» — он превращает реальные кадры видео в длинные изображения-цитаты с субтитрами: находит нужные реплики, точно вырезает кадры в момент фразы, склеивает их в длинную картинку и проверяет каждую работу.",
+  "Возможности: вход — локальный видеофайл или ссылка на YouTube (через загрузчик), два режима субтитров: «нативные» (только вырезает субтитры, которые уже есть в пикселях кадра — без OCR и перерисовки, чтобы не искажать оригинал) и «скриптовые» (рисует проверенный вами текст на реальном кадре и помечает его как добавленный); поиск фраз/таймкодов, точный захват кадров, компактная вёрстка/склейка длинной картинки, экспорт JPG в настраиваемом соотношении сторон и автоматический контроль качества по каждому изображению.",
+  "Native Subtitle Quote Image бесплатен (MIT), Windows-файл native-subtitle-quote-image-v2.12.1.zip (2.12.1, 70 КБ — набор скриптов/навыка; распаковать). Как использовать: это «Agent Skill» для Codex/Claude Code и подобных агентов (копируется в папку навыков агента — по README, есть английская и корейская документация) ИЛИ запуск Python-скриптов напрямую из командной строки; требует Python 3, ffmpeg (и yt-dlp для ссылок YouTube), прав администратора не требуется; интернет — для YouTube/зависимостей. Полезен создателям контента/переводчикам субтитров для нарезки цитат из видео, лекций, интервью. Соблюдайте авторские права на исходное видео и субтитры."
+ ],
+ "g": [
+  "Установите зависимости: Python 3.10+, ffmpeg (добавьте в PATH); для ссылок YouTube — yt-dlp (pip install yt-dlp).",
+  "Скачайте native-subtitle-quote-image-v2.12.1.zip со страницы релизов GitHub (chengyi-ai/native-subtitle-quote-image) и распакуйте в рабочую папку (например, C:\\tools\\subtitle-quote).",
+  "Вариант А (агент): скопируйте папку навыка в каталог навыков вашего агента (Codex/Claude Code — см. README), перезапустите агента и дайте задачу вида: «сделай длинную картинку-цитату с субтитрами из видео X, фразы: …».",
+  "Вариант Б (скрипты): откройте README и запустите Python-скрипт из папки с параметрами — видео (файл или YouTube URL), список фраз/таймкодов, режим (native/script) и папка вывода.",
+  "Выберите режим субтитров: native — только оригинальные субтитры в кадре (без перерисовки); script — ваши проверенные фразы, нанесённые на реальный кадр (помечаются как добавленные).",
+  "Просмотрите готовые JPG-картинки и отчёт контроля качества (все кадры соответствуют фразам, субтитры не обрезаны, нет «подмены» нативных субтитров); при замечаниях исправьте таймкоды/фразы и перезапустите.",
+  "Используйте результат для публикаций (учитывайте лицензию/авторские права исходного видео); обновляйте навык через релизы."
+ ],
+ "es": "Native Subtitle Quote Image: an agent skill that turns video frames into long subtitle quote images — exact frames, stitching, QA",
+ "ef": [
+  "Native Subtitle Quote Image (chengyi-ai/native-subtitle-quote-image) is a free open-source (MIT) tool/agent skill: it turns real video frames into long quote images with subtitles: finds the needed lines, captures frames exactly at the phrase, stitches them into a long picture and checks every output.",
+  "Features: input — a local video file or a YouTube link (via downloader); two subtitle modes: native (only crops subtitles already present in the frame pixels — no OCR/redraw, so the original is not altered) and scripted (draws your reviewed text onto a real frame and marks it as added); phrase/timecode lookup, exact frame capture, compact layout/stitching of a long image, JPG export in a chosen aspect ratio and per-image quality control.",
+  "It is free (MIT), Windows file native-subtitle-quote-image-v2.12.1.zip (2.12.1, 70 KB — scripts/skill pack; unpack). How to use: it is an Agent Skill for Codex/Claude Code and similar agents (copy into the agent's skills folder per README; English and Korean docs exist) OR run the Python scripts directly; needs Python 3, ffmpeg (yt-dlp for YouTube links); no admin rights; internet for YouTube/dependencies. Useful for content creators/subtitle translators cutting quotes from video, lectures, interviews. Respect copyright of the source video and subtitles."
+ ],
+ "eg": [
+  "Install dependencies: Python 3.10+, ffmpeg (on PATH); for YouTube links — yt-dlp (pip install yt-dlp).",
+  "Download native-subtitle-quote-image-v2.12.1.zip from GitHub releases (chengyi-ai/native-subtitle-quote-image) and unpack (e.g. C:\\tools\\subtitle-quote).",
+  "Option A (agent): copy the skill folder into your agent's skills directory (Codex/Claude Code — see README), restart the agent and ask: «make a long subtitle quote image from video X, lines: …».",
+  "Option B (scripts): follow README and run the Python script from the folder with parameters — video (file or YouTube URL), phrases/timecodes, mode (native/script) and output folder.",
+  "Pick the subtitle mode: native — only original in-frame subtitles (no redraw); script — your reviewed lines drawn on real frames (marked as added).",
+  "Review the resulting JPG images and the QA report (frames match phrases, subtitles not cropped, no fake native subtitles); fix timecodes/phrases and rerun if needed.",
+  "Use the output for publishing (mind the source video licence/copyright); update the skill via releases."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также macOS/Linux — Python-скрипты)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый (извлечение кадров — по видео)",
+  "ram": "512 МБ (рекомендуется 1 ГБ)",
+  "disk": "100 МБ + исходное видео",
+  "extra": "Python 3.10+, ffmpeg в PATH; yt-dlp для ссылок YouTube; ИИ-агент (Codex/Claude Code) — по желанию; интернет для YouTube/зависимостей; права администратора не требуются",
+  "cpuEn": "Any x86-compatible (frame extraction per video)",
+  "ramEn": "512 MB (1 GB recommended)",
+  "diskEn": "100 MB + source video",
+  "extraEn": "Python 3.10+, ffmpeg on PATH; yt-dlp for YouTube links; an AI agent (Codex/Claude Code) optional; internet for YouTube/dependencies; no admin rights"
+ },
+ "shot": {"action": "keep"}
+},
+"598": {
+ "s": "API Dash: красивый кроссплатформенный API-клиент на Flutter — HTTP и GraphQL запросы, визуальный осмотр ответов, генерация кода",
+ "f": [
+  "API Dash (foss42/apidash) — бесплатный API-клиент с открытым кодом (Apache-2.0) для Windows, macOS, Linux, Android и iOS: «API Dash is a beautiful AI-powered open-source cross-platform API Client built using Flutter which can help you easily create & customize your HTTP & GraphQL API requests, visually inspect responses…» — современная альтернатива Postman/Insomnia с акцентом на простоту и лёгкость.",
+  "Возможности: создание HTTP-запросов (GET/POST/PUT/PATCH/DELETE и др.) с заголовками, query-параметрами, телом (JSON/форма/файлы), авторизацией (Bearer/Basic/API-ключи), GraphQL-запросы (с переменными/схемой), коллекции и окружения/переменные, визуальный просмотр ответа (JSON-дерево, таблица, заголовки, время/размер, статус), генерация кода запроса на разных языках, а также ИИ-помощник для запросов (через API-ключ — по версии) и импорт/экспорт коллекций (OpenAPI/cURL — по поддержке).",
+  "API Dash бесплатен (Apache-2.0), Windows-сборка apidash-windows-x86_64.exe (0.3.0, Windows 10/11 x64). Полезен разработчикам и тестировщикам API: отладка REST/GraphQL сервисов, проверка ответов и кодов ошибок, подготовка примеров кода для документации. Требует интернета/доступа к тестируемым API; права администратора не требуются (портативный exe); данные хранятся локально (коллекции — в файлах приложения — по версии); версия 0.3.0 — ранняя: некоторых возможностей Postman (сложные сценарии/скрипты тестирования) может не хватать; при работе с чувствительными токенами не храните их в общих коллекциях/не синхронизируйте в облако."
+ ],
+ "g": [
+  "Скачайте apidash-windows-x86_64.exe со страницы релизов GitHub (foss42/apidash) и запустите (портативно, без установки).",
+  "Создайте запрос: выберите метод (GET/POST/…), введите URL (например, https://api.github.com/repos/flutter/flutter); при необходимости переключитесь на GraphQL-вкладку.",
+  "Добавьте заголовки (Headers), параметры (Query/Params) и тело (Body — JSON/form-data); для авторизации укажите Bearer/Basic/API-ключ в разделе Auth.",
+  "Нажмите Send — в панели ответа увидите статус/время/размер и тело: переключите вид (Raw/Preview/JSON-дерево/таблица), проверьте заголовки ответа.",
+  "Сохраните запрос в коллекцию (Save/New collection) и используйте окружения/переменные ({{baseUrl}}, {{token}}) для разных стендов.",
+  "Сгенерируйте код запроса (Code/Generate — выбор языка: cURL/Dart/JavaScript/Python и др.) для вставки в проект или документацию.",
+  "При желании подключите ИИ-помощника (настройки + API-ключ) для генерации/объяснения запросов; экспортируйте коллекции для команды; обновляйтесь через релизы (0.3.0 — ранняя версия)."
+ ],
+ "es": "API Dash: a beautiful cross-platform API client built with Flutter — HTTP and GraphQL requests, visual response inspection, code generation",
+ "ef": [
+  "API Dash (foss42/apidash) is a free open-source (Apache-2.0) API client for Windows, macOS, Linux, Android and iOS: a beautiful AI-powered open-source cross-platform API client built with Flutter that helps create and customise HTTP & GraphQL API requests and visually inspect responses — a modern Postman/Insomnia alternative focused on simplicity and lightness.",
+  "Features: HTTP requests (GET/POST/PUT/PATCH/DELETE etc.) with headers, query params, body (JSON/form/files), auth (Bearer/Basic/API keys), GraphQL requests (variables/schema), collections and environments/variables, visual response inspection (JSON tree, table, headers, time/size, status), request code generation for many languages, an AI assistant (API key, per version) and collection import/export (OpenAPI/cURL per support).",
+  "API Dash is free (Apache-2.0), Windows build apidash-windows-x86_64.exe (0.3.0, Windows 10/11 x64). Useful for developers/testers debugging REST/GraphQL services, checking responses and error codes, preparing code samples. Needs internet/API access; no admin rights (portable exe); data stored locally; 0.3.0 is early — some Postman features (complex test scripts) may be missing; keep sensitive tokens out of shared collections."
+ ],
+ "eg": [
+  "Download apidash-windows-x86_64.exe from GitHub releases (foss42/apidash) and run it (portable, no install).",
+  "Create a request: pick the method (GET/POST/…), enter the URL (e.g. https://api.github.com/repos/flutter/flutter); switch to the GraphQL tab if needed.",
+  "Add headers, query params and body (JSON/form-data); set auth (Bearer/Basic/API key) in the Auth section.",
+  "Press Send — the response pane shows status/time/size and body: switch views (Raw/Preview/JSON tree/table) and check response headers.",
+  "Save the request to a collection and use environments/variables ({{baseUrl}}, {{token}}) for different stands.",
+  "Generate request code (Code/Generate — cURL/Dart/JavaScript/Python etc.) for your project or docs.",
+  "Optionally enable the AI assistant (settings + API key) to generate/explain requests; export collections for the team; update via releases (0.3.0 is early)."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также macOS/Linux/Android/iOS)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (рекомендуется 512 МБ)",
+  "disk": "150 МБ свободного места",
+  "extra": "Интернет/доступ к тестируемым API; права администратора не требуются; для ИИ-помощника — API-ключ (по желанию); версия 0.3.0 — ранняя",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (512 MB recommended)",
+  "diskEn": "150 MB free space",
+  "extraEn": "Internet/API access; no admin rights; AI assistant needs an API key (optional); 0.3.0 is early"
+ },
+ "shot": {"action": "keep"}
+},
+"599": {
+ "s": "LAL: лёгкий Go-сервер живых трансляций — RTMP, RTSP, HLS, HTTP-FLV, WebSocket-FLV, WebRTC и запись потоков",
+ "f": [
+  "LAL (q191201771/lal) — бесплатный медиасервер потокового вещания с открытым кодом (MIT) на языке Go для Linux/macOS/Windows: «LAL is a live streaming server written in Go» — он принимает и раздаёт живые потоки по популярным протоколам: RTMP, RTSP, HLS, HTTP-FLV, WebSocket-FLV, WebRTC (WHIP/WHEP — по версии), а также умеет перекодировать/записывать и проксировать потоки.",
+  "Возможности: приём RTMP-публикации (OBS/ffmpeg), ретрансляция в HLS/HTTP-FLV/WS-FLV (низкая задержка для браузеров/live-плееров), RTSP-сервер и клиент (pull/push), WebRTC/WHIP/WHEP (по сборке), запись потоков в файлы (FLV/MP4/HLS — по настройке), статическая раздача файлов/веб-плеер, маршрутизация/переадресация между серверами (relay), HTTP API/статистика (число клиентов, потоки), конфигурация в JSON/TOML (порты, приложения, логи) и логирование.",
+  "LAL бесплатен (MIT), Windows-сборка lal_v0.37.4_windows.zip (0.37.4, 6,5 МБ, Windows 10/11 x64, распаковать; бинарники lalserver и утилиты). Полезен разработчикам и энтузиастам, которым нужен свой компактный медиасервер для трансляций (вебинары, камеры, игровые стримы, тестовые стенды) без тяжёлых решений. Требует терминала (запуск lalserver с конфигом), открытых портов (по умолчанию RTMP 1935, RTSP 554, HTTP 8080, HLS/FLV/WebRTC — в конфиге) в брандмауэре; прав администратора не требует (кроме открытия портов/службы); для WebRTC/HTTPS нужны сертификаты/настройка STUN/TURN (по сценарию); интернет — для внешних зрителей/ретрансляции; соблюдайте авторские права и законы при трансляции контента."
+ ],
+ "g": [
+  "Скачайте lal_v0.37.4_windows.zip со страницы релизов GitHub (q191201771/lal), распакуйте в папку (например, C:\\lal); откройте конфиг (conf/lalserver.conf.json — порты, приложения, запись).",
+  "Запустите сервер из терминала: lalserver.exe -c conf\\lalserver.conf.json; в логах проверьте, что слушаются порты RTMP (1935), HTTP (8080), RTSP (554) и др.",
+  "Разрешите порты в брандмауэре Windows для входящих подключений (или запустите от администратора с правилом).",
+  "Запустите публикацию RTMP: в OBS Studio укажите сервер rtmp://localhost:1935/live и ключ потока test (приложение/поток — по конфигу), либо ffmpeg -re -i input.mp4 -c copy -f flv rtmp://localhost:1935/live/test.",
+  "Проверьте воспроизведение: HTTP-FLV http://localhost:8080/live/test.flv (плеер с FLV, например ffplay/pot), HLS http://localhost:8080/live/test.m3u8 (в VLC/Safari), RTSP rtsp://localhost:554/live/test (VLC).",
+  "Включите запись в конфиге (save/запись FLV/MP4 в папку) — файлы появятся в указанном каталоге; проверьте статистику API (http://localhost:8080/api/stat — по конфигу).",
+  "Для ретрансляции/нескольких серверов настройте relay (pull/push) в конфиге; при проблемах смотрите логи и занятость портов (netstat -ano | findstr 1935); обновляйтесь через релизы."
+ ],
+ "es": "LAL: a lightweight Go live-streaming server — RTMP, RTSP, HLS, HTTP-FLV, WebSocket-FLV, WebRTC and recording",
+ "ef": [
+  "LAL (q191201771/lal) is a free open-source (MIT) live streaming server written in Go for Linux/macOS/Windows: LAL is a live streaming server written in Go — it ingests and serves live streams over popular protocols: RTMP, RTSP, HLS, HTTP-FLV, WebSocket-FLV, WebRTC (WHIP/WHEP per version) and can transcode/record/relay streams.",
+  "Features: RTMP ingest (OBS/ffmpeg), repackaging to HLS/HTTP-FLV/WS-FLV (low latency for browsers/live players), RTSP server and client (pull/push), WebRTC/WHIP/WHEP per build, stream recording (FLV/MP4/HLS per config), static file serving/web player, server-to-server relay, HTTP API/stats (clients, streams), JSON/TOML config (ports, apps, logging).",
+  "LAL is free (MIT), Windows build lal_v0.37.4_windows.zip (0.37.4, 6.5 MB, Windows 10/11 x64, unpack; lalserver and utilities). Useful for developers/enthusiasts needing a compact media server for broadcasts (webinars, cameras, game streams, test stands) without heavy solutions. Needs a terminal (lalserver with config), open ports (RTMP 1935, RTSP 554, HTTP 8080, HLS/FLV/WebRTC per config) in the firewall; no admin rights (except firewall/service); WebRTC/HTTPS need certificates/STUN-TURN; internet for external viewers/relay; respect copyright and laws."
+ ],
+ "eg": [
+  "Download lal_v0.37.4_windows.zip from GitHub releases (q191201771/lal), unpack (e.g. C:\\lal); review the config (conf/lalserver.conf.json — ports, apps, recording).",
+  "Start from the terminal: lalserver.exe -c conf\\lalserver.conf.json; check the logs that RTMP (1935), HTTP (8080), RTSP (554) etc. are listening.",
+  "Allow the ports in Windows Firewall for inbound connections (or run elevated with a rule).",
+  "Publish via RTMP: in OBS Studio set server rtmp://localhost:1935/live and stream key test (per config), or ffmpeg -re -i input.mp4 -c copy -f flv rtmp://localhost:1935/live/test.",
+  "Verify playback: HTTP-FLV http://localhost:8080/live/test.flv (FLV player, e.g. ffplay/pot), HLS http://localhost:8080/live/test.m3u8 (VLC/Safari), RTSP rtsp://localhost:554/live/test (VLC).",
+  "Enable recording in the config (FLV/MP4 to a folder) — files appear there; check the stats API (http://localhost:8080/api/stat per config).",
+  "For relay/multi-server set up pull/push in the config; on errors check logs and busy ports (netstat -ano | findstr 1935); update via releases."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также Linux/macOS)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый (транскодирование/много потоков — по нагрузке)",
+  "ram": "128 МБ (рекомендуется 256 МБ+)",
+  "disk": "50 МБ + место под записи потоков",
+  "extra": "Открытые порты (RTMP 1935, RTSP 554, HTTP 8080 и др.) в брандмауэре; OBS/ffmpeg для публикации и плеер (VLC/ffplay) для проверки; сертификаты/STUN-TURN для WebRTC (по сценарию); права администратора не требуются (кроме брандмауэра)",
+  "cpuEn": "Any x86-compatible (transcoding/many streams per load)",
+  "ramEn": "128 MB (256 MB+ recommended)",
+  "diskEn": "50 MB + stream recording space",
+  "extraEn": "Open ports (RTMP 1935, RTSP 554, HTTP 8080 etc.) in the firewall; OBS/ffmpeg to publish and a player (VLC/ffplay) to verify; certificates/STUN-TURN for WebRTC; no admin rights (except firewall)"
+ },
+ "shot": {"action": "keep"}
+},
+"600": {
+ "s": "PaperTodo: минималистичные листы-заметки на рабочем столе Windows — стикеры с делами и Markdown (нативный WPF)",
+ "f": [
+  "PaperTodo (snownico0722/PaperTodo) — бесплатная программа с открытым кодом для Windows: «A minimalist Windows desktop sticky note tool. It puts a few quiet, usable, and unobtrusive sheets of paper on your desktop. Native WPF, with support for to-dos and Markdown» — это «листы бумаги» с делами и заметками, которые лежат прямо на рабочем столе, не мешают и выглядят как настоящие клочки бумаги.",
+  "Возможности: несколько «листов» на рабочем столе (перемещение, закрепление поверх окон/на заднем плане, сворачивание), списки дел с галочками и сроками, поддержка Markdown для заметок, настройка бумаги/шрифта/цвета/прозрачности, автосохранение, а также трей-иконка и быстрый вызов/скрытие листов. Нативно на WPF — запускается быстро и не нагружает систему.",
+  "PaperTodo бесплатна (открытый код, лицензия в репозитории), Windows-сборка PaperTodo-v3.40-win7BestEffort-win-x64-self-contained.exe (3.40, 68 МБ, self-contained .NET — Windows 10/11 x64; вариант «win7BestEffort» для старых систем). Полезна для быстрых списков задач/напоминаний прямо на рабочем столе (без облака и аккаунтов — данные локально). Требует Windows 10/11 x64 (self-contained — .NET не нужен), права администратора не требуются (портативно/при установке — по выбору), интерфейс на китайском/английском (по версии; документация в основном на китайском — мелочь для простых действий); данные хранятся в локальных файлах — при переустановке сохраните папку данных/сделайте экспорт; интернет не требуется."
+ ],
+ "g": [
+  "Скачайте PaperTodo-v3.40-win7BestEffort-win-x64-self-contained.exe (или обычную сборку из релизов) со страницы релизов GitHub (snownico0722/PaperTodo) и запустите; установите/распакуйте по выбору.",
+  "На рабочем столе появится лист-заметка (или значок в трее — создайте новый лист из меню).",
+  "Введите текст: для списка дел используйте пункты с галочками (- [ ] задача), отмечайте выполненные; для заметок доступен Markdown.",
+  "Перетащите лист в удобное место; правый клик по листу — настройки (закрепить поверх/на заднем плане, прозрачность, цвет/шрифт, размер).",
+  "Создайте дополнительные листы (разные проекты/день) и скройте/покажите все листы через трей-иконку.",
+  "Проверьте, что заметки сохраняются после перезапуска (автосохранение); найдите папку данных (в настройках/документации) и делайте резервную копию.",
+  "Включите автозапуск в настройках; интерфейс/подсказки могут быть на китайском — при необходимости сверьтесь с README (есть описание на английском); обновляйтесь через релизы."
+ ],
+ "es": "PaperTodo: minimalist paper-sheets sticky notes on the Windows desktop — to-dos and Markdown (native WPF)",
+ "ef": [
+  "PaperTodo (snownico0722/PaperTodo) is a free open-source app for Windows: a minimalist Windows desktop sticky note tool. It puts a few quiet, usable, and unobtrusive sheets of paper on your desktop. Native WPF, with support for to-dos and Markdown — paper sheets with tasks and notes lying right on the desktop, unobtrusive and paper-like.",
+  "Features: several sheets on the desktop (move, pin on top/behind windows, collapse), to-do lists with checkboxes and due dates, Markdown notes, paper/font/colour/transparency settings, autosave, a tray icon to summon/hide sheets. Native WPF — fast start, low load.",
+  "PaperTodo is free (open source, licence in repo), Windows build PaperTodo-v3.40-win7BestEffort-win-x64-self-contained.exe (3.40, 68 MB, self-contained .NET — Windows 10/11 x64; win7BestEffort variant for older systems). Useful for quick task lists/reminders on the desktop (no cloud, no accounts — local data). Needs Windows 10/11 x64 (self-contained — no .NET needed), no admin rights; Chinese/English UI per version (docs mostly Chinese); data is stored locally — back up the data folder; no internet needed."
+ ],
+ "eg": [
+  "Download PaperTodo-v3.40-win7BestEffort-win-x64-self-contained.exe (or the standard build) from GitHub releases (snownico0722/PaperTodo) and run it; install/unpack as you prefer.",
+  "A note sheet appears on the desktop (or a tray icon — create a new sheet from the menu).",
+  "Type text: use checklist items (- [ ] task) for to-dos and tick them; Markdown is supported for notes.",
+  "Drag the sheet where you like; right-click it for settings (pin on top/behind, transparency, colour/font, size).",
+  "Create more sheets (projects/days) and hide/show all sheets via the tray icon.",
+  "Verify notes persist after restart (autosave); locate the data folder (settings/docs) and back it up.",
+  "Enable run at login in settings; UI hints may be Chinese — check README (English description available); update via releases."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; win7BestEffort — для старых систем)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "100 МБ (рекомендуется 256 МБ)",
+  "disk": "150 МБ свободного места",
+  "extra": "Self-contained .NET (в составе сборки); права администратора не требуются; интерфейс/документация преимущественно китайские; резервная копия папки данных; интернет не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "100 MB (256 MB recommended)",
+  "diskEn": "150 MB free space",
+  "extraEn": "Self-contained .NET (bundled); no admin rights; UI/docs mostly Chinese; back up the data folder; no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"601": {
+ "s": "ContextMenuForWindows11 (ContextMenuCustom): свои команды в правом клике Windows 11 — запуск скриптов/программ с параметрами (файл, путь, буфер)",
+ "f": [
+  "ContextMenuForWindows11 (ikas-mc/ContextMenuForWindows11, он же ContextMenuCustom) — бесплатный инструмент с открытым кодом для Windows 10/11: «Add Custom Context Menu For Windows11» — он позволяет добавлять собственные пункты в контекстное меню Проводника (правый клик по файлу/папке/фону) и привязывать к ним команды: запуск программы/скрипта с параметрами, открытие с выбранным приложением, копирование пути, обработка файла и т.п.",
+  "Как работает: вы описываете пункт меню (название, иконка, раздел/родительский пункт, типы объектов — файл/папка/фон, условие по расширению/маске) и команду (exe/cmd/PowerShell-скрипт с аргументами-плейсхолдерами вроде %1 — путь к выбранному файлу, %2 — папка, %V — выделение); утилита регистрирует пункт в меню Windows 11 (в новом меню — через пакет/команду, а также в «Показать дополнительные параметры»), поддерживает подменю, несколько профилей, импорт/экспорт конфигурации и предпросмотр.",
+  "ContextMenuForWindows11 бесплатен (открытый код, лицензия в репозитории), Windows-сборка ContextMenuCustom-CMC_GITHUB_RELEASE-x64.zip (5.9.0.2, Windows 10/11 x64, распаковать; есть portable). Полезен пользователям, которым нужны собственные пункты «Открыть в …», «Конвертировать в …», «Скопировать путь», «Запустить скрипт» без ручной правки реестра/COM. Требует прав администратора для регистрации пунктов в меню (особенно в новом меню Windows 11 — установка пакетом/через cmd по README) и осторожности: команды выполняются от вашего имени — не добавляйте непроверенные скрипты (скачивайте только из официального репозитория); в Windows 11 часть пунктов появляется в «Показать дополнительные параметры» (ограничение нового меню); при обновлениях Windows регистрация может требовать повтора; интернет не требуется."
+ ],
+ "g": [
+  "Скачайте ContextMenuCustom-CMC_GITHUB_RELEASE-x64.zip со страницы релизов GitHub (ikas-mc/ContextMenuForWindows11) и распакуйте; запустите приложение/установщик от имени администратора (следуйте README для Windows 11 — регистрация через cmd-пакет/скрипт).",
+  "Создайте пункт меню: укажите название (например, «Открыть в VS Code»), иконку и родительский пункт (корень меню или подменю).",
+  "Задайте область действия: файл/папка/фон (Types/Extensions — например, *.txt или все файлы); при необходимости условие по маске.",
+  "Опишите команду: путь к exe/скрипту и аргументы с плейсхолдерами (например, \"C:\\Program Files\\...\\Code.exe\" \"%1\"); проверьте синтаксис по подсказкам в интерфейсе.",
+  "Сохраните пункт и проверьте правый клик: в Windows 11 новый пункт может появиться в «Показать дополнительные параметры» (или в основном меню — по типу регистрации).",
+  "Протестируйте на тестовом файле; при ошибках запуска проверьте путь/кавычки и права (запуск от администратора/обычного пользователя — контекстное меню может различаться).",
+  "Экспортируйте конфигурацию для резервной копии; обновляйтесь через релизы (проект регулярно обновляется); не добавляйте команды из непроверенных источников."
+ ],
+ "es": "ContextMenuForWindows11 (ContextMenuCustom): custom commands in the Windows 11 right-click menu — run scripts/apps with parameters (file, path, clipboard)",
+ "ef": [
+  "ContextMenuForWindows11 (ikas-mc/ContextMenuForWindows11, also ContextMenuCustom) is a free open-source tool for Windows 10/11: Add Custom Context Menu For Windows11 — it adds your own entries to the Explorer context menu (right-click on a file/folder/background) bound to commands: run a program/script with parameters, open with a chosen app, copy path, process a file etc.",
+  "How it works: you describe a menu item (title, icon, section/parent item, object types — file/folder/background, extension/mask condition) and the command (exe/cmd/PowerShell script with placeholders like %1 — selected file path, %2 — folder, %V — selection); the tool registers the item in the Windows 11 menu (new menu via package/command, and Show more options), supports submenus, multiple profiles, config import/export and preview.",
+  "ContextMenuForWindows11 is free (open source, licence in repo), Windows build ContextMenuCustom-CMC_GITHUB_RELEASE-x64.zip (5.9.0.2, Windows 10/11 x64, unpack; portable). Useful for custom «Open in …», «Convert to …», «Copy path», «Run script» entries without manual registry/COM editing. Needs admin rights to register items (especially in the Windows 11 new menu — package/cmd per README) and care: commands run as you — never add unverified scripts (official repo only); on Windows 11 some items land in Show more options; Windows updates may require re-registration; no internet needed."
+ ],
+ "eg": [
+  "Download ContextMenuCustom-CMC_GITHUB_RELEASE-x64.zip from GitHub releases (ikas-mc/ContextMenuForWindows11), unpack and run the app/installer as administrator (for Windows 11 follow README — cmd package/script registration).",
+  "Create a menu item: title (e.g. «Open in VS Code»), icon and parent (root or a submenu).",
+  "Set the scope: file/folder/background (Types/Extensions — e.g. *.txt or all files); add a mask condition if needed.",
+  "Define the command: exe/script path and arguments with placeholders (e.g. \"C:\\Program Files\\...\\Code.exe\" \"%1\"); follow the UI hints.",
+  "Save and check the right-click menu: on Windows 11 the new item may appear under Show more options (or in the main menu depending on registration type).",
+  "Test on a test file; on launch errors check the path/quoting and rights (elevated vs normal user menus may differ).",
+  "Export the config as a backup; update via releases (actively updated); never add commands from untrusted sources."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; в Windows 11 часть пунктов — в «Показать дополнительные параметры»)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ (рекомендуется 128 МБ)",
+  "disk": "50 МБ свободного места",
+  "extra": "Права администратора (регистрация пунктов меню); .NET Desktop Runtime 8 (если требуется сборкой — см. README); только проверенные команды/официальный репозиторий; интернет не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB (128 MB recommended)",
+  "diskEn": "50 MB free space",
+  "extraEn": "Admin rights (menu registration); .NET Desktop Runtime 8 if the build needs it (see README); verified commands/official repo only; no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"602": {
+ "s": "Padloc: современный менеджер паролей с открытым кодом для личных и командных хранилищ — сквозное шифрование, веб/десктоп/мобильные",
+ "f": [
+  "Padloc (padloc/padloc) — бесплатный менеджер паролей с открытым кодом (GPL-3.0) для Windows/macOS/Linux/Android/iOS и браузера: «A modern, open source password manager for individuals and teams» — он хранит пароли, логины, заметки, карты и ключи в зашифрованных хранилищах (vault), которые можно расшаривать между устройствами и членами команды.",
+  "Возможности: хранилища (vault) с логинами/паролями/заметками/банковскими картами/ключами, генератор паролей, автозаполнение (расширение браузера — по версии), организации/команды с ролями и общими хранилищами, синхронизация через сервер Padloc (официальный или самостоятельно развёрнутый — открытый код сервера) с шифрованием на устройстве (E2E: сервер видит только зашифрованные данные), мастер-пароль/ключи, экспорт/импорт (JSON/CSV), биометрическая разблокировка на мобильных (по платформе), а также двухфакторная аутентификация аккаунта.",
+  "Padloc бесплатен (GPL-3.0), Windows-сборка padloc_4.4.0_windows_tauri_x64.msi (4.4.0, Windows 10/11 x64, Tauri-приложение). Полезен частным пользователям и небольшим командам, которым важны открытый код, самостоятельный хостинг и прозрачность шифрования. Требует аккаунт Padloc (официальный сервер или свой по инструкции репозитория padloc/padloc-server) и интернета для синхронизации; права администратора для установки MSI; НАДЁЖНО храните мастер-пароль (при его утрате данные не восстановить — это особенность E2E-шифрования); делайте экспорт/резервные копии; не используйте слабый мастер-пароль."
+ ],
+ "g": [
+  "Скачайте padloc_4.4.0_windows_tauri_x64.msi со страницы релизов GitHub (padloc/padloc) и установите; запустите Padloc.",
+  "Создайте аккаунт (Sign up): укажите email и надёжный мастер-пароль (запомните его — восстановления нет); при желании включите 2FA в настройках аккаунта.",
+  "Создайте/откройте хранилище (Vault → New vault), задайте имя; добавьте записи: логин/пароль, заметка, карта — через кнопку «+» (используйте генератор паролей).",
+  "Установите Padloc на другие устройства (Windows/Android/iOS) или расширение браузера, войдите тем же аккаунтом — хранилище синхронизируется (данные расшифровываются только на устройствах).",
+  "Для команды/семьи: создайте организацию (Organization) и пригласите участников; настройте общие хранилища и роли доступа (кто видит/может редактировать).",
+  "Сделайте экспорт данных (Settings → Export) и храните резервную копию в надёжном месте; проверьте автоблокировку/таймаут в настройках безопасности.",
+  "Для самостоятельного хостинга разверните padloc-server по README репозитория и укажите его адрес в настройках приложения; обновляйтесь через релизы."
+ ],
+ "es": "Padloc: a modern open-source password manager for individuals and teams — end-to-end encryption, web/desktop/mobile",
+ "ef": [
+  "Padloc (padloc/padloc) is a free open-source (GPL-3.0) password manager for Windows/macOS/Linux/Android/iOS and the browser: a modern, open source password manager for individuals and teams — it keeps logins, notes, cards and keys in encrypted vaults shareable across devices and team members.",
+  "Features: vaults with logins/passwords/notes/bank cards/keys, a password generator, autofill (browser extension per version), organisations/teams with roles and shared vaults, sync via the Padloc server (official or self-hosted — server is open source) with on-device encryption (E2E: the server sees only ciphertext), master password/keys, export/import (JSON/CSV), biometric unlock on mobile, account 2FA.",
+  "Padloc is free (GPL-3.0), Windows build padloc_4.4.0_windows_tauri_x64.msi (4.4.0, Windows 10/11 x64, Tauri app). Useful for individuals and small teams valuing open code, self-hosting and transparent encryption. Needs a Padloc account (official or self-hosted per padloc/padloc-server) and internet for sync; admin rights for the MSI; keep the master password safe (lost = unrecoverable, E2E by design); export/back up; no weak master passwords."
+ ],
+ "eg": [
+  "Download padloc_4.4.0_windows_tauri_x64.msi from GitHub releases (padloc/padloc), install and launch Padloc.",
+  "Sign up with an email and a strong master password (remember it — no recovery); enable 2FA in account settings if desired.",
+  "Create/open a vault (Vault → New vault), name it; add entries: login/password, note, card via + (use the password generator).",
+  "Install Padloc on other devices (Windows/Android/iOS) or the browser extension, sign in with the same account — the vault syncs (decrypted only on devices).",
+  "For a team/family: create an Organization and invite members; set up shared vaults and access roles.",
+  "Export data (Settings → Export) and keep a backup in a safe place; check auto-lock/timeout in security settings.",
+  "For self-hosting deploy padloc-server per the repo README and set its address in the app; update via releases."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также macOS/Linux/Android/iOS/браузер)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "128 МБ (рекомендуется 256 МБ)",
+  "disk": "100 МБ свободного места",
+  "extra": "Аккаунт Padloc (официальный или собственный сервер); интернет для синхронизации; права администратора для установки MSI; мастер-пароль храните надёжно; резервные копии (экспорт)",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "128 MB (256 MB recommended)",
+  "diskEn": "100 MB free space",
+  "extraEn": "Padloc account (official or your own server); internet for sync; admin rights for the MSI; keep the master password safe; backups (export)"
+ },
+ "shot": {"action": "keep"}
+},
+"603": {
+ "s": "Lenovo Legion Toolkit: замена Lenovo Vantage/Legion Zone для ноутбуков Legion — режимы мощности, лимит зарядки, подсветка, вентиляторы, GPU-режим",
+ "f": [
+  "Lenovo Legion Toolkit (LenovoLegionToolkit-Team/LenovoLegionToolkit) — бесплатная утилита с открытым кодом (GPL-3.0) для Windows: «Lenovo Legion Toolkit (LLT) is a Windows desktop utility created for Lenovo gaming laptops that replaces Lenovo Vantage, Legion Zone, and Legion Space» — она даёт полный контроль над настройками игровых ноутбуков Lenovo Legion без «тяжёлых» фирменных приложений и телеметрии.",
+  "Возможности: режимы питания/производительности (Quiet/Balanced/Performance/Custom — с настройкой лимитов CPU/GPU, в т.ч. через CLI), лимит зарядки аккумулятора (Conservation Mode — продлевает жизнь батареи), режим работы графики (Hybrid/dGPU/Integrated — по модели), подсветка клавиатуры и корпуса (RGB/белая — по модели), кривая вентиляторов (Fan curve — на поддерживаемых моделях), режим дисплея (Overdrive/частота), Always-on USB, отключение сенсорной панели/клавиши Win, наборы действий (Actions/Sync), уведомления, CLI/автоматизация и тёмная/светлая тема.",
+  "Lenovo Legion Toolkit бесплатен (GPL-3.0), Windows-сборка LenovoLegionToolkitSetup-v2.38.0.0.exe (2.38.0.0, Windows 10/11 x64). Полезен владельцам Legion: быстрый доступ к лимитам и режимам без Vantage; работает только на ноутбуках Lenovo Legion (и частично IdeaPad Gaming — по списку совместимости в README); требует установленных драйверов Lenovo (Energy Management/Vantage-драйверы для управления питанием — по README), .NET Desktop Runtime 8.0 (установщик обычно ставит сам), прав администратора (служба LLT); перед установкой рекомендуется удалить Lenovo Vantage/Legion Zone (конфликты управления питанием — см. README); не все функции доступны на всех моделях (например, Fan curve/Overdrive — только на части); Windows 10 1809+."
+ ],
+ "g": [
+  "Проверьте модель: это ноутбук Lenovo Legion (список поддерживаемых моделей — в README); при установленном Lenovo Vantage/Legion Zone/Zone — удалите их, чтобы избежать конфликтов.",
+  "Скачайте LenovoLegionToolkitSetup-v2.38.0.0.exe со страницы релизов GitHub (LenovoLegionToolkit-Team/LenovoLegionToolkit) и установите; запустите LLT (при запросе — от имени администратора, установите службу).",
+  "В главном окне проверьте текущий режим питания и переключите (Fn+Q или кнопки LLT): Quiet/Balanced/Performance; при необходимости создайте Custom-режим (лимиты CPU/GPU).",
+  "Включите Conservation Mode (лимит зарядки ~60%) — полезно, если ноутбук часто работает от сети; проверьте статус батареи.",
+  "Настройте GPU-режим (Hybrid/dGPU/Integrated — по модели) в разделе Graphics/GPU; помните, что смена режима может требовать перезагрузки.",
+  "Подстройте подсветку клавиатуры/корпуса, Fan curve (если доступно), дисплей (Overdrive), USB Always-On, сенсорную панель — в соответствующих разделах Settings.",
+  "Проверьте, что драйверы Lenovo установлены (Energy Management, Legion-драйверы); обновляйте LLT через релизы; для автоматизации используйте встроенный CLI (llt — справка в документации)."
+ ],
+ "es": "Lenovo Legion Toolkit: a Vantage/Legion Zone replacement for Legion laptops — power modes, charge limit, keyboard backlight, fans, GPU mode",
+ "ef": [
+  "Lenovo Legion Toolkit (LenovoLegionToolkit-Team/LenovoLegionToolkit) is a free open-source (GPL-3.0) utility for Windows: Lenovo Legion Toolkit (LLT) is a Windows desktop utility created for Lenovo gaming laptops that replaces Lenovo Vantage, Legion Zone, and Legion Space — full control of Legion settings without heavy OEM apps and telemetry.",
+  "Features: power/performance modes (Quiet/Balanced/Performance/Custom with CPU/GPU limits, CLI too), battery charge limit (Conservation Mode), GPU mode (Hybrid/dGPU/Integrated per model), keyboard/chassis backlight (RGB/white per model), fan curve (supported models), display Overdrive/refresh, Always-on USB, touchpad/Win key toggle, action sets, notifications, CLI/automation and a dark/light theme.",
+  "Lenovo Legion Toolkit is free (GPL-3.0), Windows build LenovoLegionToolkitSetup-v2.38.0.0.exe (2.38.0.0, Windows 10/11 x64). Useful for Legion owners: quick access to limits and modes without Vantage; works only on Lenovo Legion laptops (partially IdeaPad Gaming — see README compatibility list); requires Lenovo drivers (Energy Management per README), .NET Desktop Runtime 8.0 (installer usually bundles), admin rights (LLT service); uninstall Vantage/Legion Zone first; some features are model-specific; Windows 10 1809+."
+ ],
+ "eg": [
+  "Check the model: this must be a Lenovo Legion laptop (compatibility list in README); uninstall Lenovo Vantage/Legion Zone/Space to avoid conflicts.",
+  "Download LenovoLegionToolkitSetup-v2.38.0.0.exe from GitHub releases (LenovoLegionToolkit-Team/LenovoLegionToolkit), install and run LLT (as administrator when asked, install the service).",
+  "In the main window check the power mode and switch (Fn+Q or LLT buttons): Quiet/Balanced/Performance; create a Custom mode (CPU/GPU limits) if needed.",
+  "Enable Conservation Mode (charge limit ~60%) — handy for desk use; check battery status.",
+  "Set the GPU mode (Hybrid/dGPU/Integrated per model) in Graphics/GPU; switching may need a reboot.",
+  "Tune keyboard/chassis backlight, fan curve (if available), Overdrive, USB Always-On, touchpad — in Settings.",
+  "Make sure Lenovo drivers are installed (Energy Management, Legion drivers); update LLT via releases; automate with the built-in CLI (llt — see docs)."
+ ],
+ "spec": {
+  "os": "Windows 10 1809+ / 11 (x64) — только ноутбуки Lenovo Legion (частично IdeaPad Gaming)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый (модель Legion)",
+  "ram": "256 МБ (рекомендуется 512 МБ)",
+  "disk": "150 МБ свободного места",
+  "extra": "Ноутбук Lenovo Legion; драйверы Lenovo (Energy Management и др.); .NET Desktop Runtime 8.0 (установщик обычно ставит); права администратора; удалить Lenovo Vantage/Legion Zone перед установкой",
+  "cpuEn": "Any x86-compatible (Legion model)",
+  "ramEn": "256 MB (512 MB recommended)",
+  "diskEn": "150 MB free space",
+  "extraEn": "Lenovo Legion laptop; Lenovo drivers (Energy Management etc.); .NET Desktop Runtime 8.0 (installer usually bundles); admin rights; remove Lenovo Vantage/Legion Zone first"
+ },
+ "shot": {"action": "keep"}
+},
+"604": {
+ "s": "Fastsh: быстрый командный раннер для Windows 10/11 на Rust — запуск команд оболочки, «дистилляция» веб-страниц и MCP-сервер в одном exe",
+ "f": [
+  "Fastsh (QwinkleTee/fastsh) — бесплатный инструмент с открытым кодом для Windows: «Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe» — единый легковесный exe, который объединяет три вещи: быстрый запуск команд (оболочка/раннер), умное извлечение текста из веб-страниц («web distiller» — чистый текст для ИИ/поиска) и MCP-сервер для подключения к ИИ-агентам.",
+  "Возможности: быстрый запуск команд Windows (cmd/PowerShell/встроенные команды) с низкой задержкой старта (нативный Rust вместо тяжёлых оболочек), параллельный/пакетный запуск, история/шаблоны команд, «дистилляция» веб-страниц (загрузка URL и извлечение основного текста в Markdown/чистый текст — для передачи в LLM), а также MCP-сервер (Model Context Protocol) с инструментами выполнения команд и/или чтения веб-страниц для Claude Desktop/других MCP-клиентов; конфигурация и логи.",
+  "Fastsh бесплатен (открытый код, лицензия в репозитории), Windows-сборка fastsh-windows-x86_64.exe (2.0.3, Windows 10/11 x64, один exe, портативно). Полезен разработчикам и пользователям ИИ-агентов: быстро выполнять команды, отдавать агенту чистый текст веб-страниц без лишнего HTML и подключать это как MCP-инструмент. Требует терминала (PowerShell/cmd/Windows Terminal), прав администратора не требует (кроме отдельных системных команд); интернет — для загрузки веб-страниц/облачных MCP-сценариев; БЕЗОПАСНОСТЬ: MCP-инструменты выполнения команд дают агенту доступ к вашей системе — запускайте только с доверенными агентами/в изолированной среде, не публикуйте MCP-порт в интернет без аутентификации; проект молодой (2.0.3) — проверяйте команды из справки (fastsh --help)."
+ ],
+ "g": [
+  "Скачайте fastsh-windows-x86_64.exe со страницы релизов GitHub (QwinkleTee/fastsh), положите в удобную папку и добавьте в PATH (или переименуйте в fastsh.exe).",
+  "Откройте терминал и проверьте справку: fastsh --help (список команд/режимов) и fastsh --version.",
+  "Запуск команд: используйте fastsh для выполнения нужной команды (например, fastsh run \"ipconfig /all\" или синтаксис из справки) — сравните скорость со штатной оболочкой.",
+  "Дистилляция веб-страницы: выполните команду извлечения текста (fastsh ... URL — см. --help), получите чистый Markdown/текст и перенаправьте в файл для дальнейшей обработки ИИ.",
+  "Подключение как MCP-сервер: запустите сервер (fastsh mcp/--mcp — по справке) и добавьте его в конфигурацию MCP-клиента (Claude Desktop и др.) как stdio-команду либо по HTTP/порту (если предусмотрено).",
+  "Проверьте, что агент видит инструменты (например, выполнить команду/прочитать страницу) и работает корректно; ограничьте права (запускайте не от администратора).",
+  "Обновляйтесь через релизы (проект молодой); не выставляйте MCP-сервер в сеть без защиты; с осторожностью доверяйте агенту выполнение команд."
+ ],
+ "es": "Fastsh: a fast Win10/11 command runner in Rust — run shell commands, «distil» web pages and run an MCP server in one exe",
+ "ef": [
+  "Fastsh (QwinkleTee/fastsh) is a free open-source tool for Windows: a fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe — a single lightweight exe combining three things: fast command execution (shell/runner), smart web page text extraction (web distiller — clean text for AI/search) and an MCP server for AI agents.",
+  "Features: fast Windows command launching (cmd/PowerShell/built-ins) with low start latency (native Rust instead of heavy shells), parallel/batch runs, command history/templates, web page distillation (fetch a URL and extract the main text as Markdown/plain text for LLMs) and an MCP (Model Context Protocol) server exposing command execution and/or page reading tools to Claude Desktop/other MCP clients; config and logs.",
+  "Fastsh is free (open source, licence in repo), Windows build fastsh-windows-x86_64.exe (2.0.3, Windows 10/11 x64, one exe, portable). Useful for developers and AI agent users: run commands fast, feed agents clean web text without noisy HTML and wire it as an MCP tool. Needs a terminal, no admin rights (except system commands); internet for web fetching/cloud MCP scenarios; SECURITY: command-execution MCP tools grant agents access to your system — use only with trusted agents/isolated environment, never expose the MCP port without auth; young project (2.0.3) — check fastsh --help."
+ ],
+ "eg": [
+  "Download fastsh-windows-x86_64.exe from GitHub releases (QwinkleTee/fastsh), put it in a folder on PATH (optionally rename to fastsh.exe).",
+  "Open a terminal and check help: fastsh --help (commands/modes) and fastsh --version.",
+  "Run commands: use fastsh to execute the needed command (e.g. fastsh run \"ipconfig /all\" or the syntax from --help) — compare speed with the stock shell.",
+  "Distil a web page: run the extraction command (fastsh ... URL — see --help), get clean Markdown/text and redirect to a file for AI processing.",
+  "Connect as an MCP server: start the server (fastsh mcp/--mcp per help) and add it to your MCP client config (Claude Desktop etc.) as a stdio command or via HTTP/port if supported.",
+  "Verify the agent sees the tools (run command/read page) and works; limit privileges (do not run as administrator).",
+  "Update via releases (young project); never expose the MCP server without protection; be careful letting agents run commands."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "32 МБ (рекомендуется 64 МБ)",
+  "disk": "15 МБ свободного места",
+  "extra": "Терминал (PowerShell/cmd/Windows Terminal); права администратора не требуются (кроме системных команд); интернет для веб-страниц/облачных MCP; доверенный MCP-клиент/агент; проект молодой (2.0.3)",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "32 MB (64 MB recommended)",
+  "diskEn": "15 MB free space",
+  "extraEn": "Terminal (PowerShell/cmd/Windows Terminal); no admin rights (except system commands); internet for web pages/cloud MCP; a trusted MCP client/agent; young project (2.0.3)"
+ },
+ "shot": {"action": "keep"}
+},
+"605": {
+ "s": "Flood: современный веб-интерфейс для торрент-клиентов (qBittorrent, Transmission, rTorrent, Deluge) — управление загрузками из браузера",
+ "f": [
+  "Flood (jesec/flood) — бесплатный веб-интерфейс для торрент-клиентов с открытым кодом (GPL-3.0): «A modern web UI for various torrent clients with a Node.js backend and React frontend» — он ставится рядом с вашим торрент-клиентом (qBittorrent, Transmission, rTorrent, Deluge — по версиям) и даёт красивый современный веб-интерфейс: список торрентов, скорости, файлы, настройки, статистика — доступный из любого браузера, в т.ч. с телефона в локальной сети или удалённо.",
+  "Возможности: дашборд (активные/завершённые раздачи, скорость, пиры/сиды, прогресс), добавление торрентов/магнет-ссылок и управление (пауза/старт/удаление/переприоритет), просмотр подробностей (трекеры, пиры, файлы, рейтинг), настройки клиента (лимиты скорости, папки, категории), поиск/фильтры, тёмная/светлая тема, уведомления, а также аутентификация пользователей и работа через обратный прокси/HTTPS (для удалённого доступа).",
+  "Flood бесплатен (GPL-3.0), Windows-сборка flood-win-x64.exe (4.20.1, Windows 10/11 x64; также Linux/macOS/Docker). Полезен пользователям удалённых серверов/домашних NAS с торрент-клиентом: единый удобный интерфейс в браузере вместо отдельных клиентских приложений. Требует установленного и настроенного торрент-клиента (qBittorrent/Transmission/rTorrent/Deluge) с доступом к нему, Node.js/встроенного рантайма (в exe-сборке включён), открытого порта веб-интерфейса (по умолчанию 3000) в брандмауэре; для удалённого доступа — HTTPS/обратный прокси и пароль (не открывайте Flood в интернет без защиты); права администратора не требуются (запуск портативно); соблюдайте авторские права и правила использования."
+ ],
+ "g": [
+  "Установите и настройте торрент-клиент (qBittorrent/Transmission/rTorrent/Deluge): включите Web UI/удалённый доступ (например, у qBittorrent: Tools → Options → Web UI, задайте порт 8080 и пароль).",
+  "Скачайте flood-win-x64.exe со страницы релизов GitHub (jesec/flood) и запустите (или установите как службу — по README); первый запуск создаст конфиг (~/.flood или %USERPROFILE%\\.flood).",
+  "Откройте http://localhost:3000 — мастер первичной настройки Flood: задайте пользователя/пароль и добавьте подключение к вашему клиенту (тип qBittorrent/Transmission и т.д., адрес http://localhost:8080, логин/пароль Web UI).",
+  "Проверьте, что Flood показывает список торрентов и скорости; добавьте тестовый торрент/магнет-ссылку кнопкой «+» (или перетаскиванием файла .torrent).",
+  "Управляйте раздачами: пауза/старт/удаление, приоритеты, подробности (пиры/трекеры/файлы), настройки лимитов скорости и папок в разделе Settings.",
+  "Для доступа с других устройств откройте порт 3000 в брандмауэре (в LAN) или настройте обратный прокси с HTTPS (Nginx/Caddy) и сильный пароль; не публикуйте открытый HTTP в интернет.",
+  "Проверьте автозапуск (служба/планировщик) и резервную копию конфигурации Flood; обновляйтесь через релизы; соблюдайте авторские права при загрузке."
+ ],
+ "es": "Flood: a modern web UI for torrent clients (qBittorrent, Transmission, rTorrent, Deluge) — manage downloads from a browser",
+ "ef": [
+  "Flood (jesec/flood) is a free open-source (GPL-3.0) web UI for torrent clients: a modern web UI for various torrent clients with a Node.js backend and React frontend — it sits next to your torrent client (qBittorrent, Transmission, rTorrent, Deluge per version) and provides a modern interface: torrent list, speeds, files, settings, stats — reachable from any browser, including a phone on LAN or remotely.",
+  "Features: dashboard (active/finished torrents, speed, peers/seeds, progress), adding torrents/magnets and control (pause/start/delete/priorities), details (trackers, peers, files, ratio), client settings (speed limits, folders, categories), search/filters, dark/light theme, notifications, user authentication and reverse proxy/HTTPS support for remote access.",
+  "Flood is free (GPL-3.0), Windows build flood-win-x64.exe (4.20.1, Windows 10/11 x64; Linux/macOS/Docker too). Useful for remote servers/home NAS users: one convenient browser UI instead of separate clients. Needs a configured torrent client (qBittorrent/Transmission/rTorrent/Deluge), Node.js/bundled runtime (in the exe), open UI port (3000 by default) in the firewall; remote access — HTTPS/reverse proxy and a password (never expose Flood unprotected); no admin rights (portable); respect copyright."
+ ],
+ "eg": [
+  "Install and configure the torrent client (qBittorrent/Transmission/rTorrent/Deluge): enable Web UI/remote access (qBittorrent: Tools → Options → Web UI, port 8080, password).",
+  "Download flood-win-x64.exe from GitHub releases (jesec/flood) and run it (or install as a service per README); first run creates the config (~/.flood or %USERPROFILE%\\.flood).",
+  "Open http://localhost:3000 — Flood onboarding: set user/password and add your client connection (qBittorrent/Transmission type, address http://localhost:8080, Web UI login/password).",
+  "Verify Flood shows the torrent list and speeds; add a test torrent/magnet via + (or drag a .torrent file).",
+  "Manage torrents: pause/start/delete, priorities, details (peers/trackers/files), speed limits and folders in Settings.",
+  "For other devices open port 3000 in the firewall (LAN) or set up a reverse proxy with HTTPS (Nginx/Caddy) and a strong password; never expose plain HTTP to the internet.",
+  "Set up autostart (service/scheduler) and back up the Flood config; update via releases; respect copyright when downloading."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также Linux/macOS/Docker)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "200 МБ (рекомендуется 512 МБ)",
+  "disk": "150 МБ свободного места",
+  "extra": "Настроенный торрент-клиент (qBittorrent/Transmission/rTorrent/Deluge) с Web UI/удалённым доступом; локальный порт 3000 в брандмауэре; для удалённого доступа — HTTPS/обратный прокси и пароль; права администратора не требуются",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "200 MB (512 MB recommended)",
+  "diskEn": "150 MB free space",
+  "extraEn": "Configured torrent client (qBittorrent/Transmission/rTorrent/Deluge) with Web UI/remote access; local port 3000 in the firewall; HTTPS/reverse proxy and password for remote access; no admin rights"
+ },
+ "shot": {"action": "keep"}
+},
+"606": {
+ "s": "iPhoneMirror: зеркалирование iPhone/iPad на Windows по USB и AirPlay — предпросмотр D3D11, несколько устройств, вывод в OBS, менеджер драйверов",
+ "f": [
+  "iPhoneMirror (RayrenSX/iPhoneMirror; в установщике — Mirract) — бесплатное приложение с открытым кодом для Windows: «Local Windows iPhone/iPad mirroring over USB and AirPlay with D3D11 preview, multi-device sessions, OBS output, and a standalone driver manager» — оно выводит экран iPhone/iPad на ПК по кабелю (USB) или беспроводному AirPlay, с аппаратно-ускоренным предпросмотром D3D11, несколькими устройствами одновременно, выводом в OBS и встроенным менеджером драйверов.",
+  "Возможности: зеркалирование по USB (через драйверы Apple Mobile Device/USB-мультимедиа) и по AirPlay (приёмник в локальной сети — устройство iOS видит ПК как AirPlay-экран), окно предпросмотра (масштабирование, поворот, полноэкранный режим), одновременно несколько сессий/устройств, вывод изображения как источник для OBS (для записи/стримов), управление задержкой/качеством (по настройкам), а также отдельный менеджер установки/обновления драйверов (Apple Mobile Device Support/USB-драйверы — по README) и логи подключения.",
+  "iPhoneMirror бесплатен (открытый код, лицензия в репозитории), Windows-сборка Mirract-Setup-v1.8.5-x64.exe (1.8.5, Windows 10/11 x64). Полезен тем, кто демонстрирует экран iPhone на ПК/в стриме, записывает геймплей/обучения с телефона или управляет iOS-устройством с большого экрана (в пределах возможностей зеркалирования). Требует iPhone/iPad (iOS) и доверия к компьютеру на устройстве; для USB — драйверы Apple Mobile Device (менеджер драйверов установит/проверит), для AirPlay — ПК и iPhone в одной Wi-Fi-сети; права администратора для установки и драйверов; в OBS используйте захват окна/источник приложения; в Windows 11 есть штатное «Подключение к телефону»/Phone Link — наш инструмент альтернативный; неофициальное приложение (не связано с Apple), соблюдайте условия Apple при использовании."
+ ],
+ "g": [
+  "Скачайте Mirract-Setup-v1.8.5-x64.exe со страницы релизов GitHub (RayrenSX/iPhoneMirror) и установите (права администратора); запустите приложение.",
+  "Если планируете USB-подключение — откройте встроенный менеджер драйверов (Driver Manager) и установите/проверьте Apple Mobile Device/USB-драйверы; перезагрузите ПК по подсказке.",
+  "Подключите iPhone/iPad кабелем к ПК и нажмите «Доверять» на устройстве (Trust → Trust This Computer); разблокируйте экран.",
+  "Запустите зеркалирование USB-устройства в приложении (выберите устройство в списке → Start/Connect) — появится окно предпросмотра D3D11.",
+  "Для беспроводного режима: подключите iPhone и ПК к одной Wi-Fi-сети, включите AirPlay-приёмник в приложении и выберите ПК в «Повтор экрана» на iPhone (Control Center → Screen Mirroring).",
+  "Для OBS: добавьте источник «Захват окна» (или приложение-источник) окна предпросмотра iPhoneMirror — настройте позицию/масштаб; для нескольких устройств откройте дополнительные сессии.",
+  "Настройте качество/задержку/ориентацию (Settings); при обрывах переподключите кабель/Wi-Fi, проверьте драйверы и логи; обновляйтесь через релизы."
+ ],
+ "es": "iPhoneMirror: mirror iPhone/iPad to Windows over USB and AirPlay — D3D11 preview, multiple devices, OBS output, driver manager",
+ "ef": [
+  "iPhoneMirror (RayrenSX/iPhoneMirror; Mirract in the installer) is a free open-source app for Windows: local Windows iPhone/iPad mirroring over USB and AirPlay with D3D11 preview, multi-device sessions, OBS output, and a standalone driver manager — it shows the iPhone/iPad screen on a PC over cable (USB) or wireless AirPlay with hardware-accelerated D3D11 preview, several devices at once, OBS output and a built-in driver manager.",
+  "Features: USB mirroring (Apple Mobile Device/USB drivers), AirPlay receiver (an iOS device sees the PC as an AirPlay screen), preview window (zoom, rotation, fullscreen), multiple simultaneous sessions/devices, OBS source output for recording/streaming, latency/quality tuning (per settings), a separate driver setup/update manager and connection logs.",
+  "iPhoneMirror is free (open source, licence in repo), Windows build Mirract-Setup-v1.8.5-x64.exe (1.8.5, Windows 10/11 x64). Useful for demos, recording phone gameplay/tutorials or iOS from a big screen. Needs an iPhone/iPad (iOS) and Trust on the device; USB needs Apple Mobile Device drivers (installer/driver manager checks), AirPlay needs PC and iPhone on the same Wi-Fi; admin rights for setup/drivers; in OBS use window capture; Windows 11 also has Phone Link — this is an alternative; unofficial (not affiliated with Apple), follow Apple's terms."
+ ],
+ "eg": [
+  "Download Mirract-Setup-v1.8.5-x64.exe from GitHub releases (RayrenSX/iPhoneMirror) and install (admin rights); launch the app.",
+  "For USB open the built-in Driver Manager and install/check Apple Mobile Device/USB drivers; reboot if prompted.",
+  "Connect the iPhone/iPad by cable and tap Trust on the device; unlock the screen.",
+  "Start USB mirroring in the app (pick the device → Start/Connect) — a D3D11 preview window appears.",
+  "For wireless: connect iPhone and PC to the same Wi-Fi, enable the AirPlay receiver in the app and pick the PC in Screen Mirroring on the iPhone.",
+  "For OBS add a Window Capture source (or the app source) of the iPhoneMirror preview — position/scale; open extra sessions for several devices.",
+  "Tune quality/latency/orientation (Settings); on drops reconnect cable/Wi-Fi, check drivers and logs; update via releases."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый (H.264/GPU-декодирование — рекомендуется)",
+  "ram": "512 МБ (рекомендуется 1 ГБ)",
+  "disk": "250 МБ + драйверы Apple Mobile Device",
+  "extra": "iPhone/iPad (iOS) с доверием к ПК; для USB — драйверы Apple Mobile Device (менеджер драйверов); для AirPlay — общая Wi-Fi-сеть; права администратора для установки/драйверов; неофициальное приложение",
+  "cpuEn": "Any x86-compatible (H.264/GPU decode recommended)",
+  "ramEn": "512 MB (1 GB recommended)",
+  "diskEn": "250 MB + Apple Mobile Device drivers",
+  "extraEn": "iPhone/iPad (iOS) trusting the PC; USB — Apple Mobile Device drivers (driver manager); AirPlay — shared Wi-Fi; admin rights for setup/drivers; unofficial app"
+ },
+ "shot": {"action": "keep"}
+},
+"607": {
+ "s": "Juicy Potato: исследовательский PoC повышения привилегий Windows (служба → SYSTEM) — только для авторизованного пентеста",
+ "f": [
+  "Juicy Potato (ohpe/juicy-potato) — бесплатный исследовательский инструмент с открытым кодом (MIT): «A sugared version of RottenPotatoNG… another Local Privilege Escalation tool, from a Windows Service Accounts to NT AUTHORITY\\SYSTEM» — это публичный proof-of-concept (PoC), демонстрирующий технику локального повышения привилегий в Windows: из учётной записи службы (SeImpersonate/SeAssignablePrivilege — типично для IIS/MSSQL/пулов служб) получить права NT AUTHORITY\\SYSTEM через подмену токена и DCOM-активацию.",
+  "Как работает: инструмент использует комбинацию «potato»-техник (имперсонация токена, редирект через BITS/COM-маршаллинг, выбор CLSID-кандидата для активации DCOM) — вы запускаете JuicyPotato.exe с указанием CLSID и команды (например, запуск cmd.exe от SYSTEM: JuicyPotato.exe -l 1337 -p c:\\\\windows\\\\system32\\\\cmd.exe -t * -c {CLSID}), и если учётка обладает нужными привилегиями и система уязвима, команда выполняется с правами SYSTEM. Исходный код и описание — в репозитории (GitHub).",
+  "ВАЖНО: JuicyPotato — это НЕ программа для «ускорения» или юзабилити, а уязвимость-демонстрация (Windows-сборка JuicyPotato.exe 0.1, 340 КБ, Windows 10/11 x64/x86). Современные Windows (начиная с Windows 10 1809/Server 2019) закрыли эксплуатируемые условия (исключили использование BITS/ограничили редиректор токенов, и RottenPotato-подобные техники перестали работать по умолчанию) — на актуальных системах инструмент, как правило, не срабатывает; это именно исторический PoC для обучения/проверки защищённости. ПОЛЬЗОВАТЬСЯ ТОЛЬКО в рамках легального авторизованного тестирования на проникновение (свой стенд/письменный договор с заказчиком) или в учебных лабораториях; применение против чужих систем — незаконно (ст. 272/273 УК и аналоги в других странах); антивирусы/EDR заведомо блокируют и помечают файл как хакерский инструмент (это нормально); права администратора не требуются — наоборот, запуск идёт от сервисной учётки с привилегиями."
+ ],
+ "g": [
+  "Убедитесь в легальности контекста: только собственный стенд/учебная лаборатория/авторизованный пентест; НЕ запускайте на чужих или рабочих системах без разрешения владельца.",
+  "Проверьте контекст (для учебной лаборатории): вы находитесь под учёткой службы/пула с привилегиями SeImpersonate/SeAssignablePrivilege (whoami /priv) и версия Windows уязвима (в основном 10 1803/Server 2016 и старше — см. README и Microsoft-описания).",
+  "Скачайте JuicyPotato.exe со страницы релизов GitHub (ohpe/juicy-potato) в изолированную тестовую ВМ (снапшот перед запуском).",
+  "Для лабораторного теста запустите от сервисной учётки: JuicyPotato.exe -l 1337 -p c:\\windows\\system32\\cmd.exe -t * -c {CLSID} (CLSID подберите из списка в репозитории — test_clsid.bat/список CLSID по версии ОС) и проверьте, что открылась консоль от SYSTEM.",
+  "По результату сделайте вывод о риске: если учётка веб-приложения/службы имеет SeImpersonate и лишние привилегии — ограничьте (удалите привилегии, включите защитные функции Windows/ACL, обновите ОС), т.к. это путь к SYSTEM.",
+  "Зафиксируйте выводы в отчёте (что сработало/не сработало, версия ОС, привилегии, рекомендации по усилению защиты); удалите артефакты/откатите ВМ (снапшот).",
+  "Помните: на Windows 10 1809+/11/Server 2019+ техника обычно не работает; для учебных/пентест-задач изучите более поздние техники и документируйте их только в рамках авторизованной работы."
+ ],
+ "es": "Juicy Potato: a Windows privilege escalation research PoC (service account → SYSTEM) — for authorised pentests only",
+ "ef": [
+  "Juicy Potato (ohpe/juicy-potato) is a free open-source (MIT) research tool: a sugared version of RottenPotatoNG… another Local Privilege Escalation tool, from a Windows Service Account to NT AUTHORITY\\SYSTEM — a public proof-of-concept demonstrating local privilege escalation on Windows: from a service account (SeImpersonate/SeAssignablePrivilege — typical for IIS/MSSQL/service pools) to NT AUTHORITY\\SYSTEM via token impersonation and DCOM activation.",
+  "How it works: combines «potato» techniques (token impersonation, redirect via BITS/COM marshalling, choosing a CLSID for DCOM activation) — run JuicyPotato.exe with a CLSID and command (e.g. JuicyPotato.exe -l 1337 -p c:\\\\windows\\\\system32\\\\cmd.exe -t * -c {CLSID}); if the account holds the privileges and the system is vulnerable, the command runs as SYSTEM. Source and write-up in the GitHub repo.",
+  "IMPORTANT: JuicyPotato is NOT a usability/optimisation app but a vulnerability PoC (Windows build JuicyPotato.exe 0.1, 340 KB, Windows 10/11 x64/x86). Modern Windows (from 10 1809/Server 2019) closed the exploitable conditions (BITS/token redirect restricted; RottenPotato-like techniques no longer work by default) — on current systems it usually fails; a historical PoC for training/security review. USE ONLY in legal authorised penetration testing (your own lab/written contract) or training; against others' systems it is illegal; antivirus/EDR flags it as a hacktool (expected); no admin rights needed — it runs from a service account with privileges."
+ ],
+ "eg": [
+  "Confirm the legal context: own lab/training/authorised pentest only; NEVER run on others' or production systems without the owner's permission.",
+  "In a lab verify the context: you are a service/pool account with SeImpersonate/SeAssignablePrivilege (whoami /priv) and the Windows version is vulnerable (mostly 10 1803/Server 2016 and older — see README and Microsoft notes).",
+  "Download JuicyPotato.exe from GitHub releases (ohpe/juicy-potato) into an isolated test VM (take a snapshot first).",
+  "As a lab test run from the service account: JuicyPotato.exe -l 1337 -p c:\\windows\\system32\\cmd.exe -t * -c {CLSID} (pick a CLSID from the repo list by OS version) and check that a SYSTEM console opens.",
+  "Conclude on risk: if a web-app/service account has SeImpersonate and excess privileges, restrict them (remove privileges, harden ACL/Windows protections, patch) — it is a path to SYSTEM.",
+  "Record findings in the report (what worked, OS version, privileges, hardening advice); remove artefacts/roll back the VM snapshot.",
+  "Remember: on Windows 10 1809+/11/Server 2019+ it usually fails; for pentest/training study newer techniques and document them only within authorised work."
+ ],
+ "spec": {
+  "os": "Windows (лабораторно: Windows 10 1803/Server 2016 и старше; на 10 1809+/11 обычно не работает)",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "16 МБ",
+  "disk": "1 МБ свободного места",
+  "extra": "Только изолированная учебная ВМ/авторизованный пентест; учётка службы с SeImpersonate/SeAssignablePrivilege; антивирус заведомо пометит файл как hacktool; права администратора не требуются; применение против чужих систем незаконно",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "16 MB",
+  "diskEn": "1 MB free space",
+  "extraEn": "Isolated lab VM/authorised pentest only; a service account with SeImpersonate/SeAssignablePrivilege; antivirus will flag it as a hacktool; no admin rights; use against others' systems is illegal"
+ },
+ "shot": {"action": "keep"}
+},
+"608": {
+ "s": "Moect: экспорт, резервная копия и офлайн-архив истории чатов WeChat 4.x для Windows — читаемый HTML, поиск, медиа",
+ "f": [
+  "Moect (mofan6/Moect) — бесплатный инструмент с открытым кодом для Windows/macOS/Linux: «Windows WeChat 4.x chat history exporter & backup» — он читает, упорядочивает и экспортирует историю переписок WeChat (китайский мессенджер, версия 4.x) с компьютера: друзей и группы, аватары, изображения, видео, голосовые, GIF-эмодзи, файлы, ссылки, ответы-цитаты и т.д., сохраняя всё локально в виде архива.",
+  "Возможности: выбор одной или нескольких бесед для сохранения, экспорт в HTML-архив с возможностью офлайн-чтения и поиска (по тексту, по времени), отображение вложений (картинки/видео/голосовые/файлы/эмодзи — рядом с сообщениями), оформление (несколько тем, тёмная/светлая, шрифт) и привычная раскладка «список сессий — задача», а также пакетная обработка нескольких чатов и архив для долгосрочного хранения (перенос на другой диск/ПК).",
+  "Moect бесплатен (открытый код, лицензия в репозитории), Windows-сборка Moect-2.1.1-Setup-x64.exe (2.1.1, 74 МБ, Windows 10/11 x64). Полезен пользователям WeChat на ПК, которым нужно сохранить/перенести переписку до удаления мессенджера/переустановки Windows или иметь читаемый офлайн-архив. Требует установленного WeChat 4.x с локальной базой данных переписки (на Windows) и доступа к его папке данных (запуск от администратора может понадобиться; на некоторых системах — от имени того же пользователя), свободного места под экспорт (архивы с медиа могут быть большими); права администратора для установки; ПРИВАТНОСТЬ: экспортированные чаты содержат личные данные — храните архив под паролем/в защищённом месте и не публикуйте; уважайте конфиденциальность собеседников и правила WeChat; при проблемах с версиями WeChat обновляйтесь через релизы (проект поддерживает 4.x; старые 3.x — отдельно, по README)."
+ ],
+ "g": [
+  "Установите и войдите в WeChat 4.x на этом ПК; убедитесь, что история чатов загружена локально (откройте нужные чаты на компьютере — WeChat должен хранить их в локальной БД).",
+  "Скачайте Moect-2.1.1-Setup-x64.exe со страницы релизов GitHub (mofan6/Moect) и установите; при необходимости запустите от имени администратора (для доступа к папке данных WeChat).",
+  "В приложении укажите/подтвердите путь к данным WeChat (обычно документы/WeChat Files — определяется автоматически; если нет — выберите папку вручную по README).",
+  "Нажмите «Читать/Загрузить сессии» — появится список чатов; отметьте один или несколько чатов (или выберите все нужные).",
+  "Укажите папку для экспорта и формат (HTML-архив) и запустите задачу (Запустить/Сохранить); следите за прогрессом — медиа (видео/картинки/файлы) копируются в архив.",
+  "Откройте готовый HTML в браузере: проверьте чтение офлайн, поиск по тексту, отображение картинок/видео/голосовых и цитат; при необходимости повторите экспорт для отдельных чатов.",
+  "Храните архив в защищённом месте (пароль/шифрованный диск), сделайте резервную копию; не делитесь личными переписками; обновляйтесь через релизы при изменениях WeChat."
+ ],
+ "es": "Moect: export, back up and offline-archive WeChat 4.x chat history on Windows — readable HTML, search, media",
+ "ef": [
+  "Moect (mofan6/Moect) is a free open-source tool for Windows/macOS/Linux: Windows WeChat 4.x chat history exporter & backup — it reads, organises and exports WeChat (Chinese messenger, 4.x) chat history from the PC: friends and groups, avatars, images, video, voice, GIF emoji, files, links, quoted replies etc., saved locally as an archive.",
+  "Features: selecting one or several conversations, export to an HTML archive readable offline with search (by text/time), attachments shown next to messages (images/video/voice/files/emoji), themes (dark/light, fonts) and a familiar «sessions — tasks» layout, plus batch processing of several chats and a long-term archive for moving to another disk/PC.",
+  "Moect is free (open source, licence in repo), Windows build Moect-2.1.1-Setup-x64.exe (2.1.1, 74 MB, Windows 10/11 x64). Useful for WeChat PC users keeping/moving conversations before uninstalling/reinstalling Windows or wanting an offline archive. Needs installed WeChat 4.x with a local chat database on Windows and access to its data folder (admin launch may be needed); free disk for exports (archives with media can be large); admin rights for setup; PRIVACY: exported chats contain personal data — keep the archive protected and do not publish it; respect interlocutors' privacy and WeChat rules; update via releases (supports 4.x; 3.x per README)."
+ ],
+ "eg": [
+  "Install and sign in to WeChat 4.x on this PC; make sure chat history is loaded locally (open the chats on the PC).",
+  "Download Moect-2.1.1-Setup-x64.exe from GitHub releases (mofan6/Moect) and install; run as administrator if needed (WeChat data folder access).",
+  "In the app confirm the WeChat data path (usually Documents/WeChat Files — auto-detected; otherwise pick the folder per README).",
+  "Press Read/Load sessions — the chat list appears; tick one or several chats.",
+  "Pick the export folder and format (HTML archive) and start the task; watch progress — media (video/images/files) is copied into the archive.",
+  "Open the resulting HTML in a browser: verify offline reading, text search, images/video/voice and quotes; re-export individual chats if needed.",
+  "Keep the archive in a protected place (password/encrypted disk) and back it up; do not share personal chats; update via releases when WeChat changes."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также macOS/Linux)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "512 МБ (рекомендуется 1 ГБ; большие чаты — больше)",
+  "disk": "300 МБ + место под экспорт (медиа могут занимать гигабайты)",
+  "extra": "Установленный WeChat 4.x с локальной историей чатов; доступ к папке данных WeChat (возможно, запуск от администратора); права администратора для установки; защищённое хранение архива; соблюдение приватности",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "512 MB (1 GB recommended; more for big chats)",
+  "diskEn": "300 MB + export space (media can take gigabytes)",
+  "extraEn": "Installed WeChat 4.x with local chat history; access to the WeChat data folder (admin launch may be needed); admin rights for setup; protected archive storage; respect privacy"
+ },
+ "shot": {"action": "keep"}
+},
+"609": {
+ "s": "AuthPass: менеджер паролей на Flutter, совместимый с KeePass (KDBX 3/4) — офлайн-хранилища, OTP, синхронизация через облако/WebDAV",
+ "f": [
+  "AuthPass (authpass/authpass) — бесплатный менеджер паролей с открытым кодом (GPL-3.0) для Windows/macOS/Linux/Android/iOS: «AuthPass — Password Manager based on Flutter for all platforms. Keepass 2.x (KDBX 3 and KDBX 4) compatible» — он открывает и редактирует стандартные базы паролей KeePass (.kdbx версий 3 и 4), так что вы не привязаны к одному приложению и можете использовать одну базу на всех устройствах.",
+  "Возможности: создание и открытие KDBX-баз (пароль/файл ключа — по версии), группы/записи с логинами, паролями, URL, заметками и настраиваемыми полями, генератор паролей, встроенный TOTP-аутентификатор (одноразовые коды 2FA хранятся в записях), автозаполнение (Android/браузер — по платформе), поиск и категории, а также синхронизация файла базы через облачные хранилища (WebDAV, Dropbox, Google Drive, OneDrive — по версии) или локальную папку — с шифрованием на устройстве (база шифруется ключом, облако видит только зашифрованный файл).",
+  "AuthPass бесплатен (GPL-3.0), Windows-сборка AuthPass-setup-1.9.14_2385.exe (1.9.14, Windows 10/11 x64). Полезен пользователям KeePass и тем, кто хочет кроссплатформенный менеджер с современным интерфейсом и совместимостью с .kdbx. Требует выбрать место хранения базы (локально/облако) и задать надёжный мастер-пароль (его утрата = потеря данных); права администратора для установки; при синхронизации через облако возможны конфликты при одновременном редактировании на разных устройствах — редактируйте по очереди и делайте резервные копии .kdbx-файла; интернет — для облачной синхронизации (не обязателен для локальной работы)."
+ ],
+ "g": [
+  "Скачайте AuthPass-setup-1.9.14_2385.exe со страницы релизов GitHub (authpass/authpass) и установите; запустите AuthPass.",
+  "Создайте новую базу (Create new vault/Новая база) или откройте существующий .kdbx-файл KeePass; задайте надёжный мастер-пароль (и файл ключа — по желанию) и сохраните место базы (локальная папка).",
+  "Добавьте записи: кнопка «+» → Запись — название, логин, пароль (используйте генератор), URL, заметки; при необходимости добавьте поле TOTP (ключ 2FA) — AuthPass будет показывать одноразовые коды.",
+  "Организуйте группы (папки/категории) и проверьте поиск; настройте автоблокировку по таймауту в настройках безопасности.",
+  "Для синхронизации: выберите облачное хранилище (WebDAV/Dropbox/Google Drive — по версии) в настройках хранилища и подключите аккаунт; файл .kdbx будет синхронизироваться в зашифрованном виде.",
+  "Установите AuthPass на телефон/другое устройство и откройте ту же базу (через тот же облачный сервис/файл) — записи появятся; проверьте, что изменения синхронизируются.",
+  "Делайте резервную копию .kdbx-файла перед крупными изменениями; не редактируйте базу одновременно с двух устройств; обновляйтесь через релизы."
+ ],
+ "es": "AuthPass: a Flutter password manager compatible with KeePass (KDBX 3/4) — offline vaults, OTP, cloud/WebDAV sync",
+ "ef": [
+  "AuthPass (authpass/authpass) is a free open-source (GPL-3.0) password manager for Windows/macOS/Linux/Android/iOS: AuthPass — Password Manager based on Flutter for all platforms. Keepass 2.x (KDBX 3 and KDBX 4) compatible — it opens and edits standard KeePass password databases (.kdbx v3/v4), so you are not locked to one app and can use one database across devices.",
+  "Features: creating/opening KDBX databases (password/key file per version), groups/entries with logins, passwords, URL, notes and custom fields, a password generator, a built-in TOTP authenticator (2FA codes stored in entries), autofill (Android/browser per platform), search and categories, and database file sync via cloud storage (WebDAV, Dropbox, Google Drive, OneDrive per version) or a local folder — encrypted on device (the cloud sees only the encrypted file).",
+  "AuthPass is free (GPL-3.0), Windows build AuthPass-setup-1.9.14_2385.exe (1.9.14, Windows 10/11 x64). Useful for KeePass users and those wanting a cross-platform manager with a modern UI and .kdbx compatibility. Needs a database location (local/cloud) and a strong master password (lost = data lost); admin rights for setup; cloud sync may create conflicts when editing on several devices at once — edit one at a time and back up the .kdbx; internet for cloud sync (optional locally)."
+ ],
+ "eg": [
+  "Download AuthPass-setup-1.9.14_2385.exe from GitHub releases (authpass/authpass), install and launch AuthPass.",
+  "Create a new vault or open an existing KeePass .kdbx file; set a strong master password (and key file if desired) and choose the database location (local folder).",
+  "Add entries: + → Entry — title, login, password (use the generator), URL, notes; add a TOTP field (2FA secret) so AuthPass shows one-time codes.",
+  "Organise groups (folders/categories) and check search; set auto-lock timeout in security settings.",
+  "For sync: choose a cloud storage (WebDAV/Dropbox/Google Drive per version) in the storage settings and connect the account; the .kdbx syncs encrypted.",
+  "Install AuthPass on a phone/another device and open the same database (via the same cloud/file) — entries appear; verify changes sync.",
+  "Back up the .kdbx file before big changes; do not edit the database simultaneously from two devices; update via releases."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также macOS/Linux/Android/iOS)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "128 МБ (рекомендуется 256 МБ)",
+  "disk": "100 МБ свободного места",
+  "extra": "Место хранения базы .kdbx (локально/облако); облачный аккаунт для синхронизации (по желанию); права администратора для установки; мастер-пароль храните надёжно; резервные копии .kdbx",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "128 MB (256 MB recommended)",
+  "diskEn": "100 MB free space",
+  "extraEn": ".kdbx database location (local/cloud); a cloud account for sync (optional); admin rights for setup; keep the master password safe; .kdbx backups"
+ },
+ "shot": {"action": "keep"}
+},
+"610": {
+ "s": "Codync: превращает ваши ИИ-агенты (Claude Code, Codex, Gemini CLI, Cursor, Copilot и 40+) в чат-ботов на своём ПК — доступ с телефона/браузера/терминала",
+ "f": [
+  "Codync (leepokai/Codync) — бесплатное приложение с открытым кодом: «Open source Grok Bot alternative, bring your own agent and subscription: message Claude Code, Codex, Gemini CLI, Cursor, Copilot and 40+ AI agents as bots on your own computer, from iPhone, Mac, Windows, Linux or terminal» — оно запускает локального «бота-шлюз», через который вы общаетесь со своими ИИ-агентами командной строки (Claude Code, Codex, Gemini CLI и др.) из удобного чат-интерфейса с телефона или другого устройства, используя собственные подписки/ключи.",
+  "Как работает: на компьютере (Windows/macOS/Linux) запускается Codync (codync-windows-x64.exe) — он управляет установленными CLI-агентами (запускает их в рабочей папке/проекте, передаёт промпты, собирает ответы/файлы/команды) и предоставляет интерфейс чата (веб/мобильный/терминал) для удалённого доступа; есть поддержка разных агентов (40+ по списку), выбор модели/агента под задачу, работа с проектами/сессиями, уведомления и управление доступом (токены/пароли).",
+  "Codync бесплатен (открытый код, лицензия в репозитории), Windows-сборка codync-windows-x64.exe (2.64.3, Windows 10/11 x64). Полезен разработчикам, которые хотят продолжить работу с ИИ-агентами (запуск задач, правки кода) с телефона/планшета вне рабочего места. Требует установленных CLI-агентов и ваших подписок/API-ключей (Claude/Codex/Gemini/Cursor/Copilot и др.), доступа к интерфейсу (локальная сеть/VPN/туннель с паролем), прав администратора не требует (портативно); интернет/доступ к провайдерам ИИ; БЕЗОПАСНОСТЬ: не выставляйте панель управления в интернет без аутентификации/HTTPS — агенты могут менять файлы и выполнять команды на вашем ПК; используйте сильные токены/пароли и VPN; не доверяйте доступ посторонним; соблюдайте лицензии/правила провайдеров ИИ (использование через сторонний интерфейс может ограничиваться их условиями)."
+ ],
+ "g": [
+  "Установите нужные CLI-агенты (Claude Code, Codex CLI, Gemini CLI и др.) и войдите в них на этом ПК; проверьте, что они работают в терминале в папке проекта.",
+  "Скачайте codync-windows-x64.exe со страницы релизов GitHub (leepokai/Codync) и запустите; перейдите по адресу локального интерфейса (см. вывод в консоли/README).",
+  "При первом запуске задайте пароль/токен доступа к панели (если предусмотрено) и укажите рабочую папку/проект.",
+  "Добавьте/включите агента в настройках: выберите из списка поддерживаемых (Claude Code/Codex/Gemini CLI/…), при необходимости укажите путь к CLI и параметры/модель.",
+  "Откройте чат и отправьте тестовую задачу (например, «покажи структуру проекта»); проверьте, что агент запущен, отвечает и изменения/команды отображаются в интерфейсе.",
+  "Для доступа с телефона: подключитесь в той же сети/VPN по адресу ПК (или настройте туннель с паролем/HTTPS по README); установите/откройте веб-клиент и войдите с токеном.",
+  "Не выставляйте панель в интернет без пароля/HTTPS; следите за подтверждениями действий агента (правки файлов/команды); обновляйтесь через релизы; проверяйте соответствие правилам провайдеров ИИ."
+ ],
+ "es": "Codync: turn your AI agents (Claude Code, Codex, Gemini CLI, Cursor, Copilot and 40+) into chat bots on your PC — reachable from phone/browser/terminal",
+ "ef": [
+  "Codync (leepokai/Codync) is a free open-source app: an open source Grok Bot alternative, bring your own agent and subscription: message Claude Code, Codex, Gemini CLI, Cursor, Copilot and 40+ AI agents as bots on your own computer, from iPhone, Mac, Windows, Linux or terminal — it runs a local bot gateway to talk to your command-line AI agents (Claude Code, Codex, Gemini CLI etc.) from a convenient chat UI on a phone or another device, using your own subscriptions/keys.",
+  "How it works: Codync (codync-windows-x64.exe) runs on the PC — it drives installed CLI agents (runs them in the project folder, sends prompts, collects answers/files/commands) and provides a chat interface (web/mobile/terminal) for remote access; supports many agents (40+), agent/model selection, projects/sessions, notifications and access control (tokens/passwords).",
+  "Codync is free (open source, licence in repo), Windows build codync-windows-x64.exe (2.64.3, Windows 10/11 x64). Useful for developers continuing agent work (tasks, code edits) from a phone outside the desk. Needs installed CLI agents and your subscriptions/API keys, UI access (LAN/VPN/tunnel with password); no admin rights (portable); internet/LLM providers; SECURITY: never expose the panel to the internet without auth/HTTPS — agents can edit files and run commands on your PC; use strong tokens and VPN; never share access; follow provider terms (third-party interfaces may be restricted)."
+ ],
+ "eg": [
+  "Install and sign in to the needed CLI agents (Claude Code, Codex CLI, Gemini CLI etc.) on this PC; make sure they work in a terminal in the project folder.",
+  "Download codync-windows-x64.exe from GitHub releases (leepokai/Codync) and run it; open the local interface address (see console output/README).",
+  "On first run set a panel password/token (if provided) and choose the workspace/project folder.",
+  "Add/enable an agent in settings: pick from the supported list (Claude Code/Codex/Gemini CLI/…), set the CLI path and model/options if needed.",
+  "Open the chat and send a test task (e.g. «show the project structure»); verify the agent runs, replies and edits/commands appear in the UI.",
+  "For phone access connect on the same LAN/VPN to the PC address (or set a tunnel with password/HTTPS per README); open the web client and sign in with the token.",
+  "Never expose the panel without a password/HTTPS; watch agent action confirmations (file edits/commands); update via releases; follow AI provider rules."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также macOS/Linux)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (рекомендуется 512 МБ)",
+  "disk": "150 МБ + агенты/проекты",
+  "extra": "Установленные CLI-агенты и ваши подписки/API-ключи; доступ к интерфейсу (LAN/VPN/туннель с паролем); права администратора не требуются; интернет; не выставлять панель в интернет без аутентификации",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (512 MB recommended)",
+  "diskEn": "150 MB + agents/projects",
+  "extraEn": "Installed CLI agents and your subscriptions/API keys; UI access (LAN/VPN/tunnel with password); no admin rights; internet; never expose the panel without auth"
+ },
+ "shot": {"action": "keep"}
+},
+"611": {
+ "s": "Arman VPN Client: неофициальный VPN-клиент Firefox VPN для Windows/Android/macOS/Linux — подключение с вашим аккаунтом Mozilla (WireGuard)",
+ "f": [
+  "Arman VPN Client (armanlife/arman-vpn-client) — бесплатный неофициальный VPN-клиент с открытым кодом для Windows/Android/macOS/Linux: «Unofficial Firefox VPN client… Works with your Mozilla account» — он позволяет подключаться к сервису Mozilla VPN (ранее Firefox Private Network) с компьютера/телефона, используя ваш аккаунт Mozilla и подписку Mozilla VPN, через открытый протокол WireGuard без официального приложения.",
+  "Возможности: вход в аккаунт Mozilla (OAuth-авторизация — по версии), получение списка серверов/локаций (по подписке Mozilla VPN — страны/города), подключение через WireGuard (туннель, выбор локации/профиля), отображение статуса подключения/трафика, Kill Switch/автоподключение (по платформе), настройки DNS/протокола и системный трей (на Windows), а также автообновление списка серверов.",
+  "Arman VPN Client бесплатен (открытый код, лицензия в репозитории), Windows-сборка Arman-VPN-Windows-Setup-x64.exe (1.0.24, Windows 10/11 x64; также Android/macOS/Linux). Полезен пользователям с подпиской Mozilla VPN, которым нужно простое приложение (в т.ч. на Windows, где официальный клиент недоступен или неудобен). Требует аккаунт Mozilla с активной подпиской Mozilla VPN (без неё серверы не выдаются), интернет; права администратора для установки и работы туннеля (сетевой адаптер/WireGuard); проект неофициальный (не связан с Mozilla) — авторизация/токены обрабатываются локально, но доверяйте только официальному репозиторию и не используйте сторонние сборки (риск кражи токенов); соблюдайте законы и условия Mozilla VPN."
+ ],
+ "g": [
+  "Убедитесь, что у вас есть аккаунт Mozilla с активной подпиской Mozilla VPN (оформите официально или проверьте подписку на сайте Mozilla).",
+  "Скачайте Arman-VPN-Windows-Setup-x64.exe со страницы релизов GitHub (armanlife/arman-vpn-client) и установите; запустите приложение от имени администратора (для туннеля).",
+  "Войдите в аккаунт Mozilla: нажмите «Sign in/Login» — откроется браузер для OAuth-авторизации (или введите данные по инструкции приложения); подтвердите доступ и вернитесь в приложение.",
+  "Проверьте, что появился список серверов/локаций (по вашей подписке); выберите страну/город с лучшей задержкой (Ping/по настройке).",
+  "Нажмите «Connect/Подключить» — приложение установит туннель; в статусе появится «Connected» и IP сервера; проверьте свой IP в браузере (например, на сайте проверки IP).",
+  "Настройте опции: Kill Switch/автоподключение при входе, DNS, выбор профиля/протокола — в настройках; проверьте работу сайтов и скорость.",
+  "При обрывах переподключитесь/смените локацию; обновляйтесь через релизы (API/серверы Mozilla меняются); не передавайте никому токены/скриншоты аккаунта; соблюдайте законы и условия сервиса."
+ ],
+ "es": "Arman VPN Client: an unofficial Firefox VPN client for Windows/Android/macOS/Linux — connect with your Mozilla account (WireGuard)",
+ "ef": [
+  "Arman VPN Client (armanlife/arman-vpn-client) is a free unofficial open-source VPN client for Windows/Android/macOS/Linux: an unofficial Firefox VPN client… works with your Mozilla account — it connects to Mozilla VPN (formerly Firefox Private Network) from a PC/phone using your Mozilla account and subscription over the open WireGuard protocol without the official app.",
+  "Features: Mozilla account sign-in (OAuth per version), server/location list (per Mozilla VPN subscription — countries/cities), WireGuard tunnel with location/profile choice, connection/traffic status, Kill Switch/autoconnect per platform, DNS/protocol settings, tray on Windows and automatic server list refresh.",
+  "Arman VPN Client is free (open source, licence in repo), Windows build Arman-VPN-Windows-Setup-x64.exe (1.0.24, Windows 10/11 x64; Android/macOS/Linux too). Useful for Mozilla VPN subscribers wanting a simple app (including on Windows where the official client may be unavailable). Needs a Mozilla account with an active Mozilla VPN subscription and internet; admin rights for setup/tunnel (network adapter/WireGuard); unofficial (not affiliated with Mozilla) — trust only the official repo, never third-party builds (token theft risk); obey laws and Mozilla VPN terms."
+ ],
+ "eg": [
+  "Make sure you have a Mozilla account with an active Mozilla VPN subscription (check on the Mozilla site).",
+  "Download Arman-VPN-Windows-Setup-x64.exe from GitHub releases (armanlife/arman-vpn-client) and install; run as administrator (tunnel).",
+  "Sign in with your Mozilla account: press Sign in/Login — a browser opens for OAuth (or enter data as prompted); confirm and return to the app.",
+  "Check that the server/location list appeared (per your subscription); pick a country/city with good latency.",
+  "Press Connect — the tunnel comes up; status shows Connected and the server IP; verify your IP in a browser.",
+  "Tune options: Kill Switch/autoconnect, DNS, profile/protocol — in settings; check sites and speed.",
+  "On drops reconnect/change location; update via releases (Mozilla APIs change); never share tokens/account screenshots; obey laws and service terms."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также Android/macOS/Linux)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "128 МБ (рекомендуется 256 МБ)",
+  "disk": "100 МБ свободного места",
+  "extra": "Аккаунт Mozilla с активной подпиской Mozilla VPN; интернет; права администратора для установки и туннеля (WireGuard/сетевой адаптер); неофициальный клиент — только официальный репозиторий",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "128 MB (256 MB recommended)",
+  "diskEn": "100 MB free space",
+  "extraEn": "Mozilla account with an active Mozilla VPN subscription; internet; admin rights for setup and tunnel (WireGuard/adapter); unofficial — official repo only"
+ },
+ "shot": {"action": "keep"}
+},
+"612": {
+ "s": "WindowsInternals Tools: утилиты из книги «Windows Internals 7-е изд.» — обозреватель объектов, процессов и внутреннего устройства Windows (для разработчиков)",
+ "f": [
+  "WindowsInternals (zodiacon/WindowsInternals) — бесплатный набор инструментов с открытым кодом (MIT) от Павла Ёсифовича (zodiacon): «Windows Internals Book 7th edition Tools» — это демонстрационные утилиты, которые используются в книге «Windows Internals, 7th Edition» для показа внутреннего устройства Windows: обозреватель объектов ядра/Object Explorer, просмотр процессов и потоков, драйверов, объектов/хендлов и других подсистем.",
+  "Что внутри: набор консольных и GUI-утилит (x64.zip), среди которых ObjectExplorer (просмотр дерева объектов Object Manager: типы, символы, каталоги, \\BaseNamedObjects, \\Device и др.), утилиты просмотра процессов/потоков/информации о системе, демонстрации работы диспетчера памяти, PEB/TEB, токенов/привилегий и других механизмов ядра — точный список зависит от релиза (см. README/файлы в архиве). Исходный код прилагается (C++/C#).",
+  "WindowsInternals бесплатен (MIT/открытый код — см. репозиторий), Windows-сборка x64.zip (1.1, 1,45 МБ, Windows 10/11 x64, распаковать). Полезен системным программистам, исследователям безопасности, студентам и читателям «Windows Internals» для практического изучения ядра Windows (объекты, процессы, безопасность). Требует прав администратора для большинства утилит (доступ к объектам ядра/процессам/драйверам), понимания внутренностей Windows (для новичков вывод может быть сложным), Windows 10/11 x64; часть утилит может требовать включённого тестового режима/драйвера или отключённого Secure Boot — по README; инструменты НЕ одобрены Microsoft и предоставляются «как есть» (читайте предупреждение в README); интерфейс/документация на английском."
+ ],
+ "g": [
+  "Скачайте x64.zip со страницы релизов GitHub (zodiacon/WindowsInternals) и распакуйте в папку (например, C:\\Tools\\WinInternals).",
+  "Просмотрите содержимое папки и README: список утилит и их назначение (папки/каталоги); прочитайте предупреждение автора (не одобрено Microsoft, «как есть»).",
+  "Запустите ObjectExplorer (или соответствующую утилиту) от имени администратора — откроется дерево объектов Object Manager (каталоги \\, \\BaseNamedObjects, \\Device, \\Sessions и др.).",
+  "Изучите нужный раздел: раскройте каталоги, откройте свойства объекта/типа, найдите процессы/события/мьютексы/симлинки — сравните с описанием в книге «Windows Internals».",
+  "Для просмотра процессов/потоков/информации о системе запустите соответствующие утилиты из набора; при необходимости включите подробный вывод/логи.",
+  "Если утилита требует драйвер/тестовый режим — следуйте README (не включайте на рабочих машинах без понимания рисков); для отладки используйте виртуальную машину.",
+  "Используйте как учебный стенд: сопоставляйте наблюдаемое с теорией; обновляйтесь через релизы; исходники можно изучить/собрать в Visual Studio."
+ ],
+ "es": "WindowsInternals Tools: utilities from the «Windows Internals 7th ed.» book — Object Explorer and views of Windows internals (for developers)",
+ "ef": [
+  "WindowsInternals (zodiacon/WindowsInternals) is a free open-source (MIT) toolset by Pavel Yosifovich (zodiacon): Windows Internals Book 7th edition Tools — demo utilities used in «Windows Internals, 7th Edition» to show Windows internals: Object Manager explorer/Object Explorer, process/thread, driver, object/handle views and other subsystems.",
+  "Contents: console and GUI utilities (x64.zip) such as ObjectExplorer (Object Manager tree: types, symbols, directories, \\BaseNamedObjects, \\Device etc.), process/thread/system info viewers, demonstrations of memory manager, PEB/TEB, tokens/privileges and other kernel mechanisms — the exact list depends on the release (see README/files). Source code included (C++/C#).",
+  "WindowsInternals is free (open source, licence in repo), Windows build x64.zip (1.1, 1.45 MB, Windows 10/11 x64, unpack). Useful for system programmers, security researchers, students and Windows Internals readers to study the Windows kernel (objects, processes, security) in practice. Needs admin rights for most tools, understanding of Windows internals, Windows 10/11 x64; some tools may need test mode/driver or Secure Boot off per README; not endorsed by Microsoft and provided «as is» (see the README warning); English UI/docs."
+ ],
+ "eg": [
+  "Download x64.zip from GitHub releases (zodiacon/WindowsInternals) and unpack (e.g. C:\\Tools\\WinInternals).",
+  "Review the folder and README: the tool list and purposes; read the author's warning (not Microsoft-endorsed, «as is»).",
+  "Run ObjectExplorer (or the relevant tool) as administrator — the Object Manager tree opens (\\, \\BaseNamedObjects, \\Device, \\Sessions etc.).",
+  "Explore: expand directories, open object/type properties, find processes/events/mutexes/symlinks — compare with the Windows Internals book.",
+  "Run the process/thread/system tools from the pack; enable verbose output/logs if needed.",
+  "If a tool needs a driver/test mode — follow README (do not enable on work machines without understanding risks); use a VM.",
+  "Use it as a lab: match observations to theory; update via releases; study/build the sources in Visual Studio."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ (рекомендуется 128 МБ)",
+  "disk": "15 МБ свободного места",
+  "extra": "Права администратора (доступ к объектам ядра/процессам); для части утилит — тестовый режим/драйвер (см. README, лучше в ВМ); инструменты не одобрены Microsoft («как есть»); интернет не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB (128 MB recommended)",
+  "diskEn": "15 MB free space",
+  "extraEn": "Admin rights (kernel objects/processes); some tools need test mode/driver (see README, VM preferred); tools not endorsed by Microsoft («as is»); no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"613": {
+ "s": "CrossPaste Desktop: синхронизация буфера обмена между устройствами (Mac/Windows/Linux) — сквозное шифрование, только LAN, OCR и CLI/MCP",
+ "f": [
+  "CrossPaste Desktop (CrossPaste/crosspaste-desktop) — бесплатное приложение с открытым кодом для Windows/macOS/Linux: «Cross-device clipboard sync for macOS, Windows & Linux — end-to-end encrypted, LAN-only, no cloud. OCR, CLI and MCP server built in» — оно синхронизирует буфер обмена (текст, ссылки, изображения, файлы — по возможностям) между вашими компьютерами в локальной сети без облака и с шифрованием.",
+  "Возможности: общий буфер обмена между устройствами (копируете на одном — вставляете на другом; история буфера с поиском и закреплением), передача текста/картинок/файлов (по версии), сквозное шифрование (E2E — пары устройств по ключу/коду сопряжения), работа только в LAN (без выхода в интернет), встроенный OCR (распознавание текста из картинок буфера — на устройстве, по поддержке ОС/моделей), а также CLI и MCP-сервер для ИИ-агентов (доступ к истории буфера/вставка из кода/агента).",
+  "CrossPaste Desktop бесплатен (открытый код, лицензия в репозитории), Windows-сборка CrossPaste-3.0.0-windows-x64-setup.exe (3.0.0.3190, Windows 10/11 x64; также macOS/Linux). Полезен тем, кто работает за несколькими ПК (десктоп + ноутбук) в одной сети и хочет «общий Ctrl+C/Ctrl+V» без облачных сервисов и риска утечки. Требует установки на все участвующие устройства, общей локальной сети (Wi-Fi/LAN, разрешённые порты/обнаружение mDNS/UPnP в брандмауэре), сопряжения устройств (код/ключ) и прав администратора для установки; на публичном Wi-Fi будьте осторожны (хотя данные шифруются, отключайте обнаружение); не синхронизируйте пароли/секреты через буфер без необходимости; интернет не требуется (только LAN)."
+ ],
+ "g": [
+  "Скачайте CrossPaste-3.0.0-windows-x64-setup.exe со страницы релизов GitHub (CrossPaste/crosspaste-desktop) и установите (права администратора); запустите CrossPaste на первом ПК.",
+  "На втором устройстве установите CrossPaste той же версии; убедитесь, что оба ПК в одной локальной сети (один Wi-Fi/роутер).",
+  "Разрешите приложению доступ в брандмауэре Windows (частная сеть) — оно должно находить другие устройства (mDNS/порт по настройкам); при запросе сети выберите «Частная», а не «Общедоступная».",
+  "Сопрягите устройства: в интерфейсе CrossPaste найдите второе устройство и подтвердите пару (код/ключ — по подсказке); проверьте статус «Подключено» с обеих сторон.",
+  "Проверьте синхронизацию: скопируйте (Ctrl+C) текст на одном ПК — через секунду он появится в буфере/истории на другом (вставьте Ctrl+V).",
+  "Попробуйте картинку/файл (по версии) и OCR (если доступно): скопируйте изображение — распознанный текст появится в истории/поиске.",
+  "Настройте историю/поиск, закрепление часто используемого, автозапуск и (по желанию) MCP/CLI для агентов; не передавайте пароли/секреты; интернет не требуется — только LAN."
+ ],
+ "es": "CrossPaste Desktop: cross-device clipboard sync (Mac/Windows/Linux) — end-to-end encrypted, LAN-only, OCR and CLI/MCP",
+ "ef": [
+  "CrossPaste Desktop (CrossPaste/crosspaste-desktop) is a free open-source app for Windows/macOS/Linux: cross-device clipboard sync for macOS, Windows & Linux — end-to-end encrypted, LAN-only, no cloud. OCR, CLI and MCP server built in — it syncs the clipboard (text, links, images, files per capabilities) between your PCs on the local network without cloud and with encryption.",
+  "Features: a shared clipboard between devices (copy on one — paste on another; searchable/pinnable clipboard history), text/images/files transfer per version, end-to-end encryption (device pairing by key/code), LAN-only operation (no internet), built-in OCR (text recognition from clipboard images — on-device, per OS/model support) and a CLI/MCP server for AI agents (history access/paste from code).",
+  "CrossPaste Desktop is free (open source, licence in repo), Windows build CrossPaste-3.0.0-windows-x64-setup.exe (3.0.0.3190, Windows 10/11 x64; macOS/Linux too). Useful for multi-PC setups (desktop + laptop) on one network wanting shared Ctrl+C/Ctrl+V without cloud services. Needs installation on all devices, a common LAN (allowed ports/mDNS discovery in the firewall), pairing (code/key) and admin rights for setup; be careful on public Wi-Fi (disable discovery), do not sync passwords/secrets unnecessarily; no internet needed (LAN only)."
+ ],
+ "eg": [
+  "Download CrossPaste-3.0.0-windows-x64-setup.exe from GitHub releases (CrossPaste/crosspaste-desktop), install (admin rights) and launch CrossPaste on the first PC.",
+  "Install CrossPaste of the same version on the second device; make sure both PCs are on the same local network.",
+  "Allow the app in Windows Firewall (Private network) so it can find other devices (mDNS/port per settings); mark the network as Private, not Public.",
+  "Pair the devices: in CrossPaste find the second device and confirm the pair (code/key per prompt); verify Connected on both sides.",
+  "Test sync: copy (Ctrl+C) text on one PC — it appears in the clipboard/history on the other within a second (Ctrl+V).",
+  "Try an image/file (per version) and OCR if available: copy an image — recognised text appears in history/search.",
+  "Tune history/search, pinning, autostart and optional MCP/CLI; do not pass passwords/secrets; no internet needed — LAN only."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также macOS/Linux)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "128 МБ (рекомендуется 256 МБ)",
+  "disk": "150 МБ свободного места",
+  "extra": "Общая локальная сеть для всех устройств (приватный профиль, разрешённые порты/mDNS в брандмауэре); CrossPaste на каждом устройстве; сопряжение (код/ключ); права администратора для установки; интернет не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "128 MB (256 MB recommended)",
+  "diskEn": "150 MB free space",
+  "extraEn": "A shared LAN for all devices (private profile, allowed ports/mDNS in the firewall); CrossPaste on each device; pairing (code/key); admin rights for setup; no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"614": {
+ "s": "Restfox: офлайн-ориентированный минималистичный HTTP и Socket-клиент для тестирования API (веб и десктоп)",
+ "f": [
+  "Restfox (flawiddsouza/Restfox) — бесплатный API-клиент с открытым кодом (MIT) для Windows/macOS/Linux и браузера: «Offline-First Minimalistic HTTP & Socket Testing Client for the Web & Desktop» — лёгкая альтернатива Postman/Insomnia, работающая офлайн (данные хранятся локально), с поддержкой HTTP, GraphQL и WebSocket.",
+  "Возможности: запросы HTTP (GET/POST/PUT/PATCH/DELETE и др.) с параметрами/заголовками/телом (JSON/форма/файлы), авторизация (Basic/Bearer/API-ключ/OAuth — по версии), GraphQL-запросы (схема/переменные), WebSocket-соединения (отправка/приём сообщений), коллекции/окружения/переменные ({{var}}), история запросов, сохранение ответов, подсветка JSON/XML, генерация кода запроса (cURL и др.), плагины/темы, а также импорт/экспорт коллекций (Restfox JSON/HAR/OpenAPI — по поддержке) и работа как веб-версии (в браузере с локальным хранилищем).",
+  "Restfox бесплатен (MIT), Windows-сборка Restfox-0.42.0.Setup.exe (0.42.0, 154 МБ, Windows 10/11 x64; есть портативная/веб-версия). Полезен разработчикам и тестировщикам API, которым нужен быстрый лёгкий клиент без аккаунтов/облака. Требует интернета/доступа к тестируемым API; права администратора для установки (веб-версия — без установки); данные хранятся офлайн в локальной базе браузера/приложения — делайте экспорт коллекций как резервную копию; для чувствительных токенов не храните их в общих экспортах; интерфейс англоязычный."
+ ],
+ "g": [
+  "Скачайте Restfox-0.42.0.Setup.exe со страницы релизов GitHub (flawiddsouza/Restfox) и установите; запустите Restfox (или откройте веб-версию в браузере).",
+  "Создайте запрос: метод, URL (например, https://api.github.com/repos/flawiddsouza/Restfox); переключитесь на GraphQL/WebSocket на нужной вкладке.",
+  "Добавьте параметры (Params), заголовки (Headers) и тело (Body — JSON/форма/файл); задайте авторизацию в разделе Auth (Basic/Bearer/API key).",
+  "Нажмите Send — в панели ответа проверьте статус, время, заголовки и тело (подсветка JSON/XML, вкладки Body/Headers/Cookies).",
+  "Сохраните запрос в коллекцию (Create/Add to collection) и создайте окружение с переменными ({{baseUrl}}, {{token}}) для стендов.",
+  "Для WebSocket: создайте WS-запрос, подключитесь (Connect), отправьте сообщение и проверьте входящие сообщения; для GraphQL — введите запрос и переменные.",
+  "Экспортируйте коллекции (Collection → Export) для резервной копии/команды; обновляйтесь через релизы; не храните секреты в общих экспортах."
+ ],
+ "es": "Restfox: an offline-first minimalist HTTP and Socket testing client for web and desktop",
+ "ef": [
+  "Restfox (flawiddsouza/Restfox) is a free open-source (MIT) API client for Windows/macOS/Linux and the browser: Offline-First Minimalistic HTTP & Socket Testing Client for the Web & Desktop — a lightweight Postman/Insomnia alternative that works offline (data stored locally) with HTTP, GraphQL and WebSocket support.",
+  "Features: HTTP requests (GET/POST/PUT/PATCH/DELETE etc.) with params/headers/body (JSON/form/files), auth (Basic/Bearer/API key/OAuth per version), GraphQL requests (schema/variables), WebSocket connections (send/receive messages), collections/environments/variables ({{var}}), request history, saved responses, JSON/XML highlighting, request code generation (cURL etc.), plugins/themes, collection import/export (Restfox JSON/HAR/OpenAPI per support) and a web version (browser with local storage).",
+  "Restfox is free (MIT), Windows build Restfox-0.42.0.Setup.exe (0.42.0, 154 MB, Windows 10/11 x64; portable/web versions too). Useful for developers/testers wanting a fast lightweight client without accounts/cloud. Needs internet/API access; admin rights for setup (web version install-free); data is stored offline locally — export collections as a backup; keep sensitive tokens out of shared exports; English UI."
+ ],
+ "eg": [
+  "Download Restfox-0.42.0.Setup.exe from GitHub releases (flawiddsouza/Restfox), install and launch Restfox (or open the web version).",
+  "Create a request: method, URL (e.g. https://api.github.com/repos/flawiddsouza/Restfox); switch to GraphQL/WebSocket tab if needed.",
+  "Add Params, Headers and Body (JSON/form/file); set auth in the Auth section (Basic/Bearer/API key).",
+  "Press Send — check status, time, headers and body in the response pane (JSON/XML highlighting, Body/Headers/Cookies tabs).",
+  "Save the request to a collection (Create/Add to collection) and create an environment with variables ({{baseUrl}}, {{token}}).",
+  "For WebSocket: create a WS request, Connect, send a message and check incoming messages; for GraphQL enter the query and variables.",
+  "Export collections (Collection → Export) for backup/team; update via releases; do not store secrets in shared exports."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также macOS/Linux/браузер)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (рекомендуется 512 МБ)",
+  "disk": "200 МБ свободного места",
+  "extra": "Интернет/доступ к тестируемым API; права администратора для установки (веб-версия — нет); резервные копии коллекций (экспорт); интерфейс англоязычный",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (512 MB recommended)",
+  "diskEn": "200 MB free space",
+  "extraEn": "Internet/API access; admin rights for setup (no for web version); collection backups (export); English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"615": {
+ "s": "SquirrelDisk: наглядный анализ занятого места на диске — что занимает место и безопасная очистка (Rust, Windows/macOS/Linux)",
+ "f": [
+  "SquirrelDisk (adileo/squirreldisk) — бесплатная программа с открытым кодом (на Rust) для Windows/macOS/Linux: «See what's using your disk space, and clean it up safely» — она быстро сканирует диск и показывает наглядную диаграмму (солнечная/древовидная визуализация) самых больших папок и файлов, чтобы понять, что занимает место, и аккуратно очистить лишнее.",
+  "Возможности: быстрый рекурсивный подсчёт размеров папок, визуальное дерево/солнечная диаграмма с сортировкой по размеру и переходом вглубь, список крупнейших файлов, фильтры/поиск, определение «безопасных» для удаления временных/кэш-папок (Recycle Bin/System Temp и др. — по версии) с подтверждением, открытие папки в Проводнике, удаление в корзину (чтобы можно было восстановить), а также настраиваемые исключения и статистика диска.",
+  "SquirrelDisk бесплатен (открытый код, лицензия в репозитории), Windows-сборка squirreldisk-x86_64-pc-windows-msvc.exe (2.7.0, Windows 10/11 x64, один exe; требуется WebView2 для интерфейса Tauri — есть в Windows 10/11). Полезен всем, у кого заканчивается место на C:/дисках: найти «жирные» папки (node_modules, кэши, видео, старые установщики) и удалить ненужное. Требует прав администратора для сканирования системных папок (Program Files/Windows) и очистки системных кэшей; осторожности при удалении (просматривайте пути — не удаляйте данные программ/проектов); интерфейс англоязычный; интернет не требуется."
+ ],
+ "g": [
+  "Скачайте squirreldisk-x86_64-pc-windows-msvc.exe со страницы релизов GitHub (adileo/squirreldisk) и запустите (при необходимости от имени администратора для системных папок).",
+  "Выберите диск (например, C:\\) и нажмите Scan/Анализ — дождитесь завершения (на больших дисках может занять минуты).",
+  "Изучите диаграмму/дерево: крупные сектора — самые большие папки; кликните по сектору, чтобы провалиться вглубь, и найдите источники занятого места.",
+  "Переключитесь на список крупнейших файлов/папок (сортировка по размеру) и проверьте подозрительно большие объекты (кэши, видео, старые бэкапы).",
+  "Удаляйте осознанно: выберите папку/файл (проверьте путь) → Delete/Move to Recycle Bin (чтобы можно было восстановить), либо откройте в Проводнике и разберитесь.",
+  "Используйте раздел очистки (Cleaning/Recycle Bin/Temp — если доступно в вашей версии) с просмотром списка перед удалением; после очистки повторите Scan и убедитесь, что место освободилось.",
+  "Не удаляйте папки программ/проектов без понимания; обновляйтесь через релизы; при отсутствии интерфейса проверьте наличие WebView2 Runtime."
+ ],
+ "es": "SquirrelDisk: a visual disk space analyser — see what's using space and clean it up safely (Rust, Windows/macOS/Linux)",
+ "ef": [
+  "SquirrelDisk (adileo/squirreldisk) is a free open-source (Rust) app for Windows/macOS/Linux: See what's using your disk space, and clean it up safely — it quickly scans a disk and shows a visual diagram (sunburst/tree) of the biggest folders and files to understand what takes space and clean up carefully.",
+  "Features: fast recursive folder size counting, a visual tree/sunburst sorted by size with drill-down, a largest-files list, filters/search, detection of «safe to clean» temp/cache folders (Recycle Bin/System Temp etc. per version) with confirmation, open in Explorer, delete to the Recycle Bin (recoverable), custom exclusions and disk stats.",
+  "SquirrelDisk is free (open source, licence in repo), Windows build squirreldisk-x86_64-pc-windows-msvc.exe (2.7.0, Windows 10/11 x64, single exe; WebView2 for the Tauri UI — present in Windows 10/11). Useful when a disk is full: find heavy folders (node_modules, caches, video, old installers) and remove the unneeded. Needs admin rights to scan system folders (Program Files/Windows) and clean system caches; be careful with deletion (check paths); English UI; no internet needed."
+ ],
+ "eg": [
+  "Download squirreldisk-x86_64-pc-windows-msvc.exe from GitHub releases (adileo/squirreldisk) and run it (as administrator for system folders).",
+  "Pick a drive (e.g. C:\\) and press Scan — wait for completion (minutes on big disks).",
+  "Study the diagram/tree: big sectors are big folders; click a sector to drill down and find what eats space.",
+  "Switch to the largest files/folders list (sorted by size) and check suspicious big items (caches, video, old backups).",
+  "Delete consciously: select a folder/file (check the path) → Delete/Move to Recycle Bin (recoverable), or open it in Explorer.",
+  "Use the cleaning section (Recycle Bin/Temp per version) with the list review; rescan to confirm freed space.",
+  "Do not remove program/project folders without understanding; update via releases; if the UI is blank check WebView2 Runtime."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также macOS/Linux)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "128 МБ (рекомендуется 256 МБ)",
+  "disk": "30 МБ свободного места",
+  "extra": "WebView2 Runtime (есть в Windows 10/11); права администратора для системных папок/очистки; интерфейс англоязычный; интернет не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "128 MB (256 MB recommended)",
+  "diskEn": "30 MB free space",
+  "extraEn": "WebView2 Runtime (in Windows 10/11); admin rights for system folders/cleaning; English UI; no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"616": {
+ "s": "Yt Dlp Gui: простая графическая оболочка для yt-dlp на Windows — скачивание видео с выбором качества, формата и папки",
+ "f": [
+  "Yt Dlp Gui (kannagi0303/yt-dlp-gui) — бесплатная программа с открытым кодом для Windows: «Windows GUI for yt-dlp» — графическая оболочка для консольного загрузчика yt-dlp: позволяет скачивать видео и аудио с YouTube и других сайтов, поддерживаемых yt-dlp, без командной строки.",
+  "Возможности: вставка ссылки и получение списка форматов/качеств, выбор видео+аудио (или только аудио), выбор папки сохранения, пакетная загрузка нескольких ссылок (очередь), прогресс/логи, поддержка плейлистов (по настройкам yt-dlp), а также настройки (тема, язык — по версии) и, при наличии yt-dlp.exe/ffmpeg рядом, склейка форматов и извлечение аудио в MP3/M4A (через ffmpeg).",
+  "Yt Dlp Gui бесплатен (открытый код, лицензия в репозитории), Windows-сборка yt-dlp-gui.exe (2023.03.28, 81 МБ, Windows 10/11 x64; распаковать/запустить). ВАЖНО: сборка 2023 года, давно не обновляется — сайты (особенно YouTube) часто меняют API, поэтому перед использованием обновите yt-dlp.exe (положите свежий yt-dlp.exe рядом с программой или укажите путь в настройках) и ffmpeg.exe (для склейки/MP3); права администратора не требуются; интернет обязателен; при ошибках сперва обновите yt-dlp, затем проверьте лог; соблюдайте авторские права и условия сайтов (скачивайте только разрешённый контент). Для актуального интерфейса также доступны Ytdlp Interface и другие GUI."
+ ],
+ "g": [
+  "Скачайте yt-dlp-gui.exe со страницы релизов GitHub (kannagi0303/yt-dlp-gui) и положите в папку (например, C:\\ytdlp-gui); рядом положите свежий yt-dlp.exe (релизы yt-dlp/yt-dlp) и ffmpeg.exe (для склейки/MP3).",
+  "Запустите yt-dlp-gui.exe; вставьте ссылку на видео и нажмите кнопку анализа/загрузки форматов (или сразу Download — по интерфейсу).",
+  "Выберите нужный формат: видео (разрешение/кодек; при отсутствии объединённого формата выберите видео+аудио для склейки ffmpeg) или «audio only» для звука.",
+  "Укажите папку сохранения (кнопка выбора папки) и при желании шаблон имени файла в настройках.",
+  "Нажмите Download; следите за прогрессом/логом; при ошибке «Unsupported URL/HTTP 403/signature» — обновите yt-dlp.exe и повторите.",
+  "Для нескольких ссылок добавьте их в очередь (Batch/Queue — по интерфейсу) и запустите загрузку; проверьте результат в папке (воспроизведение/звук).",
+  "Не забывайте: сборка GUI старая (2023) — обновление yt-dlp решает большинство проблем; при частых ошибках перейдите на актуальный Ytdlp Interface; соблюдайте авторские права."
+ ],
+ "es": "Yt Dlp Gui: a simple graphical shell for yt-dlp on Windows — download videos with quality, format and folder selection",
+ "ef": [
+  "Yt Dlp Gui (kannagi0303/yt-dlp-gui) is a free open-source app for Windows: Windows GUI for yt-dlp — a graphical shell for the yt-dlp console downloader to grab video and audio from YouTube and other supported sites without the command line.",
+  "Features: paste a link and list formats/qualities, choose video+audio (or audio only), pick the output folder, batch download of several links (queue), progress/logs, playlist support (per yt-dlp settings), settings (theme/language per version) and, with yt-dlp.exe/ffmpeg nearby, format merging and audio extraction (MP3/M4A via ffmpeg).",
+  "Yt Dlp Gui is free (open source, licence in repo), Windows build yt-dlp-gui.exe (2023.03.28, 81 MB, Windows 10/11 x64; unpack/run). IMPORTANT: the 2023 build is old — sites (especially YouTube) change APIs often, so update yt-dlp.exe before use (put a fresh yt-dlp.exe next to it or set the path) and ffmpeg.exe; no admin rights; internet required; on errors update yt-dlp first, then check logs; respect copyright and site terms. For a fresher UI see Ytdlp Interface and other GUIs."
+ ],
+ "eg": [
+  "Download yt-dlp-gui.exe from GitHub releases (kannagi0303/yt-dlp-gui) into a folder (e.g. C:\\ytdlp-gui); put a fresh yt-dlp.exe (yt-dlp/yt-dlp releases) and ffmpeg.exe (merging/MP3) next to it.",
+  "Run yt-dlp-gui.exe; paste a video link and press the fetch/download formats button (or Download per UI).",
+  "Pick a format: video (resolution/codec; choose video+audio for ffmpeg merging if no combined format) or audio only.",
+  "Set the output folder (folder picker) and a filename template in settings if desired.",
+  "Press Download; watch progress/log; on «Unsupported URL/HTTP 403/signature» errors update yt-dlp.exe and retry.",
+  "For several links add them to the queue/batch (per UI) and start; check the files in the folder (playback/audio).",
+  "Remember: the GUI build is old (2023) — updating yt-dlp fixes most issues; on frequent errors switch to the current Ytdlp Interface; respect copyright."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "128 МБ (рекомендуется 256 МБ)",
+  "disk": "100 МБ + место под видео",
+  "extra": "Свежий yt-dlp.exe рядом (обязательно для актуальных сайтов); ffmpeg.exe для склейки/MP3 (по желанию); интернет; права администратора не требуются; GUI-сборка 2023 г. — устаревшая",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "128 MB (256 MB recommended)",
+  "diskEn": "100 MB + video space",
+  "extraEn": "Fresh yt-dlp.exe nearby (required for current sites); ffmpeg.exe for merging/MP3 (optional); internet; no admin rights; the 2023 GUI build is old"
+ },
+ "shot": {"action": "keep"}
+},
+"617": {
+ "s": "Rmux: универсальный мультиплексор и SDK на Rust — управление любыми CLI/TUI-приложениями из кода (Windows/Linux/macOS)",
+ "f": [
+  "Rmux (Helvesec/rmux) — бесплатный инструмент с открытым кодом на Rust: «Universal Rust multiplexer with a typed SDK — drive any CLI or TUI app from code. Native on Linux, macOS, and Windows» — это одновременно терминальный мультиплексор (как tmux, но нативный для Windows) и программируемая библиотека (типизированный SDK), позволяющая запускать, читать экран, отправлять ввод и управлять любыми консольными и TUI-программами из кода.",
+  "Возможности: сессии/окна/панели (запуск программ в фоне, разделение, переключение), снимок экрана панели (текстовое содержимое), отправка клавиш/текста, ожидание событий (изменение экрана/вывод), работа с несколькими процессами одновременно, а также SDK/API для автоматизации: можно писать на Rust/через CLI-интерфейс сценарии, которые «ведут» интерактивные CLI/TUI-программы (как пользователь в терминале), использовать в ИИ-агентах/тестах/оркестрации.",
+  "Rmux бесплатен (открытый код, лицензия в репозитории), Windows-сборка rmux-0.11.0-windows-x86_64.zip (0.11.0, Windows 10/11 x64, распаковать; один exe/библиотека). Полезен разработчикам, тестировщикам и авторам ИИ-агентов: автоматизация интерактивных консольных приложений (без GUI/хаков), оркестрация нескольких терминалов, скриншот-тесты TUI. Требует терминала (PowerShell/cmd/Windows Terminal) и понимания CLI/SDK (документация в репозитории); права администратора не требуются; интернет не нужен (кроме cargo-зависимостей при сборке); версия 0.11.x — молодая, API может меняться; для обычного «tmux-подобного» использования в Windows также присмотритесь к psmux."
+ ],
+ "g": [
+  "Скачайте rmux-0.11.0-windows-x86_64.zip со страницы релизов GitHub (Helvesec/rmux), распакуйте и добавьте папку в PATH; проверьте: rmux --help (список команд/режимов).",
+  "Попробуйте базовый запуск: создайте сессию/панель и запустите в ней оболочку (PowerShell/cmd или интерактивную программу) согласно справке/README.",
+  "Изучите управление из CLI: список сессий/панелей, «снимок экрана» (dump/snapshot), отправка ввода (send keys/text), ожидание вывода — пройдите примеры из README.",
+  "Для программируемого сценария: добавьте SDK-крейт в Rust-проект (cargo add rmux — по документации) или напишите CLI-скрипт, который запускает вашу CLI/TUI-программу, шлёт ввод и проверяет содержимое экрана.",
+  "Проверьте на тестовом сценарии: например, запуск интерактивной утилиты, ожидание приглашения, ввод команды, снимок результата — убедитесь, что экран читается корректно (UTF-8/кириллица).",
+  "Используйте в тестах/агентах: несколько панелей одновременно, таймауты и проверки; при «мусоре» на экране выберите правильный размер терминала/лимиты буфера (по README).",
+  "Обновляйтесь через релизы (API молодой — 0.11.x); при необходимости сборки из исходников установите Rust (rustup); для ручной работы в терминале сравните с psmux/tmux."
+ ],
+ "es": "Rmux: a universal Rust multiplexer and SDK — drive any CLI or TUI app from code (Windows/Linux/macOS)",
+ "ef": [
+  "Rmux (Helvesec/rmux) is a free open-source Rust tool: Universal Rust multiplexer with a typed SDK — drive any CLI or TUI app from code. Native on Linux, macOS, and Windows — it is both a terminal multiplexer (tmux-like, native for Windows) and a programmable library (typed SDK) to launch, read the screen, send input and control any console/TUI program from code.",
+  "Features: sessions/windows/panes (background programs, splitting, switching), pane screen snapshots (text content), sending keys/text, waiting for events (screen change/output), running several processes at once, and an SDK/API for automation: Rust or CLI scripts that «drive» interactive CLI/TUI programs like a user (for AI agents, tests, orchestration).",
+  "Rmux is free (open source, licence in repo), Windows build rmux-0.11.0-windows-x86_64.zip (0.11.0, Windows 10/11 x64, unpack; one exe/library). Useful for developers, testers and AI agent authors: automating interactive console apps (no GUI hacks), orchestrating terminals, TUI snapshot tests. Needs a terminal and CLI/SDK knowledge (repo docs); no admin rights; no internet (except cargo deps to build); 0.11.x is young — API may change; for usual tmux-like use on Windows also see psmux."
+ ],
+ "eg": [
+  "Download rmux-0.11.0-windows-x86_64.zip from GitHub releases (Helvesec/rmux), unpack and add the folder to PATH; check: rmux --help.",
+  "Try a basic run: create a session/pane and start a shell (PowerShell/cmd or an interactive program) per help/README.",
+  "Explore CLI control: list sessions/panes, screen snapshot (dump/snapshot), send input (send keys/text), wait for output — follow the README examples.",
+  "For a scripted scenario: add the SDK crate to a Rust project (cargo add rmux per docs) or write a CLI script that starts your CLI/TUI app, sends input and checks the screen.",
+  "Test a scenario: start an interactive tool, wait for the prompt, type a command, snapshot the result — verify correct screen text (UTF-8/Cyrillic).",
+  "Use in tests/agents: several panes at once, timeouts and assertions; on garbled screens set the right terminal size/buffer limits (per README).",
+  "Update via releases (API is young — 0.11.x); to build from source install Rust (rustup); for manual terminal work compare with psmux/tmux."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также Linux/macOS)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "32 МБ (рекомендуется 64 МБ)",
+  "disk": "20 МБ свободного места",
+  "extra": "Терминал (PowerShell/cmd/Windows Terminal); для сборки SDK — Rust (rustup); права администратора не требуются; интернет не требуется; версия 0.11.x — молодая, API может меняться",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "32 MB (64 MB recommended)",
+  "diskEn": "20 MB free space",
+  "extraEn": "Terminal (PowerShell/cmd/Windows Terminal); Rust (rustup) to build the SDK; no admin rights; no internet needed; 0.11.x is young, API may change"
+ },
+ "shot": {"action": "keep"}
+},
+"618": {
+ "s": "Mullvad Browser: приватный браузер от Mullvad и Tor Project — защита от трекинга и фингерпринтинга, без встроенного VPN (работает с любым)",
+ "f": [
+  "Mullvad Browser (mullvad/mullvad-browser) — бесплатный браузер с открытым кодом для Windows/macOS/Linux: «Privacy-focused browser for Linux, macOS and Windows. Made in collaboration between @torproject and @mullvad» — совместный проект Mullvad и Tor Project: это Firefox с настройками максимальной приватности (как в Tor Browser), но работающий через обычную сеть (без сети Tor) и рассчитанный на использование вместе с любым VPN (по рекомендации — Mullvad, но не обязательно).",
+  "Возможности: анти-фингерпринтинг (единые/рандомизированные параметры браузера, чтобы сайты не могли отличить вас по отпечатку), блокировка трекеров/рекламы/скриптов (уровни строгости), защита от cookies/сторонних хранилищ, изоляция вкладок/контейнеры (по настройкам), приватный поиск (DuckDuckGo по умолчанию), автоматическая очистка данных при закрытии, отключение телеметрии, а также Открытый код и обновления безопасности на основе Firefox ESR.",
+  "Mullvad Browser бесплатен (GPL-3.0/Mozilla Public License — см. репозиторий), Windows-сборка mullvad-browser-windows-x86_64-16.0.4.exe (16.0.4, Windows 10/11 x64). Полезен тем, кто хочет минимизировать слежку и фингерпринтинг в повседневном браузинге. Требует: для защиты IP рекомендуется VPN (сам браузер IP не скрывает — в отличие от Tor Browser); часть сайтов может работать некорректно из-за строгих настроек приватности (можно снизить уровень защиты для сайта); расширения/кастомизация ограничены (чтобы не ломать анти-фингерпринтинг); права администратора для установки (или портативно); интернет обязателен; обновляйтесь — важны патчи безопасности."
+ ],
+ "g": [
+  "Скачайте mullvad-browser-windows-x86_64-16.0.4.exe со страницы релизов GitHub (mullvad/mullvad-browser) и установите (или запустите портативно); запустите Mullvad Browser.",
+  "При желании включите VPN (Mullvad или другой) — браузер не меняет ваш IP, а VPN скроет его от сайтов; проверьте IP на сайте проверки.",
+  "Откройте настройки приватности (значок щита/замка в адресной строке): выберите уровень защиты ( Standard/Strict — для большинства сайтов достаточно Standard); при поломке сайта добавьте его в исключения (снизить защиту только для него).",
+  "Проверьте анти-фингерпринтинг: на сайте покрытия/проверки отпечатка (например, cover-your-tracks) убедитесь, что параметры выглядят как у других пользователей; не устанавливайте лишние расширения и не меняйте шрифты/масштаб без необходимости.",
+  "Настройте поиск (DuckDuckGo/Startpage и др.) и закладки; для изоляции аккаунтов используйте разные окна/контейнеры (если доступно) или отдельные профили.",
+  "Выходя, закройте браузер — данные сессии очищаются; для нужных сайтов добавьте исключения (пароли/куки — осознанно).",
+  "Регулярно обновляйте браузер (Help → About — проверить обновления) — это критические патчи безопасности; читайте заметки к релизам."
+ ],
+ "es": "Mullvad Browser: a privacy browser by Mullvad and the Tor Project — anti-tracking and anti-fingerprinting, no built-in VPN (works with any)",
+ "ef": [
+  "Mullvad Browser (mullvad/mullvad-browser) is a free open-source browser for Windows/macOS/Linux: a privacy-focused browser for Linux, macOS and Windows made in collaboration between @torproject and @mullvad — Firefox with Tor Browser-grade privacy settings, but running over the normal network (no Tor) and meant to be used with any VPN (Mullvad recommended, not required).",
+  "Features: anti-fingerprinting (uniform/randomised browser parameters so sites cannot single you out), tracker/ad/script blocking (strictness levels), cookie/third-party storage protection, tab isolation/containers per settings, private search (DuckDuckGo by default), automatic data clearing on close, telemetry off, open source and security updates based on Firefox ESR.",
+  "Mullvad Browser is free (open source, licence in repo), Windows build mullvad-browser-windows-x86_64-16.0.4.exe (16.0.4, Windows 10/11 x64). Useful for minimising tracking and fingerprinting in daily browsing. Note: a VPN is recommended to hide your IP (the browser itself is not Tor); some sites may break due to strict privacy (lower protection for that site); extensions/customisation are limited (to keep anti-fingerprinting intact); admin rights for setup (or portable); internet required; update regularly for security patches."
+ ],
+ "eg": [
+  "Download mullvad-browser-windows-x86_64-16.0.4.exe from GitHub releases (mullvad/mullvad-browser) and install (or run portable); launch Mullvad Browser.",
+  "Optionally turn on a VPN (Mullvad or other) — the browser does not mask your IP; check your IP on an IP-check site.",
+  "Open privacy settings (shield/lock icon in the address bar): choose the protection level (Standard/Strict — Standard is fine for most); if a site breaks, add an exception for it only.",
+  "Check anti-fingerprinting on a cover-your-tracks test page; do not install extra extensions or change fonts/zoom unnecessarily.",
+  "Set search (DuckDuckGo/Startpage etc.) and bookmarks; isolate accounts with separate windows/containers where available or profiles.",
+  "On exit close the browser — session data is cleared; add exceptions (passwords/cookies) consciously.",
+  "Update regularly (Help → About — check for updates) — critical security patches."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также macOS/Linux)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "512 МБ (рекомендуется 1 ГБ+)",
+  "disk": "300 МБ свободного места",
+  "extra": "Интернет; VPN для скрытия IP (рекомендуется, но не обязателен); права администратора для установки (или портативно); регулярные обновления безопасности",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "512 MB (1 GB+ recommended)",
+  "diskEn": "300 MB free space",
+  "extraEn": "Internet; a VPN to hide your IP (recommended, optional); admin rights for setup (or portable); regular security updates"
+ },
+ "shot": {"action": "keep"}
+},
+"619": {
+ "s": "Lumedesktop (Lume): персонализация рабочего стола Windows 11 — эффекты/материалы оформления, только Windows 11 25H2 и новее",
+ "f": [
+  "Lumedesktop (HloongDev/Lumedesktop, приложение Lume) — бесплатный клиент настройки/украшения рабочего стола с открытым кодом (AGPL-3.0) для Windows: «Lume — клиент украшения рабочего стола Windows» — он добавляет в интерфейс Windows персонализированные визуальные эффекты и «материалы» оформления (размытие/прозрачность/акрил-подобные эффекты для панелей/меню/элементов — по версии), чтобы рабочий стол выглядел современнее и приятнее.",
+  "Возможности: выбор и настройка «материалов»/эффектов для элементов интерфейса (панель задач, меню «Пуск», окна/фон — по поддерживаемым элементам), пресеты/темы оформления (цвета, прозрачность, размытие), управление из трея/главного окна, а также настройки применения/отключения эффектов. ВАЖНО: «персонализируемые материалы» по описанию проекта поддерживаются только на Windows 11 25H2 и новее — на более старых сборках функции будут ограничены или недоступны.",
+  "Lumedesktop бесплатен (AGPL-3.0), Windows-сборка LumeSetup-1.1.7.exe (1.1.7, Windows 11 x64; интерфейс на китайском/английском — по версии). Полезен пользователям Windows 11 25H2+, которые хотят красивый кастомный интерфейс без сторонних коммерческих тем. Требует Windows 11 25H2+ (для материалов), прав администратора для установки и внедрения эффектов (патч элементов интерфейса/Explorer — по реализации), понимания рисков: изменение системных компонентов интерфейса может конфликтовать с обновлениями Windows/вызывать нестабильность — делайте точку восстановления и держите под рукой откат/деинсталляцию; антивирус/целостность системы может предупреждать о модификации компонентов — скачивайте только из официального репозитория; проект молодой (1.1.7), на неподдерживаемых сборках эффекты не применяются; интернет не требуется (кроме загрузки)."
+ ],
+ "g": [
+  "Проверьте версию системы: winver — требуется Windows 11 25H2 или новее для «материалов»; на более старых Windows эффекты могут не работать.",
+  "Создайте точку восстановления системы; скачайте LumeSetup-1.1.7.exe со страницы релизов GitHub (HloongDev/Lumedesktop) и установите (права администратора).",
+  "Запустите Lume (значок в трее/окне); откройте раздел материалов/эффектов и выберите нужный пресет (прозрачность/размытие/цвет) для поддерживаемых элементов интерфейса.",
+  "Примените эффект (Apply) и проверьте, как выглядят панель задач/меню/окна; настройте параметры (интенсивность размытия/прозрачности) в интерфейсе.",
+  "Если интерфейс после применения не обновляется — перезапустите Проводник (Explorer) или войдите в систему заново; при сбоях отключите эффект в Lume/откатите точку восстановления.",
+  "После обновлений Windows 11 (особенно внутри 25H2/26H2) проверьте совместимость: если эффекты перестали применяться — обновите Lume через релизы или деинсталлируйте.",
+  "Не применяйте модификации интерфейса на рабочих/критичных ПК без теста; сохраняйте установщик для отката; только официальный репозиторий; интерфейс может быть на китайском — ориентируйтесь на превью."
+ ],
+ "es": "Lumedesktop (Lume): Windows 11 desktop personalisation — visual materials/effects, only Windows 11 25H2 and newer",
+ "ef": [
+  "Lumedesktop (HloongDev/Lumedesktop, the Lume app) is a free open-source (AGPL-3.0) Windows desktop beautification client: it adds personalised visual effects and «materials» to the Windows interface (blur/transparency/acrylic-like effects for panels/menus/elements per version) to make the desktop look more modern.",
+  "Features: choosing and tuning «materials»/effects for UI elements (taskbar, Start menu, windows/background per supported elements), appearance presets/themes (colours, transparency, blur), tray/main window control and toggling effects. IMPORTANT: per the project, customisable materials are supported only on Windows 11 25H2 and newer — on older builds features are limited or unavailable.",
+  "Lumedesktop is free (AGPL-3.0), Windows build LumeSetup-1.1.7.exe (1.1.7, Windows 11 x64; Chinese/English UI per version). Useful for Windows 11 25H2+ users wanting a custom look without paid themes. Needs Windows 11 25H2+ (for materials), admin rights for setup (patching UI elements/Explorer per implementation) and risk awareness: modifying system UI components may conflict with Windows updates/cause instability — make a restore point and keep rollback/uninstall handy; antivirus may warn about modified components — official repo only; young project (1.1.7); no internet needed."
+ ],
+ "eg": [
+  "Check the OS version: winver — Windows 11 25H2 or newer is required for materials; on older Windows effects may not work.",
+  "Create a restore point; download LumeSetup-1.1.7.exe from GitHub releases (HloongDev/Lumedesktop) and install (admin rights).",
+  "Launch Lume (tray/window); open the materials/effects section and pick a preset (transparency/blur/colour) for supported UI elements.",
+  "Apply and check the taskbar/menus/windows; tune blur/transparency intensity in the UI.",
+  "If the UI does not refresh after applying — restart Explorer or sign out/in; on glitches disable the effect in Lume/roll back the restore point.",
+  "After Windows 11 updates (especially within 25H2/26H2) re-check compatibility: if effects stop applying — update Lume via releases or uninstall.",
+  "Do not apply UI modifications on work/critical PCs without testing; keep the installer for rollback; official repo only; UI may be Chinese — rely on previews."
+ ],
+ "spec": {
+  "os": "Windows 11 25H2+ (x64) — «материалы» только на 25H2 и новее",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (рекомендуется 512 МБ)",
+  "disk": "100 МБ свободного места",
+  "extra": "Windows 11 25H2+; права администратора (установка/эффекты); точка восстановления; откат/деинсталляция наготове; только официальный репозиторий; проект молодой (1.1.7)",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (512 MB recommended)",
+  "diskEn": "100 MB free space",
+  "extraEn": "Windows 11 25H2+; admin rights (setup/effects); restore point; rollback/uninstall ready; official repo only; young project (1.1.7)"
+ },
+ "shot": {"action": "keep"}
+},
+"620": {
+ "s": "voidImageViewer: сверхлёгкий просмотрщик изображений от автора Everything — быстрый старт, анимированные GIF/WEBP, минимум памяти",
+ "f": [
+  "voidImageViewer (voidtools/voidImageViewer) — бесплатный сверхлёгкий просмотрщик изображений с открытым кодом для Windows от авторов утилиты Everything (voidtools): «Lightweight image viewer for Windows with animated GIF/WEBP support» — он запускается мгновенно, занимает минимум памяти (установщик 268 КБ) и открывает картинки также быстро, как Everything находит файлы.",
+  "Возможности: просмотр PNG, JPEG, GIF (включая анимацию!), WEBP (анимированный), BMP, ICO, TIFF и др. (по поддержке WIC/сборки), навигация по папке (стрелки/колесо — перелистывание соседних изображений), масштабирование/панорамирование/вписывание в окно/исходный размер (100%), полноэкранный режим и слайд-шоу, поворот, быстрый запуск (лёгкий exe), настройки ассоциаций/горячих клавиш (по README), а также работа через командную строку (открыть файл/папку).",
+  "voidImageViewer бесплатен (открытый код, лицензия в репозитории), Windows-сборка voidImageViewer-1.0.0.15.x64.en-US-Setup.exe (1.0.0.15, Windows 10/11 x64; есть x86-сборка). Полезен тем, кому нужен «быстрый как всё» просмотрщик для открытия/перелистывания картинок и GIF без тяжёлых интерфейсов и фреймворков. Требует Windows 10/11; права администратора для установки (или портативно — по релизам); функций редактирования/пакетной обработки нет (это чистый просмотрщик — для кадрирования/конвертации используйте nomacs/др.); интерфейс простой/англоязычный; интернет не требуется."
+ ],
+ "g": [
+  "Скачайте voidImageViewer-1.0.0.15.x64.en-US-Setup.exe со страницы релизов GitHub (voidtools/voidImageViewer) и установите; запустите (или откройте картинку через «Открыть с помощью»).",
+  "Откройте файл/папку: перетащите изображение в окно или запустите voidImageViewer.exe путь\\к\\файлу; для папки — перелистывайте соседние файлы колесом мыши/стрелками.",
+  "Управляйте масштабом: колесо/клавиши +/- — зум, «Fit to window» — вписать, «Original size» — 100%, перетаскивание мышью — панорамирование.",
+  "Включите полноэкранный режим (F11/двойной клик по центру — по настройкам) для просмотра фото; для анимированных GIF/WEBP проверьте, что анимация воспроизводится.",
+  "Поверните изображение при необходимости (клавиши/меню поворота) — это только просмотр (файл не меняется).",
+  "Настройте ассоциации в Windows (Параметры → Приложения → Приложения по умолчанию → voidImageViewer) и горячие клавиши; закрепите в панели задач.",
+  "Обновляйтесь через релизы; для редактирования/конвертации используйте другой редактор (nomacs и др.) — voidImageViewer только для быстрого просмотра."
+ ],
+ "es": "voidImageViewer: an ultra-light image viewer by the Everything author — instant start, animated GIF/WEBP, minimal memory",
+ "ef": [
+  "voidImageViewer (voidtools/voidImageViewer) is a free ultra-light open-source image viewer for Windows by the Everything (voidtools) authors: a lightweight image viewer for Windows with animated GIF/WEBP support — instant start, minimal memory (268 KB installer) and image opening as fast as Everything finds files.",
+  "Features: PNG, JPEG, GIF (animated!), WEBP (animated), BMP, ICO, TIFF etc. (per WIC/build support), folder navigation (arrows/wheel to flip neighbours), zoom/pan/fit/original size (100%), fullscreen and slideshow, rotation, instant launch (light exe), associations/hotkey settings (per README) and command-line opening (file/folder).",
+  "voidImageViewer is free (open source, licence in repo), Windows build voidImageViewer-1.0.0.15.x64.en-US-Setup.exe (1.0.0.15, Windows 10/11 x64; x86 build too). Useful for a fast viewer to open/flip images and GIFs without heavy UI/frameworks. Needs Windows 10/11; admin rights for setup (or portable per releases); no editing/batch features (pure viewer — use nomacs etc. for crop/convert); simple English UI; no internet needed."
+ ],
+ "eg": [
+  "Download voidImageViewer-1.0.0.15.x64.en-US-Setup.exe from GitHub releases (voidtools/voidImageViewer), install and run it (or open an image via Open with).",
+  "Open a file/folder: drag an image into the window or run voidImageViewer.exe path\\to\\file; for a folder flip neighbours with the mouse wheel/arrows.",
+  "Zoom: wheel/+/- keys, Fit to window, Original size (100%), drag to pan.",
+  "Enable fullscreen (F11/double-click per settings) for photos; for animated GIF/WEBP check the animation plays.",
+  "Rotate if needed (keys/menu) — viewing only (the file is not changed).",
+  "Set Windows associations (Settings → Apps → Default apps → voidImageViewer) and hotkeys; pin to taskbar.",
+  "Update via releases; for editing/conversion use another editor (nomacs etc.) — voidImageViewer is view-only."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64/x86)",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "32 МБ (большие изображения — больше)",
+  "disk": "5 МБ свободного места",
+  "extra": "Права администратора для установки (или портативно); интерфейс англоязычный; только просмотр (без редактирования); интернет не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "32 MB (more for large images)",
+  "diskEn": "5 MB free space",
+  "extraEn": "Admin rights for setup (or portable); English UI; view-only (no editing); no internet needed"
+ },
+ "shot": {"action": "keep"}
+}
+}

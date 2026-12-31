@@ -1,0 +1,363 @@
+{
+"1071": {
+ "s": "SlimDrivers 5.8.13.48 (SlimWare): бесплатная утилита для поиска и обновления драйверов устройств — сканирует систему, сверяет версии с базой, загружает и ставит нужные драйверы, делает резервные копии и восстанавливает их; 0,7 МБ (онлайн-установщик)",
+ "f": [
+  "SlimDrivers от американской SlimWare Utilities — программа для поиска и обновления драйверов устройств: сканирует компьютер, определяет модели компонентов, сравнивает установленные драйверы с актуальными версиями из базы и предлагает их обновить. Онлайн-установщик занимает меньше мегабайта и докачивает нужное при установке.",
+  "Возможности: установка обновлений по одному или пакетно, резервное копирование и восстановление драйверов, отчёты о сканировании, поиск драйверов для встроенных и периферийных устройств, а также DriverMatch — подбор драйвера по идентификатору оборудования.",
+  "Честно о минусах: бесплатная версия работает за счёт рекламы и настойчивых предложений платных продуктов и партнёрского ПО — в мастере установки и в интерфейсе снимайте галочки; база не всегда содержит самые свежие версии, поэтому для видеокарты и чипсета надёжнее скачать драйвер с сайта производителя. Версия в каталоге — 5.8.13.48 (ссылка на зеркало SoftPortal, файл SlimDriverUpdate_setup.exe); поддерживаются Windows 7–11."
+ ],
+ "g": [
+  "Запустите скачанный SlimDriverUpdate_setup.exe и на экранах мастера снимите галочки дополнительных программ.",
+  "Завершите установку и запустите SlimDrivers.",
+  "Нажмите «Start Scan» и дождитесь сканирования оборудования.",
+  "Просмотрите список найденных обновлений драйверов и при необходимости выберите только нужные устройства.",
+  "Перед обновлением откройте раздел «Backup» и сохраните текущие драйверы.",
+  "Нажмите «Update» / «Install» и дождитесь загрузки и установки драйверов.",
+  "Перезагрузите компьютер; при проблемах откатитесь через восстановление из резервной копии."
+ ],
+ "es": "SlimDrivers 5.8.13.48 (SlimWare): a free tool to find and update device drivers — scans the system, compares versions against a database, downloads and installs the needed drivers, backs them up and restores them; 0.7 MB (online installer)",
+ "ef": [
+  "SlimDrivers by US-based SlimWare Utilities finds and updates device drivers: it scans the PC, identifies component models, compares installed drivers against current versions in its database and offers updates. The online installer is under a megabyte and downloads what it needs.",
+  "Features: installing updates one by one or in bulk, driver backup and restore, scan reports, drivers for built-in and peripheral devices, DriverMatch selection by hardware ID, and driver-only scope with no extra monitoring.",
+  "Honest drawbacks: the free version runs on ads and persistent offers of paid products and partner software — untick boxes in the installer and UI; the database does not always hold the freshest versions, so for graphics and chipset prefer the vendor's own driver. The catalog version is 5.8.13.48 (link to a SoftPortal mirror, file SlimDriverUpdate_setup.exe); Windows 7–11 are supported."
+ ],
+ "eg": [
+  "Run the downloaded SlimDriverUpdate_setup.exe and untick extra programs on the wizard screens.",
+  "Finish setup and launch SlimDrivers.",
+  "Click “Start Scan” and wait for the hardware scan.",
+  "Review the list of available driver updates and select only the devices you need.",
+  "Before updating, open the Backup section and save the current drivers.",
+  "Click Update / Install and wait for drivers to download and install.",
+  "Reboot; if issues appear, roll back using the backup restore."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x86 и x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 512 МБ",
+  "disk": "Около 150 МБ плюс место под драйверы",
+  "extra": "Доступ в интернет; права администратора; бесплатно за счёт рекламы, на экране установки снимайте галочки",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "512 MB or more",
+  "diskEn": "About 150 MB plus space for drivers",
+  "extraEn": "Internet access; administrator rights; free thanks to ads, untick boxes during setup"
+ },
+ "shot": {"action": "keep"}
+},
+"1072": {
+ "s": "Windows Update Blocker 1.8 (Sordum): портативная утилита, позволяющая в один клик полностью отключить или включить автоматическое обновление Windows — блокирует службу Windows Update, её задачи планировщика и связанные службы, защищает настройки от сброса; бесплатно; 1,0 МБ",
+ "f": [
+  "Windows Update Blocker (WUB) от Sordum.org — крошечная портативная утилита, которая полностью отключает или снова включает автоматическое обновление Windows: переводит службу Windows Update в состояние «Отключена», блокирует запуск службы и связанных (Update Orchestrator, Windows Update Medic Service, Timer) и отключает задачи планировщика.",
+  "Зачем нужно: чтобы Windows не перезагружалась посреди работы, не скачивала обновления в неподходящий момент и не ставила нежелательные обновления драйверов на стабильном рабочем ПК (например, на станции диагностики). Переключатель «Updates Disabled» / «Updates Enabled» применяется мгновенно, а опция «Protect Service Settings» не даёт системе «починить» службу самой.",
+  "Лицензия и нюансы: бесплатно, от известного разработчика портативных утилит Sordum.org (архив Wub_v1.8.zip, достаточно распаковать). Помните, что отключение обновлений — это отказ от исправлений безопасности: включайте обновления обратно, когда решите обновить систему. Требуются права администратора; поддерживаются Windows 7–11 (x86 и x64)."
+ ],
+ "g": [
+  "Распакуйте скачанный архив Wub_v1.8.zip в папку.",
+  "Запустите Wub.exe (или Wub_x64.exe) от имени администратора.",
+  "Проверьте текущее состояние: «Service Status» и «Update Status» на главном экране.",
+  "Чтобы отключить обновления, выберите «Disable Updates» и нажмите «Apply Now».",
+  "Для надёжности включите опцию «Protect Service Settings», чтобы службу нельзя было запустить снова.",
+  "Проверьте в «Параметрах Windows → Центр обновления», что обновления отключены.",
+  "Чтобы вернуть всё как было, выберите «Enable Updates» и снова нажмите «Apply Now»."
+ ],
+ "es": "Windows Update Blocker 1.8 (Sordum): a portable tool that fully disables or enables automatic Windows Update in one click — blocks the Windows Update service, its scheduled tasks and related services, and protects the settings from being reset; free; 1.0 MB",
+ "ef": [
+  "Windows Update Blocker (WUB) by Sordum.org is a tiny portable tool that fully disables or re-enables automatic Windows Update: it sets the Windows Update service to Disabled, blocks its startup and related services (Update Orchestrator, Windows Update Medic Service, Timer) and turns off scheduled tasks.",
+  "What it is for: keeping Windows from rebooting mid-work, downloading updates at the wrong time or pushing unwanted driver updates onto a stable working PC. The “Updates Disabled” / “Updates Enabled” switch applies instantly, and the “Protect Service Settings” option stops Windows from repairing the service on its own.",
+  "Licence and caveats: free, from the well-known portable-tool developer Sordum.org (archive Wub_v1.8.zip, just unpack it). Remember that disabling updates means skipping security fixes: re-enable them when you decide to update. Administrator rights are required; Windows 7–11 are supported (x86 and x64)."
+ ],
+ "eg": [
+  "Unpack the downloaded Wub_v1.8.zip into a folder.",
+  "Run Wub.exe (or Wub_x64.exe) as administrator.",
+  "Check the current state: Service Status and Update Status on the main screen.",
+  "To disable updates pick “Disable Updates” and click “Apply Now”.",
+  "For reliability enable “Protect Service Settings” so the service cannot restart itself.",
+  "Verify in Windows Settings → Windows Update that updates are disabled.",
+  "To restore everything pick “Enable Updates” and click “Apply Now” again."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x86 и x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 128 МБ",
+  "disk": "Около 5 МБ",
+  "extra": "Права администратора; отключение обновлений оставляет систему без исправлений безопасности",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "128 MB or more",
+  "diskEn": "About 5 MB",
+  "extraEn": "Administrator rights; disabling updates leaves the system without security fixes"
+ },
+ "shot": {"action": "keep"}
+},
+"1073": {
+ "s": "Таймер выключения 2.8: простая русскоязычная программа, чтобы в заданное время выключить, перезагрузить или усыпить компьютер — таймер обратного отсчёта, расписание по дням недели, горячие клавиши и сворачивание в трей; бесплатно; 2,4 МБ",
+ "f": [
+  "«Таймер выключения» (atoff) — небольшая русскоязычная утилита, которая в назначенный момент выключит, перезагрузит компьютер, отправит его в спящий режим, переведёт в гибернацию или заблокирует сеанс. Удобна, когда загрузка, рендер или копирование идут ночью, а сидеть и ждать их завершения нет желания.",
+  "Возможности: обратный отсчёт (через заданное число часов, минут и секунд) и абсолютное время («в 23:30»), расписание по дням недели с однократным или еженедельным повторением, выбор действия, отмена таймера, горячие клавиши, сворачивание в системный трей и звуковой сигнал перед выполнением действия.",
+  "Лицензия и нюансы: программа бесплатная, от независимого разработчика (сайт atoff.ru и зеркала); версия в каталоге — 2.8 (файл atoff_setup.exe с зеркала SoftPortal). Интерфейс на русском, есть портативный режим; поддерживаются Windows 7–11 (x86 и x64)."
+ ],
+ "g": [
+  "Запустите скачанный atoff_setup.exe и установите программу.",
+  "Выберите действие: «Выключение», «Перезагрузка», «Спящий режим», «Гибернация» или «Блокировка».",
+  "Задайте время: переключатель «Отсчёт» с часами и минутами или «Расписание» с конкретным временем.",
+  "При необходимости отметьте дни недели и повтор, чтобы таймер срабатывал регулярно.",
+  "Нажмите «Запустить» (или «Старт») — до срабатывания останется окно с обратным отсчётом.",
+  "Сверните программу в трей, чтобы она не мешала; отменить действие можно кнопкой «Отмена» или горячей клавишей.",
+  "Проверьте в настройках схемы электропитания, что компьютер не уйдёт в сон по бездействию раньше срабатывания таймера.",
+  "Задайте звуковой сигнал и предупреждение перед выключением в настройках."
+ ],
+ "es": "Таймер выключения 2.8 (Shutdown Timer): a simple Russian-language tool to shut down, restart or sleep the PC at a set time — countdown, weekly schedule, hotkeys and tray minimising; free; 2.4 MB",
+ "ef": [
+  "Shutdown Timer (atoff) is a small Russian-language utility that at the appointed moment shuts down, restarts, sleeps, hibernates or locks the PC. It is handy when a download, render or copy runs overnight and you do not want to stay up waiting.",
+  "Features: a countdown (given hours, minutes and seconds) or an absolute time (for example 23:30), a schedule by days of the week with one-off or weekly repeat, action selection, timer cancellation, hotkeys, minimising to the system tray and a sound alert before the action.",
+  "Licence and caveats: the program is free, by an independent developer (atoff.ru and mirrors); the catalog version is 2.8 (file atoff_setup.exe from a SoftPortal mirror). The UI is in Russian and a portable mode exists; Windows 7–11 are supported (x86 and x64)."
+ ],
+ "eg": [
+  "Run the downloaded atoff_setup.exe and install.",
+  "Pick an action: Shutdown, Restart, Sleep, Hibernate or Lock.",
+  "Set the time: the countdown mode with hours and minutes, or Schedule with an exact time.",
+  "If needed tick weekdays and repeat so the timer fires regularly.",
+  "Click Start — a countdown window stays visible until the action fires.",
+  "Minimise the program to the tray; cancel with the Cancel button or a hotkey.",
+  "Enable a sound alert and a warning before shutdown in the settings."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x86 и x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 128 МБ",
+  "disk": "Около 10 МБ",
+  "extra": "Права администратора для установки; отключите сон и гибернацию по бездействию, если компьютер должен ждать таймера",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "128 MB or more",
+  "diskEn": "About 10 MB",
+  "extraEn": "Administrator rights for installation; disable idle sleep or hibernation if the PC must wait for the timer"
+ },
+ "shot": {"action": "keep"}
+},
+"1074": {
+ "s": "OP Auto Clicker 4.1: автокликер с понятным интерфейсом — записывает и повторяет клики мыши с заданной скоростью и числом повторов, поддерживает горячие клавиши, фиксацию позиции и портативный запуск; бесплатно; 1,1 МБ",
+ "f": [
+  "OP Auto Clicker — бесплатный автокликер для Windows: по нажатию горячей клавиши он начинает кликать мышью в нужном месте с заданной частотой (вплоть до десятков кликов в секунду) — полезен в играх, при заполнении форм, тестировании интерфейсов и автоматизации однотипных действий.",
+  "Возможности: выбор кнопки мыши (левая, правая, средняя, двойной клик), частота кликов (CPS) или интервал в миллисекундах, ограничение общего числа кликов, фиксация позиции курсора, режим текущего положения, запись последовательности действий и воспроизведение, горячие клавиши старта и остановки, таймер одиночного клика и портативный запуск без установки.",
+  "Лицензия и нюансы: программа бесплатная (распространяется как единый файл AutoClicker.exe с зеркала SoftPortal); в онлайн-играх и на некоторых сайтах автокликеры могут считаться нарушением правил — используйте с осторожностью, а для сложных сценариев лучше подходят AutoHotkey или скрипты. Версия в каталоге — 4.1; поддерживаются Windows 7–11."
+ ],
+ "g": [
+  "Запустите скачанный AutoClicker.exe — установка не нужна, программа портативна.",
+  "На главном экране выберите кнопку мыши и тип клика (одиночный или двойной).",
+  "Задайте интервал или скорость кликов (CPS) и, при необходимости, количество повторов.",
+  "Выберите режим позиции: «текущее положение» или фиксированное место на экране.",
+  "Нажмите горячую клавишу запуска (обычно F6) или кнопку «Старт», затем перейдите в окно игры или формы.",
+  "Остановите клики той же клавишей или кнопкой «Стоп».",
+  "Для записи последовательности включите режим записи, выполните действия и сохраните сценарий для воспроизведения."
+ ],
+ "es": "OP Auto Clicker 4.1: an auto clicker with a clear interface — records and repeats mouse clicks at a set speed and count, supports hotkeys, position locking and portable launch; free; 1.1 MB",
+ "ef": [
+  "OP Auto Clicker is a free auto clicker for Windows: a hotkey starts clicking the mouse at the needed spot at a chosen rate (up to dozens of clicks per second) — useful in games, for filling forms, UI testing and automating repetitive actions.",
+  "Features: mouse button choice (left, right, middle, double), click rate (CPS) or interval in milliseconds, total click limit, cursor position lock, current-position mode, recording a click sequence and playing it back, start/stop hotkeys, single-click timer and portable launch without installation.",
+  "Licence and caveats: the program is free (shipped as a single AutoClicker.exe from a SoftPortal mirror); in online games and on some websites auto clickers may violate the rules — use with care, and for complex scenarios AutoHotkey or scripts fit better. The catalog version is 4.1; Windows 7–11 are supported."
+ ],
+ "eg": [
+  "Run the downloaded AutoClicker.exe — no installation is required, the program is portable.",
+  "On the main screen pick the mouse button and click type (single or double).",
+  "Set the interval or click speed (CPS) and, if needed, the repeat count.",
+  "Choose the position mode: current position or a fixed spot on screen.",
+  "Press the start hotkey (usually F6) or click Start, then switch to the game or form window.",
+  "Stop clicking with the same key or the Stop button.",
+  "To record a sequence enable recording, perform the actions and save the scenario for playback."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x86 и x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 64 МБ",
+  "disk": "Около 5 МБ",
+  "extra": "Права администратора могут понадобиться, если клики не доходят до окна, запущенного от администратора; бесплатно",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "64 MB or more",
+  "diskEn": "About 5 MB",
+  "extraEn": "Administrator rights may be needed if clicks do not reach an elevated window; free"
+ },
+ "shot": {"action": "keep"}
+},
+"1075": {
+ "s": "MemTest 7.0 (HCI Design): компактная утилита для тестирования надёжности оперативной памяти — гоняет заполнение и чтение по всей доступной памяти и останавливается при первой ошибке; бесплатно; 0,1 МБ",
+ "f": [
+  "MemTest от HCI Design (автор Крис Брейди) — одна из самых маленьких программ для проверки оперативной памяти: занимает доли мегабайта, запускается без установки и последовательно заполняет всю свободную память разными шаблонами, проверяя целостность данных.",
+  "Как работает: программа в цикле выделяет и проверяет доступную память (под Windows можно запустить несколько копий для разных ядер, каждую на свой объём), а при первой же ошибке останавливается и показывает её адрес и значения. Если ошибок нет, после длительного прогона (нескольких проходов за час-два) память, как правило, в порядке.",
+  "Лицензия и нюансы: бесплатная утилита для личного использования (архив MemTest.zip, 0,1 МБ); версия в каталоге — 7.0. Она проверяет только свободную память, поэтому перед тестом закройте программы; для глубокой диагностики при подозрении на неисправность используйте загрузочные MemTest86 или MemTest86+ с флешки. Поддерживаются все версии Windows."
+ ],
+ "g": [
+  "Закройте все лишние программы, чтобы освободить максимум оперативной памяти.",
+  "Распакуйте скачанный MemTest.zip и запустите MemTest.exe (желательно от имени администратора).",
+  "В окне задайте объём тестируемой памяти (например, половину свободной), если хотите запустить вторую копию на другом ядре.",
+  "Нажмите «Start Testing» — пойдёт заполнение памяти с индикатором прогресса и счётчиком ошибок.",
+  "Оставьте тест на час-два (несколько полных проходов); компьютер не выключайте и не запускайте тяжёлых задач.",
+  "Если появилось окно ошибки — зафиксируйте адрес и значения; для повторной проверки используйте MemTest86 с флешки.",
+  "Для остановки закройте программу кнопкой «Stop» или крестиком."
+ ],
+ "es": "MemTest 7.0 (HCI Design): a compact tool to test RAM reliability — fills and reads all available memory and stops at the first error; free; 0.1 MB",
+ "ef": [
+  "MemTest by HCI Design (author Chris Brady) is one of the tiniest RAM testers: it takes a fraction of a megabyte, runs without installation and fills all free memory with different patterns while checking data integrity.",
+  "How it works: the program loops over available memory (on Windows you can launch several instances for different cores, each with its own size) and stops at the first error, showing its address and values. If no errors appear after several passes over an hour or two, the memory is usually fine.",
+  "Licence and caveats: a free utility for personal use (archive MemTest.zip, 0.1 MB); the catalog version is 7.0. It tests only free memory, so close programs before testing; for deep diagnostics when a fault is suspected use bootable MemTest86 or MemTest86+ from a USB drive. All Windows versions are supported."
+ ],
+ "eg": [
+  "Close all unnecessary programs to free up as much RAM as possible.",
+  "Unpack the downloaded MemTest.zip and run MemTest.exe (ideally as administrator).",
+  "Set the amount of memory to test in the window (for example half of the free RAM) if you plan a second instance on another core.",
+  "Click Start Testing — memory filling begins with a progress bar and an error counter.",
+  "Leave the test running for an hour or two (several full passes); do not shut down or run heavy tasks.",
+  "If an error window appears, note the address and values; re-check with MemTest86 from a USB drive.",
+  "To stop, close the program with Stop or the cross button."
+ ],
+ "spec": {
+  "os": "Все версии Windows (XP–11)",
+  "bit": "x86 и x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 64 МБ (тестируется свободная память)",
+  "disk": "Менее 1 МБ",
+  "extra": "Права администратора не нужны; для многопоточного теста запустите несколько копий; при ошибках проверьте память MemTest86 с флешки",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "64 MB or more (free memory is tested)",
+  "diskEn": "Less than 1 MB",
+  "extraEn": "No admin rights needed; run several instances for a multi-threaded test; on errors verify RAM with MemTest86 from a USB drive"
+ },
+ "shot": {"action": "keep"}
+},
+"1076": {
+ "s": "BlueScreenView 1.55 (NirSoft): сканирует файлы аварийных дампов памяти и показывает в таблице все «синие экраны» — дату, код ошибки BSOD, параметры и драйвер, ставший причиной; бесплатно, портативно; 0,1 МБ",
+ "f": [
+  "BlueScreenView от NirSoft — бесплатная портативная утилита, которая читает файлы дампов памяти из папки C:\\Windows\\Minidump (и полного дампа) и показывает в виде таблицы все случаи «синего экрана смерти» (BSOD): дату и время, код ошибки (Bug Check Code), четыре параметра, имя драйвера-виновника и драйверы, загруженные в стек.",
+  "Зачем нужно: после случайного перезапуска компьютера можно быстро понять, что именно вызвало сбой — видеодрайвер, антивирус, сетевая карта или перегрев. Утилита выделяет драйверы, которые присутствовали в стеке вызова (красным или жёлтым), показывает версию драйвера, описание и фирму.",
+  "Лицензия и нюансы: бесплатно (freeware) от известного разработчика NirSoft; в каталоге архив bluescreenview-x64.zip (0,1 МБ) с portable-версией. Для анализа нужны сами дампы — если они удалены или отключены, настройте «Параметры быстродействия → Запись отладочной информации». Версия — 1.55; поддерживаются Windows XP–11; интерфейс на английском."
+ ],
+ "g": [
+  "Распакуйте скачанный архив bluescreenview-x64.zip в папку и запустите BlueScreenView.exe.",
+  "Утилита сразу просканирует папку C:\\Windows\\Minidump и покажет список событий BSOD в верхней таблице.",
+  "Выберите нужное событие (самое свежее или дату сбоя) — в нижней панели появятся драйверы в стеке вызова.",
+  "Драйверы, которые присутствовали в стеке, выделены цветом: красным — причину чаще всего, жёлтым — участников.",
+  "Нажмите «File → Properties» на драйвере (или Alt+Enter), чтобы посмотреть его детали и версию.",
+  "Если дампов нет, включите настройку «Запись отладочной информации» и повторите сбой; либо откройте дамп через «Advanced Options → Load From The Following Minidump Folder».",
+  "Скопируйте отчёт через «View → HTML Report» для поиска решения по коду ошибки."
+ ],
+ "es": "BlueScreenView 1.55 (NirSoft): scans crash memory dumps and lists all blue screens in a table — date, BSOD bug check code, parameters and the driver that caused it; free, portable; 0.1 MB",
+ "ef": [
+  "BlueScreenView by NirSoft is a free portable tool that reads memory dump files from C:\\Windows\\Minidump (and full dumps) and lists every blue screen of death (BSOD) in a table: date and time, Bug Check Code, four parameters, the culprit driver and the drivers loaded in the stack.",
+  "What it is for: after an unexpected reboot you can quickly see what caused the crash — a graphics driver, antivirus, network card or overheating. The tool highlights drivers present in the call stack (in red or yellow) and shows driver version, description and company.",
+  "Licence and caveats: freeware from the well-known NirSoft; the catalog ships bluescreenview-x64.zip (0.1 MB) with the portable build. The dumps themselves are required — if deleted or disabled, enable “Write debugging information” in Performance Options. Version 1.55; Windows XP–11 are supported; the UI is in English."
+ ],
+ "eg": [
+  "Unpack the downloaded bluescreenview-x64.zip into a folder and run BlueScreenView.exe.",
+  "The tool scans C:\\Windows\\Minidump immediately and lists BSOD events in the upper table.",
+  "Select the event you need (the latest or the crash date) — drivers in the call stack appear in the lower pane.",
+  "Drivers present in the stack are colour-coded: red usually marks the likely culprit, yellow the participants.",
+  "Use File → Properties on a driver to inspect its details; use Options → Advanced Options to change the dump folder.",
+  "If no dumps exist, enable Write debugging information and reproduce the crash; or load a folder via Advanced Options → Load From The Following Minidump Folder.",
+  "Save a report with View → HTML Report to search for a fix by the bug check code."
+ ],
+ "spec": {
+  "os": "Windows XP, Vista, 7, 8, 8.1, 10, 11",
+  "bit": "x64 (есть и x86-сборка)",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 64 МБ",
+  "disk": "Около 5 МБ",
+  "extra": "Права администратора не нужны (портативная); нужны файлы дампов памяти; бесплатно",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "64 MB or more",
+  "diskEn": "About 5 MB",
+  "extraEn": "No admin rights needed (portable); memory dump files are required; free"
+ },
+ "shot": {"action": "keep"}
+},
+"1077": {
+ "s": "Resource Hacker 5.2.7 (Angus Johnson): редактор ресурсов исполняемых файлов, библиотек и значков — просмотр и правка иконок, курсоров, диалогов, меню, строк, версий и других ресурсов EXE/DLL/MSI, компиляция скриптов ресурсов; бесплатно, портативно; 3,2 МБ",
+ "f": [
+  "Resource Hacker от Ангуса Джонсона — классический редактор ресурсов Windows: открывает EXE, DLL, OCX, SCR, MSI, CPL и показывает содержащиеся в них ресурсы — иконки, курсоры, битмапы, диалоги, меню, строковые таблицы, информацию о версии, манифесты, таблицы сообщений и другое.",
+  "Возможности: просмотр и редактирование, замена и удаление ресурсов, переименование и сохранение иконок и битмапов, правка диалогов и меню с визуальным просмотром, компиляция и декомпиляция скриптов ресурсов (.rc), пакетное сохранение ресурсов, изменение версии и манифеста, поиск по ресурсам и сохранение изменений в отдельный файл.",
+  "Лицензия и нюансы: бесплатная утилита (freeware) от автора Inno Setup (сайт angusj.com, архив resource_hacker.zip); в каталоге портативный файл 3,2 МБ. Пригодится для локализации, настройки портативных программ, замены иконок, но не для обхода лицензионной защиты — правка ресурсов чужого ПО может нарушать лицензию. Версия — 5.2.7; поддерживаются Windows 7–11 (x86 и x64)."
+ ],
+ "g": [
+  "Распакуйте скачанный resource_hacker.zip в папку и запустите ResourceHacker.exe (при необходимости от имени администратора).",
+  "Откройте файл через «File → Open» и выберите EXE или DLL.",
+  "В дереве слева разверните нужный раздел: Icon, Bitmap, Dialog, Menu, String Table, Version Info.",
+  "Выберите ресурс — он откроется в редакторе справа; для иконок и картинок доступен просмотр.",
+  "Чтобы заменить иконку, выберите «Action → Replace Icon», укажите файл и нажмите «Replace».",
+  "Для диалогов и меню правьте текст в редакторе и нажмите «Action → Compile Script».",
+  "Сохраните результат через «File → Save As» в новый файл или «Save» для перезаписи (сделайте копию заранее)."
+ ],
+ "es": "Resource Hacker 5.2.7 (Angus Johnson): a resource editor for executables, libraries and icons — view and edit icons, cursors, dialogs, menus, strings, version info and other resources of EXE/DLL/MSI, compile resource scripts; free, portable; 3.2 MB",
+ "ef": [
+  "Resource Hacker by Angus Johnson is the classic Windows resource editor: it opens EXE, DLL, OCX, SCR, MSI and CPL files and shows their resources — icons, cursors, bitmaps, dialogs, menus, string tables, version info, manifests, message tables and more.",
+  "Features: viewing, editing, replacing and deleting resources, renaming and saving icons and bitmaps, editing dialogs and menus with a preview, compiling and decompiling resource scripts (.rc), batch saving of resources, changing version info and manifest, searching resources and saving changes into a separate file.",
+  "Licence and caveats: freeware from the author of Inno Setup (angusj.com, archive resource_hacker.zip); the catalog ships the portable 3.2 MB file. Useful for localisation, tweaking portable apps and replacing icons, but not for bypassing licence protection — editing third-party binaries may violate their licence. Version 5.2.7; Windows 7–11 are supported (x86 and x64)."
+ ],
+ "eg": [
+  "Unpack the downloaded resource_hacker.zip into a folder and run ResourceHacker.exe (as administrator if needed).",
+  "Open a file via File → Open and pick an EXE or DLL.",
+  "Expand the needed branch in the left tree: Icon, Bitmap, Dialog, Menu, String Table, Version Info.",
+  "Select a resource — it opens in the right editor; icons and images can be previewed.",
+  "To swap an icon use Action → Replace Icon, pick the file and click Replace.",
+  "For dialogs and menus edit the text and click Action → Compile Script.",
+  "Save the result via File → Save As into a new file or Save to overwrite (keep a backup first)."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x86 и x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 128 МБ",
+  "disk": "Около 10 МБ",
+  "extra": "Права администратора для правки системных файлов; делайте копию файла перед изменением; бесплатно",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "128 MB or more",
+  "diskEn": "About 10 MB",
+  "extraEn": "Administrator rights to edit system files; back up the file before changing it; free"
+ },
+ "shot": {"action": "keep"}
+},
+"1078": {
+ "s": "ShellExView 2.01 (NirSoft): показывает список расширений оболочки Windows (контекстное меню, панели свойств, обработчики перетаскивания, тулбары) с параметрами и позволяет отключать сторонние расширения для устранения глюков проводника; бесплатно, портативно; 0,1 МБ",
+ "f": [
+  "ShellExView от NirSoft показывает все расширения оболочки Windows, зарегистрированные в системе: обработчики контекстного меню, панели свойств, обработчики перетаскивания, тулбары проводника, колонки, значки и другие COM-расширения. Для каждого видны название, компания, файл DLL/OCX, CLSID, тип и состояние (включено или отключено).",
+  "Зачем нужно: если проводник тормозит, падает или пункты контекстного меню открываются с задержкой, часто виноват сторонний хендлер (например, от архиватора, антивируса или облачного диска). Отключая расширения по одному (disable) и перезапуская проводник, можно вычислить проблемное и оставить систему работоспособной без удаления программы.",
+  "Лицензия и нюансы: бесплатно (freeware) от NirSoft; в каталоге архив shexview-x64.zip (0,1 МБ) с портативной версией. В отличие от ShellMenuView (только контекстное меню), ShellExView охватывает все типы расширений оболочки. Версия — 2.01; поддерживаются Windows 2000–11; интерфейс на английском."
+ ],
+ "g": [
+  "Распакуйте скачанный архив shexview-x64.zip и запустите shexview.exe (желательно от имени администратора).",
+  "Отсортируйте список по колонке Company и найдите расширения сторонних производителей (не Microsoft).",
+  "Посмотрите колонки File Name, Description и Type, чтобы понять, к какой программе относится расширение.",
+  "Выделите подозрительное расширение и нажмите F7 (или «File → Disable Selected Items»), чтобы отключить его.",
+  "Перезапустите проводник (Диспетчер задач → Перезапустить) или перезагрузите компьютер и проверьте поведение системы.",
+  "Продолжайте отключать подозрительные расширения по одному, пока проблема не исчезнет.",
+  "Включите нужные обратно через F8; при желании сохраните отчёт (Ctrl+S) для документации."
+ ],
+ "es": "ShellExView 2.01 (NirSoft): lists Windows shell extensions (context menu, property sheets, drag-and-drop handlers, toolbars) with details and lets you disable third-party ones to fix Explorer glitches; free, portable; 0.1 MB",
+ "ef": [
+  "ShellExView by NirSoft lists all Windows shell extensions registered on the system: context menu handlers, property sheets, drag-and-drop handlers, Explorer toolbars, columns, icon handlers and other COM extensions. Each row shows name, company, DLL/OCX file, CLSID, type and state (enabled or disabled).",
+  "What it is for: when Explorer is slow, crashes or context menus open with a delay, a third-party handler is often to blame (from an archiver, antivirus or cloud drive). Disabling extensions one by one and restarting Explorer identifies the culprit while keeping the system usable without uninstalling the program.",
+  "Licence and caveats: freeware from NirSoft; the catalog ships shexview-x64.zip (0.1 MB) with the portable build. Unlike ShellMenuView (context menu only), ShellExView covers every shell extension type. Version 2.01; Windows 2000–11 are supported; the UI is in English."
+ ],
+ "eg": [
+  "Unpack the downloaded shexview-x64.zip and run shexview.exe (ideally as administrator).",
+  "Sort by the Company column and find non-Microsoft extensions.",
+  "Check File Name, Description and Type columns to identify the related program.",
+  "Select a suspicious extension and press F7 (or File → Disable Selected Items) to turn it off.",
+  "Restart Explorer (Task Manager → Restart) or reboot and test the system behaviour.",
+  "Keep disabling suspicious extensions one at a time until the problem disappears.",
+  "Re-enable needed ones with F8; optionally save a report (Ctrl+S) for your records."
+ ],
+ "spec": {
+  "os": "Windows 2000, XP, Vista, 7, 8, 8.1, 10, 11",
+  "bit": "x64 (есть и x86-сборка)",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 64 МБ",
+  "disk": "Около 5 МБ",
+  "extra": "Права администратора для отключения расширений; перезапуск проводника после изменений; бесплатно",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "64 MB or more",
+  "diskEn": "About 5 MB",
+  "extraEn": "Administrator rights to disable extensions; restart Explorer after changes; free"
+ },
+ "shot": {"action": "keep"}
+}
+}

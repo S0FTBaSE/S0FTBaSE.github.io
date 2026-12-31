@@ -1,0 +1,346 @@
+{
+"895": {
+ "s": "LiveTranslate: синхронный перевод любого звука с компьютера (MIT) — фильм, стрим, игра или голосовой чат; захват системного звука и микрофона, распознавание речи sherpa-onnx SenseVoice на CPU, перевод через OpenAI-совместимый API или локальную модель llama.cpp, субтитры поверх окна и источник для OBS",
+ "f": [
+  "LiveTranslate (TheDeathDragon/LiveTranslate) — бесплатное приложение с открытым кодом (MIT) для Windows: «Real-time audio translation for Windows» — захватывает системный звук (и при желании микрофон), распознаёт речь и переводит её с любым OpenAI-совместимым API; работает с чем угодно, что издаёт звук, — видео, стримы, игры, голосовой чат, без плагинов для плееров.",
+  "Возможности (по README): конвейер в реальном времени — системный звук, VAD, распознавание речи, перевод, оверлей; базовый движок sherpa-onnx SenseVoice работает только на CPU без GPU и PyTorch; устойчивые живые субтитры — инкрементальное распознавание с LocalAgreement, показывается только согласованный текст; любой OpenAI-совместимый API (DeepSeek, Qwen, GPT, Grok, Ollama, vLLM) или локальный перевод в один клик — llama.cpp с моделями Hy-MT3, HY-MT1.5, GalTransl, Sakura; окно субтитров с анимацией или браузерный источник OBS; светлая и тёмная темы, 11 схем оверлея; микс микрофона, история расшифровок с поиском и экспортом в TXT/SRT/CSV, карточки Anki, бенчмарк перевода, удалённое распознавание на GPU.",
+  "LiveTranslate-stable-Setup.exe (1.0.2, 109 МБ, Windows 10/11 x64). Python и права администратора не нужны; при первом запуске скачиваются модели речи (около 230 МБ, ModelScope или Hugging Face); данные хранятся в %LocalAppData%\\LiveTranslate\\data; есть портативный zip; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте LiveTranslate-stable-Setup.exe со страницы релизов GitHub (TheDeathDragon/LiveTranslate) и установите — права администратора не нужны.",
+  "При первом запуске скачайте модели распознавания речи (около 230 МБ), выбрав ModelScope или Hugging Face.",
+  "Выберите способ перевода: введите API-ключ (DeepSeek уже в пресетах) или скачайте локальную модель llama.cpp в один клик.",
+  "Включите воспроизведение видео, стрима, игры или голосового чата — субтитры появятся в оверлее.",
+  "Настройте окно субтитров: тема, схема цветов, шрифт; для стримов добавьте браузерный источник OBS.",
+  "При желании включите микрофон, смотрите историю расшифровок (поиск, экспорт TXT/SRT/CSV) и создавайте карточки Anki."
+ ],
+ "es": "LiveTranslate: real-time translation of any audio on your PC (MIT) — movies, streams, games or voice chat; captures system audio and mic, sherpa-onnx SenseVoice speech recognition on CPU, translation via an OpenAI-compatible API or a local llama.cpp model, subtitles over windows and an OBS source",
+ "ef": [
+  "LiveTranslate (TheDeathDragon/LiveTranslate) is a free open-source (MIT) app for Windows: Real-time audio translation for Windows — it captures system audio (and optionally your microphone), recognises speech and translates it with any OpenAI-compatible API; it works with anything that plays sound: videos, livestreams, games, voice chat, with no player plugins.",
+  "Features (per README): a real-time pipeline — system audio, VAD, speech recognition, translation, overlay; the default sherpa-onnx SenseVoice engine is CPU-only with no GPU or PyTorch; steady live subtitles — incremental recognition with LocalAgreement shows only text two passes agree on; any OpenAI-compatible API (DeepSeek, Qwen, GPT, Grok, Ollama, vLLM) or one-click local translation with llama.cpp models (Hy-MT3, HY-MT1.5, GalTransl, Sakura); an animated subtitle window or an OBS browser source; light and dark themes, 11 overlay colour schemes; microphone mix-in, transcript history with search and TXT/SRT/CSV export, Anki cards, a translation benchmark, remote GPU recognition.",
+  "LiveTranslate-stable-Setup.exe (1.0.2, 109 MB, Windows 10/11 x64). No Python or admin rights needed; on first launch speech models are downloaded (about 230 MB, from ModelScope or Hugging Face); data is kept in %LocalAppData%\\LiveTranslate\\data; a portable zip is also attached; English UI."
+ ],
+ "eg": [
+  "Download LiveTranslate-stable-Setup.exe from the GitHub releases page (TheDeathDragon/LiveTranslate) and run it: no admin rights needed.",
+  "On first launch download the speech models (about 230 MB), choosing ModelScope or Hugging Face.",
+  "Choose how to translate: enter an API key (DeepSeek is preset) or download a local llama.cpp model in one click.",
+  "Play a video, stream, game or voice chat: subtitles appear in the overlay.",
+  "Adjust the subtitle window: theme, colour scheme, font; for streams add the OBS browser source.",
+  "Optionally enable the microphone, browse transcript history (search, TXT/SRT/CSV export) and create Anki cards."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый (SenseVoice работает на CPU, GPU не нужен)",
+  "ram": "4 ГБ (рекомендуется 8 ГБ)",
+  "disk": "2 ГБ (модели речи ~230 МБ, локальный переводчик)",
+  "extra": "Интернет для моделей и API или локальная модель llama.cpp; права администратора не нужны; интерфейс английский",
+  "cpuEn": "Any x86-compatible (SenseVoice runs on CPU, no GPU needed)",
+  "ramEn": "4 GB (8 GB recommended)",
+  "diskEn": "2 GB (speech models ~230 MB, local translator)",
+  "extraEn": "Internet for models and APIs or a local llama.cpp model; no admin rights; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"896": {
+ "s": "AMWin-RP: Discord Rich Presence для нативной Windows-версии Apple Music (GPLv3), плюс скробблинг в Last.fm и ListenBrainz — трек виден в статусе Discord; живёт в системном трее; требует Windows 11 24H2 и сборку NoRuntime с .NET 10",
+ "f": [
+  "AMWin-RP (PKBeam/AMWin-RP) — бесплатный клиент с открытым кодом (GPLv3): «A Discord Rich Presence client for Apple Music's native Windows app. Also includes scrobbling for Last.FM and ListenBrainz».",
+  "Возможности (по README): показ текущей песни в статусе Discord; скробблинг прослушиваний в Last.fm и ListenBrainz; работа в фоне, значок в системном трее; двойной клик по значку открывает настройки — автозапуск, скробблинг, определение песни; по умолчанию статус виден, когда Apple Music открыто и музыка играет. Ограничения: нет офлайн-скробблов, а при виртуальных рабочих столах AMWin-RP и Apple Music должны быть на одном столе (особенность UI Automation).",
+  "AMWin-RichPresence-v1.6.3-x64-NoRuntime.zip (1.6.3, 10,3 МБ, Windows 11 24H2+ x64; есть и ARM64-сборка). Сборка NoRuntime требует установленного .NET 10 Desktop Runtime — без него приложение само предложит его скачать; без Runtime-сборки — обычная сборка. Нужна версия Apple Music из Microsoft Store; интерфейс английский."
+ ],
+ "g": [
+  "Установите Apple Music из Microsoft Store — без неё AMWin-RP не работает.",
+  "Скачайте архив со страницы релизов GitHub (PKBeam/AMWin-RP): для Intel/AMD — x64, для ARM — ARM64; если .NET 10 Desktop Runtime не установлен, приложение предложит его скачать.",
+  "Распакуйте архив и запустите .exe — приложение свернётся в системный трей.",
+  "Дважды щёлкните по значку в трее: в настройках включите автозапуск, скробблинг и при необходимости определение песни.",
+  "Откройте Apple Music и включите воспроизведение — трек появится в статусе Discord.",
+  "Для выхода правой кнопкой по значку в трее выберите Exit; помните, что офлайн-прослушивания не скробблятся."
+ ],
+ "es": "AMWin-RP: Discord Rich Presence for the native Windows Apple Music app (GPLv3), plus Last.fm and ListenBrainz scrobbling — the track shows in your Discord status; lives in the system tray; requires Windows 11 24H2 and a NoRuntime build needs .NET 10",
+ "ef": [
+  "AMWin-RP (PKBeam/AMWin-RP) is a free open-source (GPLv3) client: A Discord Rich Presence client for Apple Music's native Windows app. Also includes scrobbling for Last.FM and ListenBrainz.",
+  "Features (per README): shows the current song in your Discord status; scrobbles plays to Last.fm and ListenBrainz; runs in the background with a system tray icon; double-clicking the icon opens settings — run at startup, scrobbling, song detection; by default rich presence shows while Apple Music is open and playing. Limitations: no offline scrobbles, and with virtual desktops AMWin-RP and Apple Music must be on the same desktop (a UI Automation limitation).",
+  "AMWin-RichPresence-v1.6.3-x64-NoRuntime.zip (1.6.3, 10.3 MB, Windows 11 24H2+ x64; an ARM64 build exists too). The NoRuntime build needs the .NET 10 Desktop Runtime installed — the app prompts to download it if missing; otherwise use the regular build. Requires the Microsoft Store version of Apple Music; English UI."
+ ],
+ "eg": [
+  "Install Apple Music from the Microsoft Store: AMWin-RP will not work without it.",
+  "Download the archive from the GitHub releases page (PKBeam/AMWin-RP): x64 for Intel/AMD, ARM64 for ARM; if the .NET 10 Desktop Runtime is missing the app will offer to download it.",
+  "Unpack the archive and run the .exe: the app minimises to the system tray.",
+  "Double-click the tray icon: in the settings enable run at startup, scrobbling and song detection if needed.",
+  "Open Apple Music and start playing: the track appears in your Discord status.",
+  "To quit, right-click the tray icon and choose Exit; remember that offline listens are not scrobbled."
+ ],
+ "spec": {
+  "os": "Windows 11 24H2 или новее (x64 и ARM64)",
+  "bit": "x64 (есть ARM64-сборка)",
+  "cpu": "Любой x86-совместимый x64 или ARM64",
+  "ram": "300 МБ (рекомендуется 512 МБ)",
+  "disk": "100 МБ свободного места",
+  "extra": "Apple Music из Microsoft Store; Discord; .NET 10 Desktop Runtime для сборки NoRuntime; интерфейс английский",
+  "cpuEn": "Any x86-64 or ARM64 compatible",
+  "ramEn": "300 MB (512 MB recommended)",
+  "diskEn": "100 MB free space",
+  "extraEn": "Apple Music from the Microsoft Store; Discord; .NET 10 Desktop Runtime for the NoRuntime build; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"897": {
+ "s": "Pocket Sync: настольный компаньон для Analogue Pocket (Tauri) — браузер и установка ядер, резервные копии сохранений, управление save states, экспорт снимков GB Camera, исправленные и увеличенные скриншоты, автокопирование файлов на консоль",
+ "f": [
+  "Pocket Sync (neil-morrison44/pocket-sync) — бесплатное приложение с открытым кодом (лицензия в репозитории) для Windows, macOS и Linux, написанное на Tauri: «a GUI to do stuff with the Analogue Pocket» — то, что Wired назвал приложением, которое быстро и effortlessly наполняет microSD-карту консоли.",
+  "Возможности (по README): просмотр, настройка и установка ядер; экспорт исправленных и увеличенных скриншотов; резервное копирование и восстановление сохранений; быстрые ссылки на папки с играми; просмотр и массовое удаление save states; экспорт фото с Game Boy Camera; автоматическое копирование файлов на Pocket.",
+  "Pocket.Sync_7.3.0_x64-setup.exe (7.3.0, 12,9 МБ, Windows 10/11 x64). Карта microSD должна быть заранее инициализирована консолью; при установке Windows может показать предупреждение SmartScreen — нажмите «Подробнее → Выполнить в любом случае»; при первом подключении на карте создаётся файл pocket_sync.json; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте Pocket.Sync_7.3.0_x64-setup.exe со страницы релизов GitHub (neil-morrison44/pocket-sync) и установите; при предупреждении SmartScreen нажмите «Подробнее → Выполнить в любом случае».",
+  "Вставьте в Analogue Pocket инициализированную microSD-карту или подключите консоль.",
+  "Запустите Pocket Sync и нажмите «Connect to Pocket», укажите корневую папку карты (где лежат Assets, Cores, Saves).",
+  "Откройте раздел ядер: просмотрите, настройте и установите нужные — файлы скопируются на консоль автоматически.",
+  "Сделайте резервную копию сохранений; просматривайте, удаляйте лишние save states и экспортируйте фото GB Camera.",
+  "Экспортируйте исправленные и увеличенные скриншоты и пользуйтесь быстрыми ссылками на папки с играми."
+ ],
+ "es": "Pocket Sync: a desktop companion for the Analogue Pocket (Tauri) — browse and install cores, back up saves, manage save states, export GB Camera photos, corrected and upscaled screenshots, auto-copy files to the handheld",
+ "ef": [
+  "Pocket Sync (neil-morrison44/pocket-sync) is a free open-source (licence in repo) app for Windows, macOS and Linux built with Tauri: a GUI to do stuff with the Analogue Pocket — what Wired called an app that loads up a microSD card quickly and effortlessly.",
+  "Features (per README): browse, configure and install cores; export corrected and upscaled screenshots; back up and restore save files; quick links to open game folders; browse and bulk-delete save states; export Game Boy Camera photos; automatically copy files over to the Pocket.",
+  "Pocket.Sync_7.3.0_x64-setup.exe (7.3.0, 12.9 MB, Windows 10/11 x64). The SD card must have been initialised by the Pocket first; Windows SmartScreen may warn during install — click More info, Run anyway; on first connect the app creates pocket_sync.json on the card; English UI."
+ ],
+ "eg": [
+  "Download Pocket.Sync_7.3.0_x64-setup.exe from the GitHub releases page (neil-morrison44/pocket-sync) and install it; on a SmartScreen warning click More info, Run anyway.",
+  "Insert the microSD card initialised by your Analogue Pocket or plug in the handheld.",
+  "Run Pocket Sync and click Connect to Pocket; choose the card's root folder (the one with Assets, Cores, Saves).",
+  "Open the cores section: browse, configure and install the cores you need — files are copied to the handheld automatically.",
+  "Back up your saves; browse and delete unneeded save states and export GB Camera photos.",
+  "Export corrected and upscaled screenshots and use the quick links to game folders."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "300 МБ (рекомендуется 512 МБ)",
+  "disk": "150 МБ свободного места + карта Pocket",
+  "extra": "Analogue Pocket и microSD, инициализированная консолью; права администратора для установки; интерфейс английский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "300 MB (512 MB recommended)",
+  "diskEn": "150 MB free space + Pocket SD card",
+  "extraEn": "An Analogue Pocket and an SD card initialised by the handheld; admin rights for installation; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"898": {
+ "s": "Lightgallery Desktop: современный просмотрщик изображений на Electron — 20+ анимаций, анимированные миниатюры, зум и полноэкранный режим, автослайдшоу, перетаскивание мышью и навигация с клавиатуры; jpg, png, gif, webp",
+ "f": [
+  "Lightgallery Desktop (sachinchoolur/lightgallery-desktop) — бесплатный просмотрщик изображений с открытым кодом (лицензия в репозитории): «A modern, electron and nodejs based image viewer for Mac, Windows and Linux» на HTML, CSS, JavaScript, Chromium и Node.js.",
+  "Возможности (по README): более 20 встроенных анимаций; анимированные миниатюры (включаются в настройках); зум и полноэкранный режим — двойной клик показывает изображение в реальном размере; навигация перетаскиванием мыши и стрелками клавиатуры; нумерация слайдов; автопоказ слайдшоу; форматы jpg, png, gif и webp; высокая настраиваемость.",
+  "В релизе 0.1.1 (35,5 МБ) приложен архив lightgallery_0.1.1.dmg-mac.zip — это сборка для macOS; готового Windows-установщика в релизе нет, на Windows приложение собирают из исходников (Node.js и Electron, по README). Интерфейс английский."
+ ],
+ "g": [
+  "Учтите: в релизе 0.1.1 для Windows готовой сборки нет — приложен только .dmg для macOS.",
+  "Для сборки на Windows установите Node.js (LTS) и Git.",
+  "Склонируйте репозиторий: git clone https://github.com/sachinchoolur/lightgallery-desktop",
+  "Перейдите в папку проекта и установите зависимости: npm install.",
+  "Соберите и запустите приложение командами из package.json (build/start — см. README).",
+  "Откройте папку с изображениями, включите анимированные миниатюры и автопоказ в настройках; листайте мышью или стрелками."
+ ],
+ "es": "Lightgallery Desktop: a modern Electron image viewer — 20+ animations, animated thumbnails, zoom and fullscreen, auto slideshow, mouse drag and keyboard navigation; jpg, png, gif, webp",
+ "ef": [
+  "Lightgallery Desktop (sachinchoolur/lightgallery-desktop) is a free open-source (licence in repo) image viewer: A modern, electron and nodejs based image viewer for Mac, Windows and Linux, built with HTML, CSS, JavaScript, Chromium and Node.js.",
+  "Features (per README): 20+ built-in animations; animated thumbnails (enabled in settings); zoom and fullscreen — double-click shows the image at actual size; navigation by mouse drag and keyboard arrows; pagers; auto slideshow; jpg, png, gif and webp formats; highly customisable.",
+  "The 0.1.1 release (35.5 MB) ships lightgallery_0.1.1.dmg-mac.zip — a macOS build; there is no ready Windows installer in that release, on Windows the app is built from source (Node.js and Electron, per README). English UI."
+ ],
+ "eg": [
+  "Note: the 0.1.1 release has no ready Windows build — only a macOS .dmg is attached.",
+  "To build on Windows install Node.js (LTS) and Git.",
+  "Clone the repository: git clone https://github.com/sachinchoolur/lightgallery-desktop",
+  "Enter the project folder and install dependencies: npm install.",
+  "Build and start the app with the scripts from package.json (build/start — see README).",
+  "Open a folder of images, enable animated thumbnails and auto slideshow in settings; browse with the mouse or arrow keys."
+ ],
+ "spec": {
+  "os": "В релизе 0.1.1 — сборка для macOS; на Windows — сборка из исходников (Electron, Node.js)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый x64",
+  "ram": "4 ГБ (Electron)",
+  "disk": "300 МБ + место под зависимости сборки",
+  "extra": "Для Windows нужна самостоятельная сборка из исходников на Node.js и Electron (по README); интерфейс английский",
+  "cpuEn": "Any x86-64 compatible",
+  "ramEn": "4 GB (Electron)",
+  "diskEn": "300 MB + room for build dependencies",
+  "extraEn": "On Windows a self-built bundle from source with Node.js and Electron is required (per README); English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"899": {
+ "s": "Zulip Desktop: официальный настольный клиент Zulip для Windows (Apache-2.0) — несколько организаций в одном окне, уведомления с ответом прямо из них, иконка в трее, многоязычная проверка орфографии, автообновления",
+ "f": [
+  "Zulip Desktop (zulip/zulip-desktop) — официальный настольный клиент мессенджера Zulip с открытым кодом (Apache-2.0) для Windows, macOS и Linux: «Desktop client for Zulip».",
+  "Возможности (по README): вход в несколько организаций одновременно; настольные уведомления со встроенным ответом прямо из уведомления; интеграция с системным треем; многоязычная проверка орфографии; автоматические обновления. Клиент использует во многом тот же код, что и веб-версия Zulip, поэтому его интерфейс привычен пользователям веба.",
+  "Zulip-5.14.3-x64.msi (5.14.3, 123 МБ, Windows 10/11 x64). Права администратора для установки MSI; нужен аккаунт в любой организации Zulip и доступ в интернет; интерфейс английский (языки интерфейса — как в веб-версии Zulip)."
+ ],
+ "g": [
+  "Скачайте Zulip-5.14.3-x64.msi со страницы релизов GitHub (zulip/zulip-desktop) или по ссылке из официального руководства по установке на zulip.com.",
+  "Запустите установщик и подтвердите запрос администратора.",
+  "Откройте Zulip Desktop и войдите в свою организацию (адрес сервера, email и пароль или SSO).",
+  "При необходимости добавьте другие организации через меню выбора организаций.",
+  "Разрешите уведомления Windows и включите ответ прямо из уведомлений.",
+  "В настройках включите проверку орфографии и автозапуск; обновления приходят автоматически."
+ ],
+ "es": "Zulip Desktop: the official Zulip desktop client for Windows (Apache-2.0) — several organisations in one window, notifications with inline reply, tray icon, multi-language spell checker, automatic updates",
+ "ef": [
+  "Zulip Desktop (zulip/zulip-desktop) is the official open-source (Apache-2.0) desktop client for the Zulip messenger on Windows, macOS and Linux: Desktop client for Zulip.",
+  "Features (per README): sign in to multiple organisations at once; desktop notifications with inline reply right from the notification; system tray integration; multi-language spell checker; automatic updates. The client shares most of its code with the Zulip web app, so web users will find the interface familiar.",
+  "Zulip-5.14.3-x64.msi (5.14.3, 123 MB, Windows 10/11 x64). Admin rights for the MSI installer; an account in a Zulip organisation and internet access are required; English UI (interface languages follow the Zulip web app)."
+ ],
+ "eg": [
+  "Download Zulip-5.14.3-x64.msi from the GitHub releases page (zulip/zulip-desktop) or via the official install guide on zulip.com.",
+  "Run the installer and confirm the administrator prompt.",
+  "Open Zulip Desktop and sign in to your organisation (server address, email and password or SSO).",
+  "Add more organisations via the organisation switcher if needed.",
+  "Allow Windows notifications and use inline reply right from a notification.",
+  "Enable the spell checker and autostart in settings; updates arrive automatically."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "300 МБ (рекомендуется 512 МБ)",
+  "disk": "300 МБ свободного места",
+  "extra": "Аккаунт в любой организации Zulip; интернет; права администратора для установки MSI; интерфейс английский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "300 MB (512 MB recommended)",
+  "diskEn": "300 MB free space",
+  "extraEn": "An account in any Zulip organisation; internet; admin rights for the MSI installer; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"900": {
+ "s": "Stuttometer: диагностика микролагов, равномерности кадров и звуковых сбоев в играх и медиа через Event Tracing for Windows (ETW) — работает в фоне и сохраняет доказательства сбоя к моменту, когда он произошёл; без внедрения DLL и чтения памяти игр",
+ "f": [
+  "Stuttometer (xdr0p/stuttometer) — бесплатный инструмент с открытым кодом (лицензия в репозитории): «Real-time micro-stutter, frame pacing, and audio-glitch diagnosis for Windows games and media apps via Event Tracing for Windows (ETW)».",
+  "Зачем нужен (по README): обычный способ искать лаги — записать системный трейс WPR (xperf) и потом ковырять гигабайтные .etl-файлы; Stuttometer работает в фоне, и когда случается лаг, доказательства уже собраны. Требуются права администратора, потому что Windows открывает сессию ETW уровня ядра для наблюдения за DPC/ISR драйверов, дисковым вводом-выводом, переключениями потоков и GPU-флипами. Чего программа не делает: без внедрения DLL, без чтения памяти игры, без хуков античитов и без сетевой телеметрии — всё остаётся на ПК. Встроен бенчмарк сессий и необязательный OSD, не перехватывающий ввод.",
+  "stuttometer_gui.exe (0.16.2, 1,75 МБ, Windows 10/11 x64). Неподписанный exe может вызвать предупреждение SmartScreen — нажмите «Подробнее → Выполнить в любом случае»; для сборки из исходников есть CMake; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте zip со страницы релизов GitHub (xdr0p/stuttometer) и распакуйте в отдельную папку.",
+  "Запустите stuttometer_gui.exe и согласитесь на запрос прав администратора (нужны для ETW-сессии ядра); при предупреждении SmartScreen нажмите «Подробнее → Выполнить в любом случае».",
+  "Оставьте Stuttometer работать в фоне и играйте как обычно.",
+  "Когда почувствуете лаг или звуковой сбой, откройте окно программы и посмотрите зафиксированные события: DPC/ISR, дисковый ввод-вывод, переключения потоков, GPU-флипы.",
+  "При желании включите необязательный диагностический OSD и бенчмарк сессии.",
+  "Используйте отчёт, чтобы понять источник лагов — драйвер, диск, питание или сама игра."
+ ],
+ "es": "Stuttometer: diagnoses micro-stutter, frame pacing and audio glitches in games and media apps via Event Tracing for Windows (ETW) — runs in the background and keeps the evidence when a glitch happens; no DLL injection, no game memory reading",
+ "ef": [
+  "Stuttometer (xdr0p/stuttometer) is a free open-source (licence in repo) tool: Real-time micro-stutter, frame pacing, and audio-glitch diagnosis for Windows games and media apps via Event Tracing for Windows (ETW).",
+  "Why it exists (per README): the usual way to chase stutter is to record a full WPR (xperf) trace and dig through multi-gigabyte .etl files afterwards; Stuttometer runs in the background so the evidence is already captured when a stutter happens. It needs admin rights because Windows requires them to open a kernel-level ETW session that observes driver DPC/ISR spikes, disk I/O, thread context switches and GPU flips. What it does not do: no DLL injection, no reading game memory, no anti-cheat hooks and zero background network telemetry — everything stays on your PC. It includes session benchmarking and an optional non-activating diagnostic OSD.",
+  "stuttometer_gui.exe (0.16.2, 1.75 MB, Windows 10/11 x64). SmartScreen may warn on unsigned binaries — click More info, Run anyway; CMake build from source is available; English UI."
+ ],
+ "eg": [
+  "Download the zip from the GitHub releases page (xdr0p/stuttometer) and unpack it into a separate folder.",
+  "Run stuttometer_gui.exe and accept the administrator prompt (needed for the kernel ETW session); on a SmartScreen warning click More info, Run anyway.",
+  "Leave Stuttometer running in the background and play as usual.",
+  "When you feel a stutter or audio glitch, open the app window and inspect the captured events: DPC/ISR, disk I/O, thread context switches, GPU flips.",
+  "Optionally enable the diagnostic OSD and session benchmark.",
+  "Use the report to pinpoint the cause: a driver, the disk, power or the game itself."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "200 МБ (рекомендуется 512 МБ)",
+  "disk": "50 МБ свободного места",
+  "extra": "Права администратора (ETW-сессия ядра); SmartScreen предупредит о неподписанном exe; интерфейс английский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "200 MB (512 MB recommended)",
+  "diskEn": "50 MB free space",
+  "extraEn": "Admin rights (kernel ETW session); SmartScreen warns about the unsigned exe; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"901": {
+ "s": "OpenBCI GUI: официальный интерфейс для устройств OpenBCI (Cyton, Ganglion и др.) — визуализация сигналов ЭЭГ и других биопотенциалов, фильтрация в реальном времени, запись и потоковая передача данных в свои приложения (например, MATLAB)",
+ "f": [
+  "OpenBCI GUI (OpenBCI/OpenBCI_GUI) — официальный интерфейс с открытым кодом (лицензия в репозитории): «Provide a stable and powerful interface for any OpenBCI device» — визуализация мозговых волн и других сигналов с плат OpenBCI.",
+  "Возможности (по README): владельцы OpenBCI хотят видеть свои сигналы, исследователи, энтузиасты и студенты — сразу получать данные после покупки устройства; интерфейс работает на Windows, macOS и Linux; фильтрация входящих данных в реальном времени; своих экспериментов ради можно повторять исследования; инструмент избавляет от возни с установкой зависимостей для Cyton и Ganglion; данные можно передавать в собственные приложения, например MATLAB.",
+  "openbcigui_v6.0.0-beta.1_windows64.zip (6.0.0-beta.1, 250 МБ, Windows 10/11 x64). Это бета-версия 6.0; для съёма данных нужно устройство OpenBCI (Cyton, Ganglion и др.); архив распаковывается и запускается без установки; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте openbcigui_v6.0.0-beta.1_windows64.zip со страницы релизов GitHub (OpenBCI/OpenBCI_GUI) и распакуйте.",
+  "Подключите плату OpenBCI: Cyton — через USB-донгл, Ganglion — по Bluetooth (см. README).",
+  "Запустите OpenBCI_GUI.exe из распакованной папки.",
+  "В окне настройки выберите тип платы, число каналов, частоту дискретизации и порт подключения.",
+  "Запустите поток данных и настройте фильтры, графики и временные окна.",
+  "Записывайте данные в файл или настройте потоковое вещание в своё приложение (например, MATLAB)."
+ ],
+ "es": "OpenBCI GUI: the official interface for OpenBCI devices (Cyton, Ganglion and others) — EEG and other biopotential visualisation, real-time filtering, recording and streaming data into your own apps (for example MATLAB)",
+ "ef": [
+  "OpenBCI GUI (OpenBCI/OpenBCI_GUI) is the official open-source (licence in repo) interface: Provide a stable and powerful interface for any OpenBCI device — visualise brainwaves and other signals from OpenBCI boards.",
+  "Features (per README): device owners want to visualise their brainwaves; researchers, enthusiasts and students want data as soon as the device arrives; the GUI runs on Windows, macOS and Linux; incoming data is filtered in real time; users can repeat state-of-the-art research at home; the tool removes the pain of installing prerequisites for Cyton and Ganglion; data can be streamed into custom applications such as MATLAB.",
+  "openbcigui_v6.0.0-beta.1_windows64.zip (6.0.0-beta.1, 250 MB, Windows 10/11 x64). This is the 6.0 beta; an OpenBCI device (Cyton, Ganglion and others) is needed to acquire data; unpack and run, no installation; English UI."
+ ],
+ "eg": [
+  "Download openbcigui_v6.0.0-beta.1_windows64.zip from the GitHub releases page (OpenBCI/OpenBCI_GUI) and unpack it.",
+  "Connect your OpenBCI board: Cyton via the USB dongle, Ganglion over Bluetooth (see README).",
+  "Run OpenBCI_GUI.exe from the unpacked folder.",
+  "In the setup screen choose the board type, channel count, sample rate and connection port.",
+  "Start the data stream and configure filters, charts and time windows.",
+  "Record data to a file or set up streaming into your own app (for example MATLAB)."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "2 ГБ (рекомендуется 4 ГБ)",
+  "disk": "600 МБ свободного места",
+  "extra": "Устройство OpenBCI (Cyton, Ganglion и др.) для съёма данных; USB-донгл или Bluetooth; интерфейс английский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "2 GB (4 GB recommended)",
+  "diskEn": "600 MB free space",
+  "extraEn": "An OpenBCI device (Cyton, Ganglion, etc.) to acquire data; a USB dongle or Bluetooth; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"902": {
+ "s": "Windows Virtual Desktop Helper: лёгкое приложение для виртуальных рабочих столов Windows 11 (Rust) — показывает номер и имя рабочего стола, переключение кликом по значку в трее, свои горячие клавиши, быстрый переход между двумя последними столами, цифры и F-клавиши для перехода к номеру",
+ "f": [
+  "Windows Virtual Desktop Helper (dankrusi/WindowsVirtualDesktopHelper) — бесплатное приложение с открытым кодом (лицензия в репозитории): «Simple and lightweight app to help with Virtual Desktops for Windows 11», написано на Rust — лёгкое нативное приложение в трее и современный интерфейс настроек.",
+  "Возможности (по README): показывает номер рабочего стола в области уведомлений, а имя — при переключении и в постоянном оверлее; переход к предыдущему и следующему столу кликом по значкам в трее; показ начальной буквы стола; собственные горячие клавиши для действий с виртуальными столами; прыжок между двумя последними использованными столами по настраиваемой клавише; переход к номеру стола цифрами, цифрами нампада или функциональными клавишами; настройки со светлой и тёмной темами, записью сочетаний и живым предпросмотром оверлея; восстановление после перезапуска Проводника; автозапуск с Windows.",
+  "WindowsVirtualDesktopHelper.Executable.v3.0.2.zip (3.0.2, 1020 КБ, Windows 10/11 x64; отдельно приложена x86-сборка). Установка не требуется — распаковать и запустить; также есть версия в Microsoft Store; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте WindowsVirtualDesktopHelper.Executable.v3.0.2.zip (для x86 — .x86.zip) со страницы релизов GitHub (dankrusi/WindowsVirtualDesktopHelper) и распакуйте.",
+  "Запустите exe — приложение появится в системном трее рядом с часами.",
+  "Включите показ номера или начальной буквы рабочего стола в области уведомлений.",
+  "Откройте настройки: выберите светлую или тёмную тему, запишите горячие клавиши для действий со столами.",
+  "Настройте переход между двумя последними столами и переход к номеру цифрами или F-клавишами.",
+  "Включите автозапуск с Windows; история столов переживёт перезапуск Проводника."
+ ],
+ "es": "Windows Virtual Desktop Helper: a lightweight virtual desktop companion for Windows 11 (Rust) — shows the desktop number and name, switches by clicking the tray icon, custom hotkeys, jumps between the two most recent desktops, digits and F-keys to jump to a desktop number",
+ "ef": [
+  "Windows Virtual Desktop Helper (dankrusi/WindowsVirtualDesktopHelper) is a free open-source (licence in repo) app: Simple and lightweight app to help with Virtual Desktops for Windows 11, built in Rust as a lightweight native tray app with a modern Settings interface.",
+  "Features (per README): shows the desktop number in the notification area and the desktop name when switching and in a permanent status overlay; jump to the previous or next desktop by clicking tray icons; show the desktop initial; custom hotkeys for virtual desktop actions; jump between the two most recently used desktops with a configurable hotkey; jump to desktop numbers with keyboard digits, numpad digits or function keys; settings with light and dark themes, shortcut recording and live overlay previews; recovers after Windows Explorer restarts; autostart with Windows.",
+  "WindowsVirtualDesktopHelper.Executable.v3.0.2.zip (3.0.2, 1020 KB, Windows 10/11 x64; an x86 build is attached separately). No installation: unpack and run; also available in the Microsoft Store; English UI."
+ ],
+ "eg": [
+  "Download WindowsVirtualDesktopHelper.Executable.v3.0.2.zip (or the .x86.zip) from the GitHub releases page (dankrusi/WindowsVirtualDesktopHelper) and unpack it.",
+  "Run the exe: the app appears in the system tray next to the clock.",
+  "Enable the desktop number or initial in the notification area.",
+  "Open the settings: pick the light or dark theme and record hotkeys for desktop actions.",
+  "Set up jumping between the two most recent desktops and jumping to a number with digits or F-keys.",
+  "Enable autostart with Windows; the desktop history survives Explorer restarts."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; есть x86-сборка)",
+  "bit": "x64 / x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "100 МБ свободной памяти",
+  "disk": "10 МБ свободного места",
+  "extra": "Установка и права администратора не нужны; интерфейс английский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "100 MB of free memory",
+  "diskEn": "10 MB free space",
+  "extraEn": "No installation or admin rights; English UI"
+ },
+ "shot": {"action": "keep"}
+}
+}

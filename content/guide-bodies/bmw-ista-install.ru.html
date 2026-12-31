@@ -1,0 +1,44 @@
+<h2>Что подготовить до установки</h2>
+<table>
+<tr><th>Пункт</th><th>Минимум</th><th>Зачем</th></tr>
+<tr><td>Windows</td><td>10/11 x64 Pro</td><td>на Home-сборках службы ISTA чаще не стартуют</td></tr>
+<tr><td>ОЗУ</td><td>8 ГБ</td><td>ISTA+ держит базу PSdZData в памяти</td></tr>
+<tr><td>Место на диске C:</td><td>300 ГБ (диагностика) / 450 ГБ (полная)</td><td>инсталлятор распаковывает временные файлы только на C:</td></tr>
+<tr><td>7-Zip</td><td>свежая версия</td><td>многотомные архивы PSdZData другие архиваторы собирают с ошибками</td></tr>
+<tr><td>Компоненты</td><td>.NET, VCRedist x86 и x64, Java — из папки Windows дистрибутива</td><td>без них ISTAGUI.exe молча не стартует</td></tr>
+<tr><td>Адаптер</td><td>ENET (F/G-серия), K+DCAN (E-серия), ICOM</td><td>тип подключения переключается утилитой из папки tool</td></tr>
+</table>
+<div class="warn"><b>Ставите ISTA поверх старой?</b> Сначала вычистите предыдущую версию целиком: папки <code>C:\Program Files\BMW</code>, <code>C:\ProgramData\BMW</code>, <code>C:\EC-APPS\ISTA</code>, <code>C:\ISTA</code>, <code>C:\Users\&lt;имя&gt;\AppData\Roaming\ISTA</code> и ветки реестра <code>HKLM\SOFTWARE\WOW6432Node\BMW</code>, <code>HKLM\SOFTWARE\WOW6432Node\BMWGroup</code>, <code>HKLM\SOFTWARE\BMW</code>, <code>HKLM\SOFTWARE\BMWGroup</code>. Две ISTA рядом — это «слёт» лицензии и ошибки инициализации базы.</div>
+<h2>Установка по шагам</h2>
+<div class="gsteps">
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">1</span><b>Распакуйте дистрибутив и поставьте компоненты из папки Windows</b></div>
+<p>Архив ISTA распаковывайте 7-Zip на короткий путь без кириллицы и пробелов: <code>C:\EC-APPS</code> (портативные сборки 4.57.x). Для сборок 4.6x запускайте <code>BMW ISTA+ Standalone.exe</code> — он развернёт ISTA в <code>C:\Program Files\BMW\ISPI\TRIC\ISTA</code>. Перед этим из папки <code>Windows</code> дистрибутива установите все .NET и VCRedist x86/x64. Сама установка идёт до 2–3 часов, не прерывайте её.</p></div>
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">2</span><b>Добавьте папку ISTA в исключения Защитника Windows</b></div>
+<p>Сразу после установки внесите <code>C:\Program Files\BMW</code> (или <code>C:\EC-APPS</code>) в исключения Windows Defender, иначе при первом запуске он удалит DLL из папки Testmodule. На этом этапе ISTA уже работает в режиме диагностики — PSdZData Lite для этого не нужна.</p></div>
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">3</span><b>Полная версия: распакуйте PSdZData full в папку data_swi</b></div>
+<p>Для программирования распакуйте архив PSdZData (томы .001, .002… строго по порядку, через 7-Zip) в <code>C:\Program Files\BMW\ISPI\TRIC\ISTA\PSdZ\data_swi</code>, а для портативной 4.57.x — в <code>C:\EC-APPS\ISTA\PSdZ\data_swi</code>. Версия PSdZData обязана совпадать с версией ISTA: сверьтесь с таблицей в <a href="bmw-psdzdata-esys-ista-compat.html">гайде по PSdZData и I-Step</a>.</p></div>
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">4</span><b>База на другом диске: символическая ссылка mklink</b></div>
+<p>450 ГБ на диске C: есть не у всех. Положите базу куда удобно и свяжите её с ISTA командой из командной строки, запущенной от администратора:</p>
+<p><code>mklink /D "C:\EC-APPS\ISTA\PSdZ\data_swi\psdzdata" "C:\EC-APPS\PSDZ\data"</code></p>
+<p>Первым аргументом идёт путь, который ждёт ISTA, вторым — реальное расположение базы.</p>
+<figure class="gfig"><img src="img/guides/bmw-ista-install/mklink-psdz.jpg" alt="Командная строка от администратора: команда mklink /D для папки psdzdata и сообщение о созданной символической ссылке"><figcaption><b>Командная строка от администратора:</b> mklink /D связывает папку psdzdata внутри ISTA с базой, лежащей на другом пути. Строка «символическая ссылка создана» подтверждает, что всё получилось.</figcaption></figure></div>
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">5</span><b>Русский интерфейс: база SQLiteDBs_ru-RU</b></div>
+<p>Распакуйте архив русской базы <code>SQLiteDBs_ru-RU_&lt;версия&gt;</code> с заменой файлов в <code>C:\EC-APPS\ISTA\SQLiteDBs</code> (или <code>C:\Program Files\BMW\ISPI\TRIC\ISTA\SQLiteDBs</code>), запустите ISTA от администратора и переключите язык в Administration → Client settings. Там же, на вкладке Dealer data, видно здоровье установки: марки BMW PKW / MINI / Rolls-Royce и License state: True.</p>
+<figure class="gfig"><img src="img/guides/bmw-ista-install/ista-pack.jpg" alt="ISTA+ 4.57.30: окно Administration, вкладка Dealer data, лицензия активна, марки BMW, MINI, Rolls-Royce"><figcaption><b>ISTA+ 4.57.30, Administration → Dealer data:</b> лицензия активна (License state: True), подключены марки BMW, MINI и Rolls-Royce — так выглядит здоровая установка после русификации.</figcaption></figure></div>
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">6</span><b>K+DCAN: переключите интерфейс и настройте COM-порт</b></div>
+<p>Для E-серии с K+DCAN перед запуском ISTA откройте <code>C:\EC-APPS\ISTA\tool</code> и запустите <code>Switch ICOM-ENET or DCAN (com3)</code>, нажмите любую клавишу в открывшемся окне. Затем в Диспетчере устройств для «USB Serial Port (COM3)» откройте Port Settings → Advanced: COM Port Number = COM3, а в блоке BM Options поставьте Latency Timer (msec) = 1. Для возврата на ICOM/ENET запустите переключатель повторно.</p>
+<figure class="gfig"><img src="img/guides/bmw-ista-install/dcan-switch.jpg" alt="Шесть кадров настройки: диспетчер устройств, свойства USB Serial Port COM3, Advanced Settings, Latency Timer 1 мс"><figcaption><b>Настройка K+DCAN по кадрам:</b> Диспетчер устройств → свойства USB Serial Port (COM3) → Port Settings → Advanced → COM3 и Latency Timer 1 мсек → OK. Без latency 1 мс ISTA адаптер «не видит».</figcaption></figure></div>
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">7</span><b>Установка на внешний диск: обход ошибки распаковки</b></div>
+<p>Инсталлятор пишет временные файлы на C:. Если места мало, установка падает с ошибкой, где указан путь вида <code>C:\Users\&lt;имя&gt;\AppData\Roaming\BMW Group\BMW Group ISTA 4.61.30.33676</code>. Создайте пустую папку <code>BMW Group</code> в AppData\Roaming, папку под ISTA на другом диске (например <code>D:\BMW Group</code>) и свяжите их командой <code>mklink /D "C:\Users\&lt;имя&gt;\AppData\Roaming\BMW Group\BMW Group ISTA 4.61.30.33676" "D:\BMW Group"</code> — номер версии в имени папки берите строго из текста ошибки. После этого запускайте инсталлятор и выбирайте внешний диск.</p>
+<p>Нюанс: с внешнего диска ISTA работает с ICOM и ENET, но K+DCAN отваливается. Чинится правкой файла реестра ediabas в папке <code>&lt;диск&gt;:\BMW\ISPI\TRIC\ISTA\Tools</code>: оба параметра <code>BMW.Rheingold.ISTAGUI.BinPathModifications</code> и <code>BMW.Rheingold.ISTAGUI.EdiabasIDESBinPathModifications</code> должны указывать на <code>&lt;буква&gt;:\\BMW\\ISPI\\TRIC\\ISTA\\EdiabasLib</code>.</p></div>
+</div>
+<h2 id="trouble">Частые ошибки и что с ними делать</h2>
+<table>
+<tr><th>Симптом</th><th>Причина</th><th>Решение</th></tr>
+<tr><td>Ошибка установки с путём AppData\Roaming\BMW Group\…</td><td>на C: не хватает места под временные файлы</td><td>mklink папки с номером версии на другой диск (шаг 7)</td></tr>
+<tr><td>ISTA стартует и сразу закрывается</td><td>Defender удалил DLL из папки Testmodule</td><td>добавить папку в исключения и вернуть DLL ABL_GES_AG6100_DEMAND_QUERY из комплекта</td></tr>
+<tr><td>«No suitable connection» с K+DCAN</td><td>интерфейс не переключён или latency не 1 мс</td><td>Switch ICOM-ENET or DCAN + COM3, Latency Timer 1 (шаг 6)</td></tr>
+<tr><td>Программирование серое, нет списка I-Step</td><td>PSdZData не той версии или лежит не в data_swi</td><td>сверить версии по таблице совместимости и распаковать в data_swi</td></tr>
+<tr><td>Интерфейс остался английским</td><td>SQLiteDBs положены не в ту папку</td><td>путь …\ISTA\SQLiteDBs, замена файлов, запуск от администратора</td></tr>
+</table>
+<div class="note">Дистрибутивы ISTA+ и ISTA-P берите в <a href="../prog/2-bmw-ista-rheingold.html">каталоге SOFTBASE</a>. Если что-то не встало по этой инструкции — пишите в Telegram <a href="https://t.me/Igorjan29">@Igorjan29</a>, разберёмся вместе.</div>

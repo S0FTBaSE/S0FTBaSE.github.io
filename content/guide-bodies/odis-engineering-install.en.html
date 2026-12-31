@@ -1,0 +1,35 @@
+<h2>How ODIS Engineering differs from Service</h2>
+<p>ODIS Engineering (ODIS-E) is the engineering shell: adaptation channel coding, ECU flashing and direct work with ODX projects. It installs next to ODIS Service but into its own folder with its own PostSetup. Requirements are the same: Windows 10/11 x64, Java 8 x64, 60 GB free, a VAS5054A or J2534 adapter.</p>
+<div class="warn">Do not install ODIS-E over the ODIS Service folder and do not change the install path: the installer expects <code>C:\Program Files (x86)\Offboard_Diagnostic_Information_System_Engineering</code>. The two programs coexist fine as long as the paths are not mixed up.</div>
+<h2>Installation step by step</h2>
+<div class="gsteps">
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">1</span><b>Installer, licence and the Arialuni font</b></div>
+<p>Run <code>OffboardDiagSetup-Engineering_*.exe</code> from the 01.Setup folder as administrator, keep the default path, and point the licence request at the file from the distribution folder. Right after installation install the <code>Arialuni.ttf</code> font from the same folder (right-click → Install): without it block names and merk texts render as squares.</p></div>
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">2</span><b>Replace the launcher in the Engineering folder</b></div>
+<p>Copy <code>OffboardDiagLauncher.exe</code> from the distribution folder into <code>C:\Program Files (x86)\Offboard_Diagnostic_Information_System_Engineering</code> with replacement — otherwise startup ends in a licence error on the splash.</p></div>
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">3</span><b>PostSetup: point it at the mounted image root</b></div>
+<p>Mount the PostSetup ISO for Engineering and launch ODIS-E from the shortcut. In the “Configuration data input” window press “Select local directory…” and choose the root of the mounted drive (the URL shows <code>file:///G:/</code>) — the engineering build may have no update subfolder. Tick the same four languages: DE, GB, US, RU.</p>
+<figure class="gfig"><img src="img/guides/odis-engineering-install/e-postsetup.jpg" alt="ODIS Engineering PostSetup configuration data input window with URL file:///G:/ and the Select local directory button"><figcaption><b>ODIS-E PostSetup:</b> the URL field holds the mounted image root. The hint text is honest: without brand- and language-dependent components the installation is not complete.</figcaption></figure></div>
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">4</span><b>Mount Projects and switch the interface to Russian</b></div>
+<p>After the update mount the Projects image (brand database). In ODIS-E press the Admin button top right, on the General tab → Language pick «русский (RU)» and press Save. The interface and the Configuration menu become Russian.</p>
+<figure class="gfig"><img src="img/guides/odis-engineering-install/e-admin-lang.jpg" alt="ODIS Engineering 6.6.1 Admin mode, General tab, Language item with Russian selected and Resetting, Discard, Save buttons"><figcaption><b>Admin → General → Language:</b> «русский (RU)» selected, the Diagnosis/Admin mode switch visible on the right. Do not forget Save or the language reverts after restart.</figcaption></figure></div>
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">5</span><b>Fill in the ODX index files per brand</b></div>
+<p>Still in Admin, open “Diagnostic data”. Set the “ODX projects” switch to Engineering and enter the paths to the index files on the mounted Projects drive into “ODX update index file 1–5”: <code>G:\AU\ODXUpdate.xml</code>, <code>G:\LB\ODXUpdate.xml</code>, <code>G:\SE\ODXUpdate.xml</code>, <code>G:\SK\ODXUpdate.xml</code>, <code>G:\VW\ODXUpdate.xml</code>. Press Save.</p>
+<figure class="gfig"><img src="img/guides/odis-engineering-install/e-odx-index.jpg" alt="ODIS Engineering diagnostic data section with the ODX projects switch on Engineering and five ODXUpdate.xml index files per brand"><figcaption><b>Diagnostic data:</b> the “Engineering” radio and five ODXUpdate.xml index files (Audi, Lamborghini, Seat, Skoda, VW). Empty fields mean those brands never update.</figcaption></figure></div>
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">6</span><b>Run the ODX update for all brands</b></div>
+<p>In the right-hand “Configuration” panel choose “ODX update”. In the window that opens expand the tabs and tick ALL brands manually: only Audi is selected by default. Press Start and wait for the package import and the ODIS-E restart — the longest part, up to an hour on an HDD.</p>
+<figure class="gfig"><img src="img/guides/odis-engineering-install/e-config-menu.jpg" alt="ODIS Engineering right Configuration panel with the ODX update item highlighted next to the same index files"><figcaption><b>“Configuration” panel:</b> the “ODX update” item highlighted — this is where the brand project import from the Projects drive starts.</figcaption></figure></div>
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">7</span><b>Disable software validation for flashing</b></div>
+<p>Final touch: Admin → “Functions configuration” → “Flashing” and untick “Activate software validation”. With it on, ODIS-E refuses to write software into blocks outside the dealer perimeter. After a restart the program is ready for coding and flashing.</p></div>
+</div>
+<h2 id="trouble">Common errors and how to fix them</h2>
+<table>
+<tr><th>Symptom</th><th>Cause</th><th>Fix</th></tr>
+<tr><td>Squares instead of text in block names</td><td>Arialuni.ttf font not installed</td><td>install the font from the distribution folder (step 1)</td></tr>
+<tr><td>ODX update ran but only Audi appeared</td><td>one brand ticked in the update window</td><td>expand tabs and tick all brands (step 6)</td></tr>
+<tr><td>Index files rejected</td><td>radio left on “Service” instead of Engineering</td><td>switch ODX projects to Engineering (step 5)</td></tr>
+<tr><td>Header shows “No hardware available”</td><td>adapter not connected or interface not selected</td><td>connect VAS5054/J2534, check Admin → Connections</td></tr>
+<tr><td>Flashing blocked by software validation</td><td>“Activate software validation” still on</td><td>untick it (step 7)</td></tr>
+<tr><td>Licence error on splash</td><td>OffboardDiagLauncher.exe not replaced</td><td>copy with replacement into the Engineering folder (step 2)</td></tr>
+</table>
+<div class="note">Get the ODIS Engineering kit with PostSetup and Projects from the <a href="../prog/6-odis-engineering.html">SOFTBASE catalog</a>, and flashing practice in the <a href="odis-coding-flashing.html">VAG coding and flashing guide</a>. Questions — Telegram <a href="https://t.me/Igorjan29">@Igorjan29</a>.</div>

@@ -1,0 +1,362 @@
+{
+"1119": {
+ "s": "ESET NOD32 Антивирус 20.0.7.0 (ESET): быстрый антивирус с облачными технологиями — обнаружение угроз в реальном времени, защита почты, браузеров и съёмных носителей, проверка по требованию и низкая нагрузка на систему; пробная версия, затем платная лицензия; 88,9 МБ",
+ "f": [
+  "ESET NOD32 Антивирус — самостоятельный антивирус словацкой компании ESET: славится быстрым сканером, бережным отношением к ресурсам ПК и высокими оценками в независимых тестах. Использует сигнатурный анализ, эвристику и облачную систему ESET LiveGrid, поэтому ловит как известные, так и новые угрозы без постоянных «тяжёлых» полных проверок.",
+  "Возможности: защита в реальном времени (файловая, веб- и почтовая), блокировка фишинговых и вредоносных сайтов, защита от эксплойтов и скриптовых атак, проверка съёмных USB-носителей, анализ поведения программ, «Игровой режим», планировщик проверок, карантин, карантинная отправка подозрительных файлов в лабораторию ESET, защита персональных данных (ESET LiveGuard в новых версиях), удалённое управление через ESET HOME; есть отдельная версия ESET Internet Security с файрволом и родительским контролем.",
+  "Лицензия и нюансы: в каталоге официальная ссылка ESET на установщик eav_nt64.exe (88,9 МБ) — это пробная версия (обычно 30 дней), для дальнейшей работы нужна платная лицензия (обычно годовая, на 1–3 устройства; скидки для продления). Версия в каталоге — 20.0.7.0; поддерживаются Windows 10 и 11 (x64), на Windows 7/8.1 — с ограничениями (актуальные версии ориентированы на 10/11). Интерфейс на русском."
+ ],
+ "g": [
+  "Запустите скачанный eav_nt64.exe и установите антивирус (нужны права администратора и доступ в интернет).",
+  "При первом запуске примите лицензионное соглашение и при желании подключите ESET LiveGrid и защиту от потенциально нежелательных приложений (PUA).",
+  "Создайте аккаунт ESET HOME или войдите в существующий и активируйте пробную лицензию.",
+  "Запустите полную проверку: «Компьютер → Запустить проверку → Полная проверка».",
+  "Настройте расписание: «Инструменты → Планировщик → Проверка при загрузке» или еженедельная проверка.",
+  "В «Настройках → Защита от вторжений» включите защиту от эксплойтов и скриптовых атак.",
+  "Проверьте статус на главном экране (зелёный значок «Защищено»); для продления лицензии используйте ESET HOME."
+ ],
+ "es": "ESET NOD32 Antivirus 20.0.7.0 (ESET): a fast antivirus with cloud technologies — real-time threat detection, mail, browser and removable media protection, on-demand scans and low system load; trial, then paid licence; 88.9 MB",
+ "ef": [
+  "ESET NOD32 Antivirus is the standalone antivirus by Slovak ESET: known for a fast scanner, modest resource usage and high marks in independent tests. It combines signatures, heuristics and the ESET LiveGrid cloud, catching known and new threats without constant heavy full scans.",
+  "Features: real-time protection (file, web and mail), phishing and malicious site blocking, exploit and script attack protection, USB removable media scanning, behaviour analysis, Game mode, a scan scheduler, quarantine and submission of suspicious files to ESET labs, personal data protection (ESET LiveGuard in newer builds) and remote management via ESET HOME; a separate ESET Internet Security edition adds a firewall and parental control.",
+  "Licence and caveats: the catalog links to the official ESET installer eav_nt64.exe (88.9 MB) — a trial (usually 30 days), while continued use needs a paid licence (typically yearly for 1–3 devices with renewal discounts). The catalog version is 20.0.7.0; Windows 10 and 11 are supported (x64), Windows 7/8.1 with limitations (current versions target 10/11). Russian UI."
+ ],
+ "eg": [
+  "Run the downloaded eav_nt64.exe and install (admin rights and internet needed).",
+  "On first launch accept the licence and optionally enable ESET LiveGrid and detection of potentially unwanted applications (PUA).",
+  "Create or sign in to an ESET HOME account and activate the trial licence.",
+  "Run a full scan: Computer → Start scan → Full scan.",
+  "Set a schedule: Tools → Scheduler → Scan at startup or a weekly scan.",
+  "Under Settings → Intrusion protection enable exploit and script attack protection.",
+  "Check the green Protected status on the main screen; renew via ESET HOME."
+ ],
+ "spec": {
+  "os": "Windows 10, 11 (x64); Windows 7/8.1 — с ограничениями",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 2 ГБ",
+  "disk": "Около 1 ГБ",
+  "extra": "Доступ в интернет для активации и обновлений; права администратора; пробная версия, далее платная лицензия",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "2 GB or more",
+  "diskEn": "About 1 GB",
+  "extraEn": "Internet access for activation and updates; administrator rights; a trial, then a paid licence"
+ },
+ "shot": {"action": "keep"}
+},
+"1120": {
+ "s": "AVG Internet Security 26.11.11250.0 (Gen Digital): комплексная защита — антивирус, защита почты и веба, сетевой экран, мониторинг уязвимостей и защита от шифровальщиков в одном пакете; пробная версия, затем подписка; 619,1 МБ",
+ "f": [
+  "AVG Internet Security — полный пакет защиты от Gen Digital (компании, владеющей также Avast и Norton): помимо антивируса в реальном времени включает защиту почты, веб-щит, сетевой экран, мониторинг уязвимостей и защиту от программ-вымогателей. В каталоге — офлайн-установщик avg_internet_security_setup_offline.exe (619 МБ), не требующий скачивания при установке.",
+  "Возможности: антивирус в реальном времени с облачной аналитикой, веб-щит с блокировкой фишинга и опасных загрузок, почтовый щит, файрвол для контроля сетевых подключений, сканер уязвимостей (устаревшее ПО, слабые настройки), защита от шифровальщиков (блокировка подозрительных процессов в защищённых папках), защита веб-камеры, защита от поддельных сайтов, «режим не беспокоить», песочница для запуска подозрительных программ, оптимизация и очистка ПК.",
+  "Лицензия и нюансы: программа условно-бесплатная: пробный период (обычно 60 дней для новых пользователей), затем годовая подписка на 1–10 устройств; без оплаты модули перестают обновляться. Интерфейс часто предлагает дополнительные продукты Gen (Avast Cleanup, VPN, AntiTrack) — это нормальная практика владельца бренда, но за них нужно платить отдельно. Бесплатная альтернатива того же вендора — AVG AntiVirus Free. Версия в каталоге — 26.11.11250.0 (файл avg_internet_security_setup_offline.exe с зеркала SoftPortal); поддерживаются Windows 10/11 (x64); интерфейс на русском."
+ ],
+ "g": [
+  "Запустите скачанный avg_internet_security_setup_offline.exe и установите AVG Internet Security (офлайн-установщик не требует загрузки компонентов).",
+  "При первом запуске выберите «Продолжить» и дождитесь запуска пробной лицензии; при желании войдите в аккаунт AVG.",
+  "Нажмите «Запустить проверку» → «Полная проверка» для первичного сканирования.",
+  "Откройте «Мой AVG» и проверьте статус всех модулей: Antivirus, Web Shield, Email Shield, Firewall.",
+  "В разделе «Защита → Сканер уязвимостей» запустите проверку и исправьте найденные проблемы.",
+  "В «Настройках → Основные → Уведомления» отключите назойливые предложения продуктов, если они мешают.",
+  "Проверьте сетевой экран: «Защита → Сетевой экран» — при проблемах с играми/локальной сетью переключите профиль сети или добавьте исключение."
+ ],
+ "es": "AVG Internet Security 26.11.11250.0 (Gen Digital): a full protection suite — antivirus, email and web shields, firewall, vulnerability monitoring and ransomware protection in one package; trial, then subscription; 619.1 MB",
+ "ef": [
+  "AVG Internet Security is a complete protection suite from Gen Digital (owner of Avast and Norton too): besides real-time antivirus it includes email and web shields, a firewall, vulnerability monitoring and ransomware protection. The catalog ships the offline installer avg_internet_security_setup_offline.exe (619 MB) that needs no downloads during setup.",
+  "Features: real-time antivirus with cloud analytics, a web shield blocking phishing and dangerous downloads, an email shield, a firewall controlling network connections, a vulnerability scanner (outdated software, weak settings), ransomware protection (blocking suspicious processes in protected folders), webcam protection, fake-site protection, Do Not Disturb mode, a sandbox for suspicious apps plus PC cleanup and tuning.",
+  "Licence and caveats: shareware — a trial (usually 60 days for new users), then a yearly subscription for 1–10 devices; without payment modules stop updating. The UI often offers extra Gen products (Avast Cleanup, VPN, AntiTrack) — normal for the brand owner, but they cost extra. AVG AntiVirus Free is the same vendor's free option. The catalog version is 26.11.11250.0 (file avg_internet_security_setup_offline.exe from a SoftPortal mirror); Windows 10/11 supported (x64); Russian UI."
+ ],
+ "eg": [
+  "Run the downloaded avg_internet_security_setup_offline.exe and install (the offline installer needs no downloads).",
+  "On first launch click Continue and wait for the trial to start; sign in to an AVG account if you wish.",
+  "Click Run scan → Full scan for the initial check.",
+  "Open My AVG and verify every module: Antivirus, Web Shield, Email Shield, Firewall.",
+  "Under Protection → Vulnerability scanner run a check and fix found issues.",
+  "In Settings → General → Notifications turn off nagging product offers if they annoy you.",
+  "Check the firewall: Protection → Firewall — for games or LAN issues switch the network profile or add an exception."
+ ],
+ "spec": {
+  "os": "Windows 10, 11",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 2 ГБ",
+  "disk": "Около 2 ГБ",
+  "extra": "Доступ в интернет для активации и обновлений; права администратора; пробная версия, далее подписка",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "2 GB or more",
+  "diskEn": "About 2 GB",
+  "extraEn": "Internet access for activation and updates; administrator rights; a trial, then a subscription"
+ },
+ "shot": {"action": "keep"}
+},
+"1121": {
+ "s": "AVZ 4.46 (автор Игорь Зайцев): мощная антивирусная утилита для поиска и удаления шпионских модулей, руткитов и троянов — лечит систему, восстанавливает настройки Windows, проверяет автозапуск и процессы; бесплатно, работает без установки; 9,6 МБ",
+ "f": [
+  "AVZ (AntiVirus Zika) — легендарная бесплатная утилита российского автора Игоря Зайцева для «второго мнения» и лечения заражённых систем: находит шпионские модули, руткиты, трояны, рекламные закладки, восстанавливает повреждённые настройки Windows, браузеров, файлов hosts и автозапуска. Особенно ценится за глубокий анализ системы и встроенные скрипты лечения.",
+  "Возможности: проверка памяти, автозапуска, процессов и служб, поиск руткитов и скрытых драйверов, эвристический анализатор, поиск уязвимостей (устаревшие версии Windows, открытые порты, слабые пароли), восстановление системы после заражения, менеджер автозапуска и служб, исследователь портов, просмотр запущенных процессов с оценкой опасности, база сигнатур и обновление из интернета, встроенный скриптовый движок для лечения, работа с карантином.",
+  "Лицензия и нюансы: программа бесплатная (freeware, z-oleg.com/avz), в каталоге архив avz4.zip с зеркала SoftPortal — работает без установки. Важно: проект давно не развивается — последняя стабильная версия 4.46 вышла ещё в 2016 году, базы устарели, поэтому AVZ стоит использовать как дополнительный инструмент «второго мнения» и для лечения, а не как постоянный антивирус; на Windows 10/11 возможны проблемы с совместимостью и правами. Запускать нужно от имени администратора; интерфейс на русском."
+ ],
+ "g": [
+  "Распакуйте скачанный avz4.zip в отдельную папку (например, на флешку) и запустите avz.exe от имени администратора.",
+  "При первом запуске согласитесь с обновлением базы сигнатур из интернета («Файл → Обновление базы»).",
+  "Запустите экспресс-проверку: «Файл → Проверка → Экспресс-проверка» — проверятся память, автозапуск и ключевые области.",
+  "Затем выполните «Полная проверка» (может занять длительное время).",
+  "После проверки нажмите «Лечить» или «Удалить» для найденных угроз; при сомнениях отправьте файл в карантин.",
+  "Проверьте автозапуск: «Сервис → Менеджер автозапуска» — отключите подозрительные программы.",
+  "В «Сервис → Поиск уязвимостей» исправьте найденные проблемы; при серьёзном заражении используйте «Файл → Восстановление системы»."
+ ],
+ "es": "AVZ 4.46 (by Igor Zaitsev): a powerful antivirus utility to find and remove spyware, rootkits and trojans — heals the system, restores Windows settings and checks startup and processes; free, portable; 9.6 MB",
+ "ef": [
+  "AVZ (AntiVirus Zika) is a legendary free utility by Russian author Igor Zaitsev for second-opinion scanning and healing infected systems: it finds spyware, rootkits, trojans, adware hijackers and restores damaged Windows, browser and hosts settings and startup entries. It is valued for deep system analysis and built-in healing scripts.",
+  "Features: checks of memory, startup, processes and services, rootkit and hidden driver detection, a heuristic analyser, vulnerability search (outdated Windows, open ports, weak passwords), post-infection system restore, a startup and services manager, a port explorer, process viewing with risk ratings, a signature database with online updates, a scripting engine for healing and quarantine.",
+  "Licence and caveats: freeware (z-oleg.com/avz); the catalog ships avz4.zip from a SoftPortal mirror and it runs without installation. Important: the project is no longer developed — the last stable 4.46 dates back to 2016 and signatures are dated, so AVZ is best used as an additional second-opinion and healing tool rather than a permanent antivirus; Windows 10/11 may have compatibility and rights issues. Run as administrator; Russian UI."
+ ],
+ "eg": [
+  "Unpack the downloaded avz4.zip into a separate folder (e.g. on a flash drive) and run avz.exe as administrator.",
+  "On first launch agree to update the signature database from the internet (File → Update database).",
+  "Run a quick scan: File → Scan → Quick scan — memory, startup and key areas are checked.",
+  "Then run a full scan (it may take a long time).",
+  "After the scan click Heal or Delete for threats found; if in doubt quarantine the file.",
+  "Check startup: Tools → Startup manager — disable suspicious programs.",
+  "Run Tools → Vulnerability search and fix found issues; after heavy infection use File → System restore."
+ ],
+ "spec": {
+  "os": "Windows XP, Vista, 7, 8, 10 (на Windows 11 — с ограничениями)",
+  "bit": "x86 и x64 (в архиве есть обе версии)",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 256 МБ",
+  "disk": "Около 50 МБ (работает без установки)",
+  "extra": "Права администратора; интернет для обновления базы; бесплатно; проект давно не обновляется",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "256 MB or more",
+  "diskEn": "About 50 MB (no installation)",
+  "extraEn": "Administrator rights; internet for database updates; free; the project is long unmaintained"
+ },
+ "shot": {"action": "keep"}
+},
+"1122": {
+ "s": "HitmanPro 3.8.44.340 (SurfRight/Sophos): облачный сканер «второго мнения» — проверяет систему несколькими антивирусными движками через облако, запускается с одного файла и лечит даже активные угрозы; пробный период 30 дней, затем платная лицензия; 11,1 МБ",
+ "f": [
+  "HitmanPro от нидерландской SurfRight (с 2015 года — часть Sophos) — легендарный облачный сканер «второго мнения»: он не заменяет основной антивирус, а дополняет его, проверяя компьютер через собственный движок и облачные базы нескольких антивирусных вендоров, чтобы находить то, что пропустила основная защита.",
+  "Возможности: облачная проверка файлов по репутации и нескольким движкам, поиск руткитов и активных угроз, удаление найденного (в том числе подмена загрузочных записей и реестра), запуск без установки с одного файла или с флешки (удобно для лечения чужих ПК), сканирование по расписанию, режим защиты в реальном времени (в платной версии), «Сканировать и удалить» в один клик, отчёты, работа в безопасном режиме и загрузка с Rescue Disk.",
+  "Лицензия и нюансы: программа условно-бесплатная: 30 дней её можно использовать бесплатно в полную силу (включая удаление угроз), после окончания пробного периода сканирование остаётся бесплатным, но для удаления потребуется платная лицензия (годовая подписка на 1–3 ПК). Версия в каталоге — 3.8.44.340 (файл HitmanPro.exe с зеркала SoftPortal, 11,1 МБ); поддерживаются Windows 10/11 (x64), старые версии для Windows 7/8; интерфейс на английском и русском."
+ ],
+ "g": [
+  "Скачанный HitmanPro.exe — это один файл: сохраните его, например, на рабочий стол или флешку.",
+  "Запустите файл от имени администратора; при запросе примите лицензию и условия облачной проверки.",
+  "Нажмите «Next»: начнётся облачное сканирование системы (обычно 2–10 минут).",
+  "Просмотрите результаты: найденные угрозы помечаются красным; при желании снимите галочки с чистых файлов.",
+  "Нажмите «Next → Delete» или «Quarantine», чтобы обезвредить находки; программа предложит перезагрузку, если потребуется.",
+  "После перезагрузки запустите проверку снова — убедитесь, что угрозы не возвращаются.",
+  "Для дальнейшего использования активируйте лицензию (30 дней бесплатно, далее можно приобрести ключ)."
+ ],
+ "es": "HitmanPro 3.8.44.340 (SurfRight/Sophos): a cloud second-opinion scanner — checks the system with multiple AV engines in the cloud, runs from a single file and removes even active threats; 30-day trial, then paid licence; 11.1 MB",
+ "ef": [
+  "HitmanPro by Dutch SurfRight (part of Sophos since 2015) is a legendary cloud second-opinion scanner: it does not replace your antivirus but complements it, checking the PC with its own engine and cloud databases from several AV vendors to catch what primary protection missed.",
+  "Features: cloud reputation checks across multiple engines, rootkit and active threat detection, removal of found items (including boot record and registry hijacks), single-file portable operation or from a USB stick (handy for fixing other PCs), scheduled scans, real-time protection (paid version), one-click Scan and Remove, reports, Safe Mode operation and Rescue Disk.",
+  "Licence and caveats: shareware — 30 days of full use for free (removal included); after the trial, scanning stays free but removal requires a paid licence (yearly for 1–3 PCs). The catalog version is 3.8.44.340 (file HitmanPro.exe from a SoftPortal mirror, 11.1 MB); Windows 10/11 supported (x64), older builds cover Windows 7/8; English and Russian UI."
+ ],
+ "eg": [
+  "The downloaded HitmanPro.exe is a single file: save it to your desktop or a flash drive.",
+  "Run it as administrator; accept the licence and cloud-check terms if asked.",
+  "Click Next: the cloud scan starts (usually 2–10 minutes).",
+  "Review the results: found threats are marked red; untick clean files if you wish.",
+  "Click Next → Delete or Quarantine to neutralise findings; a reboot is requested if needed.",
+  "After reboot run the scan again to make sure threats do not return.",
+  "To keep using it activate a licence (30 days free, then buy a key)."
+ ],
+ "spec": {
+  "os": "Windows 10, 11 (x64); для Windows 7/8 — старые версии",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 512 МБ",
+  "disk": "Около 50 МБ (один исполняемый файл)",
+  "extra": "Доступ в интернет (облачная проверка); права администратора; 30 дней бесплатно, затем лицензия для удаления угроз",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "512 MB or more",
+  "diskEn": "About 50 MB (a single executable)",
+  "extraEn": "Internet access (cloud checks); administrator rights; 30 days free, then a licence to remove threats"
+ },
+ "shot": {"action": "keep"}
+},
+"1123": {
+ "s": "USB Disk Security 6.9 (Zbshareware Lab): утилита для защиты от угроз с USB-накопителей — блокирует autorun-вирусы, проверяет флешки и защищает данные на подключённых устройствах; бесплатно; 3,9 МБ",
+ "f": [
+  "USB Disk Security — небольшая программа, специализирующаяся на одной задаче: защите компьютера от вредоносных программ, которые распространяются через USB-флешки и внешние диски. Она блокирует запуск autorun-вирусов, проверяет подключённые накопители и мешает вредоносному коду запуститься при открытии флешки.",
+  "Возможности: блокировка автозапуска с USB-носителей (защита от классических флешечных вирусов), сканирование флешек и внешних HDD по требованию, проверка autorun.inf, защита данных на съёмных носителях, «безопасное извлечение», экранирование подозрительных процессов из корня флешки, минимальная нагрузка на систему и простая работа без настройки, маленький установщик (менее 4 МБ).",
+  "Лицензия и нюансы: базовая версия бесплатна (freeware, zbshareware.com); платная версия Pro добавляет часть функций (защита данных, обновление). Важно: программа давно не обновляется (версия 6.9 — последняя на официальном сайте), база сигнатур ограничена, поэтому использовать её стоит как дополнение к полноценному антивирусу, а не как замену. В установщике снимайте галочки дополнительных предложений. Версия в каталоге — 6.9 (файл USBGuardSetup6.9.exe с зеркала SoftPortal); поддерживаются Windows XP–11 (x86 и x64); интерфейс на русском."
+ ],
+ "g": [
+  "Запустите скачанный USBGuardSetup6.9.exe и установите программу (снимите лишние галочки предложений).",
+  "При первом запуске нажмите «Сканировать USB», чтобы проверить подключённые накопители.",
+  "Убедитесь, что включена опция «Защита от USB-вирусов» (блокировка автозапуска).",
+  "Настройте автоматическую проверку при подключении флешки: «Настройки → Автопроверка».",
+  "Подключите подозрительную флешку и проверьте её кнопкой «Сканировать»; заражённые файлы отправьте в карантин или удалите.",
+  "Периодически обновляйте базу сигнатур вручную через «Обновление».",
+  "Помните: программа дополняет антивирус, а не заменяет его — основной защите от онлайн-угроз нужен полноценный антивирус."
+ ],
+ "es": "USB Disk Security 6.9 (Zbshareware Lab): a utility protecting against USB-borne threats — blocks autorun viruses, scans flash drives and guards data on connected devices; free; 3.9 MB",
+ "ef": [
+  "USB Disk Security is a small tool focused on one job: protecting the PC from malware that spreads via USB flash drives and external disks. It blocks autorun viruses from launching, scans connected drives and stops malicious code from running when you open a flash drive.",
+  "Features: blocking autorun from USB media (classic flash-drive viruses), on-demand scanning of flash drives and external HDDs, autorun.inf checking, data protection on removable media, safe removal, shielding against suspicious processes running from the drive root, very light on resources and zero-configuration use, a tiny installer (under 4 MB).",
+  "Licence and caveats: the basic edition is free (freeware, zbshareware.com); paid Pro adds data protection and updates. Important: the program is long unmaintained (6.9 is the latest on the official site) and signatures are limited, so use it alongside a full antivirus rather than instead of one. Untick extra offers in the installer. The catalog version is 6.9 (file USBGuardSetup6.9.exe from a SoftPortal mirror); Windows XP–11 supported (x86 and x64); Russian UI."
+ ],
+ "eg": [
+  "Run the downloaded USBGuardSetup6.9.exe and install (untick extra offers).",
+  "On first launch click Scan USB to check connected drives.",
+  "Make sure USB virus protection (autorun blocking) is enabled.",
+  "Configure auto-scan on plug-in: Settings → Auto scan.",
+  "Plug in a suspicious flash drive and scan it; quarantine or delete infected files.",
+  "Refresh the signature base manually via Update now and then.",
+  "Remember the tool complements the antivirus — it does not replace a full protection suite."
+ ],
+ "spec": {
+  "os": "Windows XP, Vista, 7, 8, 8.1, 10, 11",
+  "bit": "x86 и x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 128 МБ",
+  "disk": "Около 20 МБ",
+  "extra": "Права администратора; бесплатно; программа давно не обновляется, использовать как дополнение к антивирусу",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "128 MB or more",
+  "diskEn": "About 20 MB",
+  "extraEn": "Administrator rights; free; the tool is unmaintained, use it as a complement to an antivirus"
+ },
+ "shot": {"action": "keep"}
+},
+"1124": {
+ "s": "360 Total Security 12.0.0.1187 (360 Digital Security Group): бесплатный пакет защиты с несколькими движками (облачный 360 и Bitdefender), проверкой системы, очисткой мусора, ускорением и защитой в интернете; бесплатно; 193,2 МБ",
+ "f": [
+  "360 Total Security — бесплатный комбайн безопасности от китайской компании 360 Digital Security Group (Qihoo 360): в одном окне собраны антивирус с несколькими движками (собственный облачный QVM/360 Cloud и лицензированный движок Bitdefender), проверка системы, очистка диска от мусора, ускорение загрузки и защита при работе в интернете.",
+  "Возможности: защита в реальном времени, облачный движок 360 Cloud и QVM, движок Bitdefender (в бесплатной редакции), проверка по требованию и по расписанию, защита от фишинга, защита браузера и загрузок, «Песочница» для запуска неизвестных программ (Sandbox), контроль автозагрузки, брандмауэр, шифрование файлов, очистка системы и «Ускорение» (отключение лишних автозапусков), режимы «Игра» и «Тишина», а также инструменты восстановления файлов и оптимизации сети.",
+  "Лицензия и нюансы: программа бесплатная (freeware, 360totalsecurity.com); часть функций (VPN, глубокая очистка, приоритетная поддержка) доступна в платной Premium. Стоит учитывать: вендор китайский (политика телеметрии и рекламные предложения в интерфейсе), а в установщике встречаются дополнительные компоненты. Версия в каталоге — 12.0.0.1187 (файл 360TS_Setup_12.0.0.1187.exe с зеркала SoftPortal); поддерживаются Windows 7–11 (x86 и x64); интерфейс на русском."
+ ],
+ "g": [
+  "Запустите скачанный 360TS_Setup_12.0.0.1187.exe и установите программу (снимите галочки лишних предложений).",
+  "При первом запуске нажмите «Проверка» → «Быстрая проверка», затем при желании «Полная проверка».",
+  "Убедитесь, что активны движки защиты: откройте «Настройки → Движки защиты» и проверьте 360 Cloud, QVM и Bitdefender.",
+  "Включите «Защиту в реальном времени» на главном экране, если она отключена.",
+  "Запустите «Очистка» и «Ускорение» в нижней части окна для удаления мусора и лишних автозапусков.",
+  "Для запуска подозрительной программы используйте «Песочница» (Sandbox) в меню «Инструменты».",
+  "Отключите рекламные уведомления в «Настройках → Рекламные уведомления», чтобы не мешали."
+ ],
+ "es": "360 Total Security 12.0.0.1187 (360 Digital Security Group): a free protection suite with multiple engines (360 cloud and Bitdefender), system checkup, junk cleanup, speeding up and internet protection; free; 193.2 MB",
+ "ef": [
+  "360 Total Security is a free all-in-one security suite by Chinese 360 Digital Security Group (Qihoo 360): one window combines antivirus with several engines (its own 360 Cloud/QVM and a licensed Bitdefender engine), system checkup, disk cleanup, boot speedup and internet protection.",
+  "Features: real-time protection, 360 Cloud and QVM engines, the Bitdefender engine (free edition), on-demand and scheduled scans, phishing protection, browser and download protection, Sandbox for unknown apps, startup control, firewall, file encryption, system cleanup and Speedup (fewer auto-start items), Game and Silence modes, plus file recovery and network optimisation tools.",
+  "Licence and caveats: freeware (360totalsecurity.com); some features (VPN, deep cleanup, priority support) need paid Premium. Keep in mind the Chinese vendor (telemetry policy and in-app ads) and extra components in the installer. The catalog version is 12.0.0.1187 (file 360TS_Setup_12.0.0.1187.exe from a SoftPortal mirror); Windows 7–11 supported (x86 and x64); Russian UI."
+ ],
+ "eg": [
+  "Run the downloaded 360TS_Setup_12.0.0.1187.exe and install (untick extra offers).",
+  "On first launch click Checkup → Quick scan, then optionally Full scan.",
+  "Make sure the protection engines are active: Settings → Protection engines and check 360 Cloud, QVM and Bitdefender.",
+  "Enable Real-time protection on the main screen if it is off.",
+  "Run Cleanup and Speedup at the bottom of the window to remove junk and trim auto-start items.",
+  "To run a suspicious app use Sandbox under the Tools menu.",
+  "Turn off ad notifications in Settings → Promotional notifications."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x86 и x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 1 ГБ",
+  "disk": "Около 1 ГБ",
+  "extra": "Доступ в интернет для обновлений; права администратора; бесплатно, Premium с дополнительными функциями; в интерфейсе есть рекламные предложения",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "1 GB or more",
+  "diskEn": "About 1 GB",
+  "extraEn": "Internet access for updates; administrator rights; free with paid Premium extras; in-app promo offers"
+ },
+ "shot": {"action": "keep"}
+},
+"1125": {
+ "s": "VirtualDJ 2026 b9813 (Atomix Productions): популярный DJ-микшер — сведение треков, виртуальные вертушки, эффекты, сэмплеры, выделение стемов и поддержка MIDI/DC-контроллеров для живых выступлений; бесплатно для домашнего использования, Pro — для коммерческих выступлений; 564,5 МБ",
+ "f": [
+  "VirtualDJ от французской Atomix Productions — один из самых известных программных DJ-микшеров: два (и более) виртуальных проигрывателя с автоматическим подсчётом BPM и синхронизацией битов, микшер с эффектами, сэмплер, анализ треков и богатая поддержка контроллеров позволяют сводить музыку как на ноутбуке, так и с реальным пультом.",
+  "Возможности: автоматическое определение BPM, ключа и бит-сетки, синхронизация и beatmatch, кроссфейдер и эквалайзеры, десятки встроенных эффектов (эхо, фланжер, реверб, брейк, loop-роллы), сэмплер с петлями и пэдами, лупер, запись сета, анализ громкости и нормализация, караоке и видео-визуализации, вывод видео и текста на экран, разделение трека на стемы (Real-time Stem Separation на базе AI), поддержка тысяч MIDI- и HID-контроллеров и времени CDJ, работа с онлайн-каталогом и стриминговыми сервисами (в платных редакциях), планировщик и кастомные скины.",
+  "Лицензия и нюансы: программа бесплатна для некоммерческого (домашнего) использования с ограничениями (реклама, часть эффектов и функций недоступна), для профессиональных выступлений и записи требуется платная лицензия (подписка Pro или разовая License). Версия в каталоге — 2026 b9813 (файл install_virtualdj_2026_b9813_pc.msi с зеркала SoftPortal, 564,5 МБ — включает контент и джог-колёса); поддерживаются Windows 10/11 (x64); интерфейс на русском."
+ ],
+ "g": [
+  "Запустите скачанный install_virtualdj_2026_b9813_pc.msi и установите программу (потребуется место на диске и права администратора).",
+  "При первом запуске выберите бесплатную редакцию или введите/купите лицензию Pro; укажите папку с музыкой для анализа библиотеки.",
+  "Дождитесь анализа треков (BPM, бит-сетка); подключите контроллер — VirtualDJ обычно определит его автоматически.",
+  "Загрузите треки на левую и правую деку, включите наушники (Cue) для предпрослушивания.",
+  "Нажмите Sync для выравнивания битов и сведите треки кроссфейдером, подправляя темп и эквалайзер.",
+  "Добавьте эффекты в секции Effects и назначьте сэмплы на пэды сэмплера.",
+  "Включите запись сета (Record) кнопкой в верхней панели; для видео-вывода используйте вкладку Video/Караоке."
+ ],
+ "es": "VirtualDJ 2026 b9813 (Atomix Productions): a popular DJ mixer — track mixing, virtual turntables, effects, samplers, stem separation and MIDI/controller support for live sets; free for home use, Pro for commercial gigs; 564.5 MB",
+ "ef": [
+  "VirtualDJ by French Atomix Productions is one of the best-known software DJ mixers: two or more virtual decks with automatic BPM detection and beat sync, a mixer with effects, a sampler, track analysis and rich controller support let you mix music on a laptop or with a real console.",
+  "Features: automatic BPM, key and beat-grid detection, sync and beatmatching, crossfader and EQs, dozens of effects (echo, flanger, reverb, break, loop rolls), a sampler with loops and pads, a looper, set recording, loudness analysis and normalisation, karaoke and video visualisations, video/text output, AI real-time stem separation, support for thousands of MIDI/HID controllers and CDJ timecode, online catalogue and streaming in paid editions, a scheduler and custom skins.",
+  "Licence and caveats: free for non-commercial (home) use with limits (ads, some effects and features locked); professional gigs and recording need a paid licence (Pro subscription or one-off Licence). The catalog version is 2026 b9813 (file install_virtualdj_2026_b9813_pc.msi from a SoftPortal mirror, 564.5 MB including content and jog wheels); Windows 10/11 supported (x64); Russian UI."
+ ],
+ "eg": [
+  "Run the downloaded install_virtualdj_2026_b9813_pc.msi and install (disk space and admin rights needed).",
+  "On first launch choose the free edition or enter/buy a Pro licence; point to your music folder for library analysis.",
+  "Wait for track analysis (BPM, beat grid); plug in a controller — VirtualDJ usually detects it automatically.",
+  "Load tracks onto the left and right decks and enable headphone Cue for monitoring.",
+  "Press Sync to align beats and blend with the crossfader while trimming tempo and EQ.",
+  "Add effects in the Effects section and map samples to sampler pads.",
+  "Start recording the set with the Record button on the top bar; for video output use the Video/Karaoke tab."
+ ],
+ "spec": {
+  "os": "Windows 10, 11",
+  "bit": "x64",
+  "cpu": "Двухъядерный процессор (для стемов и видео — четырёхъядерный)",
+  "ram": "От 4 ГБ (рекомендуется 8 ГБ)",
+  "disk": "Около 2 ГБ",
+  "extra": "Звуковая карта (желательно с двумя выходами или ASIO-драйвером); права администратора; бесплатно для дома с ограничениями, Pro — платная",
+  "cpuEn": "Dual-core CPU (quad-core for stems and video)",
+  "ramEn": "4 GB or more (8 GB recommended)",
+  "diskEn": "About 2 GB",
+  "extraEn": "A sound card (preferably with two outputs or an ASIO driver); administrator rights; free for home use with limits, Pro is paid"
+ },
+ "shot": {"action": "keep"}
+},
+"1126": {
+ "s": "FL Studio 26.2.2.5885 (Image-Line): профессиональная цифровая звуковая станция (DAW) для создания музыки — секвенсор, синтезаторы, сэмплер, микшер, эффекты, пиано-ролл и поддержка MIDI; пробная версия с ограничением сохранения, полные редакции платные с пожизненными обновлениями; 1,0 ГБ",
+ "f": [
+  "FL Studio от бельгийской Image-Line — одна из самых популярных в мире DAW для создания электронной музыки и битов: пошаговый секвенсор (Step Sequencer), пиано-ролл, Playlist, микшер, десятки встроенных синтезаторов и эффектов (Sytrus, FLEX, 3x Osc, Fruity Parametric EQ 2, Fruity Limiter, Gross Beat, Soundgoodizer) и огромная библиотека сэмплов. Подходит и новичкам, и профессионалам.",
+  "Возможности: неограниченное число треков и проектов, пиано-ролл с MIDI-записью и редактированием нот, Playlist с клипами и автоматизацией, микшер с шинами и эффектами, сэмплер-каналы и слайсеры, запись и редактирование аудио (в редакциях Producer и выше), встроенные плагины, VST/AU-поддержка сторонних инструментов, экспорт в WAV/MP3/FLAC/OGG, живые выступления (Performance Mode), поддержка MIDI-клавиатур и контроллеров, облачная синхронизация и мобильные приложения FL Studio Mobile.",
+  "Лицензия и нюансы: пробная версия (trial) содержит все функции, но не позволяет сохранять проекты для повторного открытия и использовать их в платных проектах; полные редакции — Fruity (базовая), Producer (запись аудио), Signature (доп. плагины) и All Plugins — платные, причём все они включают пожизненные бесплатные обновления (free lifetime updates). Версия в каталоге — 26.2.2.5885 (файл flstudio_win64_26.2.2.5885.exe с зеркала SoftPortal, 1,0 ГБ); поддерживаются Windows 10/11 (x64); интерфейс на английском (есть неофициальные русификаторы)."
+ ],
+ "g": [
+  "Запустите скачанный flstudio_win64_26.2.2.5885.exe и установите FL Studio (в установщике можно выбрать дополнительные плагины и сэмплы).",
+  "Запустите FL Studio; в стартовом окне нажмите «Continue» на пробной лицензии (trial) или введите ключ.",
+  "Выберите шаблон проекта или создайте пустой: откройте Channel Rack и добавьте инструмент (например, Kick из Packs).",
+  "Задайте темп (BPM) и заполните пошаговый секвенсор или откройте Piano Roll для мелодии.",
+  "Добавьте бас и синтезатор: клавиши для новых каналов — правый клик в списке → «Insert» → «Sampler/Sytrus/FLEX».",
+  "Откройте Mixer (F9) для настройки громкости, эффектов и мастер-шины; настройте аудио-устройство: Options → Audio Settings (ASIO/FlexASIO).",
+  "Для экспорта нажмите File → Export → WAV/MP3 (в trial экспорт работает, но сохранение проекта недоступно); купите редакцию для полноценной работы."
+ ],
+ "es": "FL Studio 26.2.2.5885 (Image-Line): a professional digital audio workstation for music production — sequencer, synths, sampler, mixer, effects, piano roll and MIDI support; trial limits saving, full editions paid with lifetime updates; 1.0 GB",
+ "ef": [
+  "FL Studio by Belgian Image-Line is one of the world's most popular DAWs for electronic music and beats: a Step Sequencer, Piano Roll, Playlist, Mixer, dozens of built-in synths and effects (Sytrus, FLEX, 3x Osc, Fruity Parametric EQ 2, Fruity Limiter, Gross Beat, Soundgoodizer) and a huge sample library. It suits beginners and pros alike.",
+  "Features: unlimited tracks and projects, MIDI recording and note editing in the Piano Roll, Playlist with clips and automation, a mixer with buses and effects, sampler channels and slicers, audio recording and editing (Producer and higher), built-in plugins, VST/AU third-party support, export to WAV/MP3/FLAC/OGG, Performance Mode for live use, MIDI keyboards and controllers, cloud sync and FL Studio Mobile.",
+  "Licence and caveats: the trial has every feature but cannot save projects for reopening and cannot be used in paid projects; full editions — Fruity (basic), Producer (audio recording), Signature (extra plugins) and All Plugins — are paid and all include free lifetime updates. The catalog version is 26.2.2.5885 (file flstudio_win64_26.2.2.5885.exe from a SoftPortal mirror, 1.0 GB); Windows 10/11 supported (x64); English UI."
+ ],
+ "eg": [
+  "Run the downloaded flstudio_win64_26.2.2.5885.exe and install (optional plugins and samples can be selected).",
+  "Launch FL Studio; in the start window click Continue on the trial licence or enter a key.",
+  "Pick a project template or start empty: open the Channel Rack and add an instrument (e.g. Kick from Packs).",
+  "Set the tempo (BPM) and fill the Step Sequencer or open the Piano Roll for a melody.",
+  "Add bass and a synth: right-click the channel list → Insert → Sampler/Sytrus/FLEX.",
+  "Open the Mixer (F9) to set levels, effects and the master bus; set the audio device in Options → Audio Settings (ASIO/FlexASIO).",
+  "To export click File → Export → WAV/MP3 (export works in trial, reopening saved projects does not); buy an edition for full use."
+ ],
+ "spec": {
+  "os": "Windows 10, 11",
+  "bit": "x64",
+  "cpu": "Двухъядерный процессор или лучше",
+  "ram": "От 4 ГБ (рекомендуется 8 ГБ)",
+  "disk": "Около 4 ГБ (с плагинами и сэмплами)",
+  "extra": "Звуковая карта или аудиоинтерфейс (желательно с ASIO); MIDI-клавиатура по желанию; права администратора; редакции платные, обновления пожизненные",
+  "cpuEn": "Dual-core CPU or better",
+  "ramEn": "4 GB or more (8 GB recommended)",
+  "diskEn": "About 4 GB (with plugins and samples)",
+  "extraEn": "A sound card or audio interface (ASIO preferred); a MIDI keyboard optional; administrator rights; editions are paid with lifetime updates"
+ },
+ "shot": {"action": "keep"}
+}
+}

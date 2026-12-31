@@ -1,0 +1,362 @@
+{
+"1059": {
+ "s": "MKVToolNix 104.0: набор инструментов для контейнера Matroska (MKV) — слияние и разделение файлов, добавление и удаление дорожек, субтитров, глав и тегов, правка свойств без перекодирования; бесплатно, открытый исходный код; 35,3 МБ",
+ "f": [
+  "MKVToolNix — набор утилит для работы с контейнером Matroska (MKV) от Морица Бункуса: mkvmerge (слияние), mkvextract (извлечение дорожек), mkvinfo (информация о файле), mkvpropedit (правка свойств) и графическая оболочка MKVToolNix GUI. Основное преимущество — работа без перекодирования: видео и звук копируются как есть, поэтому операция занимает секунды.",
+  "Что умеет: объединять видео, несколько аудиодорожек, субтитры (SRT, ASS, PGS и другие) и шрифты в один MKV; разделять файл по размеру, времени или главам; удалять и переименовывать дорожки, менять язык и флаги; добавлять главы и теги; менять контейнер (из AVI, MP4, MPEG-TS); чинить повреждённые файлы.",
+  "Лицензия и нюансы: программа бесплатная с открытым исходным кодом (GPL), автор обновляет её каждые несколько недель; версия в каталоге — 104.0 (64-битный установщик mkvtoolnix-64-bit-104.0-setup.exe с официального сайта mkvtoolnix.download). Интерфейс переведён на русский; поддерживаются Windows 7–11 (x64)."
+ ],
+ "g": [
+  "Запустите скачанный mkvtoolnix-64-bit-104.0-setup.exe и завершите установку (снимайте галочки с дополнений, если они появятся).",
+  "Откройте приложение MKVToolNix GUI.",
+  "Во вкладке «Слияние» (Multiplexer) перетащите видеофайл в окно — дорожки появятся в списке.",
+  "Кнопкой «Добавить источник» добавьте звуковые дорожки, субтитры и шрифты, выберите языки и названия дорожек.",
+  "Укажите «Файл назначения» внизу и нажмите «Начать слияние» (Start multiplexing).",
+  "Для извлечения дорожек откройте «Извлечение» (Extractor), добавьте файл и отметьте нужные потоки.",
+  "Для правки метаданных и глав без пересоздания файла используйте «Редактор заголовков» (Header editor)."
+ ],
+ "es": "MKVToolNix 104.0: a toolkit for the Matroska (MKV) container — merging and splitting files, adding and removing tracks, subtitles, chapters and tags, editing properties without re-encoding; free and open source; 35.3 MB",
+ "ef": [
+  "MKVToolNix is a suite of tools for the Matroska (MKV) container by Moritz Bunkus: mkvmerge (merging), mkvextract (track extraction), mkvinfo (file info), mkvpropedit (property editing) and the MKVToolNix GUI. Its main advantage is working without re-encoding: video and audio are copied as is, so jobs finish in seconds.",
+  "What it does: combine video, several audio tracks, subtitles (SRT, ASS, PGS and others) and fonts into one MKV; split a file by size, time or chapters; remove and rename tracks, change languages and flags; add chapters and tags; remux from AVI, MP4, MPEG-TS; repair damaged files.",
+  "Licence and caveats: the program is free and open source (GPL), updated every few weeks; the catalog version is 104.0 (64-bit installer mkvtoolnix-64-bit-104.0-setup.exe from the official mkvtoolnix.download). The UI is translated into Russian; Windows 7–11 are supported (x64)."
+ ],
+ "eg": [
+  "Run the downloaded mkvtoolnix-64-bit-104.0-setup.exe and finish setup (untick extras if any appear).",
+  "Open MKVToolNix GUI.",
+  "On the Multiplexer tab drag a video file into the window — its tracks appear in the list.",
+  "Use “Add source” to add audio tracks, subtitles and fonts, and set languages and track names.",
+  "Pick the destination file at the bottom and click Start multiplexing.",
+  "To extract tracks open Extractor, add the file and tick the streams you need.",
+  "To edit metadata and chapters without rebuilding the file use the Header editor."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 512 МБ",
+  "disk": "Около 150 МБ плюс место под выходные файлы",
+  "extra": "Права администратора для установки; бесплатно (GPL); перекодирование не выполняется",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "512 MB or more",
+  "diskEn": "About 150 MB plus space for output files",
+  "extraEn": "Administrator rights for installation; free (GPL); no re-encoding is performed"
+ },
+ "shot": {"action": "keep"}
+},
+"1060": {
+ "s": "HEVC Video Extensions 2.5.33.0: официальное расширение Microsoft для воспроизведения видео в формате HEVC (H.265) в стандартных приложениях Windows и проводнике; в каталоге — офлайн-пакет AppxBundle для установки вручную; 10,6 МБ",
+ "f": [
+  "HEVC Video Extensions — официальное расширение Microsoft для Windows 10 и 11, добавляющее поддержку видео, сжатого кодеком HEVC (H.265). Без него стандартные «Кино и ТВ», «Фотографии», проводник и множество приложений не могут открыть файлы .heic и .hevc и видео H.265 (MP4, MKV, MOV).",
+  "Когда нужно: если видео с телефона, экшн-камеры, дрона или из интернета не воспроизводится и Windows предлагает «приобрести расширение». Установка пакета включает программное декодирование H.265 и аппаратное ускорение на GPU, поддерживающих HEVC; также появляется предпросмотр HEIC-фото и миниатюр в проводнике.",
+  "Лицензия и нюансы: в Microsoft Store расширение платное (около 0,99 доллара), но есть и бесплатный вариант «от производителя устройства»; в каталоге — офлайн-пакет Microsoft.HEVCVideoExtension_2.5.33.0.AppxBundle с зеркала SoftPortal (10,6 МБ) для установки без магазина. Пакет официальный, подписан Microsoft; поддерживаются Windows 10 и 11 (x86, x64, ARM)."
+ ],
+ "g": [
+  "Убедитесь, что установлены Windows 10 или 11 и обновления системы.",
+  "Скачайте файл Microsoft.HEVCVideoExtension_2.5.33.0.AppxBundle из каталога.",
+  "Дважды щёлкните по файлу — откроется «Установщик приложений» с кнопкой «Установить».",
+  "Если двойной щелчок не срабатывает, откройте PowerShell от администратора и выполните команду Add-AppxPackage с путём к файлу.",
+  "Дождитесь завершения установки и перезапустите приложение, в котором открывали видео.",
+  "Проверьте воспроизведение файла .hevc или .mp4 с кодеком H.265 в «Кино и ТВ».",
+  "Если аппаратное декодирование не работает, обновите драйвер видеокарты или проверьте поддержку HEVC на сайте производителя GPU."
+ ],
+ "es": "HEVC Video Extensions 2.5.33.0: Microsoft's official extension to play HEVC (H.265) video in standard Windows apps and Explorer; the catalog offers an offline AppxBundle package for manual install; 10.6 MB",
+ "ef": [
+  "HEVC Video Extensions is Microsoft's official extension for Windows 10 and 11 that adds playback of video compressed with HEVC (H.265). Without it standard Movies & TV, Photos, Explorer and many apps cannot open .heic/.hevc files and H.265 videos (MP4, MKV, MOV).",
+  "When you need it: if video from a phone, action camera, drone or the internet refuses to play and Windows offers to buy an extension. Installing the package enables software H.265 decoding and hardware acceleration on HEVC-capable GPUs; HEIC photo previews and Explorer thumbnails also start working.",
+  "Licence and caveats: in the Microsoft Store the extension costs about 0.99 USD, though a free “from device manufacturer” variant exists; the catalog ships an offline Microsoft.HEVCVideoExtension_2.5.33.0.AppxBundle from a SoftPortal mirror (10.6 MB) to install without the Store. The package is official and Microsoft-signed; Windows 10 and 11 are supported (x86, x64, ARM)."
+ ],
+ "eg": [
+  "Make sure Windows 10 or 11 is installed and up to date.",
+  "Download Microsoft.HEVCVideoExtension_2.5.33.0.AppxBundle from the catalog.",
+  "Double-click the file — the App Installer opens with an Install button.",
+  "If double-click does nothing, open PowerShell as administrator and run Add-AppxPackage with the file path.",
+  "Wait for installation to finish and restart the app where you opened the video.",
+  "Test playback of a .hevc file or an H.265 .mp4 in Movies & TV.",
+  "If hardware decoding fails, update the GPU driver or check HEVC support on the GPU vendor's site."
+ ],
+ "spec": {
+  "os": "Windows 10 и Windows 11",
+  "bit": "x86, x64, ARM",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 512 МБ",
+  "disk": "Около 50 МБ",
+  "extra": "Права администратора для офлайн-установки; для аппаратного декодирования — видеокарта с поддержкой HEVC",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "512 MB or more",
+  "diskEn": "About 50 MB",
+  "extraEn": "Administrator rights for offline install; an HEVC-capable GPU for hardware decoding"
+ },
+ "shot": {"action": "keep"}
+},
+"1061": {
+ "s": "iTunes 12.13.11.1: медиаплеер Apple для Windows — музыка, подкасты и видео, синхронизация iPhone и iPad, резервные копии устройств, покупка и загрузка контента; бесплатно; 193,2 МБ",
+ "f": [
+  "iTunes — фирменный медиакомбайн Apple для Windows: воспроизводит музыку (MP3, AAC, ALAC, WAV), подкасты, аудиокниги и видео, управляет медиатекой и синхронизирует iPhone, iPad и iPod, а также создаёт и восстанавливает их резервные копии на компьютере.",
+  "Возможности: библиотека и плейлисты, интеграция с Apple Music и iTunes Store (в зависимости от региона), подкасты, фильмы и сериалы, копирование файлов на устройства и обратно, обновление iOS через кабель, резервные копии и восстановление из них, общий доступ к медиатеке по домашней сети, AirPlay-вывод на Apple TV и колонки.",
+  "Лицензия и нюансы: программа бесплатная, официальная ссылка Apple (secure-appldnld.apple.com, файл iTunes64Setup.exe). Apple постепенно переносит функции Windows-пользователей в отдельные приложения «Устройства Apple» и «Apple Music», но iTunes 12.13 по-прежнему нужен для синхронизации и резервных копий. Версия в каталоге — 12.13.11.1; поддерживаются Windows 10 и 11 (x64)."
+ ],
+ "g": [
+  "Запустите скачанный iTunes64Setup.exe от имени администратора и примите соглашение.",
+  "На экране выбора компонентов оставьте iTunes и нужные службы поддержки Apple, снимите лишнее и завершите установку.",
+  "После установки откройте iTunes и при первом запуске согласитесь с условиями; можно отказаться от отправки статистики.",
+  "Подключите iPhone или iPad кабелем и, если спросят, разрешите доступ к устройству на телефоне («Доверять»).",
+  "В верхней панели появится значок устройства — откройте его, чтобы настроить синхронизацию музыки, фото и видео.",
+  "Для резервной копии нажмите «Сводка → Создать копию сейчас»; храните её на диске, а не только в iCloud.",
+  "Добавьте музыку с компьютера через «Файл → Добавить файл в медиатеку» и подключите Apple Music при наличии подписки."
+ ],
+ "es": "iTunes 12.13.11.1: Apple's media player for Windows — music, podcasts and video, iPhone and iPad sync, device backups, buying and downloading content; free; 193.2 MB",
+ "ef": [
+  "iTunes is Apple's all-in-one media app for Windows: it plays music (MP3, AAC, ALAC, WAV), podcasts, audiobooks and video, manages your library, syncs iPhone, iPad and iPod and makes or restores their backups on the computer.",
+  "Features: library and playlists, Apple Music and iTunes Store integration (depending on region), podcasts, movies and TV shows, copying files to and from devices, updating iOS over the cable, backups and restores, home-sharing of a library over the local network and AirPlay output to Apple TV and speakers.",
+  "Licence and caveats: the program is free with an official Apple link (secure-appldnld.apple.com, file iTunes64Setup.exe). Apple is gradually moving Windows users to separate Apple Devices and Apple Music apps, but iTunes 12.13 is still needed for syncing and backups. The catalog version is 12.13.11.1; Windows 10 and 11 are supported (x64)."
+ ],
+ "eg": [
+  "Run the downloaded iTunes64Setup.exe as administrator and accept the agreement.",
+  "On the components screen keep iTunes and the needed Apple support services, untick the rest and finish setup.",
+  "Open iTunes, accept the terms on first launch; you may decline sending statistics.",
+  "Connect your iPhone or iPad with a cable and, if asked, tap Trust on the device.",
+  "A device icon appears in the top bar — open it to configure syncing of music, photos and video.",
+  "For a backup click Summary → Back Up Now; keep it on disk, not only in iCloud.",
+  "Add music from your PC via File → Add File to Library and sign in to Apple Music if you have a subscription."
+ ],
+ "spec": {
+  "os": "Windows 10 и Windows 11",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "Минимум 2 ГБ",
+  "disk": "Около 500 МБ плюс место под медиатеку и резервные копии",
+  "extra": "Доступ в интернет; права администратора; для синхронизации — кабель и устройство Apple; новый iPhone потребует приложение «Устройства Apple»",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "2 GB minimum",
+  "diskEn": "About 500 MB plus space for the library and backups",
+  "extraEn": "Internet access; administrator rights; a cable and an Apple device for syncing; a new iPhone requires the Apple Devices app"
+ },
+ "shot": {"action": "keep"}
+},
+"1062": {
+ "s": "DjvuReader 2.0.0.26: быстрый просмотрщик документов DjVu — открывает отсканированные книги и журналы, поддерживает оглавление, поиск по тексту, масштабирование и режим на весь экран; бесплатно, интерфейс на русском; 1,4 МБ",
+ "f": [
+  "DjvuReader — компактная русскоязычная программа для просмотра документов DjVu: отсканированных книг, журналов, чертежей и патентов. DjVu хранит сканы страниц значительно компактнее PDF, а DjVuReader открывает такие файлы быстро и без лишних элементов интерфейса.",
+  "Возможности: навигация по страницам и оглавлению (если в документе есть закладки), поиск по тексту (для текстового слоя), масштабирование, поворот страниц, режим на весь экран, настройка фона и яркости, открытие файлов перетаскиванием, перелистывание колесом мыши, печать и сохранение отдельных страниц.",
+  "Нюансы: программа старая (версия 2.0.0.26, автор — независимый разработчик, актуальнее другие читалки вроде WinDjView), но рабочая на Windows 10 и 11; в каталоге архив DjVuReader.2.0.0.26.rus.rar (1,4 МБ) — установка не требуется, достаточно распаковать. Поддерживаются файлы .djvu и .djv; Windows 7–11."
+ ],
+ "g": [
+  "Распакуйте скачанный архив DjVuReader.2.0.0.26.rus.rar в любую папку.",
+  "Запустите DjVuReader.exe — установка не нужна.",
+  "Откройте книгу через «Файл → Открыть» или перетащите файл .djvu в окно программы.",
+  "Для перехода по разделам откройте панель оглавления (если в книге есть закладки).",
+  "Масштабируйте страницу колесом мыши с Ctrl или кнопками на панели, поворачивайте и переходите по страницам стрелками.",
+  "Воспользуйтесь поиском (Ctrl+F) для документа с текстовым слоем.",
+  "Настройте фон и режим «на весь экран» в меню «Вид» для комфортного чтения."
+ ],
+ "es": "DjvuReader 2.0.0.26: a fast DjVu document viewer — opens scanned books and magazines, supports a table of contents, text search, zooming and full-screen mode; free, Russian UI; 1.4 MB",
+ "ef": [
+  "DjvuReader is a compact Russian-language viewer for DjVu documents: scanned books, magazines, drawings and patents. DjVu stores page scans far more compactly than PDF, and DjVuReader opens such files quickly with no UI clutter.",
+  "Features: page and table-of-contents navigation (when bookmarks exist), text search for the text layer, zooming, page rotation, full-screen mode, background and brightness settings, drag-and-drop opening, mouse wheel paging, printing and saving individual pages.",
+  "Caveats: the program is old (version 2.0.0.26 by an independent developer, WinDjView is a more current alternative) yet works on Windows 10 and 11; the catalog ships DjVuReader.2.0.0.26.rus.rar (1.4 MB) that needs only unpacking. .djvu and .djv files are supported; Windows 7–11."
+ ],
+ "eg": [
+  "Unpack the downloaded DjVuReader.2.0.0.26.rus.rar into any folder.",
+  "Run DjVuReader.exe — no installation is needed.",
+  "Open a book via File → Open or drag a .djvu file into the window.",
+  "Use the contents panel (when the book has bookmarks) to jump between sections.",
+  "Zoom with Ctrl+wheel or the toolbar buttons, rotate and page with the arrow keys.",
+  "Use search (Ctrl+F) for documents with a text layer.",
+  "Adjust background and full-screen mode in the View menu for comfortable reading."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x86 (запускается и в 64-битной Windows)",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 128 МБ",
+  "disk": "Около 10 МБ",
+  "extra": "Права администратора не нужны (портативная программа); бесплатно; подходит для старых ПК",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "128 MB or more",
+  "diskEn": "About 10 MB",
+  "extraEn": "No admin rights needed (portable app); free; suitable for old PCs"
+ },
+ "shot": {"action": "keep"}
+},
+"1063": {
+ "s": "Cool Reader 3.3.61: удобная читалка электронных книг форматов FB2, EPUB, MOBI, TXT, RTF и других — гибкая настройка шрифтов, многоколоночный режим, гифенация, чтение вслух, библиотека и поддержка словарей; бесплатно, открытый исходный код; 7,6 МБ",
+ "f": [
+  "Cool Reader (CR3) — многоформатная читалка электронных книг с открытым исходным кодом: понимает FB2, FB2.ZIP, EPUB, MOBI, TXT, RTF, HTML, DOC, CHM и другие форматы, работает на Windows, Android, Linux и электронных книгах. В каталоге — загрузка cr3-win32-qt-opengl-3.3.61.zip, распаковывается без установки.",
+  "Возможности: тонкая настройка шрифтов, межстрочного интервала, полей и фона (включая ночной режим), многоколоночное отображение, перенос слов, оглавление и закладки, поиск, библиотека с обложками, словари, чтение вслух через SAPI, автоскролл, поддержка картинок и стилей FB2, настройка горячих клавиш и жестов.",
+  "Лицензия и нюансы: программа бесплатная и распространяется с открытым исходным кодом (GPL), автор — Вадим Лопатин и сообщество. Интерфейс на русском, есть портативный режим; поддерживаются Windows 7–11 (x86 и x64), рекомендуется для e-ink и слабых ПК."
+ ],
+ "g": [
+  "Распакуйте скачанный архив cr3-win32-qt-opengl-3.3.61.zip в папку.",
+  "Запустите cr3.exe (или cr3.exe -opengl для проблем с отображением).",
+  "Нажмите «Открыть» и выберите файл книги .fb2 или .epub, либо откройте книгу из библиотеки.",
+  "Клавишами F9/F10 или в «Настройках → Стили» подберите шрифт, фон и поля.",
+  "Для перехода по главам откройте оглавление кнопкой «Меню» или клавишей F5.",
+  "Включите чтение вслух через меню «Сервис → Читать вслух» (используется голос Windows SAPI).",
+  "Настройте горячие клавиши и сохраните профиль оформления в «Настройки → Управление»."
+ ],
+ "es": "Cool Reader 3.3.61: a convenient e-book reader for FB2, EPUB, MOBI, TXT, RTF and other formats — flexible font settings, multi-column mode, hyphenation, text-to-speech, a library and dictionary support; free and open source; 7.6 MB",
+ "ef": [
+  "Cool Reader (CR3) is an open-source multi-format e-book reader: it handles FB2, FB2.ZIP, EPUB, MOBI, TXT, RTF, HTML, DOC, CHM and others, and runs on Windows, Android, Linux and e-readers. The catalog offers cr3-win32-qt-opengl-3.3.61.zip, which unpacks without installation.",
+  "Features: fine control of fonts, line spacing, margins and background (night mode included), multi-column layout, hyphenation, table of contents and bookmarks, search, a library with covers, dictionaries, text-to-speech via SAPI, auto-scroll, FB2 images and styles, custom hotkeys and gestures.",
+  "Licence and caveats: the program is free and open source (GPL), created by Vadim Lopatin and the community. The UI is in Russian and there is a portable mode; Windows 7–11 are supported (x86 and x64), and it is well suited for e-ink and low-end PCs."
+ ],
+ "eg": [
+  "Unpack the downloaded cr3-win32-qt-opengl-3.3.61.zip into a folder.",
+  "Run cr3.exe (or cr3.exe -opengl if rendering misbehaves).",
+  "Click Open and pick an .fb2 or .epub book, or open it from the library.",
+  "Use F9/F10 or Settings → Styles to pick fonts, background and margins.",
+  "To jump by chapters open the table of contents via the Menu button or F5.",
+  "Start text-to-speech from Tools → Read aloud (it uses the Windows SAPI voice).",
+  "Assign hotkeys and save a style profile in Settings → Controls."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x86 и x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 128 МБ",
+  "disk": "Около 30 МБ",
+  "extra": "Права администратора не нужны (портативный архив); для чтения вслух — голос Windows SAPI; бесплатно (GPL)",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "128 MB or more",
+  "diskEn": "About 30 MB",
+  "extraEn": "No admin rights needed (portable archive); a Windows SAPI voice for text-to-speech; free (GPL)"
+ },
+ "shot": {"action": "keep"}
+},
+"1064": {
+ "s": "FastStone Image Viewer 8.5: быстрый просмотрщик изображений с менеджером папок, редактированием, пакетным конвертированием и слайд-шоу — форматы JPEG, PNG, RAW, TIFF, PSD, веб-альбомы и сравнение фото; бесплатно для дома, для организаций — лицензия; 11,9 МБ",
+ "f": [
+  "FastStone Image Viewer — один из лучших просмотрщиков изображений для Windows: открывает JPEG, PNG, GIF, BMP, TIFF, RAW-файлы камер (CR2, NEF, ARW, DNG и другие), PSD, PDF, ICO, WebP; показывает миниатюры в виде дерева папок, картинки на весь экран и работает очень быстро даже на больших каталогах.",
+  "Возможности: просмотр с увеличением и скроллом, редактирование (кадрирование, изменение размера, цвета, ретушь, эффекты), пакетная обработка — конвертирование, переименование, изменение размера, водяные знаки, слайд-шоу с музыкой и переходами, сравнение нескольких фото, генерация листа контактов, создание веб- и PDF-альбомов, захват экрана, запись на CD/DVD.",
+  "Лицензия и нюансы: бесплатно для домашнего (личного) использования; для организаций и коммерческого применения требуется недорогая лицензия (порядка 35 долларов). Версия в каталоге — 8.5 (официальная ссылка faststone.org, файл FSViewerSetup85.exe); поддерживаются Windows 7–11, интерфейс на многих языках, включая русский."
+ ],
+ "g": [
+  "Запустите скачанный FSViewerSetup85.exe и завершите установку.",
+  "Запустите FastStone Image Viewer и в дереве папок слева выберите папку с фотографиями.",
+  "Щёлкните миниатюру для просмотра; Enter включает полноэкранный режим, стрелки — перелистывание.",
+  "В полноэкранном режиме наведите курсор на края экрана — появятся панели инструментов и миниатюр.",
+  "Для пакетной обработки выделите файлы и выберите «Сервис → Пакетное преобразование» (Batch Convert).",
+  "Для слайд-шоу нажмите «Вид → Слайд-шоу» и выберите музыку и эффекты перехода.",
+  "Для лицензии откройте «Справка → Регистрация» и введите купленный ключ."
+ ],
+ "es": "FastStone Image Viewer 8.5: a fast image viewer with a folder manager, editing, batch conversion and slideshows — JPEG, PNG, RAW, TIFF, PSD, web albums and photo comparison; free for home, licensed for organisations; 11.9 MB",
+ "ef": [
+  "FastStone Image Viewer is one of the best image viewers for Windows: it opens JPEG, PNG, GIF, BMP, TIFF, camera RAW files (CR2, NEF, ARW, DNG and others), PSD, PDF, ICO and WebP; it shows thumbnails in a folder tree, full-screen pictures and stays fast even on huge folders.",
+  "Features: zooming and scrolling, editing (crop, resize, colour, retouch, effects), batch processing — conversion, renaming, resizing, watermarks, slideshows with music and transitions, comparing several photos, contact sheets, web and PDF albums, screen capture and CD/DVD burning.",
+  "Licence and caveats: free for home (personal) use; organisations and commercial use need an inexpensive licence (about 35 USD). The catalog version is 8.5 (official faststone.org link, file FSViewerSetup85.exe); Windows 7–11 are supported, the UI is available in many languages including Russian."
+ ],
+ "eg": [
+  "Run the downloaded FSViewerSetup85.exe and finish installation.",
+  "Launch FastStone Image Viewer and pick a photo folder in the folder tree on the left.",
+  "Click a thumbnail to view it; Enter toggles full screen and arrow keys flip through pictures.",
+  "In full screen, hover over the screen edges to reveal toolbars and thumbnails.",
+  "For batch work select files and open Tools → Batch Convert.",
+  "For a slideshow press View → Slideshow and pick music and transition effects.",
+  "For the licence open Help → Registration and enter your purchased key."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x86 и x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 256 МБ",
+  "disk": "Около 50 МБ",
+  "extra": "Права администратора для установки; бесплатно для домашнего использования, для организаций нужна лицензия",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "256 MB or more",
+  "diskEn": "About 50 MB",
+  "extraEn": "Administrator rights for installation; free for home use, organisations need a licence"
+ },
+ "shot": {"action": "keep"}
+},
+"1065": {
+ "s": "Quick CPU 6.4.1.0: утилита для тонкой настройки и мониторинга процессора — управляет частотой, энергосбережением C-States, парковкой ядер, Turbo Boost и планом питания, показывает температуру, загрузку и троттлинг в реальном времени; бесплатно; 35,0 МБ",
+ "f": [
+  "Quick CPU (CoderBag) — небольшая, но серьёзная утилита для настройки и мониторинга процессора: в одном окне собраны параметры энергосбережения и производительности — частота, C-States, парковка ядер (Core Parking), Turbo Boost, Speed Shift, план электропитания и троттлинг.",
+  "Что показывает и умеет: графики загрузки ядер, частоты, температуры и энергопотребления в реальном времени; снятие и изменение настроек C-States, Core Parking и частотных параметров; быстрые переключатели планов питания; список запущенных процессов с загрузкой ядер; журнал событий и экспорт данных.",
+  "Лицензия и нюансы: программа бесплатная; для работы нужны права администратора, а некоторые настройки (C-States, частоты) поддерживаются не всеми процессорами и могут быть заблокированы производителем ноутбука. Версия в каталоге — 6.4.1.0 (файл QuickCpuSetup.msi, сайт coderbag.com); поддерживаются Windows 10 и 11."
+ ],
+ "g": [
+  "Запустите скачанный QuickCpuSetup.msi и установите программу.",
+  "Запустите Quick CPU от имени администратора.",
+  "На вкладке Monitor посмотрите графики частоты, температуры, загрузки ядер и троттлинга.",
+  "Откройте вкладку Core Parking и настройте порог парковки ядер для нужного режима работы.",
+  "На вкладке Frequency Scaling и C-States выберите допустимые состояния энергосбережения и нажмите «Применить».",
+  "На вкладке Power Plan переключите схему электропитания (например, «Высокая производительность» для игр).",
+  "Проверьте стабильность под нагрузкой; при сбоях верните значения по умолчанию кнопкой «Сброс»."
+ ],
+ "es": "Quick CPU 6.4.1.0: a tool for fine CPU tuning and monitoring — controls frequency, C-States, core parking, Turbo Boost and the power plan, showing temperature, load and throttling in real time; free; 35.0 MB",
+ "ef": [
+  "Quick CPU (CoderBag) is a small yet serious CPU tuning and monitoring tool: one window gathers power and performance settings — frequency, C-States, core parking, Turbo Boost, Speed Shift, the power plan and throttling.",
+  "What it shows and does: live graphs of per-core load, frequency, temperature and power; reading and changing C-States, Core Parking and frequency parameters; quick power plan switches; a process list with per-core load; an event log and data export.",
+  "Licence and caveats: the program is free; it needs administrator rights, and some settings (C-States, frequency) are not supported by every CPU and may be locked by laptop vendors. The catalog version is 6.4.1.0 (file QuickCpuSetup.msi, site coderbag.com); Windows 10 and 11 are supported."
+ ],
+ "eg": [
+  "Run the downloaded QuickCpuSetup.msi and install the program.",
+  "Launch Quick CPU as administrator.",
+  "On the Monitor tab review graphs of frequency, temperature, per-core load and throttling.",
+  "Open the Core Parking tab and set the parking threshold for the mode you need.",
+  "On Frequency Scaling and C-States choose the allowed power-saving states and click Apply.",
+  "On the Power Plan tab switch the plan (for example High Performance for gaming).",
+  "Check stability under load; on failures restore defaults with the Reset button."
+ ],
+ "spec": {
+  "os": "Windows 10 и Windows 11",
+  "bit": "x64",
+  "cpu": "Intel или AMD x64 (часть настроек зависит от модели процессора)",
+  "ram": "От 512 МБ",
+  "disk": "Около 100 МБ",
+  "extra": "Права администратора; поддержка C-States и парковки ядер не на всех процессорах; бесплатно",
+  "cpuEn": "Intel or AMD x64 (some settings depend on the CPU model)",
+  "ramEn": "512 MB or more",
+  "diskEn": "About 100 MB",
+  "extraEn": "Administrator rights; C-States and core parking are not supported on every CPU; free"
+ },
+ "shot": {"action": "keep"}
+},
+"1066": {
+ "s": "Core Temp 1.21.0: компактная программа для контроля температуры процессора — показывает показания датчиков каждого ядра в трее и в окне, поддерживает Intel и AMD, оповещения о перегреве, журнал и плагины; бесплатно; 1,7 МБ",
+ "f": [
+  "Core Temp (ALCPU, автор Артур Либерман) — одна из самых лёгких утилит мониторинга температуры процессора: считывает цифровые датчики (DTS) каждого ядра и показывает температуру в трее, в компактном окне и в виде графика в журнале. Поддерживает процессоры Intel и AMD, в том числе новые модели.",
+  "Возможности: отображение температуры каждого ядра и Tj. Max (предельной), предупреждения при перегреве (всплывающее окно, звук, выключение ПК), показ частоты и напряжения, загрузка CPU, настраиваемая частота опроса, значок в трее с цветовой индикацией, журнал MIN/MAX, плагины (например, для материнских плат и мониторинга в OSD), портативный режим.",
+  "Лицензия и нюансы: утилита бесплатная (freeware); для корректных показаний нужны права администратора и обновлённые драйверы; на некоторых процессорах датчики могут быть не поддержаны, а в виртуальных машинах температура не читается. Версия в каталоге — 1.21.0 (официальный сайт alcpu.com, файл Core-Temp-setup-v1.21.0.207.exe); поддерживаются Windows XP–11 (x86 и x64)."
+ ],
+ "g": [
+  "Запустите скачанный Core-Temp-setup-v1.21.0.207.exe от имени администратора и установите программу.",
+  "При первом запуске откажитесь от установки дополнительной рекламной панели, если она предлагается, и запустите Core Temp.",
+  "Посмотрите температуру каждого ядра и значение Tj. Max в главном окне.",
+  "В настройках (Options → Settings) выберите единицы (°C/°F) и частоту обновления, включите запуск при старте и старт в трее.",
+  "В разделе «Оповещения» (Notifications) задайте порог перегрева и действие (звук, окно, выключение).",
+  "Для подробностей включите плагины (например, All CPU Meter или Core Temp Grapher) в разделе Plugins.",
+  "Проверьте стабильность: включите нагрузку (игра или тест) и следите за температурой и троттлингом."
+ ],
+ "es": "Core Temp 1.21.0: a compact CPU temperature monitor — shows per-core sensor readings in the tray and in a window, supports Intel and AMD, overheat alerts, logging and plug-ins; free; 1.7 MB",
+ "ef": [
+  "Core Temp (ALCPU, by Arthur Liberman) is one of the lightest CPU temperature monitors: it reads digital sensors (DTS) of each core and shows temperature in the tray, in a compact window and as a journal graph. Intel and AMD processors are supported, including recent models.",
+  "Features: per-core temperature and Tj. Max (maximum junction) display, overheat alerts (pop-up, sound, system shutdown), frequency and voltage readout, CPU load, configurable polling rate, a colour-coded tray icon, MIN/MAX log, plug-ins (for motherboards and OSD monitoring) and a portable mode.",
+  "Licence and caveats: the tool is freeware; correct readings need administrator rights and up-to-date drivers; some processors are not supported and temperatures are unreadable in virtual machines. The catalog version is 1.21.0 (official site alcpu.com, file Core-Temp-setup-v1.21.0.207.exe); Windows XP–11 are supported (x86 and x64)."
+ ],
+ "eg": [
+  "Run the downloaded Core-Temp-setup-v1.21.0.207.exe as administrator and install.",
+  "On first launch decline any extra ad panel offer and start Core Temp.",
+  "Check each core's temperature and the Tj. Max value in the main window.",
+  "In Options → Settings pick units (°C/°F) and the refresh rate, enable start with Windows and start in tray.",
+  "Under Notifications set the overheat threshold and the action (sound, pop-up, shutdown).",
+  "For details enable plug-ins (for example All CPU Meter or Core Temp Grapher) under Plugins.",
+  "Check stability: put the CPU under load (a game or a stress test) and watch temperature and throttling."
+ ],
+ "spec": {
+  "os": "Windows XP, Vista, 7, 8, 8.1, 10, 11",
+  "bit": "x86 и x64",
+  "cpu": "Intel (Core, Core 2, Core i, Atom) или AMD (K8 и новее)",
+  "ram": "От 64 МБ",
+  "disk": "Около 5 МБ",
+  "extra": "Права администратора для чтения датчиков; бесплатно; в виртуальных машинах температура не отображается",
+  "cpuEn": "Intel (Core, Core 2, Core i, Atom) or AMD (K8 and newer)",
+  "ramEn": "64 MB or more",
+  "diskEn": "About 5 MB",
+  "extraEn": "Administrator rights to read sensors; free; temperatures are unavailable in virtual machines"
+ },
+ "shot": {"action": "keep"}
+}
+}

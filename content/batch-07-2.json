@@ -1,0 +1,1127 @@
+{
+"696": {
+ "s": "AsciidocFX: редактор AsciiDoc с живым предпросмотром, подсветкой синтаксиса, экспортом в PDF/HTML/EPUB/DocBook и диаграммами (Windows-установщик 1.8.10)",
+ "f": [
+  "AsciidocFX (asciidocfx/AsciidocFX) — бесплатный редактор технической документации в формате AsciiDoc с открытым кодом (лицензия Apache-2.0) для Windows/macOS/Linux: «AsciidocFX is an Asciidoc editor and a toolchain for publishing documents to PDF, HTML, EPUB, MOBI, DocBook and Markdown» — написанный на JavaFX редактор с живым предпросмотром и цепочкой публикации.",
+  "Возможности: редактор с подсветкой синтаксиса AsciiDoc/Markdown, автодополнением и сворачиванием блоков; предпросмотр рядом с текстом (обновляется по мере ввода, в т.ч. диаграммы PlantUML, Graphviz/Dot, Ditaa, Mermaid, ASCII-диаграммы — по версии/плагинам); оглавление/навигация по заголовкам, вставка сниппетов, шаблоны документов; экспорт в PDF, HTML, EPUB, MOBI, DocBook, markdown и др. (через встроенные цепочки Asciidoctor/DocBook/XSL-FO); работа с книгами (book), статьи, слайды; темы оформления (светлая/тёмная), настройки шрифтов; файловый проводник проекта и вкладки; встроенный терминал/плагины — по возможностям версии.",
+  "AsciidocFX бесплатен (Apache-2.0), Windows-установщик AsciidocFX_Windows.exe (1.8.10, 237 МБ, Windows 10/11 x64 — включает среду выполнения, отдельная Java обычно не требуется; если ваша сборка без runtime — установите Java 8+ по README). Полезен техническим писателям, разработчикам и DevOps: документация в Git-friendly текстовом формате, экспорт в PDF/HTML/EPUB. Требует Windows 10/11 x64, прав администратора для установки (или портативного запуска), интернет не требуется для редактирования (для экспорта сложных PDF/диаграмм может понадобиться локальная Java/шрифты и время); шрифты с кириллицей/Unicode нужно выбрать в настройках экспорта; для диаграмм PlantUML/Graphviz — Java/Graphviz по README; интерфейс англоязычный; обновляйтесь через релизы."
+ ],
+ "g": [
+  "Скачайте AsciidocFX_Windows.exe со страницы релизов GitHub (asciidocfx/AsciidocFX) и установите (мастер Windows, права администратора); запустите AsciidocFX.",
+  "Создайте новый документ (File → New) или откройте существующий .adoc; проверьте, что есть вкладки редактор/предпросмотр (Layout/Preview).",
+  "Введите заголовок: = Моя документация и подзаголовок; добавьте раздел == Введение и абзац текста — предпросмотр обновится справа.",
+  "Попробуйте типовые элементы AsciiDoc: список (* пункт), таблицу (|=== ... |===), код (---- ... ----), изображение (image::path[]), ссылку и сноску — проверьте отображение.",
+  "Добавьте диаграмму (по версии): блок [plantuml] ... @startuml ... @enduml или [graphviz] — после установки Java/Graphviz (если требуется) она отобразится в предпросмотре.",
+  "Экспортируйте: File → Convert/Export → HTML, затем PDF (и EPUB/DocBook при необходимости); проверьте результат (шрифты/кириллицу в PDF при необходимости настройте в параметрах экспорта).",
+  "Организуйте проект: папка с .adoc и изображениями, вкладки, тема; сохраняйте документы в UTF-8; обновляйтесь через релизы."
+ ],
+ "es": "AsciidocFX: an AsciiDoc editor with live preview, syntax highlighting, PDF/HTML/EPUB/DocBook export and diagrams (Windows installer 1.8.10)",
+ "ef": [
+  "AsciidocFX (asciidocfx/AsciidocFX) is a free open-source (Apache-2.0) technical documentation editor for AsciiDoc on Windows/macOS/Linux: AsciidocFX is an Asciidoc editor and a toolchain for publishing documents to PDF, HTML, EPUB, MOBI, DocBook and Markdown — a JavaFX editor with live preview and a publishing chain.",
+  "Features: syntax highlighting for AsciiDoc/Markdown, completion and block folding; side-by-side preview updating as you type (incl. PlantUML, Graphviz/Dot, Ditaa, Mermaid, ASCII diagrams per version/plugins); document outline/navigation, snippets, templates; export to PDF, HTML, EPUB, MOBI, DocBook, Markdown etc. (Asciidoctor/DocBook/XSL-FO toolchains); books/articles/slides; light/dark themes; project file explorer and tabs.",
+  "AsciidocFX is free (Apache-2.0), Windows installer AsciidocFX_Windows.exe (1.8.10, 237 MB, Windows 10/11 x64 — includes a runtime, separate Java usually not needed; if your build has no runtime, install Java 8+ per README). Useful for technical writers and developers: Git-friendly text docs with PDF/HTML/EPUB export. Needs Windows 10/11 x64, admin rights for setup (or portable run), no internet for editing (complex PDF/diagram export may need local Java/fonts and time); pick Unicode/Cyrillic fonts in export settings; PlantUML/Graphviz need Java/Graphviz per README; English UI; update via releases."
+ ],
+ "eg": [
+  "Download AsciidocFX_Windows.exe from GitHub releases (asciidocfx/AsciidocFX), install (Windows wizard, admin rights) and launch AsciidocFX.",
+  "Create a document (File → New) or open an existing .adoc; check the editor/preview tabs (Layout/Preview).",
+  "Add a heading: = My documentation plus a subtitle; add a section == Introduction and a paragraph — the preview updates on the right.",
+  "Try AsciiDoc basics: a list (* item), a table (|=== ... |===), code (---- ... ----), an image (image::path[]) and a link; verify rendering.",
+  "Add a diagram (per version): [plantuml] ... @startuml ... @enduml or [graphviz] — after installing Java/Graphviz if required it shows in the preview.",
+  "Export: File → Convert/Export → HTML, then PDF (and EPUB/DocBook if needed); check fonts/Cyrillic in PDF settings.",
+  "Organise the project: a folder with .adoc and images, tabs, theme; save in UTF-8; update via releases."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также macOS/Linux)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый (для экспорта PDF/диаграмм — быстрее)",
+  "ram": "512 МБ (рекомендуется 1–2 ГБ; JavaFX)",
+  "disk": "400 МБ свободного места",
+  "extra": "Права администратора для установки; Java/Graphviz для PlantUML/Graphviz (по README); шрифты с кириллицей для PDF; интернет не требуется для редактирования",
+  "cpuEn": "Any x86-compatible (faster for PDF/diagram export)",
+  "ramEn": "512 MB (1–2 GB recommended; JavaFX)",
+  "diskEn": "400 MB free space",
+  "extraEn": "Admin rights for setup; Java/Graphviz for PlantUML/Graphviz per README; Cyrillic fonts for PDF; no internet for editing"
+ },
+ "shot": {"action": "keep"}
+},
+"697": {
+ "s": "Dopamine: красивый и простой аудиоплеер для Windows — коллекция музыки с обложками, плейлисты, эквалайзер, поддержка FLAC/MP3/OGG/M4A и тёмная тема",
+ "f": [
+  "Dopamine (digimezzo/dopamine-windows) — бесплатный аудиоплеер с открытым кодом (GPL-3.0) для Windows: «Dopamine is an audio player which tries to make organizing and listening to music as simple and pretty as possible. It is written in C# and is powered by the CSCore sound library» — минималистичный плеер, который делает ставку на простоту, аккуратную библиотеку и приятный интерфейс.",
+  "Возможности: музыкальная библиотека по папкам (сканирование коллекции, обложки альбомов, артисты/альбомы/жанры), плейлисты (создание/редактирование, перетаскивание), воспроизведение популярных форматов (MP3, FLAC, OGG, M4A/AAC, WAV, WMA — средствами CSCore/FFmpeg), эквалайзер (по версии), повтор/перемешивание, «сейчас играет» с обложкой и текстом/информацией, поиск по библиотеке, история/избранное, тёмная/светлая темы и цветовые акценты, поддержка больших коллекций, уведомления Windows (system notifications — Windows 10 SDK), горячие клавиши/медиаклавиши, настройки (папки музыки, поведение, запуск при входе), много языков интерфейса (включая русский — файлы переводов в репозитории).",
+  "Dopamine бесплатен (GPL-3.0), Windows-установщик Dopamine.2.0.10.Release.msi (2.0.10, 33,8 МБ, Windows 10/11 x64 — Dopamine 2; ветка 1.x для старых систем в релизах). Полезен пользователям, которым нужен лёгкий плеер для локальной музыки (MP3/FLAC) без стриминга и подписок. Требует Windows 10/11 x64, прав администратора для установки MSI; .NET Runtime — если установщик/запуск попросит .NET Desktop Runtime, установите его (обычно MSI всё делает сам, см. документацию Dopamine 2 в репозитории); интернет не требуется (кроме загрузки); воспроизведение зависит от звуковой карты/драйверов Windows; уведомления о треках — через системные уведомления Windows 10; для FLAC/HD-аудио используйте WASAPI/настройки вывода (по версии); обновляйтесь через релизы."
+ ],
+ "g": [
+  "Скачайте Dopamine.2.0.10.Release.msi со страницы релизов GitHub (digimezzo/dopamine-windows) и установите; запустите Dopamine.",
+  "Укажите папки с музыкой (Settings/Preferences → Music folders) и дайте ему просканировать коллекцию; дождитесь появления артистов/альбомов.",
+  "Откройте альбом или плейлист и запустите трек; проверьте обложку, переключение треков, громкость, паузу и горячие клавиши/медиаклавиши.",
+  "Создайте плейлист: перетащите треки/альбомы в область плейлистов, упорядочите; переименуйте плейлист.",
+  "Включите эквалайзер (если есть в версии) и подстройте под наушники/колонки; проверьте настройки вывода звука (устройство/громкость).",
+  "Настройте внешний вид: тема (тёмная/светлая), цветовой акцент, язык интерфейса (русский — если доступен в списке); попробуйте поиск по библиотеке.",
+  "Проверьте системные уведомления о треке (Windows 10/11 — включите уведомления Dopamine в Параметрах Windows при необходимости); обновляйтесь через релизы."
+ ],
+ "es": "Dopamine: a pretty and simple audio player for Windows — a music library with artwork, playlists, equalizer, FLAC/MP3/OGG/M4A support and a dark theme",
+ "ef": [
+  "Dopamine (digimezzo/dopamine-windows) is a free open-source (GPL-3.0) audio player for Windows: Dopamine is an audio player which tries to make organizing and listening to music as simple and pretty as possible. It is written in C# and is powered by the CSCore sound library — a minimalist player focused on simplicity, a tidy library and a pleasant UI.",
+  "Features: a music library from folders (scanning, album art, artists/albums/genres), playlists (create/edit, drag-and-drop), common formats (MP3, FLAC, OGG, M4A/AAC, WAV, WMA via CSCore/FFmpeg), equalizer (per version), repeat/shuffle, Now Playing view, library search, history/favourites, dark/light themes and accent colours, large-collection support, Windows 10 system notifications, media keys/hotkeys, settings (music folders, behaviour, start at login), many UI languages (including Russian — translation files in the repo).",
+  "Dopamine is free (GPL-3.0), Windows installer Dopamine.2.0.10.Release.msi (2.0.10, 33.8 MB, Windows 10/11 x64 — Dopamine 2; 1.x branch for older systems in releases). Useful for a light local-music player (MP3/FLAC) without streaming or subscriptions. Needs Windows 10/11 x64, admin rights for MSI; if setup/launch asks for .NET Desktop Runtime, install it (the MSI usually handles it — see Dopamine 2 docs); no internet (except download); playback depends on the Windows audio device/drivers; track notifications use Windows 10 system notifications; for FLAC/HD audio use WASAPI/output settings per version; update via releases."
+ ],
+ "eg": [
+  "Download Dopamine.2.0.10.Release.msi from GitHub releases (digimezzo/dopamine-windows), install and launch Dopamine.",
+  "Point it at music folders (Settings/Preferences → Music folders) and let it scan the collection; artists/albums appear.",
+  "Open an album or playlist and play a track; check artwork, track switching, volume, pause and media keys/hotkeys.",
+  "Create a playlist: drag tracks/albums into the playlist area, reorder, rename.",
+  "Enable the equalizer (if present in this version) and tune for headphones/speakers; check audio output settings (device/volume).",
+  "Customise the look: theme (dark/light), accent colour, UI language (Russian if available); try the library search.",
+  "Check system notifications for the track (enable Dopamine notifications in Windows Settings if needed); update via releases."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; ветка 1.x для старых систем — в релизах)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "150 МБ (рекомендуется 300 МБ)",
+  "disk": "100 МБ свободного места",
+  "extra": "Права администратора для установки MSI; .NET Desktop Runtime — при запросе установщика/запуска; звуковая карта/драйверы Windows; интернет не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "150 MB (300 MB recommended)",
+  "diskEn": "100 MB free space",
+  "extraEn": "Admin rights for MSI; .NET Desktop Runtime if setup/launch asks; a Windows audio device/drivers; no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"698": {
+ "s": "QuickClipboard (архив, автор перешёл на QcClip): менеджер буфера обмена — история текста/картинок/файлов, быстрая вставка, OCR, закреплённые изображения, WebDAV-синхронизация; интерфейс китайский/английский",
+ "f": [
+  "QuickClipboard (mosheng1/QuickClipboard) — бесплатный менеджер буфера обмена с открытым кодом (Tauri 2 + Rust + React): «QuickClipboard (старая версия) — кроссплатформенный инструмент для работы с буфером обмена (Windows и Android)... автоматически записывает текст, картинки, форматированный текст и файлы» — он начинает работать в момент копирования: запоминает тексты, изображения, HTML, файлы, позволяет искать, закреплять, группировать и вставлять их по горячей клавише; всё хранится локально в SQLite.",
+  "Возможности (по README): запись всех типов (текст/HTML/изображение/файлы), умная дедупликация, поиск/фильтры, виртуальный список, сортировка перетаскиванием/закрепление; предпросмотр по наведению (Ctrl+колесо — прокрутка/масштаб); быстрая вставка: список, цифровые клавиши 1–9, вставка чистым текстом или с форматированием, объединённое копирование/вставка, поддержка Win+V; избранное и пользовательские группы (иконки/цвета, сортировка); эмодзи/символы/галерея картинок и GIF; закрепление картинок поверх окон (перетаскивание/изменение размера/копировать/сохранить); OCR изображений (распознать текст и скопировать); синхронизация по WebDAV и передача по локальной сети (HTTP, код-паринг); прилипание к краю экрана/вызов у курсора; темы и фоны; режим низкого потребления (~10 МБ в фоне); импорт/экспорт ZIP, резервное копирование, портативный режим; фильтр приложений (не перехватывать из выбранных программ); трей, автозапуск, запуск с правами администратора.",
+  "ВНИМАНИЕ (по README репозитория): QuickClipboard ОСТАНОВЛЕН и больше не обновляется — автор выпустил новую версию QcClip (отдельный репозиторий mosheng1/QcClip, переписан на Rust+GPUI без WebView; в QcClip есть миграция: Настройки → Управление данными → перенос из старой QuickClipboard). QuickClipboard бесплатен (открытый код, лицензия в репозитории), Windows-сборка QuickClipboard_0.5.0_x64-setup.exe (0.5.0, 11,4 МБ, Windows 10/11 x64; также Android). Полезен тем, кто хочет мощный буфер обмена с OCR, синхронизацией WebDAV и закреплением картинок — но для новых установок лучше сразу брать QcClip. Требует Windows 10/11 x64, прав администратора (для перехвата копий из приложений, запущенных от админа, и Win+V), WebView2 (есть в Windows 10/11); интерфейс китайский/английский/японский/корейский (русского нет); ПРИВАТНОСТЬ: история содержит пароли/токены в открытом виде локально — очищайте историю и настраивайте фильтр приложений (менеджеры паролей исключите); WebDAV-пароли храните аккуратно; интернет нужен только для WebDAV/обновлений."
+ ],
+ "g": [
+  "Скачайте QuickClipboard_0.5.0_x64-setup.exe со страницы релизов GitHub (mosheng1/QuickClipboard) и установите (или возьмите портативную версию из релизов); запустите — значок появится в трее.",
+  "Откройте настройки (шестерёнка/меню в трее): выберите язык (English/китайский), горячую клавишу вызова панели и режим (сворачивать к краю, следовать за курсором).",
+  "Скопируйте несколько разных фрагментов (Ctrl+C): текст, скриншот (Win+Shift+S), файл — откройте панель горячей клавишей, записи должны появиться с иконками типов.",
+  "Проверьте быструю вставку: в списке нажмите цифру 1–9 (по настройкам) или Enter — вставка в активное окно; попробуйте вставку чистым текстом (plain) на скопированном форматированном тексте.",
+  "Проверьте превью: наведите курсор на запись (текст/HTML/картинка/файл), Ctrl+колесо — прокрутка/зум; включите/отключите предпросмотр в настройках.",
+  "Попробуйте OCR: вставьте скриншот с текстом → правый клик/кнопка OCR → распознать и скопировать текст (языки модели — по настройкам).",
+  "Настройте фильтр приложений (не записывать копии из менеджеров паролей), очистку истории, импорт/экспорт ZIP; при необходимости WebDAV-синхронизацию/передачу по LAN (код-паринг); обновляйтесь — для новых установок уже есть QcClip (миграция через Настройки → Управление данными)."
+ ],
+ "es": "QuickClipboard (archived; the author moved to QcClip): a clipboard manager — text/image/file history, quick paste, OCR, pinned images, WebDAV sync; Chinese/English UI",
+ "ef": [
+  "QuickClipboard (mosheng1/QuickClipboard) is a free open-source clipboard manager (Tauri 2 + Rust + React): it starts working the moment you copy — remembers texts, images, HTML and files, lets you search, pin, group and paste them by hotkey; everything is stored locally in SQLite.",
+  "Features (per README): all-type recording (text/HTML/image/files), smart deduplication, search/filters, virtual list, drag sorting/pinning; hover preview (Ctrl+wheel scroll/zoom); quick paste: list, number keys 1–9, plain or formatted paste, merged copy/paste, Win+V support; favourites and custom groups (icons/colours, sorting); emoji/symbols/gallery of images and GIFs; pin images on top of windows (drag/resize/copy/save); image OCR (extract text and copy); WebDAV sync and LAN transfer (HTTP, pairing code); edge snapping/summon at cursor; themes and backgrounds; low-memory mode (~10 MB in background); ZIP import/export, backups, portable mode; app filter (do not capture from selected apps); tray, autostart, run as administrator.",
+  "WARNING (per repo README): QuickClipboard is STOPPED and no longer updated — the author released QcClip (separate repo mosheng1/QcClip, rewritten in Rust+GPUI without WebView; migration in QcClip: Settings → Data management → import from old QuickClipboard). QuickClipboard is free (open source, licence in repo), Windows build QuickClipboard_0.5.0_x64-setup.exe (0.5.0, 11.4 MB, Windows 10/11 x64; Android too). Useful for a powerful clipboard with OCR, WebDAV sync and pinned images — but for new installs prefer QcClip. Needs Windows 10/11 x64, admin rights (capture copies from elevated apps, Win+V), WebView2 (in Windows 10/11); UI Chinese/English/Japanese/Korean (no Russian); PRIVACY: history keeps passwords/tokens in plain text locally — clear it and set app filters (exclude password managers); mind WebDAV credentials; internet only for WebDAV/updates."
+ ],
+ "eg": [
+  "Download QuickClipboard_0.5.0_x64-setup.exe from GitHub releases (mosheng1/QuickClipboard) and install (or use the portable build); launch — a tray icon appears.",
+  "Open settings (gear/tray menu): pick the language (English/Chinese), the panel hotkey and mode (edge snapping, follow cursor).",
+  "Copy several items (Ctrl+C): text, a screenshot (Win+Shift+S), a file — open the panel by hotkey; items appear with type icons.",
+  "Test quick paste: press 1–9 in the list (per settings) or Enter — pastes into the active window; try plain-text paste on a formatted copy.",
+  "Test preview: hover an item (text/HTML/image/files), Ctrl+wheel scroll/zoom; toggle preview in settings.",
+  "Try OCR: paste a screenshot with text → right-click/OCR button → recognise and copy text (model languages in settings).",
+  "Set the app filter (do not record copies from password managers), history cleanup, ZIP import/export; optionally WebDAV sync/LAN transfer (pairing code); update — for new installs use QcClip (migrate via Settings → Data management)."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64); также Android",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "100 МБ (рекомендуется 200 МБ; в фоне ~10–50 МБ)",
+  "disk": "60 МБ + история (SQLite)",
+  "extra": "Права администратора (перехват из привилегированных приложений, Win+V); WebView2 (есть в Windows 10/11); версия НЕ обновляется — новая версия QcClip; интерфейс китайский/английский; история содержит чувствительные данные — очищайте; интернет не требуется (кроме WebDAV/обновлений)",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "100 MB (200 MB recommended; ~10–50 MB in background)",
+  "diskEn": "60 MB + history (SQLite)",
+  "extraEn": "Admin rights (capture from elevated apps, Win+V); WebView2 (in Windows 10/11); this version is UNMAINTAINED — new QcClip exists; Chinese/English UI; history holds sensitive data — clear it; no internet (except WebDAV/updates)"
+ },
+ "shot": {"action": "keep"}
+},
+"699": {
+ "s": "BaiduPanFilesTransfers: пакетное «пересохранение» чужих ссылок Baidu Netdisk в свой аккаунт, массовое создание ссылок и проверка их живости — GUI на Tkinter, интерфейс китайский",
+ "f": [
+  "BaiduPanFilesTransfers (hxz393/BaiduPanFilesTransfers) — бесплатная программа с открытым кодом (Python 3.10 + Tkinter) для Windows: программа пакетного сохранения ресурсов Baidu Netdisk — по описанию автора, она массово переносит ресурсы, которыми поделились в сети, в собственный аккаунт Baidu Netdisk, а также умеет массово создавать ссылки-шаринги и проверять их действительность; в карточке — пакетное сохранение ресурсов из публичных ссылок-шарингов Baidu Netdisk в собственный аккаунт, а также массовое создание ссылок для своих файлов и массовая проверка ссылок на доступность.",
+  "Возможности: массовая обработка списка share-ссылок (с паролями извлечения), автоматическое сохранение файлов/папок в свой Baidu Netdisk, пакетное создание новых ссылок-шарингов для выбранных файлов/папок, пакетная проверка действительности ссылок, обработка списков из файлов/буфера обмена, журнал результатов по каждой ссылке (успех/ошибка/причина), настройки задержек/потоков (по версии); простой Tkinter-интерфейс (китайский язык), автономный exe без установки (Python упакован).",
+  "BaiduPanFilesTransfers бесплатна (открытый код, лицензия в репозитории), Windows-файл BaiduPanFilesTransfers.exe (2.8.2, 13,4 МБ, Windows 7+ — собран на Win10 x64; запускается двойным кликом без установки; исходники — Python 3.6+). Полезен тем, кто хранит/собирает материалы на Baidu Netdisk (часто используется для каталогов, архивов, обновлений). Требует Windows 7/10/11 x64 (автор проверял на Win10 x64), действующего аккаунта Baidu Netdisk и интернета (доступ к pan.baidu.com; из ряда стран сервис/скорость ограничены — нужен доступный маршрут до Baidu); автор входа — cookie/данные аккаунта (берутся из браузера/по README; вводятся в программе) — НЕ передавайте cookie третьим лицам; права администратора не требуются; ИНТЕРФЕЙС КИТАЙСКИЙ (ориентируйтесь на README/подсказки); ВАЖНО: соблюдайте правила Baidu Netdisk (массовая автоматизация может приводить к лимитам/ограничениям аккаунта), сохраняйте только легальный контент и файлы, которые вам разрешено копировать; пароли/ссылки обрабатываются локально; обновляйтесь через релизы."
+ ],
+ "g": [
+  "Скачайте BaiduPanFilesTransfers.exe со страницы релизов GitHub (hxz393/BaiduPanFilesTransfers) и запустите двойным кликом (установка не требуется; при SmartScreen — «Подробнее → Выполнить в любом случае», если доверяете источнику).",
+  "Ознакомьтесь с интерфейсом по README (он на китайском): откройте вкладку/блок для пакетного сохранения ссылок (переноса в свой аккаунт) — там поля для входных данных.",
+  "Получите данные авторизации Baidu Netdisk (cookie аккаунта из браузера, где выполнен вход) по инструкции README и вставьте в соответствующее поле; проверьте, что аккаунт активен.",
+  "Подготовьте список ссылок-шарингов (с кодами извлечения) — по одной в строке или импортом из файла; укажите папку назначения в вашем Netdisk.",
+  "Запустите пакетную обработку: программа по очереди сохраняет ресурсы в ваш аккаунт; следите за журналом/статусами (успех/ошибка) и не закрывайте окно до завершения.",
+  "Для своих файлов используйте режим массового шаринга (создание ссылок): выберите файлы/папку → задайте параметры (срок/пароль — по версии) → получите список ссылок.",
+  "Для проверки чужих ссылок используйте режим проверки действительности (массовая проверка ссылок): вставьте список → запустите → отметьте живые/мёртвые; соблюдайте правила Baidu (не спамьте запросами), делайте паузы; обновляйтесь через релизы."
+ ],
+ "es": "BaiduPanFilesTransfers: batch re-saving of Baidu Netdisk share links into your account, mass link creation and link liveness checks — Tkinter GUI with a Chinese UI",
+ "ef": [
+  "BaiduPanFilesTransfers (hxz393/BaiduPanFilesTransfers) is a free open-source (Python 3.10 + Tkinter) Windows tool: batch-saving resources from public Baidu Netdisk share links into your own account, plus mass creation of share links for your files and mass link liveness checks.",
+  "Features: bulk processing of share links (with extraction codes), automatic saving to your Baidu Netdisk, batch creation of new share links (mass share), mass validity checking of links, lists from files/clipboard, per-link result log (success/error/reason), delay/thread settings per version; a simple Tkinter UI (Chinese), a standalone exe with no install (Python bundled).",
+  "BaiduPanFilesTransfers is free (open source, licence in repo), Windows file BaiduPanFilesTransfers.exe (2.8.2, 13.4 MB, Windows 7+ — built on Win10 x64; double-click to run; source is Python 3.6+). Useful for people storing/collecting materials on Baidu Netdisk. Needs Windows 7/10/11 x64, an active Baidu Netdisk account and internet (access to pan.baidu.com may be limited from some countries); login uses account cookies from your browser (per README) — never share cookies; no admin rights; CHINESE UI (use README/hints); IMPORTANT: follow Baidu Netdisk rules (automation may hit limits/restrictions), save only legal content you are allowed to copy; links/passwords are processed locally; update via releases."
+ ],
+ "eg": [
+  "Download BaiduPanFilesTransfers.exe from GitHub releases (hxz393/BaiduPanFilesTransfers) and run it (no install; on SmartScreen choose More info → Run anyway if you trust the source).",
+  "Read the interface with the README (Chinese): open the batch save section — it has the input fields.",
+  "Get Baidu Netdisk credentials (account cookies from the browser where you are logged in) per README and paste them into the field; verify the account is active.",
+  "Prepare a list of share links (with extraction codes), one per line or from a file; set the destination folder in your Netdisk.",
+  "Start batch processing: the tool saves resources into your account one by one; watch the log/statuses and keep the window open.",
+  "For your own files use the mass share mode: select files/folder → set options (expiry/password per version) → get the link list.",
+  "Use the validity check mode for foreign links: paste the list → run → see alive/dead; respect Baidu rules (avoid request spam), add delays; update via releases."
+ ],
+ "spec": {
+  "os": "Windows 7 / 10 / 11 (x64; собран на Windows 10 x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "100 МБ (рекомендуется 200 МБ)",
+  "disk": "30 МБ свободного места",
+  "extra": "Аккаунт Baidu Netdisk и интернет (доступ к pan.baidu.com); cookie аккаунта из браузера — никому не передавайте; интерфейс китайский; не спамьте запросами (лимиты Baidu); только легальный контент; права администратора не требуются",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "100 MB (200 MB recommended)",
+  "diskEn": "30 MB free space",
+  "extraEn": "A Baidu Netdisk account and internet (access to pan.baidu.com); browser account cookies — never share them; Chinese UI; avoid request spam (Baidu limits); legal content only; no admin rights"
+ },
+ "shot": {"action": "keep"}
+},
+"700": {
+ "s": "Resterm: API-as-code в терминале — запросы в текстовых .http/.rest файлах (HTTP/GraphQL/gRPC/WebSocket/SSE), окружения, workflow, профилировщик, туннели SSH/K8s, без аккаунтов и телеметрии",
+ "f": [
+  "Resterm (unkn0wn-root/resterm) — бесплатный инструмент с открытым кодом для Windows/macOS/Linux: «Resterm — An API-as-code workbench for the terminal. Resterm treats the file as the interface. A request is plain text in a .http or .rest file: method, URL, headers, body, auth, checks and settings» — работа с API как с кодом: каждый запрос — обычный текст в файле .http/.rest, который удобно хранить в Git и запускать из терминала.",
+  "Возможности (по README): HTTP, GraphQL, gRPC (с reflection и стримингом), WebSocket и SSE; окружения (файлы env, сгруппированные окружения, dotenv, переменные ОС); авторизация: bearer-токены, OAuth 2.0, токены из CLI (например, gh auth token); клиентские TLS-сертификаты, свои корневые CA, прокси, HTTP/2, cookie jar на окружение; @capture и @assert для захвата переменных и проверок, @poll и @retry; workflow, связывающие запросы в шаги, с @if и @for-each; RestermScript для логики и @rts test-блоки; редактор с Vim-движениями, автодополнением и встроенной диагностикой; @compare — отправка запроса в несколько окружений и diff ответов; трассировка таймлайна с бюджетами фаз и экспортом в OpenTelemetry; @profile — статистика задержек, гистограмма, P95/P99; SSH-туннели и Kubernetes port-forward; локальные mock-серверы и прокси, записывающий трафик как запросы/mock-и; resterm run для запуска из командной строки с JSON/JUnit-выводом; headless Go API; импорт из curl и OpenAPI с обозревателем операций, шаринг коллекций бандлами/zip; свои раскладки клавиш и темы; никаких аккаунтов и телеметрии. Встроенного ИИ/MCP нет — для LLM ставьте skill: resterm skill --agent claude (или codex).",
+  "Resterm бесплатен (открытый код, лицензия в репозитории), Windows-файл resterm_Windows_x86_64.exe (1.20.0, 66,5 МБ — один исполняемый файл, установка не требуется; также установка скриптом PowerShell: irm https://resterm.app/install.ps1 | iex и сборка из Go 1.25+). Полезен бэкенд-разработчикам, QA и DevOps, которые хотят хранить API-тесты в Git, запускать их в CI (resterm run, JSON/JUnit) и не зависеть от облачных коллекций. Требует Windows 10/11 x64, современный терминал (рекомендуется Windows Terminal), интерфейс TUI с Vim-клавишами (мышь — ограниченно); права администратора не требуются; интернет — только для тестируемых API (и импорта по http); аккаунты не нужны; документация — resterm.app/docs; для ИИ-агентов — resterm skill; обновляйтесь через релизы."
+ ],
+ "g": [
+  "Скачайте resterm_Windows_x86_64.exe со страницы релизов GitHub (unkn0wn-root/resterm) в папку из PATH (или установите PowerShell-скриптом с resterm.app); откройте Windows Terminal и проверьте: resterm --version (или resterm help).",
+  "Создайте файл api.http с первым запросом в формате .http (по документации resterm.app/docs): GET https://httpbin.org/json — и запустите resterm api.http (или интерактивный TUI); посмотрите ответ.",
+  "Добавьте заголовки, тело POST и проверки: @assert (статус-код, поле JSON) и @capture для сохранения значения в переменную окружения; запустите снова.",
+  "Создайте файл окружения (например, dev.env) с переменными и переключайте окружения (--env / @env — по документации); проверьте подстановку переменных в URL/заголовках.",
+  "Попробуйте GraphQL/gRPC/WebSocket/SSE (по докам — синтаксис в файле); проверьте @compare на двух окружениях и @profile для задержек (P95/P99).",
+  "Для CI/CD: resterm run api.http --json (или --junit) — получите машиночитаемый результат; опишите workflow со связанными запросами (@if/@for-each).",
+  "Импортируйте curl/OpenAPI (по команде в документации); при необходимости подключите ИИ-агенту skill: resterm skill --agent claude; обновляйтесь через релизы."
+ ],
+ "es": "Resterm: API-as-code in the terminal — requests in plain .http/.rest files (HTTP/GraphQL/gRPC/WebSocket/SSE), environments, workflows, profiler, SSH/K8s tunnels, no accounts or telemetry",
+ "ef": [
+  "Resterm (unkn0wn-root/resterm) is a free open-source tool for Windows/macOS/Linux: Resterm — An API-as-code workbench for the terminal. Resterm treats the file as the interface. A request is plain text in a .http or .rest file: method, URL, headers, body, auth, checks and settings — API work as code: every request is text in a file, Git-friendly and runnable from the terminal.",
+  "Features (per README): HTTP, GraphQL, gRPC (reflection and streaming), WebSocket and SSE; environments (env files, grouped environments, dotenv, OS variables); auth: bearer tokens, OAuth 2.0, tokens from CLIs (e.g. gh auth token); TLS client certificates, custom root CAs, proxies, HTTP/2, per-environment cookie jar; @capture and @assert, @poll and @retry; workflows chaining requests with @if and @for-each; RestermScript and @rts test blocks; editor with Vim motions, completion and diagnostics; @compare across environments; timeline tracing with phase budgets and OpenTelemetry export; @profile (latency stats, histogram, P95/P99); SSH tunnels and Kubernetes port-forwards; local mock servers and a recording proxy; resterm run with JSON/JUnit output; headless Go API; curl/OpenAPI import, shareable bundles; custom key bindings and themes; no accounts and no telemetry. No built-in AI/MCP — install the skill with resterm skill --agent claude (or codex).",
+  "Resterm is free (open source, licence in repo), Windows file resterm_Windows_x86_64.exe (1.20.0, 66.5 MB — a single exe, no install; a PowerShell installer irm https://resterm.app/install.ps1 | iex and Go 1.25+ build too). Useful for backend devs, QA and DevOps keeping API tests in Git and running them in CI. Needs Windows 10/11 x64, a modern terminal (Windows Terminal recommended), a Vim-style TUI; no admin rights; internet only for APIs under test; no accounts; docs at resterm.app/docs; update via releases."
+ ],
+ "eg": [
+  "Download resterm_Windows_x86_64.exe from GitHub releases (unkn0wn-root/resterm) into a PATH folder (or install via the resterm.app script); open Windows Terminal and run resterm --version.",
+  "Create api.http with a first .http request (per resterm.app/docs): GET https://httpbin.org/json — run resterm api.http (or the interactive TUI); view the response.",
+  "Add headers, a POST body and checks: @assert (status code, JSON field) and @capture to save a value into an environment variable; run again.",
+  "Create an env file (e.g. dev.env) with variables and switch environments (per docs); verify variable substitution in URLs/headers.",
+  "Try GraphQL/gRPC/WebSocket/SSE (file syntax per docs); test @compare across two environments and @profile for latency (P95/P99).",
+  "For CI/CD: resterm run api.http --json (or --junit) — machine-readable results; describe a workflow with chained requests (@if/@for-each).",
+  "Import curl/OpenAPI (per docs command); optionally give an AI agent the skill: resterm skill --agent claude; update via releases."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также macOS/Linux)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ (рекомендуется 128 МБ)",
+  "disk": "80 МБ свободного места",
+  "extra": "Современный терминал (Windows Terminal рекомендуется); управление Vim-клавишами; права администратора не требуются; аккаунты/телеметрия отсутствуют; интернет — только для тестируемых API",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB (128 MB recommended)",
+  "diskEn": "80 MB free space",
+  "extraEn": "A modern terminal (Windows Terminal recommended); Vim-style keys; no admin rights; no accounts/telemetry; internet only for APIs under test"
+ },
+ "shot": {"action": "keep"}
+},
+"701": {
+ "s": "BaoCut: открытый видеоредактор «для ИИ-агентов» — агент (Claude Code/Codex/Cursor) транскрибирует, субтитрирует, переводит, дублирует и монтирует; вы проверяете в браузерном редакторе",
+ "f": [
+  "BaoCut (JimLiu/baocut) — бесплатный видеоредактор с открытым кодом: «The video editor built for agents. Your agent does the editing. You review and fine-tune» — редактор, спроектированный под ИИ-агентов: вы даёте агенту (Claude Code, Codex, Cursor и др.) задачу одной фразой, агент работает через CLI/MCP/skill (транскрибация, субтитры, перевод, дубляж, нарезка, вертикальные шортсы, объясняющее видео с виртуальным ведущим), а вы проверяете результат и правите в браузерном редакторе (единый таймлайн, общий стек команд и отмены).",
+  "Возможности (по README): транскрибация локальными моделями (Whisper large-v3/v3-turbo, Qwen3-ASR, MOSS с диаризацией) или онлайн-API с точностью до слова; субтитры (оригинал/перевод/двуязычные, стили запоминаются на проект); дубляж на другой язык (перевод, отделение вокала HTDemucs, синтез речи по предложениям клонированным или готовым голосом, укладка новой дорожки); нарезка «говорящей головы» (удаление слов-паразитов и пауз); вертикальные шортсы; объясняющее видео с виртуальным ведущим; единый редактируемый проект (транскрипты, переводы, слои субтитров, главы, озвучка, графика — внутри одного видео; SRT/MP4/аудио/транскрипт — экспорт из него); точечные правки (исправить одну строку субтитров/заменить дубль/переозвучить предложение) с квитанцией и откатом; ограниченная автономия (scope, режим доступа, бюджет, подтверждение разрушительных действий); проверки честно сообщают об ошибках; приложение ставит команду baocut в терминал и skill для агента (baocut skill install); без внешнего агента — встроенный чат в приложении (работает на Codex CLI или Claude Code, в которые выполнен вход).",
+  "BaoCut бесплатен (открытый код, лицензия в репозитории), Windows-установщик BaoCut-3.24.4-build.117-win-x64-vulkan-setup.exe (3.24.4, 243 МБ, Windows 10/11 x64 — сборка с Vulkan-рендерингом/ускорением; также macOS Apple Silicon). Полезен авторам контента, переводчикам и монтажёрам, которые хотят «агентом делать монтаж» с проверяемым результатом. Требует Windows 10/11 x64, Vulkan-совместимой видеокарты с драйверами (сборка vulkan; для локальных моделей/рендера — GPU; рекомендуется 16 ГБ ОЗУ и много места на диске), установленного и авторизованного агента (Claude Code/Codex/Cursor по подписке или API-ключу) либо встроенного чата; ffmpeg и локальные модели могут докачиваться (интернет нужен при первом запуске/для онлайн-API и переводов); права администратора для установки; ПРОВЕРЯЙТЕ результат агента (тексты, переводы, права на скачанные видео/музыку, уместность голосов); платные API/подписки расходуются по мере работы; молодой проект (3.x) — обновляйтесь через релизы и читайте баг-трекер."
+ ],
+ "g": [
+  "Скачайте BaoCut-3.24.4-build.117-win-x64-vulkan-setup.exe со страницы релизов GitHub (JimLiu/baocut) и установите; запустите BaoCut один раз — приложение поставит команду baocut в терминал (откройте новый терминал и проверьте: baocut status — покажет, чего не хватает: локальные модели, ffmpeg и т.д.).",
+  "Установите skill для агента: baocut skill install (инструкция для Claude Code/Codex и др.); убедитесь, что агент (Claude Code/Codex/Cursor) установлен и авторизован — или используйте встроенный чат Home на Codex CLI/Claude Code.",
+  "Дайте агенту первую задачу одной фразой, например: «Транскрибируй talk.mp4, добавь русские субтитры и экспортируй MP4»; наблюдайте работу через baocut status/логи.",
+  "Откройте ссылку на просмотр, которую выдаст агент, — это браузерный редактор этого видео; посмотрите таймлайн/субтитры, внесите правку (например, «субтитр на 0:42 перекрывает лицо») и убедитесь, что агент меняет только нужное.",
+  "Попробуйте дубляж/перевод (выберите целевой язык) или нарезку шортсов/удаление пауз — агент вернёт квитанцию об изменении; при ошибке откатите правку (undo в стеке).",
+  "Проверьте экспорт: SRT/MP4/аудио/транскрипт — выберите нужные (по README/команде агента); проверьте MP4 и субтитры в проигрывателе.",
+  "Проверяйте права/лицензии исходников и скачанных материалов, тексты перевода перед публикацией; держите бэкапы проектов; обновляйтесь через релизы (3.x — молодой проект)."
+ ],
+ "es": "BaoCut: an open-source «for agents» video editor — an AI agent (Claude Code/Codex/Cursor) transcribes, subtitles, translates, dubs and cuts; you review in the browser editor",
+ "ef": [
+  "BaoCut (JimLiu/baocut) is a free open-source video editor: The video editor built for agents. Your agent does the editing. You review and fine-tune — built for AI agents: give Claude Code, Codex, Cursor (etc.) a one-sentence task; the agent works via CLI/MCP/skill (transcribe, subtitle, translate, dub, cut a talking-head, vertical shorts, explainer with a virtual host), then you review and fine-tune in a browser editor sharing one timeline, command gateway and undo stack.",
+  "Features (per README): local transcription (Whisper large-v3/v3-turbo, Qwen3-ASR, MOSS with diarization) or online APIs with word-level timing; subtitles (original/translated/bilingual, styles remembered per project); dubbing (translation, HTDemucs vocal separation, cloned or preset voice per sentence); filler/pause cutting; vertical shorts; explainer with a virtual host; one editable project (transcripts, translations, subtitle layers, chapters, voice-overs, motion graphics; SRT/MP4/audio/transcripts are exports); scoped edits with a receipt and undo; bounded autonomy (scope, access mode, budget, approvals); honest checks; the app installs the baocut command and agent skill (baocut skill install); without an external agent — in-app chat on signed-in Codex CLI/Claude Code.",
+  "BaoCut is free (open source, licence in repo), Windows installer BaoCut-3.24.4-build.117-win-x64-vulkan-setup.exe (3.24.4, 243 MB, Windows 10/11 x64 — Vulkan build; macOS Apple Silicon too). Useful for creators/translators who want agent-driven editing with reviewable results. Needs Windows 10/11 x64, a Vulkan-capable GPU and drivers (Vulkan build; GPU for local models/rendering; 16 GB RAM and plenty of disk recommended), an installed authorised agent (Claude Code/Codex/Cursor subscription or API key) or the built-in chat; ffmpeg/local models may download (internet needed first run/online APIs); admin rights for setup; REVIEW the agent's output (texts, translations, rights to downloaded media, voices); paid APIs are consumed; young (3.x) — update via releases."
+ ],
+ "eg": [
+  "Download BaoCut-3.24.4-build.117-win-x64-vulkan-setup.exe from GitHub releases (JimLiu/baocut), install and launch BaoCut once — it puts the baocut command into your terminal (open a new terminal and run baocut status: lists what is missing — local models, ffmpeg, etc.).",
+  "Install the agent skill: baocut skill install; make sure your agent (Claude Code/Codex/Cursor) is installed and authorised — or use the in-app Home chat on Codex CLI/Claude Code.",
+  "Give the agent a first one-sentence task, e.g. «Transcribe talk.mp4, add Russian subtitles and export an MP4»; watch progress via baocut status/logs.",
+  "Open the review link the agent returns — the browser editor for this video; check the timeline/captions, request a fix (e.g. «the subtitle at 0:42 covers the face») and verify only that changes.",
+  "Try dubbing/translation (choose the target language) or shorts/filler cutting — the agent returns a receipt; undo in the stack on errors.",
+  "Check exports: SRT/MP4/audio/transcript — pick what you need; verify the MP4 and subtitles in a player.",
+  "Verify rights/licences of sources and downloaded media, review translations before publishing; keep project backups; update via releases (3.x is young)."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также macOS Apple Silicon)",
+  "bit": "x64",
+  "cpu": "x86-64 (многоядерный рекомендуется; локальные модели — CPU/GPU)",
+  "ram": "8 ГБ (рекомендуется 16 ГБ)",
+  "disk": "2 ГБ + модели и медиа (десятки ГБ)",
+  "extra": "Vulkan-совместимая видеокарта/драйверы (сборка vulkan); установленный и авторизованный агент (Claude Code/Codex/Cursor) или встроенный чат; ffmpeg/модели докачиваются (интернет); права администратора для установки; проверяйте результат и права на материалы",
+  "cpuEn": "x86-64 (multi-core recommended; local models use CPU/GPU)",
+  "ramEn": "8 GB (16 GB recommended)",
+  "diskEn": "2 GB + models and media (tens of GB)",
+  "extraEn": "Vulkan-capable GPU/drivers (Vulkan build); an installed authorised agent (Claude Code/Codex/Cursor) or the built-in chat; ffmpeg/models download (internet); admin rights for setup; review output and media rights"
+ },
+ "shot": {"action": "keep"}
+},
+"702": {
+ "s": "AriaNg GUI: настольная оболочка для aria2 — многопоточные загрузки, торренты/PT, сохранение незавершённых задач, уведомления; в релизе — 32-битный Windows-архив (старая версия)",
+ "f": [
+  "AriaNg GUI (Xmader/aria-ng-gui) — бесплатная программа с открытым кодом (Electron-оболочка): графический клиент для aria2, встроенный в настольное приложение: в него уже включён aria2c, поэтому не нужно отдельно устанавливать и настраивать движок — открыл, вставил ссылку, качается.",
+  "Возможности (по README): встроенный aria2c и многопоточная загрузка (сегментированная), автосохранение незавершённых задач при выходе и их дозагрузка при следующем запуске, поддержка BitTorrent/PT (торрент-файлы и magnet-ссылки), уведомления о завершении загрузок, многоязычный интерфейс (включая русский у AriaNg), настройка нескольких aria2 RPC (локальный/удалённый сервер), открытие папки загрузок и показ файла в проводнике (для встроенного RPC), адаптивный веб-интерфейс AriaNg (работает и с телефона при подключении к RPC), удобные диалоги (новая загрузка, параметры, очереди), настройки лимитов скорости/одновременных загрузок; конфигурация aria2 — файл aria2.conf в %APPDATA%\\aria-ng-gui\\aria2.conf (можно править вручную).",
+  "AriaNg GUI бесплатна (открытый код, лицензия в репозитории), Windows-архив AriaNgGUI-win32-ia32.zip (3.1.2, 65,8 МБ, Windows 10/11 — 32-битная сборка, запускается и на x64; портативно — распаковать и запустить exe; есть npm/scoop установка). Полезна тем, кому нужен простой «качальщик» с aria2 под капотом: многопоточные HTTP/FTP, торренты, докачка после перезапуска. ВНИМАНИЕ: версия 3.1.2 старая и, судя по репозиторию, давно не обновляется (старый Electron/aria2 — возможны дыры безопасности, часть сайтов/протоколов может не работать); для новых задач лучше свежие связки: aria2 + AriaNg (веб-версия), Motrix, Free Download Manager, AB Download Manager (см. карточки). Требует Windows 10/11 (32/64-бит; проверьте, что сборка ia32 запускается), прав администратора не требуется (портативно; для записи в системные папки — права), интернет обязателен; для PT/торрентов соблюдайте правила трекера и авторские права (используйте легальный контент); не выставляйте RPC наружу без секретного токена (rpc-secret в aria2.conf); при проблемах с загрузкой проверяйте логи/конфигурацию aria2."
+ ],
+ "g": [
+  "Скачайте AriaNgGUI-win32-ia32.zip со страницы релизов GitHub (Xmader/aria-ng-gui) и распакуйте в постоянную папку; запустите AriaNgGUI.exe (установка не требуется).",
+  "Вставьте ссылку на файл (HTTP/FTP) в поле новой загрузки и нажмите старт; убедитесь, что загрузка началась и идёт многопоточно (прогресс/скорость).",
+  "Проверьте папку загрузок: по умолчанию — в настройках приложения/aria2.conf; нажмите кнопку открытия папки загрузок в интерфейсе AriaNg.",
+  "Добавьте торрент: откройте .torrent или magnet-ссылку (только легальный контент) — проверьте, что aria2 принимает задачу и отображает пиров/скорость.",
+  "Настройте лимиты (скорость, число соединений) в настройках AriaNg; попробуйте поставить загрузку на паузу, выйти из программы и запустить снова — незавершённая задача должна сохраниться (докачка).",
+  "При необходимости отредактируйте %APPDATA%\\aria-ng-gui\\aria2.conf (папка загрузок, rpc-secret, параметры BT) и перезапустите программу; для удалённого RPC добавьте подключение в настройках RPC.",
+  "Учитывайте, что версия старая (3.1.2, обновлений нет) — не используйте для чувствительных RPC без токена; для новых задач смотрите свежие альтернативы (AriaNg+aria2, Motrix, FDM); интернет обязателен."
+ ],
+ "es": "AriaNg GUI: a desktop shell for aria2 — multi-threaded downloads, torrents/PT, saving unfinished tasks, notifications; this release is a 32-bit Windows archive (old version)",
+ "ef": [
+  "AriaNg GUI (Xmader/aria-ng-gui) is a free open-source Electron wrapper: a GUI client for aria2 bundled into a desktop app: aria2c is included, so you do not install/configure the engine separately — paste a link and download.",
+  "Features (per README): bundled aria2c and multi-threaded (segmented) downloads, saving unfinished tasks on exit and resuming on next launch, BitTorrent/PT (torrent files and magnet links), completion notifications, multilingual UI (AriaNg includes Russian), multiple aria2 RPC connections (local/remote), opening the download folder/in the file manager (built-in RPC), responsive AriaNg web UI, download dialogs and speed/concurrency limits; aria2 config in %APPDATA%\\aria-ng-gui\\aria2.conf (editable manually).",
+  "AriaNg GUI is free (open source, licence in repo), Windows archive AriaNgGUI-win32-ia32.zip (3.1.2, 65.8 MB, Windows 10/11 — a 32-bit build that also runs on x64; portable — unpack and run; npm/scoop install too). Useful for a simple aria2-powered downloader: multi-threaded HTTP/FTP, torrents, resume. WARNING: 3.1.2 is old and unmaintained (old Electron/aria2 — security holes possible, some sites may fail); for new work prefer fresh combos: aria2 + AriaNg web, Motrix, Free Download Manager, AB Download Manager. Needs Windows 10/11, no admin rights (portable), internet; for PT/torrents follow tracker rules and copyright (legal content only); never expose RPC without rpc-secret; check logs/aria2.conf on problems."
+ ],
+ "eg": [
+  "Download AriaNgGUI-win32-ia32.zip from GitHub releases (Xmader/aria-ng-gui), unpack to a permanent folder and run AriaNgGUI.exe (no install).",
+  "Paste a file link (HTTP/FTP) into the new download field and press start; verify multi-threaded download progress/speed.",
+  "Check the download folder (per settings/aria2.conf); use the open-download-folder button in the AriaNg UI.",
+  "Add a torrent: open a .torrent or magnet link (legal content only) — verify aria2 accepts it and shows peers/speed.",
+  "Set limits (speed, connections) in AriaNg settings; pause a download, quit the app and relaunch — the unfinished task should persist and resume.",
+  "If needed edit %APPDATA%\\aria-ng-gui\\aria2.conf (download dir, rpc-secret, BT options) and restart; add a remote RPC connection in RPC settings.",
+  "Remember the version is old (3.1.2, no updates) — never expose RPC without a token; for new tasks see fresh alternatives (AriaNg+aria2, Motrix, FDM); internet required."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (32/64-бит; архив ia32)",
+  "bit": "x86 (запускается на x64)",
+  "cpu": "Любой x86-совместимый",
+  "ram": "200 МБ (рекомендуется 400 МБ; Electron)",
+  "disk": "200 МБ свободного места + место под загрузки",
+  "extra": "Интернет; права администратора не требуются (портативно); версия 3.1.2 старая и не обновляется; RPC не выставлять наружу без rpc-secret; торренты — только легальный контент",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "200 MB (400 MB recommended; Electron)",
+  "diskEn": "200 MB free space + download space",
+  "extraEn": "Internet; no admin rights (portable); 3.1.2 is old and unmaintained; never expose RPC without rpc-secret; torrents — legal content only"
+ },
+ "shot": {"action": "keep"}
+},
+"703": {
+ "s": "Aspia: открытая система удалённого рабочего стола и управления — Host/Client/Console, передача файлов, терминал, системная информация, NAT traversal по ID через Router/Relay; в релизе — Router и Host (MSI)",
+ "f": [
+  "Aspia (dchapyshev/aspia) — бесплатная система удалённого рабочего стола и управления компьютерами с открытым кодом (GPL-3.0): «Aspia — Remote desktop, file transfer and system information tool. With Aspia, you can create your own NAT traversal infrastructure (using Router and Relay servers) with connection by ID or use direct connections» — собственное «TeamViewer-подобное» решение на своей инфраструктуре: управление ПК по ID через свои роутер/релей-серверы или напрямую по IP, с шифрованием и разграничением прав.",
+  "Возможности (по README): удалённый рабочий стол (просмотр и управление), передача файлов, удалённый терминал, подробная системная информация (оборудование/ОС/сеть), текстовый чат, диспетчер задач, шифрование трафика, авторизация пользователей с разными правами доступа, адресная книга с шифрованием и мастер-паролем, NAT traversal с подключением по ID (через Aspia Router и Aspia Relay), прямые подключения, поддержка звука, видеозапись сессий; компоненты: Host (устанавливается на управляемый ПК), Client (кто подключается), Console (администрирование/адресная книга), Router и Relay (инфраструктура ID/ретрансляции) — для Windows, Linux, macOS, Android (Host/Client), Router/Relay — Windows/Linux.",
+  "Aspia бесплатна (GPL-3.0), в карточке — Windows-сборки aspia-router-3.10.3-x86_64.msi и aspia-host-3.10.3-x86.msi (3.10.3, 4,66 МБ — роутер и хост; остальные компоненты — Client/Console/Relay — в релизах). Подходит компаниям и энтузиастам, которым нужна своя инфраструктура удалённого доступа без облака и подписок. Требует Windows 7/2008 R2 или новее (x64/ARM64), прав администратора (служба Host, установка MSI), настройки сети/портов (Router по умолчанию слушает порт 8060, Relay — 8061; откройте в брандмауэре; проверьте порты по README), для подключения по ID — запущенный Router (публичный IP) и Relay; для прямых подключений — доступность порта Host (по умолчанию 8050; по README) и пароль/учётную запись; адресная книга с мастер-паролем хранится у администратора; БЕЗОПАСНОСТЬ: не выставляйте Host в интернет без пароля и шифрования, используйте сильные пароли, брандмауэр и обновления; управление чужими ПК — только с согласия владельца; интернет нужен для удалённых подключений."
+ ],
+ "g": [
+  "Скачайте aspia-router-3.10.3-x86_64.msi и aspia-host-3.10.3-x86.msi (и при необходимости Client/Console) со страницы релизов GitHub (dchapyshev/aspia).",
+  "На машине с публичным IP установите aspia-router (MSI, права администратора), запустите службу; откройте в брандмауэре порт Router (по умолчанию 8060 TCP) и порт Relay (8061 TCP), если используете Relay.",
+  "На управляемом ПК установите aspia-host (MSI); в настройках Host задайте имя пользователя и пароль (или привяжите к адресной книге Console), разрешите нужные функции (рабочий стол, файлы, терминал).",
+  "На своём ПК установите Console: создайте адресную книгу (мастер-пароль), добавьте компьютер по ID (Router) или напрямую по IP; при использовании ID укажите адрес роутера и при необходимости релей.",
+  "Подключитесь к компьютеру из Console/Client: проверьте удалённый рабочий стол (просмотр/управление), передачу файлов и терминал; убедитесь, что шифрование включено.",
+  "Для прямых подключений настройте доступность порта Host (по умолчанию 8050) в брандмауэре/роутере — но это требует проброса порта; для интернета предпочтительнее схема с Router+Relay по ID.",
+  "Ограничьте права пользователей адресной книги; делайте резервные копии адресной книги; не используйте простые пароли; обновляйте все компоненты согласованно (версии должны совпадать — 3.10.3) через релизы."
+ ],
+ "es": "Aspia: an open-source remote desktop and management system — Host/Client/Console, file transfer, terminal, system info, NAT traversal by ID via Router/Relay; this release has Router and Host MSIs",
+ "ef": [
+  "Aspia (dchapyshev/aspia) is a free open-source (GPL-3.0) remote desktop and computer management system: Aspia — Remote desktop, file transfer and system information tool. With Aspia, you can create your own NAT traversal infrastructure (using Router and Relay servers) with connection by ID or use direct connections — a self-hosted TeamViewer-like solution with own Router/Relay servers or direct IP connections, encryption and access rights.",
+  "Features (per README): remote desktop (view and control), file transfer, remote terminal, detailed system information (hardware/OS/network), text chat, task manager, traffic encryption, user authorisation with different permissions, address book with encryption and master password, NAT traversal by ID (Aspia Router and Relay), direct connections, audio, video recording; components: Host (on the controlled PC), Client (the viewer), Console (administration/address book), Router and Relay (ID/relay infrastructure) — Windows, Linux, macOS, Android (Host/Client), Router/Relay on Windows/Linux.",
+  "Aspia is free (GPL-3.0); this card lists aspia-router-3.10.3-x86_64.msi and aspia-host-3.10.3-x86.msi (3.10.3, 4.66 MB — router and host; Client/Console/Relay are in releases). For companies/enthusiasts wanting their own remote access without cloud or subscriptions. Needs Windows 7/2008 R2+ (x64/ARM64), admin rights (Host service, MSI), network/ports configured (Router listens on 8060, Relay on 8061 by default — open in firewall; Host 8050 for direct per README), a running Router with a public IP (+Relay) for ID connections, a password/address book; address book has a master password; SECURITY: never expose Host online without a password/encryption, use strong auth and updates; control only PCs you are authorised to; internet for remote connections."
+ ],
+ "eg": [
+  "Download aspia-router-3.10.3-x86_64.msi and aspia-host-3.10.3-x86.msi (and Client/Console as needed) from GitHub releases (dchapyshev/aspia).",
+  "On a machine with a public IP install aspia-router (MSI, admin rights), start the service; open the Router port (8060 TCP by default) and Relay port (8061 TCP) in the firewall if you use Relay.",
+  "On the controlled PC install aspia-host (MSI); in Host settings set a username/password (or bind to the Console address book) and allow the needed functions (desktop, files, terminal).",
+  "On your PC install Console: create an address book (master password), add a computer by ID (Router) or directly by IP; for ID specify the router address and relay if needed.",
+  "Connect from Console/Client: test the remote desktop (view/control), file transfer and terminal; verify encryption is on.",
+  "For direct connections make the Host port reachable (8050 by default) in the firewall/router — this needs port forwarding; on the internet prefer the Router+Relay by-ID scheme.",
+  "Limit address-book user rights; back up the address book; no weak passwords; update all components together (versions must match — 3.10.3) via releases."
+ ],
+ "spec": {
+  "os": "Windows 7 / 2008 R2 или новее (x64/ARM64); также Linux/macOS/Android (компоненты)",
+  "bit": "x64 (Host также x86)",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ (рекомендуется 128 МБ)",
+  "disk": "30 МБ свободного места",
+  "extra": "Права администратора (служба Host, MSI); порты в брандмауэре (Router 8060, Relay 8061, Host 8050 — по README); Router с публичным IP для подключения по ID; сильные пароли; версии компонентов должны совпадать; интернет для удалённых подключений",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB (128 MB recommended)",
+  "diskEn": "30 MB free space",
+  "extraEn": "Admin rights (Host service, MSI); firewall ports (Router 8060, Relay 8061, Host 8050 per README); a public-IP Router for ID connections; strong passwords; component versions must match; internet for remote connections"
+ },
+ "shot": {"action": "keep"}
+},
+"704": {
+ "s": "AISuperDomain (Aila): настольное приложение, которое отправляет один вопрос сразу в несколько ИИ — ChatGPT, Gemini, Claude, Copilot, Perplexity, Grok и др. — и показывает ответы рядом (в релизе — Windows-архив, нужен .NET 8)",
+ "f": [
+  "AISuperDomain (Aila, win4r/AISuperDomain) — бесплатное приложение с открытым кодом (MIT) для Windows/macOS: «Engage with Every Leading AI at Once, Uncover the Ultimate Insights» — «Aila Desktop Application integrates multiple leading AI models into a single desktop application... you can pose a question and receive simultaneous answers from a variety of AI models»: один запрос уходит сразу в несколько ИИ-сервисов, и вы видите ответы на одном экране для сравнения.",
+  "Возможности (по README): одновременная работа с несколькими ИИ — ChatGPT, Gemini (в т.ч. Gemini Pro 1.5), Claude, Copilot, Mistral AI, Poe, Coze, Perplexity, HuggingChat, YouAI, lmsys chat, Together AI, Grok AI, AI Playground, Pi AI, Devin AI, Tongyi Qianwen, DouBao, ChatGLM, Character AI, Meta Image Generator, Suno AI, Wenxin Yiyan, Kimi Chat и др.; настройка числа отображаемых ответов (1/2/3/4/6 моделей), полноэкранный просмотр ответа по клику на имя ИИ и возврат кнопкой Home; подсказки промптов по «/», «постоянный промпт» по «#», отправка Tab+Enter, кнопка Switch для переключения моделей; меню настроек (выбор моделей, количество, файл конфигурации — JS-скрипты), возможность добавить свой ИИ: через devtools найти HTML поля ввода и сгенерировать скрипт (README показывает пример); Aila — это оболочка на WebView, каждый ИИ открывается как веб-страница сервиса.",
+  "AISuperDomain бесплатен (MIT), Windows-архив Aila_windows10.zip (1.1, 118 МБ, Windows 10/11 x64). Полезен тем, кто сравнивает ответы разных моделей и хочет «всё в одном окне». Требует Windows 10/11 x64, .NET 8 (README: установите .NET 8 перед установкой), WebView2 (есть в Windows 10/11), прав администратора при установке; ВАЖНО: по README нужно установить приложенный в архиве/репозитории сертификат (доверять ему стоит только если вы доверяете источнику — это самоподписанный сертификат автора; проверьте отпечаток/описание); требует учётных записей в выбранных ИИ-сервисах (вход в каждом встроенном окне) и интернета; актуальность: версия 1.1, проект развивался в 2024 г. — вёрстка сервисов меняется, часть ИИ может перестать работать (добавление/правка JS-скриптов — в конфигурации); работа зависит от лимитов/условий сервисов (автоматизированное встраивание может нарушать их правила — на свой риск); не вводите пароли от важных аккаунтов без необходимости; интерфейс англоязычный (README на многих языках); обновляйтесь через релизы."
+ ],
+ "g": [
+  "Проверьте .NET 8 и WebView2 (Windows 10/11): установите .NET 8 Desktop Runtime с сайта Microsoft, если не установлен; скачайте Aila_windows10.zip со страницы релизов GitHub (win4r/AISuperDomain).",
+  "Установите приложенный сертификат и приложение — только если доверяете репозиторию/автору (README: Windows users must install the provided certificate before installation); распакуйте архив и следуйте инструкции установки из README.",
+  "Запустите Aila; войдите в аккаунты нужных ИИ-сервисов в каждом встроенном окне (ChatGPT, Gemini, Claude и т.д.) — при необходимости пройдите проверки/2FA.",
+  "Откройте меню настроек (иконка слева вверху): выберите модели для отображения и количество ответов (1/2/3/4/6).",
+  "Задайте вопрос в поле ввода и отправьте (Tab+Enter или кнопка Submit) — дождитесь ответов от нескольких ИИ одновременно; проверьте кнопку Switch и полноэкранный режим (клик по имени ИИ, возврат — Home).",
+  "Попробуйте «/» (подсказки промптов) и «#» (постоянный промпт); при желании откройте Config File (JS-скрипты) и добавьте/поправьте сервис по README (поиск HTML поля ввода через devtools).",
+  "Если какой-то ИИ перестал отвечать — вероятно, изменилась вёрстка сервиса: обновитесь через релизы или поправьте скрипт; помните о лимитах/правилах сервисов и не вводите лишние персональные данные."
+ ],
+ "es": "AISuperDomain (Aila): a desktop app sending one question to several AIs at once — ChatGPT, Gemini, Claude, Copilot, Perplexity, Grok etc. — showing answers side by side (Windows archive, needs .NET 8)",
+ "ef": [
+  "AISuperDomain (Aila, win4r/AISuperDomain) is a free open-source (MIT) app for Windows/macOS: Engage with Every Leading AI at Once, Uncover the Ultimate Insights — Aila integrates multiple leading AI models into one desktop app: pose a question and receive simultaneous answers from a variety of models side by side.",
+  "Features (per README): simultaneous work with ChatGPT, Gemini (incl. Gemini Pro 1.5), Claude, Copilot, Mistral AI, Poe, Coze, Perplexity, HuggingChat, YouAI, lmsys chat, Together AI, Grok AI, AI Playground, Pi AI, Devin AI, Tongyi Qianwen, DouBao, ChatGLM, Character AI, Meta Image Generator, Suno AI, Wenxin Yiyan, Kimi Chat and more; configurable answer count (1/2/3/4/6 models), full-screen answer view by clicking the AI name and Home to return; prompt suggestions with «/», persistent prompt with «#», Tab+Enter submit, Switch button; settings menu (models, count, config file — JS scripts), add your own AI by inspecting the input HTML via devtools and generating a script; Aila is a WebView shell showing each AI's web page.",
+  "AISuperDomain is free (MIT), Windows archive Aila_windows10.zip (1.1, 118 MB, Windows 10/11 x64). Useful for comparing answers across models in one window. Needs Windows 10/11 x64, .NET 8 (README: install .NET 8 first), WebView2, admin rights for install; IMPORTANT: per README install the provided certificate before setup (trust it only if you trust the source — the author's self-signed certificate); requires accounts in the chosen AI services and internet; version 1.1 from 2024 — site layouts change, some AIs may stop working (fix/add scripts in config); embedding may violate service rules — at your own risk; English UI; update via releases."
+ ],
+ "eg": [
+  "Check .NET 8 and WebView2 (Windows 10/11): install the .NET 8 Desktop Runtime from Microsoft if missing; download Aila_windows10.zip from GitHub releases (win4r/AISuperDomain).",
+  "Install the provided certificate and the app — only if you trust the repository/author (README: Windows users must install the provided certificate before installation); unpack and follow the README install steps.",
+  "Launch Aila; sign in to the AI services you need in each embedded window (ChatGPT, Gemini, Claude etc.), completing checks/2FA as needed.",
+  "Open the settings menu (top-left icon): select models and the number of answers (1/2/3/4/6).",
+  "Ask a question and submit (Tab+Enter or Submit) — wait for simultaneous answers; test Switch and full-screen view (click an AI name, Home to return).",
+  "Try «/» (prompt suggestions) and «#» (persistent prompt); optionally open Config File (JS scripts) to add/fix a service per README (find the input HTML via devtools).",
+  "If an AI stops answering, its site layout likely changed: update via releases or fix the script; respect service limits/rules and avoid extra personal data."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также macOS)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "300 МБ (рекомендуется 512 МБ и больше с числом окон ИИ)",
+  "disk": "300 МБ свободного места",
+  "extra": ".NET 8 Desktop Runtime; WebView2 (есть в Windows 10/11); сертификат из архива — устанавливать только доверяя источнику; аккаунты ИИ-сервисов и интернет; права администратора при установке; версия 1.1 (2024) — часть сервисов может не работать",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "300 MB (512 MB+ recommended with more AI windows)",
+  "diskEn": "300 MB free space",
+  "extraEn": ".NET 8 Desktop Runtime; WebView2 (in Windows 10/11); the archive certificate — install only if you trust the source; AI service accounts and internet; admin rights for install; version 1.1 (2024) — some services may break"
+ },
+ "shot": {"action": "keep"}
+},
+"705": {
+ "s": "Transub Player: видеоплеер с живыми субтитрами — встроенный Whisper распознаёт и переводит речь на лету (включая русский), цветокоррекция по сцене и LUT, улучшение картинки, запись потоков",
+ "f": [
+  "Transub Player (dlsandy/Transub-Player) — бесплатный видеоплеер: «Not just understand it — make it look better. Live subtitle translation that keeps up with the second you’re watching; scene tone and LUTs that lift the picture. Foreign films, dramas, anime — watch first, even without a subtitle file. Open a video and the picture appears right away; readable subtitles catch up soon after» — плеер, который на лету распознаёт речь (Whisper) и показывает/переводит субтитры без готового файла субтитров, плюс цветокоррекция и улучшение изображения.",
+  "Возможности (по README, версия 2.x): живая транскрибация встроенным Whisper (распознавание по мере просмотра, видимый прогресс, перезапуск распознавания с текущей позиции — Restart from here; встроенный libmpv с рендером D3D11 в процессе, без внешнего mpv.exe); режимы субтитров Перевод / Оригинал / Двуязычный по одной клавише (1/2/3; перевод готовится, оригинал пока работает); целевые языки и язык интерфейса: упрощённый/традиционный китайский, японский, корейский, английский, испанский, португальский (Бразилия), РУССКИЙ; «Scene tone» — автогрейд по текущему кадру (опционально «следовать при воспроизведении»), сохранение предпочтений/интенсивности, ручные ползунки яркости/контраста/насыщенности и 3D LUT (.cube/.3dl/.hald); «Picture enhance» (клавиша E: Off/Light/Enhance — sharpen, deband, HQ scale); живое ASR для потоков/захвата экрана (отключаемо), опционально TEN VAD (пропуск тишины); открытие сетевых потоков (в т.ч. VOD с перемоткой) и запись в локальный файл; «Scan to play on your phone» — управление по Wi-Fi (QR/папки), живые субтитры с десктопа; сворачивание в трей; поддержка готовых субтитров Transub (по ссылке).",
+  "Transub Player бесплатен (лицензия — в репозитории), Windows-установщик TransubPlayer-2.1.0-win-x64-setup.exe (2.1.0, 156 МБ, Windows 10/11 x64 — также портативный ZIP; macOS Apple Silicon — ранний). Полезен тем, кто смотрит зарубежные фильмы/сериалы/аниме без готовых субтитров и хочет понимать речь сразу. Требует Windows 10/11 x64, видеокарты/Direct3D 11 (рендер libmpv), при первом запуске докачиваются модели Whisper (интернет; объём — несколько сот МБ), для перевода — интернет (MT-движок/модели — по настройкам), локальное распознавание — ресурсы CPU/GPU (на старом ПК может отставать, используйте «Restart from here»); права администратора для установки (портативно — без); качество живого ASR/перевода ниже профессиональных субтитров — проверяйте ключевые моменты; для потоков и записи соблюдайте авторские права; интерфейс многоязычный (включая русский)."
+ ],
+ "g": [
+  "Скачайте TransubPlayer-2.1.0-win-x64-setup.exe со страницы релизов GitHub (dlsandy/Transub-Player) и установите (или распакуйте портативный ZIP); запустите плеер.",
+  "При первом запуске выберите язык интерфейса (русский доступен) и дайте плееру скачать модели Whisper/перевода (нужен интернет; дождитесь завершения).",
+  "Откройте видео: перетащите файл в окно или File → Open; картинка должна появиться сразу; начните воспроизведение.",
+  "Дождитесь, пока появятся живые субтитры (встроенный Whisper); переключайте режимы клавишами 1/2/3 — Перевод / Оригинал / Двуязычный; при отставании используйте Restart from here (перезапуск распознавания с текущей позиции).",
+  "Настройте языки: исходный и целевой (RU и др.) — в настройках субтитров/перевода; проверьте, что перевод приходит на русский.",
+  "Цветокоррекция: правый клик → Color grade — включите Scene tone (автогрейд по кадру), при желании «follow while playing», ползунки яркости/контраста/насыщенности или встроенный/свой 3D LUT (.cube/.3dl/.hald); клавиша E — Picture enhance (Off/Light/Enhance).",
+  "Потоки и телефон: откройте URL сетевого потока (при необходимости запись в файл); включите Wi-Fi-доступ (кнопка в панели управления) и откройте страницу на телефоне для выбора файлов; сворачивайте в трей; соблюдайте авторские права; обновляйтесь через релизы."
+ ],
+ "es": "Transub Player: a video player with live subtitles — built-in Whisper recognises and translates speech on the fly (Russian included), scene tone and LUT colour grading, picture enhance, stream recording",
+ "ef": [
+  "Transub Player (dlsandy/Transub-Player) is a free video player: Not just understand it — make it look better. Live subtitle translation that keeps up with the second you’re watching; scene tone and LUTs that lift the picture. Foreign films, dramas, anime — watch first, even without a subtitle file — it recognises speech on the fly (Whisper) and shows/translates subtitles without a ready subtitle file, plus colour grading and picture enhance.",
+  "Features (per README, 2.x): live transcription with built-in Whisper (visible progress, restart from playhead — Restart from here; in-process libmpv D3D11 render, no external mpv.exe); subtitle modes Translation / Source / Dual by one key (1/2/3; source keeps playing if MT is not ready); target/UI languages: Simplified/Traditional Chinese, Japanese, Korean, English, Spanish, Portuguese (Brazil), RUSSIAN; Scene tone — auto grade from the current frame (optional follow-while-playing), manual brightness/contrast/saturation sliders and 3D LUTs (.cube/.3dl/.hald); Picture enhance (key E: Off/Light/Enhance — sharpen, deband, HQ scale); live ASR for streams/screen capture (optional TEN VAD); network streams (VOD with seek) and recording to local files; Scan to play on your phone over Wi-Fi; minimise to tray; Transub subtitle matching.",
+  "Transub Player is free (licence in repo), Windows installer TransubPlayer-2.1.0-win-x64-setup.exe (2.1.0, 156 MB, Windows 10/11 x64 — portable ZIP too; early macOS Apple Silicon). Useful for watching foreign films/series/anime without ready subtitles. Needs Windows 10/11 x64, a Direct3D 11 GPU (libmpv render), Whisper models downloaded on first run (internet; several hundred MB), internet for translation (per settings), CPU/GPU for local ASR (may lag on old PCs — use Restart from here); admin rights for setup (portable — none); live ASR/translation quality is below professional subtitles; respect copyright for streams/recording; multilingual UI (Russian included)."
+ ],
+ "eg": [
+  "Download TransubPlayer-2.1.0-win-x64-setup.exe from GitHub releases (dlsandy/Transub-Player), install (or unpack the portable ZIP) and launch.",
+  "On first run pick the UI language (Russian available) and let it download Whisper/translation models (internet needed; wait for completion).",
+  "Open a video: drag a file into the window or File → Open; the picture shows immediately; start playback.",
+  "Wait for live subtitles (built-in Whisper); toggle 1/2/3 — Translation / Source / Dual; on lag use Restart from here (restart recognition from the playhead).",
+  "Set languages: source and target (RU etc.) in subtitle/translation settings; verify Russian translation arrives.",
+  "Colour: right-click → Color grade — enable Scene tone (follow while playing optional), sliders or a built-in/custom 3D LUT (.cube/.3dl/.hald); key E — Picture enhance (Off/Light/Enhance).",
+  "Streams and phone: open a stream URL (record to file if needed); enable Wi-Fi access (control-bar button) and open the page on your phone; minimise to tray; respect copyright; update via releases."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; macOS Apple Silicon — ранний)",
+  "bit": "x64",
+  "cpu": "x86-64 (4+ ядра рекомендуется для ASR; GPU ускоряет)",
+  "ram": "4 ГБ (рекомендуется 8 ГБ для моделей Whisper)",
+  "disk": "1 ГБ + модели Whisper/перевода (несколько сот МБ — несколько ГБ)",
+  "extra": "Direct3D 11-совместимая видеокарта; интернет для загрузки моделей и перевода; права администратора для установки (портативно — без); качество живых субтитров ниже профессиональных; соблюдайте авторские права",
+  "cpuEn": "x86-64 (4+ cores recommended for ASR; GPU accelerates)",
+  "ramEn": "4 GB (8 GB recommended for Whisper models)",
+  "diskEn": "1 GB + Whisper/translation models (several hundred MB to a few GB)",
+  "extraEn": "Direct3D 11 GPU; internet for models and translation; admin rights for setup (portable — none); live subtitles are below professional quality; respect copyright"
+ },
+ "shot": {"action": "keep"}
+},
+"706": {
+ "s": "lolPing: пинги и эмоции из League of Legends на весь рабочий стол — Alt+перетаскивание для пинга, Ctrl+перетаскивание для колеса эмоций, комнаты для друзей, ИИ-тиммейт; игру не читает и не хукает",
+ "f": [
+  "lolPing (darrenprx/lolPing) — бесплатное приложение (открытый код, лицензия в репозитории) для Windows/macOS/Linux: «League of Legends pings and emotes for your whole desktop... Hold Alt, drag, and let go on a ping. The animation pops and the sound plays on top of any app, on any monitor» — «настольная игрушка»: пинги и эмоции из League of Legends появляются поверх любых окон с анимацией и звуком, как в игре.",
+  "Возможности (по README): пинг — удерживайте Alt (Option на Mac), перетащите и отпустите на нужном месте; анимация и звук проигрываются поверх любого приложения на любом мониторе; колесо эмоций — удерживайте Ctrl и перетащите (эмоции League или свои картинки); комнаты (Join a room) — друзья видят пинги на своих экранах по локальной сети или через интернет; ИИ-тиммейт — включите и пингуйте с Win (⌘), чтобы модель или кодинг-агент ответили прямо на этом месте; пинги и эмоции попадают в захват всего экрана, так что зрители стрима в Discord/OBS их видят; lolPing не читает, не изменяет и не хукает League — это отдельная игрушка; версия для Windows — установщик lolPing-Setup-(версия).exe или portable exe (данные рядом в папке data), настройки в трее; тарифы/подписки/аккаунта Riot нет — приложение не связано с Riot Games.",
+  "lolPing бесплатен (открытый код, лицензия в репозитории), Windows-установщик lolPing-Setup-0.6.1.exe (0.6.1, 167 МБ, Windows 11 x64 — README: built for Windows 11, 64-bit; Windows 10 may work, but isn't tested; also portable exe, macOS Apple Silicon experimental, Linux x64 experimental). Полезен стримерам и любителям League, которые хотят «оживить» рабочий стол/стрим пингами. Требует Windows 11 x64 (на 10 может работать, не тестировалось), прав администратора обычно не требуется (глобальные горячие клавиши/оверлей — при проблемах запустите от администратора или разрешите в антивирусе), интернет — для комнат/обновлений/ИИ-тиммейта (локально работает офлайн); установщик НЕ подписан — SmartScreen покажет «Windows protected your PC» → More info → Run anyway; для комнат/интернета проверьте порты/брандмауэр (по README), не отправляйте личные изображения в комнаты (видны участникам); голосовые файлы/эмоции — по лицензии Riot/правам; обновляйтесь через релизы (v0.5+ самообновление)."
+ ],
+ "g": [
+  "Скачайте lolPing-Setup-0.6.1.exe со страницы релизов GitHub (darrenprx/lolPing) и запустите; при предупреждении SmartScreen выберите More info → Run anyway (установщик не подписан).",
+  "lolPing откроет настройки и свернётся в трей; при желании настройте автозапуск и горячие клавиши в настройках.",
+  "Проверьте пинг: удерживайте Alt, перетащите курсор и отпустите — должна проиграться анимация пинга и звук поверх активного окна (на любом мониторе).",
+  "Проверьте колесо эмоций: удерживайте Ctrl и перетащите — выберите эмоцию; попробуйте добавить свою картинку (по настройкам).",
+  "Комнаты (по README): создайте/подключитесь к комнате, пригласите друга — пинги должны появляться на его экране (локальная сеть или интернет; при необходимости разрешите lolPing в брандмауэре).",
+  "ИИ-тиммейт (опционально): включите в настройках и укажите модель/агента; удерживайте Win и пингуйте — модель/агент ответит на этом месте.",
+  "Проверьте, что пинги видны в захвате экрана (OBS/Discord); не делитесь личными изображениями в комнатах; обновляйтесь через релизы (самообновление с v0.5); помните: это отдельная игрушка, не хакинг и не мод League."
+ ],
+ "es": "lolPing: League of Legends pings and emotes across your desktop — Alt+drag for pings, Ctrl+drag for the emote wheel, friend rooms, an AI teammate; it does not read or hook the game",
+ "ef": [
+  "lolPing (darrenprx/lolPing) is a free app (open source, licence in repo) for Windows/macOS/Linux: League of Legends pings and emotes for your whole desktop... Hold Alt, drag, and let go on a ping. The animation pops and the sound plays on top of any app, on any monitor — a desktop toy: LoL pings and emotes appear over any window with animation and sound.",
+  "Features (per README): ping — hold Alt (Option on Mac), drag and release; animation and sound over any app on any monitor; emote wheel — hold Ctrl and drag (League emotes or your own images); rooms — friends see pings on their screens on the same network or over the internet; AI teammate — enable and ping with Win (⌘) so a model or coding agent answers at that spot; pings and emotes show in full-screen capture (Discord/OBS viewers see them); lolPing does not read, change or hook League itself; Windows installer lolPing-Setup-(ver).exe or portable exe (data folder next to it); tray settings; no account or subscription — not affiliated with Riot Games.",
+  "lolPing is free (open source, licence in repo), Windows installer lolPing-Setup-0.6.1.exe (0.6.1, 167 MB, Windows 11 x64 — README: built for Windows 11 64-bit, Windows 10 may work but untested; portable exe too, macOS Apple Silicon and Linux experimental). Useful for streamers and League fans. Needs Windows 11 x64, usually no admin rights (global hotkeys/overlay — run as admin or whitelist in antivirus if needed), internet for rooms/updates/AI teammate (local offline works); the installer is UNSIGNED — SmartScreen shows «Windows protected your PC» → More info → Run anyway; for rooms/internet check ports/firewall per README; do not share private images in rooms; emotes/sounds — per Riot licence/rights; update via releases (self-update from v0.5)."
+ ],
+ "eg": [
+  "Download lolPing-Setup-0.6.1.exe from GitHub releases (darrenprx/lolPing) and run it; on the SmartScreen warning choose More info → Run anyway (unsigned installer).",
+  "lolPing opens its settings and moves to the tray; optionally enable autostart and hotkeys in settings.",
+  "Test a ping: hold Alt, drag and release — the ping animation and sound play over the active window (any monitor).",
+  "Test the emote wheel: hold Ctrl and drag — pick an emote; try adding your own image per settings.",
+  "Rooms (per README): create/join a room, invite a friend — pings appear on their screen (LAN or internet; allow lolPing in the firewall if needed).",
+  "AI teammate (optional): enable in settings and set the model/agent; hold Win and ping — the model/agent answers at that spot.",
+  "Verify pings show in screen capture (OBS/Discord); do not share private images in rooms; update via releases (self-update from v0.5); remember: it is a toy, not a League hack or mod."
+ ],
+ "spec": {
+  "os": "Windows 11 (x64; Windows 10 — не тестировалось; также macOS Apple Silicon/Linux experimental)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "150 МБ (рекомендуется 300 МБ; Electron)",
+  "disk": "300 МБ свободного места",
+  "extra": "Установщик не подписан — SmartScreen («More info → Run anyway»); права администратора обычно не нужны; интернет для комнат/обновлений/ИИ (локально — офлайн); комнаты: брандмауэр/порты по README",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "150 MB (300 MB recommended; Electron)",
+  "diskEn": "300 MB free space",
+  "extraEn": "Unsigned installer — SmartScreen (More info → Run anyway); admin rights usually not needed; internet for rooms/updates/AI (local offline); rooms: firewall/ports per README"
+ },
+ "shot": {"action": "keep"}
+},
+"707": {
+ "s": "Voiden: офлайн API-клиент, хранящий запросы, тесты и документацию в обычных текстовых .void-файлах — REST/GraphQL/gRPC/WebSocket, импорт Postman/Insomnia/OpenAPI, скрипты JS/Python/Shell, Git-сотрудничество, MCP",
+ "f": [
+  "Voiden (VoidenHQ/voiden) — бесплатный API-клиент с открытым кодом для Windows/macOS/Linux: «Voiden: The offline, Git-native API workspace. Build, test, document, and collaborate on APIs with plain-text .void files. No accounts. No required cloud sync. Just local files, reusable blocks, and Git» — офлайн-клиент для разработки, тестирования и документирования API, где всё хранится в обычных текстовых файлах проекта и версионируется в Git.",
+  "Возможности (по README): поддержка REST, GraphQL, gRPC, WebSocket — как плагины (устанавливаются/удаляются, есть сообщество плагинов); импорт коллекций Postman, Insomnia и Swagger/OpenAPI; единый источник правды — запросы, тесты, заметки и документация в одном исполняемом .void-файле (Markdown + структурные блоки), запросы собираются из переиспользуемых блоков (endpoint, auth, params, body) как из функций; скрипты JavaScript, Python или Shell до отправки запроса и после ответа; Stitch runner — пакетный запуск нескольких .void-файлов последовательно (glob-шаблоны, остановка при ошибке, изоляция переменных, задержки, выбор окружения); совместная работа через ветки и pull request-ы Git вместо проприетарных рабочих пространств; AI-friendly: чистый текст, диффается, грепается, редактируется ИИ; Voiden skills для Claude/Codex; MCP — подключите Claude Code или Codex к проекту, чтобы они сами запускали .void-запросы (или отдайте свои запросы как инструменты другим агентам); Voiden Runner — headless CLI (Node.js 18+) для терминала, CI/CD, Docker и cron (REST, WebSocket, gRPC, GraphQL, цепочки через runtime-переменные); без телеметрии и облачной привязки.",
+  "Voiden бесплатен (открытый код, лицензия в репозитории), Windows-установщик Voiden.Setup.2.5.1.exe (2.5.1, 145 МБ, Windows 10/11 x64 — Electron-приложение; также macOS/Linux). Полезен разработчикам, QA и техписателям, которые хотят хранить API-коллекции в Git как код и не зависеть от облака. Требует Windows 10/11 x64, прав администратора для установки; интерфейс англоязычный; для Voiden Runner — Node.js 18+; интернет нужен только для тестируемых API и импорта; ВАЖНО про подпись: с версии 2.1.1 Windows-установщик подписывается через Azure Trusted Signing — при смене сертификата возможен диалог SmartScreen («Windows protected your PC»), проверьте источник; не запускайте чужие .void-файлы со скриптами (JS/Python/Shell выполняются на вашем ПК); секреты/токены держите в переменных окружения, не в Git; MCP-сервер даёт агенту запуск ваших запросов — доверяйте только своим проектам; обновляйтесь через релизы."
+ ],
+ "g": [
+  "Скачайте Voiden.Setup.2.5.1.exe со страницы релизов GitHub (VoidenHQ/voiden) и установите; запустите Voiden.",
+  "Создайте файл проекта с расширением .void (File → New) — добавьте простой REST-запрос (GET https://httpbin.org/json) через блоки endpoint/params/headers; нажмите Send и посмотрите ответ.",
+  "Проверьте документацию и заметки: в том же .void-файле вставьте Markdown-заголовки/описание — они живут рядом с запросами; сохраните файл (он обычный текст, можно коммитить в Git).",
+  "Организуйте переиспользуемые блоки: вынесите заголовок авторизации/базовый URL в блок и подключите его к нескольким запросам; задайте окружение/переменные (dev/prod).",
+  "Попробуйте плагин протокола: установите GraphQL/gRPC/WebSocket (Plugins/Extensions — по README) и выполните тестовый запрос каждого типа.",
+  "Добавьте скрипт (JavaScript/Python/Shell) до/после запроса — например, сгенерируйте токен или проверьте поле ответа; запустите Stitch runner по нескольким .void-файлам (glob, stop-on-failure, выбор окружения).",
+  "Импортируйте коллекцию Postman/Insomnia/OpenAPI (Import); для CI поставьте Voiden Runner (Node.js 18+); для ИИ подключите MCP-сервер Voiden (Claude Code/Codex — по README) — только для доверенных проектов; обновляйтесь через релизы."
+ ],
+ "es": "Voiden: an offline API client storing requests, tests and docs in plain-text .void files — REST/GraphQL/gRPC/WebSocket, Postman/Insomnia/OpenAPI import, JS/Python/Shell scripts, Git collaboration, MCP",
+ "ef": [
+  "Voiden (VoidenHQ/voiden) is a free open-source API client for Windows/macOS/Linux: Voiden: The offline, Git-native API workspace. Build, test, document, and collaborate on APIs with plain-text .void files. No accounts. No required cloud sync. Just local files, reusable blocks, and Git — everything lives in plain text in your project and is versioned in Git.",
+  "Features (per README): REST, GraphQL, gRPC, WebSocket — as plugins (install/uninstall, community plugins); import Postman, Insomnia and Swagger/OpenAPI collections; a single source of truth — requests, tests, notes and docs in one executable .void file (Markdown + structured blocks), requests composed of reusable blocks (endpoint, auth, params, body) like functions; JavaScript, Python or Shell scripts before sending/after the response; Stitch runner — batch-run several .void files sequentially (globs, stop-on-failure, variable isolation, delays, environment selection); collaboration via Git branches/PRs instead of proprietary workspaces; AI-friendly: plain text, diffable, greppable; Voiden skills for Claude/Codex; MCP — connect Claude Code or Codex to run .void requests or serve your requests as tools; Voiden Runner — headless CLI (Node.js 18+) for terminal, CI/CD, Docker, cron (REST, WebSocket, gRPC, GraphQL, runtime variables); no telemetry or cloud lock-in.",
+  "Voiden is free (open source, licence in repo), Windows installer Voiden.Setup.2.5.1.exe (2.5.1, 145 MB, Windows 10/11 x64 — Electron app; macOS/Linux too). Useful for developers, QA and tech writers keeping API collections as code in Git. Needs Windows 10/11 x64, admin rights for setup; English UI; Node.js 18+ for Voiden Runner; internet only for APIs under test/import; about signing: since 2.1.1 the Windows installer uses Azure Trusted Signing — a SmartScreen prompt may appear after the certificate change (check the source); never run third-party .void files with scripts (JS/Python/Shell run on your PC); keep secrets in env vars, not Git; MCP lets agents run your requests — trusted projects only; update via releases."
+ ],
+ "eg": [
+  "Download Voiden.Setup.2.5.1.exe from GitHub releases (VoidenHQ/voiden), install and launch Voiden.",
+  "Create a .void project file (File → New) — add a simple REST request (GET https://httpbin.org/json) via endpoint/params/headers blocks; press Send and view the response.",
+  "Check docs/notes: add Markdown headings/description in the same .void file — they live next to requests; save (plain text, Git-friendly).",
+  "Use reusable blocks: move the auth header/base URL into a block and reuse it across requests; set environments/variables (dev/prod).",
+  "Try a protocol plugin: install GraphQL/gRPC/WebSocket (Plugins/Extensions per README) and run a test request of each type.",
+  "Add a pre/post-request script (JavaScript/Python/Shell) — e.g. generate a token or assert a response field; run the Stitch runner over several .void files (glob, stop-on-failure, environment).",
+  "Import a Postman/Insomnia/OpenAPI collection; for CI install Voiden Runner (Node.js 18+); for AI connect the Voiden MCP server (Claude Code/Codex per README) — trusted projects only; update via releases."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также macOS/Linux)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "300 МБ (рекомендуется 512 МБ; Electron)",
+  "disk": "400 МБ свободного места",
+  "extra": "Права администратора для установки; Node.js 18+ для Voiden Runner (CI); интерфейс англоязычный; скрипты в .void-файлах выполняются на ПК — доверяйте только своим файлам; интернет — для тестируемых API",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "300 MB (512 MB recommended; Electron)",
+  "diskEn": "400 MB free space",
+  "extraEn": "Admin rights for setup; Node.js 18+ for Voiden Runner (CI); English UI; scripts in .void files run on your PC — trusted files only; internet for APIs under test"
+ },
+ "shot": {"action": "keep"}
+},
+"708": {
+ "s": "Chat AI Desktop: неофициальный настольный клиент чата с ИИ (обёртка сайта в трее) и режим API с вашим ключом OpenAI — лёгкий (Tauri), но устаревший (0.5.0, 2023)",
+ "f": [
+  "Chat AI Desktop (sonnylazuardi/chat-ai-desktop) — бесплатное приложение с открытым кодом (MIT) для Windows/macOS/Linux: «Unofficial open source Chat AI desktop app for mac, windows, and linux menubar using tauri & rust» — неофициальная настольная обёртка (Tauri/Rust) популярного веб-чата ИИ: окно в системном трее/менюбаре, которое открывает сайт чата как приложение, плюс режим API.",
+  "Возможности: открытие веб-чата ИИ в отдельном настольном окне из трея/менюбара (без вкладок браузера), горячая клавиша вызова, компактное окно; вход в свой аккаунт сервиса во встроенном окне (или использование без входа — по версии); API Mode — интерфейс на базе открытого chatbot-ui (mckaywrigley/chatbot-ui): работа через ваш API-ключ OpenAI (вводится в меню слева вверху), история чатов, выбор модели; приложение ничего не пересылает третьим лицам — это обёртка (README: It is just a wrapper for the popular Chat AI website. There is no data transferred in the app); размер 4,11 МБ (MSI) — очень лёгкое (Tauri, WebView2).",
+  "Chat AI Desktop бесплатен (MIT), Windows-установщик chatgpt.msi (0.5.0, 4,11 МБ, Windows 10/11 x64 — Tauri/WebView2; также macOS/Linux). Полезен тем, кто хочет быстрый доступ к веб-чату и/или режим API с собственным ключом. Требует Windows 10/11 x64, WebView2 (есть в Windows 10/11), для веб-режима — аккаунт сервиса и интернет (доступность сайта из вашего региона может отличаться; возможны проверки Cloudflare/капчи), для API Mode — API-ключ OpenAI с оплатой/кредитами (platform.openai.com); права администратора для установки MSI (или запуск без установки при наличии); ВНИМАНИЕ: приложение НЕОФИЦИАЛЬНОЕ и не обновлялось с 2023 г. (0.5.0) — сайты меняются, встроенный вход может не работать/ломаться, интерфейс может отличаться; не вводите пароли/API-ключи, не убедившись в источнике (скачивайте только из официального репозитория); API-ключ хранится локально в приложении — на общем ПК не сохраняйте; расходы API — по тарифам OpenAI; для современной работы лучше официальные приложения/веб-версии сервисов или актуальные клиенты (Chatbox, Cherry Studio и др. — см. карточки); интерфейс англоязычный."
+ ],
+ "g": [
+  "Скачайте chatgpt.msi со страницы релизов GitHub (sonnylazuardi/chat-ai-desktop) и установите; запустите приложение — иконка появится в трее/менюбаре.",
+  "Откройте окно из трея (или горячей клавишей): загрузится веб-версия чата сервиса (WebView2).",
+  "Войдите в свой аккаунт внутри окна (при необходимости пройдите проверки/2FA); проверьте, что чат загружается и отвечает. Если вход/загрузка не работают — сайт мог измениться (приложение старое).",
+  "Для режима API: откройте меню (иконка слева вверху) и введите API-ключ OpenAI (получить на platform.openai.com/account/api-keys); выберите модель и задайте вопрос через интерфейс API Mode.",
+  "Проверьте, что API-запросы тарифицируются по вашему ключу и что ключ не сохраняется на общих ПК (при необходимости сотрите/отзовите ключ в кабинете OpenAI).",
+  "Настройте запуск при входе/горячую клавишу (по настройкам трея); обновлений проекта не ожидайте (0.5.0, 2023) — при проблемах используйте официальный сайт/приложения или актуальные клиенты (Chatbox, Cherry Studio).",
+  "Не вводите пароли/ключи в сборки из ненадёжных источников; скачивайте только из официального репозитория."
+ ],
+ "es": "Chat AI Desktop: an unofficial AI chat desktop client (a site wrapper in the tray) and an API mode with your OpenAI key — light (Tauri) but outdated (0.5.0, 2023)",
+ "ef": [
+  "Chat AI Desktop (sonnylazuardi/chat-ai-desktop) is a free open-source (MIT) app for Windows/macOS/Linux: Unofficial open source Chat AI desktop app for mac, windows, and linux menubar using tauri & rust — an unofficial Tauri/Rust wrapper for the popular AI web chat: a tray/menubar window opening the chat site as an app, plus an API mode.",
+  "Features: AI web chat in a separate desktop window from the tray/menubar (no browser tabs), summon hotkey, compact window; sign in to your service account in the embedded window; API Mode — an interface based on the open-source chatbot-ui (mckaywrigley/chatbot-ui): your own OpenAI API key (menu top-left), chat history, model choice; the app sends nothing to third parties — it is just a wrapper for the popular Chat AI website; tiny 4.11 MB MSI (Tauri, WebView2).",
+  "Chat AI Desktop is free (MIT), Windows installer chatgpt.msi (0.5.0, 4.11 MB, Windows 10/11 x64 — Tauri/WebView2; macOS/Linux too). Useful for quick access to the web chat and/or API mode with your key. Needs Windows 10/11 x64, WebView2 (in Windows 10/11), a service account and internet for web mode (availability may differ by region; Cloudflare/captcha possible), an OpenAI API key with credits for API Mode; admin rights for MSI; WARNING: UNOFFICIAL and not updated since 2023 (0.5.0) — sites change, embedded login may break; download only from the official repo; the API key is stored locally — avoid on shared PCs; API costs are per OpenAI; for current use prefer official apps or modern clients (Chatbox, Cherry Studio); English UI."
+ ],
+ "eg": [
+  "Download chatgpt.msi from GitHub releases (sonnylazuardi/chat-ai-desktop), install and launch — an icon appears in the tray/menubar.",
+  "Open the window from the tray (or hotkey): the service web chat loads (WebView2).",
+  "Sign in inside the window (complete checks/2FA); verify the chat loads and answers. If login/loading fails, the site may have changed (the app is old).",
+  "For API mode: open the menu (top-left icon) and enter your OpenAI API key (from platform.openai.com/account/api-keys); pick a model and ask through the API Mode UI.",
+  "Remember API calls are billed to your key and the key is stored locally — clear/revoke it in OpenAI on shared PCs.",
+  "Set launch at login/hotkey in tray settings; expect no updates (0.5.0, 2023) — on problems use the official site/apps or modern clients (Chatbox, Cherry Studio).",
+  "Never enter passwords/keys into builds from untrusted sources; download only from the official repo."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также macOS/Linux)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "100 МБ (рекомендуется 200 МБ)",
+  "disk": "20 МБ свободного места",
+  "extra": "WebView2 (есть в Windows 10/11); аккаунт ИИ-сервиса и интернет (веб-режим) или API-ключ OpenAI (API Mode); приложение неофициальное и не обновляется с 2023 г.; права администратора для MSI; интерфейс англоязычный",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "100 MB (200 MB recommended)",
+  "diskEn": "20 MB free space",
+  "extraEn": "WebView2 (in Windows 10/11); an AI service account and internet (web mode) or an OpenAI API key (API Mode); unofficial app unmaintained since 2023; admin rights for MSI; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"709": {
+ "s": "StaticPHP (static-php-cli): сборка автономных статических бинарников PHP — PHP 8.1–8.6, 100+ расширений, phpmicro-исполняемые файлы, UPX-сжатие; консольный инструмент для разработчиков/CI",
+ "f": [
+  "StaticPHP (crazywhalecc/static-php-cli) — бесплатный инструмент с открытым кодом (MIT) для Windows/macOS/Linux: «StaticPHP is a powerful tool designed for building portable executables including PHP, extensions, and more» — консольная утилита spc, которая собирает автономные (статически слинкованные) бинарники PHP: один php.exe без внешних DLL и зависимостей, с нужным набором расширений, который можно положить на флешку или в контейнер.",
+  "Возможности (по README): поддержка нескольких версий PHP — 8.1, 8.2, 8.3, 8.4, 8.5, 8.6; сборка одиночного PHP-исполняемого файла с нулевыми зависимостями; phpmicro — самораспаковывающиеся исполняемые файлы (PHP-бинарник + исходный код в одном файле); автоматическая проверка окружения сборки с автоисправлением; Linux, macOS, Windows; расширяемость (vendor mode и пользовательские реестры); умное управление зависимостями; самодостаточный исполняемый файл spc (лёгкая самоустановка); поддержка 100+ популярных PHP-расширений (openssl, curl, mbstring, gd, intl, zip, sqlite3, pdo_*, sodium и др. — полный список на static-php.dev); сжатие UPX (уменьшает бинарник на 30–50%); команды сборки/скачивания (build, download и др. — по документации static-php.dev/en/guide).",
+  "StaticPHP бесплатен (MIT), Windows-файл spc-windows-x64.exe (3.0.1, 5,13 МБ, Windows 10/11 x64 — один исполняемый файл spc.exe; также Linux/macOS-бинарники в релизах/на dl.static-php.dev). Полезен PHP-разработчикам, DevOps и сборщикам CI: получить переносимый PHP-CLI для Windows (например, для CI-раннеров, флешек, встраивания в phpmicro-приложения) без установки PHP. Требует Windows 10 сборки 17063 или новее и установленного Visual Studio 2022 с инструментами C++ (для сборки PHP на Windows — README), интернета (скачивание исходников PHP/зависимостей/расширений), свободного места и времени (сборка — минуты/десятки минут); запускается из терминала (PowerShell/CMD); права администратора не требуются (за исключением установки VS и записи в защищённые папки); результат — собранный php.exe (версия/расширения — по команде, см. docs); для phpmicro — micro.sfx + ваш код; проверяйте, что нужные расширения включены (php -m); не используйте для серверного хостинга без необходимости (статический PHP — для CLI/встраивания); обновляйтесь через релизы."
+ ],
+ "g": [
+  "Установите предварительные компоненты (Windows): Visual Studio 2022 Build Tools/C++ (для сборки PHP на Windows — по README) и убедитесь, что система Windows 10 сборки 17063+.",
+  "Скачайте spc-windows-x64.exe со страницы релизов GitHub (crazywhalecc/static-php-cli) и переименуйте в spc.exe в удобной папке; откройте PowerShell в этой папке и проверьте: .\\spc.exe --version (и .\\spc.exe --help).",
+  "Посмотрите доступные расширения и зависимости: .\\spc.exe list (или справка команд — download/build — по документации static-php.dev).",
+  "Скачайте нужные исходники/зависимости: spc.exe download (диагностика окружения покажет, чего не хватает; при необходимости auto-fix — по README).",
+  "Соберите PHP с нужными расширениями (пример синтаксиса — в документации, например build с опцией списка расширений: php-cli php-8.4 и набор расширений); дождитесь завершения сборки.",
+  "Проверьте результат: найдите собранный php.exe (папка build_root/bin — по документации), запустите php.exe -v и php.exe -m — должны быть ваши версия и расширения; при необходимости запустите его на «чистой» машине (без PHP) — должен работать автономно.",
+  "Для phpmicro: соберите micro.sfx и объедините с вашим PHP-кодом (по документации static-php.dev); при медленной сборке используйте готовые бинарники из релизов проекта; обновляйте spc через релизы."
+ ],
+ "es": "StaticPHP (static-php-cli): building standalone static PHP binaries — PHP 8.1–8.6, 100+ extensions, phpmicro executables, UPX compression; a CLI tool for developers/CI",
+ "ef": [
+  "StaticPHP (crazywhalecc/static-php-cli) is a free open-source (MIT) tool for Windows/macOS/Linux: StaticPHP is a powerful tool designed for building portable executables including PHP, extensions, and more — the spc CLI that builds standalone (statically linked) PHP binaries: one php.exe without external DLLs/dependencies, with the extensions you need, ready for a flash drive or container.",
+  "Features (per README): multiple PHP versions — 8.1, 8.2, 8.3, 8.4, 8.5, 8.6; single-file PHP executable with zero dependencies; phpmicro self-extracting executables (PHP binary + source code in one file); automatic build-environment checker with auto-fix; Linux, macOS, Windows; vendor mode and custom registries; smart dependency management; a self-contained spc executable; 100+ popular PHP extensions (openssl, curl, mbstring, gd, intl, zip, sqlite3, pdo_*, sodium etc. — full list at static-php.dev); UPX compression (30–50% smaller); build/download commands per docs at static-php.dev/en/guide.",
+  "StaticPHP is free (MIT), Windows file spc-windows-x64.exe (3.0.1, 5.13 MB, Windows 10/11 x64 — one spc.exe; Linux/macOS binaries in releases). Useful for PHP developers, DevOps and CI builders: a portable PHP-CLI for Windows without installing PHP. Needs Windows 10 build 17063+ and Visual Studio 2022 with C++ tools (to build PHP on Windows per README), internet (PHP/extension sources), disk space and time (builds take minutes); runs from a terminal; no admin rights (except VS install); output is a php.exe (version/extensions per command); for phpmicro — micro.sfx + your code; verify extensions with php -m; update via releases."
+ ],
+ "eg": [
+  "Install prerequisites (Windows): Visual Studio 2022 Build Tools/C++ (for building PHP per README) and make sure Windows 10 build 17063+.",
+  "Download spc-windows-x64.exe from GitHub releases (crazywhalecc/static-php-cli), rename to spc.exe in a work folder; open PowerShell there and run .\\spc.exe --version (and --help).",
+  "List extensions and dependencies: .\\spc.exe list (or the command help — download/build per docs at static-php.dev).",
+  "Download needed sources/deps: spc.exe download (the environment check reports what is missing; auto-fix per README if needed).",
+  "Build PHP with the needed extensions (syntax per docs, e.g. a build command with php-cli php-8.4 and an extension list); wait for completion.",
+  "Verify: locate the built php.exe (build_root/bin per docs), run php.exe -v and php.exe -m — your version and extensions should appear; if possible test on a clean PC without PHP (standalone).",
+  "For phpmicro: build micro.sfx and combine it with your PHP code (per docs); on slow builds use prebuilt binaries from releases; update spc via releases."
+ ],
+ "spec": {
+  "os": "Windows 10 (сборка 17063+) / 11 (x64); также Linux/macOS",
+  "bit": "x64",
+  "cpu": "x86-64 (4+ ядра рекомендуется для сборки)",
+  "ram": "2 ГБ (рекомендуется 4 ГБ для сборки)",
+  "disk": "2 ГБ + исходники и результаты сборки (несколько ГБ)",
+  "extra": "Visual Studio 2022 с C++ tools для сборки PHP на Windows; интернет для скачивания исходников/зависимостей; консольный инструмент (PowerShell/CMD); права администратора не требуются (кроме установки VS); время сборки — минуты",
+  "cpuEn": "x86-64 (4+ cores recommended for building)",
+  "ramEn": "2 GB (4 GB recommended for builds)",
+  "diskEn": "2 GB + sources and build output (several GB)",
+  "extraEn": "Visual Studio 2022 with C++ tools to build PHP on Windows; internet for sources/deps; CLI tool (PowerShell/CMD); no admin rights (except VS install); build takes minutes"
+ },
+ "shot": {"action": "keep"}
+},
+"710": {
+ "s": "mpv config (dyphire): готовый интегральный портативный набор mpv для Windows — плеер с настроенным mpv.conf, скриптами (поиск, субтитры, главы) и шейдерами; распаковал и смотришь",
+ "f": [
+  "mpv config (dyphire/mpv-config) — бесплатный набор настроек с открытым кодом (лицензия в репозитории) для медиаплеера mpv — набор конфигурационных файлов для mpv под Windows: это не самостоятельный плеер, а «интегральный пакет» для Windows: mpv с предустановленным портативным конфигом portable_config — mpv.conf (качество рендера, аппаратное декодирование, интерфейс, кодеки), скрипты и шейдеры, подобранные для комфортного просмотра аниме/фильмов на ПК.",
+  "Что внутри (по README/вики проекта): mpv.conf с настройками вывода видео/аудио (аппаратное ускорение, профили, субтитры, OSD), скрипты mpv — поиск/управление медиатекой с поддержкой пиньиня (поиск по чтению), загрузка субтитров онлайн, показ глав (chapters) и другая автоматизация; шейдеры (профили масштабирования/улучшения картинки — по возможностям GPU; включаются в mpv.conf, есть комментарии); инструкции в вики репозитория (описание скриптов); правило: конфигурационные файлы должны быть в кодировке UTF-8 с Unix-переводами строк — иначе mpv может не прочитать; портативный конфиг кладётся в папку portable_config рядом с mpv.exe или в глобальный %APPDATA%/mpv/ (для всех копий mpv; portable_config перекрывает глобальные настройки); в релизах также отдельные версии для mpv.net и eng-ветка для английского языка.",
+  "mpv config бесплатен (открытый код, лицензия в репозитории), Windows-архив mpv_config-2026.12.24.7z (2026.12.24, 78,8 МБ, Windows 10/11 x64 — портативная сборка mpv + portable_config; также отдельные zip-варианты конфигурации в релизах). Полезен пользователям, которые хотят качественный плеер без настройки вручную: распаковать, запустить mpv.exe и смотреть видео с субтитрами/шейдерами. Требует Windows 10/11 x64 (x86-версия mpv — по релизам), распаковки 7-Zip (нужен 7-Zip/WinRAR для .7z), видеокарты с поддержкой аппаратного декодирования (при проблемах отключите hwdec в mpv.conf), прав администратора не требуется (портативно; для глобального %APPDATA%/mpv — без прав тоже, но осторожнее), интернет не требуется (кроме онлайн-субтитров); для онлайн-субтитров нужен доступ к подходящим API/зеркалам (может быть недоступно из вашего региона — настройте/отключите плагин); профиль шейдеров может требовательно относиться к GPU (на встроенной графике выберите более лёгкий профиль/отключите шейдеры); не редактируйте файлы в UTF-8 с Windows-переводами строк (используйте редактор с LF); обновляйте пакет целиком через релизы."
+ ],
+ "g": [
+  "Установите 7-Zip (или WinRAR); скачайте mpv_config-2026.12.24.7z со страницы релизов GitHub (dyphire/mpv-config) и распакуйте в постоянную папку (без кириллицы в пути — рекомендуют многие скрипты; см. вики).",
+  "Запустите mpv.exe из папки (рядом должна лежать portable_config); откройте видео — перетащите файл в окно или укажите путь вручную/через ассоциацию файлов.",
+  "Проверьте субтитры: файл .srt/.ass с тем же именем подхватится автоматически; при желании включите внешний вид субтитров/поиск по настройкам в mpv.conf (основные опции подписаны в файле).",
+  "Проверьте скрипты из пакета (по вики репозитория): поиск/медиатека, загрузка субтитров онлайн, главы — нажмите клавиши/откройте меню скриптов (подсказки в вики/README; online-субтитры требуют интернет и могут быть недоступны в регионе).",
+  "Запустите видео с шейдерами: в mpv.conf закомментируйте/раскомментируйте нужный профиль шейдеров (по комментариям и вики) — на слабой GPU выберите лёгкий профиль или отключите шейдеры (клавиша F/O по умолчанию — переключение профилей, если настроено).",
+  "При правке mpv.conf/скриптов сохраняйте файлы в UTF-8 с переводами строк LF (Notepad++/VS Code: Edit → EOL Conversion → Unix, Encoding → UTF-8); если хотите применить ко всем копиям mpv — положите конфиг в %APPDATA%/mpv/ (портативный portable_config имеет приоритет).",
+  "Привяжите видео/аудио к mpv.exe (Open with → Choose another app) или используйте mpv.net/расширения браузера по README; обновляйте пакет целиком через релизы (не смешивайте старые скрипты с новым mpv)."
+ ],
+ "es": "mpv config (dyphire): a ready-made integrated portable mpv bundle for Windows — player with tuned mpv.conf, scripts (search, subtitles, chapters) and shaders; unpack and watch",
+ "ef": [
+  "mpv config (dyphire/mpv-config) is a free open-source (licence in repo) settings bundle for the mpv media player: not a standalone player but an integrated Windows package: mpv with a preconfigured portable_config — mpv.conf (render quality, hardware decoding, UI, codecs), scripts and shaders tuned for comfortable movie/anime watching on a PC.",
+  "Contents (per README/wiki): mpv.conf with video/audio output settings (hardware acceleration, profiles, subtitles, OSD), mpv scripts — media search/library with pinyin support, online subtitle download, chapters display and other automation; shaders (scaling/enhancement profiles per GPU capability, enabled in mpv.conf with comments); the repo wiki describes scripts; config files must be UTF-8 with Unix line endings or mpv may ignore them; the portable config goes into portable_config next to mpv.exe or global %APPDATA%/mpv/ (portable_config overrides global); releases also include mpv.net variants and an eng branch.",
+  "mpv config is free (open source, licence in repo), Windows archive mpv_config-2026.12.24.7z (2026.12.24, 78.8 MB, Windows 10/11 x64 — portable mpv + portable_config; other zip variants in releases). Useful for a quality player with no manual tuning: unpack, run mpv.exe and watch with subtitles/shaders. Needs Windows 10/11 x64, 7-Zip/WinRAR to unpack .7z, a GPU with hardware decode (disable hwdec in mpv.conf on problems), no admin rights (portable), no internet (except online subtitles — APIs may be unavailable in your region; tune/disable the plugin); shader profiles can be demanding on integrated graphics (pick a lighter profile); keep files UTF-8 + LF; update the whole bundle via releases."
+ ],
+ "eg": [
+  "Install 7-Zip (or WinRAR); download mpv_config-2026.12.24.7z from GitHub releases (dyphire/mpv-config) and unpack to a permanent folder (avoid Cyrillic in the path — many scripts prefer it; see wiki).",
+  "Run mpv.exe from the folder (portable_config must sit next to it); open a video — drag a file into the window.",
+  "Check subtitles: a .srt/.ass with the same name loads automatically; tune subtitle look in mpv.conf (options are commented).",
+  "Test bundled scripts (per repo wiki): media search/library, online subtitle download, chapters — use keys/script menu (hints in wiki/README; online subtitles need internet and may be region-blocked).",
+  "Test a video with shaders: comment/uncomment a shader profile in mpv.conf (per comments/wiki) — on weak GPUs pick a lighter profile or disable shaders.",
+  "When editing mpv.conf/scripts save as UTF-8 with LF line endings (Notepad++/VS Code: EOL Conversion → Unix); for all mpv copies use %APPDATA%/mpv/ (portable_config takes priority).",
+  "Associate video/audio with mpv.exe (Open with → Choose another app) or use mpv.net/browser extensions per README; update the whole bundle via releases (do not mix old scripts with new mpv)."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; x86 — по релизам)",
+  "bit": "x64",
+  "cpu": "x86-64 (для шейдеров — быстрый CPU/GPU)",
+  "ram": "300 МБ (рекомендуется 1 ГБ+ с шейдерами и 4K)",
+  "disk": "300 МБ свободного места",
+  "extra": "7-Zip/WinRAR для распаковки .7z; видеокарта с аппаратным декодированием (при проблемах отключить hwdec); конфиги — UTF-8 с LF; онлайн-субтитры требуют интернет; права администратора не требуются; обновлять пакет целиком",
+  "cpuEn": "x86-64 (fast CPU/GPU for shaders)",
+  "ramEn": "300 MB (1 GB+ recommended with shaders and 4K)",
+  "diskEn": "300 MB free space",
+  "extraEn": "7-Zip/WinRAR to unpack .7z; a GPU with hardware decode (disable hwdec on problems); configs UTF-8 + LF; online subtitles need internet; no admin rights; update the whole bundle"
+ },
+ "shot": {"action": "keep"}
+},
+"711": {
+  "s": "Myrtille: шлюз HTTP(S)→RDP и SSH для доступа к удалённым рабочим столам из браузера без плагинов — IIS + .NET на Windows Server; MFA, Active Directory, общий доступ к сессии, Docker",
+ "f": [
+  "Myrtille (myrtille-rdp/myrtille) — бесплатный шлюз с открытым кодом (лицензия в репозитории): «Myrtille provides a simple and fast access to remote desktops, applications and SSH servers through a web browser, without any plugin, extension or configuration. Technically, Myrtille is an HTTP(S) to RDP and SSH gateway» — вы открываете в браузере веб-страницу и получаете удалённый рабочий стол или SSH-терминал: ввод (клавиатура/мышь/тач) передаётся в шлюз, тот поддерживает RDP/SSH-сессию с сервером, а картинка транслируется обратно в браузер.",
+  "Возможности (по README): HTTP(S)-шлюз к RDP и SSH (новое в 2.0.0), прямое подключение к ВМ Hyper-V, многофакторная аутентификация (MFA), интеграция с Active Directory (управление хостами), совместный доступ к сессии (collaborative mode), запуск удалённых программ по URL, передача файлов (локальные и roaming-аккаунты), виртуальный PDF-принтер, поддержка звука, HTML4/HTML5, адаптивный дизайн, синхронизация буфера обмена (Chrome + HTTPS), сжатие PNG/JPEG/WebP, информация о соединении в реальном времени, отладочная консоль/лог, экранная клавиатура (несколько языков), REST API (скрыть данные подключения от браузера, трекинг подключений, мониторинг сессий), полная параметризация; оптимизации буферизации ввода и качества изображения для снижения задержек; встроенный сценарий для нескольких подключений/вкладок (отключается в web.config).",
+  "Myrtille бесплатна (открытый код, лицензия в репозитории), Windows-установщик Myrtille_2.9.2_x86_x64_Setup.msi (2.9.2, 41,6 МБ). ВАЖНО: шлюз Myrtille ставится на Windows Server (2012 R2 или новее) с IIS 8.0+, .NET 4.5+ и WCF/HTTP activation; на клиентских Windows (7/8/10/11) IIS ограничен 10 одновременными соединениями — для серьёзной нагрузки нужен Server; с версии 2.8.0 доступен Docker-образ. Требует прав администратора, настройки IIS/веб-сайта и HTTPS-сертификата (для буфера обмена — HTTPS), RDP/SSH-серверов (любой RDP-enabled Windows или Linux xRDP; SSH — включая OpenSSH Server в Windows 10), брандмауэра; клиенту — только браузер (HTML4/HTML5, без расширений и прав); интернет/сеть между браузером и шлюзом; БЕЗОПАСНОСТЬ: шлюз — точка входа в вашу инфраструктуру: включите MFA/AD, HTTPS, ограничьте доступ по сети/VPN, не выставляйте в интернет без жёсткой аутентификации и обновлений; объём трафика ~200 КБ/с на сессию, ~1 МБ/с на пользователя — закладывайте исходящий канал; документация — DOCUMENTATION.md в репозитории; обновляйтесь через релизы."
+ ],
+ "g": [
+  "Подготовьте Windows Server 2012 R2+ (IIS 8.0+, .NET 4.5+, WCF/HTTP activation) или Docker-хост (образ Myrtille 2.8+); прочитайте DOCUMENTATION.md в репозитории.",
+  "Скачайте Myrtille_2.9.2_x86_x64_Setup.msi со страницы релизов GitHub (myrtille-rdp/myrtille) и установите на шлюз (права администратора); следуйте шагам установки/настройки IIS-сайта по документации.",
+  "Настройте веб-сайт: привязки/HTTP(S), HTTPS-сертификат (обязательно для синхронизации буфера обмена), пул приложений .NET; проверьте, что страница Myrtille открывается с другого ПК по сети.",
+  "Проверьте базовое подключение: откройте страницу в браузере, укажите хост RDP-сервера, домен/имя пользователя и пароль (или настройте hosts в конфигурации/Active Directory по документации) — должен открыться удалённый рабочий стол в браузере.",
+  "Проверьте SSH: выберите SSH-хост (например, Windows 10 с OpenSSH Server или Linux) — откроется веб-терминал; проверьте ввод команд.",
+  "Настройте безопасность по документации: MFA, интеграцию с AD, доступ по HTTPS, ограничение сети, параметры web.config (вкладки/сессии, отключение лишних функций); при необходимости — REST API/мониторинг.",
+  "Проверьте передачу файлов/PDF-принтер/звук/совместную сессию (collaborative mode — по настройке); контролируйте нагрузку/канал; обновляйтесь через релизы (или Docker-образ) и фиксируйте изменения в web.config."
+ ],
+ "es": "Myrtille: an HTTP(S)→RDP and SSH gateway for browser access to remote desktops without plugins — IIS + .NET on Windows Server; MFA, Active Directory, session sharing, Docker",
+ "ef": [
+  "Myrtille (myrtille-rdp/myrtille) is a free open-source gateway (licence in repo): Myrtille provides a simple and fast access to remote desktops, applications and SSH servers through a web browser, without any plugin, extension or configuration. Technically, Myrtille is an HTTP(S) to RDP and SSH gateway — open a web page and get a remote desktop or SSH terminal: input goes to the gateway, it holds the RDP/SSH session, the picture streams back.",
+  "Features (per README): HTTP(S) to RDP and SSH gateway (new in 2.0.0), Hyper-V VM direct connection, multi-factor authentication (MFA), Active Directory integration (host management), session sharing (collaborative mode), starting remote programs from URLs, file transfer, PDF virtual printer, audio, HTML4/HTML5, responsive design, clipboard sync (Chrome + HTTPS), PNG/JPEG/WebP compression, realtime connection info, on-screen console/log, on-screen keyboard, REST APIs (hide connection info, track connections, monitor sessions), full parameterisation; input buffering/quality tuning for latency; multiple connections/tabs (disable in web.config).",
+  "Myrtille is free (open source, licence in repo), Windows installer Myrtille_2.9.2_x86_x64_Setup.msi (2.9.2, 41.6 MB). IMPORTANT: the gateway runs on Windows Server (2012 R2+, IIS 8.0+, .NET 4.5+, WCF/HTTP activation); client Windows IIS is limited to 10 simultaneous connections — use Server for real load; a Docker image exists since 2.8.0. Needs admin rights, IIS site + HTTPS certificate (HTTPS for clipboard), RDP/SSH servers (any RDP-enabled Windows or Linux xRDP; OpenSSH Server), firewall; clients need only a browser (no extensions/rights); network between browser and gateway; SECURITY: the gateway is an entry point — enable MFA/AD, HTTPS, restrict by network/VPN, never expose unprotected; ~200 KB/s per session, ~1 MB/s per user bandwidth; see DOCUMENTATION.md; update via releases."
+ ],
+ "eg": [
+  "Prepare Windows Server 2012 R2+ (IIS 8.0+, .NET 4.5+, WCF/HTTP activation) or a Docker host (Myrtille image 2.8+); read DOCUMENTATION.md in the repo.",
+  "Download Myrtille_2.9.2_x86_x64_Setup.msi from GitHub releases (myrtille-rdp/myrtille), install on the gateway (admin rights); follow the IIS site setup in the docs.",
+  "Configure the web site: bindings/HTTP(S), HTTPS certificate (required for clipboard sync), .NET app pool; verify the Myrtille page opens from another PC.",
+  "Test basic RDP: open the page in a browser, enter the RDP host, user/domain and password (or configure hosts/Active Directory per docs) — a remote desktop opens in the browser.",
+  "Test SSH: choose an SSH host (e.g. Windows 10 OpenSSH Server or Linux) — a web terminal opens; check commands.",
+  "Harden per docs: MFA, AD integration, HTTPS, network restrictions, web.config options (tabs/sessions, disable extras); optionally REST API/monitoring.",
+  "Test file transfer/PDF printer/audio/collaborative mode; watch load/bandwidth; update via releases (or the Docker image) and track web.config changes."
+ ],
+ "spec": {
+  "os": "Windows Server 2012 R2 или новее (IIS 8.0+, .NET 4.5+, WCF/HTTP) — шлюз; клиенты — любой браузер HTML4/HTML5; также Docker",
+  "bit": "x64/x86",
+  "cpu": "2+ ядра (для ~50 сессий — 4+ ядра; ~50 МБ RAM на RDP-клиент)",
+  "ram": "4 ГБ (рекомендуется 8 ГБ для шлюза)",
+  "disk": "300 МБ свободного места",
+  "extra": "Права администратора; IIS и HTTPS-сертификат; RDP/SSH-серверы; MFA/AD и ограничение доступа; канал ~1 МБ/с на пользователя; клиентская Windows (IIS) — не более 10 соединений; документация DOCUMENTATION.md",
+  "cpuEn": "2+ cores (4+ for ~50 sessions; ~50 MB RAM per RDP client)",
+  "ramEn": "4 GB (8 GB recommended for the gateway)",
+  "diskEn": "300 MB free space",
+  "extraEn": "Admin rights; IIS and an HTTPS certificate; RDP/SSH servers; MFA/AD and access restriction; ~1 MB/s per user bandwidth; client Windows IIS is limited to 10 connections; see DOCUMENTATION.md"
+ },
+ "shot": {"action": "keep"}
+},
+"712": {
+ "s": "clawPDF: бесплатный виртуальный принтер PDF/PDF-A/OCR/изображения и сетевой принтер — печать из любых программ в PDF/SVG/PNG/TIFF/TXT, OCR, слияние, пароли, скрипты PS/Python, 24 языка",
+ "f": [
+  "clawPDF (clawsoftware/clawPDF) — бесплатный виртуальный принтер и набор инструментов работы с PDF с открытым кодом (лицензия в репозитории): «clawPDF — Virtual PDF/OCR/Image (Network) Printer... ClawPDF may seem like yet another Virtual PDF/OCR/Image Printer, but it actually comes packed with features that are typically found in enterprise solutions» — печатаете из любого приложения (Word, браузер, 1С, CAD) как на обычный принтер, а на выходе получаете PDF, PDF/A, изображение, OCR-текст и многое другое.",
+  "Возможности (по README): печать в PDF, PDF/A-1b, PDF/A-2b, PDF/A-3b, PDF/X, PDF/Image, OCR, SVG, PNG, JPEG, TIF, TXT; 100% валидные PDF/A-1b/2b/3b; оптическое распознавание текста (OCR); интерфейс скриптов (PowerShell, Python, VBScript, COM) — автоматизация и интеграция в приложения; общий сетевой принтер (установка на print-сервере); экспорт SVG; перетаскивание файлов (Drag and Drop); объединение файлов (Merge Files); командная строка; «тихая» печать без диалога; свои и стандартные размеры бумаги; 256-битное AES-шифрование; светлая/тёмная тема; поддержка ARM64; полная поддержка Unicode; несколько профилей (профиль = набор настроек для отдельного принтера); пост-действия (Post Actions — например, запуск скрипта/отправка); создание дополнительных принтеров с назначенным профилем; 24 перевода (включая русский); лёгкое развёртывание (MSI + конфиг); без рекламы/шпионского ПО/напоминаний.",
+  "clawPDF бесплатен (открытый код, лицензия в репозитории), Windows-установщик clawPDF_0.9.3_setup.msi (0.9.3, 71,5 МБ; Windows 10/11 и Server x86/x64/ARM64, RDS/многопользовательские среды). Полезен офисам и пользователям, которым нужен надёжный «Печать в PDF» с OCR, PDF/A для документооборота, слиянием и автоматизацией. Требует Windows 10/11 (x86/x64/ARM64), прав администратора для установки (создаёт виртуальный принтер; при установке на сервер — права печати/деплой через MSI), интернет не требуется (OCR-языки/обновления — по желанию; языковые пакеты Tesseract могут докачиваться), для сетевого принтера — Print Server/общие права доступа; принтер не является заменой сканеру (OCR работает по «напечатанному» изображению/PDF); для PDF/A проверяйте валидацию (встроенные примеры в репозитории); интерфейс многоязычный (русский — если перевод доступен в выбранной локали); обновляйтесь через релизы."
+ ],
+ "g": [
+  "Скачайте clawPDF_0.9.3_setup.msi со страницы релизов GitHub (clawsoftware/clawPDF) и установите (права администратора); в списке принтеров Windows появится clawPDF.",
+  "Проверьте базовую печать: откройте любой документ (Word/браузер) → Печать → выберите принтер clawPDF → Печать; в диалоге clawPDF выберите профиль/формат (PDF) и папку/имя файла → Сохранить.",
+  "Проверьте профили и форматы: в настройках clawPDF (clawPDF Settings/Assistant) создайте/выберите профиль (например, PDF/A-2b для документооборота, PNG для картинок) и назначьте его принтеру; при желании добавьте второй принтер с другим профилем.",
+  "Попробуйте OCR: напечатайте в профиль OCR (или PDF с OCR — по настройкам) изображение/скан — на выходе получите PDF с распознанным текстовым слоем (языки OCR — в настройках профиля).",
+  "Проверьте объединение и шифрование: Merge Files — соберите несколько файлов в один PDF; в профиле задайте пароль/права (256-бит AES) и напечатайте — проверьте, что PDF открывается с паролем.",
+  "Автоматизация: командная строка/скрипты (PowerShell/Python/VBScript/COM) и «тихая» печать — посмотрите примеры в docs/com_examples и wiki (Scripting Interface, Command-Line Commands); Post Actions — запуск действия после сохранения.",
+  "Для сетевого принтера — установите на print-сервере и откройте общий доступ (wiki: Install as Network Printer); выберите язык интерфейса в настройках; обновляйтесь через релизы."
+ ],
+ "es": "clawPDF: a free virtual PDF/PDF-A/OCR/image and network printer — print from any app to PDF/SVG/PNG/TIFF/TXT, OCR, merge, passwords, PS/Python scripts, 24 languages",
+ "ef": [
+  "clawPDF (clawsoftware/clawPDF) is a free open-source (licence in repo) virtual printer and PDF toolkit: clawPDF — Virtual PDF/OCR/Image (Network) Printer... packed with features typically found in enterprise solutions — print from any app (Word, browser, 1C, CAD) to PDF, PDF/A, images, OCR text and more.",
+  "Features (per README): print to PDF, PDF/A-1b, PDF/A-2b, PDF/A-3b, PDF/X, PDF/Image, OCR, SVG, PNG, JPEG, TIF, TXT; 100% valid PDF/A; OCR; scripting interface (PowerShell, Python, VBScript, COM); shared network printer; SVG export; drag-and-drop; Merge Files; command line; silent printing; custom/standard paper sizes; 256-bit AES encryption; light/dark theme; ARM64; full Unicode; multiple profiles (each printer has a profile); Post Actions; extra printers with profiles; 24 translations (Russian included); MSI deployment; no adware/spyware/nagware.",
+  "clawPDF is free (open source, licence in repo), Windows installer clawPDF_0.9.3_setup.msi (0.9.3, 71.5 MB; Windows 10/11 and Server x86/x64/ARM64, RDS/multi-user). Useful for offices wanting reliable Print-to-PDF with OCR, PDF/A for document workflows, merging and automation. Needs Windows 10/11, admin rights for setup (creates a virtual printer), no internet (OCR languages/updates optional), a print server with sharing rights for the network printer; it is not a scanner (OCR works on printed images/PDF); validation examples in the repo; multilingual UI; update via releases."
+ ],
+ "eg": [
+  "Download clawPDF_0.9.3_setup.msi from GitHub releases (clawsoftware/clawPDF) and install (admin rights); a clawPDF printer appears in Windows.",
+  "Test basic print: open any document (Word/browser) → Print → pick clawPDF → Print; in the clawPDF dialog choose profile/format (PDF) and a file name → Save.",
+  "Check profiles/formats: in clawPDF settings create/pick a profile (e.g. PDF/A-2b, PNG) and assign it to the printer; optionally add a second printer with another profile.",
+  "Try OCR: print an image/scan to the OCR profile — you get a PDF with a recognised text layer (OCR languages in the profile settings).",
+  "Test merging/encryption: Merge Files to combine files into one PDF; set a password/permissions (256-bit AES) in the profile and print — verify the PDF asks for the password.",
+  "Automation: command line/scripts (PowerShell/Python/VBScript/COM) and silent printing — see docs/com_examples and the wiki; Post Actions run after saving.",
+  "For the network printer install on a print server and share it (wiki: Install as Network Printer); pick the UI language in settings; update via releases."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 и Windows Server (x86/x64/ARM64; RDS/многопользовательские среды)",
+  "bit": "x64/x86/ARM64",
+  "cpu": "Любой x86-совместимый (OCR — быстрее с 4 ядрами)",
+  "ram": "200 МБ (рекомендуется 512 МБ; OCR — 1 ГБ+)",
+  "disk": "200 МБ свободного места",
+  "extra": "Права администратора (создание виртуального принтера); языковые пакеты OCR — по настройкам профиля; сетевой принтер — print server/права общего доступа; интернет не требуется",
+  "cpuEn": "Any x86-compatible (OCR faster with 4 cores)",
+  "ramEn": "200 MB (512 MB recommended; OCR 1 GB+)",
+  "diskEn": "200 MB free space",
+  "extraEn": "Admin rights (virtual printer creation); OCR language packs per profile; network printer needs a print server/sharing rights; no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"713": {
+ "s": "Hello Halo (Halo AI Workstation): открытая настольная ИИ-студия — чат с канвасом, документы Word/Excel/PDF, ИИ-браузер и терминал, базы знаний, «цифровые люди» и команды ИИ-сотрудников, MCP/Skills",
+ "f": [
+  "Hello Halo (openkursar/hello-halo) — бесплатная настольная ИИ-студия с открытым кодом (MIT): «Halo AI Workstation — Open-source desktop AI workstation · Digital Human teams · Hand off work from anywhere» — «рабочее место» с ИИ: чат и канвас, написание кода, создание документов, исследования, а также «цифровые люди» (Digital Humans) — ИИ-участники, которые работают по расписанию/событиям, помнят контекст и передают работу друг другу и коллегам.",
+  "Возможности (по README): чат + канвас — отчёты, код, веб-страницы, терминалы, Word/Excel/PDF открываются рядом с диалогом (выделите фрагмент и добавьте заметку — ИИ поймёт); «возможности по требованию» — кнопка «+» в поле ввода включает веб-управление, командную работу, ИИ-терминал, OCR и управление Halo; вложения локальных файлов и папок (не загружаются в облако); программирование — выбор движков Claude Code, Codex, Halo SDK и др., просмотр изменений в changes view и ревью (в т.ч. мультиролевое командное ревью); ИИ-браузер и терминал — ИИ управляет реальным браузером/терминалом под присмотром, вы можете вмешаться/остановить; офисные документы — встроенные навыки и рантайм создают/редактируют Word, Excel, PowerPoint, PDF без установки кучи зависимостей; база знаний и память — файлы/папки/PDF/Office в базе знаний цитируются с источниками, чаты в одном пространстве делят память (текущее состояние, история, темы); «связанные разговоры» и ИИ, управляющий Halo; MCP-серверы и Skills в один клик (совместимо с экосистемой Claude Code); несколько моделей/аккаунтов — любой Anthropic/OpenAI-совместимый API или вход в несколько аккаунтов ChatGPT/Claude/GitHub Copilot, переключение модели и «усилий мышления» на разговор; Digital Humans — ИИ-участники на дежурстве (по расписанию/событиям, с напоминаниями из чата), сборка команды одной фразой («собери команду, чтобы исследовать три продукта»), команды между компьютерами (данные у владельцев, по сети передаются только опубликованные результаты), рабочее пространство команды с задачами/прогрессом/передачей дел/результатами.",
+  "Hello Halo бесплатен (MIT), Windows-установщик Halo-Setup-3.2.1.exe (3.2.1, 263 МБ, Windows 10/11 x64 — Electron; macOS/Linux/Web тоже). Полезен активным пользователям ИИ, разработчикам, исследователям и небольшим командам. Требует Windows 10/11 x64, 8+ ГБ ОЗУ (рекомендуется 16 ГБ), свободного места на диске, прав администратора для установки; интернет обязателен; нужны аккаунты/API-ключи моделей (Anthropic/OpenAI-совместимые или вход в ChatGPT/Claude/Copilot) — расходы по их тарифам; для движков Claude Code/Codex — их установка/авторизация; БЕЗОПАСНОСТЬ: ИИ имеет доступ к терминалу, браузеру, файлам (в т.ч. локальным папкам) — проверяйте разрешения/подтверждения, работайте с бэкапами, не давайте агенту бесконтрольный доступ к чувствительным данным; ИИ-контент (отчёты/код/документы) проверяйте; данные в основном локальны, но запросы к моделям уходят провайдеру; версия 3.2.1 молодая — обновляйтесь через релизы."
+ ],
+ "g": [
+  "Скачайте Halo-Setup-3.2.1.exe со страницы релизов GitHub (openkursar/hello-halo) и установите; запустите Halo.",
+  "Подключите модели: в настройках добавьте API-ключ Anthropic/OpenAI-совместимого провайдера или войдите в аккаунт ChatGPT/Claude/GitHub Copilot; при необходимости установите/авторизуйте движки Claude Code/Codex (по README).",
+  "Создайте пространство (Space) и первый чат: задайте вопрос или задачу; попробуйте канвас — попросите создать отчёт/код/веб-страницу и откройте результат рядом с диалогом, добавьте заметку к выделенному фрагменту.",
+  "Попробуйте возможности по требованию: кнопка «+» в поле ввода — включите веб-управление, ИИ-терминал или OCR; приложите локальную папку/файл (они не загружаются в облако) и обсудите содержимое.",
+  "Проверьте кодинг: попросите изменить код в папке проекта — выберите движок (Claude Code/Codex/Halo SDK), посмотрите changes view и запустите ревью изменений; при необходимости остановите агента.",
+  "Создайте «цифрового человека» и команду: в чате напишите «собери команду для исследования…» (или «сохрани эту команду»), задайте расписание/напоминание; откройте рабочее пространство команды (задачи/прогресс/передача дел/результаты); при желании подключите коллег по сети (данные у каждого владельца).",
+  "Подключите MCP-серверы/Skills (по README), настройте базу знаний из документов (цитаты с источниками); проверяйте действия ИИ и бэкапьте важные файлы; обновляйтесь через релизы (3.2.1 молодая версия)."
+ ],
+ "es": "Hello Halo (Halo AI Workstation): an open-source desktop AI studio — chat with canvas, Word/Excel/PDF docs, AI browser and terminal, knowledge bases, «Digital Humans» and AI teams, MCP/Skills",
+ "ef": [
+  "Hello Halo (openkursar/hello-halo) is a free open-source (MIT) desktop AI studio: Halo AI Workstation — Open-source desktop AI workstation · Digital Human teams · Hand off work from anywhere — a chat and canvas, coding, documents and research workbench, plus Digital Humans: AI members on duty on a schedule/events that remember context and hand work to each other and colleagues.",
+  "Features (per README): chat + canvas — reports, code, web pages, terminals, Word/Excel/PDF open beside the conversation; «+» turns on web control, team collaboration, AI terminal, OCR and Halo control; attach local files/folders (not uploaded); coding with Claude Code/Codex/Halo SDK engines, changes view and quick/team review; AI browser and terminal under your watch (take over or stop); built-in Office document skills/runtime for Word/Excel/PowerPoint/PDF; knowledge base and memory with cited sources; connected conversations and AI that operates Halo; MCP servers and Skills in one click (Claude Code ecosystem); multiple models/accounts — any Anthropic/OpenAI-compatible API or signed-in ChatGPT/Claude/GitHub Copilot accounts, per-chat model and thinking effort; Digital Humans (scheduled/event-driven, reminders from chat), build a team in one sentence, teams across computers (data stays with owners, only published results move), team workspace with tasks/progress/hand-offs/results.",
+  "Hello Halo is free (MIT), Windows installer Halo-Setup-3.2.1.exe (3.2.1, 263 MB, Windows 10/11 x64 — Electron; macOS/Linux/web too). Useful for heavy AI users, developers, researchers and small teams. Needs Windows 10/11 x64, 8+ GB RAM (16 GB recommended), disk space, admin rights for setup; internet required; model accounts/API keys (Anthropic/OpenAI-compatible or ChatGPT/Claude/Copilot sign-in) — billed by them; Claude Code/Codex engines need their setup; SECURITY: the AI can reach terminal, browser and files — review permissions/approvals, keep backups, no unattended access to sensitive data; verify AI output; 3.2.1 is young — update via releases."
+ ],
+ "eg": [
+  "Download Halo-Setup-3.2.1.exe from GitHub releases (openkursar/hello-halo), install and launch Halo.",
+  "Connect models: add an Anthropic/OpenAI-compatible API key or sign in to ChatGPT/Claude/GitHub Copilot; install/authorise Claude Code/Codex engines if needed (per README).",
+  "Create a Space and first chat: ask a question or task; try the canvas — ask for a report/code/web page, open it beside the chat and add a note to a selection.",
+  "Try on-demand capabilities: the «+» in the input — web control, AI terminal or OCR; attach a local folder/file (not uploaded) and discuss it.",
+  "Test coding: ask for a code change in a project folder — pick the engine (Claude Code/Codex/Halo SDK), review changes view and run a review; stop the agent if needed.",
+  "Create a Digital Human and a team: in chat say «put together a team to research…» (or «keep this team»), set schedule/reminders; open the team workspace (tasks/progress/hand-offs/results); optionally invite colleagues over the network (each keeps their data).",
+  "Connect MCP servers/Skills (per README), add a knowledge base from documents (citations); supervise AI actions and back up important files; update via releases (3.2.1 is young)."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также macOS/Linux/Web)",
+  "bit": "x64",
+  "cpu": "x86-64 (4+ ядра рекомендуется; локальные модели/ИИ-браузер — больше)",
+  "ram": "8 ГБ (рекомендуется 16 ГБ)",
+  "disk": "1 ГБ + проекты/модели",
+  "extra": "Права администратора для установки; интернет; аккаунты/API-ключи моделей (Anthropic/OpenAI-совместимые или ChatGPT/Claude/Copilot); доверяйте агенту только нужные папки/команды; проверяйте действия ИИ; версия 3.2.1 молодая",
+  "cpuEn": "x86-64 (4+ cores recommended; local models/AI browser — more)",
+  "ramEn": "8 GB (16 GB recommended)",
+  "diskEn": "1 GB + projects/models",
+  "extraEn": "Admin rights for setup; internet; model accounts/API keys (Anthropic/OpenAI-compatible or ChatGPT/Claude/Copilot); grant the agent only needed folders/commands; supervise AI actions; 3.2.1 is young"
+ },
+ "shot": {"action": "keep"}
+},
+"714": {
+ "s": "GTweak: портативный твикер Windows (русский интерфейс) — телеметрия/приватность, службы, обновления, «мусор» (OneDrive/Edge/Copilot), интерфейс и производительность; ОСТОРОЖНО: есть опасные опции",
+ "f": [
+  "GTweak (Greedeks/GTweak) — бесплатная портативная программа для настройки и «идеальной установки» Windows (открытый код, лицензия в репозитории; README на многих языках, включая русский): «Portable tool for an ideal Windows setup and customization» — один исполняемый файл без установки, который собирает сотни твиков Windows в категории (приватность и телеметрия, службы, обновления, «мусор» и ИИ-помощники, интерфейс, сеть, железо/производительность, безопасность).",
+  "Возможности (по README): Активация и безопасность — активация Windows методами HWID и KMS; отключение Windows Defender, SmartScreen, Antimalware, VBS и UAC; Обновления и службы — отключение/приостановка обновлений Windows, удаление временных файлов обновлений, отключение неиспользуемых служб; Приватность и телеметрия — отключение клавиатурных шпионов (keyloggers) и телеметрии Windows, NVIDIA и Intel, отключение служб/событий/задач планировщика, собирающих пользовательские данные, блокировка «теневых» доменов Microsoft через hosts и брандмауэр; Сеть и диагностика — отключение ненужных протоколов (Teredo, ISATAP, IPv6), встроенной диагностики и дефрагментации; Мусор и ИИ — удаление OneDrive и Microsoft Edge со всеми данными и WebView2, удаление стандартных UWP-приложений Windows 10/11, удаление/отключение ИИ-помощников Cortana, Copilot и Recall; Интерфейс и уведомления — темы, окна, панель задач, иконки, отключение персонализированной рекламы/баннеров/SCOOBE/подсказок; Железо и производительность — настройки клавиатуры/мыши (фильтр ввода, залипание, ускорение указателя), схема питания «максимальная производительность» и др.",
+  "GTweak бесплатен (открытый код, лицензия в репозитории), Windows-файл GTweak.exe (5.5.9, 6,59 МБ, Windows 10/11 x64 — портативно, без установки; интерфейс на нескольких языках, включая русский). Полезен опытным пользователям для точечной настройки Windows. ТРЕБУЕТСЯ КРАЙНЯЯ ОСТОРОЖНОСТЬ: 1) активация Windows (HWID/KMS) может нарушать лицензионное соглашение Microsoft — используйте только легальную лицензию/свои ключи, активатор не рекомендуется; 2) отключение Defender/SmartScreen/UAC/Antimalware/VBS резко снижает безопасность — не делайте на машинах с интернетом и важными данными; 3) УДАЛЕНИЕ WebView2 и Edge ломает множество приложений (в т.ч. виджеты, Teams, Outlook, Electron-программы) — не удаляйте WebView2 без понимания последствий; 4) отключение обновлений/служб/протоколов (IPv6/Teredo) может нарушить сеть/печать/корпоративные политики; 5) перед применением — точка восстановления/бэкап; применяйте по одному твику и проверяйте; 6) права администратора обязательны (UAC-запрос); 7) антивирус может ругаться на инструмент (легитимно, но проверяйте источник — только официальный репозиторий); интернет не требуется."
+ ],
+ "g": [
+  "Создайте точку восстановления Windows (или полный бэкап) — твики меняют систему, часть из них необратима без отката.",
+  "Скачайте GTweak.exe со страницы релизов GitHub (Greedeks/GTweak) и запустите от имени администратора (портативно, установка не требуется); при необходимости выберите русский язык интерфейса (по настройкам/README).",
+  "Ознакомьтесь с разделами: Приватность/Телеметрия, Службы, Обновления, Мусор/ИИ, Интерфейс, Сеть, Железо — посмотрите список твиков и описание каждого (README-ru).",
+  "Начните с безопасных: отключение телеметрии/рекламных идентификаторов, отключение ненужных UWP-приложений (выборочно), настройки питания/мыши — применяйте по одному и проверяйте результат (перезагрузка).",
+  "НЕ трогайте без необходимости: активацию (только легальная лицензия), отключение Defender/UAC/SmartScreen, удаление WebView2/Edge, отключение IPv6/обновлений — если всё же применяете, точно понимайте последствия и способ отката.",
+  "Проверьте систему после изменений: интернет/сеть, печать, магазин/приложения, обновления, работа браузера; при проблемах откатите твики (обратные переключатели GTweak, если есть) или точку восстановления.",
+  "Проверяйте твики по одному и документируйте применённое; обновляйтесь через релизы; скачивайте только из официального репозитория."
+ ],
+ "es": "GTweak: a portable Windows tweaker (Russian UI) — telemetry/privacy, services, updates, bloat (OneDrive/Edge/Copilot), UI and performance; CAUTION: includes dangerous options",
+ "ef": [
+  "GTweak (Greedeks/GTweak) is a free portable Windows tweaker (open source, licence in repo; README in many languages incl. Russian): Portable tool for an ideal Windows setup and customization — a single portable exe grouping hundreds of tweaks by category (privacy/telemetry, services, updates, bloat and AI assistants, UI, network, hardware/performance, security).",
+  "Features (per README): Activation & Security — Windows activation via HWID/KMS; disabling Windows Defender, SmartScreen, Antimalware, VBS and UAC; Updates & Services — disabling/pausing Windows updates, removing temporary update files, disabling unused services; Privacy & Telemetry — disabling Windows/NVIDIA/Intel telemetry, related services/events/scheduled tasks, blocking Microsoft shadow domains via hosts and firewall; Network & Diagnostics — disabling Teredo, ISATAP, IPv6, built-in diagnostics and defrag; Bloat & AI — uninstalling OneDrive and Microsoft Edge with data and WebView2, removing default UWP apps, removing/disabling Cortana, Copilot, Recall; UI & Notifications — themes, windows, taskbar, icons, disabling personalised ads/banners/SCOOBE/tips; Hardware & Performance — keyboard/mouse settings, ultimate performance power plan, etc.",
+  "GTweak is free (open source, licence in repo), Windows file GTweak.exe (5.5.9, 6.59 MB, Windows 10/11 x64 — portable, no install; multilingual UI incl. Russian). Useful for experienced users doing targeted tuning. EXTREME CAUTION: 1) Windows activation (HWID/KMS) may violate Microsoft licensing — use only legal licences/your keys; 2) disabling Defender/SmartScreen/UAC/Antimalware/VBS sharply lowers security — not on internet-connected PCs with important data; 3) REMOVING WebView2/Edge breaks many apps (widgets, Teams, Outlook, Electron apps); 4) disabling updates/services/protocols (IPv6/Teredo) may break network/printing/policies; 5) restore point/backup first; apply one tweak at a time; 6) admin rights required; 7) antivirus may flag it (legit but take only the official repo); no internet needed."
+ ],
+ "eg": [
+  "Create a Windows restore point (or a full backup) — tweaks change the system, some are hard to undo.",
+  "Download GTweak.exe from GitHub releases (Greedeks/GTweak), run as administrator (portable, no install); pick the Russian UI if needed (per settings/README).",
+  "Review the sections: Privacy/Telemetry, Services, Updates, Bloat/AI, UI, Network, Hardware — read each tweak description (README-ru).",
+  "Start with safe ones: telemetry/advertising IDs, selective UWP app removal, power/mouse settings — apply one at a time and verify (reboot).",
+  "AVOID unless you understand the consequences: activation (legal licence only), disabling Defender/UAC/SmartScreen, removing WebView2/Edge, disabling IPv6/updates.",
+  "Check the system after changes: network, printing, Store/apps, updates, browser; on problems revert tweaks (reverse toggles if available) or the restore point.",
+  "Apply tweaks one by one and document them; update via releases; download only from the official repo."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "100 МБ (рекомендуется 200 МБ)",
+  "disk": "20 МБ свободного места",
+  "extra": "Права администратора (UAC); портативно; ОПАСНЫЕ опции: активация HWID/KMS (нарушение лицензии), отключение Defender/UAC, удаление WebView2/Edge, отключение обновлений/IPv6; точка восстановления обязательна; интерфейс на русском; интернет не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "100 MB (200 MB recommended)",
+  "diskEn": "20 MB free space",
+  "extraEn": "Admin rights (UAC); portable; DANGEROUS options: HWID/KMS activation (licence violation), disabling Defender/UAC, removing WebView2/Edge, disabling updates/IPv6; restore point mandatory; Russian UI; no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"715": {
+ "s": "WinPaletter: тонкая настройка цветов и оформления Windows — палитры, визуальные стили, экран входа, курсоры, метрики/шрифты, консоли, обои, звуки; темы импорт/экспорт, живой предпросмотр (портативно)",
+ "f": [
+  "WinPaletter (Abdelrhman-AK/WinPaletter) — бесплатная программа с открытым кодом (лицензия в репозитории) для Windows: «WinPaletter is a portable tool designed to elevate your Windows desktop experience... you can customize a wide range of Windows aspects, including Windows Colors, Visual Styles, Classic Colors, Lock screen (LogonUI), Cursors, Metrics and Fonts, Terminals and Consoles, wallpaper, sounds, screen savers» — продвинутая замена стандартной «Персонализации»: то, что Windows не даёт менять в интерфейсе, WinPaletter меняет через реестр и системные механизмы тем.",
+  "Возможности (по README): настройка цветов Windows (акценты, палитры, цвета окон/меню/панелей, тёмные/светлые схемы — в т.ч. глубокие изменения, недоступные в Параметрах), визуальных стилей (классические/текущие), классических цветов (режим высокой контрастности/Classic Colors), экрана входа (LogonUI — фон/цвета), курсоров, метрик и шрифтов (размеры элементов окон/иконок/заголовков), цветов терминалов и консолей (cmd/PowerShell — реестровые схемы), обоев, звуков, заставки; импорт/экспорт тем (WinPaletter Store — сообщество тем), живой предпросмотр при выборе цветов, интеграция с GitHub для загрузки/публикации тем; портативный exe; .NET Framework 4.8 (Win10 1709+/11 — предустановлен; на старых системах/POS — см. таблицу совместимости в README).",
+  "WinPaletter бесплатна (открытый код, лицензия в репозитории), Windows-файл WinPaletter.exe (1.1.0.0, 12,9 МБ, Windows 10/11 x64/x86 — портативно; версии 1.0.x — для 7/8/8.1 по таблице README). Полезен дизайнерам, разработчикам и любителям кастомизации: единый вид системы без пропатченных системных файлов (меняются реестровые ключи/темы пользователя и системные цвета). Требует Windows 10/11 (8.1/7 — версии 1.0.x), .NET Framework 4.8 (на старых сборках Windows 10 установите вручную), прав администратора (изменение системных цветов/метрик/экран входа; часть операций затрагивает HKLM), ПЕРЕД ПРИМЕНЕНИЕМ: сделайте точку восстановления (WinPaletter обычно предлагает создать её сам — согласитесь); ВАЖНО: не используйте «взломанные»/неофициальные сборки (README предупреждает, что появились поддельные cracked-версии; WinPaletter бесплатен и не требует платной лицензии, скачивайте только из официального репозитория/GitHub releases); изменение метрик/шрифтов/визуальных стилей может сделать интерфейс неудобным/нечитаемым — применяйте по одному компоненту и проверяйте; некоторые настройки требуют перезапуска проводника/перезагрузки/выхода из системы; интернет не требуется (кроме магазина тем/GitHub)."
+ ],
+ "g": [
+  "Сделайте точку восстановления системы (или согласитесь создать её в WinPaletter при первом применении).",
+  "Скачайте WinPaletter.exe со страницы релизов GitHub (Abdelrhman-AK/WinPaletter) в постоянную папку и запустите от имени администратора (портативно, без установки).",
+  "Выберите раздел (Windows Colors/Colors): подберите палитру/акцент и цвета элементов (тёмная/светлая схема, окна/меню) — следите за живым предпросмотром; примените только цвета и проверьте интерфейс/читаемость (при проблемах — откат кнопкой/точкой восстановления).",
+  "Попробуйте экспорт/импорт тем: сохраните свою тему в файл; загрузите тему из WinPaletter Store (вкладка/кнопка GitHub — интернет) и примените; проверьте.",
+  "Другие разделы — по необходимости и осторожно: курсоры, обои, звуки, заставка, цвета терминалов/консолей (cmd/PowerShell), экран входа (LogonUI — только после понимания рисков), метрики/шрифты (размеры элементов — меняйте умеренно, иначе интерфейс «поедет»).",
+  "После применения закройте/перезапустите проводник или перезагрузитесь; если экран входа/тема применились неудачно и вы не можете войти — загрузитесь в безопасном режиме/восстановлении и откатите точку восстановления (держите её до проверки).",
+  "Сохраняйте экспорт своей темы в облако/флешку; не скачивайте «cracked» сборки; обновляйтесь через релизы (развитие проекта сейчас ограничено — README)."
+ ],
+ "es": "WinPaletter: fine-tuning Windows colours and appearance — palettes, visual styles, logon screen, cursors, metrics/fonts, consoles, wallpaper, sounds; theme import/export, live preview (portable)",
+ "ef": [
+  "WinPaletter (Abdelrhman-AK/WinPaletter) is a free open-source (licence in repo) Windows program: WinPaletter is a portable tool designed to elevate your Windows desktop experience... you can customize a wide range of Windows aspects, including Windows Colors, Visual Styles, Classic Colors, Lock screen (LogonUI), Cursors, Metrics and Fonts, Terminals and Consoles, wallpaper, sounds, screen savers — an advanced replacement for Settings personalisation, changing what Windows hides via registry and theme mechanisms.",
+  "Features (per README): Windows colours (accents, palettes, window/menu colours, dark/light schemes), visual styles, classic colours, LogonUI, cursors, metrics and fonts (window/icon/title sizes), terminal/console colours (cmd/PowerShell registry schemes), wallpaper, sounds, screensaver; theme import/export (WinPaletter Store — community themes), live preview, GitHub integration; portable exe; .NET Framework 4.8 (preinstalled on Win10 1709+/11; see compatibility table in README for older systems).",
+  "WinPaletter is free (open source, licence in repo), Windows file WinPaletter.exe (1.1.0.0, 12.9 MB, Windows 10/11 x64/x86 — portable; 1.0.x for 7/8/8.1 per README table). Useful for designers, developers and customisation fans: a unified look without patched system files. Needs Windows 10/11, .NET Framework 4.8 (install manually on old Windows 10 builds), admin rights (system colours/metrics/logon screen; some operations touch HKLM), a restore point before applying (WinPaletter usually offers one — accept); IMPORTANT: do not use cracked/unofficial builds (README warns about fake cracked builds; WinPaletter is free with no paid licence — download only from the official repo); changing metrics/fonts/styles can break usability — apply per component and verify; some settings need Explorer restart/reboot/logoff; no internet (except Store/GitHub)."
+ ],
+ "eg": [
+  "Create a system restore point (or accept WinPaletter's offer on first apply).",
+  "Download WinPaletter.exe from GitHub releases (Abdelrhman-AK/WinPaletter) into a permanent folder and run as administrator (portable, no install).",
+  "Pick the section (Windows Colors/Colors): choose a palette/accent and element colours (dark/light, windows/menus) — watch the live preview; apply colours only and check readability (revert via the button/restore point on problems).",
+  "Try theme export/import: save your theme to a file; load a WinPaletter Store theme (GitHub button — internet) and apply; verify.",
+  "Other sections — as needed and carefully: cursors, wallpaper, sounds, screensaver, terminal/console colours (cmd/PowerShell), logon screen (LogonUI — only when you understand the risk), metrics/fonts (moderate sizes, or the UI breaks).",
+  "After applying restart Explorer or reboot; if the logon screen/theme got broken and you cannot sign in — boot into Safe Mode/recovery and roll back the restore point (keep it until verified).",
+  "Keep an export of your theme on a USB/cloud; never download «cracked» builds; update via releases (development is currently limited — README)."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64/x86; 8.1/7 — версии 1.0.x по таблице README)",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "100 МБ (рекомендуется 200 МБ)",
+  "disk": "30 МБ свободного места",
+  "extra": ".NET Framework 4.8 (есть в Windows 10 1709+/11); права администратора; точка восстановления перед применением; не использовать неофициальные/взломанные сборки; портативно; интернет не требуется (кроме тем/GitHub)",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "100 MB (200 MB recommended)",
+  "diskEn": "30 MB free space",
+  "extraEn": ".NET Framework 4.8 (in Windows 10 1709+/11); admin rights; restore point before applying; no unofficial/cracked builds; portable; no internet (except themes/GitHub)"
+ },
+ "shot": {"action": "keep"}
+},
+"716": {
+ "s": "Varia: менеджер загрузок для Windows — файлы, торренты и видео/аудио-потоки через aria2 и yt-dlp; очередь, планировщик, браузерное расширение, автообновление",
+ "f": [
+  "Varia (giantpinkrobots/varia) — бесплатный менеджер загрузок с открытым кодом (лицензия в репозитории) для Linux и Windows (macOS — экспериментально): «Varia is a download manager for Linux and Windows that supports regular files as well as torrents and video/audio streams. It is a frontend for aria2 and yt-dlp» — единый интерфейс для трёх типов загрузок: обычных файлов по HTTP/FTP (через aria2), торрентов/magnet (aria2) и видео/аудио с сайтов (через yt-dlp, с выбором качества/формата).",
+  "Возможности: очередь загрузок с паузами/докачкой/лимитами скорости и одновременных загрузок, история и управление файлами после загрузки (папки, открытие), торренты и magnet-ссылки, загрузка видео/аудио со стриминговых платформ (yt-dlp — выбор формата/качества, в т.ч. плейлисты), перехват загрузок из браузера через расширение Varia Integrator для Firefox и Chrome (передаёт ссылку в Varia), «выключение ПК после завершения» (Shutdown after Completion — по версии/разрешениям), уведомления, тёмная тема/интерфейс GTK/libadwaita, настройки движков (aria2.conf/параметры yt-dlp — по версии), автоматические обновления в установщике Windows, портативная сборка; без рекламы и подписок.",
+  "Varia бесплатна (открытый код, лицензия в репозитории), Windows-установщик varia-windows-setup-amd64.exe (2026.11.16, 130 МБ, Windows 10/11 x64 — также портативный ZIP в релизах; Linux Flatpak/Snap/AppImage/AUR). Полезна тем, кто качает и файлы, и торренты, и видео с сайтов — не держа три программы. Требует Windows 10/11 x64, прав администратора для установки (портативно — без), интернета; видимость/скорость зависят от сайта/трекера (youtube-dl может требовать свежую версию при изменениях на сайтах — обновляйтесь); для торрентов соблюдайте авторские права и правила трекеров (только легальный контент); браузерное расширение ставится отдельно из магазинов Firefox/Chrome; «Shutdown after Completion» — проверьте, что включите его осознанно (неиспользованные загрузки/документы); встроенные движки aria2/yt-dlp можно обновлять через релизы Varia; интернет обязателен."
+ ],
+ "g": [
+  "Скачайте varia-windows-setup-amd64.exe со страницы релизов GitHub (giantpinkrobots/varia) и установите; запустите Varia (установщик Windows включает автообновление; есть портативный ZIP).",
+  "Проверьте настройки: папка загрузок по умолчанию, лимит скорости/число одновременных загрузок, язык интерфейса.",
+  "Добавьте обычную загрузку: вставьте URL файла (HTTP) → выберите папку → Start; проверьте прогресс/скорость, поставьте на паузу и возобновите (докачка).",
+  "Добавьте торрент/magnet (только легальный контент) — убедитесь, что Varia показывает пиров/прогресс.",
+  "Попробуйте видео: вставьте ссылку на страницу/ролик (yt-dlp), выберите формат/качество (видео/только аудио) и скачайте; проверьте результат в папке.",
+  "Установите браузерное расширение Varia Integrator (Firefox/Chrome) — перехватывайте загрузки и передавайте их в Varia из браузера.",
+  "При желании включите автозавершение/выключение после завершения (понимая последствия) и уведомления; обновляйтесь через релизы (движки aria2/yt-dlp должны быть актуальны для сайтов); соблюдайте авторские права."
+ ],
+ "es": "Varia: a download manager for Windows — files, torrents and video/audio streams via aria2 and yt-dlp; queue, scheduler, browser extension, auto-update",
+ "ef": [
+  "Varia (giantpinkrobots/varia) is a free open-source (licence in repo) download manager for Linux and Windows (macOS experimental): Varia is a download manager for Linux and Windows that supports regular files as well as torrents and video/audio streams. It is a frontend for aria2 and yt-dlp — one UI for three kinds of downloads: regular files (aria2), torrents/magnets (aria2) and site video/audio (yt-dlp with format selection).",
+  "Features: download queue with pause/resume/speed and concurrency limits, history and file management, torrents and magnets, video/audio from streaming sites (yt-dlp, format/quality incl. playlists), browser download capture via the Varia Integrator extension (Firefox and Chrome), Shutdown after Completion (per version/permissions), notifications, GTK/libadwaita UI with dark theme, engine settings (aria2.conf/yt-dlp options per version), auto-updates in the Windows installer, portable build; no ads or subscriptions.",
+  "Varia is free (open source, licence in repo), Windows installer varia-windows-setup-amd64.exe (2026.11.16, 130 MB, Windows 10/11 x64 — portable ZIP in releases; Linux Flatpak/Snap/AppImage/AUR). Useful for downloading files, torrents and site videos in one app. Needs Windows 10/11 x64, admin rights for setup (portable — none), internet; site/tracker rules apply (yt-dlp may need a fresh version when sites change — update); for torrents follow copyright/tracker rules (legal content only); the browser extension is installed from the Firefox/Chrome stores; Shutdown after Completion — enable deliberately; update via releases; internet required."
+ ],
+ "eg": [
+  "Download varia-windows-setup-amd64.exe from GitHub releases (giantpinkrobots/varia) and install; launch Varia (the Windows installer includes auto-update; a portable ZIP exists).",
+  "Check settings: default download folder, speed/concurrency limits, UI language.",
+  "Add a regular download: paste a file URL (HTTP) → pick a folder → Start; check progress/speed, pause and resume (resume supported).",
+  "Add a torrent/magnet (legal content only) — verify peers/progress.",
+  "Try video: paste a page/video link (yt-dlp), choose format/quality (video or audio only) and download; check the file.",
+  "Install the Varia Integrator browser extension (Firefox/Chrome) to capture browser downloads into Varia.",
+  "Optionally enable shutdown-after-completion (understanding the consequences) and notifications; update via releases (aria2/yt-dlp must be current for sites); respect copyright."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также Linux; macOS экспериментально)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "150 МБ (рекомендуется 300 МБ)",
+  "disk": "150 МБ свободного места + место под загрузки",
+  "extra": "Права администратора для установки (или портативно); интернет; для торрентов — легальный контент и правила трекеров; браузерное расширение — отдельно из магазинов; автообновление в установщике",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "150 MB (300 MB recommended)",
+  "diskEn": "150 MB free space + download space",
+  "extraEn": "Admin rights for setup (or portable); internet; torrents — legal content and tracker rules; browser extension installed separately; auto-update in the installer"
+ },
+ "shot": {"action": "keep"}
+},
+"717": {
+ "s": "TVBox Desktop: настольный агрегатор онлайн-кино и ТВ на Electron с китайским интерфейсом — подписки в формате Android TVBox, поиск по нескольким источникам, категории, встроенный ArtPlayer, 540+ ТВ-каналов (портативно)",
+ "f": [
+  "TVBox Desktop (hgtuj5688/tvbox-desktop) — бесплатное приложение с открытым кодом (лицензия в репозитории) для Windows: минималистичный настольный клиент-агрегатор видео: понимает конфигурации-подписки формата Android TVBox (Apple CMS — коллекторы ресурсов) и представляет их в удобном десктопном интерфейсе (аналог TVBox для Windows).",
+  "Возможности (по README): стек Electron 44 + React 19 + TypeScript + Vite, плеер ArtPlayer + hls.js; портативный формат — конфигурации и кэш в папке data\\ рядом с программой (не пишет в профиль C:); управление источниками-конфигурациями (подписки/Apple CMS), управление медиа-источниками, агрегированный поиск (одновременно по нескольким сайтам-источникам), просмотр по категориям (сведение категорий — например, «Фильмы · Недавно обновлено», «Действие», «Дорамы», «Аниме», «Шоу»), страница деталей и выбор серий/источника, встроенное воспроизведение ArtPlayer и запуск внешнего плеера (автоопределение установленных плееров), страница «ТВ в прямом эфире» (встроенная подписка даёт 14 групп/540+ каналов), избранное и история просмотров в data\\; самотесты e2e (177 проверок в репозитории); автоматическая установка встроенной подписки при первом запуске (публичные источники: 5 публичных Apple CMS + 1 открытый источник ТВ); API-ключи/пути внешних плееров/избранное/история остаются в вашем data\\ и не покидают ПК.",
+  "TVBox Desktop бесплатен (открытый код, лицензия в репозитории), Windows-архив TVBox.Desktop-0.2.0-x64.zip (0.2.0, 482 МБ, Windows 10/11 x64 — портативная сборка: распаковать и запустить «TVBox Desktop.exe»; в релизах есть и установщик .exe). ВАЖНО: интерфейс КИТАЙСКИЙ; источник видео — сторонние публичные коллекторы/подписки, доступность и законность их контента НЕ контролируется разработчиком приложения: используйте только легальные источники/подписки, соблюдайте авторские права и законодательство вашей страны (потоки могут быть недоступны или нелегальны в вашем регионе); программа не подписана — SmartScreen («Подробнее → Выполнить в любом случае»); не устанавливайте в C:\\Program Files (data\\ не сможет писаться; при установщике выбирайте папку без прав администратора); при удалении папка data\\ (избранное, история, подписки) удаляется вместе с программой — сделайте копию; для воспроизведения нужен интернет (и доступность источников), H.264/HEVC и стабильный канал; версия 0.2.0 (ранее 0.1.0) молодая — проверяйте корректность работы; права администратора не требуются (портативно); обновляйтесь через релизы."
+ ],
+ "g": [
+  "Скачайте TVBox.Desktop-0.2.0-x64.zip со страницы релизов GitHub (hgtuj5688/tvbox-desktop) и распакуйте в папку без прав администратора (не в C:\\Program Files); запустите «TVBox Desktop.exe» (при SmartScreen — «Подробнее → Выполнить в любом случае», если доверяете источнику).",
+  "При первом запуске приложение само поставит встроенную подписку (5 публичных Apple CMS + открытый источник ТВ) и синхронизирует её — на главной появятся ряды постеров (Фильмы/Дорамы/Аниме/Шоу и т.д.).",
+  "Проверьте поиск: введите название в поиске и нажмите Enter — должен идти агрегированный поиск по нескольким источникам; выберите результат.",
+  "Откройте карточку: посмотрите описание, выберите источник и серию; нажмите воспроизведение — откроется встроенный ArtPlayer (HLS); при проблемах нажмите «открыть во внешнем плеере» (если установлен VLC/MPV и др.).",
+  "Проверьте категории: пролистайте главную/категории — приложение сводит категории разных источников; попробуйте выбрать подкатегорию.",
+  "Откройте «ТВ в прямом эфире»: список групп каналов (встроенно 540+ каналов) — запустите канал; при недоступности проверьте сеть/источник.",
+  "Настройте конфигурации (Настройки → Источники конфигураций): добавьте свою легальную подписку Apple CMS/TVBox (JSON) или удалите встроенную; помните: контент сторонних источников — на ваш риск (только легальные источники); сделайте копию папки data\\ (избранное, история, подписки) перед удалением/обновлением; обновляйтесь через релизы."
+ ],
+ "es": "TVBox Desktop: a desktop online video/TV aggregator on Electron with a Chinese UI — Android TVBox subscription format, multi-source search, categories, built-in ArtPlayer, 540+ live channels (portable)",
+ "ef": [
+  "TVBox Desktop (hgtuj5688/tvbox-desktop) is a free open-source (licence in repo) Windows app: a minimalist desktop video aggregation client — it understands subscription configurations in the Android TVBox format (Apple CMS / collector sites) and presents them in a desktop UI (a TVBox analog for Windows).",
+  "Features (per README): Electron 44 + React 19 + TypeScript + Vite stack, ArtPlayer + hls.js; portable format — configs and cache in a data\\ folder next to the app (nothing written to the C: user profile); configuration-source management (subscriptions/Apple CMS), media-source management, aggregated search across several sites, category browsing (merged categories — Movies · Recently updated, Action, Dramas, Anime, Shows), details page and episode/source selection, built-in ArtPlayer playback and external player launch (auto-detects installed players), Live TV page (built-in subscription: 14 groups/540+ channels), favourites and watch history in data\\; e2e self-tests (177 assertions in the repo); built-in subscription installed on first launch (5 public Apple CMS + 1 public TV source); API keys/player paths/favourites/history stay in your data\\.",
+  "TVBox Desktop is free (open source, licence in repo), Windows archive TVBox.Desktop-0.2.0-x64.zip (0.2.0, 482 MB, Windows 10/11 x64 — portable: unpack and run «TVBox Desktop.exe»; an installer .exe exists too). IMPORTANT: CHINESE UI; video comes from third-party public collectors/subscriptions whose availability and legality the developer does not control: use only legal sources and follow copyright/law (streams may be unavailable or illegal in your region); unsigned — SmartScreen (More info → Run anyway); do not install to C:\\Program Files (data\\ would be unwritable); uninstall deletes data\\ (favourites, history, subscriptions) — back it up; internet needed for playback; 0.2.0 is young; no admin rights (portable); update via releases."
+ ],
+ "eg": [
+  "Download TVBox.Desktop-0.2.0-x64.zip from GitHub releases (hgtuj5688/tvbox-desktop), unpack to a folder without admin rights (not C:\\Program Files) and run «TVBox Desktop.exe» (on SmartScreen: More info → Run anyway if you trust the source).",
+  "On first launch the app installs its built-in subscription (5 public Apple CMS + a public TV source) and syncs it — poster rows appear on the home page.",
+  "Test search: type a title and press Enter — aggregated search runs across several sources; pick a result.",
+  "Open the details page: read the description, pick a source and episode; press play — ArtPlayer (HLS) opens; if it fails, use «open in external player» (with VLC/MPV installed).",
+  "Check categories: browse the home page/categories — the app merges categories across sources; try a subcategory.",
+  "Open «TV live»: channel groups (540+ channels built in) — start a channel; on failure check network/source.",
+  "Manage configs (Settings → Config sources): add your own legal Apple CMS/TVBox subscription (JSON) or remove the built-in one; third-party content is at your own risk (legal sources only); copy data\\ (favourites/history/subscriptions) before uninstall/update; update via releases."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый (H.264/HEVC — аппаратное декодирование)",
+  "ram": "300 МБ (рекомендуется 500 МБ; Electron)",
+  "disk": "700 МБ свободного места",
+  "extra": "Интерфейс китайский; не устанавливать в C:\\Program Files; интернет и доступность источников; контент сторонних подписок — только легальные источники, ваша ответственность; сборка не подписана (SmartScreen); data\\ удаляется при удалении программы — делайте копию",
+  "cpuEn": "Any x86-compatible (H.264/HEVC hardware decode)",
+  "ramEn": "300 MB (500 MB recommended; Electron)",
+  "diskEn": "700 MB free space",
+  "extraEn": "Chinese UI; do not install to C:\\Program Files; internet and source availability; third-party subscription content — legal sources only, your responsibility; unsigned build (SmartScreen); data\\ is deleted on uninstall — back it up"
+ },
+ "shot": {"action": "keep"}
+},
+"718": {
+ "s": "EDRSilencer: исследовательский red-team инструмент — блокирует исходящий трафик EDR-агентов фильтрами WFP (blockedr/block/unblockall); ТОЛЬКО для авторизованных тестов и лабораторий",
+ "f": [
+  "EDRSilencer (netero1010/EDRSilencer) — бесплатный инструмент с открытым кодом (лицензия в репозитории) для Windows: «Inspired by the closed source FireBlock tool... I decided to create my own version and this tool was created with the aim of blocking the outbound network traffic of EDR agents» — утилита для состязательной эмуляции (red team): она находит запущенные процессы известных EDR-агентов и добавляет фильтры Windows Filtering Platform (WFP), блокирующие их исходящий IPv4/IPv6-трафик; используется для проверки устойчивости мониторинга и обнаружения при авторизованных тестах на проникновение.",
+  "Возможности (по README): поиск известных процессов EDR и добавление WFP-фильтра для блокировки их исходящего трафика; добавление WFP-фильтра для конкретного процесса (полный путь); удаление всех WFP-фильтров, созданных инструментом; удаление конкретного фильтра по id; работа в рамках C2 через модуль in-memory PE execution (например, BruteRatel memexec); объяснение обхода защитных контролей EDR: некоторые EDR (например, minifilter) запрещают доступ при попытке получить хэндл файла процесса EDR (CreateFileW), но API FwpmGetAppIdFromFileName0, используемый для получения AppID WFP, не блокируется этими контролями, что позволяет EDRSilencer корректно добавлять фильтры; список поддерживаемых EDR — Microsoft Defender for Endpoint/Antivirus, Elastic EDR, Trellix EDR, Qualys EDR, SentinelOne, Cylance, Cybereason, Carbon Black EDR/Cloud, Tanium, Palo Alto Traps/Cortex XDR, FortiEDR, Cisco Secure Endpoint, ESET Inspect, Harfanglab EDR, TrendMicro Apex One; тестировалось на Windows 10 и Windows Server 2016; одна exe (~313 КБ), синтаксис: EDRSilencer.exe blockedr (заблокировать все обнаруженные EDR), block \"C:\\путь\\к\\процессу.exe\", unblockall, unblock <filter-id>.",
+  "EDRSilencer бесплатен (открытый код, лицензия в репозитории), Windows-файл EDRSilencer.exe (1.4, 313 КБ, Windows 10/11 x64; требует прав администратора — изменение фильтров WFP). Назначение: ТОЛЬКО авторизованное тестирование безопасности — пентесты по договору, учебные лаборатории (изолированные ВМ), проверка обнаружения (detection engineering: зафиксирует ли ваш SOC/EDR такую активность). КАТЕГОРИЧЕСКИ НЕЛЬЗЯ: запускать на рабочих/домашних ПК без явного разрешения владельца, в продакшене, на чужих компьютерах — это отключит телеметрию защиты (ПК останется без контроля безопасности), нарушает политики/закон; антивирусы/EDR с высокой вероятностью помечают файл как HackTool/тестовый инструмент и блокируют/удаляют его (в т.ч. Microsoft Defender, SentinelOne и др.) — это ожидаемо; у инструмента нет GUI (консоль), нет отката кроме unblockall/перезагрузки (фильтры WFP снимаются unblockall — или перезагрузкой); исходный код на C (EDRSilencer.c) — можно изучить/собрать самому (Visual Studio); после теста обязательно выполните unblockall и проверьте восстановление связи EDR-агента; интернет не требуется."
+ ],
+ "g": [
+  "Убедитесь, что у вас есть ПИСЬМЕННОЕ разрешение на тест (scope/правила engagement) и работайте в изолированной лаборатории/ВМ; сделайте снимок ВМ/точку восстановления.",
+  "Скачайте EDRSilencer.exe (или соберите из EDRSilencer.c в Visual Studio — по README) со страницы релизов GitHub (netero1010/EDRSilencer); при блокировке AV/EDR добавьте исключение ТОЛЬКО в тестовой среде (или отключите на ВМ).",
+  "Откройте командную строку/PowerShell от имени администратора и посмотрите справку: EDRSilencer.exe (без аргументов) — usage.",
+  "Запустите blockedr для блокировки всех обнаруженных поддерживаемых EDR-процессов: EDRSilencer.exe blockedr — утилита найдёт процессы (edrProcesses) и добавит фильтры WFP; зафиксируйте вывод (какие фильтры созданы).",
+  "Проверьте эффект: на тестовой машине посмотрите в консоли EDR/мониторинга, перестала ли поступать телеметрия; тест на конкретный процесс: EDRSilencer.exe block \"C:\\Windows\\System32\\curl.exe\" — затем проверьте блокировку исходящих соединений этого процесса.",
+  "Для проверки обнаружения запустите ваши детекторы/правила (SIEM/EDR alerts) и оцените, зафиксирован ли обход; запишите результаты в отчёт по тесту.",
+  "После теста верните всё назад: EDRSilencer.exe unblockall (или unblock <id> для отдельных фильтров); убедитесь, что EDR-агент снова отправляет данные; при необходимости перезагрузите ВМ/откатите снимок; отчёт — заказчику, инструмент — удалить из рабочей среды."
+ ],
+ "es": "EDRSilencer: a red-team research tool — blocks EDR agents' outbound traffic via WFP filters (blockedr/block/unblockall); ONLY for authorised tests and labs",
+ "ef": [
+  "EDRSilencer (netero1010/EDRSilencer) is a free open-source (licence in repo) Windows tool: Inspired by the closed source FireBlock tool... created with the aim of blocking the outbound network traffic of EDR agents — an adversarial emulation (red team) utility: it finds running known EDR agent processes and adds Windows Filtering Platform (WFP) filters blocking their outbound IPv4/IPv6 traffic; used to test monitoring/detection resilience in authorised penetration tests.",
+  "Features (per README): search known running EDR processes and add a WFP filter blocking their outbound traffic; block a specific process (full path); remove all filters created by the tool; remove a specific filter by id; C2 in-memory PE execution support (e.g. BruteRatel memexec); bypasses some EDR controls: FwpmGetAppIdFromFileName0 used for the WFP AppID is not blocked by those controls, so filters are added correctly; supported EDRs: Microsoft Defender for Endpoint/Antivirus, Elastic EDR, Trellix EDR, Qualys EDR, SentinelOne, Cylance, Cybereason, Carbon Black EDR/Cloud, Tanium, Palo Alto Traps/Cortex XDR, FortiEDR, Cisco Secure Endpoint, ESET Inspect, Harfanglab EDR, TrendMicro Apex One; tested on Windows 10 and Server 2016; one exe (~313 KB), syntax: EDRSilencer.exe blockedr, block \"C:\\path\\to\\proc.exe\", unblockall, unblock <filter-id>.",
+  "EDRSilencer is free (open source, licence in repo), Windows file EDRSilencer.exe (1.4, 313 KB, Windows 10/11 x64; requires admin rights — WFP filters). Purpose: AUTHORISED security testing ONLY — contracted pentests, training labs (isolated VMs), detection engineering (will your SOC/EDR detect this). STRICTLY NOT: work/home PCs without explicit owner permission, production, other people's machines — it disables protective telemetry (the PC is left unmonitored) and violates policy/law; antivirus/EDR will likely flag it as HackTool and block/remove it (expected); no GUI (console), no rollback except unblockall/reboot; source in C (EDRSilencer.c) can be reviewed/built; after the test run unblockall and verify the EDR agent reconnects; no internet needed."
+ ],
+ "eg": [
+  "Make sure you have WRITTEN permission (scope/rules of engagement) and work in an isolated lab/VM; snapshot the VM/restore point.",
+  "Download EDRSilencer.exe (or build EDRSilencer.c in Visual Studio per README) from GitHub releases (netero1010/EDRSilencer); on AV/EDR blocking add an exclusion ONLY in the test environment.",
+  "Open an elevated command prompt/PowerShell and check usage: EDRSilencer.exe (no args).",
+  "Run blockedr to block all detected supported EDR processes: EDRSilencer.exe blockedr — it finds processes and adds WFP filters; save the output (created filters).",
+  "Verify the effect: in the test VM watch the EDR/monitoring console for stopped telemetry; test a specific process: EDRSilencer.exe block \"C:\\Windows\\System32\\curl.exe\" — check outbound blocking.",
+  "For detection testing run your detectors/rules (SIEM/EDR alerts) and record whether the bypass was seen; include in the test report.",
+  "Restore after the test: EDRSilencer.exe unblockall (or unblock <id>); verify the EDR agent sends data again; reboot/revert the VM if needed; report to the client, remove the tool from the work environment."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; тестировалось на Windows 10/Server 2016)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "16 МБ",
+  "disk": "2 МБ свободного места",
+  "extra": "Права администратора; ТОЛЬКО авторизованные тесты/изолированные лаборатории; AV/EDR пометят как HackTool; нет GUI; откат — unblockall/перезагрузка; интернет не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "16 MB",
+  "diskEn": "2 MB free space",
+  "extraEn": "Admin rights; AUTHORISED tests/isolated labs only; AV/EDR will flag it as HackTool; no GUI; rollback via unblockall/reboot; no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"719": {
+ "s": "Policy Plus: редактор локальных групповых политик для всех редакций Windows (включая Home) — поиск по ID/тексту/реестру, правка GPO/POL/реестра, загрузка ADMX, единый exe (.NET 4.5.2+)",
+ "f": [
+  "Policy Plus (Fleex255/PolicyPlus) — бесплатный редактор групповых политик с открытым кодом (лицензия в репозитории) для Windows: «Local Group Policy Editor plus more, for all Windows editions» — он даёт доступ к настройкам групповых политик (Admin Templates) на всех редакциях Windows, включая Домашние (Home), где официальный gpedit.msc отсутствует.",
+  "Возможности (по README): работа во всех редакциях Windows, а не только Pro/Enterprise; просмотр и редактирование реестровых политик в локальном GPO, пользовательских GPO, отдельных POL-файлах, офлайн-кустах реестра и «живом» реестре; навигация по политикам по ID, тексту или затронутым ключам реестра; дополнительная техническая информация об объектах (политики, категории, продукты); удобный обмен и импорт настроек (Policy Plus может открывать/сохранять POL, сравнивать/импортировать); помимо интерфейса — утилита поиска (Find by ID/Text/Registry), «Acquire ADMX Files» (Help → загрузка официального пакета административных шаблонов Microsoft), работа с шаблонами из C:\\Windows\\PolicyDefinitions и .admx из других источников (языковые файлы — по README); интерфейс в стиле официального Group Policy Editor (дерево категорий, список политик, описание); не-реестровые политики (вне Administrative Templates) пока не приоритетны.",
+  "Policy Plus бесплатен (открытый код, лицензия в репозитории), Windows-файл PolicyPlus.exe (October2025, 364 КБ, Windows 10/11 x64/x86 — один exe, установка не требуется; .NET Framework 4.5.2+, предустановлен в Windows 10/11; также Windows Vista–8.1 и Server 2008 SP2+ — по README). Полезен системным администраторам, домашним пользователям и специалистам поддержки: настроить политики (обновления, проводник, безопасность, автозапуск и т.п.) без редактора Pro/Enterprise. Требует Windows 10/11 (x86/x64), .NET Framework 4.5.2+, прав администратора для изменения политик компьютера/локального GPO (пользовательские политики можно смотреть без повышения; сохранение POL — Ctrl+S!); НА ДОМАШНИХ РЕДАКЦИЯХ: многих ADMX-шаблонов нет по умолчанию — загрузите полный пакет через Help → Acquire ADMX Files; RefreshPolicyEx работает ограниченно, поэтому часть изменений вступит в силу после перезагрузки/выхода-входа; ВАЖНО: неверные политики могут сломать систему/программы/сеть — делайте резервную копию/экспорт перед изменениями и применяйте по одной настройке, проверяя эффект; не все настройки применимы/работают на Home; интернет нужен только для загрузки ADMX/обновлений."
+ ],
+ "g": [
+  "Скачайте PolicyPlus.exe со страницы релизов GitHub (Fleex255/PolicyPlus) и запустите (установка не требуется; для правки политик компьютера — от имени администратора); убедитесь, что установлен .NET Framework 4.5.2+ (в Windows 10/11 есть).",
+  "На домашней редакции загрузите шаблоны: Help → Acquire ADMX Files (интернет) — Policy Plus скачает официальный пакет административных шаблонов Microsoft и подключит их; при необходимости укажите папку с ADMX вручную.",
+  "Ознакомьтесь с интерфейсом: дерево категорий слева, описание справа; вверху слева выберите источник (Computer/User или Local GPO/Registry — по задаче).",
+  "Пробный поиск: используйте Find (по ID/тексту/ключу реестра), чтобы найти нужную политику (например, по словам обновления/проводник/телеметрия); откройте её описание.",
+  "Сделайте резервную копию: File → Save Policies as… / экспортируйте нужное (POL-файл) — чтобы откатить изменения; затем отредактируйте одну политику (двойной клик → выбрать состояние Not Configured/Enabled/Disabled и параметры → OK).",
+  "Сохраните изменения политик: File → Save Policies (Ctrl+S) — изменения локального GPO записываются на диск только при сохранении; перезагрузите ПК или выйдите/войдите (на Home RefreshPolicyEx ограничен — изменения вступают в силу после перезагрузки/входа).",
+  "Проверьте эффект в системе (gpresult /h report.html в командной строке или наблюдение за поведением); при негативных последствиях верните политику в Not Configured или импортируйте сохранённый POL-файл; применяйте настройки по одной и документируйте."
+ ],
+ "es": "Policy Plus: a Local Group Policy editor for all Windows editions (Home included) — search by ID/text/registry, edit GPO/POL/registry, acquire ADMX, one exe (.NET 4.5.2+)",
+ "ef": [
+  "Policy Plus (Fleex255/PolicyPlus) is a free open-source (licence in repo) Windows editor: Local Group Policy Editor plus more, for all Windows editions — it gives access to Group Policy settings (Administrative Templates) on every Windows edition, including Home where gpedit.msc is absent.",
+  "Features (per README): works on all Windows editions, not just Pro/Enterprise; view/edit registry-based policies in Local GPO, per-user GPOs, POL files, offline registry hives and the live registry; navigate by policy ID, text or affected registry values; extra technical info; sharing/importing settings (open/save POL, compare/import); search utility (Find by ID/Text/Registry), Acquire ADMX Files (Help → download Microsoft's official administrative templates package), templates from C:\\Windows\\PolicyDefinitions and other .admx sources (languages per README); official Editor-style UI; non-registry policies are not a priority yet.",
+  "Policy Plus is free (open source, licence in repo), Windows file PolicyPlus.exe (October2025, 364 KB, Windows 10/11 x64/x86 — one exe, no install; .NET Framework 4.5.2+ preinstalled on Windows 10/11; also Vista–8.1 and Server 2008 SP2+ per README). Useful for admins and home users to set policies (updates, Explorer, security, autorun) without the Pro/Enterprise editor. Needs Windows 10/11, .NET Framework 4.5.2+, admin rights for computer policies (user policies viewable unelevated; saving POL — Ctrl+S!); ON HOME EDITIONS: many ADMX templates are missing — get the full package via Help → Acquire ADMX Files; RefreshPolicyEx is limited so some changes apply after reboot/logoff-logon; IMPORTANT: wrong policies can break the system/apps/network — back up/export first and apply one at a time; not every setting works on Home; internet only for ADMX/updates."
+ ],
+ "eg": [
+  "Download PolicyPlus.exe from GitHub releases (Fleex255/PolicyPlus) and run it (no install; for computer policies run as administrator); ensure .NET Framework 4.5.2+ (present in Windows 10/11).",
+  "On a Home edition load templates: Help → Acquire ADMX Files (internet) — Policy Plus downloads Microsoft's official administrative templates; or point it at an ADMX folder.",
+  "Get familiar: category tree on the left, description on the right; pick the source at the top-left (Computer/User or Local GPO/Registry per task).",
+  "Test search: use Find (by ID/text/registry key) to locate a policy (e.g. updates/Explorer/telemetry); open its description.",
+  "Back up: File → Save Policies as…/export a POL file for rollback; then edit one policy (double-click → Not Configured/Enabled/Disabled + options → OK).",
+  "Save the policy changes: File → Save Policies (Ctrl+S) — Local GPO changes are written to disk only when saved; reboot or log off/on (RefreshPolicyEx is limited on Home — some changes need reboot/logon).",
+  "Verify on the system (gpresult /h report.html in a command prompt or by behaviour); on negative effects set the policy back to Not Configured or import the saved POL; apply one setting at a time and document."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64/x86; также Vista–8.1/Server 2008 SP2+ — по README)",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ (рекомендуется 128 МБ)",
+  "disk": "10 МБ свободного места",
+  "extra": ".NET Framework 4.5.2+ (есть в Windows 10/11); права администратора для политик компьютера/сохранения GPO; на Home — загрузить ADMX (Help → Acquire ADMX Files); часть изменений — после перезагрузки/входа; резервная копия (POL) перед правками; интернет не требуется (кроме ADMX)",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB (128 MB recommended)",
+  "diskEn": "10 MB free space",
+  "extraEn": ".NET Framework 4.5.2+ (in Windows 10/11); admin rights for computer policies/saving GPO; on Home load ADMX (Help → Acquire ADMX Files); some changes need reboot/logon; POL backup before edits; no internet (except ADMX)"
+ },
+ "shot": {"action": "keep"}
+},
+"720": {
+ "s": "Sunnify Spotify Downloader (CLI): утилита командной строки для сохранения плейлистов/альбомов/треков Spotify в локальные MP3/M4A/FLAC/Opus/WAV с тегами и обложками; только для контента, который вам разрешён",
+ "f": [
+  "Sunnify Spotify Downloader (sunnypatell/sunnify-spotify-downloader) — бесплатное приложение с открытым кодом (лицензия в репозитории): «Download Spotify playlists, albums, and tracks to local MP3s with embedded artwork and tags. Free, open source, cross-platform. Point-and-click desktop app with a built-in headless CLI, and an Android app. No account, no subscription» — встроенный движок: метаданные берутся с публичных страниц Spotify, аудио находится и скачивается сопоставлением с открытыми источниками (YouTube-матчер, по документации), затем пишутся теги и обложка; FFmpeg встроен в сборки.",
+  "Возможности: вставьте ссылку на плейлист, альбом или трек Spotify — Sunnify сохранит всё в локальные аудиофайлы (MP3, M4A, FLAC, Opus или WAV) с встроенной обложкой и тегами; выбор формата/качества и шаблона именования файлов (по настройкам/конфигу config.json); манифест возобновления (resume manifest — докачка прерванных загрузок); без аккаунта и подписки; варианты: GUI-приложение (Python/PyQt6), headless CLI (для скриптов/серверов/ИИ-агентов) и Android-приложение — на одном движке; команда CLI: sunnify download \"https://open.spotify.com/playlist/...\" (на Windows — Sunnify-Windows-CLI.exe download \"ссылка\"; также doctor и др. — справочник в docs/CLI.md); десктопный GUI показывает баннер об обновлениях; без телеметрии.",
+  "Sunnify бесплатен (открытый код, лицензия в репозитории), Windows-файл Sunnify-Windows-CLI.exe (2.11.1, 174 МБ, Windows 10/11 x64 — именно КОМАНДНАЯ СТРОКА (без окна); GUI-приложение — Sunnify-Windows.exe в релизах; macOS/Linux/Android тоже). ВАЖНО/ЮРИДИЧЕСКИ: проект — образовательный/портфолио; скачивание музыки из Spotify/YouTube может нарушать авторские права и условия сервисов — используйте ТОЛЬКО для контента, который вы купили/имеете право скачивать (свои записи, свободные лицензии, разрешённые материалы), и только там, где это законно в вашей юрисдикции; ответственность за использование — на вас; README содержит Disclaimer. Требует Windows 10/11 x64, интернета (доступ к open.spotify.com и источникам аудио — часть источников может быть заблокирована в регионе/VPN), FFmpeg уже внутри; права администратора не требуются (портативный exe; при установке скриптом — в %LOCALAPPDATA%\\Sunnify без UAC); для CLI запускайте из PowerShell/CMD с параметрами (Sunnify-Windows-CLI.exe --help / docs/CLI.md); качество/битрейт зависит от исходника-источника (не оригинал Spotify); интерфейс CLI англоязычный; обновляйтесь через релизы (v2.11.1)."
+ ],
+ "g": [
+  "Скачайте Sunnify-Windows-CLI.exe со страницы релизов GitHub (sunnypatell/sunnify-spotify-downloader) в удобную папку; откройте PowerShell/CMD в этой папке и посмотрите справку: Sunnify-Windows-CLI.exe --help (или по docs/CLI.md — доступные команды и опции).",
+  "Проверьте, что ссылка — на плейлист/альбом/трек Spotify, который вы вправе скачивать (собственный/разрешённый/свободный контент).",
+  "Запустите загрузку: Sunnify-Windows-CLI.exe download \"https://open.spotify.com/playlist/...\" (для альбома/трека — аналогичная ссылка); при необходимости добавьте опции формата/папки/качества — по --help/docs/CLI.md.",
+  "Дождитесь завершения: файлы сохранятся в папку загрузок (по умолчанию — папка пользователя/Музыка; задаётся опцией/конфигом); проверьте теги и обложку в проигрывателе (MP3/FLAC/Opus и т.п.).",
+  "Если загрузка прервалась — запустите ту же команду снова: движок использует resume manifest и докачает/подхватит уже скачанное (по документации).",
+  "Настройте config.json (формат/качество, шаблон имён, папка) — Sunnify-Windows-CLI.exe config/doctor (по docs/CLI.md); проверьте версию/обновления: Sunnify-Windows-CLI.exe doctor.",
+  "Соблюдайте авторские права/условия сервисов (только разрешённый контент); при желании используйте GUI-версию Sunnify-Windows.exe из релизов; обновляйтесь вручную (перекачайте exe или install.ps1-скрипт проекта); интернет обязателен."
+ ],
+ "es": "Sunnify Spotify Downloader (CLI): a command-line tool saving Spotify playlists/albums/tracks as local MP3/M4A/FLAC/Opus/WAV with tags and artwork; for content you are allowed to download only",
+ "ef": [
+  "Sunnify Spotify Downloader (sunnypatell/sunnify-spotify-downloader) is a free open-source (licence in repo) app: Download Spotify playlists, albums, and tracks to local MP3s with embedded artwork and tags. Free, open source, cross-platform. Point-and-click desktop app with a built-in headless CLI, and an Android app. No account, no subscription — metadata from Spotify public pages, audio matched/downloaded from open sources (YouTube matcher per docs), tags and artwork written; FFmpeg bundled in prebuilt apps.",
+  "Features: paste a Spotify playlist, album or track link — Sunnify saves local audio files (MP3, M4A, FLAC, Opus or WAV) with embedded artwork and tags; format/quality and file naming (settings/config.json); a resume manifest for interrupted downloads; no account or subscription; variants: GUI (Python/PyQt6), headless CLI (scripts/servers/AI agents) and Android app on one engine; CLI command: sunnify download \"https://open.spotify.com/playlist/...\" (on Windows: Sunnify-Windows-CLI.exe download \"link\"; doctor etc. — see docs/CLI.md); the desktop GUI shows an update banner; no telemetry.",
+  "Sunnify is free (open source, licence in repo), Windows file Sunnify-Windows-CLI.exe (2.11.1, 174 MB, Windows 10/11 x64 — the COMMAND-LINE build (no window); the GUI is Sunnify-Windows.exe in releases; macOS/Linux/Android too). LEGAL NOTE: an educational/portfolio project; downloading music from Spotify/YouTube may infringe copyright and service terms — use ONLY for content you own or are permitted to download and only where legal in your jurisdiction; README has a Disclaimer. Needs Windows 10/11 x64, internet (open.spotify.com and audio sources — some may be blocked in your region/VPN), FFmpeg bundled; no admin rights (portable exe; the install script goes to %LOCALAPPDATA%\\Sunnify without UAC); run the CLI from PowerShell/CMD (--help / docs/CLI.md); quality depends on the source (not Spotify original); English CLI; update via releases (v2.11.1)."
+ ],
+ "eg": [
+  "Download Sunnify-Windows-CLI.exe from GitHub releases (sunnypatell/sunnify-spotify-downloader) into a folder; open PowerShell/CMD there and read the help: Sunnify-Windows-CLI.exe --help (or docs/CLI.md).",
+  "Make sure the link is a Spotify playlist/album/track you are allowed to download (your own/permitted/free content).",
+  "Run the download: Sunnify-Windows-CLI.exe download \"https://open.spotify.com/playlist/...\"; add format/folder/quality options per --help/docs/CLI.md.",
+  "Wait for completion: files are saved to the download folder (default user Music, configurable); check tags and artwork in a player.",
+  "If interrupted, run the same command again: the engine uses a resume manifest and continues.",
+  "Configure config.json (format/quality, naming, folder) and check version/updates: Sunnify-Windows-CLI.exe doctor (per docs/CLI.md).",
+  "Respect copyright/service terms (permitted content only); optionally use the GUI Sunnify-Windows.exe from releases; update manually (re-download the exe or the install.ps1 script); internet required."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также macOS/Linux/Android)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "300 МБ (рекомендуется 512 МБ)",
+  "disk": "250 МБ + место под аудиофайлы",
+  "extra": "Интерфейс командной строки (PowerShell/CMD); интернет; FFmpeg встроен; права администратора не требуются; ТОЛЬКО контент, который вы вправе скачивать (авторские права/условия сервисов); качество зависит от источника",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "300 MB (512 MB recommended)",
+  "diskEn": "250 MB + audio files space",
+  "extraEn": "Command line (PowerShell/CMD); internet; FFmpeg bundled; no admin rights; ONLY content you are allowed to download (copyright/service terms); quality depends on the source"
+ },
+ "shot": {"action": "keep"}
+}
+}

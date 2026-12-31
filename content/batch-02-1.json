@@ -1,0 +1,1129 @@
+{
+"162": {
+ "s": "Библиотеки DirectX 9/10/11 для игр и мультимедиа-приложений",
+ "f": [
+  "DirectX End-User Runtime — официальный веб-установщик библиотек DirectX от Microsoft. Он восстанавливает и обновляет компоненты Direct3D, DirectDraw, DirectInput, DirectSound, XAudio и XInput, без которых не запускаются многие игры, видеоредакторы и мультимедиа-приложения на Windows 7–11.",
+  "Частая проблема — ошибки «d3dx9_43.dll не найден», «XINPUT1_3.dll отсутствует» или отсутствие звука в старых программах. Установщик DirectX дополняет системные компоненты файлами legacy-версий (9.0c, 10, 11), не заменяя новые, и работает на x86 и x64 системах.",
+  "Для работы требуется интернет во время установки (веб-установщик) или заранее скачанный офлайн-пакет. После установки обязательна перезагрузка; при уже установленном более новом DirectX мастер просто обновит недостающие файлы."
+ ],
+ "g": [
+  "Запустите dxwebsetup.exe от имени администратора.",
+  "Снимите галочку «Установить панель Bing Bar» (если предлагается) и нажмите «Далее».",
+  "Примите лицензионное соглашение и дождитесь установки (нужен интернет).",
+  "Закройте мастер и перезагрузите компьютер.",
+  "Запустите программу или игру, которая ранее выдавала ошибку DLL.",
+  "Если ошибка осталась, проверьте целостность системных файлов: sfc /scannow в командной строке от администратора.",
+  "Для офлайн-установки используйте пакет DirectX End-User Runtimes (June 2010) — запустите DXSETUP.exe из распакованной папки."
+ ],
+ "es": "DirectX 9/10/11 libraries for games and multimedia applications",
+ "ef": [
+  "DirectX End-User Runtime is Microsoft's official web installer for DirectX libraries. It restores and updates Direct3D, DirectDraw, DirectInput, DirectSound, XAudio and XInput components needed by many games, video editors and multimedia apps on Windows 7–11.",
+  "A common issue is d3dx9_43.dll / XINPUT1_3.dll missing errors or no sound in older apps. The installer adds legacy DirectX 9.0c/10/11 files alongside newer system components on both x86 and x64 systems.",
+  "Internet is required during setup (web installer) or use the pre-downloaded offline package. A reboot is needed after installation; if a newer DirectX is present the wizard only refreshes missing files."
+ ],
+ "eg": [
+  "Run dxwebsetup.exe as administrator.",
+  "Untick the Bing Bar offer (if shown) and press Next.",
+  "Accept the licence and wait for installation (internet needed).",
+  "Close the wizard and reboot.",
+  "Start the app or game that failed before.",
+  "If the error remains run sfc /scannow as administrator.",
+  "For offline install use the DirectX End-User Runtimes (June 2010) package: run DXSETUP.exe from the unpacked folder."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "512 МБ",
+  "disk": "100 МБ свободного места",
+  "extra": "Интернет для веб-установщика; права администратора; DirectX 11-совместимая видеокарта (для новых компонентов)",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "512 MB",
+  "diskEn": "100 MB free space",
+  "extraEn": "Internet for the web installer; administrator rights; DirectX 11 compatible GPU (for newer components)"
+ },
+ "shot": {"action": "keep"}
+},
+"163": {
+ "s": "Среда выполнения Java 8 для банковских клиентов, ПО и ЭБУ-утилит",
+ "f": [
+  "Java Runtime Environment 8 (JRE 8) — официальная среда выполнения Java от Oracle, без которой не запускаются многие программы: банковские клиенты, ЭБУ-конфигураторы, E-Sys Launcher, утилиты KESS/BitBox, Java-приложения и игры. JRE содержит виртуальную машину (JVM) и стандартные библиотеки.",
+  "В пакете обычно две сборки: x86 (32-битная) и x64 (64-битная). Многие диагностические программы и лаунчеры требуют именно 32-битную Java 8 даже на 64-битной Windows, поэтому разумно держать обе версии. Обновление 8u451 закрывает известные уязвимости и поддерживает Windows 7 SP1–11.",
+  "Java 8 совместима практически со всем legacy-софтом; для новых приложений может понадобиться Java 17/21, но в диагностике и автософте стандартом остаётся 8. Установка требует прав администратора и около 700 МБ на диске."
+ ],
+ "g": [
+  "Скачайте JRE 8 (jre-8u451-windows-x64.exe и jre-8u451-windows-i586.exe при необходимости).",
+  "Запустите установщик от имени администратора; для x86-версии на 64-битной ОС повторите для второго файла.",
+  "Следуйте мастеру: принять лицензию, выбрать компоненты (Java Runtime, Java FX — при наличии), нажать «Установить».",
+  "После завершения закройте окно; при запросе разрешите Java в брандмауэре.",
+  "Проверьте установку: откройте командную строку и выполните java -version — должна отобразиться версия 1.8.0_xxx.",
+  "Если программа требует именно JRE, а установлена JDK — путь к Java обычно одинаков (C:\\Program Files\\Java\\jre1.8.0_xxx\\bin\\java.exe).",
+  "Для диагностических лаунчеров укажите папку с java.exe в настройках программы (если требуется вручную)."
+ ],
+ "es": "Java 8 runtime for banking clients, software and ECU utilities",
+ "ef": [
+  "Java Runtime Environment 8 (JRE 8) is Oracle's official Java runtime required by many programs: banking clients, ECU configurators, E-Sys Launcher, KESS/BitBox tools, Java apps and games. JRE includes the JVM and standard libraries.",
+  "The package usually has two builds: x86 (32-bit) and x64 (64-bit). Many diagnostic programs and launchers need 32-bit Java 8 even on 64-bit Windows, so keep both. Update 8u451 fixes known vulnerabilities and supports Windows 7 SP1–11.",
+  "Java 8 is compatible with almost all legacy software; new apps may need Java 17/21, but version 8 remains the standard for diagnostics. Setup needs administrator rights and about 700 MB of disk."
+ ],
+ "eg": [
+  "Download JRE 8 (jre-8u451-windows-x64.exe and jre-8u451-windows-i586.exe if needed).",
+  "Run the installer as administrator; repeat for the second file to install both bitnesses.",
+  "Follow the wizard: accept the licence, choose features (Java Runtime, Java FX if offered) and press Install.",
+  "Close the window; allow Java through the firewall if prompted.",
+  "Verify: run java -version in a command prompt — it should show 1.8.0_xxx.",
+  "If a program wants JRE while JDK is installed, the java.exe path is typically C:\\Program Files\\Java\\jre1.8.0_xxx\\bin\\java.exe.",
+  "For diagnostic launchers point to the java.exe folder in their settings if asked manually."
+ ],
+ "spec": {
+  "os": "Windows 7 SP1 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "512 МБ (рекомендуется 1 ГБ)",
+  "disk": "700 МБ свободного места",
+  "extra": "Права администратора; для части программ (E-Sys Launcher, KESS) — именно 32-битная JRE 8",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "512 MB (1 GB recommended)",
+  "diskEn": "700 MB free space",
+  "extraEn": "Administrator rights; some programs (E-Sys Launcher, KESS) need 32-bit JRE 8 specifically"
+ },
+ "shot": {"action": "keep"}
+},
+"164": {
+ "s": "Просмотр, комментирование, подписание и печать PDF-документов",
+ "f": [
+  "Adobe Acrobat Reader DC (x64) — официальный бесплатный просмотрщик PDF. Он открывает документы любого размера, поддерживает комментарии и пометки, заполнение и подписание форм, поиск по тексту, закладки, оглавление, печать и защищённые документы.",
+  "Reader DC умеет работать с облаком Adobe Document Cloud (синхронизация, отправка на подпись), конвертировать PDF в Word/Excel (в платной версии и частично бесплатно), выделять текст, проверять подписи, а также имеет инструменты доступности и чтения вслух. В последних версиях — встроенные инструменты для рецензирования и защищённого просмотра.",
+  "Программа работает на Windows 10/11 x64 (для Windows 7/8 используйте Reader DC 2022), требует около 500 МБ на диске и интернета для онлайн-функций. Бесплатной версии достаточно для чтения, комментирования, подписи и печати; редактирование содержимого — только в Acrobat Pro."
+ ],
+ "g": [
+  "Скачайте Acrobat Reader 64-bit с официального сайта Adobe и запустите установщик.",
+  "Снимите галочки с необязательных предложений (McAfee, Chrome-расширения) и завершите установку.",
+  "Откройте PDF: Файл → Открыть или перетащите файл в окно программы.",
+  "Для комментариев нажмите «Комментарий» на правой панели и выберите заметку/выделение.",
+  "Чтобы заполнить форму или подписать, откройте «Инструменты → Заполнить и подписать».",
+  "Для поиска нажмите Ctrl+F; для печати — Ctrl+P, при необходимости задайте диапазон страниц и масштаб.",
+  "Настройте ассоциации и обновления: «Правка → Настройки → Общие» и «Безопасность (Enhanced)»."
+ ],
+ "es": "Viewing, commenting, signing and printing PDF documents",
+ "ef": [
+  "Adobe Acrobat Reader DC (x64) is the official free PDF viewer. It opens documents of any size and supports comments and markups, form filling and signing, text search, bookmarks, printing and protected files.",
+  "Reader DC integrates with Adobe Document Cloud (sync, send for signature), converts PDF to Word/Excel (paid/partially free), extracts text, validates signatures and provides accessibility and read-aloud tools.",
+  "It runs on Windows 10/11 x64 (use Reader DC 2022 on Windows 7/8), needs about 500 MB of disk and internet for online features. The free edition covers reading, commenting, signing and printing; content editing requires Acrobat Pro."
+ ],
+ "eg": [
+  "Download Acrobat Reader 64-bit from Adobe's official site and run the installer.",
+  "Untick optional offers (McAfee, Chrome extensions) and finish setup.",
+  "Open a PDF: File → Open or drag the file into the window.",
+  "For comments press Comment on the right panel and pick a note/highlight.",
+  "To fill a form or sign open Tools → Fill & Sign.",
+  "Search with Ctrl+F; print with Ctrl+P, setting page range and scaling if needed.",
+  "Configure associations and updates in Edit → Preferences → General and (Enhanced) Security."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (для Win 7/8 — Reader DC 2022)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "1 ГБ (рекомендуется 2 ГБ)",
+  "disk": "500 МБ свободного места",
+  "extra": "Интернет для онлайн-функций (не обязателен для просмотра); Adobe ID для облака (опционально)",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "1 GB (2 GB recommended)",
+  "diskEn": "500 MB free space",
+  "extraEn": "Internet for online features (optional for viewing); Adobe ID for cloud (optional)"
+ },
+ "shot": {"action": "keep"}
+},
+"165": {
+ "s": "Сравнение текстовых файлов, конфигов и кода с подсветкой различий",
+ "f": [
+  "WinMerge — бесплатная программа с открытым кодом для сравнения текстовых файлов и папок в Windows. Она показывает различия построчно и бок о бок, подсвечивает изменения, объединяет и синхронизирует каталоги, умеет сравнивать таблицы, изображения, бинарные файлы и PDF (через плагины).",
+  "WinMerge поддерживает Unicode, регулярные выражения в фильтрах, сравнение трёх файлов (3-way merge), генерацию отчётов, плагины для архивов и подсветку синтаксиса. Это незаменимый инструмент при правке конфигов, прошивок (сравнение BIN), скриптов и документации.",
+  "Работает на Windows 7–11 x86/x64, весит около 8 МБ, имеет русский интерфейс и портативную версию. Удобен для проверки изменений между версиями файлов и папок, в том числе при работе с файлами проекта SOFTBASE."
+ ],
+ "g": [
+  "Скачайте установщик WinMerge и установите (или используйте portable-версию) в удобную папку.",
+  "Запустите WinMerge; при первом запуске выберите язык интерфейса и стиль сравнения.",
+  "Выберите «Файл → Открыть»: в поля «Левая» и «Правая» укажите два файла или перетащите их в окно.",
+  "Изучите различия: жёлтые блоки — изменённые строки, стрелки позволяют перенести изменения в нужную сторону.",
+  "Для сравнения папок выберите «Файл → Открыть» и укажите две папки — список покажет разные/новые/удалённые файлы.",
+  "Настройте фильтры: «Правка → Параметры → Файлы» и исключения для временных файлов.",
+  "Сохраните отчёт: «Файл → Отчёт по различиям» в HTML/текст."
+ ],
+ "es": "Comparing text files, configs and code with highlighted differences",
+ "ef": [
+  "WinMerge is a free open-source tool for comparing text files and folders in Windows. It shows differences side by side, highlights changes, merges and synchronises directories and compares tables, images, binary files and PDFs via plugins.",
+  "WinMerge supports Unicode, regex filters, three-way merge, diff reports, archive plugins and syntax highlighting. It is indispensable for editing configs, comparing BIN firmware, scripts and documentation.",
+  "It runs on Windows 7–11 x86/x64, weighs about 8 MB, has a Russian UI and a portable build. Handy for checking changes between file and folder versions."
+ ],
+ "eg": [
+  "Download the WinMerge installer and install it (or use the portable build).",
+  "Launch WinMerge; on first run choose the UI language and comparison style.",
+  "Select File → Open and point Left and Right to the two files or drag them in.",
+  "Review differences: yellow blocks are changed lines; arrows copy changes between sides.",
+  "For folders point Left and Right to two directories — the list shows different/new/deleted files.",
+  "Tune filters in Edit → Options → Compare and exclude temp files.",
+  "Save a report: File → Generate Report in HTML/text."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ",
+  "disk": "30 МБ свободного места",
+  "extra": "Visual C++ 2015-2022 Redistributable; дополнительных компонентов нет",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB",
+  "diskEn": "30 MB free space",
+  "extraEn": "Visual C++ 2015-2022 Redistributable; no extra components"
+ },
+ "shot": {"action": "keep"}
+},
+"166": {
+ "s": "Быстрые скриншоты с разметкой, стрелками и загрузкой в буфер или файл",
+ "f": [
+  "Greenshot — бесплатная утилита для быстрых скриншотов с пометками. Она создаёт снимок области, окна или экрана по горячей клавише, открывает лёгкий редактор с инструментами: прямоугольник, стрелка, текст, маркер, размытие (для скрытия конфиденциальных данных), нумерация.",
+  "После редактирования снимок можно скопировать в буфер, сохранить в папку, отправить в Word/Paint, загрузить на FTP или в облако (через плагины, включая Imgur). Greenshot поддерживает захват активного окна (Alt+PrintScreen) и области (индивидуальная клавиша), а также «последний регион».",
+  "Утилита бесплатна, с открытым кодом, работает на Windows 7–11 x86/x64, весит около 2 МБ и не требует установки (portable). Удобна для оформления инструкций, отчётов и быстрых скриншотов интерфейсов программ."
+ ],
+ "g": [
+  "Скачайте Greenshot и установите (или распакуйте portable-версию).",
+  "Запустите программу — значок появится в системном трее.",
+  "Нажмите PrintScreen (весь экран), Alt+PrintScreen (текущее окно) или Ctrl+PrintScreen (область).",
+  "В редакторе добавьте стрелки, текст, размытие; нажмите «Копировать в буфер» или «Сохранить».",
+  "Настройте горячие клавиши и действия после захвата: правый клик по значку → «Настройки → Клавиши/Вывод».",
+  "Выберите формат (PNG/JPG), папку сохранения и шаблон имени (например, %Y-%m-%d_%H-%M-%S).",
+  "Для захвата повторяемых областей используйте «Последняя область» или «Окно по заголовку»."
+ ],
+ "es": "Fast screenshots with markup, arrows and clipboard/file output",
+ "ef": [
+  "Greenshot is a free tool for quick annotated screenshots. It captures a region, window or full screen by hotkey and opens a light editor with rectangle, arrow, text, marker, blur (to hide sensitive data) and numbering tools.",
+  "After editing you can copy the shot to the clipboard, save it to a folder, send it to Word/Paint, upload to FTP or cloud (Imgur via plugins). Greenshot supports active window capture (Alt+PrintScreen), region capture and last region.",
+  "The utility is free, open-source, runs on Windows 7–11 x86/x64, weighs about 2 MB and has a portable build. Handy for instructions, reports and quick UI screenshots."
+ ],
+ "eg": [
+  "Download Greenshot and install it (or unpack the portable build).",
+  "Run the program — its icon appears in the system tray.",
+  "Press PrintScreen (full screen), Alt+PrintScreen (active window) or Ctrl+PrintScreen (region).",
+  "In the editor add arrows, text, blur; press Copy to clipboard or Save.",
+  "Configure hotkeys and after-capture actions: right-click the tray icon → Preferences → Keys/Output.",
+  "Pick the format (PNG/JPG), save folder and filename template (e.g. %Y-%m-%d_%H-%M-%S).",
+  "For repeating areas use Last Region or Window by title capture."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "128 МБ",
+  "disk": "20 МБ свободного места",
+  "extra": ".NET Framework 4.x (установщик подтянет); дополнительные компоненты не нужны",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "128 MB",
+  "diskEn": "20 MB free space",
+  "extraEn": ".NET Framework 4.x (installer handles it); no extra components"
+ },
+ "shot": {"action": "keep"}
+},
+"167": {
+ "s": "Сжатие видеоинструкций и конвертация видео в MP4/MKV с аппаратным ускорением",
+ "f": [
+  "HandBrake — бесплатный видеоконвертер с открытым кодом. Он перекодирует видео в MP4/MKV с выбором кодека (H.264, H.265/HEVC, AV1), качества (CRF), разрешения и фильтров (деинтерлейсинг, шумоподавление, кадрирование, поворот), а также вырезает нужные главы и субтитры.",
+  "HandBrake умеет обрабатывать DVD/Blu-ray-образы, конвертировать пакетом, использовать аппаратное кодирование NVENC/QuickSync/VCE для скорости, предпросмотреть результат и применить пресеты (Fast 1080p30, HQ 1080p30, Web). Есть встроенный калькулятор размера файла.",
+  "Программа полезна для сжатия видеоинструкций, записи экрана OBS и перевода видео в совместимый MP4 для сайтов и телефонов. Работает на Windows 7–11 x64 (и macOS/Linux), весит около 20 МБ, интерфейс частично русифицирован."
+ ],
+ "g": [
+  "Скачайте HandBrake для Windows (64-bit) с официального сайта и установите.",
+  "Запустите программу; нажмите «Open Source» и выберите видеофайл или DVD-папку.",
+  "В списке пресетов выберите «Fast 1080p30» или «General → MP4».",
+  "На вкладке «Video» задайте кодек H.264/H.265, качество RF (22–26) и Frame Rate (Same as source).",
+  "На вкладке «Audio» выберите AAC и битрейт 128–160 кбит/с.",
+  "На вкладке «Subtitles» добавьте нужные дорожки/внешние субтитры; в «Filters» при необходимости включите Decomb.",
+  "Нажмите «Start Encode» и дождитесь окончания; файл появится в папке назначения."
+ ],
+ "es": "Compressing tutorial videos and converting video to MP4/MKV with hardware acceleration",
+ "ef": [
+  "HandBrake is a free open-source video converter. It transcodes to MP4/MKV with codec choice (H.264, H.265/HEVC, AV1), quality (CRF), resolution and filters (deinterlace, denoise, crop, rotate) and handles chapters and subtitles.",
+  "HandBrake processes DVD/Blu-ray images, batch-converts, uses hardware encoding NVENC/QuickSync/VCE, previews results and applies presets (Fast 1080p30, HQ 1080p30, Web) with a size calculator.",
+  "It is useful to compress tutorials, OBS screen recordings and convert video to compatible MP4 for websites and phones. Runs on Windows 7–11 x64 (macOS/Linux too), weighs about 20 MB."
+ ],
+ "eg": [
+  "Download HandBrake for Windows (64-bit) from the official site and install it.",
+  "Launch it and press Open Source, choosing the video file or DVD folder.",
+  "Pick a preset like Fast 1080p30 or General → MP4.",
+  "On the Video tab set codec H.264/H.265, quality RF (22–26) and Frame Rate (Same as source).",
+  "On Audio choose AAC at 128–160 kbps.",
+  "On Subtitles add tracks/external subtitles; in Filters enable Decomb if needed.",
+  "Press Start Encode and wait; the output lands in the destination folder."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64",
+  "cpu": "2-ядерный 2 ГГц и выше (4+ ядра для 1080p)",
+  "ram": "4 ГБ (рекомендуется 8 ГБ)",
+  "disk": "100 МБ для программы + место под выходные файлы",
+  "extra": ".NET Framework 4.8+; для DVD — libdvdcss (отдельно); аппаратное кодирование NVENC/QuickSync/VCE при поддержке; место под временные файлы",
+  "cpuEn": "Dual-core 2 GHz or faster (4+ cores for 1080p)",
+  "ramEn": "4 GB (8 GB recommended)",
+  "diskEn": "100 MB for the app + space for output files",
+  "extraEn": ".NET Framework 4.8+; libdvdcss for DVDs (separate); NVENC/QuickSync/VCE if available; temp space"
+ },
+ "shot": {"action": "keep"}
+},
+"168": {
+ "s": "Мессенджеры Viber и WhatsApp для звонков, чатов и передачи файлов на ПК",
+ "f": [
+  "Viber / WhatsApp Desktop — десктопные клиенты популярных мессенджеров для Windows. Они позволяют вести переписку, совершать голосовые и видеозвонки, отправлять фото, документы и голосовые сообщения, а также получать уведомления о новых сообщениях на рабочем столе.",
+  "Оба клиента синхронизируются с телефоном: Viber требует привязки к номеру через QR-код/SMS; WhatsApp Desktop работает через привязку устройства (QR-код из телефона) и поддерживает звонки, группы, статусы и передачу файлов до 2 ГБ. Поддерживается несколько аккаунтов и уведомления.",
+  "Клиенты бесплатны, работают на Windows 10/11 x64 (Viber также на Windows 7/8), требуют интернет и привязанный номер телефона. Удобны для обмена прошивками, документами и быстрого общения с клиентами и коллегами."
+ ],
+ "g": [
+  "Скачайте установщик Viber или WhatsApp из Microsoft Store/официального сайта и установите его.",
+  "Запустите приложение и отсканируйте QR-код из мобильного приложения (WhatsApp: «Связанные устройства → Связать устройство»).",
+  "Для Viber подтвердите вход кодом из SMS или на телефоне (Viber → Настройки → Компьютер).",
+  "Разрешите уведомления и доступ к микрофону/камере.",
+  "Выберите чат в списке слева; для звонка нажмите иконку телефона/камеры в заголовке.",
+  "Для отправки файла нажмите скрепку или перетащите файл в окно чата.",
+  "Настройте звук и автозапуск в «Настройки → Уведомления/Основные»."
+ ],
+ "es": "Viber and WhatsApp messengers for calls, chats and file sharing on PC",
+ "ef": [
+  "Viber / WhatsApp Desktop are desktop clients of popular messengers for Windows. They let you chat, make voice and video calls, send photos, documents and voice messages and receive desktop notifications.",
+  "Both sync with the phone: Viber links via QR/SMS; WhatsApp Desktop links as a companion device (QR from the phone) and supports calls, groups, statuses and files up to 2 GB. Multiple accounts and notifications are supported.",
+  "The clients are free, run on Windows 10/11 x64 (Viber also 7/8), need internet and a phone number. Handy for sharing firmware, documents and quick talks with customers and colleagues."
+ ],
+ "eg": [
+  "Download the Viber or WhatsApp installer from Microsoft Store/official site and install it.",
+  "Launch the app and scan the QR code from the mobile app (WhatsApp: Linked devices → Link a device).",
+  "For Viber confirm the login with the SMS code or on the phone (Viber → Settings → Computer).",
+  "Allow notifications and microphone/camera access.",
+  "Pick a chat on the left; press the phone/camera icon in the header to call.",
+  "Send a file via the paperclip or by dragging it into the chat window.",
+  "Configure sound and autostart in Settings → Notifications/General."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (Viber также 7/8)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "4 ГБ",
+  "disk": "300 МБ свободного места",
+  "extra": "Интернет; телефон с установленным приложением для привязки; веб-камера и микрофон (для звонков)",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "4 GB",
+  "diskEn": "300 MB free space",
+  "extraEn": "Internet; phone with the mobile app for linking; webcam and microphone for calls"
+ },
+ "shot": {"action": "keep"}
+},
+"169": {
+ "s": "Облачный менеджер паролей с открытым кодом и автозаполнением",
+ "f": [
+  "Bitwarden — бесплатный менеджер паролей с открытым кодом и облачной синхронизацией. Он хранит логины, карты, заметки, TOTP-коды и passkeys в зашифрованном виде (AES-256) и синхронизирует их между Windows, телефоном и браузером через единый аккаунт.",
+  "Desktop-приложение поддерживает автозаполнение на сайтах и в приложениях, генератор паролей и passphrase, проверку утечек (Have I Been Pwned), организацию записей по папкам/коллекциям, экспорт/импорт и биометрическую разблокировку (Windows Hello).",
+  "Bitwarden работает на Windows 10/11 x64 (также на 7/8 в старых версиях), требует интернета для синхронизации и аккаунта (бесплатного). В отличие от локальных менеджеров, удобен при работе с нескольких устройств; для максимальной приватности можно развернуть self-hosted сервер Bitwarden."
+ ],
+ "g": [
+  "Скачайте Bitwarden для Windows с официального сайта/Store и установите.",
+  "Создайте бесплатный аккаунт (email + мастер-пароль) или войдите в существующий.",
+  "Включите «Настройки → Безопасность → Разблокировка Windows Hello» (по желанию) и автозаполнение.",
+  "Установите расширение Bitwarden для браузера и войдите в тот же аккаунт.",
+  "Добавьте первый логин через «+ Новый элемент → Логин» или импортируйте существующие (Файл → Импорт).",
+  "На сайте нажмите иконку Bitwarden в браузере и выберите запись для автозаполнения.",
+  "В «Настройки → Синхронизация» нажмите «Синхронизировать» для обновления; включите резервное копирование через экспорт vault (зашифрованный JSON)."
+ ],
+ "es": "Open-source cloud password manager with autofill",
+ "ef": [
+  "Bitwarden is a free open-source password manager with cloud sync. It stores logins, cards, notes, TOTP codes and passkeys encrypted (AES-256) and syncs them across Windows, phone and browser via one account.",
+  "The desktop app provides autofill on websites and in apps, a password/passphrase generator, breach checks (Have I Been Pwned), folders/collections, import/export and biometric unlock (Windows Hello).",
+  "Bitwarden runs on Windows 10/11 x64, needs internet for sync and a free account. Unlike local managers it is convenient across multiple devices; for maximum privacy you can self-host the Bitwarden server."
+ ],
+ "eg": [
+  "Download Bitwarden for Windows from the official site/Store and install it.",
+  "Create a free account (email + master password) or sign in.",
+  "Enable Settings → Security → Unlock with Windows Hello (optional) and autofill.",
+  "Install the Bitwarden browser extension and sign in to the same account.",
+  "Add the first login via + New Item → Login or import existing data (File → Import).",
+  "On a website click the Bitwarden icon and pick the entry for autofill.",
+  "Press Sync in Settings → Sync; back up via an encrypted JSON export."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "1 ГБ",
+  "disk": "200 МБ свободного места",
+  "extra": "Интернет; аккаунт Bitwarden (бесплатный); браузер для расширения (Chrome/Firefox/Edge); Windows Hello для биометрии (опционально)",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "1 GB",
+  "diskEn": "200 MB free space",
+  "extraEn": "Internet; Bitwarden account (free); browser for the extension; Windows Hello for biometrics (optional)"
+ },
+ "shot": {"action": "keep"}
+},
+"170": {
+ "s": "Продвинутый диспетчер задач: дерево процессов, сеть, датчики и автозагрузка",
+ "f": [
+  "System Informer (бывший Process Hacker) — бесплатный продвинутый диспетчер задач и монитор системы. Он показывает дерево процессов, потоки, модули, дескрипторы, сетевые соединения, автозагрузку, службы, драйверы и датчики оборудования в реальном времени с очень подробной детализацией.",
+  "Утилита позволяет завершать, приостанавливать и «усыплять» процессы, искать процессы по имени/окну/дескриптору, просматривать память и потоки, настраивать приоритеты и смотреть статистику ЦП/памяти/диска/сети. Есть графики производительности и список открытых TCP/UDP-соединений.",
+  "System Informer бесплатен (лицензия MIT), работает на Windows 7–11 x86/x64, требует прав администратора для полного доступа. Полезна при диагностике зависаний, поиске «съевших» ресурсы процессов и проверке автозагрузки; удобна как замена Диспетчеру задач."
+ ],
+ "g": [
+  "Скачайте System Informer с официального сайта (installer или portable) и запустите от имени администратора.",
+  "На главной вкладке «Processes» найдите процесс по имени или отсортируйте по ЦП/памяти.",
+  "Щёлкните по процессу дважды, чтобы открыть свойства: вкладки Threads, Modules, Handles, Network, Memory.",
+  "Для поиска держателя файла/папки нажмите Ctrl+F и введите путь или имя.",
+  "Во вкладке «Network» просмотрите TCP/UDP-соединения с привязкой к процессам.",
+  "Откройте «Autoruns» внутри утилиты (вкладка) для контроля автозагрузки.",
+  "Настройте графики датчиков: «View → System Information»/включаемые колонки; при желании «Options → Advanced → Replace Task Manager»."
+ ],
+ "es": "Advanced task manager: process tree, network, sensors and autorun",
+ "ef": [
+  "System Informer (formerly Process Hacker) is a free advanced task manager and system monitor. It shows the process tree, threads, modules, handles, network connections, autorun, services, drivers and hardware sensors in real time with deep detail.",
+  "It kills, suspends and 'sleeps' processes, finds processes by name/window/handle, inspects memory and threads, adjusts priorities and shows CPU/memory/disk/network stats. Performance graphs and open TCP/UDP connections are included.",
+  "System Informer is free (MIT licence), runs on Windows 7–11 x86/x64 and needs administrator rights for full access. Useful for diagnosing hangs, finding resource-hungry processes and checking autostart; a solid Task Manager replacement."
+ ],
+ "eg": [
+  "Download System Informer from the official site (installer or portable) and run it as administrator.",
+  "On the Processes tab find a process by name or sort by CPU/memory.",
+  "Double-click a process to open properties: Threads, Modules, Handles, Network, Memory tabs.",
+  "To find a file/folder holder press Ctrl+F and type the path or name.",
+  "Open the Network tab for TCP/UDP connections mapped to processes.",
+  "Use the built-in Autoruns section to control startup entries.",
+  "Enable sensor graphs and columns; optionally Options → Advanced → Replace Task Manager."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ",
+  "disk": "50 МБ свободного места",
+  "extra": "Права администратора; Visual C++ 2015-2022; драйвер KSystemInformer (устанавливается при первом запуске)",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB",
+  "diskEn": "50 MB free space",
+  "extraEn": "Administrator rights; Visual C++ 2015-2022; KSystemInformer driver (installed on first run)"
+ },
+ "shot": {"action": "keep"}
+},
+"173": {
+ "s": "Справочник распиновок ЭБУ и схем подключения для сканирования и прошивки",
+ "f": [
+  "ECU Pinout & Wiring Collection — набор справочных материалов по разъёмам и распиновкам блоков управления двигателем и АКПП: Bosch, Siemens/Continental, Delphi, Denso, Marelli, Magneti, Valeo, Kefico, а также отечественных блоков (Январь, Микас, М74/М86, M7.9.7, SIM2K).",
+  "В базе собраны схемы разъёмов с назначением контактов (питание, зажигание, CAN-H/L, K-Line, Boot, чтение/запись), типовые схемы подключения на столе для Bench/Boot и рекомендации по напряжению и резисторам. Материалы представлены в PDF/PNG/XLSX и подходят для работы с PCMflash, BitBox, KESS, CombiLoader, Alex Flasher.",
+  "Справочник не является программой — это подборка проверенных схем и таблиц. Полезен чип-тюнерам и диагностам, которые подключают ЭБУ на столе и боятся сжечь блок: перед подключением всегда сверяйте распиновку с конкретным модулем и используйте стабилизированный блок питания."
+ ],
+ "g": [
+  "Распакуйте архив и откройте папку по производителю/семейству ЭБУ (Bosch, Siemens, Denso и т.д.).",
+  "Найдите нужный блок по названию (например, Bosch EDC16C39, Continental SIM2K-25x, Kefico M7.9.7).",
+  "Откройте PDF/PNG с распиновкой: определите контакты +12В, GND, K-Line, CAN-H/CAN-L, Boot, KWP.",
+  "Сверьте разъём с фото блока в двигателе и маркировкой на корпусе ЭБУ.",
+  "Для работы на столе подключите питание 13,8 В, GND, K-Line/CAN и выход Boot (при необходимости через резистор 4,7–10 кОм).",
+  "Проверьте напряжение на выводах мультиметром до подключения адаптера.",
+  "Используйте схему вместе с инструкцией вашего загрузчика/адаптера (PCMflash, KESS, BitBox), не подавая питание на лишние выводы."
+ ],
+ "es": "Reference of ECU pinouts and wiring diagrams for scanning and flashing",
+ "ef": [
+  "ECU Pinout & Wiring Collection is a set of reference materials on connectors and pinouts of engine and transmission ECUs: Bosch, Siemens/Continental, Delphi, Denso, Marelli, Magneti, Valeo, Kefico and Russian modules (YANVAR, MIKAS, M74/M86, M7.9.7, SIM2K).",
+  "The database contains connector diagrams with pin functions (power, ignition, CAN-H/L, K-Line, Boot, read/write), typical bench wiring for Bench/Boot and notes on voltage and resistors. Materials are PDF/PNG/XLSX and suit PCMflash, BitBox, KESS, CombiLoader, Alex Flasher.",
+  "The collection is not a program — it is a set of verified diagrams and tables. Useful for chip tuners and diagnosticians connecting ECUs on the bench: always double-check the pinout for the exact module and use a stabilized PSU."
+ ],
+ "eg": [
+  "Unpack the archive and open the folder for the manufacturer/ECU family (Bosch, Siemens, Denso etc.).",
+  "Find the module by name (e.g. Bosch EDC16C39, Continental SIM2K-25x, Kefico M7.9.7).",
+  "Open the PDF/PNG pinout: identify +12V, GND, K-Line, CAN-H/CAN-L, Boot, KWP pins.",
+  "Match the connector to the ECU photo in the engine bay and the label on the housing.",
+  "For bench work connect 13.8 V power, GND, K-Line/CAN and Boot output (via a 4.7–10 kΩ resistor if needed).",
+  "Measure voltages with a multimeter before connecting the adapter.",
+  "Use the diagram together with your bootloader/adapter manual (PCMflash, KESS, BitBox) and never power unused pins."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "512 МБ",
+  "disk": "200 МБ свободного места",
+  "extra": "Просмотрщик PDF/PNG/XLSX (браузер, SumatraPDF, Excel); для работы — адаптер/загрузчик и блок питания 13,8 В",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "512 MB",
+  "diskEn": "200 MB free space",
+  "extraEn": "PDF/PNG/XLSX viewer (browser, SumatraPDF, Excel); for work — adapter/bootloader and 13.8 V PSU"
+ },
+ "shot": {"action": "keep"}
+},
+"179": {
+ "s": "Tool32 и EDIABAS Konfigurator для работы с блоками и заданиями BMW",
+ "f": [
+  "BMW Tool32 + EDIABAS Konfigurator — набор «стандартных инструментов» BMW для низкоуровневой работы с блоками: Tool32 выполняет диагностические задания (SGBD) — чтение/запись данных, кодирование, сброс адаптаций, сервисные функции; EDIABAS Konfigurator настраивает файлы ediabas.ini/obd.ini под интерфейс и версии ПО.",
+  "Через Tool32 можно запускать задания для блоков (DME, EGS, CAS, FRM, FEM, KOMBI), считывать идентификаторы, ошибки, статусы и выполнять сервисные команды (например, сброс сервиса, кодирование VIN, активацию функций). EDIABAS Konfigurator задаёт интерфейс ENET/STD:OBD/ICOM, пути к SGBD и версию API.",
+  "Инструменты входят в пакет BMW Standard Tools и работают на Windows 7–11 x86/x64 с ENET-кабелем или ICOM. Они незаменимы для глубокой диагностики и восстановления блоков, но требуют осторожности: неверное задание может изменить кодировку или повредить данные — делайте бэкапы."
+ ],
+ "g": [
+  "Убедитесь, что установлены EDIABAS и Standard Tools (INPA, NCS Expert, Tool32) в C:\\EDIABAS.",
+  "Запустите EDIABAS Konfigurator (Или откройте ediabas.ini вручную) и выберите интерфейс: ENET / STD:OBD / ICOM, при необходимости укажите порт/RemoteHost.",
+  "Подключите ENET-кабель к OBD2 и включите зажигание (для большинства блоков).",
+  "Запустите Tool32 (C:\\EDIABAS\\EC-Apps\\Tool32\\tool32.exe) от имени администратора.",
+  "Откройте SGBD-файл блока (например, DME_MSD80.prg, CAS.prg, FRM_70.prg) через «Файл → Открыть SGBD».",
+  "Выберите задание (например, Ident, Status_Lesen, Fehlerspeicher_Lesen) и нажмите F5 для выполнения.",
+  "Проверьте результат в окне вывода; перед любыми изменениями сохраните исходные данные/кодирование."
+ ],
+ "es": "Tool32 and EDIABAS Konfigurator for working with BMW modules and jobs",
+ "ef": [
+  "BMW Tool32 + EDIABAS Konfigurator is a set of BMW standard tools for low-level module work: Tool32 executes diagnostic jobs (SGBD) — reading/writing data, coding, resetting adaptations, service functions; EDIABAS Konfigurator tunes ediabas.ini/obd.ini for the interface and software versions.",
+  "With Tool32 you can run module jobs (DME, EGS, CAS, FRM, FEM, KOMBI), read IDs, faults and statuses and run service commands (service reset, VIN coding, function activation). EDIABAS Konfigurator sets ENET/STD:OBD/ICOM interface, SGBD paths and API version.",
+  "The tools are part of BMW Standard Tools and run on Windows 7–11 x86/x64 with an ENET cable or ICOM. They are essential for deep diagnostics and module recovery, but require care: a wrong job can alter coding or corrupt data — keep backups."
+ ],
+ "eg": [
+  "Make sure EDIABAS and Standard Tools (INPA, NCS Expert, Tool32) are installed in C:\\EDIABAS.",
+  "Run EDIABAS Konfigurator (or edit ediabas.ini) and select the interface: ENET / STD:OBD / ICOM and port/RemoteHost if needed.",
+  "Connect the ENET cable to OBD2 and switch on the ignition (for most modules).",
+  "Run Tool32 (C:\\EDIABAS\\EC-Apps\\Tool32\\tool32.exe) as administrator.",
+  "Open the module SGBD file (e.g. DME_MSD80.prg, CAS.prg, FRM_70.prg) via File → Open SGBD.",
+  "Select a job (e.g. Ident, Status_Lesen, Fehlerspeicher_Lesen) and press F5 to run it.",
+  "Check the output window; save original data/coding before any change."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x86/x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "1 ГБ",
+  "disk": "300 МБ свободного места",
+  "extra": "Установленный EDIABAS + BMW Standard Tools; ENET-кабель или ICOM; права администратора",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "1 GB",
+  "diskEn": "300 MB free space",
+  "extraEn": "Installed EDIABAS + BMW Standard Tools; ENET cable or ICOM; administrator rights"
+ },
+ "shot": {"action": "keep"}
+},
+"182": {
+ "s": "USB-драйверы для программаторов KESS, KTAG и Galletto",
+ "f": [
+  "KESS / KTAG / Galletto USB Drivers Pack — набор драйверов USB и виртуального COM-порта для оборудования Alientech (KESS v2/v3, KTAG) и Galletto (v54/v53), а также их клонов. Драйверы обеспечивают связь программатора с ПК, распознавание устройства как USB/VCP и корректную работу с ПО K-Suite/Alientech Suite/Galletto.",
+  "В комплект входят драйверы FTDI/CDM, Alientech USB, VCP/COM-портов, утилиты определения устройства и инструкции по установке на Windows 7–11 x86/x64. Для KESS/KTAG используются оригинальные драйверы Alientech (USB 2.0), для Galletto и клонов — CH340/FTDI/CP210x в зависимости от платы.",
+  "Пакет полезен при переустановке Windows, смене USB-порта и «неизвестном устройстве» в Диспетчере устройств. После установки драйвера программатор должен определиться без восклицательных знаков; для стабильности подключайте его напрямую в USB-порт, а не через хаб."
+ ],
+ "g": [
+  "Определите оборудование: KESS/KTAG (Alientech) или Galletto/клон — откройте соответствующую папку.",
+  "Подключите программатор к USB-порту ПК (желательно USB 2.0, напрямую).",
+  "Запустите установщик драйвера от имени администратора (Alientech USB Driver / FTDI CDM / CH340).",
+  "Подтвердите установку драйвера для обнаруженного устройства в Диспетчере устройств.",
+  "Откройте Диспетчер устройств → USB/COM: устройство должно отображаться как Alientech/KESS/STN или COM-порт без жёлтых значков.",
+  "Запустите K-Suite/Alientech Suite и проверьте, что программатор найден (поле Device/Interface).",
+  "При проблемах смените USB-порт/кабель, переустановите драйвер и перезагрузите ПК."
+ ],
+ "es": "USB drivers for KESS, KTAG and Galletto programmers",
+ "ef": [
+  "KESS / KTAG / Galletto USB Drivers Pack is a set of USB and virtual COM drivers for Alientech (KESS v2/v3, KTAG) and Galletto (v54/v53) hardware and their clones. The drivers connect the programmer to the PC, expose it as USB/VCP and enable K-Suite/Alientech Suite/Galletto software.",
+  "The pack contains FTDI/CDM, Alientech USB, VCP/COM drivers, device detection utilities and setup notes for Windows 7–11 x86/x64. KESS/KTAG use original Alientech drivers (USB 2.0); Galletto and clones use CH340/FTDI/CP210x depending on the board.",
+  "The pack helps after Windows reinstall, USB port changes and 'unknown device' errors. After installation the programmer must appear without warning icons; connect it directly to a USB port, not via a hub."
+ ],
+ "eg": [
+  "Identify the hardware: KESS/KTAG (Alientech) or Galletto/clone and open the matching folder.",
+  "Plug the programmer into a USB port (USB 2.0, directly preferred).",
+  "Run the driver installer as administrator (Alientech USB Driver / FTDI CDM / CH340).",
+  "Confirm driver installation for the detected device in Device Manager.",
+  "Open Device Manager → USB/COM: it should show Alientech/KESS/STN or a COM port with no warnings.",
+  "Launch K-Suite/Alientech Suite and confirm the programmer is found (Device/Interface field).",
+  "On errors change the USB port/cable, reinstall the driver and reboot."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x86/x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "512 МБ",
+  "disk": "100 МБ свободного места",
+  "extra": "Программатор KESS/KTAG/Galletto с USB-кабелем; права администратора; отключение подписи драйверов для старых сборок при необходимости",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "512 MB",
+  "diskEn": "100 MB free space",
+  "extraEn": "KESS/KTAG/Galletto programmer with USB cable; administrator rights; driver signing off for old builds if needed"
+ },
+ "shot": {"action": "keep"}
+},
+"183": {
+ "s": "USB-драйверы для адаптеров Volvo DiCE и PSA Lexia 3",
+ "f": [
+  "DiCE Volvo / Lexia 3 PSA USB Drivers — набор драйверов для оригинальных и клонов диагностических интерфейсов Volvo DiCE (DiCE-2014D/2020D) и PSA Lexia 3 (Actia). Драйверы устанавливают USB-интерфейс и Virtual COM/ACTIA-порт, необходимые для VIDA/DiCE и DiagBox/PP2000/Lexia.",
+  "Для Volvo DiCE требуются драйверы FTDI (CDM) и фирменная утилита DiCE Configuration/DiCE Firmware; для Lexia 3 — драйвер ACTIA USB/COM, утилита Lexia Checker и настройка порта. В комплекте — INF-файлы, инструкции и версии драйверов для Windows 7–11 x86/x64.",
+  "Пакет полезен при первом подключении адаптеров, после переустановки Windows и при ошибках «устройство не распознано». После установки в Диспетчере устройств появляются порты DiCE/USB Serial и ACTIA, а программа видит интерфейс (VIDA: DiCE selected; DiagBox: Lexia 3 / PSA)."
+ ],
+ "g": [
+  "Определите адаптер: Volvo DiCE или PSA Lexia 3 — откройте соответствующую папку архива.",
+  "Подключите адаптер к USB и запустите установщик драйвера от имени администратора.",
+  "Для Volvo DiCE установите FTDI CDM, затем DiCE Configuration Tool; для Lexia 3 — ACTIA USB Driver и Lexia Checker.",
+  "Завершите установку и подтвердите драйвер USB при запросе.",
+  "Откройте Диспетчер устройств: должны появиться порты DiCE/ACTIA без жёлтых значков.",
+  "Запустите VIDA (DiCE) или DiagBox/PP2000 (Lexia) и выберите интерфейс/порт в настройках.",
+  "Подключите адаптер к OBD2 автомобиля и проверьте связь (идентификация VIN)."
+ ],
+ "es": "USB drivers for Volvo DiCE and PSA Lexia 3 adapters",
+ "ef": [
+  "DiCE Volvo / Lexia 3 PSA USB Drivers is a driver set for genuine and clone Volvo DiCE (DiCE-2014D/2020D) and PSA Lexia 3 (Actia) interfaces. The drivers install the USB interface and virtual COM/ACTIA port required by VIDA/DiCE and DiagBox/PP2000/Lexia.",
+  "Volvo DiCE needs FTDI (CDM) drivers and the DiCE Configuration/firmware tool; Lexia 3 needs the ACTIA USB/COM driver, Lexia Checker and port setup. The package includes INF files, notes and driver versions for Windows 7–11 x86/x64.",
+  "The pack helps at first connection, after Windows reinstall and with 'device not recognised' errors. After setup Device Manager shows DiCE/USB Serial and ACTIA ports and the software sees the interface (VIDA: DiCE selected; DiagBox: Lexia 3 / PSA)."
+ ],
+ "eg": [
+  "Identify the adapter: Volvo DiCE or PSA Lexia 3 and open the matching folder.",
+  "Plug the adapter into USB and run the driver installer as administrator.",
+  "For Volvo DiCE install FTDI CDM then DiCE Configuration Tool; for Lexia 3 the ACTIA USB Driver and Lexia Checker.",
+  "Finish setup and confirm the USB driver prompt.",
+  "Open Device Manager: DiCE/ACTIA ports should appear without warnings.",
+  "Launch VIDA (DiCE) or DiagBox/PP2000 (Lexia) and select the interface/port in settings.",
+  "Connect the adapter to OBD2 and verify communication (VIN identification)."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x86/x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "512 МБ",
+  "disk": "100 МБ свободного места",
+  "extra": "Адаптер Volvo DiCE или PSA Lexia 3 с USB-кабелем; права администратора; отключение подписи драйверов для старых Lexia",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "512 MB",
+  "diskEn": "100 MB free space",
+  "extraEn": "Volvo DiCE or PSA Lexia 3 adapter with USB cable; administrator rights; driver signing off for older Lexia"
+ },
+ "shot": {"action": "keep"}
+},
+"184": {
+ "s": "Классический торрент-клиент с чистым интерфейсом и лёгкой нагрузкой",
+ "f": [
+  "uTorrent Classic 3.6.0 (Clean) — лёгкий торрент-клиент для загрузки и раздачи файлов через протокол BitTorrent. «Clean»-сборка — это оригинальный uTorrent 3.6.0 без рекламных модулей, тулбаров и навязанных предложений, с восстановленным русским языком интерфейса.",
+  "Клиент поддерживает загрузку/раздачу, ограничение скорости и пиров, планировщик, автоматическую загрузку по RSS, шифрование протокола (uTP/encryption), выбор файлов внутри торрента и порт-форвардинг. Есть подробная статистика и «удалённый доступ» (Remote) для управления по web-интерфейсу.",
+  "uTorrent Classic работает на Windows 7–11 x86/x64, требует минимум ресурсов и настроек. При использовании соблюдайте авторские права и лицензии — загружайте только легальные материалы и программы с официального сайта."
+ ],
+ "g": [
+  "Скачайте установщик uTorrent Classic 3.6.0 (Clean) и запустите его; при желании пропустите предложения дополнений.",
+  "При первом запуске примите лицензию и выберите папку для загрузок (Настройки → Папки).",
+  "Откройте торрент-файл: «Файл → Добавить торрент» или перетащите .torrent/магнит-ссылку в окно.",
+  "Выберите файлы для загрузки и папку назначения, нажмите «OK».",
+  "В настройках сети проверьте порт: «Настройки → Настройки → Соединение», при желании включите случайный порт и шифрование.",
+  "Настройте лимит скорости в нижней панели или «Настройки → Скорость», а также планировщик.",
+  "Для RSS-автозагрузок используйте «Настройки → RSS» (подписка на фиды)."
+ ],
+ "es": "Classic torrent client with a clean interface and low load",
+ "ef": [
+  "uTorrent Classic 3.6.0 (Clean) is a light BitTorrent client for downloading and seeding files. The Clean build is the original uTorrent 3.6.0 without ad modules, toolbars or offers, with restored Russian UI.",
+  "The client supports download/seeding, speed and peer limits, scheduler, RSS auto-download, protocol encryption (uTP/encryption), per-torrent file selection and port forwarding. Detailed stats and Web Remote access are included.",
+  "uTorrent Classic runs on Windows 7–11 x86/x64 with minimal resources. Observe copyright and licences — download only legal content and software from official sources."
+ ],
+ "eg": [
+  "Download the uTorrent Classic 3.6.0 (Clean) installer and run it, skipping extras.",
+  "On first launch accept the licence and choose the download folder (Options → Folders).",
+  "Open a torrent: File → Add Torrent or drag a .torrent/magnet link into the window.",
+  "Select files and destination folder and press OK.",
+  "Check the port in Options → Preferences → Connection; enable a random port and encryption if desired.",
+  "Set speed limits in the bottom bar or Options → Bandwidth, plus the scheduler.",
+  "For RSS auto-downloads use Options → RSS."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (рекомендуется 512 МБ)",
+  "disk": "30 МБ для программы + место под загрузки",
+  "extra": "Интернет; .NET Framework 2.0/4.x (для части функций); свободное место под файлы",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (512 MB recommended)",
+  "diskEn": "30 MB for the app + space for downloads",
+  "extraEn": "Internet; .NET Framework 2.0/4.x (for some features); free space for files"
+ },
+ "shot": {"action": "keep"}
+},
+"185": {
+ "s": "Полный набор кодеков и фильтров для воспроизведения любых видео и аудио",
+ "f": [
+  "K-Lite Codec Pack (Full / Mega) — один из самых популярных наборов кодеков, фильтров и утилит для Windows. Он позволяет проигрывать почти любые видеоформаты (MKV, MP4, AVI, WebM, MOV, HEVC, AV1, 10-bit) в плеерах и программах, которые не имеют встроенных кодеков.",
+  "В состав Full входят Media Player Classic HC, LAV Filters, ffdshow, DirectVobSub, Haali Media Splitter и утилита Codec Tweak Tool; Mega дополнительно содержит ACM/VFW-кодеки для конвертеров и старых редакторов. Во время установки можно выбрать «Simple install» или тонкую настройку компонентов.",
+  "Набор бесплатен, работает на Windows 7–11 x86/x64 и регулярно обновляется. Полезен для просмотра записей OBS, диагностических видео, фильмов в HEVC/10-bit, а также для корректной работы старых видеоредакторов и программ захвата."
+ ],
+ "g": [
+  "Скачайте K-Lite Codec Pack Full (или Mega) с официального сайта и запустите установщик.",
+  "При первом экране выберите «Normal install» (или Advanced для выбора компонентов) и нажмите Next.",
+  "На шаге настройки LAV/FFmpeg оставьте рекомендованные «Hardware decoding» и «Merge with Windows Media Player» по желанию.",
+  "Завершите установку; при предложении установить Media Player Classic HC Classic согласитесь.",
+  "Проверьте воспроизведение проблемного видеофайла в MPC-HC.",
+  "Для настройки кодеков откройте «Codec Tweak Tool» из меню Пуск → K-Lite Codec Pack.",
+  "Для просмотра 10-bit/HEVC убедитесь, что в LAV Video Decoder выбран аппаратный декодер DXVA2/D3D11.",
+  "При конфликтах с другим кодек-паком удалите старый через «Codec Tweak Tool → Fixes → Remove codecs»."
+ ],
+ "es": "Complete codec and filter pack to play any video and audio",
+ "ef": [
+  "K-Lite Codec Pack (Full / Mega) is one of the most popular codec, filter and utility bundles for Windows. It plays almost any video format (MKV, MP4, AVI, WebM, MOV, HEVC, AV1, 10-bit) in players and apps lacking built-in codecs.",
+  "The Full pack includes Media Player Classic HC, LAV Filters, ffdshow, DirectVobSub, Haali Media Splitter and Codec Tweak Tool; Mega adds ACM/VFW codecs for converters and older editors. Setup offers Simple install or fine-grained component selection.",
+  "The pack is free, runs on Windows 7–11 x86/x64 and updates regularly. Useful for OBS recordings, diagnostic videos, HEVC/10-bit movies and for older video editors."
+ ],
+ "eg": [
+  "Download K-Lite Codec Pack Full (or Mega) from the official site and run the installer.",
+  "On the first screen choose Normal install (or Advanced) and press Next.",
+  "On the LAV/FFmpeg step keep Hardware decoding recommended and optionally Merge with WMP.",
+  "Finish setup; accept installing Media Player Classic HC if offered.",
+  "Test playback of the problem video in MPC-HC.",
+  "Open Codec Tweak Tool from Start → K-Lite Codec Pack to tune codecs.",
+  "For 10-bit/HEVC ensure LAV Video Decoder uses hardware DXVA2/D3D11 decoding.",
+  "On conflicts with another pack use Codec Tweak Tool → Fixes → Remove codecs."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "512 МБ (рекомендуется 1 ГБ для 4K)",
+  "disk": "200 МБ свободного места (Mega — 300+ МБ)",
+  "extra": "DirectX 9/11; аппаратный декодер GPU для 4K/HEVC (желательно); права администратора",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "512 MB (1 GB recommended for 4K)",
+  "diskEn": "200 MB free space (Mega — 300+ MB)",
+  "extraEn": "DirectX 9/11; GPU hardware decoder for 4K/HEVC (recommended); administrator rights"
+ },
+ "shot": {"action": "keep"}
+},
+"186": {
+ "s": "Лёгкий аудиоплеер с эквалайзером, скинами и поддержкой всех форматов",
+ "f": [
+  "AIMP — бесплатный аудиоплеер для Windows с минимальной нагрузкой на систему и богатым функционалом. Он проигрывает MP3, FLAC, WAV, AAC, OGG, Opus, APE и десятки других форматов, поддерживает Gapless-воспроизведение, эквалайзер, звуковые эффекты (Reverb, Enhancer) и синхронизацию текстов песен.",
+  "В AIMP есть плейлисты с вкладками, библиотека музыки с тегами и обложками, интернет-радио, подкасты, конвертер в MP3/FLAC/OGG, редактор тегов и звукозапись (AIMP Recorder). Интерфейс настраивается скинами, поддерживает тёмную тему и русский язык.",
+  "Плеер бесплатен, работает на Windows 7–11 x86/x64 (и Android), требует минимум ресурсов и не навязывает рекламу. Удобен для прослушивания музыки и аудиозаписей в мастерской и на диагностическом ноутбуке."
+ ],
+ "g": [
+  "Скачайте AIMP с официального сайта (x64) и установите, отметив нужные компоненты.",
+  "Запустите AIMP; при первом запуске выберите язык и ассоциации файлов.",
+  "Добавьте музыку: перетащите файлы/папки в окно плейлиста или «Файл → Добавить файлы».",
+  "Настройте звук: «Настройки → Звук → Эквалайзер» (включить и выбрать пресет), «Звуковые эффекты».",
+  "Создайте плейлисты: правая панель → «Новый плейлист» и перетащите треки.",
+  "Для интернет-радио откройте раздел «Радио» и добавьте станцию; для подкастов — раздел «Подкасты».",
+  "Смените тему/скин: «Настройки → Интерфейс → Скин/Тема», при желании включите «Компактный режим»."
+ ],
+ "es": "Lightweight audio player with equalizer, skins and all-format support",
+ "ef": [
+  "AIMP is a free Windows audio player with minimal system load and rich features. It plays MP3, FLAC, WAV, AAC, OGG, Opus, APE and dozens more, supports gapless playback, an equalizer, sound effects (Reverb, Enhancer) and lyrics sync.",
+  "AIMP offers tabbed playlists, a music library with tags and covers, internet radio, podcasts, a converter to MP3/FLAC/OGG, a tag editor and sound recording (AIMP Recorder). The UI is skinnable with dark theme and Russian language.",
+  "The player is free, runs on Windows 7–11 x86/x64 (and Android), uses minimal resources and is ad-free. Convenient for music and recordings in a workshop or on a diagnostic laptop."
+ ],
+ "eg": [
+  "Download AIMP from the official site (x64) and install it with the components you need.",
+  "Launch AIMP; on first run pick the language and file associations.",
+  "Add music: drag files/folders into the playlist or File → Add Files.",
+  "Tune sound: Settings → Sound → Equalizer (enable, choose a preset) and Sound Effects.",
+  "Create playlists: right panel → New playlist and drag tracks in.",
+  "For internet radio open the Radio section; for podcasts the Podcasts section.",
+  "Change the theme/skin: Settings → Interface → Skin/Theme, optionally Compact mode."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ",
+  "disk": "100 МБ свободного места",
+  "extra": "Аудиодрайвер Windows; для интернет-радио — интернет; дополнительных компонентов не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB",
+  "diskEn": "100 MB free space",
+  "extraEn": "Windows audio driver; internet for radio; no extra components"
+ },
+ "shot": {"action": "keep"}
+},
+"187": {
+ "s": "Простой редактор изображений: слои, выделение, эффекты и работа со скриншотами",
+ "f": [
+  "Paint.NET — бесплатный растровый графический редактор для Windows, который по возможностям заметно богаче Paint, но проще Photoshop. Он поддерживает слои, непрозрачность, режимы наложения, выделение разных форм, волшебную палочку, заливку, градиенты, текст и десятки эффектов (размытие, резкость, шум, кривые).",
+  "В программе есть гистограмма, кривые/уровни, инструмент клонирования, настройка резкости/чёрно-белого, а также расширяемость плагинами. Paint.NET отлично подходит для подготовки скриншотов, обложек, диаграмм, ретуши фото и нанесения пометок на схемы.",
+  "Редактор бесплатен, работает на Windows 7–11 x64/x86 (требует .NET Framework 4.8/5), весит около 15 МБ и быстро запускается. Полезен для оформления каталога, обработки изображений и создания простых иллюстраций без лицензионных платежей."
+ ],
+ "g": [
+  "Скачайте установщик Paint.NET с официального сайта и установите (проверьте наличие .NET Framework).",
+  "Запустите Paint.NET; создайте новый холст (Ctrl+N) или откройте изображение (Ctrl+O).",
+  "Добавьте слой: Ctrl+Shift+N; переключайтесь между слоями на панели «Слои» (F4 — свойства).",
+  "Выберите инструмент (S — выделение, K — волшебная палочка, B — кисть, T — текст).",
+  "Измените размер изображения: Ctrl+R; холст — Ctrl+Shift+R; поверните/отразите в «Изображение»/«Слои».",
+  "Примените эффект: меню «Эффекты → Размытие/Художественные/Шум»; настройте уровни «Коррекции → Уровни» (Ctrl+L).",
+  "Сохраните проект в .pdn (Ctrl+Shift+S) и экспорт в PNG/JPG (Ctrl+Shift+S → тип файла)."
+ ],
+ "es": "Simple image editor: layers, selections, effects and screenshot work",
+ "ef": [
+  "Paint.NET is a free raster graphics editor for Windows, richer than Paint but simpler than Photoshop. It supports layers, opacity, blend modes, various selections, magic wand, fill, gradients, text and dozens of effects (blur, sharpen, noise, curves).",
+  "It includes a histogram, curves/levels, clone stamp, black-and-white tools and plugin extensibility. Paint.NET is great for preparing screenshots, covers, diagrams, photo retouching and marking up schematics.",
+  "The editor is free, runs on Windows 7–11 x64/x86 (needs .NET Framework 4.8/5), weighs about 15 MB and starts fast. Useful for catalog visuals and simple illustrations without licence fees."
+ ],
+ "eg": [
+  "Download the Paint.NET installer from the official site and install it (ensure .NET Framework is present).",
+  "Launch Paint.NET and create a canvas (Ctrl+N) or open an image (Ctrl+O).",
+  "Add a layer with Ctrl+Shift+N; switch layers in the Layers panel (F4 for properties).",
+  "Pick a tool: S select, K magic wand, B brush, T text.",
+  "Resize image with Ctrl+R, canvas with Ctrl+Shift+R; rotate/flip via Image/Layers.",
+  "Apply an effect: Effects → Blur/Artistic/Noise; adjust levels in Corrections → Levels (Ctrl+L).",
+  "Save the project as .pdn (Ctrl+Shift+S) and export PNG/JPG via Save As → file type."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "1 ГБ (рекомендуется 2 ГБ для больших изображений)",
+  "disk": "150 МБ свободного места",
+  "extra": ".NET Framework 4.8+ (Windows 10/11 — встроен); DirectX 9+; мышь/графический планшет",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "1 GB (2 GB recommended for large images)",
+  "diskEn": "150 MB free space",
+  "extraEn": ".NET Framework 4.8+ (built into Windows 10/11); DirectX 9+; mouse/graphics tablet"
+ },
+ "shot": {"action": "keep"}
+},
+"188": {
+ "s": "Мощный бесплатный растровый редактор: слои, маски, кисти, цветокоррекция",
+ "f": [
+  "GIMP — бесплатный графический редактор с открытым кодом, полноценная альтернатива Photoshop. Он поддерживает слои, маски, каналы, кривые и уровни, десятки кистей, фильтры, работу с цветовыми профилями, а также плагины и скрипты (Python/SCHEME).",
+  "GIMP умеет работать с форматами PSD (чтение/запись), XCF, PNG, JPG, TIFF, WebP, RAW (через плагины), а также анимированными GIF. Есть инструменты для ретуши (клонирование, заплатка, лечебная кисть), выделения по цвету, работы с текстом и векторными контурами.",
+  "Редактор бесплатен, работает на Windows 7–11 x64 (и Linux/macOS), поддерживает русский интерфейс и тёмную тему. Требует больше ресурсов, чем Paint.NET, но даёт профессиональные возможности для графики, обложек, схем и ретуши фото."
+ ],
+ "g": [
+  "Скачайте установщик GIMP (Windows 64-bit) с официального сайта и установите, выбрав язык и папку.",
+  "Запустите GIMP; создайте изображение (Ctrl+N) или откройте файл (Ctrl+O).",
+  "Добавьте слой (Ctrl+Shift+N), маску слою (правый клик → «Добавить маску слоя»).",
+  "Изучите панели: слева инструменты, справа слои/кисти/история; переключите тему в «Правка → Настройки → Интерфейс → Тема».",
+  "Отрегулируйте цвета: «Цвета → Кривые/Уровни/Цветовой баланс».",
+  "Для ретуши используйте «Штамп по образцу» (C) и «Лечебную кисть» (H).",
+  "Сохраните в XCF (Ctrl+S) и экспортируйте в PNG/JPG: «Файл → Экспортировать как» (Ctrl+Shift+E)."
+ ],
+ "es": "Powerful free raster editor: layers, masks, brushes, colour correction",
+ "ef": [
+  "GIMP is a free open-source graphics editor and a full Photoshop alternative. It supports layers, masks, channels, curves and levels, many brushes, filters, colour profiles, plugins and scripts (Python/Script-Fu).",
+  "GIMP reads/writes PSD and XCF plus PNG, JPG, TIFF, WebP, RAW (via plugins) and animated GIF. It offers retouching tools (clone, heal, patch), select-by-colour, text and vector paths.",
+  "The editor is free, runs on Windows 7–11 x64 (Linux/macOS too), has a Russian UI and dark theme. Heavier than Paint.NET but provides professional graphics, covers, diagrams and photo retouching."
+ ],
+ "eg": [
+  "Download the GIMP installer (Windows 64-bit) from the official site and install it with language and folder.",
+  "Launch GIMP and create an image (Ctrl+N) or open a file (Ctrl+O).",
+  "Add a layer (Ctrl+Shift+N) and a layer mask (right-click → Add Layer Mask).",
+  "Explore panels: tools left, layers/brushes/history right; switch theme in Edit → Preferences → Interface → Theme.",
+  "Adjust colours: Colors → Curves/Levels/Color Balance.",
+  "For retouching use Clone (C) and Heal (H) tools.",
+  "Save as XCF (Ctrl+S) and export PNG/JPG via File → Export As (Ctrl+Shift+E)."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64",
+  "cpu": "2-ядерный 2 ГГц и выше",
+  "ram": "4 ГБ (рекомендуется 8 ГБ)",
+  "disk": "600 МБ свободного места",
+  "extra": "Visual C++ 2015-2022; графический планшет Wacom/Huion (опционально); DirectX/OpenGL для ускорения",
+  "cpuEn": "Dual-core 2 GHz or faster",
+  "ramEn": "4 GB (8 GB recommended)",
+  "diskEn": "600 MB free space",
+  "extraEn": "Visual C++ 2015-2022; graphics tablet Wacom/Huion (optional); DirectX/OpenGL for acceleration"
+ },
+ "shot": {"action": "keep"}
+},
+"189": {
+ "s": "Редактор звука: запись, обрезка, шумоподавление и экспорт в MP3/WAV",
+ "f": [
+  "Audacity — бесплатный аудиоредактор с открытым кодом для записи и обработки звука. Он записывает с микрофона/линейного входа, режет и склеивает фрагменты, применяет эффекты (шумоподавление, эквалайзер, нормализация, компрессор, реверберация), меняет темп/тон и импортирует MP3/WAV/FLAC/OGG/AIFF.",
+  "В программе есть многодорожечный режим, спектрограмма, анализ, генератор тонов и шумов, а также поддержка VST/LV2-плагинов и макросов для пакетной обработки. Экспорт возможен в WAV (PCM), MP3 (через LAME), FLAC, OGG и M4A.",
+  "Audacity работает на Windows 7–11 x86/x64 (и Linux/macOS), имеет русский интерфейс. Полезна для очистки записей звука двигателя/диагностики, озвучки инструкций, нормализации громкости и подготовки аудиоматериалов."
+ ],
+ "g": [
+  "Скачайте Audacity с официального сайта и установите (при запросе согласитесь на установку FFmpeg/LAME для MP3).",
+  "Подключите микрофон и выберите его в списках устройств (верхняя панель).",
+  "Нажмите круглую кнопку «Записать» и проверьте уровни (не должны достигать 0 дБ).",
+  "Для обработки выделите фрагмент и откройте «Эффекты → Шумоподавление/Нормализация/Эквалайзер».",
+  "Шумоподавление: выделите участок шума → «Эффекты → Шумоподавление → Получить профиль шума», затем примените к записи с параметром «Уменьшение» 12–18 дБ.",
+  "Для экспорта: «Файл → Экспортировать → Экспортировать в MP3/WAV», задайте битрейт.",
+  "Для пакетной обработки используйте «Инструменты → Макросы» (например, нормализация + экспорт MP3)."
+ ],
+ "es": "Audio editor: recording, trimming, noise reduction and MP3/WAV export",
+ "ef": [
+  "Audacity is a free open-source audio editor for recording and processing sound. It records from mic/line-in, cuts and joins clips, applies effects (noise reduction, equalizer, normalization, compressor, reverb), changes tempo/pitch and imports MP3/WAV/FLAC/OGG/AIFF.",
+  "It has multi-track mode, spectrogram, analysis, tone/noise generators, VST/LV2 support and macros for batch processing. Export supports WAV (PCM), MP3 (via LAME), FLAC, OGG and M4A.",
+  "Audacity runs on Windows 7–11 x86/x64 (Linux/macOS too) with a Russian UI. Useful for cleaning engine/diagnostic recordings, voice-overs, loudness normalization and audio preparation."
+ ],
+ "eg": [
+  "Download Audacity from the official site and install it (accept FFmpeg/LAME for MP3 if prompted).",
+  "Connect the microphone and select it in the device dropdowns at the top.",
+  "Press Record and watch levels (keep below 0 dB).",
+  "To process, select a fragment and open Effects → Noise Reduction/Normalize/Equalizer.",
+  "Noise reduction: select a noise-only part → Effects → Noise Reduction → Get Noise Profile, then apply with 12–18 dB reduction.",
+  "To export: File → Export → Export as MP3/WAV and set the bitrate.",
+  "For batch work use Tools → Macros (e.g. normalize + MP3 export)."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "512 МБ (рекомендуется 2 ГБ для многодорожечных проектов)",
+  "disk": "200 МБ свободного места + место под проекты",
+  "extra": "FFmpeg и LAME (для импорта/экспорта MP3/M4A — ставятся вместе с программой); звуковая карта/драйвер; права администратора для установки",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "512 MB (2 GB recommended for multi-track projects)",
+  "diskEn": "200 MB free space + space for projects",
+  "extraEn": "FFmpeg and LAME (for MP3/M4A import/export, installed with the app); sound card/driver; administrator rights for setup"
+ },
+ "shot": {"action": "keep"}
+},
+"190": {
+ "s": "Восстановление случайно удалённых файлов с HDD, SSD и флешек",
+ "f": [
+  "Recuva — бесплатная утилита для восстановления удалённых файлов с жёстких дисков, SSD, USB-флешек, карт памяти и MP3-плееров. Она сканирует носитель (быстрый или глубокий анализ) и показывает файлы с оценкой шансов восстановления (High/Medium/Low) и состоянием.",
+  "Программа умеет восстанавливать фото, документы, видео, музыку, архивы и письма, искать по имени/маске, фильтровать по типу и дате, безопасно перезаписывать данные (Wipe), а также восстанавливать структуру папок. Есть мастер восстановления и portable-версия.",
+  "Recuva работает на Windows 7–11 x86/x64, имеет русский интерфейс. Главное правило — прекратить запись на диск сразу после потери данных и восстанавливать файлы на другой носитель; для SSD шансы ниже из-за TRIM, поэтому важно действовать быстро."
+ ],
+ "g": [
+  "Скачайте Recuva с официального сайта и установите на диск, отличный от восстанавливаемого (или используйте portable с флешки).",
+  "Подключите носитель с потерянными файлами и запустите Recuva от имени администратора.",
+  "В мастере выберите тип файлов (Все файлы/Изображения/Документы) и место (диск/папка).",
+  "При необходимости включите «Глубокий анализ» (дольше, но находит больше) и нажмите «Начать».",
+  "Просмотрите список: зелёные файлы имеют высокий шанс восстановления, красные — низкий.",
+  "Отметьте нужные файлы и нажмите «Восстановить»; выберите папку на ДРУГОМ диске.",
+  "Проверьте восстановленные файлы; для повреждённых документов попробуйте восстановить в исходную структуру папок."
+ ],
+ "es": "Recovering accidentally deleted files from HDD, SSD and USB drives",
+ "ef": [
+  "Recuva is a free tool for recovering deleted files from hard drives, SSDs, USB sticks, memory cards and MP3 players. It scans the drive (quick or deep) and lists files with recovery odds (High/Medium/Low) and state.",
+  "The program recovers photos, documents, videos, music, archives and emails, searches by name/mask, filters by type and date, securely wipes data and restores the folder structure. A recovery wizard and portable build are included.",
+  "Recuva runs on Windows 7–11 x86/x64 with a Russian UI. Golden rule: stop writing to the drive right after data loss and recover to another drive; on SSD odds are lower due to TRIM, so act fast."
+ ],
+ "eg": [
+  "Download Recuva from the official site and install it to a drive other than the target (or use the portable build).",
+  "Connect the drive with lost data and run Recuva as administrator.",
+  "In the wizard choose file types (All/Images/Documents) and the location (drive/folder).",
+  "Enable Deep Scan if needed (slower, finds more) and press Start.",
+  "Review the list: green files are likely recoverable, red ones are unlikely.",
+  "Tick the needed files and press Recover; choose a folder on ANOTHER drive.",
+  "Check recovered files; for damaged documents try restoring the folder structure."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (рекомендуется 512 МБ)",
+  "disk": "30 МБ свободного места + место для восстановленных файлов на другом диске",
+  "extra": "Права администратора; другой диск/флешка для восстановления; не записывать на восстанавливаемый носитель",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (512 MB recommended)",
+  "diskEn": "30 MB free space + space on another drive for recovered files",
+  "extraEn": "Administrator rights; another drive/USB for recovery; do not write to the source drive"
+ },
+ "shot": {"action": "keep"}
+},
+"191": {
+ "s": "Простая запись образов ISO/img на USB-флешку или SD-карту",
+ "f": [
+  "BalenaEtcher — бесплатный кроссплатформенный инструмент с открытым кодом для записи образов на USB-флешки, SD-карты и внешние диски. Простой мастер из трёх шагов: выбрать образ (ISO/IMG/ZIP/IMG.xz), выбрать носитель и нажать Flash; после записи образ проверяется на ошибки.",
+  "Etcher поддерживает Windows, Linux и macOS, умеет записывать образы Raspberry Pi, Linux-дистрибутивы, образы для восстановления и диагностики, показывает прогресс и скорость, проверяет контрольные суммы и безопасно размонтирует носитель. Есть режим CLI и портативная сборка.",
+  "Программа не требует установки (portable exe), весит около 150 МБ (Electron), работает на Windows 10/11 x64 (для Windows 7 используйте более старую версию). Удобна для записи Linux/WinPE/диагностических образов и SD-карт; перед записью убедитесь, что на носителе нет нужных данных."
+ ],
+ "g": [
+  "Скачайте balenaEtcher (portable x64) с официального сайта и запустите от имени администратора.",
+  "Нажмите «Flash from file» и выберите ISO/IMG образ (или «Flash from URL» для прямой ссылки).",
+  "Нажмите «Select target» и отметьте нужную USB-флешку/SD-карту (данные будут стёрты).",
+  "Нажмите «Flash!», подтвердите предупреждение и дождитесь записи и проверки (Validate).",
+  "После завершения проверьте результат: статус «Flash Completed Successfully».",
+  "Если запись не удалась, нажмите «Retry» или используйте режим совместимости с правами администратора.",
+  "Для командной строки: balenaEtcher.exe -d <device> <image.iso> — удобно для скриптов."
+ ],
+ "es": "Simple writing of ISO/img images to USB drives or SD cards",
+ "ef": [
+  "BalenaEtcher is a free open-source cross-platform tool for writing images to USB drives, SD cards and external disks. A simple three-step wizard: choose an image (ISO/IMG/ZIP/IMG.xz), choose the target and press Flash; the written image is validated afterwards.",
+  "Etcher supports Windows, Linux and macOS, writes Raspberry Pi, Linux distro, recovery and diagnostic images, shows progress and speed, checks checksums and safely unmounts the drive. A CLI mode and portable build exist.",
+  "It needs no installation (portable exe), weighs about 150 MB (Electron) and runs on Windows 10/11 x64. Convenient for Linux/WinPE/diagnostic images and SD cards; make sure the target has no needed data first."
+ ],
+ "eg": [
+  "Download balenaEtcher (portable x64) from the official site and run it as administrator.",
+  "Press Flash from file and pick the ISO/IMG image (or Flash from URL for a direct link).",
+  "Press Select target and tick the USB stick/SD card (data will be erased).",
+  "Press Flash!, confirm the warning and wait for writing and validation.",
+  "Check the result: Flash Completed Successfully.",
+  "On failure press Retry or run with administrator rights.",
+  "For CLI: balenaEtcher.exe -d <device> <image.iso> for scripts."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (для Windows 7 — Etcher 1.5.x)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "2 ГБ",
+  "disk": "300 МБ свободного места",
+  "extra": "USB-флешка/SD-карта 2+ ГБ (данные будут стёрты); права администратора; интернет не обязателен после скачивания",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "2 GB",
+  "diskEn": "300 MB free space",
+  "extraEn": "USB/SD card 2+ GB (data will be erased); administrator rights; no internet needed after download"
+ },
+ "shot": {"action": "keep"}
+},
+"192": {
+ "s": "Очень глубокая сводка о железе ПК: компоненты, частоты и датчики",
+ "f": [
+  "Speccy — бесплатная утилита Piriform для подробной сводки о компьютере: процессор, материнская плата, память (частоты, тайминги, слоты), видеокарта, накопители (S.M.A.R.T.), аудио, сеть, операционная система и установленные программы. Она показывает всё на одном экране с возможностью копирования/сохранения отчёта.",
+  "Speccy читает S.M.A.R.T.-данные дисков, температуру CPU/GPU/материнской платы, обороты вентиляторов и напряжения, а также умеет отправлять отчёт в облако Speccy для удалённой диагностики (по ссылке). Есть portable-версия и русский интерфейс.",
+  "Программа бесплатна, работает на Windows 7–11 x86/x64, весит около 10 МБ. Удобна для быстрой оценки ПК перед покупкой/апгрейдом, проверки б/у ноутбука и составления спецификации — один взгляд охватывает всё железо."
+ ],
+ "g": [
+  "Скачайте Speccy (installer или portable) с официального сайта и установите/запустите от имени администратора.",
+  "Запустите Speccy — программа соберёт сведения и покажет разделы слева (Summary, Operating System, CPU, RAM, Motherboard, Graphics, Storage).",
+  "Нажмите на нужный раздел для деталей: например, «Storage» — S.M.A.R.T. и температура дисков.",
+  "Для копирования сводки используйте «Файл → Копировать всё в буфер» или «Сохранить как текстовый файл».",
+  "Чтобы поделиться отчётом, выберите «Файл → Publish snapshot» (ссылка на Speccy.com) — удобно для удалённой помощи.",
+  "На вкладке «RAM» посмотрите частоту, тайминги и занятые слоты (для апгрейда памяти).",
+  "Проверьте обновления: «Помощь → Проверить обновления»."
+ ],
+ "es": "Very detailed PC hardware overview: components, clocks and sensors",
+ "ef": [
+  "Speccy is a free Piriform utility giving a detailed PC summary: CPU, motherboard, RAM (clocks, timings, slots), GPU, storage (S.M.A.R.T.), audio, network, OS and installed programs. Everything is on one screen with copy/save report.",
+  "Speccy reads drive S.M.A.R.T., CPU/GPU/motherboard temperatures, fan speeds and voltages and can publish a snapshot to Speccy.com for remote diagnostics via a link. A portable build and Russian UI are included.",
+  "The program is free, runs on Windows 7–11 x86/x64, weighs about 10 MB. Handy for evaluating a PC before purchase/upgrade, checking used laptops and building a spec — one glance covers all hardware."
+ ],
+ "eg": [
+  "Download Speccy (installer or portable) from the official site and run it as administrator.",
+  "Launch Speccy — it scans and shows sections on the left (Summary, OS, CPU, RAM, Motherboard, Graphics, Storage).",
+  "Click a section for details: e.g. Storage for S.M.A.R.T. and disk temperatures.",
+  "Copy the summary via File → Copy all to clipboard or save as a text file.",
+  "To share, use File → Publish snapshot (a Speccy.com link) for remote help.",
+  "On the RAM tab check frequency, timings and occupied slots for upgrades.",
+  "Check updates via Help → Check for updates."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ",
+  "disk": "20 МБ свободного места",
+  "extra": "Права администратора для чтения датчиков/SMART; интернет для публикации снапшота (опционально)",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB",
+  "diskEn": "20 MB free space",
+  "extraEn": "Administrator rights for sensors/SMART; internet for snapshot publishing (optional)"
+ },
+ "shot": {"action": "keep"}
+},
+"193": {
+ "s": "Управление USB-устройствами: список, драйверы, отключение и удаление записей",
+ "f": [
+  "USBDeview — бесплатная портативная утилита NirSoft, показывающая все USB-устройства, которые когда-либо подключались к компьютеру. Она выводит имя, описание, тип, серийный номер, дату подключения, производителя, скорость (USB 2.0/3.0), статус и назначенный COM-порт.",
+  "Утилита позволяет отключать/переподключать устройства, удалять записи о старых устройствах из реестра, устанавливать/переустанавливать драйверы, экспортировать список в HTML/CSV, а также следить за подключением новых устройств. Это полезно, когда подключённый адаптер (J2534, ELM327, программатор) не определяется или конфликтует со старым драйвером.",
+  "USBDeview работает на Windows 7–11 x86/x64 без установки (запуск от имени администратора для изменений). Интерфейс на русском/английском; для диагностики удобно отфильтровать по типу (Ports/Serial) или по COM-порту, чтобы увидеть, какое устройство его заняло."
+ ],
+ "g": [
+  "Скачайте архив USBDeview от NirSoft и распакуйте; запустите USBDeview.exe от имени администратора (x64 на 64-битной ОС).",
+  "Просмотрите список всех известных USB-устройств; отсортируйте по «Connected Time» или «Description».",
+  "Найдите нужное устройство (по названию/COM-порту); двойной клик покажет подробные свойства.",
+  "Чтобы отключить устройство, нажмите правой кнопкой → «Disconnect Selected Devices».",
+  "Чтобы удалить старые записи драйверов: выделите устройства → «Uninstall Selected Devices» (и затем переподключите устройство).",
+  "Для установки драйвера: правый клик → «Install Driver» (если нужно указать inf-файл).",
+  "Экспортируйте список: «Файл → Сохранить выбранные элементы» в CSV/HTML для отчёта."
+ ],
+ "es": "USB device management: list, drivers, disconnect and remove entries",
+ "ef": [
+  "USBDeview is a free portable NirSoft tool listing all USB devices ever connected to the PC: name, description, type, serial, connect date, vendor, speed (USB 2.0/3.0), status and assigned COM port.",
+  "It disconnects/reconnects devices, removes records of old devices from the registry, installs/reinstalls drivers, exports the list to HTML/CSV and monitors new connections. Useful when an adapter (J2534, ELM327, programmer) is not detected or conflicts with an old driver.",
+  "USBDeview runs on Windows 7–11 x86/x64 without installation (run as administrator for changes). Filter by type (Ports/Serial) or COM port to see which device took it."
+ ],
+ "eg": [
+  "Download the USBDeview archive from NirSoft, unpack it and run USBDeview.exe as administrator (x64 on 64-bit).",
+  "Review all known USB devices; sort by Connected Time or Description.",
+  "Find the target device (name/COM port); double-click for details.",
+  "To disconnect right-click → Disconnect Selected Devices.",
+  "To remove old driver records select devices → Uninstall Selected Devices (then replug).",
+  "To install a driver right-click → Install Driver (point to the INF if asked).",
+  "Export the list via File → Save Selected Items to CSV/HTML for a report."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ",
+  "disk": "5 МБ свободного места",
+  "extra": "Права администратора для отключения/удаления записей устройств; USB-порт",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB",
+  "diskEn": "5 MB free space",
+  "extraEn": "Administrator rights to disconnect/remove device records; USB port"
+ },
+ "shot": {"action": "keep"}
+},
+"194": {
+ "s": "Очистка хранилища драйверов Windows от старых и дублирующихся пакетов",
+ "f": [
+  "DriverStore Explorer (RAPR) — бесплатная утилита с открытым кодом для просмотра и очистки хранилища драйверов Windows (DriverStore). Она показывает все установленные пакеты драйверов с размером, версией, датой, производителем и связанными устройствами, что позволяет удалить старые или неиспользуемые пакеты и освободить гигабайты места.",
+  "Утилита умеет добавлять драйверы, удалять выбранные, находить дубликаты и «старые» версии, а также определять, какие устройства используют пакет. Это полезно после обновления драйверов видеокарты, чипсета, USB-адаптеров и диагностического оборудования, когда в хранилище остаются десятки резервных копий.",
+  "DriverStore Explorer работает на Windows 7–11 x86/x64 (требует .NET Framework 4.x и прав администратора). Перед удалением пакетов рекомендуется создать точку восстановления; не удаляйте драйверы активных устройств (клавиатура, диск, сеть), чтобы система осталась работоспособной."
+ ],
+ "g": [
+  "Скачайте DriverStore Explorer (RAPR) с GitHub и распакуйте архив; запустите RAPR.exe от имени администратора.",
+  "Нажмите «Enumerate»/«Refresh» — программа перечислит все драйверы в DriverStore с размерами.",
+  "Отсортируйте по размеру/дате; включите «Hide Microsoft drivers» или «Show only devices» для удобства.",
+  "Выделите устаревшие/ненужные пакеты (например, старые версии NVIDIA/AMD/Intel или дубли USB-драйверов).",
+  "Проверьте колонку «Devices»: если пакет не используется — можно удалять; нажмите «Delete Driver(s)».",
+  "Подтвердите удаление; при ошибке доступа выберите «Force Deletion» (осторожно с активными драйверами).",
+  "Перезагрузите ПК и проверьте Диспетчер устройств — устройства должны работать корректно."
+ ],
+ "es": "Cleaning the Windows Driver Store from old and duplicate driver packages",
+ "ef": [
+  "DriverStore Explorer (RAPR) is a free open-source tool to view and clean the Windows Driver Store. It lists all driver packages with size, version, date, vendor and associated devices, so you can delete old or unused packages and free gigabytes.",
+  "It adds drivers, deletes selected ones, finds duplicates and old versions and shows which devices use a package. Useful after GPU, chipset, USB adapter and diagnostic hardware driver updates when dozens of backups remain.",
+  "DriverStore Explorer runs on Windows 7–11 x86/x64 (.NET Framework 4.x, admin rights). Create a restore point before deletion and never delete drivers of active devices (keyboard, disk, network) to keep the system bootable."
+ ],
+ "eg": [
+  "Download DriverStore Explorer (RAPR) from GitHub, unpack it and run RAPR.exe as administrator.",
+  "Press Enumerate/Refresh — all DriverStore packages are listed with sizes.",
+  "Sort by size/date; enable Hide Microsoft drivers or Show only devices.",
+  "Select outdated/unneeded packages (old NVIDIA/AMD/Intel builds or duplicate USB drivers).",
+  "Check the Devices column: if a package is unused you can delete it via Delete Driver(s).",
+  "Confirm; on access errors use Force Deletion (careful with active drivers).",
+  "Reboot and check Device Manager — devices should work correctly."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ",
+  "disk": "10 МБ свободного места",
+  "extra": ".NET Framework 4.x; права администратора; точка восстановления перед удалением",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB",
+  "diskEn": "10 MB free space",
+  "extraEn": ".NET Framework 4.x; administrator rights; a restore point before deletion"
+ },
+ "shot": {"action": "keep"}
+},
+"195": {
+ "s": "Терминал для RS232/COM-порта: обмен данными с адаптерами и программаторами",
+ "f": [
+  "Termite — бесплатный портативный терминал для последовательного COM-порта (RS232/UART). Он позволяет открыть порт, задать скорость, чётность, стоп-биты и поток управления, отправлять текстовые и HEX-команды и наблюдать ответы устройства в реальном времени.",
+  "Терминал поддерживает макросы (кнопки с готовыми командами), поиск по логу, подсветку, автосохранение истории, изменение цвета фона/текста и большие буферы. Это удобно для проверки связи диагностических адаптеров (ELM327, K-Line, VAG KKL), программаторов и консолей, отладки AT-команд и обмена с оборудованием.",
+  "Termite бесплатен для личного и коммерческого использования, работает на Windows 7–11 x86/x64 без установки, интерфейс на русском/английском. Требуется установленный драйвер USB-UART (CH340, CP210x, PL2303, FTDI) и свободный COM-порт."
+ ],
+ "g": [
+  "Скачайте Termite (portable) с официального сайта и распакуйте архив; запустите termite.exe.",
+  "В верхней панели нажмите «Settings» и выберите порт (COMx), скорость (9600/38400/115200), Data bits 8, Parity None, Stop bits 1.",
+  "Установите кодировку и режим отображения (текст/HEX) и нажмите «Open».",
+  "Введите команду в нижнее поле и нажмите Enter (например, ATZ для ELM327) — ответ появится в окне.",
+  "Для HEX-режима включите отображение байтов в HEX и отправьте последовательность через кнопку Hex/Raw.",
+  "Создайте макросы: правый клик по кнопкам → назначьте часто используемые команды (ATI, ATDPN и т.п.).",
+  "Лог сохраняется автоматически; при необходимости очистите окно кнопкой Clear/Save."
+ ],
+ "es": "RS232/COM port terminal: exchanging data with adapters and programmers",
+ "ef": [
+  "Termite is a free portable serial (RS232/UART) terminal. It opens a COM port, sets baudrate, parity, stop bits and flow control, sends text and HEX commands and shows device replies in real time.",
+  "It supports macros (buttons with ready commands), log search, highlighting, auto-saved history, colour themes and large buffers. Great for checking diagnostic adapters (ELM327, K-Line, VAG KKL), programmers and consoles, debugging AT commands and talking to hardware.",
+  "Termite is free for personal and commercial use, runs on Windows 7–11 x86/x64 without installation. It needs an installed USB-UART driver (CH340, CP210x, PL2303, FTDI) and a free COM port."
+ ],
+ "eg": [
+  "Download Termite (portable) from the official site, unpack and run termite.exe.",
+  "Press Settings and pick the port (COMx), speed, Data bits 8, Parity None, Stop bits 1.",
+  "Choose encoding and display mode (text/HEX) and press Open.",
+  "Type a command in the bottom field and press Enter (e.g. ATZ for ELM327) — the reply appears above.",
+  "For HEX enable byte display in HEX and send sequences via Hex/Raw.",
+  "Create macros: right-click the buttons and assign frequent commands (ATI, ATDPN etc.).",
+  "The log autosaves; clear or save it with Clear/Save."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ",
+  "disk": "5 МБ свободного места",
+  "extra": "Драйвер USB-UART (CH340/CP210x/PL2303/FTDI) для адаптера; свободный COM-порт; права администратора не обязательны",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB",
+  "diskEn": "5 MB free space",
+  "extraEn": "USB-UART driver (CH340/CP210x/PL2303/FTDI) for the adapter; free COM port; admin rights not required"
+ },
+ "shot": {"action": "keep"}
+}
+}

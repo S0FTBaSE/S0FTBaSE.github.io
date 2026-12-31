@@ -7,27 +7,13 @@
     <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/nbt-carplay-app.png</image:loc></image:image>
   </url>
   <url><loc>https://s0ftbase.github.io/guides/bmw-esys-install.html</loc><lastmod>2026-12-30</lastmod>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/esys-flash.png</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/esys-fdl-editor.png</image:loc></image:image>
     <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/esys-caf-selection.png</image:loc></image:image>
+    <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/esys-fdl-editor.png</image:loc></image:image>
   </url>
   <url><loc>https://s0ftbase.github.io/guides/bmw-ista-install.html</loc><lastmod>2026-12-30</lastmod>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/ista-01.svg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/ista-02.svg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/ista-03.svg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/ista-04.svg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/ista-05.svg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/ista-06.svg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/ista-07.svg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/ista-08.svg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/ista-09.svg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/desk-ista.svg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/ista-11.svg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/ista-12.svg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/inpa-04.svg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/ista-13.svg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/ista-10.svg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/icom-ista.png</image:loc></image:image>
+    <image:image><image:loc>https://s0ftbase.github.io/img/guides/bmw-ista-install/mklink-psdz.jpg</image:loc></image:image>
+    <image:image><image:loc>https://s0ftbase.github.io/img/guides/bmw-ista-install/ista-pack.jpg</image:loc></image:image>
+    <image:image><image:loc>https://s0ftbase.github.io/img/guides/bmw-ista-install/dcan-switch.jpg</image:loc></image:image>
   </url>
   <url><loc>https://s0ftbase.github.io/guides/bmw-standard-tools.html</loc><lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://s0ftbase.github.io/img/guides/inpa-01.svg</image:loc></image:image>
@@ -67,45 +53,29 @@
     <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/bt-adapter.png</image:loc></image:image>
   </url>
   <url><loc>https://s0ftbase.github.io/guides/odis-service-install.html</loc><lastmod>2026-12-30</lastmod>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/odis-s-distro.jpg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/odis-s-setup-welcome.jpg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/odis-s-setup-passthru.jpg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/odis-s-setup-license.jpg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/odis-s-installing.jpg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/odis-launcher-copy.jpg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/odis-s-progfiles.jpg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/odis-s-shortcut-admin.jpg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/odis-s-postsetup-localdir.jpg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/odis-s-postsetup-folder.jpg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/odis-postsetup-lang-ru.jpg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/odis-s-postsetup-check.jpg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/odis-s-postsetup-progress.jpg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/odis-postsetup-restart.jpg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/odis-s-vci-list.jpg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/odis-s-connection.jpg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/odis-s-login.jpg</image:loc></image:image>
+    <image:image><image:loc>https://s0ftbase.github.io/img/guides/odis-service-install/postsetup-folder.jpg</image:loc></image:image>
+    <image:image><image:loc>https://s0ftbase.github.io/img/guides/odis-service-install/postsetup-langs.jpg</image:loc></image:image>
+    <image:image><image:loc>https://s0ftbase.github.io/img/guides/odis-service-install/versions-info.jpg</image:loc></image:image>
+    <image:image><image:loc>https://s0ftbase.github.io/img/guides/odis-service-install/vas5054a.jpg</image:loc></image:image>
   </url>
   <url><loc>https://s0ftbase.github.io/guides/odis-engineering-install.html</loc><lastmod>2026-12-30</lastmod>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/odis-e-distro.jpg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/odis-e-setup-welcome.jpg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/odis-e-setup-passthru.jpg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/odis-e-setup-license.jpg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/odis-e-installing.jpg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/odis-launcher-copy.jpg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/odis-e-launcher-replace.jpg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/odis-e-shortcut.jpg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/odis-e-postsetup-dir.jpg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/odis-postsetup-lang-ru.jpg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/odis-postsetup-restart.jpg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/odis-e-mcd-projects.jpg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/odis-e-language.jpg</image:loc></image:image>
+    <image:image><image:loc>https://s0ftbase.github.io/img/guides/odis-engineering-install/e-postsetup.jpg</image:loc></image:image>
+    <image:image><image:loc>https://s0ftbase.github.io/img/guides/odis-engineering-install/e-admin-lang.jpg</image:loc></image:image>
+    <image:image><image:loc>https://s0ftbase.github.io/img/guides/odis-engineering-install/e-odx-index.jpg</image:loc></image:image>
+    <image:image><image:loc>https://s0ftbase.github.io/img/guides/odis-engineering-install/e-config-menu.jpg</image:loc></image:image>
   </url>
   <url><loc>https://s0ftbase.github.io/guides/odis-coding-flashing.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://s0ftbase.github.io/guides/vcds-install.html</loc><lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/vcds-main.png</image:loc></image:image>
   </url>
   <url><loc>https://s0ftbase.github.io/guides/etka-elsa.html</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://s0ftbase.github.io/guides/xentry-install.html</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://s0ftbase.github.io/guides/xentry-install.html</loc><lastmod>2026-12-30</lastmod>
+    <image:image><image:loc>https://s0ftbase.github.io/img/guides/xentry-install/parts-archive.jpg</image:loc></image:image>
+    <image:image><image:loc>https://s0ftbase.github.io/img/guides/xentry-install/winrar-part01.jpg</image:loc></image:image>
+    <image:image><image:loc>https://s0ftbase.github.io/img/guides/xentry-install/extract-path.jpg</image:loc></image:image>
+    <image:image><image:loc>https://s0ftbase.github.io/img/guides/xentry-install/config-assist.jpg</image:loc></image:image>
+    <image:image><image:loc>https://s0ftbase.github.io/img/guides/xentry-install/xentry-version.jpg</image:loc></image:image>
+  </url>
   <url><loc>https://s0ftbase.github.io/guides/vediamo-dts.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://s0ftbase.github.io/guides/mb-seedkey.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://s0ftbase.github.io/guides/forscan.html</loc><lastmod>2026-12-30</lastmod>
@@ -143,6 +113,7 @@
     <image:image><image:loc>https://s0ftbase.github.io/img/guides/ediabas-06.svg</image:loc></image:image>
     <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/ediabas-interfaces.png</image:loc></image:image>
   </url>
+  <url><loc>https://s0ftbase.github.io/guides/bmw-psdzdata-esys-ista-compat.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://s0ftbase.github.io/ecu/index.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://s0ftbase.github.io/ecu/m-01.html</loc><lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://s0ftbase.github.io/img/ecu/pcm/01-2.jpg</image:loc></image:image>
@@ -2167,27 +2138,13 @@
     <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/nbt-carplay-app.png</image:loc></image:image>
   </url>
   <url><loc>https://s0ftbase.github.io/en/guides/bmw-esys-install.html</loc><lastmod>2026-12-30</lastmod>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/esys-flash.png</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/esys-fdl-editor.png</image:loc></image:image>
     <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/esys-caf-selection.png</image:loc></image:image>
+    <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/esys-fdl-editor.png</image:loc></image:image>
   </url>
   <url><loc>https://s0ftbase.github.io/en/guides/bmw-ista-install.html</loc><lastmod>2026-12-30</lastmod>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/ista-01.svg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/ista-02.svg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/ista-03.svg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/ista-04.svg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/ista-05.svg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/ista-06.svg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/ista-07.svg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/ista-08.svg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/ista-09.svg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/desk-ista.svg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/ista-11.svg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/ista-12.svg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/inpa-04.svg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/ista-13.svg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/ista-10.svg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/icom-ista.png</image:loc></image:image>
+    <image:image><image:loc>https://s0ftbase.github.io/img/guides/bmw-ista-install/mklink-psdz.jpg</image:loc></image:image>
+    <image:image><image:loc>https://s0ftbase.github.io/img/guides/bmw-ista-install/ista-pack.jpg</image:loc></image:image>
+    <image:image><image:loc>https://s0ftbase.github.io/img/guides/bmw-ista-install/dcan-switch.jpg</image:loc></image:image>
   </url>
   <url><loc>https://s0ftbase.github.io/en/guides/bmw-standard-tools.html</loc><lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://s0ftbase.github.io/img/guides/inpa-01.svg</image:loc></image:image>
@@ -2227,45 +2184,29 @@
     <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/bt-adapter.png</image:loc></image:image>
   </url>
   <url><loc>https://s0ftbase.github.io/en/guides/odis-service-install.html</loc><lastmod>2026-12-30</lastmod>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/odis-s-distro.jpg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/odis-s-setup-welcome.jpg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/odis-s-setup-passthru.jpg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/odis-s-setup-license.jpg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/odis-s-installing.jpg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/odis-launcher-copy.jpg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/odis-s-progfiles.jpg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/odis-s-shortcut-admin.jpg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/odis-s-postsetup-localdir.jpg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/odis-s-postsetup-folder.jpg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/odis-postsetup-lang-ru.jpg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/odis-s-postsetup-check.jpg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/odis-s-postsetup-progress.jpg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/odis-postsetup-restart.jpg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/odis-s-vci-list.jpg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/odis-s-connection.jpg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/odis-s-login.jpg</image:loc></image:image>
+    <image:image><image:loc>https://s0ftbase.github.io/img/guides/odis-service-install/postsetup-folder.jpg</image:loc></image:image>
+    <image:image><image:loc>https://s0ftbase.github.io/img/guides/odis-service-install/postsetup-langs.jpg</image:loc></image:image>
+    <image:image><image:loc>https://s0ftbase.github.io/img/guides/odis-service-install/versions-info.jpg</image:loc></image:image>
+    <image:image><image:loc>https://s0ftbase.github.io/img/guides/odis-service-install/vas5054a.jpg</image:loc></image:image>
   </url>
   <url><loc>https://s0ftbase.github.io/en/guides/odis-engineering-install.html</loc><lastmod>2026-12-30</lastmod>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/odis-e-distro.jpg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/odis-e-setup-welcome.jpg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/odis-e-setup-passthru.jpg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/odis-e-setup-license.jpg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/odis-e-installing.jpg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/odis-launcher-copy.jpg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/odis-e-launcher-replace.jpg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/odis-e-shortcut.jpg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/odis-e-postsetup-dir.jpg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/odis-postsetup-lang-ru.jpg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/odis-postsetup-restart.jpg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/odis-e-mcd-projects.jpg</image:loc></image:image>
-    <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/odis-e-language.jpg</image:loc></image:image>
+    <image:image><image:loc>https://s0ftbase.github.io/img/guides/odis-engineering-install/e-postsetup.jpg</image:loc></image:image>
+    <image:image><image:loc>https://s0ftbase.github.io/img/guides/odis-engineering-install/e-admin-lang.jpg</image:loc></image:image>
+    <image:image><image:loc>https://s0ftbase.github.io/img/guides/odis-engineering-install/e-odx-index.jpg</image:loc></image:image>
+    <image:image><image:loc>https://s0ftbase.github.io/img/guides/odis-engineering-install/e-config-menu.jpg</image:loc></image:image>
   </url>
   <url><loc>https://s0ftbase.github.io/en/guides/odis-coding-flashing.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://s0ftbase.github.io/en/guides/vcds-install.html</loc><lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/vcds-main.png</image:loc></image:image>
   </url>
   <url><loc>https://s0ftbase.github.io/en/guides/etka-elsa.html</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://s0ftbase.github.io/en/guides/xentry-install.html</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://s0ftbase.github.io/en/guides/xentry-install.html</loc><lastmod>2026-12-30</lastmod>
+    <image:image><image:loc>https://s0ftbase.github.io/img/guides/xentry-install/parts-archive.jpg</image:loc></image:image>
+    <image:image><image:loc>https://s0ftbase.github.io/img/guides/xentry-install/winrar-part01.jpg</image:loc></image:image>
+    <image:image><image:loc>https://s0ftbase.github.io/img/guides/xentry-install/extract-path.jpg</image:loc></image:image>
+    <image:image><image:loc>https://s0ftbase.github.io/img/guides/xentry-install/config-assist.jpg</image:loc></image:image>
+    <image:image><image:loc>https://s0ftbase.github.io/img/guides/xentry-install/xentry-version.jpg</image:loc></image:image>
+  </url>
   <url><loc>https://s0ftbase.github.io/en/guides/vediamo-dts.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://s0ftbase.github.io/en/guides/mb-seedkey.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://s0ftbase.github.io/en/guides/forscan.html</loc><lastmod>2026-12-30</lastmod>
@@ -2303,6 +2244,7 @@
     <image:image><image:loc>https://s0ftbase.github.io/img/guides/ediabas-06.svg</image:loc></image:image>
     <image:image><image:loc>https://s0ftbase.github.io/img/guides/gh/ediabas-interfaces.png</image:loc></image:image>
   </url>
+  <url><loc>https://s0ftbase.github.io/en/guides/bmw-psdzdata-esys-ista-compat.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://s0ftbase.github.io/en/ecu/index.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://s0ftbase.github.io/en/ecu/m-01.html</loc><lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://s0ftbase.github.io/img/ecu/pcm/01-2.jpg</image:loc></image:image>

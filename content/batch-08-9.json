@@ -1,0 +1,346 @@
+{
+"835": {
+ "s": "AutoHotkey v1.0: классическая ветка AutoHotkey — автоматизация Windows скриптами: горячие клавиши и строки, макросы, управление окнами, GUI, буфер обмена; для старых скриптов до 1.1",
+ "f": [
+  "AutoHotkey v1.0 (AutoHotkey/AutoHotkey-v1.0) — архив классической ветки AutoHotkey (1.0.48.05), бесплатного скриптового языка с открытым кодом (GPL — уточните в репозитории) для автоматизации Windows.",
+  "Возможности: скрипты для горячих клавиш и горячих строк, макросы, управление окнами, GUI-диалоги, работа с буфером обмена, циклы и функции; большая база готовых скриптов и примеров; ветка AutoHotkey_L стала официальной в конце 2012 года (v1.1 и новее). Ветка 1.0 больше не развивается.",
+  "AutoHotkey104805_Install.exe (1.0.48.05, 1,95 МБ, Windows 10/11 x64 и все старые Windows). Нужна только если ваши старые скрипты несовместимы с 1.1+ и 2.x; антивирусы могут ругаться на скрипты — не запускайте чужие скрипты без доверия; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте AutoHotkey104805_Install.exe со страницы релизов GitHub (AutoHotkey/AutoHotkey-v1.0) и запустите установщик.",
+  "Установите с настройками по умолчанию; при необходимости выберите папку установки.",
+  "Создайте .ahk-файл (правой кнопкой → New → AutoHotkey Script) и откройте в блокноте.",
+  "Напишите или вставьте старый скрипт с горячими клавишами (например ^!x::MsgBox, тест) и сохраните.",
+  "Запустите скрипт двойным кликом — иконка появится в трее; проверьте работу горячих клавиш.",
+  "Для автозапуска положите ярлык на .ahk в папку автозагрузки; не запускайте чужие скрипты без проверки кода."
+ ],
+ "es": "AutoHotkey v1.0: the classic AutoHotkey branch — automate Windows with scripts: hotkeys and hotstrings, macros, window management, GUI, clipboard; for old pre-1.1 scripts",
+ "ef": [
+  "AutoHotkey v1.0 (AutoHotkey/AutoHotkey-v1.0) is an archive of the classic AutoHotkey branch (1.0.48.05), a free open-source (GPL, check the repo) scripting language for Windows automation.",
+  "Features: hotkey and hotstring scripts, macros, window management, GUI dialogs, clipboard work, loops and functions; a huge base of ready scripts and examples; the AutoHotkey_L branch became official in late 2012 (v1.1+). The 1.0 branch is no longer developed.",
+  "AutoHotkey104805_Install.exe (1.0.48.05, 1.95 MB, Windows 10/11 x64 and all older Windows). Only needed if your old scripts are incompatible with 1.1+ and 2.x; antivirus may flag scripts, so never run untrusted scripts; English UI."
+ ],
+ "eg": [
+  "Download AutoHotkey104805_Install.exe from the GitHub releases page (AutoHotkey/AutoHotkey-v1.0) and run the installer.",
+  "Install with default settings; choose the install folder if needed.",
+  "Create an .ahk file (right click, New, AutoHotkey Script) and open it in Notepad.",
+  "Write or paste an old hotkey script (for example ^!x::MsgBox, test) and save it.",
+  "Run the script by double-clicking it: an icon appears in the tray, check that the hotkeys work.",
+  "For autostart put a shortcut to the .ahk into the Startup folder; never run untrusted scripts without reading the code."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64) и старые Windows",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ (рекомендуется 128 МБ)",
+  "disk": "10 МБ свободного места",
+  "extra": "Только для совместимости со старыми скриптами 1.0; антивирусы могут ругаться на скрипты; не запускайте чужие скрипты; интерфейс английский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB (128 MB recommended)",
+  "diskEn": "10 MB free space",
+  "extraEn": "Only for compatibility with old 1.0 scripts; antivirus may flag scripts; do not run untrusted scripts; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"836": {
+ "s": "AF Media Bar: медиа-панель для панели задач Windows 10/11 — текущий трек, обложка, текст песни, управление воспроизведением и переключение устройств через системные медиасессии (SMTC)",
+ "f": [
+  "AF Media Bar (af-desktop/AF-Media-Bar) — бесплатное приложение с открытым кодом (лицензия в репозитории): панель управления медиа в панели задач Windows 10/11, которая читает системные медиасессии (SMTC).",
+  "Возможности: текущий трек, обложка, текст песни, кнопки воспроизведения и переключение звуковых устройств; настройки в %LOCALAPPDATA%\\AFMediaBar\\settings.json; обновления — по подсказке и внутри приложения для установщика (портативную версию заменяют вручную); удаление через «Установленные приложения».",
+  "AFMediaBar-Setup-v1.8.1-win-x64.exe (1.8.1, 112 МБ, Windows 10 1809+ x64; есть портативный AFMediaBar-vX.Y.Z-win-x64.zip). Требуется WebView2 Runtime (Evergreen); .NET-рантайм включён в сборку; языки интерфейса: упрощённый китайский, английский, вьетнамский; также развивается репозиторий Fervent-Tempo/AF-Media-Bar."
+ ],
+ "g": [
+  "Скачайте AFMediaBar-Setup-v1.8.1-win-x64.exe со страницы релизов GitHub (af-desktop/AF-Media-Bar) и запустите.",
+  "Пройдите установщик (или распакуйте портативный AFMediaBar-vX.Y.Z-win-x64.zip).",
+  "Если Windows запросит — установите WebView2 Runtime (Evergreen).",
+  "Запустите приложение; панель появится на панели задач и подхватит текущую медиасессию.",
+  "Включите воспроизведение в любом плеере с поддержкой SMTC — в панели появятся трек, обложка и кнопки.",
+  "Настройте внешний вид и поведение в параметрах (файл %LOCALAPPDATA%\\AFMediaBar\\settings.json); для удаления используйте «Установленные приложения»."
+ ],
+ "es": "AF Media Bar: a media panel for the Windows 10/11 taskbar — current track, cover art, lyrics, playback controls and device switching via system media sessions (SMTC)",
+ "ef": [
+  "AF Media Bar (af-desktop/AF-Media-Bar) is a free open-source (licence in repo) app: a media control bar in the Windows 10/11 taskbar that reads system media sessions (SMTC).",
+  "Features: current track, cover art, lyrics, playback buttons and audio device switching; settings in %LOCALAPPDATA%\\AFMediaBar\\settings.json; updates come via a prompt and in-app for the installer (the portable build is replaced manually); uninstall via Installed apps.",
+  "AFMediaBar-Setup-v1.8.1-win-x64.exe (1.8.1, 112 MB, Windows 10 1809+ x64; a portable AFMediaBar-vX.Y.Z-win-x64.zip is available too). Requires the WebView2 Runtime (Evergreen); the .NET runtime is bundled; UI languages: Simplified Chinese, English, Vietnamese; a Fervent-Tempo/AF-Media-Bar repository is also developed."
+ ],
+ "eg": [
+  "Download AFMediaBar-Setup-v1.8.1-win-x64.exe from the GitHub releases page (af-desktop/AF-Media-Bar) and run it.",
+  "Complete the installer (or unpack the portable AFMediaBar-vX.Y.Z-win-x64.zip).",
+  "If Windows asks, install the WebView2 Runtime (Evergreen).",
+  "Launch the app: the bar appears on the taskbar and picks up the current media session.",
+  "Start playback in any player that supports SMTC: the bar shows the track, cover art and buttons.",
+  "Tune appearance and behaviour in the settings (file %LOCALAPPDATA%\\AFMediaBar\\settings.json); uninstall via Installed apps."
+ ],
+ "spec": {
+  "os": "Windows 10 (1809+) / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "200 МБ (рекомендуется 512 МБ)",
+  "disk": "300 МБ свободного места",
+  "extra": "WebView2 Runtime (Evergreen); .NET-рантайм включён в сборку; интернет для обновлений; интерфейс: упрощённый китайский, английский, вьетнамский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "200 MB (512 MB recommended)",
+  "diskEn": "300 MB free space",
+  "extraEn": "WebView2 Runtime (Evergreen); .NET runtime is bundled; internet for updates; UI: Simplified Chinese, English, Vietnamese"
+ },
+ "shot": {"action": "keep"}
+},
+"837": {
+ "s": "dstask: TODO-менеджер в терминале — один бинарник, синхронизация через git, markdown-заметки к задачам, контексты, undo/resolve; карточка — утилита импорта из GitHub Issues и Taskwarrior (основной dstask.exe в том же релизе)",
+ "f": [
+  "dstask (naggie/dstask) — бесплатный менеджер задач с открытым кодом (лицензия в репозитории): «Single binary terminal TODO manager with git-based sync and markdown notes per task» — один бинарник, синхронизация на git в духе passwordstore, markdown-заметки к каждой задаче.",
+  "Возможности (по README): аналог Taskwarrior, но с git-синхронизацией; undo/resolve; система контекстов; длинный текст задачи не ломает список; дополнение для bash/zsh и PowerShell (completions/powershell.ps1); утилита импорта задач из GitHub Issues или Taskwarrior (doc/dstask-import.md).",
+  "dstask-import-windows-amd64.exe (1.3.0, 8,59 МБ, Windows 10/11 x64 — это утилита импорта; основной dstask.exe лежит в том же релизе). Установка: положить dstask.exe в PATH (например, %USERPROFILE%\\bin), создать папку %USERPROFILE%\\.dstask и выполнить git init; для Windows Terminal и PowerShell — 256 цветов; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте dstask.exe и dstask-import-windows-amd64.exe из релиза GitHub (naggie/dstask).",
+  "Создайте папку %USERPROFILE%\\bin, положите туда dstask.exe и добавьте её в PATH.",
+  "Создайте папку %USERPROFILE%\\.dstask, откройте в ней терминал и выполните git init (при желании укажите remote для синхронизации).",
+  "Запустите dstask (например, dstask add «Купить хлеб» с тегами и контекстом) и проверьте список командой dstask.",
+  "Скопируйте completions/powershell.ps1 из репозитория и подключите его в профиле PowerShell для автодополнения.",
+  "Для переноса задач выполните dstask-import-windows-amd64.exe с параметрами GitHub Issues или Taskwarrior по doc/dstask-import.md."
+ ],
+ "es": "dstask: a terminal TODO manager — single binary, git-based sync, markdown notes per task, contexts, undo/resolve; this card is the import helper for GitHub Issues and Taskwarrior (the main dstask.exe is in the same release)",
+ "ef": [
+  "dstask (naggie/dstask) is a free open-source (licence in repo) task manager: Single binary terminal TODO manager with git-based sync and markdown notes per task — one binary, git sync in the passwordstore style, markdown notes on every task.",
+  "Features (per README): a Taskwarrior-like tool but with git sync; undo/resolve; a context system; long task text does not break the listing; completion for bash/zsh and PowerShell (completions/powershell.ps1); an import tool for GitHub Issues or Taskwarrior tasks (doc/dstask-import.md).",
+  "dstask-import-windows-amd64.exe (1.3.0, 8.59 MB, Windows 10/11 x64, this is the import helper; the main dstask.exe is in the same release). Setup: put dstask.exe on PATH (for example %USERPROFILE%\\bin), create the folder %USERPROFILE%\\.dstask and run git init; Windows Terminal and PowerShell give 256 colours; English UI."
+ ],
+ "eg": [
+  "Download dstask.exe and dstask-import-windows-amd64.exe from the GitHub release (naggie/dstask).",
+  "Create the folder %USERPROFILE%\\bin, copy dstask.exe into it and add it to PATH.",
+  "Create the folder %USERPROFILE%\\.dstask, open a terminal there and run git init (optionally add a remote for sync).",
+  "Run dstask (for example dstask add \"Buy bread\" with tags and a context) and check the list with dstask.",
+  "Copy completions/powershell.ps1 from the repository and load it in your PowerShell profile for tab completion.",
+  "To migrate tasks run dstask-import-windows-amd64.exe with GitHub Issues or Taskwarrior options as described in doc/dstask-import.md."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ свободной памяти",
+  "disk": "20 МБ + место под git-историю",
+  "extra": "git в PATH; Windows Terminal или PowerShell для 256 цветов; интернет не нужен (кроме синхронизации с remote); интерфейс английский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB of free memory",
+  "diskEn": "20 MB + room for git history",
+  "extraEn": "git on PATH; Windows Terminal or PowerShell for 256 colours; no internet needed (except remote sync); English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"838": {
+ "s": "HexoEditor: настольная среда для ведения блогов Hexo и Hugo — мультитаб, CodeMirror 6, front-matter YAML/TOML, живой предпросмотр Markdown/KaTeX/Mermaid, ИИ-помощник, локальный предпросмотр и деплой",
+ "f": [
+  "HexoEditor (zhuzhuyule/HexoEditor) — бесплатное приложение с открытым кодом (лицензия в репозитории): «Desktop writing workbench for Hexo and Hugo blogs» — открыть папку блога, писать статьи, управлять картинками, пользоваться ИИ, смотреть локальный предпросмотр и публиковать.",
+  "Возможности (по README): несколько вкладок на одном экземпляре CodeMirror 6 с сохранением прокрутки и выделения; панель front-matter YAML (---) и TOML (+++) с двусторонней синхронизацией; живой предпросмотр Markdown, KaTeX, Mermaid, подсветка кода, списки задач, кэш по документу, синхронная прокрутка; ИИ-помощник с учётом движка блога, тегов темы и рубрик сайта (предпросмотр диффа, запись только после подтверждения); автообнаружение локальных агентов и мультиаккаунтный ACP; горячие клавиши.",
+  "HexoEditor_2.0.0_x64-setup.exe (2.0.0, 6,75 МБ, Windows 10/11 x64). README и интерфейс на китайском языке; права администратора не нужны; интернет нужен только для ИИ-функций и деплоя; локальный предпросмотр и деплой работают с вашей установленной площадкой Hexo или Hugo."
+ ],
+ "g": [
+  "Скачайте HexoEditor_2.0.0_x64-setup.exe со страницы релизов GitHub (zhuzhuyule/HexoEditor) и установите.",
+  "Запустите HexoEditor и откройте папку вашего блога Hexo или Hugo (source/_posts).",
+  "Создайте или откройте статью во вкладке; заполните front-matter в верхней панели (YAML --- или TOML +++).",
+  "Пишите текст с живым предпросмотром Markdown, KaTeX и Mermaid справа; вставляйте изображения через панель управления картинками.",
+  "Для ИИ-помощника настройте агента (ACP) в параметрах — изменения применяются только после подтверждения диффа.",
+  "Сохраните статью (Ctrl+S), проверьте локальный предпросмотр и выполните деплой из меню."
+ ],
+ "es": "HexoEditor: a desktop writing workbench for Hexo and Hugo blogs — multi-tab, CodeMirror 6, YAML/TOML front-matter, live Markdown/KaTeX/Mermaid preview, AI assistant, local preview and deploy",
+ "ef": [
+  "HexoEditor (zhuzhuyule/HexoEditor) is a free open-source (licence in repo) app: Desktop writing workbench for Hexo and Hugo blogs — open the blog folder, write articles, manage images, use AI, preview locally and deploy.",
+  "Features (per README): multiple tabs on a single CodeMirror 6 instance preserving scroll and selection; a YAML (---) and TOML (+++) front-matter bar with two-way sync; live preview of Markdown, KaTeX, Mermaid, code highlighting, task lists, per-document cache, scroll sync; a site-aware AI writing assistant (blog engine, theme tags, site category vocabulary; diff preview, writes only after confirmation); local agent auto-discovery and multi-account ACP config; hotkeys.",
+  "HexoEditor_2.0.0_x64-setup.exe (2.0.0, 6.75 MB, Windows 10/11 x64). README and UI are in Chinese; no admin rights; internet only for AI features and deploy; local preview and deploy work with your installed Hexo or Hugo site."
+ ],
+ "eg": [
+  "Download HexoEditor_2.0.0_x64-setup.exe from the GitHub releases page (zhuzhuyule/HexoEditor) and install it.",
+  "Launch HexoEditor and open your Hexo or Hugo blog folder (source/_posts).",
+  "Create or open an article in a tab; fill in the front-matter in the top bar (YAML --- or TOML +++).",
+  "Write the text with live Markdown, KaTeX and Mermaid preview on the right; insert images via the image management panel.",
+  "For the AI assistant configure an agent (ACP) in the settings: changes are applied only after you confirm the diff.",
+  "Save the article (Ctrl+S), check the local preview and deploy from the menu."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый (2+ ядра)",
+  "ram": "512 МБ (рекомендуется 1 ГБ)",
+  "disk": "150 МБ + место под блог",
+  "extra": "Установленный Hexo или Hugo для предпросмотра и деплоя; интернет для ИИ-функций; права администратора не нужны; интерфейс китайский",
+  "cpuEn": "Any x86-compatible (2+ cores)",
+  "ramEn": "512 MB (1 GB recommended)",
+  "diskEn": "150 MB + room for the blog",
+  "extraEn": "Installed Hexo or Hugo for preview and deploy; internet for AI features; no admin rights; Chinese UI"
+ },
+ "shot": {"action": "keep"}
+},
+"839": {
+ "s": "AgentRQ: диспетчер задач для ИИ-агентов и людей — визуальная доска задач, планирование (дата запуска или повторяющийся цикл), работа моделей через MCP; карточка — демон agentrqd",
+ "f": [
+  "AgentRQ (agentrq/agentrq) — бесплатный инструмент с открытым кодом (лицензия в репозитории): «Task manager/orchestrator for AI agents» — рабочее пространство, где люди и агенты работают бок о бок.",
+  "Возможности (по README): MCP-сервер — модели (например, Claude) видят состояние рабочего пространства; визуальная доска задач; планирование: дата запуска или периодичность (15 минут, час, день, неделя, свои дни), фоновый поллер тикает раз в минуту; агенты берут назначенные задачи, обновляют статусы, запрашивают разрешения и общаются; демо: Claude Code, Codex, Cursor и Antigravity строят одну фичу в четырёх рабочих пространствах.",
+  "agentrqd_windows_amd64.exe (0.32.0, 8,33 МБ, Windows 10/11 x64 — бинарник демона agentrqd). Нужна модель или агент с поддержкой MCP; права администратора не нужны; интерфейс английский (есть китайский README)."
+ ],
+ "g": [
+  "Скачайте agentrqd_windows_amd64.exe со страницы релизов GitHub (agentrq/agentrq).",
+  "Запустите демон agentrqd в терминале и дождитесь старта локального сервера и доски задач.",
+  "Откройте интерфейс доски задач (адрес и порт смотрите в выводе демона или README).",
+  "Создайте задачи и при необходимости настройте расписание (дата запуска или повторяющийся цикл).",
+  "Подключите вашего агента (Claude Code, Codex и др.) к MCP-серверу AgentRQ по инструкции README.",
+  "Следите за выполнением на доске: агенты сами берут задачи, обновляют статусы, запрашивают разрешения и общаются."
+ ],
+ "es": "AgentRQ: a task manager for AI agents and humans — visual task board, scheduling (launch date or recurring cadence), models work through MCP; this card is the agentrqd daemon",
+ "ef": [
+  "AgentRQ (agentrq/agentrq) is a free open-source (licence in repo) tool: Task manager/orchestrator for AI agents — a workspace where humans and agents work side by side.",
+  "Features (per README): an MCP server so models (for example Claude) see the workspace state; a visual task board; scheduling: a launch date or a recurring cadence (15 minutes, hourly, daily, weekly, custom days), with a background poller ticking every minute; agents pull assigned tasks, update statuses, request permissions and communicate; demo: Claude Code, Codex, Cursor and Antigravity build one feature across four workspaces.",
+  "agentrqd_windows_amd64.exe (0.32.0, 8.33 MB, Windows 10/11 x64, the agentrqd daemon binary). Requires a model or agent with MCP support; no admin rights; English UI (a Chinese README exists)."
+ ],
+ "eg": [
+  "Download agentrqd_windows_amd64.exe from the GitHub releases page (agentrq/agentrq).",
+  "Run the agentrqd daemon in a terminal and wait for the local server and task board to start.",
+  "Open the task board UI (the address and port are shown in the daemon output or README).",
+  "Create tasks and configure schedules if needed (launch date or recurring cadence).",
+  "Connect your agent (Claude Code, Codex etc.) to the AgentRQ MCP server as described in the README.",
+  "Watch progress on the board: agents pull tasks, update statuses, request permissions and communicate."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (рекомендуется 512 МБ)",
+  "disk": "100 МБ свободного места",
+  "extra": "ИИ-агент или модель с поддержкой MCP (Claude Code, Codex и др.); права администратора не нужны; интерфейс английский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (512 MB recommended)",
+  "diskEn": "100 MB free space",
+  "extraEn": "An AI agent or model with MCP support (Claude Code, Codex etc.); no admin rights; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"840": {
+ "s": "RepoZ: удобная навигация по локальным git-репозиториям — виджет в Проводнике и расширения командной строки: список репозиториев с текущей веткой и статусом, быстрый переход в Проводник, git-клиент и терминал",
+ "f": [
+  "RepoZ (awaescher/RepoZ) — бесплатный инструмент с открытым кодом (лицензия в репозитории): «Zero-conf git repository hub for Windows» — хаб git-репозиториев с расширениями для Проводника Windows и командной строки.",
+  "Возможности (по README): использует git-репозитории на вашей машине для навигационного виджета; обзор репозиториев с текущей веткой и кратким статусом, ярлыки (Проводник, git-клиенты, терминал); сам наполняется при сканировании; не конкурирует с git-клиентами; установка через choco install repoz.",
+  "RepoZ.5.5.Setup.exe (5.5, 42,2 МБ, Windows 10/11 x64). Права администратора нужны только для установки; интернет не нужен; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте RepoZ.5.5.Setup.exe со страницы релизов GitHub (awaescher/RepoZ) и запустите установщик.",
+  "Завершите установку; RepoZ сам просканирует репозитории на диске и будет обновляться при появлении новых.",
+  "Откройте Проводник — в папках появится виджет RepoZ со списком репозиториев.",
+  "Щёлкните по репозиторию: видны текущая ветка и краткий статус.",
+  "Используйте ярлыки для быстрого перехода в Проводник, git-клиент или терминал.",
+  "Для установки на других ПК через пакетный менеджер: choco install repoz."
+ ],
+ "es": "RepoZ: handy navigation across local git repositories — a Windows Explorer widget and CLI add-ons: a repository list with current branch and short status, quick jumps to Explorer, git client and terminal",
+ "ef": [
+  "RepoZ (awaescher/RepoZ) is a free open-source (licence in repo) tool: Zero-conf git repository hub for Windows — a git repository hub with Windows Explorer and command-line enhancements.",
+  "Features (per README): uses the git repositories on your machine for a navigation widget; a repository overview with the current branch and short status, shortcuts (Explorer, git clients, terminal); it populates itself while scanning; it does not compete with git clients; install via choco install repoz.",
+  "RepoZ.5.5.Setup.exe (5.5, 42.2 MB, Windows 10/11 x64). Admin rights are needed only for installation; no internet needed; English UI."
+ ],
+ "eg": [
+  "Download RepoZ.5.5.Setup.exe from the GitHub releases page (awaescher/RepoZ) and run the installer.",
+  "Finish the installation: RepoZ scans the repositories on your disks and updates when new ones appear.",
+  "Open Explorer: the RepoZ widget with the repository list appears in folders.",
+  "Click a repository to see its current branch and short status.",
+  "Use the shortcuts to jump to Explorer, a git client or a terminal.",
+  "To install on other PCs via the package manager: choco install repoz."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "200 МБ (рекомендуется 512 МБ)",
+  "disk": "100 МБ свободного места",
+  "extra": "git-репозитории на диске; права администратора для установки; интернет не нужен; интерфейс английский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "200 MB (512 MB recommended)",
+  "diskEn": "100 MB free space",
+  "extraEn": "Git repositories on disk; admin rights for installation; no internet needed; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"841": {
+ "s": "SynchronousAudioRouter: аудиодрайвер Windows для маршрутизации звука приложений в DAW — все виртуальные потоки синхронизированы с физическим аудиоинтерфейсом, неограниченные виртуальные устройства, правила для приложений",
+ "f": [
+  "SynchronousAudioRouter (eiz/SynchronousAudioRouter) — бесплатный аудиодрайвер с открытым кодом (лицензия в репозитории) для Windows: маршрутизация звука приложений через DAW.",
+  "Возможности (по README): все виртуальные потоки синхронизированы с физическим аудиоинтерфейсом (снижает дрейф клоков и недобор буфера); неограниченное число виртуальных устройств с произвольными именами; переопределение устройства по умолчанию для приложений по регулярным выражениям (например, все игры из папки steamapps на конкретное устройство).",
+  "SynchronousAudioRouter-0.14.0.433-x64.msi (0.14.0, 2,5 МБ, Windows 10/11 x64). Это драйвер (MSI): нужны права администратора и, возможно, перезагрузка; после установки появится панель управления SAR; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте SynchronousAudioRouter-0.14.0.433-x64.msi со страницы релизов GitHub (eiz/SynchronousAudioRouter).",
+  "Запустите установщик от имени администратора и завершите установку драйвера; при запросе перезагрузите ПК.",
+  "Откройте панель управления Synchronous Audio Router (из меню «Пуск»).",
+  "Создайте виртуальное устройство с нужным именем и привяжите его к физическому аудиоинтерфейсу.",
+  "В DAW выберите это устройство; при необходимости добавьте правила для приложений (регулярные выражения на путь к exe).",
+  "Проверьте маршрутизацию звука; для удаления используйте «Установленные приложения» от имени администратора."
+ ],
+ "es": "SynchronousAudioRouter: a Windows audio driver for routing app audio into a DAW — all virtual streams are synchronised to the physical audio interface, unlimited virtual devices, per-app rules",
+ "ef": [
+  "SynchronousAudioRouter (eiz/SynchronousAudioRouter) is a free open-source (licence in repo) audio driver for Windows: routing app audio through a DAW.",
+  "Features (per README): all virtual streams are synchronised to the physical audio interface (reducing clock drift and buffer underruns); unlimited virtual devices with custom names; per-app override of the default audio device via regex rules (for example all games from the steamapps folder to a specific endpoint).",
+  "SynchronousAudioRouter-0.14.0.433-x64.msi (0.14.0, 2.5 MB, Windows 10/11 x64). This is a driver (MSI): admin rights are needed and a reboot may follow; the SAR control panel appears after installation; English UI."
+ ],
+ "eg": [
+  "Download SynchronousAudioRouter-0.14.0.433-x64.msi from the GitHub releases page (eiz/SynchronousAudioRouter).",
+  "Run the installer as administrator and finish the driver installation; reboot if prompted.",
+  "Open the Synchronous Audio Router control panel from the Start menu.",
+  "Create a virtual device with the name you want and bind it to the physical audio interface.",
+  "Select this device in your DAW; add per-app rules if needed (regular expressions on the exe path).",
+  "Check audio routing; to remove the driver use Installed apps as administrator."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ свободной памяти",
+  "disk": "20 МБ свободного места",
+  "extra": "Аудиоинтерфейс и DAW; драйвер MSI ставится с правами администратора, возможна перезагрузка; интерфейс английский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB of free memory",
+  "diskEn": "20 MB free space",
+  "extraEn": "Audio interface and a DAW; the MSI driver needs admin rights and a reboot may follow; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"842": {
+ "s": "WakeOnLAN: включение удалённых ПК по сети (Wake-on-LAN), ping, выключение и спящий режим Windows — расписание, выбор сетевого интерфейса, командная строка и GUI, трей и диагностика WOL-пакетов",
+ "f": [
+  "WakeOnLAN (basildane/WakeOnLAN) — бесплатная утилита с открытым кодом (лицензия в репозитории): WOL, ping и выключение удалённых ПК; страница проекта wol.aquilatech.com.",
+  "Возможности (по README): будить удалённые машины; выключать, усыплять и переводить в гибернацию Windows-машины; расписание включений и выключений; настраиваемый сетевой интерфейс для WOL-пакетов; командная строка и графический интерфейс; выключение Linux-машин скриптом; сворачивание в трей и автозапуск; диагностический инструмент показывает входящие WOL-пакеты.",
+  "WakeOnLAN_2.12.4.0.exe (2.12.4, 7,01 МБ, Windows 10/11 x64). Права администратора не нужны (кроме настройки брандмауэра и сетевых параметров); на целевых ПК должна быть включена функция Wake-on-LAN в BIOS/UEFI и сетевой карте; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте WakeOnLAN_2.12.4.0.exe со страницы релизов GitHub (basildane/WakeOnLAN) и запустите — установка не требуется.",
+  "На целевой машине включите Wake-on-LAN в BIOS/UEFI и свойствах сетевой карты.",
+  "Добавьте хост: имя, MAC-адрес, при необходимости IP для ping и выключения.",
+  "Выберите сетевой интерфейс, через который отправлять WOL-пакеты (например, для другой подсети).",
+  "Нажмите кнопку включения или настройте расписание; для выключения Windows-машины укажите учётные данные в настройках хоста (по README).",
+  "Для диагностики используйте инструмент просмотра входящих WOL-пакетов; сверните программу в трей и включите автозапуск."
+ ],
+ "es": "WakeOnLAN: wake remote PCs over the network (Wake-on-LAN), ping, shut down and sleep Windows machines — schedules, NIC selection, command line and GUI, tray and WOL packet diagnostics",
+ "ef": [
+  "WakeOnLAN (basildane/WakeOnLAN) is a free open-source (licence in repo) utility: WOL, ping and shutdown of remote PCs; project page wol.aquilatech.com.",
+  "Features (per README): wake remote machines; shut down, sleep and hibernate Windows machines; scheduled wake-ups and shutdowns; a configurable network interface for WOL packets; command line and GUI; shutdown of Linux machines via a script; minimise to tray and autostart; a troubleshooting tool shows incoming WOL packets.",
+  "WakeOnLAN_2.12.4.0.exe (2.12.4, 7.01 MB, Windows 10/11 x64). No admin rights (except for firewall and network settings); Wake-on-LAN must be enabled on the target PCs in BIOS/UEFI and the NIC; English UI."
+ ],
+ "eg": [
+  "Download WakeOnLAN_2.12.4.0.exe from the GitHub releases page (basildane/WakeOnLAN) and run it — no installation needed.",
+  "On the target machine enable Wake-on-LAN in BIOS/UEFI and the network adapter properties.",
+  "Add a host: name, MAC address and optionally an IP for ping and shutdown.",
+  "Pick the network interface used to send WOL packets (for example for another subnet).",
+  "Press the wake button or set up a schedule; to shut down a Windows machine enter its credentials in the host settings (per README).",
+  "For diagnostics use the incoming WOL packet viewer; minimise to tray and enable autostart."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "100 МБ (рекомендуется 256 МБ)",
+  "disk": "50 МБ свободного места",
+  "extra": "Включённый Wake-on-LAN на целевых ПК (BIOS/UEFI и сетевая карта); права администратора не нужны; интерфейс английский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "100 MB (256 MB recommended)",
+  "diskEn": "50 MB free space",
+  "extraEn": "Wake-on-LAN enabled on the target PCs (BIOS/UEFI and NIC); no admin rights; English UI"
+ },
+ "shot": {"action": "keep"}
+}
+}

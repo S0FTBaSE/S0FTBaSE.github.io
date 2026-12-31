@@ -1,0 +1,362 @@
+{
+"1103": {
+ "s": "Wireless Network Watcher 2.45 (NirSoft): маленькая бесплатная утилита, которая сканирует беспроводную сеть и показывает список подключённых устройств с IP- и MAC-адресами, именами и производителями, а также уведомляет о появлении новых клиентов; 0,5 МБ",
+ "f": [
+  "Wireless Network Watcher от NirSoft — компактная утилита без установки (работает из папки), которая сканирует вашу беспроводную сеть и выводит список всех устройств, подключённых к Wi-Fi: смартфонов, ноутбуков, ТВ-приставок, камер и IoT-гаджетов. Удобна, когда нужно быстро понять, кто «висит» на вашем роутере.",
+  "Возможности: отображение IP-адреса, MAC-адреса, имени устройства, производителя (по базе MAC-префиксов), устройства с именем вашего ПК, сортировка и поиск по столбцам, уведомления при появлении нового устройства (звук, всплывающее окно или запись в журнал), запуск по расписанию и периодическое сканирование, экспорт списка в HTML/XML/CSV/текст, копирование в буфер обмена, настройка диапазона IP-адресов и сетевого адаптера.",
+  "Лицензия и нюансы: бесплатная утилита (NirSoft, nirsoft.net), в каталоге архив wnetwatcher-x64.zip с официального сайта (для 64-битной Windows). Программа работает через ARP-таблицу и видит в основном устройства, которые уже обменивались данными с вашим ПК, поэтому стоит включить периодическое сканирование. Интерфейс на английском; не требует установки и прав администратора для базового запуска."
+ ],
+ "g": [
+  "Распакуйте скачанный wnetwatcher-x64.zip в любую папку и запустите WNetWatcher.exe.",
+  "При первом запуске программа предложит выбрать сетевой адаптер — остановитесь на подключённом к Wi-Fi.",
+  "Нажмите F5 или «File → Rescan» (или F6 в новых версиях) — список устройств обновится.",
+  "Щёлкните по строке устройства, чтобы увидеть подробности; отсортируйте по производителю или IP.",
+  "Для оповещений откройте «Options → Beep On New Device» или «Show New Devices Notification».",
+  "Включите периодическое сканирование: «Options → Auto Rescan → Every 30 seconds».",
+  "Сохраните список: «View → HTML Report» или «File → Save As» в CSV/XML."
+ ],
+ "es": "Wireless Network Watcher 2.45 (NirSoft): a tiny free tool that scans the wireless network and lists connected devices with IP and MAC addresses, names and manufacturers, alerting about new clients; 0.5 MB",
+ "ef": [
+  "Wireless Network Watcher by NirSoft is a compact no-install utility (runs from a folder) that scans your wireless network and lists every device connected to Wi-Fi: phones, laptops, TV boxes, cameras and IoT gadgets. Handy when you need to see who is sitting on your router.",
+  "Features: IP address, MAC address, device name, manufacturer (from MAC prefixes), your own PC highlighted, sorting and search by column, alerts on new devices (beep, pop-up or log entry), scheduled and periodic scans, export to HTML/XML/CSV/text, clipboard copy, custom IP range and adapter selection.",
+  "Licence and caveats: freeware (NirSoft, nirsoft.net); the catalog ships wnetwatcher-x64.zip from the official site (for 64-bit Windows). The tool works through the ARP table and mostly sees devices that already exchanged data with your PC, so enable periodic scanning. The UI is in English; no installation and no admin rights needed for basic use."
+ ],
+ "eg": [
+  "Unpack the downloaded wnetwatcher-x64.zip and run WNetWatcher.exe.",
+  "On first launch pick the network adapter — choose the one connected to Wi-Fi.",
+  "Press F5 or File → Rescan — the device list refreshes.",
+  "Click a device row for details; sort by manufacturer or IP.",
+  "For alerts open Options → Beep On New Device or Show New Devices Notification.",
+  "Enable periodic scanning: Options → Auto Rescan → Every 30 seconds.",
+  "Save the list: View → HTML Report or File → Save As to CSV/XML."
+ ],
+ "spec": {
+  "os": "Windows XP, Vista, 7, 8, 8.1, 10, 11",
+  "bit": "x64 (есть x86-сборка для 32-битных Windows)",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 64 МБ",
+  "disk": "Менее 1 МБ (работает без установки)",
+  "extra": "Wi-Fi-адаптер или подключение к беспроводной сети; бесплатно; интерфейс на английском",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "64 MB or more",
+  "diskEn": "Less than 1 MB (no installation)",
+  "extraEn": "A Wi-Fi adapter or a wireless network connection; free; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"1104": {
+ "s": "MyPublicWiFi 30.1: превращает ноутбук с Wi-Fi в бесплатную точку доступа — раздаёт интернет другим устройствам, ведёт учёт трафика и посещённых адресов, может блокировать нежелательные ресурсы и файрволить клиентов; бесплатно для личного использования; 4,7 МБ",
+ "f": [
+  "MyPublicWiFi (разработка MyPublicWiFi.com) превращает компьютер с Windows в точку доступа Wi-Fi: один клик — и ноутбук раздаёт интернет смартфонам, планшетам, ТВ-приставкам и другим устройствам. Особенно удобно в гостинице, кафе или офисе, где есть только проводной Ethernet или платный Wi-Fi на одно устройство.",
+  "Возможности: создание точки доступа (SSID и пароль WPA2), раздача интернета с Ethernet, Wi-Fi, 3G/4G-модема, выбор сетевого адаптера, встроенный файрвол для клиентов (блокировка портов и сайтов по списку), журналирование посещённых URL и объёма трафика, статистика по клиентам в реальном времени, ограничение доступа по MAC-адресам, работа в фоне и запуск при старте системы.",
+  "Лицензия и нюансы: программа бесплатна для личного и некоммерческого использования; для коммерческого применения (кафе, отели) предусмотрена платная лицензия. Нужен Wi-Fi-адаптер с поддержкой размещённой сети (Hosted Network) — большинство современных карт подходят, но не все. Версия в каталоге — 30.1 (файл MyPublicWiFi.exe с зеркала SoftPortal); поддерживаются Windows 7–11; интерфейс на английском."
+ ],
+ "g": [
+  "Запустите скачанный MyPublicWiFi.exe от имени администратора и установите программу.",
+  "Перейдите на вкладку «Settings»: задайте имя сети (Network Name/SSID), пароль (Password), выберите сетевой адаптер Wi-Fi и адаптер с интернетом.",
+  "При необходимости отметьте «Enable Internet Sharing» и «Enable Firewall»; выберите, что раздавать.",
+  "Перейдите на вкладку «Clients» или нажмите «Start Hotspot» — точка доступа запустится.",
+  "Подключите телефон к созданной сети и введите заданный пароль.",
+  "На вкладке «Clients» проверьте, что клиент получил IP и трафик идёт; при блокировке добавьте сайт или порт в правила файрвола.",
+  "Для остановки нажмите «Stop Hotspot»; при ошибке адаптера обновите драйвер Wi-Fi или проверьте, что служба «Общий доступ к подключению» включена."
+ ],
+ "es": "MyPublicWiFi 30.1: turns a Wi-Fi laptop into a free hotspot — shares internet with other devices, logs traffic and visited addresses, blocks unwanted resources and firewalls clients; free for personal use; 4.7 MB",
+ "ef": [
+  "MyPublicWiFi (by MyPublicWiFi.com) turns a Windows PC into a Wi-Fi access point: one click and the laptop shares internet with phones, tablets, TV boxes and other devices. Especially handy in a hotel, cafe or office with only wired Ethernet or a paid single-device Wi-Fi.",
+  "Features: creating an access point (SSID and WPA2 password), sharing Ethernet, Wi-Fi or a 3G/4G modem, adapter selection, a built-in firewall for clients (blocking ports and sites from a list), logging of visited URLs and traffic volume, real-time per-client statistics, MAC filtering, background operation and autostart.",
+  "Licence and caveats: free for personal and non-commercial use; commercial use (cafes, hotels) requires a paid licence. A Wi-Fi adapter must support a hosted network — most modern cards do, but not all. The catalog version is 30.1 (file MyPublicWiFi.exe from a SoftPortal mirror); Windows 7–11 are supported; the UI is in English."
+ ],
+ "eg": [
+  "Run the downloaded MyPublicWiFi.exe as administrator and install.",
+  "Open the Settings tab: set the network name (SSID), password, Wi-Fi adapter and the adapter with internet.",
+  "Optionally tick Enable Internet Sharing and Enable Firewall and choose what to share.",
+  "Go to the Clients tab or click Start Hotspot — the access point starts.",
+  "Connect a phone to the new network and enter the password.",
+  "On the Clients tab confirm the client got an IP and traffic flows; to block a site or port add a firewall rule.",
+  "Click Stop Hotspot to stop; if the adapter fails update the Wi-Fi driver or check the Internet Connection Sharing service."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x86 и x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 512 МБ",
+  "disk": "Около 30 МБ",
+  "extra": "Wi-Fi-адаптер с поддержкой Hosted Network; права администратора; бесплатно для личного использования, коммерческая лицензия платная",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "512 MB or more",
+  "diskEn": "About 30 MB",
+  "extraEn": "A Wi-Fi adapter supporting Hosted Network; administrator rights; free for personal use, commercial licence paid"
+ },
+ "shot": {"action": "keep"}
+},
+"1105": {
+ "s": "Connectify 2021.0.1.40136: программа для создания точки доступа Wi-Fi из компьютера с Windows — раздаёт интернет (в том числе с VPN и мобильного модема), объединяет подключения и управляет клиентами сети; бесплатная версия с ограничениями, Hotspot MAX — платная; 10,6 МБ",
+ "f": [
+  "Connectify (Connectify Inc.) — одна из первых и самых популярных программ для превращения ПК с Windows в Wi-Fi-роутер: она создаёт виртуальную точку доступа через встроенный адаптер и раздаёт интернет другим устройствам. В отличие от стандартного «Мобильного хот-спота» Windows умеет делиться VPN-соединением, 3G/4G-модемом и гибко настраивать сеть.",
+  "Возможности: создание точки доступа с собственным именем и паролем (WPA2), раздача любого подключения (Ethernet, Wi-Fi, VPN, мобильный интернет), выбор режима WPA2/WPA3 в новых версиях, контроль клиентов и блокировка устройств, мониторинг скорости и трафика, «повторитель» Wi-Fi (Wi-Fi Repeater) для расширения покрытия, «приёмник» (Wi-Fi Receiver) для подключения к слабому сигналу, брандмауэр и приоритизация трафика — в платной редакции.",
+  "Лицензия и нюансы: программа условно-бесплатная: бесплатная редакция Connectify Hotspot Free позволяет раздавать обычный интернет, но ограничена в скорости/функциях и содержит рекламу; раздача VPN/мобильного соединения, приоритизация и часть возможностей доступны в платной Hotspot MAX. Версия в каталоге — 2021.0.1.40136 (файл ConnectifyInstaller.exe с зеркала SoftPortal) — старая, но распространённая; актуальные сборки выходят на connectify.me. Поддерживаются Windows 7–11; интерфейс на английском."
+ ],
+ "g": [
+  "Запустите скачанный ConnectifyInstaller.exe от имени администратора и установите программу (потребуется перезагрузка).",
+  "Запустите Connectify: при первом старте нажмите «Get Started», при желании выберите бесплатную редакцию Hotspot Free.",
+  "В поле «Hotspot Name» задайте имя сети и в «Password» — пароль не короче 8 символов.",
+  "В списке «Shared Connection» выберите интернет-подключение (Ethernet, Wi-Fi или VPN).",
+  "Убедитесь, что в «Internet to Share» выбран нужный адаптер, и нажмите «Start Hotspot».",
+  "Подключите клиентов к новой сети; на вкладке «Clients» смотрите список устройств, их трафик и блокируйте лишние.",
+  "Для расширения покрытия включите «Wi-Fi Repeater» (в платных редакциях); для остановки нажмите «Stop Hotspot»."
+ ],
+ "es": "Connectify 2021.0.1.40136: a tool that turns a Windows PC into a Wi-Fi hotspot — shares internet (including VPN and mobile modem), combines connections and manages network clients; free edition with limits, Hotspot MAX paid; 10.6 MB",
+ "ef": [
+  "Connectify (Connectify Inc.) is one of the earliest and most popular tools for turning a Windows PC into a Wi-Fi router: it creates a virtual access point through the built-in adapter and shares internet with other devices. Unlike the stock Windows Mobile hotspot it can share a VPN or 3G/4G modem and tune the network flexibly.",
+  "Features: creating an access point with its own name and password (WPA2), sharing any connection (Ethernet, Wi-Fi, VPN, mobile internet), WPA2/WPA3 mode in newer builds, client control and device blocking, speed and traffic monitoring, Wi-Fi Repeater to extend coverage, Wi-Fi Receiver to connect to a weak signal, firewall and traffic prioritisation in the paid edition.",
+  "Licence and caveats: shareware — Connectify Hotspot Free shares basic internet with speed/feature limits and ads; sharing VPN/mobile connections, prioritisation and extra features need paid Hotspot MAX. The catalog version is 2021.0.1.40136 (file ConnectifyInstaller.exe from a SoftPortal mirror) — an older but widespread build; current builds live on connectify.me. Windows 7–11 supported; English UI."
+ ],
+ "eg": [
+  "Run the downloaded ConnectifyInstaller.exe as administrator and install (a reboot is required).",
+  "Launch Connectify: click Get Started on first run and pick the free Hotspot Free edition if you want.",
+  "Set the Hotspot Name and enter a password of at least 8 characters in Password.",
+  "Pick the internet connection (Ethernet, Wi-Fi or VPN) in the Shared Connection list.",
+  "Make sure the right adapter is chosen in Internet to Share and click Start Hotspot.",
+  "Connect clients to the new network; the Clients tab shows devices, traffic and lets you block them.",
+  "To extend coverage enable Wi-Fi Repeater (paid editions); click Stop Hotspot to stop."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x86 и x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 512 МБ",
+  "disk": "Около 100 МБ",
+  "extra": "Wi-Fi-адаптер; права администратора; перезагрузка после установки; бесплатная редакция ограничена, Hotspot MAX — платная",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "512 MB or more",
+  "diskEn": "About 100 MB",
+  "extraEn": "A Wi-Fi adapter; administrator rights; a reboot after install; the free edition is limited, Hotspot MAX is paid"
+ },
+ "shot": {"action": "keep"}
+},
+"1106": {
+ "s": "NetLimiter Pro 5.3.29.0 (Locktime Software): инструмент контроля сетевого трафика — ограничивает скорость для отдельных приложений и соединений, следит за статистикой, приоритизирует трафик и фильтрует пакеты; платная Pro (пробный период), есть бесплатная Lite; 20,6 МБ",
+ "f": [
+  "NetLimiter от чешской Locktime Software — мощный инструмент управления трафиком Windows: он показывает, какие программы и соединения прямо сейчас потребляют интернет, и позволяет ограничивать скорость скачивания и отдачи для каждой программы, процесса или конкретного соединения с точностью до килобайт в секунду.",
+  "Возможности: мониторинг трафика в реальном времени по приложениям, соединениям и пользователям, лимиты скорости (download/upload) для правил, приоритеты трафика, планировщик правил по времени, статистика и графики за период (день, неделя, месяц), учёт трафика по зонам/приложениям, файрвол на основе фильтров (в Pro), блокировка соединений, удалённое управление через сеть, журналирование и оповещения.",
+  "Лицензия и нюансы: NetLimiter Pro — платная программа с пробным периодом (обычно 28 дней) и ограничением по времени; бесплатная редакция Lite умеет только просматривать трафик в реальном времени, а лимиты и статистика доступны в Pro (есть редакция Lite Plus). Версия в каталоге — 5.3.29.0 (файл netlimiter-5.3.29.0.exe с зеркала SoftPortal); поддерживаются Windows 7–11 (x64), драйвер требует прав администратора; интерфейс на английском и других языках."
+ ],
+ "g": [
+  "Запустите скачанный netlimiter-5.3.29.0.exe и установите программу (потребуется драйвер и перезагрузка).",
+  "При первом запуске начните пробный период Pro; в главном окне появится список процессов с их скоростью.",
+  "Найдите нужное приложение в списке (например, торрент-клиент или браузер).",
+  "Щёлкните по приложению и включите галочку «Limit» рядом с «Download» и/или «Upload», задав лимит (например, 500 КБ/с).",
+  "Чтобы ограничить только часть соединений, раскройте приложение и задайте правило для конкретного соединения.",
+  "Проверьте результат в столбцах «Download rate» и «Upload rate»; при желании задайте планировщик правил (режимы по дням/часам).",
+  "Для статистики откройте «View → Statistics» и выберите приложение или период."
+ ],
+ "es": "NetLimiter Pro 5.3.29.0 (Locktime Software): a network traffic control tool — limits speed per app and connection, tracks statistics, prioritises traffic and filters packets; paid Pro (trial), free Lite exists; 20.6 MB",
+ "ef": [
+  "NetLimiter by Czech Locktime Software is a powerful Windows traffic manager: it shows which programs and connections are using the internet right now and lets you cap download and upload speed for each app, process or connection down to kilobytes per second.",
+  "Features: real-time traffic monitoring per application, connection and user; speed limits (download/upload) for rules; traffic priorities; time-based rule scheduler; long-term statistics and graphs (day, week, month); quota accounting; filter-based firewall (Pro); connection blocking; remote management over the network; logging and alerts.",
+  "Licence and caveats: NetLimiter Pro is paid with a trial period (usually 28 days); the free Lite edition only monitors traffic in real time, while limits and statistics need Pro (Lite Plus exists too). The catalog version is 5.3.29.0 (file netlimiter-5.3.29.0.exe from a SoftPortal mirror); Windows 7–11 (x64) supported, the driver needs admin rights; English and other languages."
+ ],
+ "eg": [
+  "Run the downloaded netlimiter-5.3.29.0.exe and install (a driver and reboot are needed).",
+  "On first launch start the Pro trial; the main window lists processes with their speeds.",
+  "Find the app you want to throttle (a torrent client or a browser, for example).",
+  "Click the app and tick Limit next to Download and/or Upload, setting a value (e.g. 500 KB/s).",
+  "To limit only some connections expand the app and add a rule for a specific connection.",
+  "Check Download rate and Upload rate columns; optionally set a rule schedule by day/hour.",
+  "For statistics open View → Statistics and pick the app or period."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 256 МБ",
+  "disk": "Около 100 МБ",
+  "extra": "Права администратора; перезагрузка после установки драйвера; Pro — платная с пробным периодом, Lite бесплатна",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "256 MB or more",
+  "diskEn": "About 100 MB",
+  "extraEn": "Administrator rights; a reboot after driver install; Pro is paid with a trial, Lite is free"
+ },
+ "shot": {"action": "keep"}
+},
+"1107": {
+ "s": "BitComet 2.23: лёгкий и быстрый BitTorrent-клиент с поддержкой HTTP/FTP-загрузок, планировщиком, встроенным браузером для поиска раздач и воспроизведением видео по мере загрузки; бесплатно; 36,2 МБ",
+ "f": [
+  "BitComet — один из старейших и популярных BitTorrent-клиентов для Windows: качает торренты через DHT, трекеры и Magnet-ссылки, поддерживает протоколы BitTorrent, HTTP и FTP, а также воспроизводит видео прямо во время загрузки и умеет искать раздачи через встроенный браузер и поиск.",
+  "Возможности: скачивание и раздача торрентов, менять приоритеты и скорость, планировщик заданий, ограничение скорости (глобальное и на задачу), режим «невидимки» (VIP-ускорение за плату), проигрыватель видео в окне программы, предпросмотр медиафайлов до окончания загрузки, встроенный поиск по торрент-сайтам, поддержка длительного сидирования, работа с прокси, удалённый доступ через веб-интерфейс, а также загрузка по HTTP/FTP и загрузка видео с сайтов.",
+  "Лицензия и нюансы: программа бесплатная (freeware, bitcomet.com), закрытый исходный код; в установщике встречаются предложения дополнительного ПО — снимайте лишние галочки. Есть платный «VIP» (ускорение, удалённое управление без ограничений), но основной функционал бесплатен. Версия в каталоге — 2.23 (официальная ссылка bitcomet.com, файл BitComet_2.23_setup.exe); поддерживаются Windows 7–11; интерфейс на многих языках, включая русский."
+ ],
+ "g": [
+  "Запустите скачанный BitComet_2.23_setup.exe и установите программу, сняв лишние галочки предложений.",
+  "При первом запуске выберите язык и укажите папку для загрузок и папку для недокачанных файлов.",
+  "Чтобы скачать торрент, нажмите «Файл → Открыть» и выберите .torrent или просто откройте Magnet-ссылку или ссылку ed2k.",
+  "В окне задачи выберите файлы, которые нужно качать, и папку сохранения, затем нажмите «OK».",
+  "Для ограничения скорости откройте «Настройки → Опции → Соединение» и задайте глобальные лимиты.",
+  "Включите планировщик: «Настройки → Планировщик» — ограничить скорость по расписанию.",
+  "Чтобы смотреть видео во время загрузки, щёлкните задачу правой кнопкой → «Предпросмотр» (или двойной щелчок)."
+ ],
+ "es": "BitComet 2.23: a light and fast BitTorrent client with HTTP/FTP downloads, a scheduler, a built-in browser for finding torrents and video playback while downloading; free; 36.2 MB",
+ "ef": [
+  "BitComet is one of the oldest and most popular BitTorrent clients for Windows: it downloads torrents via DHT, trackers and Magnet links, supports BitTorrent, HTTP and FTP, plays video while downloading and can search torrents through a built-in browser and search.",
+  "Features: torrent download and seeding, per-task priorities and speeds, a task scheduler, global and per-task speed limits, a VIP acceleration mode (paid), a built-in video player, media preview before download completes, built-in search across torrent sites, long-term seeding, proxy support, remote web access, plus HTTP/FTP downloads and web video downloads.",
+  "Licence and caveats: freeware (bitcomet.com), closed source; the installer shows offers for extra software — untick them. A paid VIP tier exists (acceleration, unlimited remote control), but the core is free. The catalog version is 2.23 (official bitcomet.com link, file BitComet_2.23_setup.exe); Windows 7–11 supported; many UI languages including Russian."
+ ],
+ "eg": [
+  "Run the downloaded BitComet_2.23_setup.exe and install, unticking offer checkboxes.",
+  "On first launch pick the language and set the download and unfinished folders.",
+  "To download a torrent click File → Open and pick the .torrent, or just open a Magnet link.",
+  "In the task window tick the files to download, choose the folder and click OK.",
+  "For speed limits open Options → Connection and set global limits.",
+  "Enable the scheduler: Options → Scheduler to limit speed on a timetable.",
+  "To watch video while downloading, right-click the task → Preview (or double-click)."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x86 и x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 256 МБ",
+  "disk": "Около 100 МБ плюс место под загрузки",
+  "extra": "Доступ в интернет; права администратора для установки; бесплатно; в установщике снимайте лишние предложения",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "256 MB or more",
+  "diskEn": "About 100 MB plus space for downloads",
+  "extraEn": "Internet access; administrator rights for installation; free; untick extra offers in the installer"
+ },
+ "shot": {"action": "keep"}
+},
+"1108": {
+ "s": "uTorrent Web 1.3.0 (Rainberry/BitTorrent): веб-версия торрент-клиента — качает и воспроизводит видео прямо в окне браузера, не требуя отдельной программы для просмотра; бесплатно, с рекламой; 1,7 МБ",
+ "f": [
+  "uTorrent Web — официальная веб-редакция популярного торрент-клиента от Rainberry (BitTorrent Inc.): лёгкий установщик ставит локальный компонент, а управление идёт через окно браузера. Главная фишка — потоковое воспроизведение видео прямо во время загрузки, без ожидания полного скачивания и без сторонних плееров.",
+  "Возможности: скачивание торрентов и Magnet-ссылок, воспроизведение видео в браузере по мере загрузки, список активных и завершённых загрузок, поиск раздач, ограничение скорости и выбор папки загрузок, поддержка фильмов, сериалов, музыки и других файлов, работа через веб-интерфейс на localhost (доступен с любого устройства в сети), автоматическая работа в фоне. Установщик весит около 1,7 МБ.",
+  "Лицензия и нюансы: программа бесплатная, но показывает рекламу (в том числе видеообъявления) и может предлагать установить партнёрское ПО; закрытый исходный код. Это не классический uTorrent для рабочего стола (3.x), а его «браузерная» версия — для полноценного сидирования и тонких настроек лучше подходит qBittorrent или Transmission. Версия в каталоге — 1.3.0 (файл utweb_installer.exe с зеркала SoftPortal); поддерживаются Windows 7–11; интерфейс на русском."
+ ],
+ "g": [
+  "Запустите скачанный utweb_installer.exe, согласитесь с лицензией и установите uTorrent Web (снимайте галочки дополнительных предложений).",
+  "После установки откроется браузер с веб-интерфейсом — примите соглашение и создайте локальную учётную запись, если предложат.",
+  "Чтобы начать загрузку, нажмите «+» («Добавить торрент») и укажите .torrent, Magnet-ссылку или вставьте URL.",
+  "Выберите папку загрузок и при необходимости отметьте «Начать воспроизведение после добавления».",
+  "Для просмотра видео нажмите «Play» рядом с торрентом — ролик откроется в браузере и будет буферизоваться по мере скачивания.",
+  "Настройте скорость в «Настройки → Скорость» (ограничение отдачи/загрузки).",
+  "Для доступа с телефона включите веб-доступ в настройках и введите показанный адрес в браузере другого устройства."
+ ],
+ "es": "uTorrent Web 1.3.0 (Rainberry/BitTorrent): a web edition of the torrent client — downloads and plays video right in the browser window without a separate player; free with ads; 1.7 MB",
+ "ef": [
+  "uTorrent Web is the official web edition of the popular torrent client from Rainberry (BitTorrent Inc.): a tiny installer puts in a local component, and you control it through a browser window. Its highlight is streaming playback while downloading, without waiting for completion or extra players.",
+  "Features: torrent and Magnet downloads, in-browser video playback as data arrives, active and finished lists, torrent search, speed limits and download folder selection, support for movies, series, music and other files, a localhost web UI accessible from devices on the network and background operation. The installer is about 1.7 MB.",
+  "Licence and caveats: free but ad-supported (video ads included) and may offer partner software; closed source. It is not the classic desktop uTorrent 3.x — for full seeding and fine tuning qBittorrent or Transmission fit better. The catalog version is 1.3.0 (file utweb_installer.exe from a SoftPortal mirror); Windows 7–11 supported; Russian UI."
+ ],
+ "eg": [
+  "Run the downloaded utweb_installer.exe, accept the licence and install (untick extra offers).",
+  "A browser opens with the web UI — accept the agreement and create a local account if asked.",
+  "To start downloading click + (Add torrent) and supply a .torrent, a Magnet link or a URL.",
+  "Pick the download folder and optionally tick Play after adding.",
+  "To watch, click Play next to the torrent — the video opens in the browser and buffers as it downloads.",
+  "Set speed limits under Settings → Speed (upload/download).",
+  "For phone access enable web access in settings and type the shown address in another device's browser."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x86 и x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 512 МБ",
+  "disk": "Около 100 МБ плюс место под загрузки",
+  "extra": "Современный браузер (Chrome, Firefox, Edge); доступ в интернет; бесплатно с рекламой",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "512 MB or more",
+  "diskEn": "About 100 MB plus space for downloads",
+  "extraEn": "A modern browser (Chrome, Firefox, Edge); internet access; free with ads"
+ },
+ "shot": {"action": "keep"}
+},
+"1109": {
+ "s": "eMule 0.50a: классический клиент сети eDonkey2000 для обмена файлами — докачка, очередь, система кредитов и поиск по множеству серверов и сети Kad; бесплатно (GPL); 3,2 МБ",
+ "f": [
+  "eMule — культовый клиент одноранговой сети eDonkey2000: обмен файлами идёт напрямую между пользователями через серверы и децентрализованную сеть Kad. Файлы ищутся по названию и хешу, поддерживается докачка после разрыва соединения, очередь загрузок и система кредитов (отдал больше — быстрее качаешь).",
+  "Возможности: поиск по серверам и Kad, скачивание по ссылкам ed2k, очередь и приоритеты загрузок, докачка, ограничение скорости и числа соединений, система кредитов (community), категории загрузок, фильтры IP (защита от «анти-пиров»), встроенный чат и IRC, статистика, планировщик, поддержка больших файлов (до 4 ГБ и более в новых сборках), работа с прокси и сетевыми портами.",
+  "Лицензия и нюансы: программа бесплатная с открытым исходным кодом (GPL, SourceForge). Официальная версия 0.50a вышла ещё в 2010 году и давно не обновляется; сообщество развивает форки (например, eMule Community), а файлы в сети часто имеют низкую доступность — скачивать стоит только живые раздачи. Версия в каталоге — 0.50a (файл eMule0.50a-Installer.exe с зеркала SoftPortal); Windows XP–11; для загрузок нужен «высокий ID» — открытые порты TCP/UDP на роутере."
+ ],
+ "g": [
+  "Запустите скачанный eMule0.50a-Installer.exe и установите eMule (выберите папку для загрузок и порт).",
+  "При первом запуске пройдите мастер настройки и включите сеть Kad.",
+  "На вкладке «Серверы» обновите список серверов и подключитесь к надёжному; для поиска по сети вкладку «Поиск» используйте вместе с Kad.",
+  "Чтобы скачать файл, вставьте ссылку ed2k в поле «Прямая ссылка» и нажмите «Загрузить».",
+  "На вкладке «Передачи» следите за очередью; при необходимости повысьте приоритет файла.",
+  "Для «высокого ID» пробросьте порты TCP/UDP, указанные в «Настройки → Соединение», на роутере и в брандмауэре Windows.",
+  "Отключите ненужные фильтры и настройте ограничения скорости в «Настройки → Соединение»."
+ ],
+ "es": "eMule 0.50a: the classic eDonkey2000 network client — downloads resume, queues, a credit system and search across many servers and the Kad network; free (GPL); 3.2 MB",
+ "ef": [
+  "eMule is the iconic client of the eDonkey2000 peer-to-peer network: files are exchanged directly between users via servers and the decentralised Kad network. Files are found by name and hash; resume after broken connections, download queues and a credit system (upload more, download faster) are supported.",
+  "Features: server and Kad search, ed2k link downloads, queues and download priorities, resume, speed and connection limits, credits (community), download categories, IP filters against anti-p2p, built-in chat and IRC, statistics, a scheduler, large files in newer builds, proxy and port settings.",
+  "Licence and caveats: free and open source (GPL, SourceForge). The official 0.50a dates back to 2010 and is no longer updated; the community maintains forks (e.g. eMule Community) and files on the network often have low availability — download only live releases. The catalog version is 0.50a (file eMule0.50a-Installer.exe from a SoftPortal mirror); Windows XP–11; a High ID needs open TCP/UDP ports on your router."
+ ],
+ "eg": [
+  "Run the downloaded eMule0.50a-Installer.exe and install eMule (pick the download folder and port).",
+  "On first launch complete the setup wizard and enable the Kad network.",
+  "On the Servers tab refresh the server list and connect to a reliable one; use Kad together with the Search tab.",
+  "To download a file paste its ed2k link into Direct link and click Download.",
+  "Watch the queue on the Transfers tab; raise the file priority if needed.",
+  "For a High ID forward the TCP/UDP ports shown under Options → Connection on your router and in Windows Firewall.",
+  "Turn off unneeded filters and set speed limits in Options → Connection."
+ ],
+ "spec": {
+  "os": "Windows XP, Vista, 7, 8, 8.1, 10, 11",
+  "bit": "x86 (работает и в 64-битной Windows)",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 256 МБ",
+  "disk": "Около 50 МБ плюс место под загрузки",
+  "extra": "Доступ в интернет; проброшенные порты TCP/UDP для высокого ID; бесплатно (GPL); сборка устаревшая, файлы в сети могут быть недоступны",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "256 MB or more",
+  "diskEn": "About 50 MB plus space for downloads",
+  "extraEn": "Internet access; forwarded TCP/UDP ports for a High ID; free (GPL); the build is old and files may be unavailable"
+ },
+ "shot": {"action": "keep"}
+},
+"1110": {
+ "s": "TeamSpeak 3 3.6.2 (TeamSpeak Systems): клиент голосового общения для геймеров и команд — низкая задержка звука, каналы, права доступа, высокое качество связи (Opus) и минимальная нагрузка; бесплатно; 107,8 МБ",
+ "f": [
+  "TeamSpeak 3 — классический голосовой клиент для геймеров и команд: подключается к серверам TeamSpeak и обеспечивает связь с задержкой в десятки миллисекунд при очень скромном потреблении ресурсов. В отличие от Discord, серверы обычно разворачивают сами команды или арендуют у хостинг-провайдеров, что даёт полный контроль над качеством и приватностью.",
+  "Возможности: голосовые каналы с иерархией и правами доступа, неограниченное число каналов на сервере (лицензия бесплатна до 32 слотов), высококачественный кодек Opus и регулировка битрейта, шумоподавление и автоусиление микрофона, звуковые уведомления и «пинги» (poke), текстовая панель, запись разговоров, плагины и скины, оверлей в играх (требуется плагин), передача файлов в канал, поддержка горячих клавиш и наушников с гарнитурой.",
+  "Лицензия и нюансы: клиент бесплатный (TeamSpeak Systems GmbH, teamspeak.com); сервер TeamSpeak 3 тоже можно поставить бесплатно (лицензия на 32 слота, для больших команд — платная лицензия или аренда). Версия в каталоге — 3.6.2 (официальная ссылка teamspeak-services.com, файл TeamSpeak3-Client-win64-3.6.2.exe, 64-битный); поддерживаются Windows 7–11; интерфейс на русском. Для общения нужны микрофон или гарнитура."
+ ],
+ "g": [
+  "Запустите скачанный TeamSpeak3-Client-win64-3.6.2.exe и установите клиент.",
+  "При первом запуске примите лицензию и проверьте звук в мастере: выберите устройства ввода/вывода и микрофон.",
+  "Нажмите «Соединение → Соединиться», введите адрес сервера (IP или домен), порт (по умолчанию 9987) и свой ник.",
+  "Войдите на сервер и выберите канал; при необходимости нажмите «Занять канал».",
+  "Для проверки микрофона откройте «Настройки → Настройки звука» и нажмите «Тест микрофона».",
+  "При желании включите горячую клавишу на «кнопке разговора» или режим голосовой активации.",
+  "Для переговоров в игре установите плагин оверлея из «Настройки → Плагины»; для записи включите «Инструменты → Запись»."
+ ],
+ "es": "TeamSpeak 3 3.6.2 (TeamSpeak Systems): a voice chat client for gamers and teams — low latency, channels, permissions, high-quality Opus audio and minimal load; free; 107.8 MB",
+ "ef": [
+  "TeamSpeak 3 is the classic voice client for gamers and teams: it connects to TeamSpeak servers and delivers tens-of-milliseconds latency with very low resource usage. Unlike Discord, servers are usually self-hosted or rented, giving full control over quality and privacy.",
+  "Features: voice channels with hierarchy and permissions, unlimited server channels (free licence up to 32 slots), high-quality Opus codec with adjustable bitrate, noise suppression and mic gain, sound notifications and pokes, a text panel, call recording, plugins and skins, an in-game overlay (plugin needed), channel file transfer, hotkeys and headset support.",
+  "Licence and caveats: the client is free (TeamSpeak Systems GmbH, teamspeak.com); the TeamSpeak 3 server is also free to self-host (32-slot licence; larger communities need a paid licence or rental). The catalog version is 3.6.2 (official teamspeak-services.com link, file TeamSpeak3-Client-win64-3.6.2.exe, 64-bit); Windows 7–11 supported; Russian UI. A microphone or headset is required."
+ ],
+ "eg": [
+  "Run the downloaded TeamSpeak3-Client-win64-3.6.2.exe and install.",
+  "On first launch accept the licence and run the audio setup: pick input/output devices and microphone.",
+  "Click Connections → Connect, enter the server address (IP or domain), port (default 9987) and your nickname.",
+  "Join the server and pick a channel; click Join Channel if needed.",
+  "To test the mic open Settings → Audio Settings and click Test microphone.",
+  "Optionally set a push-to-talk hotkey or voice activation mode.",
+  "For in-game chat install the overlay plugin under Settings → Plugins; to record open Tools → Record."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 256 МБ",
+  "disk": "Около 250 МБ",
+  "extra": "Микрофон или гарнитура; доступ в интернет и адрес сервера TeamSpeak; клиент бесплатный, сервер также можно поднять бесплатно",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "256 MB or more",
+  "diskEn": "About 250 MB",
+  "extraEn": "A microphone or headset; internet access and a TeamSpeak server address; the client is free and the server can be hosted free"
+ },
+ "shot": {"action": "keep"}
+}
+}

@@ -1,0 +1,362 @@
+{
+"1135": {
+ "s": "Equalizer APO 1.4.2: бесплатный системный эквалайзер и звуковой процессор на уровне драйвера — десятки полос, фильтры, предусиление, задержки, плагины и конфигурационные файлы для тонкой настройки звука во всех приложениях; открытый исходный код (GPL); 9,8 МБ",
+ "f": [
+  "Equalizer APO (Audio Processing Object) — бесплатный эквалайзер, работающий на уровне аудиодрайвера Windows: он встраивается в цепочку обработки звука выбранного устройства воспроизведения, поэтому эквалайзер и эффекты автоматически применяются ко всем программам — плеерам, браузерам, играм, видеозвонкам. По гибкости его сравнивают с профессиональными DSP-процессорами.",
+  "Возможности: неограниченное число полос эквалайзера (пиковые, полочные, ФВЧ/ФНЧ, полосовые, Notch-фильтры), графический параметрический эквалайзер в редакторе, предусиление для компенсации перегрузки, задержки и фазировка (для многоканальных систем), динамическая обработка (компрессор, лимитер — через плагины), поддержка VST-плагинов (через VSTPlugin), отдельные конфигурации для разных устройств и приложений, импорт измеренных кривых, конфигурация обычным текстовым файлом config.txt, управление через ярлыки и горячие клавиши, интеграция с бесплатным сообществом пресетов (AutoEQ для наушников).",
+  "Лицензия и нюансы: программа бесплатная с открытым исходным кодом (GPL, проект на SourceForge, автор Jonas Thedering); в каталоге файл EqualizerAPO-x86-1.4.2.exe (установщик работает и на 64-битной Windows, но для 64-битных приложений может понадобиться x64-сборка с официального сайта). При установке нужно отметить устройство воспроизведения и перезагрузить компьютер; настройка через текстовый файл неудобна новичкам — для графического интерфейса используют стороннюю программу Peace (бесплатную). Поддерживаются Windows 7–11; русифицированного интерфейса нет."
+ ],
+ "g": [
+  "Запустите скачанный EqualizerAPO-x86-1.4.2.exe от имени администратора и примите лицензию.",
+  "На шаге выбора устройств отметьте галочкой колонки/наушники, для которых нужен эквалайзер (можно несколько).",
+  "Завершите установку и перезагрузите компьютер — без перезагрузки APO не активируется.",
+  "Откройте через «Пуск» папку установки (обычно C:\\Program Files\\EqualizerAPO) и запустите редактор «Configuration Editor» (или файл config.txt).",
+  "Добавьте полосы: кнопка «+» → «Add filter → Peak» или Folk Shelf, укажите частоту, добротность и усиление в дБ; при подъёме ВЧ и НЧ уменьшите предусиление (Preamp), например −6 дБ.",
+  "Включите Enable в редакторе и сохраните; проверьте звук в плеере — если звук пропал, отключите APO кнопкой в окне установки.",
+  "Для готовых пресетов для наушников скачайте кривые AutoEQ и вставьте их содержимое в config.txt; для графического управления поставьте Peace."
+ ],
+ "es": "Equalizer APO 1.4.2: a free system equaliser and audio processor at driver level — dozens of bands, filters, preamp, delays, plugins and config files to tune sound in every app; open source (GPL); 9.8 MB",
+ "ef": [
+  "Equalizer APO (Audio Processing Object) is a free equaliser working at the Windows audio driver level: it hooks into the processing chain of a chosen playback device, so the EQ and effects automatically apply to all programs — players, browsers, games, video calls. Its flexibility is often compared to professional DSP processors.",
+  "Features: unlimited EQ bands (peak, shelf, high/low-pass, band-pass, notch), a graphical parametric editor, a preamp to avoid clipping, delays and phase (for multi-channel rigs), dynamic processing via plugins (compressor, limiter), VST plugin support (through VSTPlugin), per-device and per-app configurations, import of measured curves, plain-text config.txt configuration, shortcut and hotkey control, and integration with the AutoEQ headphone preset community.",
+  "Licence and caveats: free and open source (GPL, SourceForge project by Jonas Thedering); the catalog file is EqualizerAPO-x86-1.4.2.exe (the installer works on 64-bit Windows too, but 64-bit apps may need the x64 build from the official site). Setup asks you to tick playback devices and reboot; editing a text file is unfriendly for beginners, so many use the free Peace GUI front-end. Windows 7–11 supported; no Russian UI."
+ ],
+ "eg": [
+  "Run the downloaded EqualizerAPO-x86-1.4.2.exe as administrator and accept the licence.",
+  "On the device page tick the speakers/headphones to equalise (several allowed).",
+  "Finish setup and reboot — APO does not activate before a restart.",
+  "Open the install folder from Start (usually C:\\Program Files\\EqualizerAPO) and launch Configuration Editor (or config.txt).",
+  "Add bands with + → Add filter → Peak or Folk Shelf, set frequency, Q and gain in dB; when boosting lows and highs lower Preamp (e.g. −6 dB).",
+  "Tick Enable in the editor and save; test in a player — if sound disappears disable APO with the Configurator button.",
+  "For headphone presets grab AutoEQ curves and paste them into config.txt; for a GUI install Peace."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x86 (в каталоге); для 64-битных приложений — x64-сборка с сайта",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 256 МБ",
+  "disk": "Около 20 МБ",
+  "extra": "Права администратора; перезагрузка после установки; звуковая карта; бесплатно (GPL-2.0); интерфейс на английском",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "256 MB or more",
+  "diskEn": "About 20 MB",
+  "extraEn": "Administrator rights; a reboot after setup; a sound card; free (GPL-2.0); English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"1136": {
+ "s": "GoldWave 7.09 (GoldWave Inc.): аудиоредактор для записи, монтажа и обработки звука — шумоподавление, эффекты, спектральный анализ, пакетная обработка и конвертация в популярные форматы; пробная версия с ограничениями, полная — платная; 15,0 МБ",
+ "f": [
+  "GoldWave — один из старейших аудиоредакторов для Windows от канадской GoldWave Inc.: позволяет записывать звук с микрофона, линейного входа, интернет-радио и виртуальных источников, редактировать записи с точностью до сэмпла, применять шумоподавление, эффекты и анализировать спектр, а затем конвертировать в нужный формат.",
+  "Возможности: запись с любого источника, в том числе «What U Hear»/стериомикс, многодорожечный монтаж, выделение и редактирование с нулевых переходов, шумоподавление (Noise Reduction), анализ спектра и частот, десятки эффектов (компрессор, реверберация, эхо, фланжер, эквалайзер, нормализация, изменение темпа и высоты без потери качества), реставрация старых записей, визуальные «Sound Windows» (спектрограммы), пакетная обработка (Batch Processing) с конвертацией в MP3, WAV, FLAC, OGG, WMA, AIFF, поддержка плагинов LAME, создание звонков и подкастов, диалог «Выразить» (функция Expression Evaluation) для вычислений над звуком.",
+  "Лицензия и нюансы: программа условно-бесплатная: пробная версия (InstallGoldWave709.exe с зеркала SoftPortal) позволяет оценить все функции, но ограничена количеством операций за сеанс/сохранением, для полноценной работы нужна платная лицензия (обычно одна покупка с бесплатными обновлениями в пределах версии). Версия 7.09 — актуальная ветка 7.x; поддерживаются Windows 7–11 (x86 и x64); интерфейс на английском (есть русские переводы от сообщества)."
+ ],
+ "g": [
+  "Запустите скачанный InstallGoldWave709.exe и установите GoldWave; при первом запуске выберите «Trial» (пробную версию).",
+  "Запишите звук: «File → New» или «File → Record», выберите устройство ввода и нажмите красную кнопку записи.",
+  "Выделите область мышью для обрезки («Edit → Trim» или Del), копирования или вставки.",
+  "Для шумоподавления: выделите участок с шумом, «Effects → Noise Reduction → Get Noise Profile», затем выделите весь файл и «Apply».",
+  "Примените эффекты: «Effects → Amplitude → Volume/Normalize» или «Time → Resample/Pitch» для изменения высоты/темпа.",
+  "Для пакетной обработки откройте «File → Batch Processing», добавьте файлы, выберите формат (MP3/WAV/FLAC) и папку вывода.",
+  "Сохраните файл: «File → Save As» и выберите формат; для MP3 укажите битрейт и параметры в окне кодирования."
+ ],
+ "es": "GoldWave 7.09 (GoldWave Inc.): an audio editor for recording, editing and processing sound — noise reduction, effects, spectrum analysis, batch processing and conversion to popular formats; limited trial, full version paid; 15.0 MB",
+ "ef": [
+  "GoldWave is one of the oldest Windows audio editors by Canadian GoldWave Inc.: it records from a microphone, line-in, internet radio and virtual sources, edits recordings to the sample, applies noise reduction, effects and spectrum analysis, then converts to the needed format.",
+  "Features: recording from any source including What U Hear/Stereo Mix, multi-track editing, zero-crossing selections, Noise Reduction, spectrum and frequency analysis, dozens of effects (compressor, reverb, echo, flanger, equaliser, normalisation, tempo/pitch change), restoration of old recordings, spectrogram Sound Windows, Batch Processing with conversion to MP3, WAV, FLAC, OGG, WMA, AIFF, LAME plugin support, ringtones and podcasts and an Expression Evaluation dialog for math on audio.",
+  "Licence and caveats: shareware — the trial (InstallGoldWave709.exe from a SoftPortal mirror) lets you evaluate everything but limits commands per session and saving; full use needs a paid licence (usually one purchase with free updates within the major version). Version 7.09 is the current 7.x branch; Windows 7–11 supported (x86 and x64); English UI (community Russian translations exist)."
+ ],
+ "eg": [
+  "Run the downloaded InstallGoldWave709.exe and install; on first launch choose Trial.",
+  "Record: File → New or File → Record, pick the input device and press the red record button.",
+  "Drag to select a region, then Edit → Trim (or Del), copy or paste.",
+  "For noise reduction: select a noisy section, Effects → Noise Reduction → Get Noise Profile, then select the whole file and Apply.",
+  "Apply effects: Effects → Amplitude → Volume/Normalize or Time → Resample/Pitch for pitch and tempo.",
+  "For batch work open File → Batch Processing, add files, pick the output format (MP3/WAV/FLAC) and folder.",
+  "Save: File → Save As and pick a format; for MP3 set bitrate and options in the encoding dialog."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x86 и x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 512 МБ",
+  "disk": "Около 50 МБ",
+  "extra": "Звуковая карта; права администратора для установки; пробная версия с ограничениями, полная — платная",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "512 MB or more",
+  "diskEn": "About 50 MB",
+  "extraEn": "A sound card; administrator rights for installation; a limited trial, the full version is paid"
+ },
+ "shot": {"action": "keep"}
+},
+"1137": {
+ "s": "Magix Vegas Pro 23.0.0.302 (Magix Software): профессиональный видеоредактор — нелинейный монтаж, цветокоррекция, спецэффекты, многодорожечный звук и поддержка 4K; пробная версия, полная — по подписке или лицензии; 658,4 МБ",
+ "f": [
+  "Vegas Pro (ранее Sony Vegas) от немецкой Magix Software — профессиональная нелинейная монтажная система для Windows: хорошо известна видеооператорам, ютуберам и монтажёрам короткого метра за удобный таймлайн без дорожек, мощную работу со звуком и быструю цветокоррекцию. Подходит для роликов, рекламы, клипов, документальных проектов и многокамерного монтажа.",
+  "Возможности: нелинейный монтаж с неограниченным числом дорожек и вложенными таймлайнами, цветокоррекция и грейдинг (Color Grading с LUT, цветовые колёса, кривые, scopes), десятки эффектов и переходов, поддержка 4K и панорамного видео, многокамерное редактирование, «умные» инструменты (Smart Zoom, видеостабилизация, шумоподавление, HDR-цвет), мощная аудиочасть: многодорожечный звук, 5.1, эквалайзер, компрессор, шумоподавление, запись закадрового голоса, титры и текст, 3D-инструменты (в старых версиях), прокси-медиа, рендеринг в H.264/H.265/AVI/ProRes, плагины OFX и VST, интеграция с Boris FX, HitFilm, NewBlue.",
+  "Лицензия и нюансы: программа платная — в каталоге установщик VEGAS_Pro_23.0.0.302_x64.exe с зеркала SoftPortal (658,4 МБ), позволяющий поставить пробную версию (обычно 30 дней); постоянное использование — по подписке или бессрочной лицензии. Версия — 23.0.0.302; требуются Windows 10/11 (x64), от 8 ГБ ОЗУ (рекомендуется 16–32 ГБ) и видеокарта с поддержкой OpenCL/GPU; интерфейс на английском и других языках (русский — в новых сборках)."
+ ],
+ "g": [
+  "Запустите скачанный VEGAS_Pro_23.0.0.302_x64.exe, примите лицензию и установите программу (выберите «Trial» при первом запуске).",
+  "Создайте новый проект: «File → New», задайте разрешение, частоту кадров и формат (например, 1920×1080, 25p, 8-bit).",
+  "Импортируйте видео: «File → Import → Media» или перетащите файлы на таймлайн.",
+  "Обрежьте клипы, делая надрезы S или устанавливая курсор и нажимая S; используйте «Ripple» для сдвига соседних клипов.",
+  "Добавьте эффекты: откройте «Video FX» (окно Plug-In Manager) и перетащите нужный фильтр (Brightness and Contrast, Color Corrector) на клип.",
+  "Настройте звук: выделите аудиоклипы, откройте микшер (View → Mixer) и примените эквалайзер/компрессор; при необходимости запишите голос на новую дорожку.",
+  "Экспортируйте проект: «File → Render As», выберите формат (MAGIX AVC/AAC MP4 — 1080p/4K) и сохраните файл."
+ ],
+ "es": "Magix Vegas Pro 23.0.0.302 (Magix Software): a professional video editor — non-linear editing, colour grading, special effects, multi-track audio and 4K support; trial version, full use by subscription or licence; 658.4 MB",
+ "ef": [
+  "Vegas Pro (formerly Sony Vegas) by German Magix Software is a professional non-linear editing system for Windows: popular with videographers, YouTubers and shorts editors for its trackless timeline, strong audio tools and fast colour grading. It suits commercials, music videos, documentaries and multicam projects.",
+  "Features: non-linear editing with unlimited tracks and nested timelines, colour grading (LUTs, wheels, curves, scopes), dozens of effects and transitions, 4K and panoramic video, multicam editing, smart tools (Smart Zoom, stabilisation, noise reduction, HDR colour), deep audio: multi-track sound, 5.1, EQ, compressor, noise reduction, voice-over recording, titles and text, proxy media, rendering to H.264/H.265/AVI/ProRes, OFX and VST plugins, integration with Boris FX, HitFilm and NewBlue.",
+  "Licence and caveats: paid software — the catalog installer VEGAS_Pro_23.0.0.302_x64.exe from a SoftPortal mirror (658.4 MB) installs a trial (usually 30 days); continued use needs a subscription or perpetual licence. Version 23.0.0.302; Windows 10/11 required (x64), 8 GB RAM minimum (16–32 GB recommended) and an OpenCL/GPU-capable video card; English and other UI languages."
+ ],
+ "eg": [
+  "Run the downloaded VEGAS_Pro_23.0.0.302_x64.exe, accept the licence and install (pick Trial on first run).",
+  "Create a project: File → New and set resolution, frame rate and format (e.g. 1920×1080, 25p, 8-bit).",
+  "Import video: File → Import → Media or drag files onto the timeline.",
+  "Trim clips by pressing S at the cursor; use Ripple to shift neighbouring clips.",
+  "Add effects: open Video FX (Plug-In Manager) and drag a filter (Brightness and Contrast, Color Corrector) onto a clip.",
+  "Tune audio: select audio events, open View → Mixer and apply EQ/compressor; record voice-over on a new track if needed.",
+  "Export: File → Render As, pick a format (MAGIX AVC/AAC MP4 — 1080p/4K) and save."
+ ],
+ "spec": {
+  "os": "Windows 10, 11",
+  "bit": "x64",
+  "cpu": "Четырёхъядерный процессор с поддержкой AVX",
+  "ram": "От 8 ГБ (рекомендуется 16–32 ГБ)",
+  "disk": "Около 4 ГБ плюс место под медиа и кэш",
+  "extra": "Видеокарта с OpenCL/GPU-ускорением; права администратора; пробная версия, полная — по подписке или лицензии",
+  "cpuEn": "Quad-core CPU with AVX support",
+  "ramEn": "8 GB minimum (16–32 GB recommended)",
+  "diskEn": "About 4 GB plus space for media and cache",
+  "extraEn": "A video card with OpenCL/GPU acceleration; administrator rights; a trial, full use by subscription or licence"
+ },
+ "shot": {"action": "keep"}
+},
+"1138": {
+ "s": "Fraps 3.5.99 (Beepa): классическая утилита для геймеров — измеряет FPS, записывает видео из игр и делает скриншоты с минимальной нагрузкой; бесплатная версия с водяным знаком и ограничением записи, платная — без ограничений; 2,4 МБ",
+ "f": [
+  "Fraps от австралийской Beepa — легендарная программа для измерения производительности игр: она показывает счётчик FPS (кадров в секунду) в углу экрана, делает скриншоты по нажатию горячей клавиши и записывает видео из игр с минимальным влиянием на производительность. Долгие годы была стандартом для бенчмарков и игровых роликов.",
+  "Возможности: счётчик FPS в углу экрана (горячая клавиша F12 или своя), мониторинг FPS с записью в лог и построением графика, захват скриншотов (F10), запись видео с игры (F9) в кодеках без сжатия, YV12 или через внешний кодек (в платной версии), выбор режима захвата (полноэкранный/DirectX/OpenGL), выбор частоты кадров до 120 fps, захват звука (стереомикшер), воспроизведение записей встроенным плеером, минимальные требования к железу.",
+  "Лицензия и нюансы: программа условно-бесплатная — бесплатная версия ограничивает длину ролика (около 30 секунд) и ставит водяной знак Fraps.com на видео, снимается платной лицензией (одна покупка на несколько версий). Важно: Fraps давно не обновляется (версия 3.5.99 — последняя, 2013 год), и на Windows 10/11 возможны проблемы с записью в DirectX 11/12-играх и оверлеем; сегодня для тех же задач используют OBS Studio, MSI Afterburner (RivaTuner) и Game Bar. Версия в каталоге — 3.5.99 (файл 27_setup.exe с зеркала SoftPortal); поддерживаются Windows XP–10 (на 11 — с ограничениями), x86; интерфейс на английском."
+ ],
+ "g": [
+  "Запустите скачанный 27_setup.exe и установите Fraps (требуются права администратора).",
+  "Запустите Fraps; на вкладке General выберите папку для сохранения роликов и скриншотов.",
+  "На вкладке FPS выберите расположение счётчика FPS (угол экрана) и горячую клавишу (по умолчанию F12).",
+  "На вкладке Movies задайте горячую клавишу записи (F9), частоту кадров (обычно 30 или 60) и звук (рекомендуется Stereo Mix для захвата звука игры).",
+  "Запустите игру и нажмите F12 — в углу появится счётчик FPS; нажмите F9 для начала записи (появится красный счётчик).",
+  "Для скриншота нажмите F10; файлы сохранятся в папку из вкладки Screenshots.",
+  "Для остановки записи снова нажмите F9; если запись не идёт на Windows 10/11, запустите игру в оконном режиме или используйте OBS Studio."
+ ],
+ "es": "Fraps 3.5.99 (Beepa): a classic gamer utility — measures FPS, records game video and takes screenshots with minimal load; free version watermarked and time-limited, paid unlocks all; 2.4 MB",
+ "ef": [
+  "Fraps by Australian Beepa is a legendary game performance tool: it shows an FPS counter in the screen corner, takes hotkey screenshots and records game video with minimal performance impact. For years it was the standard for benchmarks and gameplay clips.",
+  "Features: FPS counter in a corner (F12 or custom hotkey), FPS monitoring with logging and graphs, screenshot capture (F10), game video recording (F9) in uncompressed or YV12 codecs or via an external codec (paid), capture modes (fullscreen/DirectX/OpenGL), frame rates up to 120 fps, audio capture (stereo mix), a built-in player and very low system requirements.",
+  "Licence and caveats: shareware — the free version limits recording length (about 30 seconds) and watermarks videos with Fraps.com; a paid licence (one purchase covering several versions) removes both. Important: Fraps is long unmaintained (3.5.99 is the last release, 2013) and Windows 10/11 may have issues capturing DirectX 11/12 games and the overlay; today OBS Studio, MSI Afterburner (RivaTuner) and Game Bar are used instead. The catalog version is 3.5.99 (file 27_setup.exe from a SoftPortal mirror); Windows XP–10 supported (Windows 11 with limits), x86; English UI."
+ ],
+ "eg": [
+  "Run the downloaded 27_setup.exe and install Fraps (admin rights needed).",
+  "Launch Fraps; on the General tab pick folders for movies and screenshots.",
+  "On the FPS tab choose the counter position (screen corner) and hotkey (F12 by default).",
+  "On the Movies tab set the record hotkey (F9), frame rate (usually 30 or 60) and audio (Stereo Mix to capture game sound).",
+  "Start the game and press F12 — the FPS counter appears; press F9 to start recording (a red counter shows).",
+  "Press F10 for a screenshot; files land in the Screenshots folder.",
+  "Press F9 again to stop; if recording fails on Windows 10/11 try windowed mode or use OBS Studio."
+ ],
+ "spec": {
+  "os": "Windows XP, Vista, 7, 8, 10 (на Windows 11 — с ограничениями)",
+  "bit": "x86",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 256 МБ",
+  "disk": "Около 20 МБ плюс место под записи",
+  "extra": "Права администратора; бесплатная версия ограничена (30 секунд и водяной знак), платная — без ограничений; программа давно не обновляется",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "256 MB or more",
+  "diskEn": "About 20 MB plus space for recordings",
+  "extraEn": "Administrator rights; the free version is limited (30 seconds and watermark), paid is unlimited; the program is long unmaintained"
+ },
+ "shot": {"action": "keep"}
+},
+"1139": {
+ "s": "XnView 2.52.7 (XnSoft): многофункциональный просмотрщик изображений с каталогизатором, конвертером, пакетной обработкой, слайд-шоу и созданием GIF/веб-галерей; бесплатно для личного использования, для коммерческого нужна лицензия; 21,3 МБ",
+ "f": [
+  "XnView от французской XnSoft (автор Пьер Гужле) — один из самых универсальных просмотрщиков изображений: он открывает более 500 форматов (JPEG, PNG, GIF, BMP, TIFF, RAW фотоаппаратов, PSD, WebP, HEIC и др.), умеет конвертировать, пакетно обрабатывать, каталогизировать и просто быстро просматривать огромные коллекции фото.",
+  "Возможности: просмотр в режиме эскизов, списка и полноэкранном, древовидный браузер папок, каталогизация с категориями, рейтингами и поиском по метаданным, пакетная обработка (изменение размера, поворот, переименование по маске, конвертация, водяные знаки), редактор с базовыми инструментами (обрезка, поворот, коррекция уровней, изменение размера), создание слайд-шоу и веб-галерей, скриншотов, генерация GIF из последовательностей, сравнение изображений, инструмент «Камера» для подключения сканера и фотоаппарата, смена обоев, работа с EXIF/IPTC, плагины, многоязычный интерфейс.",
+  "Лицензия и нюансы: бесплатно для частного (личного) использования; для коммерческого использования в организации требуется платная лицензия XnView (пожизненная, недорогая). В каталоге официальная ссылка download.xnview.com/XnView-win-full.exe — полный установщик XnView Classic 2.52.7 (32-битная ветка); для 64-битных систем и кроссплатформенности существует отдельная программа XnView MP на xnview.com. Поддерживаются Windows XP–11; интерфейс на русском (есть русификатор в установщике)."
+ ],
+ "g": [
+  "Запустите скачанный XnView-win-full.exe и установите XnView (выберите язык «Русский» в списке).",
+  "При первом запуске откройте нужную папку в левом дереве — эскизы появятся справа.",
+  "Для просмотра в полный экран выберите изображение и нажмите Enter или F11.",
+  "Для пакетной обработки выделите несколько файлов, нажмите «Сервис → Пакетная обработка», выберите операции (Resize, Rotate, Convert, Rename) и папку вывода.",
+  "Для конвертации в один формат используйте «Файл → Конвертировать».",
+  "Для создания слайд-шоу: выделите папку или файлы → «Сервис → Слайд-шоу».",
+  "Создайте веб-галерею: «Сервис → Веб-страница» и укажите шаблон; для каталогизации добавьте категории и рейтинги в режиме эскизов."
+ ],
+ "es": "XnView 2.52.7 (XnSoft): a versatile image viewer with a cataloguer, converter, batch processing, slideshows and GIF/web gallery creation; free for personal use, a licence is needed for commercial use; 21.3 MB",
+ "ef": [
+  "XnView by French XnSoft (by Pierre Gougelet) is one of the most versatile image viewers: it opens over 500 formats (JPEG, PNG, GIF, BMP, TIFF, camera RAW, PSD, WebP, HEIC and more) and can convert, batch-process, catalogue and quickly browse large photo collections.",
+  "Features: thumbnail, list and full-screen views, a folder tree browser, cataloguing with categories, ratings and metadata search, batch processing (resize, rotate, mask-based rename, convert, watermarks), an editor with basic tools (crop, rotate, levels, resize), slideshows and web galleries, screenshots, GIF creation from sequences, image comparison, a camera tool for scanners and cameras, wallpaper setting, EXIF/IPTC handling, plugins and a multi-language UI.",
+  "Licence and caveats: free for private (personal) use; commercial use in an organisation requires a paid XnView licence (perpetual, inexpensive). The catalog links to the official download.xnview.com/XnView-win-full.exe — the full installer of XnView Classic 2.52.7 (32-bit branch); for 64-bit systems and cross-platform there is a separate XnView MP on xnview.com. Windows XP–11 supported; Russian UI available in the installer."
+ ],
+ "eg": [
+  "Run the downloaded XnView-win-full.exe and install (pick Russian in the language list).",
+  "On first launch browse to a folder in the left tree — thumbnails appear on the right.",
+  "To view full screen select an image and press Enter or F11.",
+  "For batch work select several files, press Tools → Batch processing, pick operations (Resize, Rotate, Convert, Rename) and an output folder.",
+  "To convert to one format use File → Convert.",
+  "For a slideshow select a folder or files → Tools → Slideshow.",
+  "For a web gallery use Tools → Web page and pick a template; to catalogue add categories and ratings in thumbnail mode."
+ ],
+ "spec": {
+  "os": "Windows XP, Vista, 7, 8, 8.1, 10, 11",
+  "bit": "x86 (для x64 — XnView MP)",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 256 МБ",
+  "disk": "Около 100 МБ",
+  "extra": "Бесплатно для личного использования, для коммерческого — лицензия; права администратора для установки",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "256 MB or more",
+  "diskEn": "About 100 MB",
+  "extraEn": "Free for personal use, commercial use needs a licence; administrator rights for installation"
+ },
+ "shot": {"action": "keep"}
+},
+"1140": {
+ "s": "WinDjView 2.1: лёгкий просмотрщик файлов DJVU и DJV — плавное масштабирование, непрерывная прокрутка страниц, закладки, поиск по тексту, печать и экспорт; бесплатно (GPL), открытый исходный код; 2,8 МБ",
+ "f": [
+  "WinDjView — один из лучших бесплатных просмотрщиков формата DjVu (файлы .djvu и .djv), в котором распространяется большинство сканированных книг и документов: формат хранит изображения страниц в сжатом виде, а текст — отдельным слоем, поэтому книги занимают немного места и быстро открываются. WinDjView показывает их на Windows так же удобно, как PDF-читалка.",
+  "Возможности: плавное масштабирование (от 25% до 1000% и вписывание по ширине/странице), непрерывная прокрутка и режим двух страниц, навигация по страницам и по дереву документа (книжные закладки), поиск по тексту с подсветкой, экспорт страниц в BMP/PNG/JPEG/TIFF, печать всего документа или диапазона страниц, копирование текста и изображений, поворот и инверсия цветов (тёмный режим для чтения), панель миниатюр, полноэкранный режим, поддержка гиперссылок внутри документа, ассоциация с файлами .djvu/.djv, статистика документа.",
+  "Лицензия и нюансы: программа бесплатная с открытым исходным кодом (GPL, проект на SourceForge). Версия 2.1 — последняя официальная (вышла в 2014 году), проект давно не развивается, но на Windows 10/11 просмотрщик обычно работает; в каталоге файл WinDjView-2.1-Setup.exe с зеркала SoftPortal. Существует также платный WinDjView для Mac и кроссплатформенный DjView. Поддерживаются Windows XP–11 (x86); интерфейс на русском."
+ ],
+ "g": [
+  "Запустите скачанный WinDjView-2.1-Setup.exe и установите программу (язык интерфейса — русский).",
+  "Откройте документ: «Файл → Открыть» и выберите файл .djvu или .djv, либо перетащите его в окно.",
+  "Переключайтесь по страницам клавишами Page Up/Page Down или колёсиком мыши; для масштаба используйте «Вид → Масштаб» или Ctrl+колесо.",
+  "Откройте панель закладок: «Вид → Панель навигации → Закладки» — по ним можно переходить по разделам книги.",
+  "Для поиска текста нажмите Ctrl+F, введите слово и переходите по совпадениям; подсветка останется на странице.",
+  "Чтобы экспортировать страницы: «Файл → Экспорт» и выберите формат PNG/JPEG/BMP и диапазон.",
+  "Для печати книги нажмите Ctrl+P, выберите принтер и диапазон страниц; при желании включите инверсию цветов в «Вид → Инверсия»."
+ ],
+ "es": "WinDjView 2.1: a light viewer for DJVU and DJV files — smooth zooming, continuous page scrolling, bookmarks, text search, printing and export; free (GPL), open source; 2.8 MB",
+ "ef": [
+  "WinDjView is one of the best free viewers for the DjVu format (.djvu and .djv files), which carries most scanned books and documents: the format stores page images compressed and text as a separate layer, so books are small and open fast. WinDjView shows them on Windows as comfortably as a PDF reader.",
+  "Features: smooth zooming (25% to 1000% and fit width/page), continuous scrolling and two-page mode, page and document tree navigation (bookmarks), text search with highlighting, page export to BMP/PNG/JPEG/TIFF, printing the whole document or a page range, copying text and images, rotation and colour inversion (dark mode), thumbnails, full screen, in-document hyperlinks, .djvu/.djv file association and document statistics.",
+  "Licence and caveats: free and open source (GPL, SourceForge project). Version 2.1 is the last official release (2014); the project is dormant, yet the viewer normally works on Windows 10/11; the catalog file is WinDjView-2.1-Setup.exe from a SoftPortal mirror. There is also a paid WinDjView for Mac and cross-platform DjView. Windows XP–11 supported (x86); Russian UI."
+ ],
+ "eg": [
+  "Run the downloaded WinDjView-2.1-Setup.exe and install (Russian UI).",
+  "Open a document: File → Open and pick a .djvu or .djv file, or drag it into the window.",
+  "Move between pages with Page Up/Page Down or the mouse wheel; zoom via View → Zoom or Ctrl+wheel.",
+  "Open the bookmarks pane: View → Navigation panel → Bookmarks to jump around the book.",
+  "To search text press Ctrl+F, type a word and step through matches; highlighting stays on the page.",
+  "To export pages: File → Export, pick PNG/JPEG/BMP and a range.",
+  "To print press Ctrl+P, pick a printer and page range; for night reading enable View → Invert colours."
+ ],
+ "spec": {
+  "os": "Windows XP, Vista, 7, 8, 8.1, 10, 11",
+  "bit": "x86 (работает и в 64-битной Windows)",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 128 МБ",
+  "disk": "Около 10 МБ",
+  "extra": "Бесплатно (GPL); права администратора для установки; сборка 2.1 — последняя, давно не обновляется",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "128 MB or more",
+  "diskEn": "About 10 MB",
+  "extraEn": "Free (GPL); administrator rights for installation; 2.1 is the last build and is long unmaintained"
+ },
+ "shot": {"action": "keep"}
+},
+"1141": {
+ "s": "STDU Viewer 1.6.375: универсальная читалка документов — открывает PDF, DjVu, TIFF, FB2, CHM, EPUB, XPS, CBR и другие форматы в одном окне с закладками, поиском, миниатюрами и печатью; бесплатно для личного и образовательного использования; 2,5 МБ",
+ "f": [
+  "STDU Viewer — компактная программа-«швейцарский нож» для чтения документов: вместо того чтобы ставить отдельные читалки для PDF, DjVu, CHM, FB2 и TIFF, вы открываете всё в одном окне с единым интерфейсом. Особенно популярна у студентов и тех, кто много читает техническую литературу и справочники.",
+  "Возможности: поддержка PDF, DjVu, DJVU, TIFF, BMP, JPEG, GIF, PNG, TXT, FB2, TCR, CHM, EPUB, XPS/oxps, CBZ/CBR, MOBI, AZW и PDB; вкладки для нескольких документов, дерево закладок и оглавления, миниатюры страниц, поиск по тексту (включая поиск по нескольким файлам), масштабирование и поворот, режим двух страниц и разворота, полноэкранный режим, печать, экспорт страниц в изображения и текст, копирование, настройка шрифтов и цветовых схем для чтения, русский интерфейс.",
+  "Лицензия и нюансы: программа бесплатна для личного и образовательного использования; для коммерческого использования в организациях требуется платная лицензия (недорогая, на рабочие места). STDU Viewer давно не обновляется (версия 1.6.375 — последняя), но стабильно работает на Windows 10/11; в каталоге файл stduviewer.exe с зеркала SoftPortal (2,5 МБ); поддерживаются Windows XP–11 (x86); интерфейс на русском."
+ ],
+ "g": [
+  "Запустите скачанный stduviewer.exe и установите STDU Viewer.",
+  "Откройте документ: «Файл → Открыть» или перетащите PDF/DjVu/EPUB в окно программы.",
+  "Включите панель миниатюр или закладок на вкладке слева для навигации по документу.",
+  "Для поиска текста нажмите Ctrl+F, введите запрос; переходите по совпадениям кнопками «Далее/Назад».",
+  "Для удобного чтения настройте масштаб (вписать по ширине), режим двух страниц и цветовую схему в «Вид → Цвета страниц».",
+  "Открывайте несколько документов во вкладках: «Файл → Новая вкладка» или перетаскиванием.",
+  "Для печати нажмите Ctrl+P, для экспорта страниц — «Файл → Экспорт в изображение»."
+ ],
+ "es": "STDU Viewer 1.6.375: a universal document reader — opens PDF, DjVu, TIFF, FB2, CHM, EPUB, XPS, CBR and more in one window with bookmarks, search, thumbnails and printing; free for personal and educational use; 2.5 MB",
+ "ef": [
+  "STDU Viewer is a compact Swiss-army-knife reader: instead of installing separate readers for PDF, DjVu, CHM, FB2 and TIFF, you open everything in one window with a unified interface. It is especially popular with students and people who read a lot of technical literature and reference books.",
+  "Features: PDF, DjVu, TIFF, BMP, JPEG, GIF, PNG, TXT, FB2, TCR, CHM, EPUB, XPS/oxps, CBZ/CBR, MOBI, AZW and PDB support; tabs for several documents, bookmarks and contents trees, page thumbnails, text search (including across multiple files), zoom and rotation, two-page and spread modes, full screen, printing, page export to images and text, copying, font and colour scheme settings and a Russian UI.",
+  "Licence and caveats: free for personal and educational use; commercial use in organisations needs a paid licence (inexpensive, per seat). STDU Viewer is long unmaintained (1.6.375 is the last build) but runs stably on Windows 10/11; the catalog file is stduviewer.exe from a SoftPortal mirror (2.5 MB); Windows XP–11 supported (x86); Russian UI."
+ ],
+ "eg": [
+  "Run the downloaded stduviewer.exe and install STDU Viewer.",
+  "Open a document: File → Open or drag a PDF/DjVu/EPUB into the window.",
+  "Turn on the thumbnails or bookmarks pane on the left tab for navigation.",
+  "To search press Ctrl+F, type the query and step through matches with Next/Back.",
+  "For comfortable reading set zoom (fit width), two-page mode and colour schemes under View → Page colors.",
+  "Open several documents in tabs: File → New tab or by dragging.",
+  "To print press Ctrl+P; for page export use File → Export to image."
+ ],
+ "spec": {
+  "os": "Windows XP, Vista, 7, 8, 8.1, 10, 11",
+  "bit": "x86 (работает и в 64-битной Windows)",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 128 МБ",
+  "disk": "Около 15 МБ",
+  "extra": "Бесплатно для личного и образовательного использования, для коммерческого — платная лицензия; программа давно не обновляется",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "128 MB or more",
+  "diskEn": "About 15 MB",
+  "extraEn": "Free for personal and educational use, commercial use needs a paid licence; the program is long unmaintained"
+ },
+ "shot": {"action": "keep"}
+},
+"1142": {
+ "s": "JPEGView 1.3.46.0: очень быстрый и лёгкий просмотрщик изображений с минималистичным интерфейсом, базовым редактированием на лету, гистограммой и навигацией с клавиатуры; бесплатно, открытый исходный код; 4,2 МБ",
+ "f": [
+  "JPEGView — минималистичный и очень быстрый просмотрщик изображений с открытым исходным кодом (продолжение проекта JPEGView Дэвида Кляйнера): он открывает файлы мгновенно, показывает картинку на весь экран без лишних панелей и позволяет на ходу применять цветокоррекцию и фильтры, не сохраняя изменения, пока вы этого не захотите.",
+  "Возможности: поддержка JPEG, PNG, BMP, GIF, TIFF, WebP, JXL, HEIC/HEIF (через WIC), RAW-фотоаппаратов, PSD; молниеносное переключение между файлами папки стрелками и колесом, масштабирование и панорамирование мышью, полноэкранный режим, гистограмма, «умное» изменение размера по экрану (высококачественный ресайз), базовое редактирование: яркость, контраст, насыщенность, баланс белого, оттенок, ресайз, поворот, обрезка, удаление эффекта красных глаз, резкость; применение изменений по умолчанию ко всем фото при просмотре, сохранение в JPEG/PNG/TIFF/WebP, удаление и копирование файлов, настройка горячих клавиш и контекстного меню, миниатюры в проводнике, портативный режим (ini-файл рядом с программой).",
+  "Лицензия и нюансы: программа бесплатная с открытым исходным кодом (проект JPEGView на SourceForge/GitHub, лицензия GPL). В каталоге файл JPEGView32_en-us_1.3.46.msi с зеркала SoftPortal (4,2 МБ, 32-битная англоязычная сборка); на официальном сайте есть также 64-битная версия и другие языки. Поддерживаются Windows 7–11; интерфейс минималистичный, поэтому сначала стоит прочитать горячие клавиши (F1 — справка по клавишам)."
+ ],
+ "g": [
+  "Запустите скачанный JPEGView32_en-us_1.3.46.msi и установите программу (можно носить портативно: скопировать папку с exe).",
+  "Откройте изображение: «File → Open» или перетащите файл в окно; можно открыть папку сразу.",
+  "Листайте фото стрелками влево/вправо или колёсиком мыши; двойной щелчок переключает полноэкранный режим.",
+  "Масштаб — колесо мыши с Ctrl или клавиши «+»/«−», панорамирование — перетаскивание мышью.",
+  "Для коррекции нажмите правую кнопку мыши в центре экрана — откроется контекстное меню с параметрами (Brightness, Contrast, Saturation, Sharpen, Resize, Rotate/Crop).",
+  "Настройте цвет/экспозицию и при желании поставьте галочку «Apply to all images in folder», если нужна пакетная коррекция при просмотре.",
+  "Сохраните изменения: Ctrl+S (Save) или «Save As» для нового файла; клавиша F1 покажет список горячих клавиш."
+ ],
+ "es": "JPEGView 1.3.46.0: a very fast and light image viewer with a minimalist interface, on-the-fly basic editing, a histogram and keyboard navigation; free and open source; 4.2 MB",
+ "ef": [
+  "JPEGView is a minimalist and very fast open-source image viewer (a continuation of David Kleiner's JPEGView): it opens files instantly, shows the picture full screen without clutter and applies colour correction and filters on the fly without saving until you want to.",
+  "Features: JPEG, PNG, BMP, GIF, TIFF, WebP, JXL, HEIC/HEIF (via WIC), camera RAW and PSD; instant switching between files in a folder with arrows and wheel, zoom and pan, full screen, a histogram, smart screen-fit high-quality resizing, basic editing: brightness, contrast, saturation, white balance, hue, resize, rotate, crop, red-eye, sharpen; apply changes to all photos while browsing, save to JPEG/PNG/TIFF/WebP, delete and copy files, customisable hotkeys and context menus, Explorer thumbnails, a portable ini mode.",
+  "Licence and caveats: free and open source (JPEGView project on SourceForge/GitHub, GPL). The catalog file is JPEGView32_en-us_1.3.46.msi from a SoftPortal mirror (4.2 MB, 32-bit English build); the official site also offers 64-bit and other languages. Windows 7–11 supported; the UI is minimalist, so start with the hotkey list (F1 — key help)."
+ ],
+ "eg": [
+  "Run the downloaded JPEGView32_en-us_1.3.46.msi and install (portable: copy the exe folder).",
+  "Open an image: File → Open or drag a file into the window; a whole folder works too.",
+  "Flip through photos with Left/Right arrows or the mouse wheel; double-click toggles full screen.",
+  "Zoom with Ctrl+wheel or +/- keys, pan by dragging.",
+  "For tuning right-click in the middle of the screen — the context menu offers Brightness, Contrast, Saturation, Sharpen, Resize, Rotate/Crop.",
+  "Set colour/exposure and tick Apply to all images in folder if you want batch adjustment while viewing.",
+  "Save with Ctrl+S or Save As; F1 shows the hotkey list."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x86 (в каталоге); есть x64-сборка на сайте",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 128 МБ",
+  "disk": "Около 15 МБ",
+  "extra": "Бесплатно, открытый исходный код; права администратора для установки; интерфейс минималистичный, горячие клавиши — по F1",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "128 MB or more",
+  "diskEn": "About 15 MB",
+  "extraEn": "Free and open source; administrator rights for installation; minimalist UI with hotkeys under F1"
+ },
+ "shot": {"action": "keep"}
+}
+}

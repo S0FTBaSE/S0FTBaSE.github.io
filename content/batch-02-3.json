@@ -1,0 +1,1127 @@
+{
+"224": {
+ "s": "Всплывающее окно громкости и раскладки в стиле Windows 10 в Windows 11",
+ "f": [
+  "ModernFlyouts заменяет современные всплывающие панели Windows 11 (громкость, яркость, переключатель авиарежима, Caps Lock, Num Lock и «сейчас играет») на стекло в стиле Windows 10/11 Media. Она появляется по нажатию клавиш громкости/яркости и позволяет перетаскивать бегунок, переключать устройство вывода и управлять воспроизведением.",
+  "Утилита с открытым кодом, настраивается внешний вид (тема, прозрачность, положение, таймаут), поддерживает мультимедиа-клавиши и заменяет стандартный OSD. Полезна на ноутбуках и планшетах, где стандартная панель Windows 11 неудобна, а управление громкостью/яркостью нужно быстро.",
+  "ModernFlyouts бесплатна, работает на Windows 10 (1903+) и 11 x64, требует .NET 6/8 Desktop Runtime и WebView2, ставится из Microsoft Store или с GitHub. После установки при первом запуске нужно выбрать, какие всплывающие панели она заменяет."
+ ],
+ "g": [
+  "Установите ModernFlyouts из Microsoft Store или скачайте установщик с GitHub и запустите.",
+  "Запустите программу; откроется окно настроек с перечнем панелей (Volume, Brightness, Airplane, Caps Lock, Media).",
+  "Включите нужные панели переключателями и настройте «Appearance» (тема, прозрачность, фон).",
+  "Проверьте работу: нажмите клавиши громкости или яркости — должна появиться новая панель.",
+  "Для медиа-панели включите «Media» и проверьте отображение при воспроизведении в браузере/плеере.",
+  "Включите «Запуск при входе в систему» и при желании «Запуск от имени администратора» для управления яркостью.",
+  "Если панель не появляется — закройте стандартный OSD (в параметрах перенесите иконку в трей) и перезапустите ModernFlyouts."
+ ],
+ "es": "Windows 10-style volume and layout flyout in Windows 11",
+ "ef": [
+  "ModernFlyouts replaces the Windows 11 flyouts (volume, brightness, airplane mode, Caps Lock, Num Lock and now playing) with a Windows 10/11-style glass panel. It appears on volume/brightness keys and lets you drag the slider, switch output devices and control playback.",
+  "This open-source tool offers appearance settings (theme, transparency, position, timeout), media key support and replaces the standard OSD. Handy on laptops and tablets where the Windows 11 flyout is awkward.",
+  "ModernFlyouts is free, runs on Windows 10 (1903+) and 11 x64, needs .NET 6/8 Desktop Runtime and WebView2 and is available from Microsoft Store or GitHub. On first run pick which flyouts it replaces."
+ ],
+ "eg": [
+  "Install ModernFlyouts from Microsoft Store or download the setup from GitHub and run it.",
+  "Launch it; the settings window lists flyouts (Volume, Brightness, Airplane, Caps Lock, Media).",
+  "Enable the flyouts you need and tune Appearance (theme, transparency, background).",
+  "Test: press volume or brightness keys — the new panel should appear.",
+  "For media, enable the Media flyout and check it during browser/player playback.",
+  "Enable Launch at startup and optionally Run as administrator for brightness control.",
+  "If the flyout does not show, close the default OSD (move its icon to tray) and restart ModernFlyouts."
+ ],
+ "spec": {
+  "os": "Windows 10 (1903+) / 11",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ",
+  "disk": "100 МБ свободного места",
+  "extra": ".NET 6/8 Desktop Runtime и WebView2 Runtime (в установщике/Store); права администратора для управления яркостью",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB",
+  "diskEn": "100 MB free space",
+  "extraEn": ".NET 6/8 Desktop Runtime and WebView2 Runtime (bundled/Store); administrator rights for brightness"
+ },
+ "shot": {"action": "keep"}
+},
+"225": {
+ "s": "Передача файлов и текста между устройствами по локальной сети без интернета",
+ "f": [
+  "LocalSend — бесплатное приложение с открытым кодом для обмена файлами, фото и текстом между устройствами в одной локальной сети. Оно работает по Wi-Fi/Ethernet без интернета и аккаунтов: устройства находят друг друга автоматически, а передача идёт напрямую по HTTPS с шифрованием.",
+  "LocalSend доступен для Windows, Android, iOS, macOS и Linux; поддерживает отправку нескольких файлов и папок, буфер обмена, историю, настраиваемое имя устройства, режим «быстрого приёма» и PIN для защиты. Никакие данные не проходят через облако — всё остаётся в вашей сети.",
+  "Приложение бесплатно (лицензия MIT), работает на Windows 7–11 x64, весит около 40 МБ, portable-версия не требует установки. Особенно удобно для переноса прошивок/логов/скриншотов с телефона на ПК или между ноутбуком и рабочим компьютером в мастерской."
+ ],
+ "g": [
+  "Установите LocalSend на оба устройства (Windows — с официального сайта/Store, телефон — из магазина приложений).",
+  "Подключите оба устройства к одной Wi-Fi/Ethernet-сети.",
+  "Запустите LocalSend на обоих устройствах; выберите «Отправить» на источнике.",
+  "Выберите файлы/текст и нажмите «Отправить»; в списке появятся найденные устройства.",
+  "Нажмите на устройство-получатель — на нём появится запрос «Принять» (или включён «Быстрый приём»).",
+  "Подтвердите приём и папку сохранения; следите за прогрессом передачи.",
+  "В настройках задайте имя устройства и PIN для приёма; для других сетей включите «Сетевая изоляция → Отключить» в роутере."
+ ],
+ "es": "File and text sharing between devices over the local network without internet",
+ "ef": [
+  "LocalSend is a free open-source app for sharing files, photos and text between devices on the same local network. It works over Wi-Fi/Ethernet without internet or accounts: devices discover each other automatically and transfer directly via HTTPS.",
+  "LocalSend runs on Windows, Android, iOS, macOS and Linux; it sends multiple files/folders, clipboard text, keeps history, offers quick-save mode and PIN protection. Data never leaves your network.",
+  "The app is free (MIT), runs on Windows 7–11 x64, weighs about 40 MB and has a portable build. Ideal for moving firmware/logs/screenshots from phone to PC or between laptop and workshop PC."
+ ],
+ "eg": [
+  "Install LocalSend on both devices (Windows from the official site/Store, phone from its app store).",
+  "Connect both devices to the same Wi-Fi/Ethernet network.",
+  "Launch LocalSend on both; choose Send on the source device.",
+  "Pick files/text and press Send; nearby devices appear in the list.",
+  "Tap the target device — the receiver shows an Accept prompt (or enable Quick Save).",
+  "Confirm and choose the save folder; watch the transfer progress.",
+  "Set the device name and PIN in settings; disable client isolation on the router if devices cannot see each other."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "128 МБ",
+  "disk": "80 МБ свободного места",
+  "extra": "Общая локальная сеть (Wi-Fi/Ethernet); брандмауэр должен разрешить приложению входящие подключения",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "128 MB",
+  "diskEn": "80 MB free space",
+  "extraEn": "Shared local network (Wi-Fi/Ethernet); firewall must allow incoming connections for the app"
+ },
+ "shot": {"action": "keep"}
+},
+"226": {
+ "s": "Интеграция телефона Android с ПК: уведомления, файлы, пульт и клипборд",
+ "f": [
+  "KDE Connect — бесплатный проект с открытым кодом для интеграции телефона Android с компьютером Windows/Linux/macOS. Он синхронизирует буфер обмена, показывает уведомления и SMS на ПК, позволяет передавать файлы в обе стороны, использовать телефон как пульт управления медиа и тачпад/клавиатуру.",
+  "Также доступны: общие папки, приём звонков на ПК (с гарнитурой), удалённый ввод, поиск устройства (Find My Phone), отправка URL из браузера на телефон и управление презентациями. Всё работает по локальной сети с шифрованием TLS.",
+  "Программа бесплатна, работает на Windows 7–11 x64, требует приложения «KDE Connect» на Android (Google Play/F-Droid) и общего Wi-Fi. Полезна в мастерской: можно отвечать на SMS за ПК, быстро перебрасывать файлы и использовать телефон как пульт."
+ ],
+ "g": [
+  "Установите KDE Connect для Windows с официального сайта (kdeconnect.kde.org) и приложение KDE Connect на Android.",
+  "Подключите ПК и телефон к одной Wi-Fi-сети; запустите оба приложения.",
+  "На Windows во вкладке «Устройства» нажмите «Добавить устройство»/выберите телефон — на телефоне подтвердите «Request pairing».",
+  "Разрешите брандмауэру доступ (TCP/UDP порты 1714–1764) при запросе Windows.",
+  "Включите нужные плагины: «Clipboard», «Notifications», «Share», «Remote Input», «Multimedia control».",
+  "Проверьте передачу: правый клик по значку → «Отправить файл» или «Отправить текст».",
+  "Для пульта откройте плагин «Multimedia control» на телефоне и управляйте плеером на ПК; при проблемах проверьте, что сеть не «гостевая»."
+ ],
+ "es": "Android phone integration with PC: notifications, files, remote and clipboard",
+ "ef": [
+  "KDE Connect is a free open-source project integrating an Android phone with a Windows/Linux/macOS PC. It syncs the clipboard, mirrors notifications and SMS, transfers files both ways and turns the phone into a media remote and touchpad/keyboard.",
+  "Also available: shared folders, call receiving on the PC, remote input, Find My Phone, sending URLs from browser to phone and presentation control. Everything runs over the local network with TLS.",
+  "The app is free, runs on Windows 7–11 x64, needs the KDE Connect Android app (Google Play/F-Droid) and a shared Wi-Fi. Handy in a workshop: answer SMS on the PC and quickly move files."
+ ],
+ "eg": [
+  "Install KDE Connect for Windows from the official site (kdeconnect.kde.org) and the KDE Connect app on Android.",
+  "Connect the PC and phone to the same Wi-Fi and launch both apps.",
+  "On Windows open Devices → Add device/select the phone — confirm Request pairing on the phone.",
+  "Allow the app through the firewall (TCP/UDP ports 1714–1764) when Windows prompts.",
+  "Enable plugins: Clipboard, Notifications, Share, Remote Input, Multimedia control.",
+  "Test a transfer: right-click the tray icon → Send file or Send text.",
+  "For the remote use the Multimedia control plugin on the phone; if it fails make sure the network is not a guest one."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "128 МБ",
+  "disk": "100 МБ свободного места",
+  "extra": "Android-телефон с приложением KDE Connect; общая Wi-Fi-сеть; брандмауэр разрешает порты 1714–1764; права администратора для установки",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "128 MB",
+  "diskEn": "100 MB free space",
+  "extraEn": "Android phone with KDE Connect; shared Wi-Fi; firewall allows ports 1714–1764; administrator rights for setup"
+ },
+ "shot": {"action": "keep"}
+},
+"227": {
+ "s": "Локальная база знаний в Markdown с графом связей и плагинами",
+ "f": [
+  "Obsidian — бесплатное приложение для заметок и базы знаний на основе обычных Markdown-файлов в локальной папке (vault). Оно показывает связи между заметками в виде графа, поддерживает обратные ссылки, теги, папки, шаблоны, Canvas-доски и быстрый поиск по всем заметкам.",
+  "Obsidian расширяется плагинами сообщества: календарь, Kanban-доски, Dataview (запросы к заметкам), Excalidraw, Git-синхронизация, импорт PDF/Word и многое другое. Есть тёмная тема, панель команд, горячие клавиши и панель «Разделить» для двух заметок рядом.",
+  "Приложение бесплатно для личного использования, работает на Windows 7–11 x64 (и мобильных ОС), требует .NET/Electron (встроено). Полезно для ведения базы по диагностике автомобилей, записей по программам, проектов и документации — всё хранится локально в читаемых текстовых файлах."
+ ],
+ "g": [
+  "Скачайте Obsidian с официального сайта и установите.",
+  "При первом запуске нажмите «Create new vault» — укажите папку на диске (например, D:\\Vault) и имя.",
+  "Создайте заметку: Ctrl+N, введите текст в Markdown; заголовки — #, списки — -, ссылки — [[Имя заметки]].",
+  "Откройте граф: значок «Graph view» слева — увидите связи между заметками.",
+  "Установите плагины: «Настройки → Сторонние плагины → Включить → Обзор» (например, Dataview, Calendar, Templater).",
+  "Настройте горячие клавиши и тему: «Настройки → Внешний вид → Тема» (тёмная/светлая).",
+  "Сделайте резервную копию папки vault (она обычная) или подключите синхронизацию через плагин/облачную папку."
+ ],
+ "es": "Local Markdown knowledge base with graph view and plugins",
+ "ef": [
+  "Obsidian is a free notes and knowledge base app built on plain Markdown files in a local folder (vault). It shows links between notes as a graph, supports backlinks, tags, folders, templates, Canvas boards and quick full-text search.",
+  "Obsidian is extended by community plugins: Calendar, Kanban boards, Dataview queries, Excalidraw, Git sync, PDF/Word import and more. Dark theme, command palette, hotkeys and split panes are included.",
+  "The app is free for personal use, runs on Windows 7–11 x64 (plus mobile), bundles Electron/.NET. Useful for car diagnostics notes, program notes, projects and documentation — all stored locally as readable text files."
+ ],
+ "eg": [
+  "Download Obsidian from the official site and install it.",
+  "On first run press Create new vault — choose a folder (e.g. D:\\Vault) and a name.",
+  "Create a note: Ctrl+N, type Markdown; headings #, lists -, links [[Note name]].",
+  "Open the graph: Graph view icon on the left to see note connections.",
+  "Install plugins: Settings → Community plugins → Turn on → Browse (Dataview, Calendar, Templater etc.).",
+  "Configure hotkeys and theme: Settings → Appearance → Theme.",
+  "Back up the vault folder (plain files) or sync via a plugin/cloud folder."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "2 ГБ (рекомендуется 4 ГБ)",
+  "disk": "400 МБ свободного места + место под заметки",
+  "extra": "Electron/.NET встроены; права администратора для установки; интернет — только для синхронизации и плагинов (опционально)",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "2 GB (4 GB recommended)",
+  "diskEn": "400 MB free space + space for notes",
+  "extraEn": "Electron/.NET bundled; administrator rights for setup; internet only for sync and plugins (optional)"
+ },
+ "shot": {"action": "keep"}
+},
+"228": {
+ "s": "Открытые заметки с веб-клиппером, шифрованием и синхронизацией",
+ "f": [
+  "Joplin — бесплатное приложение для заметок с открытым кодом и локальным хранением. Оно поддерживает Markdown, вложенные файлы, теги, папки/блокноты, поиск по тексту, шаблоны, веб-клиппер (сохранение статей через расширение браузера) и импорт из Evernote/OneNote/Markdown.",
+  "Joplin шифрует заметки сквозным шифрованием (E2EE) при синхронизации через Nextcloud, Dropbox, OneDrive, WebDAV или собственный сервер Joplin Server. Есть плагины, редактор с предпросмотром, мобильные приложения и встроенный редактор кода.",
+  "Программа бесплатна, работает на Windows 7–11 x64 (и мобильных/других ОС), хранит данные в локальной SQLite-базе (переносится). Удобна как Evernote-замена для личных заметок, документации и чек-листов без привязки к облаку."
+ ],
+ "g": [
+  "Скачайте Joplin (Windows) с официального сайта и установите.",
+  "Запустите Joplin; создайте заметку: «Файл → Новая заметка» (Ctrl+N), введите заголовок и Markdown-текст.",
+  "Структурируйте заметки по блокнотам (левая панель) и тегам; для вложений перетащите файл в заметку.",
+  "Для сохранения статей установите расширение «Joplin Web Clipper» в браузер и включите клиппер в «Инструменты → Параметры → Клиппер».",
+  "Настройте синхронизацию: «Инструменты → Параметры → Синхронизация», выберите Dropbox/OneDrive/Nextcloud/WebDAV и при желании включите сквозное шифрование (E2EE).",
+  "Настройте горячие клавиши и внешний редактор: «Параметры → Редактор».",
+  "Сделайте резервную копию: «Файл → Экспорт → JEX» — архив со всеми заметками."
+ ],
+ "es": "Open-source notes with web clipper, encryption and sync",
+ "ef": [
+  "Joplin is a free open-source notes app with local storage. It supports Markdown, attachments, tags, notebooks, full-text search, templates, a web clipper (browser extension) and import from Evernote/OneNote/Markdown.",
+  "Joplin encrypts notes end-to-end (E2EE) when syncing via Nextcloud, Dropbox, OneDrive, WebDAV or Joplin Server. It offers plugins, a preview editor, mobile apps and a built-in code editor.",
+  "The program is free, runs on Windows 7–11 x64 (plus mobile/other OS) and keeps data in a local SQLite database. A good Evernote replacement for personal notes, documentation and checklists without cloud lock-in."
+ ],
+ "eg": [
+  "Download Joplin (Windows) from the official site and install it.",
+  "Launch Joplin and create a note: File → New Note (Ctrl+N), type title and Markdown text.",
+  "Organize notes in notebooks (left panel) and tags; drag files into a note for attachments.",
+  "To clip articles install the Joplin Web Clipper browser extension and enable the clipper in Tools → Options → Clipper.",
+  "Set up sync: Tools → Options → Synchronisation, pick Dropbox/OneDrive/Nextcloud/WebDAV and enable E2EE if needed.",
+  "Configure hotkeys and external editor: Options → Editor.",
+  "Back up: File → Export → JEX (an archive with all notes)."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "512 МБ",
+  "disk": "300 МБ свободного места + место под заметки",
+  "extra": "Electron встроен; права администратора для установки; аккаунт облака/сервер для синхронизации (опционально)",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "512 MB",
+  "diskEn": "300 MB free space + space for notes",
+  "extraEn": "Electron bundled; administrator rights for setup; cloud account/server for sync (optional)"
+ },
+ "shot": {"action": "keep"}
+},
+"229": {
+ "s": "Управление библиотекой электронных книг и конвертация форматов (FB2, EPUB, PDF)",
+ "f": [
+  "Calibre — бесплатная программа с открытым кодом для управления библиотекой электронных книг. Она каталогизирует книги по автору/жанру/серии, редактирует метаданные и обложки, конвертирует между форматами (EPUB, MOBI, AZW3, FB2, PDF, DOCX, TXT, HTML), отправляет книги на ридеры/почту и встроенный просмотрщик.",
+  "Calibre умеет: скачивать метаданные и обложки из интернет-источников, редактировать EPUB (редактор книг), создавать подборки, вести учёт прочитанного, подключать плагины (DeDRM, поиск дубликатов, новостные ленты), а также запускать собственный сервер библиотеки для доступа с ридера/телефона по сети.",
+  "Программа бесплатна, работает на Windows 7–11 x64 (и Linux/macOS), portable-версия не требует установки. Полезна для каталогизации технической и художественной литературы, чтения PDF/EPUB на ПК и подготовки книг для ридеров Kindle/BookReader."
+ ],
+ "g": [
+  "Скачайте Calibre (Windows 64-bit) с официального сайта и установите (или запустите portable).",
+  "При первом запуске укажите папку библиотеки (например, D:\\Books) и нажмите «Далее → Готово».",
+  "Добавьте книги: «Добавить книги» (кнопка) или перетащите файлы в окно — Calibre скопирует их в библиотеку.",
+  "Метаданные: выделите книгу → «Редактировать метаданные» (заполните автора, жанр, серию, обложку).",
+  "Конвертация: выделите книгу → «Конвертировать книги» → выберите формат и настройте параметры (шрифт, размер) → «OK».",
+  "Отправка на ридер: подключите устройство/настройте почту в «Настройки → Отправка книг» и нажмите «Отправить на устройство».",
+  "Запустите сервер: «Соединение/Общий доступ → Запустить сервер содержимого» — откроется браузерный доступ к библиотеке."
+ ],
+ "es": "E-book library management and format conversion (FB2, EPUB, PDF)",
+ "ef": [
+  "Calibre is a free open-source e-book library manager. It catalogues books by author/genre/series, edits metadata and covers, converts between formats (EPUB, MOBI, AZW3, FB2, PDF, DOCX, TXT, HTML), sends books to readers/email and has a built-in viewer.",
+  "Calibre downloads metadata and covers from online sources, edits EPUB (book editor), creates collections, tracks reading, supports plugins (DeDRM, duplicate search, news feeds) and runs a content server for network access from readers/phones.",
+  "The program is free, runs on Windows 7–11 x64 (Linux/macOS too) and has a portable version. Useful for cataloguing technical and fiction books, reading PDF/EPUB on PC and preparing books for Kindle/BookReader."
+ ],
+ "eg": [
+  "Download Calibre (Windows 64-bit) from the official site and install it (or run portable).",
+  "On first run choose the library folder (e.g. D:\\Books) and press Next → Finish.",
+  "Add books: Add books button or drag files into the window — Calibre copies them to the library.",
+  "Metadata: select a book → Edit metadata (author, genre, series, cover).",
+  "Convert: select a book → Convert books → pick format and options (font, size) → OK.",
+  "Send to reader: connect the device/configure email in Preferences → Sending books and press Send to device.",
+  "Run the server: Connect/share → Start Content Server to access the library from a browser."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "1 ГБ (рекомендуется 2 ГБ)",
+  "disk": "500 МБ свободного места + место под библиотеку",
+  "extra": "Для подключения ридеров — драйвер устройства/USB; для отправки по почте — SMTP-аккаунт; права администратора для установки",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "1 GB (2 GB recommended)",
+  "diskEn": "500 MB free space + space for books",
+  "extraEn": "Device driver/USB for readers; SMTP account for email sending; administrator rights for setup"
+ },
+ "shot": {"action": "keep"}
+},
+"230": {
+ "s": "Слияние, разделение и извлечение страниц PDF без лишних функций",
+ "f": [
+  "PDFsam Basic — бесплатная программа с открытым кодом для работы со страницами PDF. Она умеет объединять несколько PDF в один, разделять по закладкам/размерам/страницам, извлекать выбранные страницы, чередовать страницы из двух файлов и поворачивать их.",
+  "Программа проста в использовании: перетаскивание файлов, предпросмотр, сохранение прав доступа и метаданных, пресеты настроек. PDFsam Basic работает без интернета, не содержит рекламы и не требует Adobe Acrobat.",
+  "PDFsam Basic бесплатен, работает на Windows 7–11 x64 (нужна Java 11+; установщик с JRE включён), весит около 60 МБ. Удобен для сборки инструкций из отдельных глав, разделения сканов и подготовки документов для печати."
+ ],
+ "g": [
+  "Скачайте PDFsam Basic с официального сайта (версия для Windows с JRE) и установите.",
+  "Запустите программу и выберите модуль: Merge, Split, Extract, Alternate или Rotate.",
+  "Для Merge: нажмите Add, выберите PDF-файлы, перетащите для порядка и укажите выходной файл → Run.",
+  "Для Split: выберите файл и способ разделения (по закладкам, размеру, страницам), укажите папку назначения → Run.",
+  "Для Extract: введите диапазоны страниц (например, 1-3, 5, 8-10) → Run.",
+  "В настройках Output задайте перезапись/суффикс имени и при необходимости сохраните пресет.",
+  "Проверьте результат в папке назначения; при необходимости объедините модули в цепочку."
+ ],
+ "es": "Merge, split and extract PDF pages with no clutter",
+ "ef": [
+  "PDFsam Basic is a free open-source tool for PDF pages. It merges several PDFs into one, splits by bookmarks/size/pages, extracts selected pages, alternates pages from two files and rotates them.",
+  "The program is easy to use: drag-and-drop files, preview, preserves permissions and metadata, saves presets. PDFsam Basic works offline, has no ads and does not require Adobe Acrobat.",
+  "PDFsam Basic is free, runs on Windows 7–11 x64 (needs Java 11+; the installer bundles JRE) and weighs about 60 MB. Useful for assembling manuals from chapters, splitting scans and preparing print documents."
+ ],
+ "eg": [
+  "Download PDFsam Basic from the official site (Windows bundle with JRE) and install it.",
+  "Launch it and pick a module: Merge, Split, Extract, Alternate or Rotate.",
+  "For Merge: press Add, choose PDFs, drag to reorder, set the output file → Run.",
+  "For Split: choose the file and split mode (bookmarks, size, pages), set the destination → Run.",
+  "For Extract: enter page ranges (e.g. 1-3, 5, 8-10) → Run.",
+  "In Output settings choose overwrite/suffix and save a preset if needed.",
+  "Check results in the destination folder; chain modules if necessary."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "512 МБ (рекомендуется 1 ГБ)",
+  "disk": "150 МБ свободного места",
+  "extra": "Java 11+ (поставляется с установщиком); права администратора для установки; дополнительных компонентов не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "512 MB (1 GB recommended)",
+  "diskEn": "150 MB free space",
+  "extraEn": "Java 11+ (bundled with installer); administrator rights for setup; no extra components"
+ },
+ "shot": {"action": "keep"}
+},
+"231": {
+ "s": "Текстовый редактор Notepad3: подсветка синтаксиса, поиск и кодировки",
+ "f": [
+  "Notepad3 — бесплатная замена стандартного Блокнота Windows с открытым кодом. Она открывает большие текстовые файлы, поддерживает кодировки UTF-8/UTF-16/ANSI, переводы строк CRLF/LF, подсветку синтаксиса (C, INI, JSON, XML, PowerShell, BAT и др.), нумерацию строк, поиск/замену и перетаскивание файлов.",
+  "В программе есть несколько сессий/окон на вкладках, сравнение файлов, автоматическое определение кодировки, преобразование регистра, сортировка строк, вставка даты/времени, макросы и печать. Интерфейс на русском, тёмная тема.",
+  "Notepad3 бесплатен, работает на Windows 7–11 x86/x64 (portable), весит около 2 МБ и не требует установки. Незаменим при правке конфигов, скриптов, логов и .inf/.txt файлов вместо стандартного Блокнота, который плохо работает с большими файлами и кодировками."
+ ],
+ "g": [
+  "Скачайте Notepad3 (portable или installer) с официального сайта (rizonesoft.com) и запустите/установите.",
+  "Откройте файл: «Файл → Открыть» (Ctrl+O) или перетащите его в окно.",
+  "Проверьте/смените кодировку: строка состояния справа внизу (ANSI/UTF-8/UTF-16), «Формат → Кодировка» (при необходимости «Конвертировать»).",
+  "Настройте подсветку: «Формат → Стиль синтаксиса» или определение по расширению автоматически.",
+  "Для замены нажмите Ctrl+H, включите «Регулярные выражения» при необходимости.",
+  "Включите вкладки: «Вид → Вкладки» (Ctrl+T — новая вкладка), для сравнения — «Инструменты → Сравнить» (требуется WinMerge).",
+  "В «Настройки → Общие» включите «Запуск при входе»/«Ассоциации» и выберите кодировку по умолчанию."
+ ],
+ "es": "Notepad3 text editor: syntax highlighting, search and encodings",
+ "ef": [
+  "Notepad3 is a free open-source replacement for Windows Notepad. It opens large text files, supports UTF-8/UTF-16/ANSI encodings, CRLF/LF line endings, syntax highlighting (C, INI, JSON, XML, PowerShell, BAT etc.), line numbers, search/replace and drag-and-drop.",
+  "It has tabbed sessions, file comparison, auto encoding detection, case conversion, line sorting, date/time insertion, macros and printing. Russian UI and dark theme included.",
+  "Notepad3 is free, runs on Windows 7–11 x86/x64 (portable), weighs about 2 MB and needs no installation. Essential for editing configs, scripts, logs and .inf/.txt files instead of the limited stock Notepad."
+ ],
+ "eg": [
+  "Download Notepad3 (portable or installer) from the official site (rizonesoft.com) and run/install it.",
+  "Open a file: File → Open (Ctrl+O) or drag it into the window.",
+  "Check/change encoding in the bottom status bar (ANSI/UTF-8/UTF-16) or Format → Encoding → Convert.",
+  "Set highlighting: Format → Syntax Style or let the extension decide automatically.",
+  "Replace with Ctrl+H; enable Regular expressions if needed.",
+  "Enable tabs: View → Tabs (Ctrl+T new tab); compare via Tools → Compare (requires WinMerge).",
+  "In Settings → General enable startup/associations and choose the default encoding."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ",
+  "disk": "15 МБ свободного места",
+  "extra": "Portable-версия не требует установки; WinMerge для сравнения файлов (опционально); права администратора для замены Блокнота/ассоциаций",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB",
+  "diskEn": "15 MB free space",
+  "extraEn": "Portable needs no install; WinMerge for file compare (optional); administrator rights for Notepad replacement/associations"
+ },
+ "shot": {"action": "keep"}
+},
+"232": {
+ "s": "Простой и быстрый VPN-туннель WireGuard для Windows",
+ "f": [
+  "WireGuard — современный VPN-протокол с открытым кодом, основанный на быстрой криптографии (ChaCha20, Poly1305, Curves25519). Официальный клиент для Windows позволяет подключаться к VPN-серверам по конфигу .conf, управлять туннелями в один клик и автоматически запускать подключение при старте системы.",
+  "Клиент поддерживает несколько туннелей, Split Tunnel (AllowedIPs), DNS-настройки, килл-свитч (через настройки туннеля) и работает стабильнее и быстрее OpenVPN при меньшем потреблении батареи ноутбука. Встроенный редактор конфигураций позволяет вносить изменения без внешних файлов.",
+  "WireGuard бесплатен, работает на Windows 7–11 x64 (нужен драйвер TUN, входит в установщик), требует файл конфигурации от VPN-провайдера или собственного сервера. Полезен для защиты трафика в публичных Wi-Fi, удалённого доступа к домашней/рабочей сети и обхода гео-ограничений; соблюдайте законы."
+ ],
+ "g": [
+  "Скачайте WireGuard для Windows с официального сайта (wireguard.com) и установите.",
+  "Получите файл конфигурации .conf (от VPN-провайдера или создайте на своём сервере).",
+  "В окне WireGuard нажмите «Add Tunnel → Import tunnel(s) from file» и выберите .conf.",
+  "Проверьте параметры: Address, DNS, AllowedIPs (0.0.0.0/0 для полного туннеля).",
+  "Нажмите «Activate» — статус сменится на «Connected»; проверьте IP на сайте провайдера.",
+  "Для автозапуска туннеля в настройках клиента включите «Launch on Login» (или «Activate on start»).",
+  "Для исключения локальных сетей отредактируйте AllowedIPs: уберите локальные подсети и включите «Use this tunnel for...» при необходимости."
+ ],
+ "es": "Simple, fast WireGuard VPN tunnel for Windows",
+ "ef": [
+  "WireGuard is a modern open-source VPN protocol built on fast cryptography (ChaCha20, Poly1305, Curve25519). The official Windows client connects to VPN servers from a .conf file, toggles tunnels in one click and can auto-start at login.",
+  "The client supports multiple tunnels, split tunnel (AllowedIPs), DNS settings, kill-switch (via tunnel settings) and is faster and lighter on laptops than OpenVPN. The built-in config editor lets you tweak settings without external files.",
+  "WireGuard is free, runs on Windows 7–11 x64 (TUN driver is in the installer) and needs a config from a VPN provider or your own server. Useful for public Wi-Fi protection, remote access to home/office networks and geo-bypass; obey laws."
+ ],
+ "eg": [
+  "Download WireGuard for Windows from the official site (wireguard.com) and install it.",
+  "Get the .conf file (from a VPN provider or generate one on your server).",
+  "In the WireGuard window press Add Tunnel → Import tunnel(s) from file and pick the .conf.",
+  "Check Address, DNS and AllowedIPs (0.0.0.0/0 for a full tunnel).",
+  "Press Activate — status becomes Connected; verify your IP with the provider.",
+  "For auto-start enable Launch on Login / Activate on start in client settings.",
+  "To exclude LAN, edit AllowedIPs: remove local subnets and adjust the tunnel routing as needed."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "128 МБ",
+  "disk": "30 МБ свободного места",
+  "extra": "Драйвер WireGuard TUN (ставится установщиком); файл конфигурации .conf; права администратора",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "128 MB",
+  "diskEn": "30 MB free space",
+  "extraEn": "WireGuard TUN driver (installed by setup); .conf configuration file; administrator rights"
+ },
+ "shot": {"action": "keep"}
+},
+"233": {
+ "s": "Сканирование локальной сети: список устройств, портов и имён компьютеров",
+ "f": [
+  "Angry IP Scanner — бесплатная кроссплатформенная утилита с открытым кодом для сканирования IP-адресов и портов в локальной сети. Она быстро пингует диапазон, определяет MAC-адреса, имена хостов, открытые порты и может сохранять результаты в CSV/TXT/XML/JSON.",
+  "Программа поддерживает диапазоны IP (например, 192.168.1.1–254), NetBIOS-имена, сканирование портов, «живые» хосты, плагины и экспорт данных. В Windows для получения MAC-адресов может потребоваться WinPcap/Npcap (для полноценного сканирования — скачать с официального сайта).",
+  "Angry IP Scanner бесплатен (GPLv2), работает на Windows 7–11 x64 (требует Java 8+; установщик с JRE доступен), весит около 5 МБ. Полезен для инвентаризации устройств в мастерской, поиска «потерявшихся» адаптеров (J2534/ICOM по IP), проверки занятости портов и диагностики сети."
+ ],
+ "g": [
+  "Скачайте Angry IP Scanner с официального сайта (версия для Windows с Java) и установите.",
+  "Запустите программу; в поле IP Range введите диапазон вашей сети (например, 192.168.1.1–254) или нажмите «IP range → My subnet».",
+  "В меню «Scan → Options» выберите «Alive hosts» и при необходимости порты (например, 80, 443, 135, 445).",
+  "Нажмите «Start» — программа покажет активные адреса, имена и MAC-адреса.",
+  "Дважды щёлкните по хосту, чтобы увидеть подробности/открыть порты.",
+  "Для сохранения нажмите «File → Save results as → CSV/XML/JSON».",
+  "Если MAC-адреса пустые — установите Npcap (с официального сайта) или запустите от имени администратора."
+ ],
+ "es": "Local network scanning: devices, ports and host names",
+ "ef": [
+  "Angry IP Scanner is a free cross-platform open-source utility for scanning IP addresses and ports on a LAN. It pings a range fast, resolves MAC addresses, host names and open ports and exports results to CSV/TXT/XML/JSON.",
+  "It supports IP ranges (e.g. 192.168.1.1–254), NetBIOS names, port scanning, alive hosts, plugins and data export. On Windows, MAC detection may need WinPcap/Npcap (for full scanning).",
+  "Angry IP Scanner is free (GPLv2), runs on Windows 7–11 x64 (needs Java 8+; a JRE bundle exists) and weighs about 5 MB. Useful for inventorying workshop devices, finding IP adapters (J2534/ICOM by IP), checking port usage and network troubleshooting."
+ ],
+ "eg": [
+  "Download Angry IP Scanner from the official site (Windows with Java) and install it.",
+  "Launch it; set the IP Range to your subnet (e.g. 192.168.1.1–254) or press IP range → My subnet.",
+  "In Scan → Options pick Alive hosts and optionally ports (80, 443, 135, 445).",
+  "Press Start — live addresses, names and MACs appear.",
+  "Double-click a host to view details/open ports.",
+  "Save results: File → Save results as → CSV/XML/JSON.",
+  "If MACs are empty install Npcap or run as administrator."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ",
+  "disk": "50 МБ свободного места",
+  "extra": "Java 8+ (поставляется с установщиком); Npcap для MAC-адресов (опционально); права администратора для установки",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB",
+  "diskEn": "50 MB free space",
+  "extraEn": "Java 8+ (bundled with installer); Npcap for MAC addresses (optional); administrator rights for setup"
+ },
+ "shot": {"action": "keep"}
+},
+"234": {
+ "s": "Лёгкий BitTorrent-клиент с низким потреблением ресурсов и веб-интерфейсом",
+ "f": [
+  "Transmission — бесплатный BitTorrent-клиент с открытым кодом, известный минимализмом и низким потреблением ресурсов. Он поддерживает magnet-ссылки, .torrent-файлы, ограничение скорости, планировщик, шифрование, DHT/PEX/LPD, выбор файлов и порт прослушивания.",
+  "Transmission быстрый и стабильный: подходит для слабых ПК и NAS, имеет компактный Windows-интерфейс (Qt), веб-клиент (transmission-web) для удалённого управления и режим демона. Есть настройка очереди загрузок, трекеров и уведомлений.",
+  "Клиент бесплатен (GPL), работает на Windows 7–11 x64 (и Linux/macOS), portable-версия не требует установки. Подходит для загрузки больших Linux-образов и обновлений ПО с официальных трекеров; уважайте авторские права и используйте легальные источники."
+ ],
+ "g": [
+  "Скачайте Transmission для Windows с официального сайта (transmissionbt.com) и установите/распакуйте.",
+  "Запустите Transmission; по умолчанию папка загрузок — Downloads (измените в «Правка → Настройки → Папка загрузок»).",
+  "Откройте торрент: «Файл → Открыть» (выберите .torrent) или вставьте magnet-ссылку («Файл → Открыть из URL»).",
+  "В окне добавления выберите папку и нужные файлы, если скачивать всё не нужно.",
+  "Установите лимит скорости: «Правка → Настройки → Скорость» (глобальные/альтернативные лимиты).",
+  "Включите шифрование и DHT: «Настройки → Сеть» (порт прослушивания, «Включить DHT»).",
+  "Для веб-доступа включите «Настройки → Веб» и откройте http://localhost:9091 в браузере."
+ ],
+ "es": "Lightweight BitTorrent client with low resource usage and a web UI",
+ "ef": [
+  "Transmission is a free open-source BitTorrent client known for minimalism and low resource usage. It supports magnet links, .torrent files, speed limits, scheduling, encryption, DHT/PEX/LPD, file selection and a peer port.",
+  "Transmission is fast and stable, great for weak PCs and NAS, with a compact Windows (Qt) UI, a web client (transmission-web) for remote control and a daemon mode. Queue, tracker and notification settings are available.",
+  "The client is free (GPL), runs on Windows 7–11 x64 (Linux/macOS too) and has a portable build. Suitable for big Linux images and official software updates; respect copyright and use legal sources."
+ ],
+ "eg": [
+  "Download Transmission for Windows from the official site (transmissionbt.com) and install/unpack it.",
+  "Launch Transmission; default download folder is Downloads (change in Edit → Preferences → Download folder).",
+  "Open a torrent: File → Open (.torrent) or paste a magnet link (File → Open URL).",
+  "In the add dialog choose the folder and files if you do not need everything.",
+  "Set speed limits: Edit → Preferences → Speed (global/turtle limits).",
+  "Enable encryption and DHT: Preferences → Network (peer port, Enable DHT).",
+  "For web access enable Preferences → Web and open http://localhost:9091 in a browser."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "128 МБ",
+  "disk": "50 МБ свободного места + место под загрузки",
+  "extra": "Интернет; открытый порт прослушивания в брандмауэре/роутере для лучшей скорости; права администратора для установки",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "128 MB",
+  "diskEn": "50 MB free space + space for downloads",
+  "extraEn": "Internet; open peer port in firewall/router for better speed; administrator rights for setup"
+ },
+ "shot": {"action": "keep"}
+},
+"236": {
+ "s": "Нелинейный видеоредактор Shotcut: монтаж, фильтры, титры и экспорт",
+ "f": [
+  "Shotcut — бесплатный нелинейный видеоредактор с открытым кодом для Windows/Linux/macOS. Он поддерживает монтаж на таймлайне (разрезка, перетаскивание, ripple), десятки видео/аудио-фильтров (цветокоррекция, стабилизация, кейинг, эквалайзер), титры (Text: Simple), переходы и многодорожечный монтаж.",
+  "Shotcut работает с большинством форматов (MP4, MKV, MOV, WebM, ProRes, MP3/WAV), поддерживает аппаратное ускорение (NVENC/QuickSync/VAAPI), запись экрана, захват с веб-камеры, создание слайд-шоу и экспорт с настраиваемым битрейтом/кодеком.",
+  "Редактор бесплатен (GPLv3), работает на Windows 7–11 x64, весит около 200 МБ. Подходит для монтажа видеоинструкций по диагностике, обрезки записей экрана и подготовки роликов для каталога без затрат на проприетарный софт; для 4K рекомендуется 16 ГБ ОЗУ."
+ ],
+ "g": [
+  "Скачайте Shotcut (Windows 64-bit portable) с официального сайта и распакуйте/установите.",
+  "Запустите Shotcut; нажмите «Открыть файл» и выберите видео (или перетащите на таймлайн).",
+  "При запросе сменить частоту кадров/формат — согласитесь или выберите «Автоматически».",
+  "Разрежьте клип: установите плейхед и нажмите S (Split At Playhead); лишнее удалите (Delete).",
+  "Добавьте фильтр: «Фильтры → + → Видео → Размер и позиция» или «Текст: Простой» — введите титры.",
+  "Для перехода перетащите второй клип на дорожку и настройте переход/выравнивание.",
+  "Экспортируйте: «Файл → Экспорт → Видео» (H.264/HEVC, при желании аппаратное ускорение) → «Экспортировать файл»."
+ ],
+ "es": "Shotcut non-linear video editor: editing, filters, titles and export",
+ "ef": [
+  "Shotcut is a free open-source non-linear video editor for Windows/Linux/macOS. It supports timeline editing (split, drag, ripple), dozens of video/audio filters (color correction, stabilisation, keying, equalizer), titles (Text: Simple), transitions and multi-track editing.",
+  "Shotcut handles most formats (MP4, MKV, MOV, WebM, ProRes, MP3/WAV), hardware acceleration (NVENC/QuickSync/VAAPI), screen recording, webcam capture, slideshows and export with configurable bitrate/codec.",
+  "The editor is free (GPLv3), runs on Windows 7–11 x64 and weighs about 200 MB. Great for diagnostic video tutorials, trimming screen recordings and catalog clips without proprietary software; 4K needs 16 GB RAM."
+ ],
+ "eg": [
+  "Download Shotcut (Windows 64-bit portable) from the official site and unpack/install it.",
+  "Launch Shotcut, press Open File and pick a video (or drag it to the timeline).",
+  "If asked to change frame rate/format, accept or choose Automatic.",
+  "Split: place the playhead and press S (Split At Playhead); delete the rest (Delete).",
+  "Add a filter: Filters → + → Video → Size, Position & Rotate or Text: Simple for titles.",
+  "For transitions drag a second clip onto the track and adjust overlap/transition.",
+  "Export: File → Export → Video (H.264/HEVC, enable hardware encoder if desired) → Export File."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64",
+  "cpu": "4-ядерный 2,5 ГГц и выше",
+  "ram": "4 ГБ (рекомендуется 8–16 ГБ для HD/4K)",
+  "disk": "500 МБ свободного места + место под проекты",
+  "extra": "OpenGL 2.0+ видеокарта; DirectX; для аппаратного кодирования — NVIDIA NVENC/Intel QuickSync/AMD; портативная версия не требует установки",
+  "cpuEn": "Quad-core 2.5 GHz or faster",
+  "ramEn": "4 GB (8–16 GB recommended for HD/4K)",
+  "diskEn": "500 MB free space + project space",
+  "extraEn": "OpenGL 2.0+ GPU; DirectX; NVENC/QuickSync/AMD for hardware encoding; portable needs no install"
+ },
+ "shot": {"action": "keep"}
+},
+"237": {
+ "s": "Профессиональный видеомонтаж Kdenlive с многодорожечным таймлайном и эффектами",
+ "f": [
+  "Kdenlive — бесплатный нелинейный видеоредактор с открытым кодом (KDE) для Windows/Linux/macOS. Он предлагает многодорожечный таймлайн с неограниченным числом дорожек, покадровый монтаж, прокси-обработку для 4K, десятки эффектов и переходов, цветокоррекцию (LUT, scopes), маски и кейинг.",
+  "Kdenlive поддерживает форматы через FFmpeg (MP4, MKV, MOV, ProRes, WebM, WAV/MP3), звуковой микшер с громкостью/панорамой, титры (Title Clip), автоматические субтитры через плагины, экспорт в разные профили и рендер в фоне. Есть автосохранение и резервные копии проектов.",
+  "Редактор бесплатен (GPL), работает на Windows 7–11 x64 (сборка с KDE Frameworks), весит около 300 МБ. Подходит для серьёзного монтажа обучающих видео, короткометражек и промо-роликов; требует 8+ ГБ ОЗУ для комфортной работы с HD/4K."
+ ],
+ "g": [
+  "Скачайте Kdenlive для Windows (installer) с официального сайта и установите.",
+  "Запустите Kdenlive; создайте проект («Файл → Создать»), укажите частоту кадров и профиль (например, 1920x1080 30fps).",
+  "Добавьте клипы: «Проект → Добавить клип» или перетащите файлы на таймлайн.",
+  "Разрежьте клип: установите курсор и нажмите Shift+R (разрез), ненужное удалите.",
+  "Добавьте эффект: выберите клип → «Эффекты → Добавить эффект» (Например, «Цветокоррекция», «Размытие»).",
+  "Для титров: «Проект → Добавить титр-клип» (Title Clip) и введите текст.",
+  "Экспортируйте: «Файл → Экспортировать» (MP4 H.264) или «Проект → Визуализировать»; включите прокси для 4K («Проект → Настройки проекта → Прокси»)."
+ ],
+ "es": "Professional Kdenlive video editing with multi-track timeline and effects",
+ "ef": [
+  "Kdenlive is a free open-source non-linear video editor (KDE) for Windows/Linux/macOS. It offers a multi-track timeline with unlimited tracks, frame-accurate editing, proxy workflow for 4K, dozens of effects/transitions, colour grading (LUT, scopes), masks and keying.",
+  "Kdenlive handles FFmpeg formats (MP4, MKV, MOV, ProRes, WebM, WAV/MP3), an audio mixer (volume/pan), Title Clips, auto subtitles via plugins, multiple export profiles and background rendering with autosave and project backups.",
+  "The editor is free (GPL), runs on Windows 7–11 x64 (KDE Frameworks build) and weighs about 300 MB. Suits serious editing of tutorials, short films and promos; 8+ GB RAM is needed for comfortable HD/4K work."
+ ],
+ "eg": [
+  "Download Kdenlive for Windows (installer) from the official site and install it.",
+  "Launch Kdenlive; create a project (File → New), set frame rate and profile (e.g. 1920x1080 30fps).",
+  "Add clips: Project → Add Clip or drag files onto the timeline.",
+  "Split: place the cursor and press Shift+R; delete the unwanted parts.",
+  "Add an effect: select the clip → Effects → Add Effect (e.g. Colour Correction, Blur).",
+  "For titles: Project → Add Title Clip and type the text.",
+  "Export: File → Render (MP4 H.264) or Project → Render; enable proxies for 4K (Project Settings → Proxy)."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64",
+  "cpu": "4-ядерный 2,5 ГГц и выше",
+  "ram": "8 ГБ (рекомендуется 16 ГБ для 4K)",
+  "disk": "600 МБ свободного места + место под проекты",
+  "extra": "OpenGL 2.0+ видеокарта; FFmpeg (встроен); KDE Frameworks (в установщике); права администратора для установки",
+  "cpuEn": "Quad-core 2.5 GHz or faster",
+  "ramEn": "8 GB (16 GB recommended for 4K)",
+  "diskEn": "600 MB free space + project space",
+  "extraEn": "OpenGL 2.0+ GPU; FFmpeg bundled; KDE Frameworks in installer; administrator rights for setup"
+ },
+ "shot": {"action": "keep"}
+},
+"238": {
+ "s": "Аудиоплеер MusicBee с библиотекой, тегами, плейлистами и эквалайзером",
+ "f": [
+  "MusicBee — бесплатный аудиоплеер для Windows с мощным управлением медиатекой. Он индексирует тысячи треков, работает с тегами (MP3/FLAC/OGG/M4A/WAV/APE), обложками, лирикой, рейтингами, плейлистами (статическими и авто), а также воспроизводит интернет-радио и подкасты.",
+  "MusicBee умеет: конвертировать/перекодировать при синхронизации, записывать CD, работать с ReplayGain/ASIO/WASAPI-выводом, показывать визуализации, управлять медиа-клавишами и смарт-плейлистами по правилам, а также синхронизировать с портативными плеерами и сетевыми папками.",
+  "Программа бесплатна, работает на Windows 7–11 x86/x64, portable-версия не требует установки, интерфейс переводится на русский. Полезна для большой фонотеки: быстрый поиск, автодополнение тегов и качественный звук через WASAPI/ASIO."
+ ],
+ "g": [
+  "Скачайте MusicBee (portable или installer) с официального сайта (getmusicbee.com) и запустите/установите.",
+  "При первом запуске выберите папки с музыкой («Scan folders»), отметьте «Import playlists», нажмите «Scan».",
+  "Дождитесь индексации; нажмите «Preferences → Library» для настройки автообновления библиотеки.",
+  "Настройте звук: «Preferences → Player → output» выберите WASAPI/ASIO (или DirectSound).",
+  "Создайте плейлист: перетащите треки на панель Playlists или «Playlist → New auto-playlist» с правилами.",
+  "Для тегов: выделите треки → правый клик → «Edit Tags» (или инструмент Auto-Tag by Track).",
+  "Настройте вид и темы: «View → Arrange Panels», «Preferences → Skins»; для радио используйте вкладку Radio."
+ ],
+ "es": "MusicBee audio player with library, tags, playlists and equalizer",
+ "ef": [
+  "MusicBee is a free Windows audio player with powerful media library management. It indexes thousands of tracks, handles tags (MP3/FLAC/OGG/M4A/WAV/APE), covers, lyrics, ratings, static and auto playlists, internet radio and podcasts.",
+  "MusicBee re-encodes on sync, rips CDs, supports ReplayGain/ASIO/WASAPI output, visualisations, media keys, rule-based smart playlists and sync with portable players and network folders.",
+  "The program is free, runs on Windows 7–11 x86/x64, has a portable build and a Russian UI. Useful for large collections: fast search, auto-tagging and quality sound via WASAPI/ASIO."
+ ],
+ "eg": [
+  "Download MusicBee (portable or installer) from the official site (getmusicbee.com) and run/install it.",
+  "On first run pick music folders (Scan folders), tick Import playlists, press Scan.",
+  "Wait for indexing; adjust auto-update in Preferences → Library.",
+  "Set audio: Preferences → Player → output → WASAPI/ASIO (or DirectSound).",
+  "Create a playlist: drag tracks to the Playlists panel or Playlist → New auto-playlist with rules.",
+  "Edit tags: select tracks → right-click → Edit Tags (or Auto-Tag by Track).",
+  "Tune layout/themes: View → Arrange Panels, Preferences → Skins; use the Radio tab for streams."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (рекомендуется 1 ГБ для большой библиотеки)",
+  "disk": "100 МБ свободного места + место под библиотеку",
+  "extra": "Аудиоустройство; .NET Framework 4.x (в Windows); portable-версия не требует установки; плагины/скины опционально",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (1 GB recommended for large libraries)",
+  "diskEn": "100 MB free space + library space",
+  "extraEn": "Audio device; .NET Framework 4.x (in Windows); portable needs no install; plugins/skins optional"
+ },
+ "shot": {"action": "keep"}
+},
+"239": {
+ "s": "Возврат классической панели задач и меню «Пуск» в Windows 11",
+ "f": [
+  "ExplorerPatcher — утилита с открытым кодом, возвращающая в Windows 11 привычные элементы Windows 10: классическую панель задач с развёрнутым окном и контекстным меню, полноценное меню «Пуск», панель быстрого запуска, настраиваемую область уведомлений и проводник в стиле Win10.",
+  "Программа патчит explorer.exe и позволяет включать/выключать изменения по отдельности: стиль панели задач (Win10/Win11), значок кнопки «Пуск», контекстное меню (классическое/новое), «Показывать все значки в области уведомлений», поведение Alt+Tab и перетаскивание файлов на панель задач.",
+  "ExplorerPatcher бесплатен, работает на Windows 11 (сборки 22000–26100+; после крупных обновлений требуется обновление утилиты), устанавливается в один клик. Полезен тем, кто перешёл с Windows 10 и хочет сохранить рабочие привычки; после обновлений Windows проверяйте совместимость версии."
+ ],
+ "g": [
+  "Скачайте установщик ExplorerPatcher с GitHub (ValdikSS/ExplorerPatcher releases) — файл ep_setup.exe.",
+  "Запустите ep_setup.exe от имени администратора; установка занимает несколько секунд, экран может мигнуть.",
+  "Откройте настройки: правый клик по панели задач → «Свойства» или «ExplorerPatcher → Свойства» (или ep_config.exe).",
+  "В разделе «Taskbar» выберите стиль Windows 10, настройте значки, положение и «Только кнопка»/«Все окна».",
+  "В разделе «Start» выберите меню «Пуск» (Windows 10/Open-Shell) и настройте внешний вид.",
+  "В разделе «File Explorer» включите/выключите улучшения (классическая лента/командная строка, контекстное меню).",
+  "Для обновления скачайте новую версию с GitHub и установите поверх; для удаления — «Параметры → Приложения» или ep_setup.exe /uninstall."
+ ],
+ "es": "Restores the classic taskbar and Start menu in Windows 11",
+ "ef": [
+  "ExplorerPatcher is an open-source tool that brings back Windows 10 habits to Windows 11: the classic taskbar with expanded window and context menu, a full Start menu, quick launch, configurable notification area and Win10-style File Explorer.",
+  "It patches explorer.exe and lets you toggle each change: taskbar style (Win10/Win11), Start button icon, context menu (classic/new), Show all icons in the notification area, Alt+Tab behaviour and dragging files onto the taskbar.",
+  "ExplorerPatcher is free, runs on Windows 11 (builds 22000–26100+; update it after major Windows updates) and installs in one click. Useful for people moving from Windows 10; check version compatibility after Windows updates."
+ ],
+ "eg": [
+  "Download ep_setup.exe from GitHub (ValdikSS/ExplorerPatcher releases).",
+  "Run ep_setup.exe as administrator; installation takes seconds and the screen may flicker.",
+  "Open settings: right-click the taskbar → Properties or ExplorerPatcher → Properties (or ep_config.exe).",
+  "In Taskbar choose Windows 10 style, configure icons, position and button mode.",
+  "In Start pick the Start menu (Windows 10/Open-Shell) and tune its look.",
+  "In File Explorer toggle enhancements (classic ribbon/command bar, context menu).",
+  "To update download the latest release and install over; to remove use Settings → Apps or ep_setup.exe /uninstall."
+ ],
+ "spec": {
+  "os": "Windows 11 (22000+)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ",
+  "disk": "30 МБ свободного места",
+  "extra": "Права администратора; при обновлении Windows 11 возможна переустановка утилиты; Defender может запросить подтверждение (патч системных файлов)",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB",
+  "diskEn": "30 MB free space",
+  "extraEn": "Administrator rights; may need reinstall after Windows 11 updates; Defender may prompt (system file patch)"
+ },
+ "shot": {"action": "keep"}
+},
+"240": {
+ "s": "Возврат классического меню «Пуск» и Проводника в Windows 10/11",
+ "f": [
+  "Open-Shell (форк Classic Shell) — бесплатное меню «Пуск» с открытым кодом для Windows 7/8/10/11. Оно возвращает классическое меню «Пуск» в стиле Windows 7/XP/Classic с настраиваемыми кнопками, списками программ, поиском, избранным и оформлением, а также позволяет изменить Проводник (добавить панель инструментов, классические кнопки).",
+  "Open-Shell поддерживает скины, горячие клавиши, настройку «Все программы», закреплённые элементы, поиск по приложениям и файлам, отображение «Мой компьютер»/«Панель управления» в правой колонке. Настройки можно экспортировать/импортировать между ПК.",
+  "Программа бесплатна (MIT), работает на Windows 7–11 x64/x86, весит около 7 МБ, интерфейс на русском. Удобна для пользователей, которым не подходит новое меню Windows 10/11, а также для единообразия на нескольких ПК в мастерской."
+ ],
+ "g": [
+  "Скачайте Open-Shell с официального сайта (open-shell.github.io) или GitHub и установите (можно выбрать Classic Explorer/Classic IE).",
+  "При первом запуске откроется мастер настроек — выберите базовые параметры («Windows 7 style» или «Classic»).",
+  "Настройте внешний вид: «Настройки → Общие → Скин», «Список программ» (крупные/маленькие значки).",
+  "Для замены кнопки «Пуск» нажмите кнопку Windows на панели задач и переключитесь на меню Open-Shell (Win+Shift).",
+  "В «Настройки → Проводник» включите Classic Explorer: добавьте кнопки/панели и классические меню.",
+  "Настройте поиск и «Мой компьютер»: «Настройки → Меню «Пуск» → Элементы и поиск».",
+  "Сохраните профиль: «Настройки → Экспорт» и при желании перенесите на другие ПК."
+ ],
+ "es": "Restores the classic Start menu and Explorer in Windows 10/11",
+ "ef": [
+  "Open-Shell (a Classic Shell fork) is a free open-source Start menu for Windows 7/8/10/11. It restores the classic Start menu in Windows 7/XP/Classic style with configurable buttons, program lists, search, favourites and skins, and lets you tweak Explorer toolbars/buttons.",
+  "Open-Shell supports skins, hotkeys, All Programs layout, pinned items, app/file search and My Computer/Control Panel in the right column. Settings can be exported/imported between PCs.",
+  "The program is free (MIT), runs on Windows 7–11 x64/x86, weighs about 7 MB and has a Russian UI. Great for users who dislike the new Windows 10/11 Start menu and for consistency across workshop PCs."
+ ],
+ "eg": [
+  "Download Open-Shell from the official site (open-shell.github.io) or GitHub and install it (Classic Explorer/Classic IE optional).",
+  "On first launch the setup wizard opens — pick basics (Windows 7 style or Classic).",
+  "Tune appearance: Settings → General → Skin and Menu style (large/small icons).",
+  "Replace the Start button with the Open-Shell menu (press Win or Win+Shift to switch).",
+  "In Settings → Explorer enable Classic Explorer and add buttons/toolbars and classic menus.",
+  "Configure search and My Computer: Settings → Start Menu → Items and search.",
+  "Save the profile: Settings → Export and reuse it on other PCs."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ",
+  "disk": "20 МБ свободного места",
+  "extra": "Права администратора; дополнительных компонентов не требуется; .NET Framework (для настроек) уже в Windows",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB",
+  "diskEn": "20 MB free space",
+  "extraEn": "Administrator rights; no extra components; .NET Framework (for settings) is in Windows"
+ },
+ "shot": {"action": "keep"}
+},
+"241": {
+ "s": "Быстрый лаунчер и поиск по приложениям, файлам и командам",
+ "f": [
+  "Flow Launcher — бесплатный кроссплатформенный лаунчер с открытым кодом (аналог Alfred/Spotlight). Он вызывается по горячей клавише (Alt+Space), ищет приложения, файлы, папки, историю буфера обмена, выполняет математику, конвертацию единиц, поиск в браузере и запускает команды системы.",
+  "Flow Launcher поддерживает плагины (поиск в проводнике, калькулятор, перевод, управление окнами, Spotify, YouTube, генератор паролей, hash, IP-геолокация и др.), настраиваемые темы и горячие клавиши, а также контекстное меню (Ctrl+Enter) для действий с результатами.",
+  "Программа бесплатна (MIT), работает на Windows 7–11 x64, portable-версия не требует установки, требует .NET 7/8. Отлично ускоряет работу: запуск программ и файлов с клавиатуры, быстрые вычисления и поиск без открытия Проводника; плагины ставятся из встроенного магазина."
+ ],
+ "g": [
+  "Скачайте Flow Launcher (installer или portable) с официального сайта/GitHub и установите.",
+  "Запустите Flow Launcher; в настройках выберите горячую клавишу (по умолчанию Alt+Space).",
+  "Включите «Start Flow Launcher on system startup» и при желании «Run as administrator» в «Settings → General».",
+  "Вызовите окно Alt+Space, введите название программы (например, «notepad») и нажмите Enter для запуска.",
+  "Попробуйте символы-триггеры: «=» — калькулятор, «>» — команды, «?» — поиск в интернете.",
+  "Установите плагины: «Settings → Plugin Store» → выберите нужные → Install.",
+  "Настройте темы: «Settings → Theme»; для получения действий с файлом нажмите Ctrl+Enter в результатах."
+ ],
+ "es": "Fast launcher and search for apps, files and commands",
+ "ef": [
+  "Flow Launcher is a free cross-platform open-source launcher (Alfred/Spotlight analog). It opens with a hotkey (Alt+Space) and searches apps, files, folders, clipboard history, does math, unit conversion, web search and system commands.",
+  "Flow Launcher supports plugins (Explorer search, calculator, translation, window management, Spotify, YouTube, password generator, hash, IP lookup and more), themes, hotkeys and a context menu (Ctrl+Enter) for result actions.",
+  "The program is free (MIT), runs on Windows 7–11 x64, has a portable build and needs .NET 7/8. Speeds up work: launch apps/files from the keyboard, quick calculations and search without Explorer."
+ ],
+ "eg": [
+  "Download Flow Launcher (installer or portable) from the official site/GitHub and install it.",
+  "Launch it and set the hotkey in Settings (default Alt+Space).",
+  "Enable Start Flow Launcher on system startup and optionally Run as administrator in Settings → General.",
+  "Press Alt+Space, type an app name (e.g. notepad) and press Enter to launch.",
+  "Try triggers: = for calculator, > for commands, ? for web search.",
+  "Install plugins: Settings → Plugin Store → pick → Install.",
+  "Configure theme: Settings → Theme; press Ctrl+Enter on a result for actions."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ",
+  "disk": "150 МБ свободного места",
+  "extra": ".NET 7/8 Desktop Runtime (для Windows 7 может потребоваться отдельная установка); права администратора для установщика; portable-версия не требует установки",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB",
+  "diskEn": "150 MB free space",
+  "extraEn": ".NET 7/8 Desktop Runtime (may need separate install on Windows 7); administrator rights for installer; portable needs no install"
+ },
+ "shot": {"action": "keep"}
+},
+"242": {
+ "s": "Автоматизация нажатий клавиш, кликов и окон в Windows",
+ "f": [
+  "AutoHotkey v2 — бесплатный скриптовый язык с открытым кодом для автоматизации Windows. Он позволяет назначать горячие клавиши (Hotkey), отправлять нажатия (Send), кликать (Click), запускать программы, управлять окнами и процессами, читать/записывать файлы и создавать собственные утилиты.",
+  "На AHK v2 написаны тысячи скриптов: автозаполнение форм, запуск программ по сочетаниям, переключение раскладки, макросы для игр/работы, парсеры логов, GUI-интерфейсы. Версия 2 использует современный синтаксис (выражения, объекты, классы) и более строгую проверку ошибок, чем v1.",
+  "AutoHotkey бесплатен (GPLv2), работает на Windows 7–11 x64/x86, portable/установка. Полезен в мастерской для автоматизации повторяющихся действий (например, запуск диагностических утилит по Alt+1, вставка VIN, переключение между окнами). Для сложных задач совместим с COM/ActiveX и DLL-вызовами."
+ ],
+ "g": [
+  "Скачайте AutoHotkey v2 с официального сайта (autohotkey.com) и установите (выберите v2).",
+  "Создайте файл скрипта: правый клик на рабочем столе → «New → AutoHotkey Script», откройте в редакторе.",
+  "Добавьте горячую клавишу: ^!n::Run \"notepad.exe\" (Ctrl+Alt+N запустит Блокнот); сохраните.",
+  "Запустите скрипт двойным щелчком — в трее появится значок «H».",
+  "Проверьте сочетание; для отладки нажмите «Open» в трее → «View → Lines most recently executed».",
+  "Для автозапуска создайте ярлык скрипта в «shell:startup» (Win+R → shell:startup).",
+  "Для отправки текста используйте SendText \"VIN123\" в скрипте; для ожидания окна — WinWait \"Заголовок\"."
+ ],
+ "es": "Automation of key presses, clicks and windows in Windows",
+ "ef": [
+  "AutoHotkey v2 is a free open-source scripting language for Windows automation. It assigns hotkeys (Hotkey), sends key presses (Send), clicks (Click), launches programs, manages windows/processes, reads/writes files and builds your own utilities.",
+  "Thousands of scripts use AHK v2: form autofill, hotkey launch, layout switching, work/game macros, log parsers and GUI apps. Version 2 uses modern syntax (expressions, objects, classes) and stricter error checking than v1.",
+  "AutoHotkey is free (GPLv2), runs on Windows 7–11 x64/x86, portable or installed. Great for automating repeated tasks in a workshop (launching diagnostic tools on Alt+1, pasting VIN, switching windows) and supports COM/ActiveX and DLL calls."
+ ],
+ "eg": [
+  "Download AutoHotkey v2 from the official site (autohotkey.com) and install it (choose v2).",
+  "Create a script: right-click the desktop → New → AutoHotkey Script, edit it.",
+  "Add a hotkey: ^!n::Run \"notepad.exe\" (Ctrl+Alt+N starts Notepad); save.",
+  "Run the script by double-clicking — an H icon appears in the tray.",
+  "Test the hotkey; for debugging open the tray menu → Open → View → Lines most recently executed.",
+  "For autostart place a script shortcut in shell:startup (Win+R → shell:startup).",
+  "Use SendText \"VIN123\" to type text and WinWait \"Title\" to wait for a window."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ",
+  "disk": "15 МБ свободного места",
+  "extra": "Права администратора для отправки ввода в окна от администратора; дополнительных компонентов не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB",
+  "diskEn": "15 MB free space",
+  "extraEn": "Administrator rights to send input to elevated windows; no extra components"
+ },
+ "shot": {"action": "keep"}
+},
+"245": {
+ "s": "Современный терминал Windows с вкладками, профилями и разбиением окон",
+ "f": [
+  "Windows Terminal — официальный терминал Microsoft с вкладками, панелями (разбиение окна), профилями оболочек (PowerShell, CMD, WSL, Git Bash) и настраиваемым внешним видом. Он поддерживает Unicode, шрифты с лигатурами, прозрачность, фоновые изображения, цветовые схемы и поиск по буферу.",
+  "В терминале можно открыть несколько вкладок/панелей с разными оболочками, сохранить раскладку в «окнах» (Windows), переключаться по Alt+Shift+стрелки, использовать палитру команд (Ctrl+Shift+P). Настройки хранятся в JSON-файле settings.json с горячей перезагрузкой.",
+  "Windows Terminal бесплатен (MIT), работает на Windows 10 (1809+) и 11, ставится из Microsoft Store или с GitHub (требует VC++/Windows App Runtime). Незаменим для работы с консольными утилитами (Far, PowerShell, curl, Wireshark-консоль) и администрирования нескольких подключений сразу."
+ ],
+ "g": [
+  "Установите Windows Terminal из Microsoft Store или скачайте MSIX-пакет с GitHub и установите.",
+  "Запустите терминал; по умолчанию откроется PowerShell — выберите другую оболочку в списке вкладок (значок «+»/стрелка).",
+  "Откройте новую вкладку: Ctrl+Shift+T; панель: Alt+Shift+Плюс (справа/снизу).",
+  "Откройте палитру команд: Ctrl+Shift+P — здесь доступны все действия (профили, цвета, шрифты).",
+  "Настройте профиль по умолчанию: «Параметры → Запуск → Профиль по умолчанию» (например, PowerShell или Git Bash).",
+  "Измените внешний вид: «Параметры → Внешний вид» (тема, шрифт Cascadia, прозрачность, размытие).",
+  "Для правки JSON нажмите «Параметры → Открыть JSON-файл» (settings.json) и сохраните изменения — терминал перезагрузит настройки."
+ ],
+ "es": "Modern Windows Terminal with tabs, profiles and split panes",
+ "ef": [
+  "Windows Terminal is Microsoft's official terminal with tabs, panes, shell profiles (PowerShell, CMD, WSL, Git Bash) and a customisable look. It supports Unicode, ligature fonts, transparency, background images, colour schemes and search.",
+  "You can open multiple tabs/panes with different shells, save layouts in windows, switch with Alt+Shift+arrows and use the command palette (Ctrl+Shift+P). Settings live in settings.json with hot reload.",
+  "Windows Terminal is free (MIT), runs on Windows 10 (1809+) and 11 and comes from Microsoft Store or GitHub (needs VC++/Windows App Runtime). Essential for console tools (Far, PowerShell, curl) and managing several sessions at once."
+ ],
+ "eg": [
+  "Install Windows Terminal from Microsoft Store or the MSIX package from GitHub.",
+  "Launch it; PowerShell opens by default — pick another shell from the tab dropdown (+/arrow).",
+  "New tab: Ctrl+Shift+T; new pane: Alt+Shift+Plus (right/down).",
+  "Open the command palette: Ctrl+Shift+P for all actions (profiles, colours, fonts).",
+  "Set the default profile: Settings → Startup → Default profile (e.g. PowerShell or Git Bash).",
+  "Change appearance: Settings → Appearance (theme, Cascadia font, transparency, acrylic).",
+  "To edit JSON use Settings → Open JSON file (settings.json) and save — settings reload automatically."
+ ],
+ "spec": {
+  "os": "Windows 10 (1809+) / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "128 МБ",
+  "disk": "100 МБ свободного места",
+  "extra": "Windows App Runtime/VC++ (в MSIX-пакете); PowerShell/CMD/WSL установлены в системе; права администратора для установки из MSIX",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "128 MB",
+  "diskEn": "100 MB free space",
+  "extraEn": "Windows App Runtime/VC++ (in MSIX); PowerShell/CMD/WSL installed; administrator rights for MSIX install"
+ },
+ "shot": {"action": "keep"}
+},
+"220": {
+ "s": "Sysinternals AccessChk: проверка прав доступа к файлам, ключам реестра и службам",
+ "f": [
+  "AccessChk — консольная утилита Sysinternals (Mark Russinovich), показывающая права доступа к файлам, папкам, ключам реестра, службам, процессам и объектам ядра. Она отвечает на вопросы «кто имеет доступ», «какие группы могут менять», «какие службы доступны для записи обычным пользователям».",
+  "Утилита полезна администраторам и пентестерам: ключи -u/-k/-s/-c/-o определяют тип объекта, -a выводит расширенные права, -n показывает понятные имена групп, а фильтр «-w» ищет объекты с правом записи. Результат можно использовать при аудите безопасности и поиске слабых разрешений.",
+  "AccessChk бесплатна (Sysinternals EULA), работает на Windows 7–11 x64/x86, не требует установки. Полезна после переноса диагностических программ (проверить права на папки конфигов), при поиске причин «Отказано в доступе» и для проверки, какие службы можно изменить без администратора (T1546/PrivEsc)."
+ ],
+ "g": [
+  "Скачайте пакет Sysinternals Suite или AccessChk.zip с официального сайта Microsoft (live.sysinternals.com) и распакуйте.",
+  "Запустите командную строку от имени администратора и перейдите в папку с accesschk.exe (или укажите полный путь).",
+  "Проверьте права на папку: accesschk.exe -d \"C:\\ProgramData\\SOFTBASE\" — увидите, кто имеет доступ.",
+  "Проверьте права на ключ реестра: accesschk.exe -k \"HKLM\\SOFTWARE\\YourApp\".",
+  "Проверьте службы: accesschk.exe -s -w \"*\" — покажет службы, доступные для записи.",
+  "Ищем доступ для конкретного пользователя: accesschk.exe -n -u \"Users\" \"C:\\Program Files\" -w.",
+  "Для вывода только ошибок/сводки используйте ключи -q (кратко) и перенаправьте вывод в файл (accesschk ... > rights.txt)."
+ ],
+ "es": "Sysinternals AccessChk: checking access rights to files, registry keys and services",
+ "ef": [
+  "AccessChk is a Sysinternals (Mark Russinovich) console tool that shows access rights for files, folders, registry keys, services, processes and kernel objects. It answers who has access and which groups can modify what.",
+  "Useful for admins and pentesters: -u/-k/-s/-c/-o select the object type, -a shows extended rights, -n resolves group names, and -w finds objects with write access. Results help in security audits.",
+  "AccessChk is free (Sysinternals EULA), runs on Windows 7–11 x64/x86 and needs no installation. Useful after moving diagnostic apps (check folder rights), for Access Denied troubleshooting and for finding services writable by non-admins."
+ ],
+ "eg": [
+  "Download the Sysinternals Suite or AccessChk.zip from Microsoft (live.sysinternals.com) and unpack it.",
+  "Open an elevated Command Prompt and change to the accesschk folder (or use the full path).",
+  "Check folder rights: accesschk.exe -d \"C:\\ProgramData\\SOFTBASE\".",
+  "Check a registry key: accesschk.exe -k \"HKLM\\SOFTWARE\\YourApp\".",
+  "Check services: accesschk.exe -s -w \"*\" lists writeable services.",
+  "Filter for a group: accesschk.exe -n -u \"Users\" \"C:\\Program Files\" -w.",
+  "Use -q for brief output and redirect to a file (accesschk ... > rights.txt)."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "32 МБ",
+  "disk": "1 МБ свободного места",
+  "extra": "Не требует установки; права администратора для полного просмотра прав на системные объекты; консоль Windows/PowerShell",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "32 MB",
+  "diskEn": "1 MB free space",
+  "extraEn": "No installation; administrator rights for full rights visibility; Windows console/PowerShell"
+ },
+ "shot": {"action": "keep"}
+},
+"222": {
+ "s": "Sysinternals AccessEnum: просмотр разрешений папок и ключей реестра в виде отчёта",
+ "f": [
+  "AccessEnum — графическая утилита Sysinternals, показывающая эффективные права доступа к папкам и разделам реестра в древовидном виде. В отличие от AccessChk, она создаёт наглядный список: объект, пользователь/группа, уровень доступа (Read/Write/Full), а также помечает объекты, где права отличаются от родительских.",
+  "Утилита полезна для быстрого аудита: например, найти папки, куда могут писать все пользователи (риск подмены файлов), какие ключи реестра открыты для изменения, где права унаследованы неправильно. Поддерживается сканирование выбранной папки/ветки реестра, фильтр по пользователям и экспорт списка.",
+  "AccessEnum бесплатна (Sysinternals EULA), работает на Windows 7–11 x64/x86, не требует установки (portable). Используйте от имени администратора для полного сканирования; полезна администраторам при разборе проблем доступа и настройке прав после установки диагностических программ."
+ ],
+ "g": [
+  "Скачайте AccessEnum.exe с официального сайта Microsoft (live.sysinternals.com) и запустите от имени администратора.",
+  "Нажмите «Directory» и выберите папку (например, C:\\Program Files или C:\\ProgramData), затем «OK» для сканирования.",
+  "Дождитесь завершения; в таблице появятся пользователи/группы и их права (Read, Write, Full).",
+  "Нажмите столбец «Access» для сортировки — объекты с «Write» без наследования подсветятся.",
+  "Для реестра нажмите «Registry» и выберите ключ (HKLM\\SOFTWARE) — аналогичная таблица.",
+  "Сузьте список: «Users → Show only...» выберите интересующую группу (Everyone, Users).",
+  "Сохраните отчёт: «File → Save» и сохраните текст для сравнения после изменений."
+ ],
+ "es": "Sysinternals AccessEnum: folder and registry permission reports",
+ "ef": [
+  "AccessEnum is a Sysinternals GUI tool that shows effective access rights for folders and registry keys as a tree. Unlike AccessChk it produces a readable list: object, user/group, access level (Read/Write/Full) and flags objects with rights differing from parents.",
+  "It helps quick audits: find folders writable by everyone (file replacement risk), registry keys open for modification, where inheritance is broken. You can scan a chosen folder or registry branch, filter by users and export the list.",
+  "AccessEnum is free (Sysinternals EULA), runs on Windows 7–11 x64/x86 and is portable. Run as administrator for a full scan; useful for access troubleshooting and setting rights after installing diagnostic software."
+ ],
+ "eg": [
+  "Download AccessEnum.exe from Microsoft (live.sysinternals.com) and run it as administrator.",
+  "Press Directory, pick a folder (e.g. C:\\Program Files or C:\\ProgramData) and OK to scan.",
+  "Wait; the table lists users/groups and their rights (Read, Write, Full).",
+  "Click the Access column to sort — non-inherited Write objects stand out.",
+  "For the registry press Registry and choose a key (HKLM\\SOFTWARE).",
+  "Narrow the list: Users → Show only... pick a group (Everyone, Users).",
+  "Save the report: File → Save as text to compare after changes."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ",
+  "disk": "1 МБ свободного места",
+  "extra": "Не требует установки; права администратора для полного сканирования; дополнительных компонентов не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB",
+  "diskEn": "1 MB free space",
+  "extraEn": "No installation; administrator rights for a full scan; no extra components"
+ },
+ "shot": {"action": "keep"}
+},
+"223": {
+ "s": "Sysinternals AdExplorer: просмотр и редактирование Active Directory и LDAP",
+ "f": [
+  "Active Directory Explorer (AdExplorer) — графическая утилита Sysinternals для просмотра и редактирования каталога Active Directory и любых LDAP-каталогов. Она подключается к контроллеру домена, строит дерево объектов (OU, пользователи, группы, компьютеры), показывает все атрибуты и позволяет создавать/изменять/удалять объекты.",
+  "AdExplorer умеет сохранять снимки (snapshots) базы AD и сравнивать их между собой (Diff) для поиска изменений, искать объекты по фильтрам, редактировать атрибуты (например, memberOf, userAccountControl) и работать в «read-only» режиме. Поддерживается кэширование и работа с большими доменами.",
+  "Утилита бесплатна (Sysinternals EULA), работает на Windows 7–11 x64/x86, не требует установки; для работы нужны права на чтение/запись AD и сеть до контроллера домена. Полезна администраторам для диагностики групп, проверки учётных записей и сравнения снимков после изменений; не требует RSAT."
+ ],
+ "g": [
+  "Скачайте AdExplorer.exe с официального сайта Microsoft (live.sysinternals.com) и запустите (лучше от имени администратора домена).",
+  "Нажмите «File → Connect» (Ctrl+O), введите имя контроллера домена или оставьте локальный DC, нажмите «OK».",
+  "Раскройте дерево: Domain → OU → объекты; выберите объект, чтобы увидеть атрибуты справа.",
+  "Для поиска нажмите «Search» (Ctrl+F) и задайте фильтр (например, (objectClass=user) и имя).",
+  "Для редактирования щёлкните атрибут → «Edit» (или Ctrl+E); изменения записываются в AD сразу — будьте осторожны.",
+  "Сделайте снимок для сравнения: «File → Save Snapshot» (Ctrl+S), затем «File → Compare Snapshots» (Ctrl+D) с другим снимком.",
+  "Для безопасного просмотра включите «File → Read-Only mode» (при необходимости проверьте подключение)."
+ ],
+ "es": "Sysinternals AdExplorer: viewing and editing Active Directory and LDAP",
+ "ef": [
+  "Active Directory Explorer (AdExplorer) is a Sysinternals GUI tool for viewing and editing Active Directory and any LDAP directory. It connects to a domain controller, builds the object tree (OUs, users, groups, computers), shows all attributes and allows creating/editing/deleting objects.",
+  "AdExplorer saves AD snapshots and compares them (Diff) to find changes, searches objects by filters, edits attributes (memberOf, userAccountControl) and has a read-only mode. Caching supports large domains.",
+  "The tool is free (Sysinternals EULA), runs on Windows 7–11 x64/x86 and needs no installation; it needs AD read/write rights and network access to the DC. Useful for group diagnostics, account checks and snapshot comparison without RSAT."
+ ],
+ "eg": [
+  "Download AdExplorer.exe from Microsoft (live.sysinternals.com) and run it (ideally with domain admin rights).",
+  "Press File → Connect (Ctrl+O), enter the domain controller name (or leave local) and press OK.",
+  "Expand the tree: Domain → OU → objects; select an object to see attributes on the right.",
+  "To search press Search (Ctrl+F) and set a filter (e.g. (objectClass=user) and a name).",
+  "To edit click an attribute → Edit (or Ctrl+E); changes are written to AD immediately — be careful.",
+  "For comparison save a snapshot: File → Save Snapshot (Ctrl+S), then File → Compare Snapshots (Ctrl+D).",
+  "For safe inspection enable File → Read-Only mode."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "128 МБ (рекомендуется 512 МБ для больших доменов)",
+  "disk": "5 МБ свободного места + место под снимки",
+  "extra": "Сеть до контроллера домена; учётная запись с правами чтения/записи AD; не требует установки и RSAT",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "128 MB (512 MB recommended for large domains)",
+  "diskEn": "5 MB free space + snapshot space",
+  "extraEn": "Network to the domain controller; account with AD read/write rights; no install and no RSAT needed"
+ },
+ "shot": {"action": "keep"}
+},
+"235": {
+ "s": "Sysinternals AdInsight: трассировка LDAP-запросов приложений в реальном времени",
+ "f": [
+  "AdInsight — графическая утилита Sysinternals для трассировки клиентских вызовов Active Directory (LDAP). Она в реальном времени показывает, какие приложения и процессы обращаются к контроллеру домена, какие запросы LDAP/ADSI/CLDAP отправляют (поиск, чтение, изменение), как долго они выполняются и какие ответы получают.",
+  "Утилита полезна администраторам и разработчикам: она показывает вкладки Processes (список процессов с AD-трафиком), Events (журнал запросов), Operations (статистика LDAP-операций) и позволяет фильтровать по процессу/операции, сохранять журнал в файл и анализировать медленные запросы.",
+  "AdInsight бесплатна (Sysinternals EULA), работает на Windows 7–11 x64/x86, не требует установки. Используйте её для поиска причины зависания входа в домен, медленных запросов приложений к AD, проверки, какое ПО постоянно опрашивает каталог, и анализа ошибок аутентификации; для трассировки требуются права администратора."
+ ],
+ "g": [
+  "Скачайте AdInsight.zip с официального сайта Microsoft (live.sysinternals.com) и распакуйте (файлы adinsight.exe + adinsight64.exe).",
+  "Запустите adinsight64.exe от имени администратора (или соответствующий x86).",
+  "Откройте нужную вкладку: «Processes» — список процессов, обращающихся к AD; «Events» — поток запросов.",
+  "Нажмите «Start»/«Trace» (F5), чтобы начать запись, и выполните действие, которое нужно отладить (вход, запуск программы).",
+  "Остановите запись (F6) и изучите Events: время, процесс, операция LDAP (search/bind), длительность, результат.",
+  "Отфильтруйте по процессу: «Filter → By Process» или щёлкните процесс на вкладке Processes.",
+  "Сохраните журнал: «File → Save As» (TXT/CSV) и передайте разработчикам/администратору для анализа."
+ ],
+ "es": "Sysinternals AdInsight: real-time tracing of application LDAP requests",
+ "ef": [
+  "AdInsight is a Sysinternals GUI tool tracing Active Directory (LDAP) client calls. In real time it shows which apps and processes contact the domain controller, which LDAP/ADSI/CLDAP requests they send (search, read, modify), how long they take and what they receive.",
+  "Useful for admins and developers: tabs Processes (processes with AD traffic), Events (request log), Operations (LDAP statistics) with filtering by process/operation and saving logs for analysis of slow requests.",
+  "AdInsight is free (Sysinternals EULA), runs on Windows 7–11 x64/x86 and needs no installation. Use it to find slow domain logons, slow app AD queries and constant directory polling; tracing requires administrator rights."
+ ],
+ "eg": [
+  "Download AdInsight.zip from Microsoft (live.sysinternals.com) and unpack it (adinsight.exe + adinsight64.exe).",
+  "Run adinsight64.exe as administrator (or the x86 build).",
+  "Open tabs: Processes lists AD-active processes; Events shows the request stream.",
+  "Press Start/Trace (F5) to record and perform the action to debug (logon, app start).",
+  "Stop (F6) and study Events: time, process, LDAP operation (search/bind), duration, result.",
+  "Filter by process: Filter → By Process or click a process on the Processes tab.",
+  "Save the log: File → Save As (TXT/CSV)."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "128 МБ",
+  "disk": "5 МБ свободного места",
+  "extra": "Права администратора; сеть до контроллера домена; не требует установки",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "128 MB",
+  "diskEn": "5 MB free space",
+  "extraEn": "Administrator rights; network to the domain controller; no installation"
+ },
+ "shot": {"action": "keep"}
+},
+"243": {
+ "s": "Sysinternals AdRestore: восстановление удалённых объектов Active Directory",
+ "f": [
+  "AdRestore — консольная утилита Sysinternals для восстановления «tombstone»-объектов Active Directory, удалённых в пределах времени жизни корзины AD (60–180 дней по умолчанию). Она подключается к контроллеру домена по LDAP, перечисляет удалённые объекты (пользователи, группы, OU) и позволяет восстановить их одним нажатием.",
+  "Утилита выводит список удалённых объектов с DN, датой удаления и GUID, поддерживает восстановление конкретного объекта по имени (AdRestore \"Имя\") или интерактивный список с выбором «y/n» для каждого. Восстановление возвращает объект с тем же SID и правами, что важно для сохранения доступа к ресурсам.",
+  "AdRestore бесплатна (Sysinternals EULA), работает на Windows 7–11 x64/x86, не требует установки; требует прав администратора домена/прав на восстановление. Полезна при случайном удалении учётной записи/группы: позволяет вернуть объект без пересоздания и перенастройки прав; после восстановления проверьте членство в группах."
+ ],
+ "g": [
+  "Скачайте AdRestore.exe с официального сайта Microsoft (live.sysinternals.com) и запустите консоль от имени администратора домена.",
+  "Запустите AdRestore без параметров: adrestore.exe — утилита подключится к ближайшему контроллеру домена и покажет удалённые объекты.",
+  "Просмотрите список: имя (CN), тип, дата удаления; запомните нужный объект.",
+  "Для восстановления одного объекта выполните: adrestore.exe \"Имя объекта\" (или DN) и подтвердите «y».",
+  "Для интерактивного режима выбирайте объекты и нажимайте «y» для восстановления, «n» — пропустить.",
+  "Проверьте восстановление: откройте оснастку AD (dsa.msc) или выполните ldap-запрос — объект должен появиться.",
+  "При необходимости восстановите членство в группах и проверьте вход пользователя; для указания DC используйте синтаксис \\\\DC-имя перед командой."
+ ],
+ "es": "Sysinternals AdRestore: restoring deleted Active Directory objects",
+ "ef": [
+  "AdRestore is a Sysinternals console tool for restoring Active Directory tombstone objects deleted within the AD recycle bin lifetime (60–180 days by default). It connects to a DC over LDAP, lists deleted objects (users, groups, OUs) and restores them in one step.",
+  "It shows DN, deletion date and GUID, supports restoring a single object by name (AdRestore \"Name\") or an interactive list with y/n per object. Restored objects keep the same SID and rights — important for preserving resource access.",
+  "AdRestore is free (Sysinternals EULA), runs on Windows 7–11 x64/x86, needs no install; requires domain admin/restore rights. Useful after accidentally deleting an account/group: restore without recreating and reconfiguring rights; verify group membership afterwards."
+ ],
+ "eg": [
+  "Download AdRestore.exe from Microsoft (live.sysinternals.com) and open a console as domain administrator.",
+  "Run AdRestore with no arguments: adrestore.exe — it connects to the nearest DC and lists deleted objects.",
+  "Review the list (CN, type, deletion date).",
+  "To restore one object run adrestore.exe \"Object name\" (or DN) and confirm y.",
+  "For interactive mode choose objects and press y to restore, n to skip.",
+  "Verify: open AD tools (dsa.msc) or run an LDAP query — the object should appear.",
+  "Restore group memberships if needed and test logon; to target a DC prefix the command with \\\\DC-name."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "32 МБ",
+  "disk": "1 МБ свободного места",
+  "extra": "Права администратора домена (или восстановление объектов AD); сеть до контроллера домена; не требует установки",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "32 MB",
+  "diskEn": "1 MB free space",
+  "extraEn": "Domain admin (or AD restore) rights; network to the domain controller; no installation"
+ },
+ "shot": {"action": "keep"}
+},
+"244": {
+ "s": "Sysinternals Autologon: автоматический вход в Windows без хранения пароля в реестре",
+ "f": [
+  "Autologon — утилита Sysinternals, настраивающая автоматический вход (AutoAdminLogon) в Windows. В отличие от ручного ввода пароля в regedit, она шифрует пароль с помощью LSA-секретов (DPAPI) и сохраняет его в защищённом виде, исключая хранение открытого текста в реестре.",
+  "Утилита запускается один раз: введите имя пользователя, домен (или имя ПК), пароль и нажмите «Enable»; для отключения — «Disable». Поддерживаются локальные учётные записи и доменные, а также вход в режиме киоска/сенсорного терминала.",
+  "Autologon бесплатна (Sysinternals EULA), работает на Windows 7–11 x64/x86, portable. Полезна для рабочих станций в мастерской (автоматический запуск диагностической программы после включения), терминалов и тестовых стендов; помните о рисках автоматического входа — ограничьте физический доступ к ПК."
+ ],
+ "g": [
+  "Скачайте Autologon.zip с официального сайта Microsoft (live.sysinternals.com) и распакуйте.",
+  "Запустите Autologon.exe от имени администратора (x64 на 64-битной системе).",
+  "Введите имя пользователя (без домена), домен (или имя компьютера) и пароль.",
+  "Нажмите «Enable» — утилита сохранит зашифрованный пароль в реестре (LSA).",
+  "Перезагрузите ПК и проверьте автоматический вход.",
+  "Для отключения запустите Autologon.exe и нажмите «Disable».",
+  "Если вход не происходит — проверьте, что учётная запись не заблокирована и не требует смены пароля; при необходимости введите пароль заново."
+ ],
+ "es": "Sysinternals Autologon: automatic Windows logon without plaintext password in registry",
+ "ef": [
+  "Autologon is a Sysinternals tool that configures Windows automatic logon (AutoAdminLogon). Unlike manual regedit editing, it encrypts the password with LSA secrets (DPAPI) and stores it protected, avoiding plaintext in the registry.",
+  "Run it once: enter user name, domain (or PC name), password and press Enable; press Disable to turn it off. Local and domain accounts are supported, as well as kiosk/touch terminals.",
+  "Autologon is free (Sysinternals EULA), runs on Windows 7–11 x64/x86 and is portable. Useful for workshop workstations (auto-start a diagnostic app after boot), terminals and test benches; remember the risks — restrict physical access."
+ ],
+ "eg": [
+  "Download Autologon.zip from Microsoft (live.sysinternals.com) and unpack it.",
+  "Run Autologon.exe as administrator (x64 on 64-bit Windows).",
+  "Enter the user name (without domain), domain (or computer name) and password.",
+  "Press Enable — the tool stores the encrypted password in LSA secrets.",
+  "Reboot and verify the automatic logon.",
+  "To disable run Autologon.exe and press Disable.",
+  "If logon fails, make sure the account is not locked and does not require a password change; re-enter the password if needed."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "32 МБ",
+  "disk": "1 МБ свободного места",
+  "extra": "Права администратора; отключённый/учитываемый сценарий входа (Ctrl+Alt+Del не требуется); не требует установки",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "32 MB",
+  "diskEn": "1 MB free space",
+  "extraEn": "Administrator rights; consider account sign-in requirements (Ctrl+Alt+Del prompt); no installation"
+ },
+ "shot": {"action": "keep"}
+}
+}

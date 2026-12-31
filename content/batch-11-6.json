@@ -1,0 +1,362 @@
+{
+"1111": {
+ "s": "ACE Stream 3.2.8: медиаплеер и платформа для просмотра P2P-трансляций — торрент-телевидение, воспроизведение потоков acestream и сетевых ссылок: чем больше зрителей, тем стабильнее трансляция; бесплатно; 175,8 МБ",
+ "f": [
+  "ACE Stream Media — бесплатная платформа для просмотра онлайновых P2P-трансляций: она использует технологию BitTorrent, чтобы раздавать видеопоток между зрителями. Чем больше людей смотрят трансляцию, тем меньше нагрузка на источник и тем стабильнее картинка — поэтому ACE Stream любят за прямые трансляции программ, матчей и телеканалов.",
+  "Возможности: встроенный медиаплеер на базе VLC-подобного движка, воспроизведение ссылок вида acestream://, торрент-ТВ по magnet-ссылкам, открытие сетевых потоков (m3u8, http), трансляция собственного контента (Broadcasting), запись потока, поддержка субтитров, аудиодорожек и высокого разрешения вплоть до 4K, буферизация и кэширование, работа с внешними плеерами через локальный HTTP-прокси, история и избранное.",
+  "Лицензия и нюансы: программа бесплатная (freeware, acestream.org), в каталоге установщик Ace_Stream_Media_3.2.8.exe с зеркала SoftPortal (175,8 МБ). Важно: просмотр идёт через P2P, то есть ваш компьютер одновременно раздаёт части потока другим зрителям — расходуется исходящий трафик, а провайдер может видеть P2P-активность. Ряд провайдеров ограничивает доступ к P2P-протоколам. Смотрите только легальные трансляции. Поддерживаются Windows 7–11 (x64); интерфейс на русском."
+ ],
+ "g": [
+  "Запустите скачанный Ace_Stream_Media_3.2.8.exe и установите программу (снимайте галочки дополнительных предложений).",
+  "После установки откройте меню «Пуск → ACE Stream → ACE Stream Media».",
+  "Чтобы смотреть трансляцию, нажмите «Медиа → Открыть torrent», вставьте ссылку acestream:// или magnet и нажмите «Воспроизвести».",
+  "Дождитесь буферизации (обычно 10–30 секунд) — плеер начнёт показывать поток.",
+  "При рывках увеличьте размер кэша в настройках плеера («Инструменты → Настройки → ACE Stream»).",
+  "Для приёма потока во внешнем плеере (VLC, MPC) скопируйте из ACE Stream локальную ссылку на поток (она начинается с http://127.0.0.1:6878/ace/getstream) и откройте её в плеере.",
+  "Для собственной трансляции выберите «Медиа → Трансляция» и укажите файл или источник; помните об исходящем трафике и авторских правах."
+ ],
+ "es": "ACE Stream 3.2.8: a media player and platform for P2P broadcasts — torrent-TV, playback of acestream streams and network links: the more viewers, the steadier the stream; free; 175.8 MB",
+ "ef": [
+  "ACE Stream Media is a free platform for online P2P streaming: it uses BitTorrent technology to share the video stream among viewers. The more people watch, the lower the load on the source and the steadier the picture — hence its popularity for live shows, matches and TV channels.",
+  "Features: a built-in player based on a VLC-like engine, playback of acestream:// links, torrent-TV via magnet links, network streams (m3u8, http), broadcasting your own content, stream recording, subtitles and audio track support, resolutions up to 4K, buffering and caching, a local HTTP proxy for external players, history and favourites.",
+  "Licence and caveats: freeware (acestream.org); the catalog ships Ace_Stream_Media_3.2.8.exe from a SoftPortal mirror (175.8 MB). Important: playback is P2P, so your PC also uploads parts of the stream to other viewers — outbound traffic is consumed and your ISP can see P2P activity. Some ISPs throttle P2P protocols. Watch only legal broadcasts. Windows 7–11 supported (x64); Russian UI."
+ ],
+ "eg": [
+  "Run the downloaded Ace_Stream_Media_3.2.8.exe and install (untick extra offers).",
+  "Open Start → ACE Stream → ACE Stream Media.",
+  "To watch, click Media → Open torrent, paste an acestream:// or magnet link and press Play.",
+  "Wait for buffering (usually 10–30 seconds) — the player starts showing the stream.",
+  "If it stutters increase the cache size under Tools → Preferences → ACE Stream.",
+  "To play the stream in an external player (VLC, MPC) copy the local stream link from ACE Stream (it starts with http://127.0.0.1:6878/ace/getstream) and open it there.",
+  "To broadcast your own content pick Media → Broadcast and provide a file or source; mind outbound traffic and copyright."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x64",
+  "cpu": "Двухъядерный процессор или лучше",
+  "ram": "От 2 ГБ",
+  "disk": "Около 500 МБ",
+  "extra": "Доступ в интернет; неограниченный или щедрый исходящий трафик для P2P-раздачи; права администратора; бесплатно",
+  "cpuEn": "Dual-core CPU or better",
+  "ramEn": "2 GB or more",
+  "diskEn": "About 500 MB",
+  "extraEn": "Internet access; generous outbound traffic for P2P sharing; administrator rights; free"
+ },
+ "shot": {"action": "keep"}
+},
+"1112": {
+ "s": "Planet VPN 2.10.112.119: бесплатный VPN-клиент с серверами в разных странах — шифрует трафик, скрывает IP-адрес и помогает открывать сайты, ограниченные по региону; бесплатный тариф, Premium снимает ограничения; 120,9 МБ",
+ "f": [
+  "Planet VPN — бесплатный VPN-клиент от сервиса FreeVPN.Planet: подключает компьютер к удалённому серверу в другой стране, шифрует весь интернет-трафик и подменяет IP-адрес, чтобы сайты и сервисы видели вас как пользователя из выбранного региона. Подходит для защиты трафика в публичных Wi-Fi-сетях и доступа к контенту своей страны за рубежом.",
+  "Возможности: серверы в нескольких странах (США, Великобритания, Германия, Нидерланды, Франция и другие — часть доступна на бесплатном тарифе), шифрование трафика, протоколы OpenVPN/WireGuard в зависимости от версии, подключение в один клик, автозапуск, выбор страны и конкретного сервера, килл-свитч (блокировка интернета при обрыве VPN), раздельное туннелирование для отдельных приложений (в Premium), работа без регистрации для базового тарифа.",
+  "Лицензия и нюансы: программа бесплатная с премиальным тарифом Premium: на бесплатном тарифе ограничен выбор серверов и скорость/пропускная способность, Premium открывает все локации и убирает ограничения. Версия в каталоге — 2.10.112.119 (файл planetvpn.exe с зеркала SoftPortal, 120,9 МБ); поддерживаются Windows 7–11 (x64). Бесплатный VPN не заменяет платный для чувствительных данных — часть сервисов может собирать статистику; интерфейс на русском."
+ ],
+ "g": [
+  "Запустите скачанный planetvpn.exe, примите лицензию и установите программу.",
+  "При первом запуске при желании зарегистрируйтесь по e-mail (или используйте гостевой режим).",
+  "На главном экране выберите страну/сервер из списка бесплатных локаций.",
+  "Нажмите «Подключить» (большая кнопка) и дождитесь статуса «Подключено».",
+  "Проверьте IP: откройте любой сайт проверки IP — должен отображаться адрес сервера VPN.",
+  "В настройках включите «Запускать при старте» и «Kill Switch», если хотите защитить трафик от обрыва.",
+  "Для смены локации нажмите «Отключить», выберите другую страну и подключитесь снова; для всех серверов нужен Premium."
+ ],
+ "es": "Planet VPN 2.10.112.119: a free VPN client with servers in various countries — encrypts traffic, hides the IP address and helps reach region-locked sites; free tier, Premium removes limits; 120.9 MB",
+ "ef": [
+  "Planet VPN is a free VPN client from FreeVPN.Planet: it connects the PC to a remote server in another country, encrypts all internet traffic and replaces the IP address, so sites and services see you as a user from the chosen region. Suitable for protecting traffic on public Wi-Fi and accessing home content abroad.",
+  "Features: servers in several countries (USA, UK, Germany, Netherlands, France and others — some on the free tier), traffic encryption, OpenVPN/WireGuard depending on build, one-click connect, autostart, country and server selection, a kill switch (blocks internet on drop) and split tunnelling for selected apps in Premium; the basic tier works without registration.",
+  "Licence and caveats: free with a Premium tier: the free plan limits server choice and speed/bandwidth, Premium unlocks all locations. The catalog version is 2.10.112.119 (file planetvpn.exe from a SoftPortal mirror, 120.9 MB); Windows 7–11 supported (x64). A free VPN is not a substitute for a paid one with sensitive data — some services collect statistics; Russian UI."
+ ],
+ "eg": [
+  "Run the downloaded planetvpn.exe, accept the licence and install.",
+  "On first launch register by e-mail if you wish (or use guest mode).",
+  "On the main screen pick a country/server from the free locations list.",
+  "Click Connect and wait for the Connected status.",
+  "Check the IP: open any IP-check site — the VPN server address should show.",
+  "In settings enable Launch at startup and Kill Switch to protect traffic on drops.",
+  "To change location click Disconnect, pick another country and reconnect; all servers need Premium."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 512 МБ",
+  "disk": "Около 300 МБ",
+  "extra": "Доступ в интернет; права администратора; бесплатный тариф ограничен, Premium — платный",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "512 MB or more",
+  "diskEn": "About 300 MB",
+  "extraEn": "Internet access; administrator rights; the free tier is limited, Premium is paid"
+ },
+ "shot": {"action": "keep"}
+},
+"1113": {
+ "s": "Psiphon VPN 3.188 (Psiphon Inc.): средство обхода интернет-блокировок — автоматически подбирает способы подключения (VPN, SSH, HTTP-прокси и др.) и защищает соединение, помогая открывать заблокированные сайты; бесплатно; 10,8 МБ",
+ "f": [
+  "Psiphon — бесплатный инструмент обхода цензуры и блокировок от канадской Psiphon Inc.: он автоматически подбирает, какой способ соединения работает в вашей сети (OpenVPN, SSH-туннели, HTTP/SOCKS-прокси, домены-«фронтинги»), и шифрует трафик, чтобы открывать заблокированные сайты. Используется пользователями в странах с жёсткой фильтрацией интернета и путешественниками.",
+  "Возможности: автоматический выбор рабочего протокола и сервера, поддержка «экстренного» режима при сбоях, шифрование всего трафика и скрытие IP, региональные маршруты и выбор страны выхода (часть функций — в платном тарифе), работа без регистрации, встроенный браузер (в мобильных версиях); на Windows клиент работает как системный прокси/VPN, позволяя пользоваться любыми браузерами и приложениями.",
+  "Лицензия и нюансы: программа бесплатная (psiphon3.com, клиент частично с открытым исходным кодом), с платными тарифами Psiphon Pro для повышения скорости и доступа к дополнительным регионам: на бесплатном тарифе скорость ограничена при высокой нагрузке сети, а тяжёлое видео смотреть неудобно. Версия в каталоге — 3.188 (официальная ссылка psiphon3.com, файл psiphon3.exe); поддерживаются Windows 7–11; интерфейс на многих языках, включая русский."
+ ],
+ "g": [
+  "Запустите скачанный psiphon3.exe — программа не требует установки (портативная).",
+  "При первом запуске выберите «Параметры» посмотреть настройки: язык, способ подключения («Выбрать автоматически» — лучший вариант).",
+  "Нажмите «Подключиться» и дождитесь статуса «Подключено» — программа сама найдёт рабочий канал.",
+  "После подключения откройте браузер и проверьте свой IP на любом сайте проверки.",
+  "Если сайт всё равно не открывается, смените «Регион» в настройках или переподключитесь кнопкой «Сменить сервер».",
+  "Не отключайте клиент, пока идёт работа: трафик идёт через туннель только при активном подключении.",
+  "Для остановки нажмите «Отключиться» и закройте окно; для Windows-версии можно включить «Системный прокси» в настройках."
+ ],
+ "es": "Psiphon VPN 3.188 (Psiphon Inc.): a circumvention tool — automatically picks a working connection method (VPN, SSH, HTTP proxy and more) and secures the link, helping open blocked sites; free; 10.8 MB",
+ "ef": [
+  "Psiphon is a free anti-censorship tool by Canada's Psiphon Inc.: it automatically chooses which connection method works in your network (OpenVPN, SSH tunnels, HTTP/SOCKS proxies, domain fronting) and encrypts traffic so blocked sites open. It is used by people in heavily filtered countries and by travellers.",
+  "Features: automatic protocol and server selection, an emergency mode on failures, full traffic encryption and IP masking, region routes and exit country choice (some features in the paid tier), no registration, a built-in browser on mobile; on Windows the client works as a system proxy/VPN so any browser or app can use it.",
+  "Licence and caveats: free (psiphon3.com, the client is partly open source) with paid Psiphon Pro tiers for faster speed and extra regions: the free tier is speed-limited under load, so heavy video is awkward. The catalog version is 3.188 (official psiphon3.com link, file psiphon3.exe); Windows 7–11 supported; many UI languages including Russian."
+ ],
+ "eg": [
+  "Run the downloaded psiphon3.exe — no installation needed (portable).",
+  "On first launch open Options to review settings: language, connection mode (Choose automatically is best).",
+  "Click Connect and wait for Connected — the tool finds a working channel itself.",
+  "Once connected open a browser and check your IP on any IP-check site.",
+  "If a site still fails change the Region in settings or reconnect via the Change server button.",
+  "Keep the client running while you work: traffic goes through the tunnel only while connected.",
+  "Click Disconnect and close the window to stop; on Windows you can enable System proxy in settings."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x86 и x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 256 МБ",
+  "disk": "Около 50 МБ (работает без установки)",
+  "extra": "Доступ в интернет; бесплатно, на бесплатном тарифе скорость может ограничиваться при нагрузке",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "256 MB or more",
+  "diskEn": "About 50 MB (no installation)",
+  "extraEn": "Internet access; free, the free tier may throttle speed under load"
+ },
+ "shot": {"action": "keep"}
+},
+"1114": {
+ "s": "Windscribe 2.24.12 (Windscribe Limited): VPN-клиент с бесплатным тарифом (до 10 ГБ в месяц) и серверами десятков стран — шифрует соединение, скрывает IP, блокирует рекламу и трекеры и защищает данные в публичных сетях; 40,1 МБ",
+ "f": [
+  "Windscribe — канадский VPN-сервис с щедрым бесплатным тарифом: он шифрует весь трафик компьютера, подменяет IP-адрес и предоставляет серверы в десятках стран, а также встроенный блокировщик рекламы и трекеров R.O.B.E.R.T. на уровне DNS. Популярен за честные условия бесплатного плана и прозрачную политику приватности.",
+  "Возможности: бесплатный тариф до 10 ГБ трафика в месяц (если подтвердить e-mail — лимит выше) с серверами в ограниченном наборе стран (США, Канада, Великобритания, Германия, Нидерланды, Франция, Швейцария, Румыния и др.), шифрование AES-256 и протоколы WireGuard/IKEv2/OpenVPN, блокировка рекламы и трекеров (ROBERT), раздельное туннелирование, килл-свитч, «Ложный IP» для обхода блокировок, выбор порта и протокола, автозапуск и спички подключения; в Pro — все локации, неограниченный трафик, порт-форвардинг и статический IP.",
+  "Лицензия и нюансы: программа бесплатная с платным тарифом Pro; на бесплатном плане действует лимит 10 ГБ/мес и ограниченный список локаций. Версия в каталоге — 2.24.12 (файл Windscribe_2.24.12_amd64.exe с зеркала SoftPortal, 40,1 МБ); поддерживаются Windows 7–11 (x64); интерфейс на английском."
+ ],
+ "g": [
+  "Запустите скачанный Windscribe_2.24.12_amd64.exe и установите клиент (нужны права администратора).",
+  "При первом запуске нажмите «I already have an account» или «Create a free account» и зарегистрируйтесь по e-mail.",
+  "На главном экране нажмите кнопку питания (On) — клиент подключится к ближайшему серверу.",
+  "Выберите нужную страну из списка бесплатных локаций в выпадающем меню.",
+  "Включите блокировку рекламы/трекеров (ROBERT) в настройках «Preferences → ROBERT».",
+  "Проверьте остаток трафика в разделе профиля; при исчерпании лимита подключение заблокируется до следующего месяца.",
+  "Для раздельного туннелирования откройте «Preferences → Split Tunneling» и выберите приложения (в платном тарифе — расширенно)."
+ ],
+ "es": "Windscribe 2.24.12 (Windscribe Limited): a VPN client with a free tier (up to 10 GB per month) and servers in dozens of countries — encrypts traffic, hides the IP, blocks ads and trackers and protects data on public networks; 40.1 MB",
+ "ef": [
+  "Windscribe is a Canadian VPN service with a generous free tier: it encrypts all PC traffic, replaces the IP address, offers servers in dozens of countries and a built-in DNS-level ad and tracker blocker called R.O.B.E.R.T. It is popular for honest free-plan terms and a transparent privacy policy.",
+  "Features: a free tier of up to 10 GB per month (more after e-mail confirmation) with servers in a limited set of countries (USA, Canada, UK, Germany, Netherlands, France, Switzerland, Romania and more), AES-256 encryption and WireGuard/IKEv2/OpenVPN protocols, R.O.B.E.R.T. ad/tracker blocking, split tunnelling, kill switch, a “Fake IP” anti-blocking option, port and protocol choice, autostart and connection lists; Pro adds all locations, unlimited traffic, port forwarding and static IP.",
+  "Licence and caveats: free with a paid Pro tier; the free plan caps traffic at 10 GB/month and limits locations. The catalog version is 2.24.12 (file Windscribe_2.24.12_amd64.exe from a SoftPortal mirror, 40.1 MB); Windows 7–11 supported (x64); English UI."
+ ],
+ "eg": [
+  "Run the downloaded Windscribe_2.24.12_amd64.exe and install (admin rights needed).",
+  "On first launch click Create a free account or sign in with an existing one.",
+  "Hit the power button (On) on the main screen — the client connects to the nearest server.",
+  "Pick the country you need from the free locations list in the dropdown.",
+  "Enable ad/tracker blocking (ROBERT) under Preferences → ROBERT.",
+  "Check remaining traffic in your profile; once the limit is used up, connections stop until next month.",
+  "For split tunnelling open Preferences → Split Tunneling and choose apps (extended in the paid tier)."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 512 МБ",
+  "disk": "Около 200 МБ",
+  "extra": "Доступ в интернет; права администратора; бесплатный тариф до 10 ГБ/мес, Pro — платный",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "512 MB or more",
+  "diskEn": "About 200 MB",
+  "extraEn": "Internet access; administrator rights; free tier up to 10 GB/month, Pro is paid"
+ },
+ "shot": {"action": "keep"}
+},
+"1115": {
+ "s": "OpenVPN 2.7.8: клиент и сервер OpenVPN для создания защищённых VPN-туннелей — шифрование трафика, работа с конфигурационными файлами .ovpn, сертификатами и ключами, TAP/Wintun-драйверы, OpenVPN GUI; бесплатно (GPL, Community); 5,6 МБ",
+ "f": [
+  "OpenVPN — открытый (GPL-2.0) стандарт де-факто для корпоративных и личных VPN: в одном пакете и клиент, и сервер. В Windows устанавливается OpenVPN GUI, служба OpenVPNService, драйвер виртуального адаптера (TAP-Windows6 и Wintun) и консольные утилиты openvpn.exe, ovpn2http и другие. С помощью .ovpn-конфигураций подключается к любому OpenVPN-серверу — своему, корпоративному или провайдерскому.",
+  "Возможности: шифрование AES-256-GCM и другие шифры (TLS 1.3, ChaCha20), аутентификация по сертификатам и логину/паролю, режимы TUN (маршрутизируемый туннель) и TAP (мост в локальную сеть), раздельное туннелирование через маршруты в конфиге, сжатие, поддержка IPv6, DHCP-опции, плагины, управление через Management Interface, автозапуск, логи и подробный отладочный вывод.",
+  "Лицензия и нюансы: Community-редакция бесплатная и открытая (openvpn.net/community, пакет OpenVPN-2.7.8-I001-amd64.msi), для коммерческих задач есть платная OpenVPN Access Server; готовых «серверов под ключ» в Community нет — конфигурацию нужно брать у провайдера или поднимать свой сервер. Ветка 2.7 включает драйвер Wintun и улучшения производительности; поддерживаются Windows 7–11 (x64); интерфейс на английском."
+ ],
+ "g": [
+  "Запустите скачанный OpenVPN-2.7.8-I001-amd64.msi и установите пакет с компонентами OpenVPN GUI и драйвером.",
+  "Получите у провайдера или админа файл конфигурации .ovpn (и сертификаты/ключи, если они отдельные).",
+  "Скопируйте файл .ovpn в папку «C:\\Program Files\\OpenVPN\\config» (или «C:\\Users\\имя\\OpenVPN\\config»).",
+  "Щёлкните по значку OpenVPN GUI в трее правой кнопкой и выберите «Connect» для нужного профиля.",
+  "При запросе введите логин и пароль (если в конфиге указан auth-user-pass).",
+  "Проверьте подключение: значок станет зелёным, а на сайте проверки IP покажется адрес VPN.",
+  "Для автозапуска включите «Connect on startup» в настройках профиля; логи смотрите в папке log."
+ ],
+ "es": "OpenVPN 2.7.8: the OpenVPN client and server for secure VPN tunnels — traffic encryption, .ovpn configuration files, certificates and keys, TAP/Wintun drivers, OpenVPN GUI; free (GPL, Community); 5.6 MB",
+ "ef": [
+  "OpenVPN is the de facto open (GPL-2.0) standard for corporate and personal VPNs, shipping both client and server. On Windows it installs OpenVPN GUI, the OpenVPNService service, the virtual adapter driver (TAP-Windows6 and Wintun) and command-line tools. With .ovpn files it connects to any OpenVPN server — your own, a corporate one or a provider's.",
+  "Features: AES-256-GCM and other ciphers (TLS 1.3, ChaCha20), certificate and username/password authentication, TUN (routed tunnel) and TAP (bridged LAN) modes, split tunnelling via routes, compression, IPv6, DHCP options, plugins, the Management Interface, autostart, logs and detailed debug output.",
+  "Licence and caveats: the Community edition is free and open source (openvpn.net/community, package OpenVPN-2.7.8-I001-amd64.msi); commercial use can use paid OpenVPN Access Server. Community has no ready-made servers — take a config from a provider or run your own. The 2.7 branch adds the Wintun driver and performance gains; Windows 7–11 supported (x64); English UI."
+ ],
+ "eg": [
+  "Run the downloaded OpenVPN-2.7.8-I001-amd64.msi and install with the OpenVPN GUI component and driver.",
+  "Get an .ovpn configuration file from your provider or admin (plus separate certificates and keys if any).",
+  "Copy the .ovpn file into «C:\\Program Files\\OpenVPN\\config» (or «C:\\Users\\name\\OpenVPN\\config»).",
+  "Right-click the OpenVPN GUI tray icon and pick Connect for the profile.",
+  "Enter the username and password if asked (when the config has auth-user-pass).",
+  "Check the connection: the icon turns green and an IP-check site shows the VPN address.",
+  "For autostart enable Connect on startup in the profile settings; logs live in the log folder."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 256 МБ",
+  "disk": "Около 50 МБ",
+  "extra": "Права администратора для установки драйвера; файл конфигурации .ovpn от провайдера или свой сервер; бесплатно (GPL-2.0)",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "256 MB or more",
+  "diskEn": "About 50 MB",
+  "extraEn": "Administrator rights to install the driver; an .ovpn config from a provider or your own server; free (GPL-2.0)"
+ },
+ "shot": {"action": "keep"}
+},
+"1116": {
+ "s": "DNS Jumper 2.3 (Sordum): компактная утилита для быстрого переключения DNS-серверов — находит самый быстрый DNS, меняет настройки в один клик, очищает кэш и восстанавливает исходные настройки; бесплатно, работает без установки; 0,6 МБ",
+ "f": [
+  "DNS Jumper от Sordum — лёгкая портативная утилита, которая избавляет от ручного прописывания DNS в свойствах сетевого адаптера: она показывает список популярных DNS-серверов (Google, Cloudflare, Quad9, OpenDNS, AdGuard, Comodo и многих других), проверяет скорость каждого и позволяет переключиться на выбранный в один клик.",
+  "Возможности: бенчмарк DNS-серверов (поиск самого быстрого), большой встроенный список публичных DNS (в том числе фильтрующих рекламу и вредоносные сайты), настройка IPv4 и IPv6, выбор сетевого адаптера, кнопка «Flush DNS» (очистка кэша), сброс на автоматический DNS или возврат к предыдущим настройкам, добавление своих DNS-серверов, экспорт и импорт списков, кнопка «Quick DNS» для одного клика, интерфейс на русском и других языках.",
+  "Лицензия и нюансы: программа бесплатная (freeware, sordum.org), работает без установки из архива DnsJumper.zip; для смены DNS нужны права администратора (запуск от имени администратора). Изменение DNS не шифрует трафик — это лишь способ ускорить разрешение имён, обойти DNS-блокировки или фильтровать рекламу; при проблемах верните автоматический DNS кнопкой «Default» или «Reset». Версия в каталоге — 2.3 (официальная ссылка sordum.org); поддерживаются Windows 7–11 (x86 и x64)."
+ ],
+ "g": [
+  "Распакуйте скачанный DnsJumper.zip в любую папку и запустите DnsJumper.exe от имени администратора.",
+  "В поле «Сетевые карты» выберите адаптер, для которого хотите сменить DNS (Wi-Fi или Ethernet).",
+  "В выпадающем списке выберите DNS-сервер (например, Cloudflare 1.1.1.1 или Google 8.8.8.8) или нажмите «Найти самый быстрый DNS».",
+  "Дождитесь завершения теста — программа покажет время отклика и подсветит лучший сервер.",
+  "Нажмите «Применить DNS» — настройки адаптера изменятся (Windows запросит права).",
+  "Нажмите «Flush DNS», чтобы очистить кэш, и проверьте интернет в браузере.",
+  "Для возврата нажмите «Default DNS» (автоматически) или «Восстановить» — вернутся прежние значения."
+ ],
+ "es": "DNS Jumper 2.3 (Sordum): a compact tool for quick DNS switching — finds the fastest DNS, changes settings in one click, flushes the cache and restores original settings; free, portable; 0.6 MB",
+ "ef": [
+  "DNS Jumper by Sordum is a lightweight portable tool that saves you from typing DNS servers into adapter properties: it lists popular DNS servers (Google, Cloudflare, Quad9, OpenDNS, AdGuard, Comodo and many more), benchmarks each and switches to the chosen one in a click.",
+  "Features: a DNS benchmark (find the fastest server), a large built-in public DNS list (including ad- and malware-filtering resolvers), IPv4 and IPv6 setup, adapter selection, a Flush DNS button, reset to automatic DNS or restore previous settings, custom DNS entries, list import/export, a one-click Quick DNS feature and a Russian UI among others.",
+  "Licence and caveats: freeware (sordum.org), runs without installing from DnsJumper.zip; changing DNS needs administrator rights. Changing DNS does not encrypt traffic — it only speeds up name resolution and may bypass DNS blocks or filter ads; if problems appear press Default or Reset. The catalog version is 2.3 (official sordum.org link); Windows 7–11 supported (x86 and x64)."
+ ],
+ "eg": [
+  "Unpack the downloaded DnsJumper.zip and run DnsJumper.exe as administrator.",
+  "In the network card box pick the adapter whose DNS you want to change (Wi-Fi or Ethernet).",
+  "Choose a DNS server from the dropdown (e.g. Cloudflare 1.1.1.1 or Google 8.8.8.8) or click Find fastest DNS.",
+  "Wait for the test — the tool shows response times and highlights the best server.",
+  "Click Apply DNS — the adapter settings change (Windows requests rights).",
+  "Click Flush DNS to clear the cache and check the internet in a browser.",
+  "To roll back click Default DNS (automatic) or Restore to bring the old values back."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x86 и x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 64 МБ",
+  "disk": "Менее 1 МБ (работает без установки)",
+  "extra": "Права администратора для смены DNS; интернет для теста скорости; бесплатно",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "64 MB or more",
+  "diskEn": "Less than 1 MB (no installation)",
+  "extraEn": "Administrator rights to change DNS; internet for the speed test; free"
+ },
+ "shot": {"action": "keep"}
+},
+"1117": {
+ "s": "FileZilla Server 1.13.1 (FileZilla Project): бесплатный FTP/FTPS-сервер для Windows с русским интерфейсом — пользователи и группы, права доступа, виртуальные папки, квоты, шифрование TLS и ограничения скорости; открытый исходный код (GPL); 9,9 МБ",
+ "f": [
+  "FileZilla Server — надёжный открытый FTP- и FTPS-сервер от команды проекта FileZilla (автор — Тим Коссе): предоставляет общий доступ к файлам с вашего компьютера по протоколам FTP и FTP over TLS, поддерживает права пользователей, виртуальные папки и тонкие ограничения. Ставится за пару минут и управляется из отдельной административной консоли.",
+  "Возможности: учётные записи пользователей и группы, права на чтение/запись/удаление/добавление/переименование по папкам, виртуальные каталоги (монтирование папок с других дисков), квоты по размеру и числу файлов, ограничение скорости (глобально и для пользователей), IP-фильтры и автобан за неудачные попытки входа, поддержка пассивного режима с настраиваемым диапазоном портов, TLS/SSL-сертификаты для FTPS, логирование, статистика, «листенеры» на нескольких портах/интерфейсах, ограничение числа соединений.",
+  "Лицензия и нюансы: бесплатно, открытый исходный код (GPL-2.0, filezilla-project.org); в каталоге установщик FileZilla_Server_1.13.1_win64-setup.exe с зеркала SoftPortal (64-битная версия). Консоль администрирования работает по локальному соединению и требует заданного пароля при первом запуске; для доступа из интернета нужно пробросить порт 21 и диапазон пассивных портов на роутере. Поддерживаются Windows 7–11 (x64); интерфейс на русском."
+ ],
+ "g": [
+  "Запустите скачанный FileZilla_Server_1.13.1_win64-setup.exe, установите сервер и при желании запустите его как службу Windows.",
+  "При первом подключении административной консоли задайте пароль администратора и порт консоли (по умолчанию 14147).",
+  "Перейдите в «Server → Configure → Users» и нажмите «Add», чтобы создать пользователя с логином и паролем.",
+  "В свойствах пользователя на вкладке «Shared folders» добавьте папку и выдайте права (File read/write, create, delete и т. д.).",
+  "На вкладке «Speed limits» при желании ограничьте скорость, на «Quota» — задайте квоты.",
+  "Для шифрования включите FTPS: «Configure → TLS → Enable TLS» и укажите сертификат и ключ.",
+  "Проверьте подключение из FileZilla Client (или другого клиента) на ftp://ваш-IP:21; для доступа извне откройте порты 21 и пассивный диапазон на роутере."
+ ],
+ "es": "FileZilla Server 1.13.1 (FileZilla Project): a free FTP/FTPS server for Windows with Russian UI — users and groups, permissions, virtual folders, quotas, TLS encryption and speed limits; open source (GPL); 9.9 MB",
+ "ef": [
+  "FileZilla Server is a reliable open FTP and FTPS server from the FileZilla team (author Tim Kosse): it shares files from your PC over FTP and FTP over TLS, supports user rights, virtual folders and fine-grained limits. Setup takes a couple of minutes and management happens in a separate admin console.",
+  "Features: user accounts and groups, per-folder read/write/delete/append/rename permissions, virtual directories (mounting folders from other drives), size and file-count quotas, speed limits (global and per-user), IP filters and auto-ban after failed logins, passive mode with a configurable port range, TLS/SSL certificates for FTPS, logging, statistics, listeners on multiple ports/interfaces and connection count limits.",
+  "Licence and caveats: free and open source (GPL-2.0, filezilla-project.org); the catalog ships FileZilla_Server_1.13.1_win64-setup.exe from a SoftPortal mirror (64-bit). The admin console uses a local connection and asks to set a password on first run; for internet access forward port 21 and the passive port range on the router. Windows 7–11 supported (x64); Russian UI."
+ ],
+ "eg": [
+  "Run the downloaded FileZilla_Server_1.13.1_win64-setup.exe, install and optionally run it as a Windows service.",
+  "On the first admin console connection set the admin password and console port (default 14147).",
+  "Go to Server → Configure → Users and click Add to create a user with login and password.",
+  "In the user's Shared folders tab add a folder and grant rights (File read/write, create, delete, etc.).",
+  "On the Speed limits tab cap speed if needed; on Quota set quotas.",
+  "For encryption enable FTPS: Configure → TLS → Enable TLS and supply a certificate and key.",
+  "Test from FileZilla Client (or another client) at ftp://your-IP:21; for outside access open port 21 and the passive range on the router."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 256 МБ",
+  "disk": "Около 30 МБ плюс место под общие файлы",
+  "extra": "Права администратора; проброс портов 21 и пассивного диапазона на роутере для доступа из интернета; бесплатно (GPL-2.0)",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "256 MB or more",
+  "diskEn": "About 30 MB plus space for shared files",
+  "extraEn": "Administrator rights; forwarded ports 21 and the passive range on the router for internet access; free (GPL-2.0)"
+ },
+ "shot": {"action": "keep"}
+},
+"1118": {
+ "s": "Антивирус Kaspersky Free 21.23.6.614 (Лаборатория Касперского): бесплатный антивирус для Windows — защита от вирусов и троянов в реальном времени, проверка файлов, веб-защита и контроль программ; базовые функции бесплатны, расширенные — в Premium; 5,6 МБ",
+ "f": [
+  "Kaspersky Free — бесплатная редакция антивируса «Лаборатории Касперского» для домашних пользователей Windows: обеспечивает базовую защиту в реальном времени, проверяет файлы и веб-страницы, контролирует подозрительные программы и блокирует фишинговые и вредоносные сайты. Построена на том же антивирусном движке, что и платные продукты, — с облачной системой Kaspersky Security Network.",
+  "Возможности: файловый антивирус (проверка при доступе и по требованию), веб-антивирус (блокировка опасных и фишинговых сайтов), почтовый и IM-антивирус, защита от программ-вымогателей (базовая), проверка съёмных носителей, контроль автозапуска, карантин, отчёт о проверке, игровой режим и планировщик, а также ограниченный VPN (пробный трафик). В Premium добавляются полноценный файрвол, неограниченный VPN, защита от слежки веб-камеры, родительский контроль и защита платежей.",
+  "Лицензия и нюансы: программа бесплатная (freeware, kaspersky.ru); в каталоге онлайн-установщик kaspersky4win202121.23.6.614ru_46714.exe с зеркала SoftPortal (5,6 МБ — остальное скачивается при установке), требуется доступ в интернет и создание аккаунта Kaspersky. Версия — 21.23.6.614; поддерживаются Windows 7–11 (x86 и x64). Стоит учитывать, что в Украине в отношении «Лаборатории Касперского» действуют санкционные ограничения — при выборе антивируса это важно; интерфейс на русском."
+ ],
+ "g": [
+  "Запустите скачанный kaspersky4win202121.23.6.614ru_46714.exe и дождитесь загрузки компонентов (нужен интернет).",
+  "Примите лицензионное соглашение и политику конфиденциальности, нажмите «Установить».",
+  "После установки войдите в аккаунт Kaspersky или создайте новый (бесплатно) для активации Free-версии.",
+  "Запустите полную проверку: «Проверка → Запустить проверку → Полная проверка».",
+  "Настройте расписание: «Настройки → Проверка → Расписание» — например, еженедельная быстрая проверка.",
+  "Включите защиту в реальном времени и проверьте статус на главном экране (зелёный значок).",
+  "При желании включите «Игровой режим» и исключения для доверенных папок («Настройки → Угрозы и исключения»)."
+ ],
+ "es": "Kaspersky Free Antivirus 21.23.6.614 (Kaspersky Lab): a free antivirus for Windows — real-time protection against viruses and trojans, file scanning, web protection and application control; basics are free, extras in Premium; 5.6 MB",
+ "ef": [
+  "Kaspersky Free is the free edition of Kaspersky Lab's antivirus for home Windows users: it provides basic real-time protection, scans files and web pages, watches suspicious applications and blocks phishing and malicious sites. It uses the same antivirus engine as the paid products, with the Kaspersky Security Network cloud.",
+  "Features: file antivirus (on-access and on-demand), web antivirus (blocks dangerous and phishing sites), mail and IM antivirus, basic ransomware protection, removable media scanning, startup control, quarantine, scan reports, game mode and scheduler, and a limited VPN (trial traffic). Premium adds a full firewall, unlimited VPN, webcam protection, parental control and payment protection.",
+  "Licence and caveats: freeware (kaspersky.ru); the catalog ships the online installer kaspersky4win202121.23.6.614ru_46714.exe from a SoftPortal mirror (5.6 MB — the rest downloads during setup); internet access and a Kaspersky account are required. Version 21.23.6.614; Windows 7–11 supported (x86 and x64). Note that in Ukraine sanctions apply to Kaspersky Lab, which matters when choosing an antivirus; Russian UI."
+ ],
+ "eg": [
+  "Run the downloaded kaspersky4win202121.23.6.614ru_46714.exe and wait for components to download (internet needed).",
+  "Accept the licence agreement and privacy policy and click Install.",
+  "After setup sign in to a Kaspersky account or create one (free) to activate the Free edition.",
+  "Run a full scan: Scan → Run scan → Full scan.",
+  "Set a schedule: Settings → Scan → Schedule, e.g. a weekly quick scan.",
+  "Make sure real-time protection is on and the main screen shows a green status.",
+  "Optionally enable Game mode and exclusions for trusted folders (Settings → Threats and Exclusions)."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x86 и x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 2 ГБ",
+  "disk": "Около 1 ГБ",
+  "extra": "Доступ в интернет и аккаунт Kaspersky (бесплатный) для установки и активации; права администратора; интерфейс на русском",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "2 GB or more",
+  "diskEn": "About 1 GB",
+  "extraEn": "Internet access and a free Kaspersky account for setup and activation; administrator rights; Russian UI"
+ },
+ "shot": {"action": "keep"}
+}
+}

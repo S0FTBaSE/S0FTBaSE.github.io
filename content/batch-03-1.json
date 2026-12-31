@@ -1,0 +1,1127 @@
+{
+"271": {
+ "s": "Sysinternals PendMoves: просмотр и планирование операций с файлами при перезагрузке",
+ "f": [
+  "PendMoves — консольная утилита Sysinternals, показывающая файлы, операции с которыми отложены до следующей перезагрузки (переименование/удаление через PendingFileRenameOperations). В выводе — папка, исходное и целевое имя файла, а также значение реестра, где хранится запись.",
+  "Утилита также может запланировать удаление или переименование файла: movefile.exe \"C:\\Path\\file.exe\" \"\" — удалить при перезагрузке, или movefile.exe \"C:\\old.dll\" \"C:\\new.dll\" — заменить. Это удобно, когда файл занят процессом (антивирусом, драйвером) и его нельзя заменить сразу.",
+  "PendMoves бесплатна (Sysinternals EULA), работает на Windows 7–11 x64/x86, portable (требуются права администратора). Полезна при установке/обновлении драйверов адаптеров и диагностических программ, когда требуется замена занятых DLL, а также для аудита — какие файлы система планирует трогать при загрузке."
+ ],
+ "g": [
+  "Скачайте PendMoves.zip с официального сайта Microsoft (live.sysinternals.com) и распакуйте (pendmoves.exe и movefile.exe).",
+  "Откройте командную строку от имени администратора в папке утилиты.",
+  "Просмотрите отложенные операции: pendmoves.exe — выведет Source, Target и значение реестра.",
+  "Чтобы запланировать замену занятого файла: movefile.exe \"C:\\Path\\old.dll\" \"C:\\Path\\new.dll\" (новый файл должен существовать).",
+  "Чтобы запланировать удаление: movefile.exe \"C:\\Path\\bad.sys\" \"\" (пустая целевая строка).",
+  "Проверьте запись командой pendmoves.exe (она появится в списке PendingFileRenameOperations).",
+  "Перезагрузите ПК — операция выполнится до запуска служб; для отмены удалите соответствующее значение в реестре вручную (осторожно)."
+ ],
+ "es": "Sysinternals PendMoves: viewing and scheduling file operations at reboot",
+ "ef": [
+  "PendMoves is a Sysinternals console tool showing files whose operations are delayed until the next reboot (rename/delete via PendingFileRenameOperations). For each it prints source and target paths and the registry value holding the entry.",
+  "It can also schedule a delete or rename: movefile.exe \"C:\\Path\\file.exe\" \"\" deletes at reboot, movefile.exe \"C:\\old.dll\" \"C:\\new.dll\" replaces. Useful when a file is locked by a process (antivirus, driver).",
+  "PendMoves is free (Sysinternals EULA), runs on Windows 7–11 x64/x86 and is portable (admin rights). Useful when updating adapter drivers and diagnostic apps that need locked DLLs replaced, and for auditing pending file operations."
+ ],
+ "eg": [
+  "Download PendMoves.zip from Microsoft (live.sysinternals.com) and unpack it (pendmoves.exe and movefile.exe).",
+  "Open an elevated Command Prompt in the tool folder.",
+  "View pending operations: pendmoves.exe prints Source, Target and registry value.",
+  "To replace a locked file: movefile.exe \"C:\\Path\\old.dll\" \"C:\\Path\\new.dll\" (new file must exist).",
+  "To delete at reboot: movefile.exe \"C:\\Path\\bad.sys\" \"\" (empty target).",
+  "Confirm with pendmoves.exe (entry appears in PendingFileRenameOperations).",
+  "Reboot — the operation runs before services start; to cancel, remove the value in the registry manually (carefully)."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "16 МБ",
+  "disk": "1 МБ свободного места",
+  "extra": "Права администратора (запись в реестр); не требует установки; консоль Windows/PowerShell",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "16 MB",
+  "diskEn": "1 MB free space",
+  "extraEn": "Administrator rights (registry write); no installation; Windows console/PowerShell"
+ },
+ "shot": {"action": "keep"}
+},
+"272": {
+ "s": "Sysinternals PipeList: список именованных каналов и их клиентов",
+ "f": [
+  "PipeList — консольная утилита Sysinternals, отображающая именованные каналы (named pipes) системы. Для каждого канала она показывает имя, количество экземпляров/клиентов, файл-сервер (обычно \\Device\\NamedPipe\\...) и максимальное число экземпляров.",
+  "Именованные каналы используются для межпроцессного взаимодействия (RPC, SMB, драйверы, диагностические серверы адаптеров). PipeList помогает увидеть, какие службы/программы открыли каналы, кто подключён к каналу и не остались ли «зависшие» каналы после аварийного завершения программы.",
+  "PipeList бесплатна (Sysinternals EULA), работает на Windows 7–11 x64/x86, portable (требуются права администратора). Полезны при диагностике проблем с драйверами/службами, «занятости» канала (например, J2534/SMR сервера), а также для аудита и поиска подозрительных IPC-компонентов."
+ ],
+ "g": [
+  "Скачайте PipeList.zip с официального сайта Microsoft (live.sysinternals.com) и распакуйте.",
+  "Откройте командную строку от имени администратора в папке утилиты.",
+  "Запустите pipelist.exe — получите таблицу именованных каналов.",
+  "Для сортировки/фильтра по имени используйте перенаправление и findstr: pipelist.exe | findstr /i \"j2534\\|ads\\|sqlexpress\".",
+  "Изучите колонки: имя канала, количество экземпляров, сервер/файл, максимальное число экземпляров.",
+  "Сравните список до/после запуска/остановки программы (два файла с diff) — увидите создаваемые каналы.",
+  "Для подробностей используйте «Технологии Sysinternals → WinObj» (другой инструмент) — там же дерево \\Device\\NamedPipe."
+ ],
+ "es": "Sysinternals PipeList: named pipes and their clients",
+ "ef": [
+  "PipeList is a Sysinternals console tool listing the system's named pipes. For each pipe it shows the name, instance/client count, backing file (usually \\Device\\NamedPipe\\...) and maximum instances.",
+  "Named pipes are used for inter-process communication (RPC, SMB, drivers, adapter diagnostic servers). PipeList reveals which services/apps opened pipes, who is connected and whether stale pipes remain after a crash.",
+  "PipeList is free (Sysinternals EULA), runs on Windows 7–11 x64/x86 and is portable (admin rights). Useful for troubleshooting drivers/services, «busy» pipes (e.g. J2534/SMR servers) and auditing suspicious IPC components."
+ ],
+ "eg": [
+  "Download PipeList.zip from Microsoft (live.sysinternals.com) and unpack it.",
+  "Open an elevated Command Prompt in the tool folder.",
+  "Run pipelist.exe to get the named pipes table.",
+  "Filter by name: pipelist.exe | findstr /i \"j2534\\|ads\\|sqlexpress\".",
+  "Read columns: pipe name, instances, server/file, max instances.",
+  "Compare the list before/after starting/stopping an app (diff two files) to see its pipes.",
+  "For more detail use WinObj — the same \\Device\\NamedPipe tree."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "16 МБ",
+  "disk": "1 МБ свободного места",
+  "extra": "Права администратора; не требует установки; консоль Windows/PowerShell",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "16 MB",
+  "diskEn": "1 MB free space",
+  "extraEn": "Administrator rights; no installation; Windows console/PowerShell"
+ },
+ "shot": {"action": "keep"}
+},
+"273": {
+ "s": "Sysinternals PortMon: мониторинг последовательных и параллельных портов (COM/LPT)",
+ "f": [
+  "PortMon — классическая утилита Sysinternals для мониторинга ввода-вывода последовательных (COM) и параллельных (LPT) портов в реальном времени. Она показывает IRP/IOCTL-запросы к драйверам портов, данные обмена и результаты, помогая понять, как программа работает с COM-портом или адаптером.",
+  "PortMon особенно полезна при работе с диагностическими адаптерами, эмуляторами COM-портов и устройствами по RS-232: видно, какие команды отправляются, с какой скоростью и какие ответы приходят. Интерфейс позволяет фильтровать по процессу/порту, сохранять журнал в файл и настраивать формат вывода (Hex/ASCII).",
+  "PortMon бесплатна (Sysinternals EULA), работает на Windows 7–11 x86/x64 (на 64-битных системах может потребоваться тестовый режим/подпись драйвера, поэтому часто используется в виртуальной машине или в паре с современными анализаторами). Полезна для отладки обмена с адаптерами и диагностики «COM-порт занят/не отвечает»."
+ ],
+ "g": [
+  "Скачайте PortMon.zip с официального сайта Microsoft (live.sysinternals.com) и распакуйте.",
+  "Запустите portmon.exe от имени администратора (при ошибке драйвера — запустите в виртуальной машине или 32-битной системе).",
+  "В меню «Computer» выберите «Connect Local» — начнётся захват событий портов.",
+  "Запустите диагностическую программу, которая открывает COM-порт адаптера.",
+  "В окне PortMon наблюдайте запросы к Serial0/Serial1 и данные: IOCTL_SERIAL_*, Write/Read.",
+  "Отфильтруйте по процессу: «Edit → Filter → Process», выберите нужный PID/имя.",
+  "Сохраните лог: «File → Save Log As» (TXT/CSV); для формата укажите Hex или ASCII в «Options → Format»."
+ ],
+ "es": "Sysinternals PortMon: monitoring serial and parallel ports (COM/LPT)",
+ "ef": [
+  "PortMon is a classic Sysinternals tool for real-time monitoring of serial (COM) and parallel (LPT) ports. It shows IRP/IOCTL requests to port drivers, data exchanges and results, explaining how an app talks to a COM port or adapter.",
+  "PortMon is especially useful with diagnostic adapters, COM emulators and RS-232 devices: commands, speed and responses are visible. It filters by process/port, saves logs and offers Hex/ASCII output.",
+  "PortMon is free (Sysinternals EULA), runs on Windows 7–11 x86/x64 (64-bit may need test signing; often run in a VM). Useful for debugging adapter communication and «COM port busy/no response» issues."
+ ],
+ "eg": [
+  "Download PortMon.zip from Microsoft (live.sysinternals.com) and unpack it.",
+  "Run portmon.exe as administrator (if the driver fails, use a VM or 32-bit Windows).",
+  "In Computer choose Connect Local to start capturing port events.",
+  "Start the diagnostic program that opens the adapter COM port.",
+  "Watch Serial0/Serial1 requests and data: IOCTL_SERIAL_*, Write/Read.",
+  "Filter by process: Edit → Filter → Process and pick the PID/name.",
+  "Save the log: File → Save Log As (TXT/CSV); set Hex/ASCII in Options → Format."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11 (чаще через ВМ для 64-битных систем)",
+  "bit": "x86/x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "32 МБ",
+  "disk": "1 МБ свободного места",
+  "extra": "Права администратора; драйвер PortMon (подпись может требовать тестового режима на x64); не требует установки; COM/LPT-порт и драйвер устройства",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "32 MB",
+  "diskEn": "1 MB free space",
+  "extraEn": "Administrator rights; PortMon driver (may need test signing on x64); no installation; COM/LPT port and device driver"
+ },
+ "shot": {"action": "keep"}
+},
+"274": {
+ "s": "Sysinternals ProcDump: снятие дампов процессов по триггеру, в том числе по зависанию",
+ "f": [
+  "ProcDump — консольная утилита Sysinternals для создания дампов памяти процессов. Она умеет снимать дамп по требованию, по превышению CPU/памяти/числа дескрипторов, по появлению исключения (включая first-chance) и — важное — по зависанию окна (unresponsive window) или простою.",
+  "ProcDump поддерживает дампы ядра (полные) и мини-дампы, запуск как «сторож» (-e, -w, -ma, -mp), несколько дампов подряд (-n, -s), установку в качестве службы для перехвата падений (procdump -accepteula -i), а также отладку чужих процессов по PID. Дампы потом анализируются в WinDbg (!analyze -v).",
+  "ProcDump бесплатна (Sysinternals EULA), работает на Windows 7–11 x64/x86, portable. Незаменима при разборе «синих экранов»/зависаний диагностических программ, утечек памяти служб адаптеров и сбоев, которые не воспроизводятся на месте: снимите дамп — и разработчик увидит причину."
+ ],
+ "g": [
+  "Скачайте ProcDump.zip с официального сайта Microsoft (live.sysinternals.com) и распакуйте.",
+  "Откройте командную строку от имени администратора и примите лицензию: procdump -accepteula -? (справка).",
+  "Снимите дамп процесса по PID: procdump -accepteula -ma <PID> C:\\Dumps\\app.dmp (или по имени: procdump -ma notepad.exe).",
+  "Для перехвата падения: procdump -accepteula -e 1 -ma <имя.exe> C:\\Dumps (ключ -e 1 включает first-chance исключения).",
+  "Для зависаний окна: procdump -accepteula -h -ma <имя.exe> C:\\Dumps (создаст дамп по unresponsive).",
+  "Для превышения памяти/CPU: procdump -accepteula -m 1024 -ma <имя.exe> C:\\Dumps (дамп при 1 ГБ) или -c 80 (при 80% CPU).",
+  "Установите перехват падений как службу: procdump -accepteula -ma -i C:\\Dumps (удаление: procdump -u). Анализ дампа — WinDbg: !analyze -v."
+ ],
+ "es": "Sysinternals ProcDump: capturing process dumps on triggers including hangs",
+ "ef": [
+  "ProcDump is a Sysinternals console tool for process memory dumps. It dumps on demand, on CPU/memory/handle thresholds, on exceptions (including first-chance) and — importantly — on an unresponsive window or idle time.",
+  "ProcDump supports full and mini dumps, watchdog mode (-e, -w, -ma, -mp), multiple dumps (-n, -s), installation as a crash-capture service (procdump -i) and attaching by PID. Dumps are analysed in WinDbg (!analyze -v).",
+  "ProcDump is free (Sysinternals EULA), runs on Windows 7–11 x64/x86 and is portable. Invaluable for blue screens/hangs of diagnostic apps, adapter service memory leaks and intermittent crashes: capture a dump and the cause is visible."
+ ],
+ "eg": [
+  "Download ProcDump.zip from Microsoft (live.sysinternals.com) and unpack it.",
+  "Open an elevated Command Prompt and accept the license: procdump -accepteula -? (help).",
+  "Dump a process by PID: procdump -accepteula -ma <PID> C:\\Dumps\\app.dmp (or by name: procdump -ma notepad.exe).",
+  "Capture crashes: procdump -accepteula -e 1 -ma <app.exe> C:\\Dumps (-e 1 includes first-chance).",
+  "Capture hangs: procdump -accepteula -h -ma <app.exe> C:\\Dumps (unresponsive window).",
+  "Thresholds: procdump -accepteula -m 1024 -ma <app.exe> C:\\Dumps (1 GB) or -c 80 (80% CPU).",
+  "Install crash capture as a service: procdump -accepteula -ma -i C:\\Dumps (remove: procdump -u). Analyse with WinDbg: !analyze -v."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ + место под дампы",
+  "disk": "5 МБ свободного места + место под дампы (размер процесса)",
+  "extra": "Права администратора; не требует установки; WinDbg для анализа дампов (опционально)",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB + dump space",
+  "diskEn": "5 MB free space + dump space (process size)",
+  "extraEn": "Administrator rights; no installation; WinDbg for dump analysis (optional)"
+ },
+ "shot": {"action": "keep"}
+},
+"275": {
+ "s": "Sysinternals Process Monitor: мониторинг файловой системы, реестра, сети и процессов",
+ "f": [
+  "Process Monitor (Procmon) — графическая утилита Sysinternals, показывающая в реальном времени все события файловой системы (создание/чтение/запись/удаление файлов), реестра, сети (TCP/UDP), DLL/процессов и потоков. Она незаменима для понимания, какие файлы и ключи реестра читает программа, где ищет конфиги и почему что-то не работает.",
+  "Procmon поддерживает мощные фильтры (по процессу, пути, результату NAME NOT FOUND/ACCESS DENIED), поиск, сохранение в журнал и загрузку символов, снимок -> сравнение (Snapshot), стек вызовов, а также «Process Tree» (преемственность процессов) и «загрузку событий в момент начала записи» (Boot Logging).",
+  "Process Monitor бесплатна (Sysinternals EULA), работает на Windows 7–11 x64/x86, portable (требуются права администратора; драйвер Procmon). В диагностике полезна: отследить, где программа ищет драйвер/COM-порт/файл лицензии, почему установка не находит путь, какие ключи реестра меняются при настройке адаптера, и отделить «отказано в доступе» от «не найдено»."
+ ],
+ "g": [
+  "Скачайте ProcessMonitor.zip с официального сайта Microsoft (live.sysinternals.com) и распакуйте.",
+  "Запустите Procmon64.exe от имени администратора и примите лицензию (EULA).",
+  "Нажмите «Filter → Filter...» (Ctrl+L): добавьте условие «Process Name is ВашаПрограмма.exe» → Add → Apply/OK.",
+  "Нажмите «Clear» (Ctrl+X) и запустите программу, которую отлаживаете.",
+  "Остановите запись (Ctrl+E) и изучите события: Operation, Path, Result (например, NAME NOT FOUND или ACCESS DENIED).",
+  "Двойной щелчок по событию → вкладка «Stack» — посмотреть стек вызовов; «Tools → Load Symbols» подтянет имена функций.",
+  "Сохраните лог: «File → Save» (PML/CSV/XML); для поиска нужного фрагмента используйте Ctrl+F и «Filter → Highlight»."
+ ],
+ "es": "Sysinternals Process Monitor: file system, registry, network and process monitoring",
+ "ef": [
+  "Process Monitor (Procmon) is a Sysinternals GUI tool showing in real time file system (create/read/write/delete), registry, network (TCP/UDP), DLL/process and thread events. It reveals which files and registry keys a program reads, where it looks for configs and why something fails.",
+  "Procmon offers strong filters (process, path, result NAME NOT FOUND/ACCESS DENIED), search, logs, symbol loading, snapshot comparison, call stacks, Process Tree and Boot Logging.",
+  "Process Monitor is free (Sysinternals EULA), runs on Windows 7–11 x64/x86 and is portable (admin rights; Procmon driver). In diagnostics: trace where a program looks for a driver/COM port/license, which keys change on adapter setup and separate Access Denied from Not Found."
+ ],
+ "eg": [
+  "Download ProcessMonitor.zip from Microsoft (live.sysinternals.com) and unpack it.",
+  "Run Procmon64.exe as administrator and accept the license.",
+  "Press Filter → Filter... (Ctrl+L): add Process Name is YourApp.exe → Add → Apply/OK.",
+  "Press Clear (Ctrl+X) and start the app under test.",
+  "Stop capture (Ctrl+E) and study events: Operation, Path, Result (NAME NOT FOUND, ACCESS DENIED).",
+  "Double-click an event → Stack tab; Tools → Load Symbols adds function names.",
+  "Save the log: File → Save (PML/CSV/XML); use Ctrl+F and Filter → Highlight for focus."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (рекомендуется 1 ГБ для длительного захвата)",
+  "disk": "50 МБ свободного места + место под журналы",
+  "extra": "Права администратора (драйвер Procmon); не требует установки; интернет для символов Microsoft (опционально)",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (1 GB recommended for long capture)",
+  "diskEn": "50 MB free space + log space",
+  "extraEn": "Administrator rights (Procmon driver); no installation; internet for Microsoft symbols (optional)"
+ },
+ "shot": {"action": "keep"}
+},
+"276": {
+ "s": "Sysinternals PsExec: удалённое выполнение процессов и команд на других ПК",
+ "f": [
+  "PsExec — консольная утилита Sysinternals для запуска программ и команд на удалённых компьютерах (и локально с расширенными правами). Она копирует небольшой служебный компонент PSEXESVC на удалённый ПК, запускает через него процесс и возвращает вывод в консоль, работая по SMB (порт 445) и RPC.",
+  "PsExec умеет запускать консольные и GUI-программы, копировать файлы (-c), задавать рабочую папку (-w), запускать от SYSTEM (-s), с указанными учётными данными (-u/-p), в интерактивном режиме (-i) и с таймаутом. Полезны клавиши -d (не ждать завершения), -e (без профиля), -h (elevated token при UAC).",
+  "PsExec бесплатна (Sysinternals EULA), работает на Windows 7–11 x64/x86, portable. Применяется администраторами для инвентаризации парка ПК (например, сбор версий диагностических программ по сети, запуск обновлений, установка ПО через SCCM-подобные сценарии). Будьте осторожны с брандмауэром (нужен доступ к Admin$ и 445), а использование в чужих сетях без разрешения незаконно."
+ ],
+ "g": [
+  "Скачайте PsTools.zip с официального сайта Microsoft (live.sysinternals.com) и распакуйте.",
+  "На удалённом ПК включите доступ по сети: служба LanmanServer, общий доступ Admin$ и брандмауэр (группа «Общий доступ к файлам и принтерам»).",
+  "Примите лицензию: psexec -accepteula \\\\REMOTEPC cmd (или укажите -u Домен\\Пользователь -p пароль).",
+  "Запустите команду: psexec \\\\REMOTEPC -u Admin -p Pass cmd /c ipconfig /all > C:\\out.txt (вывод в файл).",
+  "Запуск от имени SYSTEM: psexec -s \\\\REMOTEPC reg query \"HKLM\\SOFTWARE\".",
+  "Копирование и запуск локальной программы: psexec \\\\REMOTEPC -c -f tool.exe (параметр -w задаёт рабочую папку).",
+  "Для интерактивного запуска в сеансе пользователя: psexec \\\\REMOTEPC -i 1 notepad.exe (номер сеанса 1 обычно консольный). Справка: psexec -? ."
+ ],
+ "es": "Sysinternals PsExec: remote process and command execution on other PCs",
+ "ef": [
+  "PsExec is a Sysinternals console tool for running programs and commands on remote computers (and locally with elevated rights). It copies the small PSEXESVC agent to the remote PC, launches the process via it and returns output to the console over SMB (port 445) and RPC.",
+  "PsExec runs console and GUI apps, copies files (-c), sets the working folder (-w), runs as SYSTEM (-s), with given credentials (-u/-p), interactively (-i) and with timeout. Switches -d (don't wait), -e (no profile), -h (UAC elevated token) help too.",
+  "PsExec is free (Sysinternals EULA), runs on Windows 7–11 x64/x86 and is portable. Admins use it for fleet inventory (collect diagnostic tool versions over the network, run updates). Watch the firewall (Admin$ and 445) and never use it without authorisation."
+ ],
+ "eg": [
+  "Download PsTools.zip from Microsoft (live.sysinternals.com) and unpack it.",
+  "On the remote PC enable LanmanServer, Admin$ share and the File and Printer Sharing firewall group.",
+  "Accept the license: psexec -accepteula \\\\REMOTEPC cmd (or add -u DOMAIN\\User -p password).",
+  "Run a command: psexec \\\\REMOTEPC -u Admin -p Pass cmd /c ipconfig /all > C:\\out.txt.",
+  "Run as SYSTEM: psexec -s \\\\REMOTEPC reg query \"HKLM\\SOFTWARE\".",
+  "Copy and run a local tool: psexec \\\\REMOTEPC -c -f tool.exe (use -w for the working folder).",
+  "Interactive in a user session: psexec \\\\REMOTEPC -i 1 notepad.exe (session 1 is console). Help: psexec -? ."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "16 МБ",
+  "disk": "5 МБ свободного места",
+  "extra": "Права администратора локально и на удалённом ПК; сеть/брандмауэр (порт 445, Admin$); не требует установки; не используйте без разрешения владельца сети",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "16 MB",
+  "diskEn": "5 MB free space",
+  "extraEn": "Administrator rights locally and remotely; network/firewall (445, Admin$); no installation; never use without network owner's authorisation"
+ },
+ "shot": {"action": "keep"}
+},
+"277": {
+ "s": "Sysinternals PsFile: файлы, открытые удалённо по сети",
+ "f": [
+  "PsFile — консольная утилита Sysinternals из набора PsTools, показывающая файлы, открытые на локальном компьютере удалёнными пользователями. Она выводит имя файла/путь, ID (handle), пользователя, который его открыл, компьютера-источника и время последнего изменения.",
+  "С помощью PsFile можно закрыть открытый удалённо файл: psexec-style команда psfile \\\\server \"файл\" -c (закрывает handle) или принудительно -d. Это пригодится, когда пользователь держит файл по сети и мешает обновлению/переустановке программы, а также для просмотра, кто «держит» общие папки.",
+  "PsFile бесплатна (Sysinternals EULA), работает на Windows 7–11 x64/x86, portable (требуются права администратора; удалённый доступ по SMB). Полезна администраторам файловых серверов и мастерских: закрыть зависшие сетевые сессии, освободить файлы перед обновлением базы/каталога и увидеть активных сетевых клиентов."
+ ],
+ "g": [
+  "Скачайте PsTools.zip с официального сайта Microsoft (live.sysinternals.com) и распакуйте.",
+  "Откройте командную строку от имени администратора в папке PSTools.",
+  "Просмотрите открытые файлы: psfile.exe (локально) или psfile.exe \\\\SERVER (удалённый ПК).",
+  "Найдите нужный файл в списке: файл, ID handle, пользователь, компьютер, время.",
+  "Закройте открытый файл (освободить handle): psfile.exe \\\\SERVER \"C:\\Share\\file.dat\" -c (или -d — принудительно закрыть сеанс).",
+  "Проверьте, что файл освободился: повторите psfile.exe и убедитесь, что записи нет.",
+  "Для справки и ключей выполните: psfile.exe /? ; работайте аккуратно — закрытие handle может привести к потере данных у пользователя."
+ ],
+ "es": "Sysinternals PsFile: files opened remotely over the network",
+ "ef": [
+  "PsFile is a Sysinternals console tool from PsTools listing files opened on the local computer by remote users. It shows the file path, handle ID, user, source computer and last change time.",
+  "PsFile can close a remotely opened file: psfile \\\\server \"file\" -c closes the handle, -d closes the open file. Useful when a user holds a file over the network and blocks an update, and to see who keeps shared folders busy.",
+  "PsFile is free (Sysinternals EULA), runs on Windows 7–11 x64/x86 and is portable (admin rights; SMB access). Useful for file-server admins and workshops: close stuck sessions, free files before updating a database/catalog and see active network clients."
+ ],
+ "eg": [
+  "Download PsTools.zip from Microsoft (live.sysinternals.com) and unpack it.",
+  "Open an elevated Command Prompt in the PSTools folder.",
+  "List open files: psfile.exe (local) or psfile.exe \\\\SERVER.",
+  "Find the file: path, handle ID, user, computer, time.",
+  "Close an open file: psfile.exe \\\\SERVER \"C:\\Share\\file.dat\" -c (or -d to close the open file).",
+  "Re-run psfile.exe to confirm the entry is gone.",
+  "Help: psfile.exe /? ; be careful — closing a handle can cause data loss for the user."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "16 МБ",
+  "disk": "5 МБ свободного места",
+  "extra": "Права администратора; доступ по сети (SMB/445); не требует установки; консоль Windows/PowerShell",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "16 MB",
+  "diskEn": "5 MB free space",
+  "extraEn": "Administrator rights; network access (SMB/445); no installation; Windows console/PowerShell"
+ },
+ "shot": {"action": "keep"}
+},
+"278": {
+ "s": "Sysinternals PsGetSid: SID пользователей, групп и компьютеров",
+ "f": [
+  "PsGetSid — консольная утилита Sysinternals, показывающая SID (Security Identifier) учётных записей, групп и компьютеров. Она работает локально и удалённо (\\\\computer), переводит SID ↔ имя учётной записи и помогает разобраться в правах доступа и «осиротевших» SID.",
+  "Утилита выводит SID для пользователя (psgetsid Имя), компьютера (psgetsid \\\\PC), а также обратное преобразование: psgetsid S-1-5-21-... — покажет имя. Понимание SID важно при анализе ACL, настройке служб под определённой учётной записью, сравнении профилей и проверке домена.",
+  "PsGetSid бесплатна (Sysinternals EULA), работает на Windows 7–11 x64/x86, portable. Полезна администраторам при разборе «Отказано в доступе» (кто реально владеет папкой), аудите групп и домена, переносе профилей/прав после переустановки, а также при проверке, совпадают ли локальные учётные записи на разных ПК."
+ ],
+ "g": [
+  "Скачайте PsTools.zip с официального сайта Microsoft (live.sysinternals.com) и распакуйте.",
+  "Откройте командную строку в папке PSTools (права администратора рекомендуются).",
+  "SID текущего пользователя: psgetsid.exe (без параметров).",
+  "SID конкретного пользователя: psgetsid.exe \"Имя\" или psgetsid.exe \"ДОМЕН\\Имя\".",
+  "SID компьютера: psgetsid.exe \\\\ИМЯ-ПК (удалённо — с учётными данными -u/-p).",
+  "Обратное преобразование: psgetsid.exe S-1-5-21-... — выведет имя, если оно существует.",
+  "Для группы: psgetsid.exe \"BUILTIN\\Администраторы\" (или S-1-5-32-544). Сохраните вывод для документации."
+ ],
+ "es": "Sysinternals PsGetSid: SID of users, groups and computers",
+ "ef": [
+  "PsGetSid is a Sysinternals console tool showing the SID (Security Identifier) of accounts, groups and computers. It works locally and remotely (\\\\computer), converts SID ↔ account name and helps understand access rights and orphaned SIDs.",
+  "It prints the SID for a user (psgetsid Name), a computer (psgetsid \\\\PC) and the reverse lookup (psgetsid S-1-5-21-... shows the name). SID knowledge matters for ACL analysis, service accounts, profile comparison and domain checks.",
+  "PsGetSid is free (Sysinternals EULA), runs on Windows 7–11 x64/x86 and is portable. Useful for Access Denied troubleshooting (who really owns a folder), group/domain audits, profile/rights migration and comparing local accounts across PCs."
+ ],
+ "eg": [
+  "Download PsTools.zip from Microsoft (live.sysinternals.com) and unpack it.",
+  "Open a Command Prompt in the PSTools folder (admin recommended).",
+  "Current user SID: psgetsid.exe (no args).",
+  "Specific user: psgetsid.exe \"Name\" or psgetsid.exe \"DOMAIN\\Name\".",
+  "Computer SID: psgetsid.exe \\\\PC-NAME (remote: add -u/-p).",
+  "Reverse lookup: psgetsid.exe S-1-5-21-... prints the account name if present.",
+  "Group: psgetsid.exe \"BUILTIN\\Administrators\" (or S-1-5-32-544). Save the output for documentation."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "16 МБ",
+  "disk": "5 МБ свободного места",
+  "extra": "Не требует установки; права администратора для удалённого доступа; консоль Windows/PowerShell",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "16 MB",
+  "diskEn": "5 MB free space",
+  "extraEn": "No installation; administrator rights for remote access; Windows console/PowerShell"
+ },
+ "shot": {"action": "keep"}
+},
+"279": {
+ "s": "Sysinternals PsInfo: сводная информация о системе и установленном ПО",
+ "f": [
+  "PsInfo — консольная утилита Sysinternals из PsTools, выводящая сводку о системе: версия Windows и Service Pack, дата установки, модель процессора и количество ядер, физическая/виртуальная память, имя ПК, время загрузки, серийный номер тома, а также установленные hotfix/обновления (-h) и программы (-s).",
+  "Утилита работает локально и удалённо (\\\\PC), поддерживает учётные данные (-u/-p) и позволяет собирать данные по парку ПК без входа на каждый компьютер. Вывод можно сохранять в файл и использовать для инвентаризации, отчётов и диагностики (какие обновления установлены, сколько памяти).",
+  "PsInfo бесплатна (Sysinternals EULA), работает на Windows 7–11 x64/x86, portable. Особенно полезна для быстрой инвентаризации рабочих станций в мастерской (версии Windows, объём ОЗУ, дата установки), проверки, установлены ли нужные обновления/Visual C++/драйверы, и сбора сведений для техподдержки."
+ ],
+ "g": [
+  "Скачайте PsTools.zip с официального сайта Microsoft (live.sysinternals.com) и распакуйте.",
+  "Откройте командную строку в папке PSTools.",
+  "Локальная сводка: psinfo.exe (без параметров).",
+  "Список обновлений: psinfo.exe -h (hotfixes) или psinfo.exe -s (установленные программы).",
+  "Удалённый ПК: psinfo.exe \\\\REMOTEPC (при необходимости -u Домен\\Пользователь -p пароль).",
+  "Подробнее о дисках: psinfo.exe -d (диски/размеры); сохраните в файл: psinfo.exe \\\\PC -h > pc.txt.",
+  "Справка по ключам: psinfo.exe -? (например, -v для подробного вывода)."
+ ],
+ "es": "Sysinternals PsInfo: system and installed software summary",
+ "ef": [
+  "PsInfo is a Sysinternals console tool from PsTools printing a system summary: Windows version and service pack, install date, CPU model and cores, physical/virtual memory, PC name, boot time, volume serial and installed hotfixes (-h) and programs (-s).",
+  "It works locally and remotely (\\\\PC), accepts credentials (-u/-p) and lets you collect data across a fleet without logging into each PC. Output can be saved for inventory, reports and diagnostics.",
+  "PsInfo is free (Sysinternals EULA), runs on Windows 7–11 x64/x86 and is portable. Useful for fast workstation inventory in a workshop (Windows version, RAM, install date), checking updates/VC++/drivers and gathering support data."
+ ],
+ "eg": [
+  "Download PsTools.zip from Microsoft (live.sysinternals.com) and unpack it.",
+  "Open a Command Prompt in the PSTools folder.",
+  "Local summary: psinfo.exe (no args).",
+  "Hotfixes: psinfo.exe -h; installed software: psinfo.exe -s.",
+  "Remote PC: psinfo.exe \\\\REMOTEPC (add -u DOMAIN\\User -p pass if needed).",
+  "Disks: psinfo.exe -d; save to file: psinfo.exe \\\\PC -h > pc.txt.",
+  "Help: psinfo.exe -? (e.g. -v verbose output)."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "16 МБ",
+  "disk": "5 МБ свободного места",
+  "extra": "Не требует установки; права администратора для удалённого доступа; консоль Windows/PowerShell",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "16 MB",
+  "diskEn": "5 MB free space",
+  "extraEn": "No installation; administrator rights for remote access; Windows console/PowerShell"
+ },
+ "shot": {"action": "keep"}
+},
+"280": {
+ "s": "Sysinternals PsKill: завершение процессов локально и на удалённых ПК",
+ "f": [
+  "PsKill — консольная утилита Sysinternals из PsTools для принудительного завершения процессов. В отличие от встроенного taskkill, она может убивать процессы на удалённых машинах (\\\\PC), поддерживает учётные данные (-u/-p), завершение по имени или PID, а также «завершить и дочерние» (по дереву процессов — через PsList/Process Explorer).",
+  "PsKill работает через PSEXESVC (как PsExec) и требует сетевого доступа/прав администратора для удалённых систем. Ключи: pslist-совместимый вывод процесса, -t (завершить дочерние процессы), -c (удалённое выполнение с копированием?), -? (справка). Используйте аккуратно: принудительное завершение может привести к потере данных.",
+  "PsKill бесплатна (Sysinternals EULA), работает на Windows 7–11 x64/x86, portable. Полезна в администрировании парка ПК (закрыть зависший процесс на удалённом рабочем месте), а также локально, когда Диспетчер задач не справляется или процесс защищён; в мастерской — завершение «зависшего» фонового процесса адаптера перед обновлением драйвера."
+ ],
+ "g": [
+  "Скачайте PsTools.zip с официального сайта Microsoft (live.sysinternals.com) и распакуйте.",
+  "Откройте командную строку от имени администратора в папке PSTools (примите EULA: pskill -accepteula).",
+  "Завершите процесс по имени локально: pskill.exe notepad.exe (или по PID: pskill.exe 1234).",
+  "Завершите процесс на удалённом ПК: pskill.exe \\\\REMOTEPC notepad.exe (при необходимости -u/-p).",
+  "Для завершения вместе с дочерними процессами используйте Process Explorer/PsList для дерева, затем pskill по каждому PID.",
+  "Если «Отказано в доступе» — проверьте права администратора и службу/брандмауэр на удалённой машине (порт 445/Admin$).",
+  "Проверьте результат: tasklist | findstr notepad (локально) или PsList \\\\PC."
+ ],
+ "es": "Sysinternals PsKill: terminating processes locally and on remote PCs",
+ "ef": [
+  "PsKill is a Sysinternals console tool from PsTools for forcibly ending processes. Unlike built-in taskkill, it can kill processes on remote machines (\\\\PC), takes credentials (-u/-p) and accepts a name or PID.",
+  "PsKill works via PSEXESVC (like PsExec) and needs network access/admin rights on remote systems. Use carefully: forced termination can cause data loss.",
+  "PsKill is free (Sysinternals EULA), runs on Windows 7–11 x64/x86 and is portable. Useful for shutting down a hung process on a remote workstation and locally when Task Manager fails or a process is protected; in a workshop — ending a stuck adapter background process before a driver update."
+ ],
+ "eg": [
+  "Download PsTools.zip from Microsoft (live.sysinternals.com) and unpack it.",
+  "Open an elevated Command Prompt in the PSTools folder (accept EULA: pskill -accepteula).",
+  "Kill locally by name: pskill.exe notepad.exe (or by PID: pskill.exe 1234).",
+  "Kill remotely: pskill.exe \\\\REMOTEPC notepad.exe (add -u/-p if needed).",
+  "To kill child processes too, view the process tree in Process Explorer/PsList and pskill each PID.",
+  "If Access Denied — check admin rights and the remote firewall/service (445/Admin$).",
+  "Verify: tasklist | findstr notepad locally or PsList \\\\PC."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "16 МБ",
+  "disk": "5 МБ свободного места",
+  "extra": "Права администратора; для удалённых ПК — сеть/SMB (445) и права администратора; не требует установки",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "16 MB",
+  "diskEn": "5 MB free space",
+  "extraEn": "Administrator rights; for remote PCs — network/SMB (445) and admin rights; no installation"
+ },
+ "shot": {"action": "keep"}
+},
+"281": {
+ "s": "Sysinternals PsPing: измерение задержки, пропускной способности и TCP-подключений",
+ "f": [
+  "PsPing — консольная утилита из набора Sysinternals PsTools для измерения сетевых характеристик: ICMP ping (задержка, статистика), TCP ping (проверка порта и задержка установления соединения на конкретный порт), полосы пропускания (bandwidth) и задержки в гистограмме.",
+  "Режимы: psping host (ICMP), psping host:port (TCP), psping -l 8192 -n 100 host:port (замер latency с буфером), psping -b host:port (bandwidth test), psping -h (гистограмма), psping -t (непрерывно). Это помогает отличить проблему «конкретного сервиса/порта» от общей сетевой проблемы и оценить качество Wi-Fi/интернета.",
+  "PsPing бесплатна (Sysinternals EULA), работает на Windows 7–11 x64/x86, portable. Полезна при диагностике сетевых проблем с диагностическим оборудованием и серверами (доступность порта 3389/135/445/портов J2534-серверов), при оценке канала для удалённого доступа/видеоконференций и в мастерской для проверки Wi-Fi роутеров и локальной сети."
+ ],
+ "g": [
+  "Скачайте PsTools.zip с официального сайта Microsoft (live.sysinternals.com) и распакуйте.",
+  "Откройте командную строку в папке PSTools (первый запуск: psping -accepteula).",
+  "ICMP-пинг: psping.exe 192.168.1.1 (аналог ping с гистограммой).",
+  "TCP-пинг: psping.exe 192.168.1.10:3389 — проверка порта и времени подключения.",
+  "Замер задержки с данными: psping.exe -l 8192 -n 100 server:445 (мин/макс/среднее).",
+  "Тест пропускной способности: psping.exe -b -l 1M server:port (будет передаваться 1 МБ блоки).",
+  "Гистограмма и непрерывный режим: psping.exe -h -t target; для справки — psping -? ."
+ ],
+ "es": "Sysinternals PsPing: measuring latency, bandwidth and TCP connections",
+ "ef": [
+  "PsPing is a Sysinternals console tool from PsTools measuring network characteristics: ICMP ping (latency, stats), TCP ping (port reachability and connect latency), bandwidth and latency histogram.",
+  "Modes: psping host (ICMP), psping host:port (TCP), psping -l 8192 -n 100 host:port (latency), psping -b host:port (bandwidth), psping -h (histogram), psping -t (continuous). It separates a specific service/port problem from a general network issue and assesses Wi-Fi/Internet quality.",
+  "PsPing is free (Sysinternals EULA), runs on Windows 7–11 x64/x86 and is portable. Useful for troubleshooting diagnostic equipment/servers (ports 3389/135/445/J2534 servers), remote access/video calls and Wi-Fi router checks in a workshop."
+ ],
+ "eg": [
+  "Download PsTools.zip from Microsoft (live.sysinternals.com) and unpack it.",
+  "Open a Command Prompt in the PSTools folder (first run: psping -accepteula).",
+  "ICMP ping: psping.exe 192.168.1.1.",
+  "TCP ping: psping.exe 192.168.1.10:3389 — port reachability and connect time.",
+  "Latency with data: psping.exe -l 8192 -n 100 server:445 (min/max/avg).",
+  "Bandwidth test: psping.exe -b -l 1M server:port (1 MB blocks).",
+  "Histogram and continuous: psping.exe -h -t target; help: psping -? ."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "16 МБ",
+  "disk": "5 МБ свободного места",
+  "extra": "Не требует установки и прав администратора; сетевой доступ к цели (брандмауэр на целевом ПК для ICMP/TCP); консоль Windows/PowerShell",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "16 MB",
+  "diskEn": "5 MB free space",
+  "extraEn": "No installation or admin rights; network access to the target (firewall for ICMP/TCP); Windows console/PowerShell"
+ },
+ "shot": {"action": "keep"}
+},
+"282": {
+ "s": "Sysinternals PsList: подробный список процессов с потоками, CPU и памятью",
+ "f": [
+  "PsList — консольная утилита Sysinternals из PsTools, показывающая запущенные процессы с деталями: PID, имя, приоритет, число потоков, дескрипторов, загрузка CPU, время работы, объём рабочей памяти и виртуальной памяти, а также родительский процесс (в расширенном выводе).",
+  "Утилита поддерживает непрерывное обновление (pslist -s N), вывод по отдельному процессу/дереву (pslist -e name, pslist -t 1234), удалённые компьютеры (\\\\PC), учётные данные. Это облегчённая консольная альтернатива Process Explorer для серверов и сценариев инвентаризации.",
+  "PsList бесплатна (Sysinternals EULA), работает на Windows 7–11 x64/x86, portable. Полезна администраторам и техподдержке: быстро посмотреть, какие процессы запущены на удалённом ПК, найти процесс с утечкой памяти (рабочий набор), проверить дочерние процессы диагностического сервера и время их работы."
+ ],
+ "g": [
+  "Скачайте PsTools.zip с официального сайта Microsoft (live.sysinternals.com) и распакуйте.",
+  "Откройте командную строку в папке PSTools (первый запуск: pslist -accepteula).",
+  "Локальный список: pslist.exe (покажет CPU, память, потоки).",
+  "Непрерывный мониторинг: pslist.exe -s 2 -n 10 (обновление каждые 2 сек, 10 раз).",
+  "Один процесс/дерево: pslist.exe -e -t <имя или PID> (дочерние процессы).",
+  "Удалённый ПК: pslist.exe \\\\REMOTEPC (при необходимости -u/-p).",
+  "Справочник и дополнительные ключи: pslist.exe -? (например, -x для памяти/приватных байтов)."
+ ],
+ "es": "Sysinternals PsList: detailed process list with threads, CPU and memory",
+ "ef": [
+  "PsList is a Sysinternals console tool from PsTools showing running processes with details: PID, name, priority, thread/handle counts, CPU time, elapsed time, working set, virtual memory and parent process.",
+  "It supports continuous updates (pslist -s N), per-process/tree views (pslist -e name, pslist -t PID) and remote computers (\\\\PC) with credentials. A lightweight console alternative to Process Explorer for servers and inventory scripts.",
+  "PsList is free (Sysinternals EULA), runs on Windows 7–11 x64/x86 and is portable. Useful for admins/support: view processes on a remote PC, find a process leaking memory, check child processes of a diagnostic server and their uptime."
+ ],
+ "eg": [
+  "Download PsTools.zip from Microsoft (live.sysinternals.com) and unpack it.",
+  "Open a Command Prompt in the PSTools folder (first run: pslist -accepteula).",
+  "Local list: pslist.exe (CPU, memory, threads).",
+  "Continuous: pslist.exe -s 2 -n 10 (refresh every 2 s, 10 times).",
+  "One process/tree: pslist.exe -e -t <name or PID>.",
+  "Remote PC: pslist.exe \\\\REMOTEPC (add -u/-p if needed).",
+  "Help and extra switches: pslist.exe -? (e.g. -x for memory/private bytes)."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "16 МБ",
+  "disk": "5 МБ свободного места",
+  "extra": "Не требует установки; права администратора для удалённого доступа; консоль Windows/PowerShell",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "16 MB",
+  "diskEn": "5 MB free space",
+  "extraEn": "No installation; administrator rights for remote access; Windows console/PowerShell"
+ },
+ "shot": {"action": "keep"}
+},
+"283": {
+ "s": "Sysinternals PsLoggedOn: кто вошёл в систему локально и по сети",
+ "f": [
+  "PsLoggedOn — консольная утилита Sysinternals из PsTools, показывающая пользователей, которые в данный момент вошли в систему (интерактивно, через консоль/RDP) и пользователей, подключившихся к компьютеру по сети (через сетевые сеансы). Работает локально и на удалённых ПК (\\\\PC).",
+  "Для интерактивных сеансов утилита использует Win32 API (реестр и NetWkstaUserEnum), для сетевых — NetSessionEnum (требует прав/службы). Вывод включает имена учётных записей; ключ -x показывает только сетевые подключения, а без параметров — все, включая локальные.",
+  "PsLoggedOn бесплатна (Sysinternals EULA), работает на Windows 7–11 x64/x86, portable. Полезна администраторам: узнать, кто занял рабочее место/сервер, почему профиль «занят» и нельзя удалить папки, проверить активных сетевых пользователей и сессии перед перезагрузкой или обслуживанием ПК в мастерской."
+ ],
+ "g": [
+  "Скачайте PsTools.zip с официального сайта Microsoft (live.sysinternals.com) и распакуйте.",
+  "Откройте командную строку в папке PSTools (первый запуск: psloggedon -accepteula).",
+  "Локально: psloggedon.exe — покажет текущих пользователей и сетевых клиентов.",
+  "Удалённый ПК: psloggedon.exe \\\\REMOTEPC (при необходимости -u/-p с правами администратора).",
+  "Только сетевые сеансы: psloggedon.exe -x (или psloggedon.exe -x \\\\PC).",
+  "Если удалённый запрос выдаёт ошибку — проверьте службы (Workstation/Server, Remote Registry при необходимости) и брандмауэр.",
+  "Для подробностей по сессиям используйте Sysinternals LogonSessions на самом ПК."
+ ],
+ "es": "Sysinternals PsLoggedOn: who is logged on locally and over the network",
+ "ef": [
+  "PsLoggedOn is a Sysinternals console tool from PsTools showing users currently logged on (console/RDP) and users connected to the computer over the network (network sessions). Works locally and on remote PCs (\\\\PC).",
+  "Interactive sessions use Win32 APIs (registry, NetWkstaUserEnum), network sessions use NetSessionEnum. Output lists account names; -x shows only network connections.",
+  "PsLoggedOn is free (Sysinternals EULA), runs on Windows 7–11 x64/x86 and is portable. Useful for admins: see who occupies a workstation/server, why a profile is «busy», check active network users and sessions before maintenance in a workshop."
+ ],
+ "eg": [
+  "Download PsTools.zip from Microsoft (live.sysinternals.com) and unpack it.",
+  "Open a Command Prompt in the PSTools folder (first run: psloggedon -accepteula).",
+  "Locally: psloggedon.exe shows current users and network clients.",
+  "Remote PC: psloggedon.exe \\\\REMOTEPC (add -u/-p with admin rights if needed).",
+  "Network sessions only: psloggedon.exe -x (or psloggedon.exe -x \\\\PC).",
+  "If a remote query fails, check services (Workstation/Server, Remote Registry) and the firewall.",
+  "For session details run Sysinternals LogonSessions on that PC."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "16 МБ",
+  "disk": "5 МБ свободного места",
+  "extra": "Не требует установки; права администратора для удалённого опроса; службы Workstation/Server; консоль Windows/PowerShell",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "16 MB",
+  "diskEn": "5 MB free space",
+  "extraEn": "No installation; administrator rights for remote queries; Workstation/Server services; Windows console/PowerShell"
+ },
+ "shot": {"action": "keep"}
+},
+"284": {
+ "s": "Sysinternals PsLogList: просмотр журналов событий Windows из консоли, в том числе удалённо",
+ "f": [
+  "PsLogList — консольная утилита Sysinternals из PsTools для просмотра журналов событий Windows (System, Application, Security, Setup, журналы служб) в текстовом виде. Она умеет фильтровать по источнику/типу/дате/ID события, выводить только последние записи (-n), очищать журнал (-c), а также работать с удалёнными ПК (\\\\PC) и учётными данными.",
+  "Утилита полезна для быстрого разбора: «какая ошибка была при запуске программы/драйвера», «кто/что уронило систему», «какие события предшествовали BSOD». Ключи: -s (сокращённый формат), -x (исключить строки), -d N (за последние N дней), -f (фильтр), -l (список журналов), -g (отображать как eventlog), -r (очистить).",
+  "PsLogList бесплатна (Sysinternals EULA), работает на Windows 7–11 x64/x86, portable (для чтения System/Application прав достаточно; для Security и удалённого доступа нужны права администратора). Замените ручной просмотр Event Viewer, когда нужно быстро выгрузить/отфильтровать события или собрать логи с нескольких машин в мастерской."
+ ],
+ "g": [
+  "Скачайте PsTools.zip с официального сайта Microsoft (live.sysinternals.com) и распакуйте.",
+  "Откройте командную строку в папке PSTools (первый запуск: psloglist -accepteula).",
+  "Посмотрите последние 20 событий System: psloglist.exe -n 20 system.",
+  "Фильтр по источнику/ошибке: psloglist.exe -i 60 system (ошибки, 60 — ID) или psloglist.exe -f \"Service Control Manager\" system.",
+  "За последние сутки: psloglist.exe -d 1 -s application (краткий формат).",
+  "Удалённый ПК: psloglist.exe -s \\\\REMOTEPC system (при необходимости -u/-p).",
+  "Сохраните вывод в файл: psloglist.exe -n 200 system > syslog.txt; очистка журнала (осторожно!): psloglist.exe -c system."
+ ],
+ "es": "Sysinternals PsLogList: console event log viewer, including remote PCs",
+ "ef": [
+  "PsLogList is a Sysinternals console tool from PsTools for viewing Windows event logs (System, Application, Security, Setup, service logs) as text. It filters by source/type/date/ID, shows the last N records (-n), clears logs (-c) and works with remote PCs (\\\\PC) and credentials.",
+  "Useful for quick triage: which error occurred at app/driver startup, what preceded a BSOD. Switches: -s brief, -x exclude, -d N days, -f filter, -l list logs, -g classic output, -r clear.",
+  "PsLogList is free (Sysinternals EULA), runs on Windows 7–11 x64/x86 and is portable (admin rights for Security/remote). Replaces manual Event Viewer browsing when you need to dump/filter events or collect logs from several PCs."
+ ],
+ "eg": [
+  "Download PsTools.zip from Microsoft (live.sysinternals.com) and unpack it.",
+  "Open a Command Prompt in the PSTools folder (first run: psloglist -accepteula).",
+  "Last 20 System events: psloglist.exe -n 20 system.",
+  "Filter by source/ID: psloglist.exe -i 60 system or psloglist.exe -f \"Service Control Manager\" system.",
+  "Last day, brief: psloglist.exe -d 1 -s application.",
+  "Remote PC: psloglist.exe -s \\\\REMOTEPC system (add -u/-p if needed).",
+  "Save: psloglist.exe -n 200 system > syslog.txt; clear (careful!): psloglist.exe -c system."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "16 МБ",
+  "disk": "5 МБ свободного места",
+  "extra": "Не требует установки; права администратора для журнала Security и удалённого доступа; консоль Windows/PowerShell",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "16 MB",
+  "diskEn": "5 MB free space",
+  "extraEn": "No installation; administrator rights for Security log and remote access; Windows console/PowerShell"
+ },
+ "shot": {"action": "keep"}
+},
+"285": {
+ "s": "Sysinternals PsPasswd: смена пароля локальной учётной записи локально и на удалённых ПК",
+ "f": [
+  "PsPasswd — консольная утилита Sysinternals из PsTools для смены пароля локальных учётных записей Windows. Она работает локально и на удалённых компьютерах (\\\\PC), поддерживает указание учётных данных администратора (-u/-p) и позволяет менять пароль без интерактивного входа в систему.",
+  "Использование: pspasswd \\\\PC -u Admin -p OldPass ИмяПользователя НовыйПароль; без имени пользователя — меняет пароль текущему (укажите имя). Ключ -s задаёт «тихий» режим, -? — справка. Инструмент работает через NetUserSetInfo/SMB и требует прав администратора на целевом ПК.",
+  "PsPasswd бесплатна (Sysinternals EULA), работает на Windows 7–11 x64/x86, portable. Полезна системным администраторам для быстрой смены паролей локальных учётных записей на парке ПК (например, после смены сотрудника в мастерской), сброса забытого пароля при наличии админских прав, а также автоматизации в скриптах. Будьте осторожны: действие необратимо и влияет на вход в систему."
+ ],
+ "g": [
+  "Скачайте PsTools.zip с официального сайта Microsoft (live.sysinternals.com) и распакуйте.",
+  "Откройте командную строку от имени администратора в папке PSTools (примите EULA: pspasswd -accepteula).",
+  "Смена пароля локально: pspasswd.exe ИмяПользователя НовыйПароль.",
+  "На удалённом ПК: pspasswd.exe \\\\REMOTEPC -u Домен\\Админ -p ПарольАдмина ИмяПользователя НовыйПароль.",
+  "Для смены пароля встроенной учётной записи администратора укажите «Администратор» (или Administrator в англ. системе).",
+  "Проверьте вход под учётной записью с новым паролем (или в терминальной сессии).",
+  "Справка: pspasswd.exe -? ; для массовой смены используйте цикл PowerShell с чтением списка ПК."
+ ],
+ "es": "Sysinternals PsPasswd: changing local account passwords locally and remotely",
+ "ef": [
+  "PsPasswd is a Sysinternals console tool from PsTools for changing local Windows account passwords. It works locally and remotely (\\\\PC), accepts admin credentials (-u/-p) and changes passwords without interactive logon.",
+  "Usage: pspasswd \\\\PC -u Admin -p OldPass UserName NewPassword; -s is quiet, -? help. It uses NetUserSetInfo/SMB and needs admin rights on the target PC.",
+  "PsPasswd is free (Sysinternals EULA), runs on Windows 7–11 x64/x86 and is portable. Useful for admins changing passwords across a fleet (e.g. after staff changes in a workshop), resetting a forgotten password with admin rights and scripting. The action is irreversible — use with care."
+ ],
+ "eg": [
+  "Download PsTools.zip from Microsoft (live.sysinternals.com) and unpack it.",
+  "Open an elevated Command Prompt in the PSTools folder (accept EULA: pspasswd -accepteula).",
+  "Change locally: pspasswd.exe UserName NewPassword.",
+  "Remotely: pspasswd.exe \\\\REMOTEPC -u DOMAIN\\Admin -p AdminPass UserName NewPassword.",
+  "For the built-in admin account use its local name (Administrator or localised).",
+  "Verify logon with the new password.",
+  "Help: pspasswd.exe -? ; for mass changes loop in PowerShell over a PC list."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "16 МБ",
+  "disk": "5 МБ свободного места",
+  "extra": "Права администратора; для удалённых ПК — сеть/SMB (445); не требует установки; учётная запись должна позволять смену пароля",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "16 MB",
+  "diskEn": "5 MB free space",
+  "extraEn": "Administrator rights; for remote PCs — network/SMB (445); no installation; the account must allow password change"
+ },
+ "shot": {"action": "keep"}
+},
+"286": {
+ "s": "Sysinternals PsService: управление службами Windows локально и удалённо",
+ "f": [
+  "PsService — консольная утилита Sysinternals, аналог служб Диспетчера служб, но из командной строки. Она показывает службы (psservice), их состояние, тип запуска, учётную запись и зависимости; позволяет запускать/останавливать/перезапускать службы (start/stop/restart), менять тип запуска (config), а также делать это на удалённых ПК (\\\\PC).",
+  "Ключи и команды: pslist-подобный вывод; psservice \\\\PC query название; psservice \\\\PC start/stop служба; psservice \\\\PC config служба start= demand; psservice -s (подробно). Полезна для управления службами диагностического ПО и драйверами адаптеров (остановить/запустить сервис J2534/Toyota/ODIS без перезагрузки, проверить зависимость).",
+  "PsService бесплатна (Sysinternals EULA), работает на Windows 7–11 x64/x86, portable (требуются права администратора, для сети — доступ SMB/RPC). Удобна в скриптах обслуживания: перезапуск службы адаптера после сбоя, проверка статуса критичных служб на парке ПК и удалённое администрирование с консоли."
+ ],
+ "g": [
+  "Скачайте PsTools.zip с официального сайта Microsoft (live.sysinternals.com) и распакуйте.",
+  "Откройте командную строку от имени администратора в папке PSTools (первый запуск: psservice -accepteula).",
+  "Список служб: psservice.exe (или psservice.exe \\\\REMOTEPC).",
+  "Информация о службе: psservice.exe query \"Имя службы\" (состояние, тип запуска, зависимости).",
+  "Остановить/запустить/перезапустить: psservice.exe stop/start/restart \"Имя службы\".",
+  "На удалённом ПК: psservice.exe \\\\REMOTEPC restart \"Имя службы\" (при необходимости -u/-p).",
+  "Изменить тип запуска: psservice.exe config \"Имя службы\" start= demand (вручную) или start= auto (авто). Справка: psservice -? ."
+ ],
+ "es": "Sysinternals PsService: Windows service management locally and remotely",
+ "ef": [
+  "PsService is a Sysinternals console tool, a command-line Services Manager. It lists services with state, start type, account and dependencies; starts/stops/restarts them (start/stop/restart), changes start type (config) and works on remote PCs (\\\\PC).",
+  "Examples: psservice \\\\PC query name; psservice \\\\PC start/stop service; psservice \\\\PC config service start= demand; -s for details. Useful for diagnostic software services and adapter drivers (restart J2534/Toyota/ODIS service without reboot, check dependencies).",
+  "PsService is free (Sysinternals EULA), runs on Windows 7–11 x64/x86 and is portable (admin rights; SMB/RPC for remote). Handy in maintenance scripts: restart an adapter service after a failure and check service status across PCs."
+ ],
+ "eg": [
+  "Download PsTools.zip from Microsoft (live.sysinternals.com) and unpack it.",
+  "Open an elevated Command Prompt in the PSTools folder (first run: psservice -accepteula).",
+  "List services: psservice.exe (or psservice.exe \\\\REMOTEPC).",
+  "Service info: psservice.exe query \"Service name\" (state, start type, dependencies).",
+  "Stop/start/restart: psservice.exe stop/start/restart \"Service name\".",
+  "Remote PC: psservice.exe \\\\REMOTEPC restart \"Service name\" (add -u/-p if needed).",
+  "Change start type: psservice.exe config \"Service name\" start= demand (manual) or start= auto. Help: psservice -? ."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "16 МБ",
+  "disk": "5 МБ свободного места",
+  "extra": "Права администратора; для удалённых ПК — сеть/SMB+RPC; не требует установки; консоль Windows/PowerShell",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "16 MB",
+  "diskEn": "5 MB free space",
+  "extraEn": "Administrator rights; for remote PCs — network/SMB+RPC; no installation; Windows console/PowerShell"
+ },
+ "shot": {"action": "keep"}
+},
+"287": {
+ "s": "Sysinternals PsShutdown: выключение, перезагрузка и выход из системы (в том числе удалённо)",
+ "f": [
+  "PsShutdown — консольная утилита Sysinternals для управления питанием: выключение (-s), перезагрузка (-r), выход пользователей (-o), блокировка (-l), спящий/ждущий режимы (-h/-d), таймер отмены (psshutdown -c). Работает локально и на удалённых ПК (\\\\PC), поддерживает сообщение пользователю, таймер отсчёта (например, -t 60) и принудительное закрытие приложений (-f).",
+  "Утилита может использоваться в скриптах для планового выключения парка ПК в мастерской, перезагрузки после обновления драйверов и «мягкого» выхода пользователей перед обслуживанием. Для удалённого выполнения нужны права администратора и сетевой доступ (SMB/RPC), а также запущенная служба PSEXESVC.",
+  "PsShutdown бесплатна (Sysinternals EULA), работает на Windows 7–11 x64/x86, portable. Полезна системным администраторам для автоматизации обслуживания, тестирования сценариев сна/гибернации и удалённого выключения ПК; используйте с осторожностью, чтобы не прервать работу пользователей без предупреждения."
+ ],
+ "g": [
+  "Скачайте PsTools.zip с официального сайта Microsoft (live.sysinternals.com) и распакуйте.",
+  "Откройте командную строку от имени администратора в папке PSTools (первый запуск: psshutdown -accepteula).",
+  "Выключить локально: psshutdown.exe -s -t 60 (таймер 60 сек).",
+  "Перезагрузить: psshutdown.exe -r -t 30 -f (принудительно закрыть программы).",
+  "Удалённый ПК: psshutdown.exe \\\\REMOTEPC -r -t 30 (при необходимости -u/-p).",
+  "Отменить запланированное действие: psshutdown.exe -c (на том же ПК) или psshutdown.exe \\\\PC -c.",
+  "Выйти из системы всем пользователям: psshutdown.exe -o; блокировать: -l; гибернация/сон: -h / -d. Справка: psshutdown -? ."
+ ],
+ "es": "Sysinternals PsShutdown: shutdown, restart and logoff (including remotely)",
+ "ef": [
+  "PsShutdown is a Sysinternals console tool for power management: shutdown (-s), restart (-r), log off (-o), lock (-l), sleep/hibernate (-d/-h), cancel timer (-c). Works locally and on remote PCs (\\\\PC), supports user messages, countdown (-t 60) and forced app closing (-f).",
+  "It can be scripted for scheduled shutdowns of workshop PCs, reboots after driver updates and logging users off before maintenance. Remote use needs admin rights, network access (SMB/RPC) and the PSEXESVC service.",
+  "PsShutdown is free (Sysinternals EULA), runs on Windows 7–11 x64/x86 and is portable. Useful for maintenance automation, sleep/hibernate tests and remote shutdown; use with care not to interrupt users without warning."
+ ],
+ "eg": [
+  "Download PsTools.zip from Microsoft (live.sysinternals.com) and unpack it.",
+  "Open an elevated Command Prompt in the PSTools folder (first run: psshutdown -accepteula).",
+  "Shutdown locally: psshutdown.exe -s -t 60 (60 s timer).",
+  "Restart: psshutdown.exe -r -t 30 -f (force close apps).",
+  "Remote PC: psshutdown.exe \\\\REMOTEPC -r -t 30 (add -u/-p if needed).",
+  "Cancel a pending action: psshutdown.exe -c (or psshutdown.exe \\\\PC -c).",
+  "Log off all users: -o; lock: -l; hibernate/sleep: -h / -d. Help: psshutdown -? ."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "16 МБ",
+  "disk": "5 МБ свободного места",
+  "extra": "Права администратора; для удалённых ПК — сеть/SMB+RPC; не требует установки; поддержка ACPI для сна/гибернации",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "16 MB",
+  "diskEn": "5 MB free space",
+  "extraEn": "Administrator rights; for remote PCs — network/SMB+RPC; no installation; ACPI for sleep/hibernate"
+ },
+ "shot": {"action": "keep"}
+},
+"288": {
+ "s": "Sysinternals PsSuspend: приостановка и возобновление процессов (заморозка)",
+ "f": [
+  "PsSuspend — консольная утилита Sysinternals из PsTools для приостановки (suspend) и возобновления (resume) процессов. Она «замораживает» процесс без завершения: тот не потребляет CPU, но сохраняет память, открытые файлы и состояние, а затем продолжает работу с того же места.",
+  "Утилита работает локально и на удалённых ПК (\\\\PC): pssuspend.exe notepad.exe — приостановить, pssuspend.exe -r notepad.exe — возобновить, ключ -n (по PID?), -? — справка. Полезна, когда нужно временно остановить «прожорливый» процесс (бэкап, сканирование антивируса, синхронизация) или отладить зависание, не закрывая программу.",
+  "PsSuspend бесплатна (Sysinternals EULA), работает на Windows 7–11 x64/x86, portable (требуются права администратора для чужих процессов). В мастерской полезна для временной остановки сервисов адаптеров/обновлений во время диагностики без потери состояния, а также для воспроизведения проблем «зависшего» процесса."
+ ],
+ "g": [
+  "Скачайте PsTools.zip с официального сайта Microsoft (live.sysinternals.com) и распакуйте.",
+  "Откройте командную строку от имени администратора в папке PSTools (первый запуск: pssuspend -accepteula).",
+  "Приостановить процесс по имени: pssuspend.exe notepad.exe (или по PID: pssuspend.exe 1234).",
+  "Проверьте статус: Process Explorer/pslist — процесс «заморожен», CPU не растёт.",
+  "Возобновить: pssuspend.exe -r notepad.exe (или pssuspend.exe -r 1234).",
+  "На удалённом ПК: pssuspend.exe \\\\REMOTEPC notepad.exe (при необходимости -u/-p).",
+  "Справка по ключам: pssuspend.exe -? ; не приостанавливайте критичные системные процессы (csrss, wininit, smss)."
+ ],
+ "es": "Sysinternals PsSuspend: suspending and resuming processes (freeze)",
+ "ef": [
+  "PsSuspend is a Sysinternals console tool from PsTools for suspending and resuming processes. It «freezes» a process without killing it: no CPU is used, but memory, open files and state remain, and work resumes from the same point.",
+  "It works locally and remotely (\\\\PC): pssuspend notepad.exe suspends, pssuspend -r notepad.exe resumes. Useful to temporarily pause a CPU-hungry process (backup, antivirus scan, sync) or debug a hang without closing the app.",
+  "PsSuspend is free (Sysinternals EULA), runs on Windows 7–11 x64/x86 and is portable (admin rights for other users' processes). In a workshop — pause adapter/update services during diagnostics without losing state."
+ ],
+ "eg": [
+  "Download PsTools.zip from Microsoft (live.sysinternals.com) and unpack it.",
+  "Open an elevated Command Prompt in the PSTools folder (first run: pssuspend -accepteula).",
+  "Suspend by name: pssuspend.exe notepad.exe (or by PID: pssuspend.exe 1234).",
+  "Verify: Process Explorer/pslist shows the process frozen, CPU idle.",
+  "Resume: pssuspend.exe -r notepad.exe (or pssuspend.exe -r 1234).",
+  "Remote PC: pssuspend.exe \\\\REMOTEPC notepad.exe (add -u/-p if needed).",
+  "Help: pssuspend.exe -? ; never suspend critical system processes (csrss, wininit, smss)."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "16 МБ",
+  "disk": "5 МБ свободного места",
+  "extra": "Права администратора (для чужих процессов); для удалённых ПК — сеть/SMB; не требует установки; консоль Windows/PowerShell",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "16 MB",
+  "diskEn": "5 MB free space",
+  "extraEn": "Administrator rights (other users' processes); for remote PCs — network/SMB; no installation; Windows console/PowerShell"
+ },
+ "shot": {"action": "keep"}
+},
+"289": {
+ "s": "Sysinternals PsTools: набор консольных утилит для администрирования Windows",
+ "f": [
+  "PsTools — сборник консольных утилит Sysinternals (Mark Russinovich) для администраторов Windows. В комплект входят PsExec (удалённый запуск), PsList/PsKill (процессы), PsInfo (сведения о системе), PsLoggedOn (кто вошёл), PsLogList (журналы), PsService (службы), PsShutdown (питание), PsPasswd (пароли), PsSuspend, PsFile, PsGetSid, PsPing и другие.",
+  "Утилиты работают локально и на удалённых ПК по сети (SMB/RPC), не требуют установки (portable) и поддерживают единый набор ключей: -accepteula, -u/-p (учётные данные), -\\\\PC (удалённый компьютер). Это классический «швейцарский нож» для инвентаризации, диагностики и обслуживания парка Windows-компьютеров с командной строки.",
+  "PsTools бесплатны (Sysinternals EULA), работают на Windows 7–11 x64/x86. В мастерской и сервисе полезны: собрать сведения о ПК (PsInfo), проверить запущенные процессы (PsList), перезапустить службу адаптера (PsService), посмотреть журналы (PsLogList) и т. д. — всё из одного архива; для удалённых действий нужны права администратора и сетевой доступ."
+ ],
+ "g": [
+  "Скачайте PsTools.zip с официального сайта Microsoft (live.sysinternals.com) и распакуйте в папку (например, C:\\Tools\\PSTools).",
+  "Добавьте папку в PATH: «Параметры системы → Переменные среды → Path → Изменить → Создать» C:\\Tools\\PSTools.",
+  "Откройте командную строку от имени администратора и примите лицензию один раз: psexec -accepteula (или любой утилитой).",
+  "Изучите состав: dir C:\\Tools\\PSTools *.exe — здесь psexec, pslist, psinfo, psloggedon, psloglist, psservice, psshutdown, pssuspend и др.",
+  "Проверьте локально: pslist.exe, psinfo.exe, psgetsid.exe.",
+  "Проверьте удалённый ПК: psinfo.exe \\\\REMOTEPC -u Домен\\Админ -p пароль.",
+  "Для справки по каждой утилите запускайте имя.exe -? ; удалённый доступ требует SMB (445) и Admin$."
+ ],
+ "es": "Sysinternals PsTools: console admin utilities suite for Windows",
+ "ef": [
+  "PsTools is a collection of Sysinternals (Mark Russinovich) console utilities for Windows admins: PsExec (remote launch), PsList/PsKill (processes), PsInfo (system info), PsLoggedOn (who is logged in), PsLogList (logs), PsService (services), PsShutdown (power), PsPasswd (passwords), PsSuspend, PsFile, PsGetSid, PsPing and more.",
+  "The tools work locally and remotely over the network (SMB/RPC), need no installation (portable) and share switches: -accepteula, -u/-p (credentials), \\\\PC (remote computer). A classic «Swiss army knife» for inventory, diagnostics and maintenance of Windows fleets from the command line.",
+  "PsTools are free (Sysinternals EULA), run on Windows 7–11 x64/x86. In a workshop: gather PC info (PsInfo), check processes (PsList), restart an adapter service (PsService), view logs (PsLogList) — all from one archive; remote actions need admin rights and network access."
+ ],
+ "eg": [
+  "Download PsTools.zip from Microsoft (live.sysinternals.com) and unpack it to e.g. C:\\Tools\\PSTools.",
+  "Add the folder to PATH: System Properties → Environment Variables → Path → Edit → New C:\\Tools\\PSTools.",
+  "Open an elevated Command Prompt and accept the license once: psexec -accepteula.",
+  "Review contents: dir C:\\Tools\\PSTools *.exe — psexec, pslist, psinfo, psloggedon, psloglist, psservice, psshutdown, pssuspend etc.",
+  "Test locally: pslist.exe, psinfo.exe, psgetsid.exe.",
+  "Test remote: psinfo.exe \\\\REMOTEPC -u DOMAIN\\Admin -p pass.",
+  "Help for each tool: name.exe -? ; remote access needs SMB (445) and Admin$."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "32 МБ",
+  "disk": "15 МБ свободного места",
+  "extra": "Не требуют установки; права администратора для локальных/удалённых действий; сеть/SMB (445) и Admin$ для удалённых ПК; консоль Windows/PowerShell",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "32 MB",
+  "diskEn": "15 MB free space",
+  "extraEn": "No installation; administrator rights for local/remote actions; network/SMB (445) and Admin$ for remote PCs; Windows console/PowerShell"
+ },
+ "shot": {"action": "keep"}
+},
+"290": {
+ "s": "Sysinternals RAMMap: детальный анализ использования оперативной памяти",
+ "f": [
+  "RAMMap — графическая утилита Sysinternals для анализа того, как Windows использует физическую память. Она разбивает ОЗУ на категории: активные/ожидающие (Active/Standby) страницы, изменённые (Modified), драйверы, ядро (Nonpaged/Paged Pool), AWE, разделяемая память, кэш метаданных файлов (Metafile), а также показывает использование по процессам и файлам.",
+  "RAMMap позволяет очистить отдельные категории (Empty Standby List, Empty Working Sets, Flush Modified Pages, Flush System File Cache) — полезно, когда память «занята» кэшем, и нужно быстро вернуть её для тяжелой диагностической программы/виртуальной машины. Также есть режим «Use Counts» для подсчёта ссылок на файлы.",
+  "RAMMap бесплатна (Sysinternals EULA), работает на Windows 7–11 x64/x86, portable (требуются права администратора). Полезна для диагностики утечек/нехватки памяти, понимания, почему «свободной памяти мало» (хотя Standby — это нормальный кэш), и оптимизации памяти перед запуском ресурсоёмких задач (ODIS/ISTA, К-Таг, виртуальные машины)."
+ ],
+ "g": [
+  "Скачайте RAMMap.zip с официального сайта Microsoft (live.sysinternals.com) и распакуйте.",
+  "Запустите RAMMap64.exe от имени администратора и примите лицензию.",
+  "Изучите вкладку «Use Counts»: типы памяти (Active, Standby, Modified, Driver Locked, Paged/Nonpaged Pool) и их размеры.",
+  "Откройте вкладки «Processes» и «File Summary» — увидите, какие процессы/файлы занимают память.",
+  "Для освобождения кэша: меню «Empty → Empty Standby List» или «Empty → Empty Working Sets» (осторожно: приложения будут перечитывать файлы с диска).",
+  "Для сброса файлового кэша: «Empty → Empty System Working Set». Для отмены/обновления нажмите F5.",
+  "Сделайте скриншот/сохраните как отчёт для сравнения до/после очистки (видно, освободилась ли память)."
+ ],
+ "es": "Sysinternals RAMMap: detailed physical memory usage analysis",
+ "ef": [
+  "RAMMap is a Sysinternals GUI tool for analysing how Windows uses physical memory. It splits RAM into categories: Active/Standby/Modified pages, drivers, kernel (Nonpaged/Paged Pool), AWE, shared memory, Metafile cache, plus usage by processes and files.",
+  "RAMMap can clear individual categories (Empty Standby List, Empty Working Sets, Flush Modified Pages, Flush System File Cache) — handy when cache «holds» memory and you need it for a heavy diagnostic app/VM. Use Counts mode counts file references.",
+  "RAMMap is free (Sysinternals EULA), runs on Windows 7–11 x64/x86 and is portable (admin rights). Useful for leak/low-memory diagnostics, understanding Standby cache and freeing RAM before heavy tasks (ODIS/ISTA, KTAG, VMs)."
+ ],
+ "eg": [
+  "Download RAMMap.zip from Microsoft (live.sysinternals.com) and unpack it.",
+  "Run RAMMap64.exe as administrator and accept the license.",
+  "On Use Counts study memory types (Active, Standby, Modified, Driver Locked, Paged/Nonpaged Pool) and sizes.",
+  "Open Processes and File Summary to see which processes/files use memory.",
+  "To free cache: Empty → Empty Standby List or Empty → Empty Working Sets (apps will re-read files from disk).",
+  "For the file cache: Empty → Empty System Working Set. Refresh with F5.",
+  "Take a screenshot/report before and after to compare freed memory."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "От 512 МБ (утилита анализирует ОЗУ)",
+  "disk": "1 МБ свободного места",
+  "extra": "Права администратора; не требует установки; увеличение размера файла подкачки не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "512 MB or more (the tool analyses RAM)",
+  "diskEn": "1 MB free space",
+  "extraEn": "Administrator rights; no installation; no pagefile increase required"
+ },
+ "shot": {"action": "keep"}
+},
+"291": {
+ "s": "Sysinternals RDCMan: менеджер подключений удалённого рабочего стола с группами и общим доступом",
+ "f": [
+  "RDCMan (Remote Desktop Connection Manager) — утилита Sysinternals для управления множеством подключений RDP. Она хранит серверы в группах/дереве (с наследованием настроек: разрешение, цвет, перенаправление устройств, учётные данные), открывает несколько сессий в одном окне и имеет «серверный вид» (Live Thumbnails) и разделение окон.",
+  "RDCMan поддерживает сохранение файлов .rdg, вход под разными учётными записями, быстрый повторный вход при обрыве, перетаскивание вкладок для разделения экрана, логи подключений и проверку доступности серверов. Подходит администраторам, которые ежедневно подключаются к нескольким машинам.",
+  "RDCMan бесплатна (Sysinternals EULA), работает на Windows 7–11 x64/x86; для работы нужен компонент «Клиент удалённого рабочего стола» и права на RDP. В мастерской полезна для удалённого доступа к диагностическим стендам/серверам с ODIS, ISTA и другими системами — все подключения в одном окне с учётными данными под рукой."
+ ],
+ "g": [
+  "Скачайте RDCMan.zip с официального сайта Microsoft (live.sysinternals.com), распакуйте и запустите RDCMan.exe (или установите).",
+  "Создайте документ: «File → New» и сохраните как servers.rdg.",
+  "Добавьте группу: «Edit → Add Group», задайте имя (например, «Стенды»).",
+  "В свойствах группы (правый клик → Properties) настройте наследуемые параметры: Logon Credentials, Display Resolution, Remote Desktop (размер окна).",
+  "Добавьте сервер: «Edit → Add Server», введите имя/адрес ПК; проверьте вход (значок ключа — учётные данные).",
+  "Дважды щёлкните по серверу — откроется RDP-сессия внутри RDCMan; можно открыть несколько серверов вкладками.",
+  "Для разделения экрана перетащите вкладку сервера к краю окна (Split). Сохраните файл .rdg (Ctrl+S); для быстрого подключения — «File → Open»."
+ ],
+ "es": "Sysinternals RDCMan: Remote Desktop connection manager with groups and sharing",
+ "ef": [
+  "RDCMan (Remote Desktop Connection Manager) is a Sysinternals tool for managing many RDP connections. It keeps servers in groups/tree (inheriting settings: resolution, colour, device redirection, credentials), opens multiple sessions in one window and has Live Thumbnails and split views.",
+  "RDCMan supports .rdg files, different credentials, reconnect on drop, tab dragging to split the screen, connection logs and server availability checks. Suits admins connecting to several machines daily.",
+  "RDCMan is free (Sysinternals EULA), runs on Windows 7–11 x64/x86; needs the Remote Desktop Client and RDP rights. In a workshop it gives access to diagnostic benches/servers running ODIS, ISTA and more — all connections in one window with credentials at hand."
+ ],
+ "eg": [
+  "Download RDCMan.zip from Microsoft (live.sysinternals.com), unpack and run RDCMan.exe (or install).",
+  "Create a document: File → New and save as servers.rdg.",
+  "Add a group: Edit → Add Group, name it (e.g. Benches).",
+  "In group properties (right-click → Properties) set inherited options: Logon Credentials, Display Resolution, Remote Desktop.",
+  "Add a server: Edit → Add Server, enter name/address; set credentials (key icon).",
+  "Double-click the server — the RDP session opens inside RDCMan; open several as tabs.",
+  "Drag a tab to the window edge to split the view. Save the .rdg (Ctrl+S); reopen via File → Open."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "128 МБ (рекомендуется 512 МБ для нескольких сессий)",
+  "disk": "100 МБ свободного места",
+  "extra": "Клиент удалённого рабочего стола (mstsc) в Windows; права на RDP на удалённых ПК; сеть; .NET Framework 4.x",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "128 MB (512 MB recommended for several sessions)",
+  "diskEn": "100 MB free space",
+  "extraEn": "Remote Desktop Client (mstsc); RDP rights on remote PCs; network; .NET Framework 4.x"
+ },
+ "shot": {"action": "keep"}
+},
+"292": {
+ "s": "Sysinternals RegDelNull: поиск и удаление ключей реестра с нулевыми символами в имени",
+ "f": [
+  "RegDelNull — консольная утилита Sysinternals, которая ищет в реестре ключи и значения с нулевыми (невидимыми) символами в именах. Такие ключи часто создаются вредоносным ПО, «защитными» механизмами программ или особенностями установщиков, и их нельзя открыть/удалить через regedit обычным способом.",
+  "Утилита сканирует выбранный раздел (ключ по умолчанию — HKLM\\Software и HKCU\\Software), находит «невидимые» ключи и (с ключом -d) удаляет их. Ключ -s включает рекурсивный поиск по подразделам; -n выводит только имена без удаления. Результат — список найденных ключей и предложение удалить (-d).",
+  "RegDelNull бесплатна (Sysinternals EULA), работает на Windows 7–11 x64/x86, portable (требуются права администратора). Полезна при очистке реестра после деинсталляции программ, удалении «мусорных» ключей, оставшихся от удалённых программ/драйверов, и в тревожных случаях (поиск намеренно скрытых ключей); перед удалением всегда делайте резервную копию реестра/точку восстановления."
+ ],
+ "g": [
+  "Скачайте RegDelNull.zip с официального сайта Microsoft (live.sysinternals.com) и распакуйте.",
+  "Сделайте точку восстановления/экспорт ветки реестра (reg export HKLM\\Software C:\\backup.reg).",
+  "Откройте командную строку от имени администратора в папке утилиты.",
+  "Запустите сканирование без удаления: regdelnull.exe -s HKLM\\Software (ключ -s — рекурсивно; -n — только показать).",
+  "Просмотрите найденные ключи с нулевыми символами (вывод в виде \\0 в имени).",
+  "Для удаления добавьте -d: regdelnull.exe -d HKLM\\Software (или -d -s для рекурсивного удаления).",
+  "Повторите сканирование — найденных ключей быть не должно. Для HKCU\\Software запустите от имени пользователя той ветки."
+ ],
+ "es": "Sysinternals RegDelNull: finding and deleting registry keys with null characters in names",
+ "ef": [
+  "RegDelNull is a Sysinternals console tool that searches the registry for keys/values with null (invisible) characters in names. Such keys are often created by malware, «protective» mechanisms or installers and cannot be opened/deleted via regedit normally.",
+  "It scans the chosen section (default HKLM\\Software and HKCU\\Software), finds hidden keys and (with -d) deletes them. -s searches recursively; -n only shows names. Output is the list of found keys.",
+  "RegDelNull is free (Sysinternals EULA), runs on Windows 7–11 x64/x86 and is portable (admin rights). Useful for registry cleanup after uninstalls and removing junk keys left by deleted apps/drivers; always back up the registry/restore point before deleting."
+ ],
+ "eg": [
+  "Download RegDelNull.zip from Microsoft (live.sysinternals.com) and unpack it.",
+  "Create a restore point / export the branch (reg export HKLM\\Software C:\\backup.reg).",
+  "Open an elevated Command Prompt in the tool folder.",
+  "Scan without deleting: regdelnull.exe -s HKLM\\Software (-s recursive; -n show only).",
+  "Review found keys with null characters (shown as \\0 in the name).",
+  "To delete add -d: regdelnull.exe -d HKLM\\Software (or -d -s recursively).",
+  "Re-scan to confirm none remain. For HKCU\\Software run as that user."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "16 МБ",
+  "disk": "1 МБ свободного места",
+  "extra": "Права администратора; не требует установки; резервная копия/точка восстановления перед удалением; консоль Windows/PowerShell",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "16 MB",
+  "diskEn": "1 MB free space",
+  "extraEn": "Administrator rights; no installation; registry backup/restore point before deletion; Windows console/PowerShell"
+ },
+ "shot": {"action": "keep"}
+},
+"293": {
+ "s": "Sysinternals Registry Usage (RU): анализ размера и содержимого реестра Windows",
+ "f": [
+  "Registry Usage (RU) — утилита Sysinternals, анализирующая реестр Windows: она подсчитывает объём (в байтах) каждой ветки/ключа, количество значений/подключей и выводит отчёт по размеру данных. Это помогает понять, что именно «раздувает» реестр (гигантские значения, множество ключей, устаревшие ветки).",
+  "Утилита строит отчёт по дереву: ключи с наибольшим размером данных, значения-«гиганты» (например, blobs), рекурсивные размеры ветвей. Ключи: -c (CSV), -s (заданная ветка), -a (все? ), -v (подробно). Подходит для поиска ключей с огромными данными (например, тяжелые профили, хранимые настройки программ) и оценки «веса» реестра.",
+  "RU бесплатна (Sysinternals EULA), работает на Windows 7–11 x64/x86, portable (требуются права администратора для HKLM). Полезна при анализе медленного входа пользователя, проблем с бэкапом/переносом профиля, поиска ключей-монстров от удалённых программ и оптимизации реестра; подтверждает, что реестр «раздут» не словами, а цифрами."
+ ],
+ "g": [
+  "Скачайте RU.zip с официального сайта Microsoft (live.sysinternals.com) и распакуйте.",
+  "Откройте командную строку от имени администратора в папке утилиты.",
+  "Запустите обзор: ru.exe (обработает HKLM\\Software и HKCU\\Software, выведет топ ключей).",
+  "Анализ конкретной ветки: ru.exe -s HKLM\\Software (укажите нужный раздел).",
+  "Подробный список: ru.exe -v -s HKCU\\Software (покажет ключи с размерами данных).",
+  "Экспорт в CSV: ru.exe -c > reg-usage.csv и откройте в Excel (колонки Size, Key).",
+  "Найдите ключи с аномально большими значениями (десятки/сотни МБ) — это кандидаты на проверку в regedit (перед удалением экспортируйте их)."
+ ],
+ "es": "Sysinternals Registry Usage (RU): Windows registry size and content analysis",
+ "ef": [
+  "Registry Usage (RU) is a Sysinternals tool analysing the Windows registry: it measures each key/branch size in bytes, value/subkey counts and reports on data size. It shows what bloats the registry (giant values, many keys, stale branches).",
+  "It builds a tree report: keys with the largest data size, giant values (blobs), recursive branch sizes. Switches include -c CSV, -s branch, -v verbose. Good for finding keys with huge data and estimating registry weight.",
+  "RU is free (Sysinternals EULA), runs on Windows 7–11 x64/x86 and is portable (admin rights for HKLM). Useful for slow logon analysis, profile backup/migration issues, finding monstrous keys from removed apps and registry optimisation; confirms «bloat» with numbers."
+ ],
+ "eg": [
+  "Download RU.zip from Microsoft (live.sysinternals.com) and unpack it.",
+  "Open an elevated Command Prompt in the tool folder.",
+  "Run an overview: ru.exe (processes HKLM\\Software and HKCU\\Software, prints top keys).",
+  "Analyse a specific branch: ru.exe -s HKLM\\Software.",
+  "Detailed list: ru.exe -v -s HKCU\\Software (keys with data sizes).",
+  "Export to CSV: ru.exe -c > reg-usage.csv and open in Excel (Size, Key).",
+  "Find abnormally large keys (tens/hundreds of MB) and inspect in regedit (export before deleting)."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "32 МБ",
+  "disk": "1 МБ свободного места",
+  "extra": "Права администратора (для HKLM); не требует установки; консоль Windows/PowerShell",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "32 MB",
+  "diskEn": "1 MB free space",
+  "extraEn": "Administrator rights (for HKLM); no installation; Windows console/PowerShell"
+ },
+ "shot": {"action": "keep"}
+},
+"294": {
+ "s": "Sysinternals RegJump: переход к ключу реестра в regedit одной командой",
+ "f": [
+  "RegJump — крошечная консольная утилита Sysinternals, которая открывает редактор реестра (regedit) сразу на указанном ключе. Она принимает путь в формате HKLM\\Software\\... (или сокращённый hklm\\..., HKCU\\...), а также полный путь из логов/документации и автоматически запускает regedit с переходом на нужную ветку.",
+  "Утилита особенно удобна в связке с документацией/форумами/логами: скопировали путь ключа — выполнили regjump.exe \"HKLM\\SYSTEM\\CurrentControlSet\\Services\\...\" и оказались прямо в нужном месте без ручного блуждания по дереву. Ключ -u задаёт использование 32-битного regedit (на x64), -? — справка.",
+  "RegJump бесплатна (Sysinternals EULA), работает на Windows 7–11 x64/x86, portable, не требует прав администратора (если regedit может открыть ключ). Полезна при отладке (Process Monitor показывает пути ключей), настройке служб/драйверов, проверке политик и быстром копировании параметров «как в инструкции»; сэкономит время при работе с реестром."
+ ],
+ "g": [
+  "Скачайте RegJump.zip с официального сайта Microsoft (live.sysinternals.com) и распакуйте.",
+  "Откройте командную строку в папке утилиты (можно без администратора; для HKLM может потребоваться запуск от имени администратора).",
+  "Запустите с путём ключа: regjump.exe HKLM\\SYSTEM\\CurrentControlSet\\Services\\Tcpip\\Parameters.",
+  "Используйте сокращения: regjump HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run.",
+  "На 64-битной системе для 32-битного представления реестра добавьте -u (regjump -u HKLM\\Software\\WOW6432Node\\...).",
+  "Скопируйте путь из логов/документации и вставьте в команду (кавычки нужны при пробелах в пути).",
+  "Справка: regjump /? . Для поиска ключа из Process Monitor просто скопируйте путь из колонки Path."
+ ],
+ "es": "Sysinternals RegJump: jump to a registry key in regedit with one command",
+ "ef": [
+  "RegJump is a tiny Sysinternals console tool that opens Registry Editor (regedit) directly at the specified key. It accepts HKLM\\Software\\... (or hklm\\..., HKCU\\...) paths and launches regedit positioned at that branch.",
+  "Great together with docs/forums/logs: copy a key path, run regjump.exe \"HKLM\\SYSTEM\\CurrentControlSet\\Services\\...\" and you are there without browsing the tree. -u uses 32-bit regedit view on x64, /? shows help.",
+  "RegJump is free (Sysinternals EULA), runs on Windows 7–11 x64/x86 and is portable; needs no admin rights if regedit can open the key. Useful with Process Monitor paths, service/driver setup, policy checks and following instructions quickly."
+ ],
+ "eg": [
+  "Download RegJump.zip from Microsoft (live.sysinternals.com) and unpack it.",
+  "Open a Command Prompt in the tool folder (admin Prompt for HKLM may be required).",
+  "Run with a path: regjump.exe HKLM\\SYSTEM\\CurrentControlSet\\Services\\Tcpip\\Parameters.",
+  "Shorthand: regjump HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run.",
+  "On 64-bit Windows add -u for the 32-bit registry view: regjump -u HKLM\\Software\\WOW6432Node\\...",
+  "Paste paths from logs/docs (quote paths with spaces).",
+  "Help: regjump /? . Copy the Path from Process Monitor and jump instantly."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "8 МБ",
+  "disk": "1 МБ свободного места",
+  "extra": "Не требует установки; редактор реестра regedit.exe (в Windows); права администратора для доступа к части веток HKLM",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "8 MB",
+  "diskEn": "1 MB free space",
+  "extraEn": "No installation; regedit.exe (in Windows); administrator rights for some HKLM branches"
+ },
+ "shot": {"action": "keep"}
+},
+"295": {
+ "s": "Sysinternals SDelete: безопасное удаление файлов и очистка свободного пространства",
+ "f": [
+  "SDelete (Secure Delete) — консольная утилита Sysinternals для безопасного (безвозвратного) удаления файлов и очистки свободного места на диске. Она перезаписывает содержимое файла перед удалением (по умолчанию один проход нулями, с ключом -p N — несколько проходов) и «зачищает» свободные кластеры, чтобы данные нельзя было восстановить.",
+  "Утилита также очищает свободное место (sdelete -c C: или -z для сжатия сжатых/нулевых блоков), очищает место от старых копий файлов и может использоваться при подготовке дисков к списанию/продаже. Важно: на SSD и в виртуальных машинах «затирание» не гарантирует физическое удаление из-за выравнивания износа/снапшотов, но SDelete — стандартный инструмент очистки данных.",
+  "SDelete бесплатна (Sysinternals EULA), работает на Windows 7–11 x64/x86, portable (требуются права администратора для очистки томов). Используйте для удаления конфиденциальных файлов (логи, дампы, персональные документы клиентов), очистки свободного места перед передачей ПК/диска и соблюдения требований приватности; всегда проверяйте букву диска перед -c/-z — операция затрагивает свободное место тома."
+ ],
+ "g": [
+  "Скачайте SDelete.zip с официального сайта Microsoft (live.sysinternals.com) и распакуйте.",
+  "Откройте командную строку от имени администратора в папке утилиты (примите EULA: sdelete -accepteula).",
+  "Удалите один файл безопасно: sdelete.exe \"C:\\Secret\\report.pdf\" (по умолчанию 1 проход).",
+  "Для нескольких проходов: sdelete.exe -p 3 \"C:\\Secret\\dump.bin\" (3 перезаписи).",
+  "Рекурсивно по папке: sdelete.exe -s \"C:\\Secret\" (удалит все файлы и подпапки).",
+  "Очистка свободного места на томе: sdelete.exe -c D: (или -z D: для сжатия/очистки нулей; на SSD может быть неэффективно).",
+  "Проверьте букву диска ДО запуска -c/-z; после очистки файлы не восстановить даже спецсредствами."
+ ],
+ "es": "Sysinternals SDelete: secure file deletion and free space wiping",
+ "ef": [
+  "SDelete (Secure Delete) is a Sysinternals console tool for secure (unrecoverable) file deletion and free space wiping. It overwrites file contents before deletion (one zero pass by default, -p N for multiple passes) and cleans free clusters so data cannot be recovered.",
+  "It also cleans free space (sdelete -c C: or -z for zeroing) and prepares disks for disposal/sale. Note: on SSDs and VMs overwriting does not guarantee physical erase due to wear levelling/snapshots, but SDelete is the standard tool.",
+  "SDelete is free (Sysinternals EULA), runs on Windows 7–11 x64/x86 and is portable (admin rights for volume cleanup). Use it for confidential files (logs, dumps, client documents), cleaning free space before handing over a PC/disk and privacy compliance; always double-check the drive letter for -c/-z."
+ ],
+ "eg": [
+  "Download SDelete.zip from Microsoft (live.sysinternals.com) and unpack it.",
+  "Open an elevated Command Prompt in the tool folder (accept EULA: sdelete -accepteula).",
+  "Securely delete one file: sdelete.exe \"C:\\Secret\\report.pdf\" (1 pass default).",
+  "Multiple passes: sdelete.exe -p 3 \"C:\\Secret\\dump.bin\".",
+  "Recursive folder: sdelete.exe -s \"C:\\Secret\" (all files and subfolders).",
+  "Wipe free space: sdelete.exe -c D: (or -z D: to zero; on SSDs may be ineffective).",
+  "Verify the drive letter BEFORE -c/-z; after wiping files cannot be restored even by recovery tools."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "16 МБ",
+  "disk": "1 МБ свободного места",
+  "extra": "Права администратора (для -c/-z и системных файлов); не требует установки; NTFS/FAT-том; на SSD полная гарантия затирания не обеспечивается",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "16 MB",
+  "diskEn": "1 MB free space",
+  "extraEn": "Administrator rights (for -c/-z and system files); no installation; NTFS/FAT volume; SSDs cannot guarantee full overwrite"
+ },
+ "shot": {"action": "keep"}
+}
+}

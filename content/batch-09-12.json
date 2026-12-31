@@ -1,0 +1,362 @@
+{
+"959": {
+ "s": "ArrowDL (Arrow Downloader): бесплатный менеджер загрузок для Windows (LGPL-3.0) на C++/Qt — качает файлы, видео и другое веб-содержимое, собирает ссылки со страниц, ведёт пакетные и параллельные загрузки, интегрируется с Firefox, Chrome и Edge через расширения WebExtensions",
+ "f": [
+  "ArrowDL (setvisible/ArrowDL) — Arrow Downloader, бесплатный менеджер загрузок с открытым исходным кодом для Windows, macOS и Linux: качает файлы, видео и другое веб-содержимое, умеет собирать ссылки со веб-страниц и обрабатывать несколько загрузок одновременно. С браузерами интегрируется через собственные расширения на WebExtensions API: Mozilla Firefox и совместимые браузеры, включая Google Chrome и Microsoft Edge.",
+  "Движок собственный: ArrowDL — самостоятельное приложение со своим механизмом обработки веб-содержимого и не зависит от внешнего браузера при разборе страниц. В сборках MSVC используется движок Chromium (полная обработка HTML, CSS и JavaScript), в сборках MinGW и GNU — лёгкий HTML5-парсер Google Gumbo. Вы даёте ссылку, программа загружает страницу, разбирает её и извлекает доступные ссылки. В сборке также используется libtorrent, есть альтернативный способ интеграции Native Client, установка через Chocolatey и сообщество переводчиков. Лицензия — GNU LGPL v3 (файл LICENSE.md).",
+  "ArrowDL_x64_Setup.exe (4.2.3, 39,2 МБ) — установщик для 64-битной Windows; на сайте arrow-dl.com есть галерея скриншотов, руководство и загрузки для других систем. Интерфейс английский, есть локализации сообщества."
+ ],
+ "g": [
+  "Скачайте ArrowDL_x64_Setup.exe со страницы релизов setvisible/ArrowDL на GitHub и запустите установщик.",
+  "Установите расширение ArrowDL из магазина браузера (Chrome, Firefox, Edge) либо настройте интеграцию через Native Client.",
+  "Скопируйте адрес страницы или файла: расширение передаст ссылку в менеджер загрузок.",
+  "Если нужна страница целиком, вставьте её адрес в ArrowDL — программа разберёт её и извлечёт все ссылки.",
+  "Отметьте нужные файлы в списке и поставьте их в пакетную загрузку.",
+  "В настройках укажите папку сохранения, число одновременных загрузок и скорость.",
+  "Следите за прогрессом в главном окне; при установке через Chocolatey обновление делается командой choco upgrade arrowdl."
+ ],
+ "es": "ArrowDL (Arrow Downloader): a free download manager for Windows (LGPL-3.0) built with C++/Qt — downloads files, videos and other web content, collects links from web pages, runs batch and parallel downloads, integrates with Firefox, Chrome and Edge via WebExtensions add-ons",
+ "ef": [
+  "ArrowDL (setvisible/ArrowDL) — Arrow Downloader, a free open-source download manager for Windows, macOS and Linux: it downloads files, videos and other web content, collects links from web pages and handles multiple downloads at once. Browser integration comes from its own WebExtensions API add-ons for Mozilla Firefox and compatible browsers including Google Chrome and Microsoft Edge.",
+  "It has its own engine: ArrowDL is a standalone application with its own web content processing engine and does not depend on an external browser to parse pages. MSVC builds use the Chromium engine (full HTML, CSS and JavaScript processing), MinGW/GNU builds use the lightweight Google Gumbo HTML5 parser. Give it a URL and it fetches the page, parses it and extracts available links. The build also uses libtorrent, offers the Native Client integration as an alternative, installs via Chocolatey and has a translators community. Licence: GNU LGPL v3 (LICENSE.md).",
+  "ArrowDL_x64_Setup.exe (4.2.3, 39.2 MB) is the installer for 64-bit Windows; the arrow-dl.com website hosts a screenshot gallery, tutorial and downloads for other systems. The UI is English with community localisations."
+ ],
+ "eg": [
+  "Download ArrowDL_x64_Setup.exe from the setvisible/ArrowDL GitHub releases page and run the installer.",
+  "Install the ArrowDL add-on from your browser store (Chrome, Firefox, Edge) or set up the Native Client integration.",
+  "Copy a page or file address: the add-on hands the link over to the download manager.",
+  "If you need a whole page, paste its URL into ArrowDL and it will parse the page and extract all links.",
+  "Tick the files you want in the list and queue them for batch download.",
+  "In settings choose the save folder, the number of simultaneous downloads and the speed.",
+  "Track progress in the main window; if installed via Chocolatey, update with choco upgrade arrowdl."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11",
+  "bit": "x64",
+  "cpu": "Любой",
+  "ram": "2 ГБ",
+  "disk": "Около 100 МБ",
+  "extra": "Подключение к интернету; для интеграции с браузером — расширение WebExtensions (Chrome, Firefox, Edge); интерфейс английский",
+  "cpuEn": "Any",
+  "ramEn": "2 GB",
+  "diskEn": "About 100 MB",
+  "extraEn": "Internet connection; a WebExtensions add-on (Chrome, Firefox, Edge) for browser integration; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"960": {
+ "s": "PurpleSharp: открытый инструмент симуляции атак на Active Directory на C# (BSD-3-Clause) — по сценариям MITRE ATT&CK выполняет действия злоумышленника и выдаёт телеметрию для проверки и настройки средств обнаружения; представлялся на DerbyCon и BlackHat Arsenal",
+ "f": [
+  "PurpleSharp (mvelazc0/PurpleSharp) — открытый инструмент симуляции атак, написанный на C#: выполняет техники противника внутри Windows-окружений Active Directory, а полученная телеметрия позволяет измерять и повышать эффективность программы detection engineering. Инструмент опирается на матрицу MITRE ATT&CK и охватывает различные техники, а не одну атаку. Впервые представлен на DerbyCon IX в сентябре 2019 года, обновлённые версии показывались в BlackHat Arsenal (2020, 2021, 2023).",
+  "Цели и сценарии использования (по README): построение новых правил обнаружения, тестирование существующих аналитик, проверка устойчивости детектов, выявление пробелов в видимости и поиск проблем в конвейере сбора и записи событий. Для симуляций есть готовые JSON-плейбуки в репозитории mvelazc0/PurpleAD (Active Directory Purple Team Playbook), документация и демонстрации — на сайте purplesharp.com.",
+  "В релизе v1.3 два исполняемых файла: PurpleSharp_x64.exe и PurpleSharp_x86.exe (около 1 МБ). Требуется .NET Framework 4.5; сборка из исходников ведётся в Visual Studio Community 2019 или 2020. Консольный инструмент с английским интерфейсом, лицензия BSD 3-Clause, автор Mauricio Velazco. Запускать следует только в собственной лаборатории или по письменному разрешению на тестирование."
+ ],
+ "g": [
+  "Скачайте PurpleSharp_x64.exe или PurpleSharp_x86.exe со страницы релизов mvelazc0/PurpleSharp.",
+  "Убедитесь, что на машине установлен .NET Framework 4.5, а вы работаете в изолированном стенде Active Directory или имеете письменное разрешение на тестирование.",
+  "Изучите документацию на purplesharp.com и готовые JSON-плейбуки из репозитория mvelazc0/PurpleAD.",
+  "Запустите exe из командной строки и выберите нужную технику или плейбук симуляции.",
+  "Выполните симуляцию — инструмент воспроизведёт действия злоумышленника на контроллерах домена и рабочих станциях.",
+  "Соберите телеметрию с контроллеров домена и конечных точек в SIEM или журналах событий.",
+  "Сравните зафиксированные события с вашими правилами обнаружения, найдите пробелы и доработайте аналитики."
+ ],
+ "es": "PurpleSharp: an open-source adversary simulation tool for Active Directory written in C# (BSD-3-Clause) — executes MITRE ATT&CK techniques and produces the telemetry needed to test and tune detection; presented at DerbyCon and BlackHat Arsenal",
+ "ef": [
+  "PurpleSharp (mvelazc0/PurpleSharp) is an open-source adversary simulation tool written in C#: it executes adversary techniques within Windows Active Directory environments, and the resulting telemetry helps measure and improve the efficacy of a detection engineering programme. The tool follows the MITRE ATT&CK framework and covers a range of techniques. It was first presented at DerbyCon IX in September 2019, with updated versions shown at BlackHat Arsenal (2020, 2021, 2023).",
+  "Goals and use cases (per README): building new detection analytics, testing existing analytics, validating detection resiliency, identifying gaps in visibility and finding issues in the event logging pipeline. Ready-to-use JSON playbooks live in the mvelazc0/PurpleAD repository (Active Directory Purple Team Playbook), and documentation plus demos are on purplesharp.com.",
+  "Release v1.3 ships two executables: PurpleSharp_x64.exe and PurpleSharp_x86.exe (about 1 MB). .NET Framework 4.5 is required; the source builds in Visual Studio Community 2019 or 2020. It is a console tool with an English interface, BSD 3-Clause licence, author Mauricio Velazco. Run it only in your own lab or with written authorisation for testing."
+ ],
+ "eg": [
+  "Download PurpleSharp_x64.exe or PurpleSharp_x86.exe from the mvelazc0/PurpleSharp releases page.",
+  "Make sure .NET Framework 4.5 is installed and that you are in an isolated Active Directory lab or hold written authorisation for testing.",
+  "Read the documentation at purplesharp.com and the ready JSON playbooks in the mvelazc0/PurpleAD repository.",
+  "Run the exe from a command prompt and pick the technique or playbook to simulate.",
+  "Execute the simulation: the tool reproduces adversary actions on domain controllers and workstations.",
+  "Collect telemetry from domain controllers and endpoints into your SIEM or event logs.",
+  "Compare the recorded events with your detection rules, find the gaps and refine the analytics."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 / Windows Server (окружение Active Directory)",
+  "bit": "x64 / x86",
+  "cpu": "Любой",
+  "ram": "1 ГБ",
+  "disk": "Около 10 МБ",
+  "extra": ".NET Framework 4.5; изолированный стенд Active Directory и разрешение на тестирование; интерфейс командной строки на английском",
+  "cpuEn": "Any",
+  "ramEn": "1 GB",
+  "diskEn": "About 10 MB",
+  "extraEn": ".NET Framework 4.5; an isolated Active Directory lab and authorisation to test; English command-line interface"
+ },
+ "shot": {"action": "keep"}
+},
+"961": {
+ "s": "OpenTaskbar: открытая замена панели задач Windows 10 (2004+) и Windows 11 (MIT) — плавающая док-панель с иконками: увеличение при наведении, группы, стопки папок, более 60 виджетов, 12 тем, 25 языков, режимы автоскрытия и поддержка касаний; если док закрылся или упал, обычная панель задач возвращается сама",
+ "f": [
+  "OpenTaskbar (alztrk/opentaskbar) заменяет стандартную панель задач Windows на плавающий ряд иконок приложений: при наведении иконка вырастает, по клику приложение открывается. Поддерживаются Windows 10 (версия 2004 и новее) и Windows 11. Главная страховка: если OpenTaskbar закрылся или упал, обычная панель задач возвращается сама, а вручную её можно вернуть командой OpenTaskbar.exe --restore.",
+  "Возможности (по README): наведение показывает открытые окна приложения, клик переключает, крестик на превью закрывает окно; приложения перетаскиваются на док для закрепления, меняют порядок, объединяются в группы и стопки папок, снимаются с дока перетаскиванием. Кнопки «Пуск», поиска, представления задач и корзины можно окрасить в свои цвета. Есть режимы скрытия (всегда видна, прячется под окном, уезжает до края и появляется у мыши), позиция снизу, слева или справа, размеры и шкала панели 50–150 %, прозрачность, 12 цветовых тем и своя, увеличение при наведении до 200 % и настраиваемые эффекты (подпрыгивание, пульсация, желе, вращение и др.), «джинн» при сворачивании, 62 встроенных виджета (65 вместе со стопками папок, группами приложений и «Показать рабочий стол»). Док настраивается отдельно для каждого монитора, поддерживает касания и перо, прокрутку Shift+колесо и Ctrl+колесо.",
+  "Поставка: MSI-установщик за 11,8 МБ ставится только для текущего пользователя без прав администратора в любую папку и добавляет ярлык в меню «Пуск»; есть x64- и x86-сборки, портативный exe, версия в Microsoft Store и отдельная страница настроек. Интерфейс переведён на 25 языков (настраивается в Settings → Appearance). Приватность: OpenTaskbar ничего о вас не собирает, портативная сборка по умолчанию проверяет обновления (проверку можно отключить). Написан на Rust, лицензия MIT."
+ ],
+ "g": [
+  "Скачайте OpenTaskbar-x64.msi (или OpenTaskbar-x86.msi) со страницы релизов alztrk/opentaskbar и запустите — установка идёт для текущего пользователя без прав администратора.",
+  "Выберите папку на странице Destination Folder и дождитесь завершения установки.",
+  "После запуска вместо панели задач появится плавающая док-панель с иконками.",
+  "Перетаскивайте приложения на док, чтобы закрепить их; меняйте порядок, объединяйте в группы и стопки папок.",
+  "Откройте Settings → Dock: размер и шкала панели, размер и отступ иконок, позиция, прозрачность, цвета кнопок, тема и режим скрытия.",
+  "В Settings → Animations настройте увеличение при наведении и эффекты; в Settings → Appearance выберите один из 25 языков интерфейса.",
+  "Если что-то пошло не так, выполните OpenTaskbar.exe --restore или просто закройте программу — стандартная панель задач вернётся."
+ ],
+ "es": "OpenTaskbar: an open-source replacement for the Windows 10 (2004+) and Windows 11 taskbar (MIT) — a floating dock of app icons with hover magnification, groups, folder stacks, 60+ widgets, 12 themes, 25 languages, auto-hide modes and touch support; if the dock closes or crashes, the normal taskbar comes back by itself",
+ "ef": [
+  "OpenTaskbar (alztrk/opentaskbar) replaces the standard Windows taskbar with a floating row of app icons: hovering an icon makes it grow, clicking opens the app. It supports Windows 10 (version 2004 or newer) and Windows 11. The key safety net: if OpenTaskbar closes or crashes, the normal Windows taskbar comes back by itself, and you can restore it by hand with OpenTaskbar.exe --restore.",
+  "Features (per README): hovering shows the app's open windows, a click switches to them and the cross on a preview closes the window; apps are dragged onto the dock to pin, reordered, combined into groups and folder stacks and dragged off to unpin. The Start, Search, Task View and Recycle Bin buttons can take their own colours. Hide modes cover always visible, hide under a window and slide out until the mouse reaches the edge; the dock can sit at the bottom, left or right, with taskbar scale from 50 to 150 %, see-through look, 12 colour themes plus a custom one, hover magnification up to 200 % and tunable effects (hop, bounce, pulse, jelly, spin and more), a genie minimise transition, 62 built-in widgets (65 with folder stacks, app groups and Show Desktop). The dock is configured per monitor, supports touch and pen, Shift+wheel and Ctrl+wheel scrolling.",
+  "Delivery: the 11.8 MB MSI installer installs per-user without admin rights into any folder and adds a Start menu shortcut; there are x64 and x86 builds, a portable exe, a Microsoft Store listing and a separate settings window. The UI is translated into 25 languages (Settings → Appearance). Privacy: OpenTaskbar collects nothing about you; the portable build checks for updates by default and the check can be turned off. Written in Rust, MIT licence."
+ ],
+ "eg": [
+  "Download OpenTaskbar-x64.msi (or OpenTaskbar-x86.msi) from the alztrk/opentaskbar releases page and run it: it installs for the current user without admin rights.",
+  "Pick a folder on the Destination Folder page and let the install finish.",
+  "On launch the floating dock of icons appears in place of the taskbar.",
+  "Drag apps onto the dock to pin them; reorder, group them or make folder stacks.",
+  "Open Settings → Dock: dock size and scale, icon size and spacing, position, see-through look, button colours, theme and hide mode.",
+  "In Settings → Animations tune hover magnification and effects; in Settings → Appearance pick one of the 25 UI languages.",
+  "If anything goes wrong, run OpenTaskbar.exe --restore or just close the app: the standard taskbar returns."
+ ],
+ "spec": {
+  "os": "Windows 10 (версия 2004 и новее) / Windows 11",
+  "bit": "x64 / x86",
+  "cpu": "Любой",
+  "ram": "4 ГБ",
+  "disk": "Около 150 МБ",
+  "extra": "Права администратора не нужны (установка для текущего пользователя); интерфейс на 25 языках; интернет не обязателен",
+  "cpuEn": "Any",
+  "ramEn": "4 GB",
+  "diskEn": "About 150 MB",
+  "extraEn": "No admin rights needed (per-user install); 25 UI languages; no internet required"
+ },
+ "shot": {"action": "keep"}
+},
+"962": {
+ "s": "MioSub (ранее Gemini-Subtitle-Pro): открытый AI-редактор субтитров для Windows (AGPL-3.0) — вставьте ссылку на видео или аудио и получите готовые субтитры: транскрибация через Gemini или локальный Whisper, перевод на 100+ языков, автоопределение говорящих, встроенный CTC-выравниватель с точностью до миллисекунд, редактор с живым предпросмотром, экспорт SRT/ASS и прожиг в видео",
+ "f": [
+  "MioSub (corvo007/MioSub), бывший Gemini-Subtitle-Pro, — редактор субтитров на базе искусственного интеллекта, который «читает контекст»: вместо ручного жонглирования транскрибацией, переводом, вычиткой и таймкодами в нескольких инструментах вы вставляете ссылку, идёте пить кофе, а возвращаетесь к готовому результату. Под капотом — Google Gemini для перевода, Whisper (whisper.cpp) для локальной транскрибации, yt-dlp для загрузки видео и FFmpeg, приложение построено на Electron.",
+  "Ключевые возможности (по README): 30-минутное видео превращается в готовый результат примерно за 8 минут; автоматическое извлечение терминов, точная синхронизация и автоматическая разметка говорящих; интерфейс на китайском, английском и японском языках и перевод между 100+ языками; полностью автоматический цикл «вставил ссылку — получил готовое»; редактор с живым предпросмотром субтитров, автопрокруткой, метками говорящих, плавающим воспроизведением, поиском и заменой; импорт SRT и ASS, экспорт двуязычных субтитров и прожиг в видео одной кнопкой. В версии 3.0 появились встроенный CTC-выравниватель с миллисекундной точностью без внешних инструментов, полностью переработанные редактор и панель настроек, поддержка чисто аудиофайлов (подкасты, радио, аудиокниги) и встроенные шрифты NotoSans для чёткого отображения иероглифов.",
+  "Требования: Windows 10/11 (64-бит), от 4 ГБ свободной оперативной памяти и доступ в интернет; также есть сборки для macOS 12+ и Linux AppImage. Нужен ключ Gemini API с доступом к моделям Gemini 2.5/3 Flash и Gemini 3 Pro; вместо облака можно настроить локальный Whisper по документации на miosub.app. MioSub-win-x64-setup.exe (3.1.9, 220 МБ). Лицензия AGPL-3.0; документация, онлайн-демо и примеры работ — на сайте miosub.app."
+ ],
+ "g": [
+  "Скачайте MioSub-win-x64-setup.exe со страницы релизов corvo007/MioSub и установите программу.",
+  "Откройте настройки и укажите ключ Gemini API (нужен доступ к моделям Gemini 2.5/3 Flash и Gemini 3 Pro).",
+  "Вставьте ссылку на видео или аудио либо импортируйте локальный файл — поддерживаются не только видео, но и подкасты, радио, аудиокниги.",
+  "Запустите автоматическую обработку: MioSub сделает транскрибацию, перевод, разметку говорящих и выравнивание таймкодов.",
+  "В редакторе просмотрите результат, поправьте текст и время, при необходимости используйте поиск и замену.",
+  "Экспортируйте SRT или ASS, двуязычные субтитры либо прожите их в видео одной кнопкой.",
+  "При желании настройте локальную транскрибацию на Whisper — инструкция в документации на miosub.app."
+ ],
+ "es": "MioSub (formerly Gemini-Subtitle-Pro): an open-source AI subtitle editor for Windows (AGPL-3.0) — paste a video or audio link and get finished subtitles: transcription via Gemini or local Whisper, translation into 100+ languages, automatic speaker labels, a built-in CTC aligner with millisecond precision, a live-preview editor, SRT/ASS export and one-click burn-in",
+ "ef": [
+  "MioSub (corvo007/MioSub), formerly Gemini-Subtitle-Pro, is an AI-powered subtitle editor that reads context: instead of juggling transcription, translation, proofreading and timing across several tools, you paste a link, go for a coffee and come back to a finished result. Under the hood it uses Google Gemini for translation, Whisper (whisper.cpp) for local transcription, yt-dlp to fetch videos and FFmpeg; the app is built with Electron.",
+  "Key features (per README): a 30-minute video becomes a finished result in about 8 minutes; automatic terminology extraction, precise synchronisation and automatic speaker labelling; UI in Chinese, English and Japanese and translation between 100+ languages; a fully automatic paste-a-link-get-a-result flow; an editor with live subtitle preview, auto-scroll, speaker labels, floating playback, search and replace; SRT and ASS import, bilingual subtitle export and one-click burn-in. Version 3.0 added a built-in CTC aligner with millisecond precision and no external tools, a rebuilt editor and settings panel, support for pure audio files (podcasts, radio, audiobooks) and bundled NotoSans fonts for clear CJK rendering.",
+  "Requirements: Windows 10/11 (64-bit), 4 GB+ of free RAM and an internet connection; macOS 12+ and Linux AppImage builds also exist. A Gemini API key with access to Gemini 2.5/3 Flash and Gemini 3 Pro models is required; local Whisper can be configured instead following the docs at miosub.app. MioSub-win-x64-setup.exe (3.1.9, 220 MB). AGPL-3.0 licence; documentation, online demo and sample works are on miosub.app."
+ ],
+ "eg": [
+  "Download MioSub-win-x64-setup.exe from the corvo007/MioSub releases page and install it.",
+  "Open settings and enter your Gemini API key (with access to Gemini 2.5/3 Flash and Gemini 3 Pro models).",
+  "Paste a video or audio link or import a local file: video is not the only input, podcasts, radio and audiobooks work too.",
+  "Start automatic processing: MioSub runs transcription, translation, speaker labelling and timing alignment.",
+  "Review the result in the editor, fix text and timing, and use search and replace where needed.",
+  "Export SRT or ASS, bilingual subtitles, or burn them into the video with one click.",
+  "Optionally configure local transcription with Whisper following the guide at miosub.app."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (64-bit)",
+  "bit": "x64",
+  "cpu": "Современный x64",
+  "ram": "4 ГБ (рекомендуется 8 ГБ)",
+  "disk": "Около 600 МБ",
+  "extra": "Интернет и ключ Gemini API (либо локальный Whisper по документации); FFmpeg и yt-dlp используются в комплекте; интерфейс на китайском, английском и японском",
+  "cpuEn": "Modern x64",
+  "ramEn": "4 GB (8 GB recommended)",
+  "diskEn": "About 600 MB",
+  "extraEn": "Internet and a Gemini API key (or local Whisper per the docs); FFmpeg and yt-dlp are bundled; UI in Chinese, English and Japanese"
+ },
+ "shot": {"action": "keep"}
+},
+"963": {
+ "s": "WeftCut: открытый видеоредактор для Windows 10/11 x64, которым управляет AI-агент через MCP (MIT) — Claude, Codex, Cursor или любой MCP-клиент вносит правки прямо на таймлайн во время воспроизведения, каждая правка показана как дифф и откатывается; моушн-графика описывается кодом (Motifs), есть виды A/B Roll и All Tracks, кейфреймы, субтитры, экспорт H.264/HEVC/AV1/ProRes до 10 бит",
+ "f": [
+  "WeftCut (WeftCut/WeftCut) — «видеоредактор, которым ваш AI-агент управляет так же, как вы»: подключите Claude, Codex, Cursor или любой MCP-клиент, и каждая правка ложится на таймлайн прямо во время воспроизведения. Код рендерится в видео, поэтому агент может писать редактируемую моушн-графику. Проект свободный и открытый, но пока активно развивается: до версии 1.0.0 интерфейс и функции могут меняться.",
+  "Как это устроено (по README): локальный MCP-сервер открывает агенту все инструменты монтажа — от подрезки и кейфреймов до субтитров; агент работает прямо с открытым проектом без обмена файлами, правки попадают в историю отмен, а сессия агента начинается с контрольной точки. Каждое изменение можно проверить: вкладка Changes перечисляет добавленные, удалённые и изменённые клипы с деталями «до и после», на таймлайне жёлтый — изменено, зелёный — новое, красный — удалено; вкладка Agent view показывает, что изменилось и как это выглядит. Tacks прикрепляют заметку, вопрос или замечание к отрезку времени, чтобы вы ответили агенту. Motifs — анимированные оверлеи на HTML/CSS/SVG/WebGL (нижняя треть, обратный отсчёт, текстовые эффекты, набор Clipping), кадр детерминирован: одно и то же время даёт одни и те же пиксели при прокрутке, предпросмотре и экспорте.",
+  "Редактор: стартовый вид A/B Roll (A roll — основной материал, B roll — перебивки, строка субтитров) и классический All Tracks; кейфреймы с кривыми Безье, редактор кривых и траектории движения; субтитры — локальная транскрибация (whisper.cpp, FunASR) или облако, импорт SRT/VTT/ASS; микширование по ролям (диалог, музыка, SFX, озвучка) с живыми индикаторами, кроссфейдами и удалением пауз; палитра команд Ctrl+K; обнаружение склеек и описание содержимого клипов; титры, эффектные стеки с хромакеем, переходы; экспорт H.264, HEVC, AV1 и ProRes до 10 бит на аппаратных или программных кодировщиках; переносимый проект — одна папка или один файл .wcpk вместе с медиа и шрифтами. Технологии: Electron 44, React 19, ядро на Rust, ffmpeg. WeftCut-win-x64.exe (0.9.3, 260 МБ) для Windows 10/11 x64; интерфейс английский (в коде заложены локали en-US и zh-CN). Лицензия MIT (сборки включают FFmpeg под его собственными лицензиями)."
+ ],
+ "g": [
+  "Скачайте WeftCut-win-x64.exe со страницы релизов WeftCut/WeftCut и установите редактор.",
+  "Создайте проект и импортируйте видео, аудио и субтитры; при желании начните со стартового вида A/B Roll.",
+  "Откройте Settings → Agent, нажмите Copy setup prompt и вставьте подсказку в чат агента (Claude, Codex, Cursor или другой MCP-клиент) — он сам настроит подключение.",
+  "Напишите задачу словами, например «вырежи паузы из интервью» или «добавь плашку с именем гостя в фирменном синем»: правки появятся на таймлайне во время воспроизведения.",
+  "Проверьте изменения во вкладке Changes и в Agent view, примите всё целиком или откатите лишнее; отвечайте на Tacks, если агент оставил вопросы.",
+  "Доработайте вручную в A/B Roll или All Tracks: кейфреймы, субтитры, микширование звука, переходы, Motifs.",
+  "Экспортируйте ролик в H.264, HEVC, AV1 или ProRes до 10 бит; для переноса упакуйте проект в .wcpk."
+ ],
+ "es": "WeftCut: an open-source video editor for Windows 10/11 x64 driven by an AI agent over MCP (MIT) — Claude, Codex, Cursor or any MCP client lands edits on the timeline during playback, every change shows up as a diff that can be rolled back; motion graphics are written as code (Motifs), plus A/B Roll and All Tracks views, keyframes, captions and H.264/HEVC/AV1/ProRes export up to 10-bit",
+ "ef": [
+  "WeftCut (WeftCut/WeftCut) is the video editor your AI agent can drive like you do: connect Claude, Codex, Cursor or any MCP client and every edit lands on the timeline during playback. Code renders as video, so the agent can write editable motion graphics. The project is free and open source but still under active development: before v1.0.0 features and UI may change.",
+  "How it works (per README): a local MCP server exposes every editing tool to the agent, from trimming and keyframes to captions; the agent works directly on the open project with no file round-trips, edits land in the undo history and an agent session starts with a checkpoint. Every change is auditable: the Changes tab lists added, removed and modified clips with before-and-after details, the Timeline marks yellow as changed, green as new and red as gone, and Agent view focuses on what changed and how the result looks. Tacks pin a note, question or issue to a stretch of time for you to answer. Motifs are animated overlays written in HTML/CSS/SVG/WebGL (lower third, countdown, text effects, the Clipping set), driven frame by frame so the same time always produces the same pixels when scrubbing, previewing or exporting.",
+  "The editor: the opening A/B Roll view (A roll for main footage, B roll for cutaways, a captions row) and a classic All Tracks view; keyframes with bezier easing, a curve editor and motion paths; captions via local transcription (whisper.cpp, FunASR) or a cloud provider, with SRT/VTT/ASS import; audio mixed by role (dialogue, music, SFX, voiceover) with live meters, crossfades and one-step pause removal; a Ctrl+K command palette; shot-change detection and plain-language clip descriptions; titles, effect stacks with chroma key, transitions; export to H.264, HEVC, AV1 and ProRes up to 10-bit on hardware or software encoders; a project is one folder, packable into a single .wcpk with media and fonts. Tech stack: Electron 44, React 19, a Rust core, ffmpeg. WeftCut-win-x64.exe (0.9.3, 260 MB) for Windows 10/11 x64; English UI (en-US and zh-CN locales in the code). MIT licence for the app (installers bundle FFmpeg under its own licences)."
+ ],
+ "eg": [
+  "Download WeftCut-win-x64.exe from the WeftCut/WeftCut releases page and install the editor.",
+  "Create a project and import video, audio and captions; you can start from the A/B Roll view.",
+  "Open Settings → Agent, click Copy setup prompt and paste it into your agent's chat (Claude, Codex, Cursor or another MCP client): it sets up the connection itself.",
+  "Describe the edit in plain words, for example cut the dead air out of this interview or add a lower third with the guest's name in our brand blue: edits land on the timeline during playback.",
+  "Review the changes in the Changes tab and Agent view, approve everything or roll back what you do not want, and answer any Tacks the agent left.",
+  "Polish by hand in A/B Roll or All Tracks: keyframes, captions, audio mixing, transitions, Motifs.",
+  "Export to H.264, HEVC, AV1 or ProRes up to 10-bit; pack the project into a .wcpk to move it to another machine."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "4-ядерный x64",
+  "ram": "8 ГБ (рекомендуется 16 ГБ)",
+  "disk": "2 ГБ (плюс место под медиафайлы)",
+  "extra": "MCP-клиент (Claude, Codex, Cursor и др.) для агентного монтажа; GPU ускоряет предпросмотр и кодирование; версия до 1.0.0 активно развивается; интерфейс английский",
+  "cpuEn": "4-core x64",
+  "ramEn": "8 GB (16 GB recommended)",
+  "diskEn": "2 GB (plus space for media files)",
+  "extraEn": "An MCP client (Claude, Codex, Cursor and others) for agent editing; a GPU speeds up preview and encoding; pre-1.0 and under active development; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"964": {
+ "s": "Tinycorder: открытый лёгкий рекордер экрана для Windows 10 (2004+) и Windows 11 (MIT) — H.264+AAC в MP4, запись дисплея и окон (DXGI Desktop Duplication, Windows Graphics Capture), регион и вертикаль 9:16, веб-камера поверх, звук системы, микрофона и отдельного приложения, буфер повтора на 20 секунд, горячие клавиши; около 200 МБ памяти и 1,5 % CPU на 1080p60",
+ "f": [
+  "Tinycorder (25Dark25/Tinycorder) — лёгкий рекордер экрана для Windows и Linux (macOS экспериментально): на Windows это один исполняемый файл размером около 8 МБ, на Linux — Flatpak около 4 МБ. Программа делает одно дело — записывает — и сознательно обходится без стриминга, сцен и плагинов. По замерам автора, запись 1080p60 со звуком на Windows занимает примерно 200 МБ памяти и 1,5 % CPU.",
+  "Возможности (по README): запись дисплея или окна с курсором и без; на Windows дисплей дублируется через DXGI Desktop Duplication (так записывается и игра в эксклюзивном полноэкранном режиме), окна — через Windows Graphics Capture. Есть запись региона, вертикальный формат 9:16 для TikTok, Shorts и Reels, веб-камера поверх экрана (картинка в картинке, двигается и масштабируется даже во время записи), запись только камеры или USB-карты захвата до 1080p60, аппаратное масштабирование до 1440p/1080p/720p и постоянная частота 30, 60 или 120 fps. Звук: звук системы и микрофон вместе с лимитером, отдельный канал звука одного приложения (Windows 10 2004+), отдельные дорожки для монтажа, шумоподавление микрофона RNNoise. Запись идёт в H.264+AAC в MP4 на аппаратном кодировщике (NVENC, Quick Sync, AMF) или программном. Защита от сбоев: если программа или ПК выключился посреди записи, файл сохраняется целиком, а при следующем запуске превращается в обычный MP4; пауза и продолжение идут без разрывов; буфер повтора держит в памяти последние 20 секунд (настраивается от 5 до 600) и сохраняет их по команде. Скриншоты — полноразмерные PNG с регионом и веб-камерой, копируются в буфер обмена.",
+  "Вокруг записи: глобальные горячие клавиши (запуск и остановка Ctrl+Alt+R, пауза Ctrl+Alt+P, буфер повтора, сохранение повтора, снимок экрана, отключение микрофона, рация push-to-talk), окно Tinycorder не попадает в собственную запись, автозапуск с Windows, 11 языков интерфейса, включая русский, уведомления об обновлениях. Поставка: tinycorder-1.3.0-windows-x64.msi (3 МБ) ставится без прав администратора в %LOCALAPPDATA%\\Programs\\tinycorder и добавляет ярлык в меню «Пуск»; есть портативный zip. Требования: Windows 10 версии 2004 или новее либо Windows 11 (в редакциях N и KN нужен Media Feature Pack) и видеокарта с рабочим драйвером. Файлы пока не подписаны код-подписью Windows (подписаны OpenPGP), поэтому SmartScreen может предупредить при первом запуске. Лицензия MIT; автор честно отмечает, что значительная часть кода написана с помощью AI-ассистента Claude Code, а программа тестировалась на одном ноутбуке с Windows 11 и не проходила аудита безопасности."
+ ],
+ "g": [
+  "Скачайте tinycorder-1.3.0-windows-x64.msi (или портативный zip) со страницы релизов 25Dark25/Tinycorder.",
+  "Установите MSI — права администратора не нужны, программа встанет в %LOCALAPPDATA%\\Programs\\tinycorder и добавит ярлык в меню «Пуск».",
+  "При первом запуске SmartScreen может предупредить об неизвестном издателе (файлы подписаны OpenPGP, а не код-подписью) — нажмите «Подробнее» и «Выполнить в любом случае».",
+  "По умолчанию записывается основной дисплей со звуком системы в 60 fps до папки «Видео»; микрофон включается переключателем в Audio Mixer.",
+  "Настройте источники: окно или экран, регион, вертикаль 9:16, веб-камеру поверх, отдельный звук приложения, отдельные дорожки для монтажа.",
+  "Запускайте запись кнопкой Start Recording или Ctrl+Alt+R, ставьте паузу через Ctrl+Alt+P; для мгновенного сохранения прошлого включите буфер повтора в настройках.",
+  "Снимок экрана делается правым кликом по превью; время от времени проверяйте обновления в настройках — программа сама ставит новую версию после проверки SHA-256."
+ ],
+ "es": "Tinycorder: an open-source lightweight screen recorder for Windows 10 (2004+) and Windows 11 (MIT) — H.264+AAC in MP4, display and window capture (DXGI Desktop Duplication, Windows Graphics Capture), region and vertical 9:16, webcam overlay, desktop, microphone and per-app audio, a 20-second replay buffer, global hotkeys; about 200 MB RAM and 1.5% CPU at 1080p60",
+ "ef": [
+  "Tinycorder (25Dark25/Tinycorder) is a lightweight screen recorder for Windows and Linux (macOS is experimental): on Windows it is a single executable of about 8 MB, on Linux a roughly 4 MB Flatpak. It does one thing, record, and deliberately leaves out streaming, scenes and plugins. By the author's measurements, 1080p60 recording with audio on Windows uses about 200 MB of memory and 1.5% of the CPU.",
+  "Features (per README): display or window capture with or without the cursor; on Windows a display is duplicated through DXGI Desktop Duplication (which also records exclusive-fullscreen games) and windows go through Windows Graphics Capture. There is region recording, vertical 9:16 for TikTok, Shorts and Reels, a webcam overlay (picture-in-picture you can move and resize even while recording), camera-only or USB capture-card recording up to 1080p60, hardware scaling to 1440p/1080p/720p and constant 30, 60 or 120 fps. Audio: desktop sound and microphone mixed with a limiter, a separate audio channel for a single application (Windows 10 2004+), separate tracks for editing and RNNoise microphone noise suppression. Output is H.264+AAC in MP4 on a hardware encoder (NVENC, Quick Sync, AMF) or a software one. Crash safety: if the app or the PC dies mid-recording, the file keeps everything but a fraction of a second and is turned into a regular MP4 on the next start; pause and resume leave no gaps; the replay buffer keeps the last 20 seconds in memory (5 to 600 in settings) and saves them on demand. Screenshots are full-resolution PNGs with the region and webcam applied and are copied to the clipboard.",
+  "Around the recording: global hotkeys (start/stop Ctrl+Alt+R, pause Ctrl+Alt+P, replay buffer, save replay, screenshot, microphone mute, push-to-talk), the Tinycorder window never appears in its own capture, start with Windows, 11 UI languages including Russian, and update notices. Delivery: tinycorder-1.3.0-windows-x64.msi (3 MB) installs without admin rights to %LOCALAPPDATA%\\Programs\\tinycorder and adds a Start menu shortcut; a portable zip is also available. Requirements: Windows 10 version 2004 or newer, or Windows 11 (N and KN editions need the Media Feature Pack) and a GPU with a working driver. The files carry no Windows code signature yet (they are OpenPGP-signed), so SmartScreen may warn on first launch. MIT licence; the author openly notes that much of the code was written with the AI assistant Claude Code, that it was tested on one Windows 11 laptop and that it has not had a security audit."
+ ],
+ "eg": [
+  "Download tinycorder-1.3.0-windows-x64.msi (or the portable zip) from the 25Dark25/Tinycorder releases page.",
+  "Install the MSI: no admin rights needed, it installs to %LOCALAPPDATA%\\Programs\\tinycorder and adds a Start menu shortcut.",
+  "On first launch SmartScreen may warn about an unknown publisher (the files are OpenPGP-signed, not code-signed): click More info and Run anyway.",
+  "By default it records the main display with desktop audio at 60 fps into your Videos folder; the microphone is off until you flip its switch in the Audio Mixer.",
+  "Set up sources: window or display, region, vertical 9:16, webcam overlay, a single application's audio, separate audio tracks for editing.",
+  "Start recording with the Start Recording button or Ctrl+Alt+R, pause with Ctrl+Alt+P; enable the replay buffer in settings to save the last seconds instantly.",
+  "Right-click the preview for a screenshot; check for updates in settings now and then, the app installs a new version after verifying its SHA-256."
+ ],
+ "spec": {
+  "os": "Windows 10 (версия 2004 и новее) / Windows 11; в редакциях N и KN — Media Feature Pack",
+  "bit": "x64",
+  "cpu": "Современный x64",
+  "ram": "4 ГБ (программа занимает ~80 МБ в покое и ~200 МБ при записи 1080p60)",
+  "disk": "Около 100 МБ",
+  "extra": "Видеокарта с рабочим драйвером и аппаратным H.264-кодировщиком (NVENC, Quick Sync, AMF) желательна, без него работает программный кодировщик; интерфейс на 11 языках, включая русский; интернет не нужен",
+  "cpuEn": "Modern x64",
+  "ramEn": "4 GB (about 80 MB idle and 200 MB while recording 1080p60)",
+  "diskEn": "About 100 MB",
+  "extraEn": "A GPU with a working driver and a hardware H.264 encoder (NVENC, Quick Sync, AMF) is preferred; a software encoder works without one; 11 UI languages including Russian; no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"965": {
+ "s": "TrguiNG: открытый графический клиент для демона Transmission (AGPL-3.0) — переосмысление transgui на Tauri (React + Rust): несколько вкладок к разным серверам, создание торрентов с быстрым многопоточным хешированием, мощные фильтры, метки, группы скорости и последовательная загрузка; работает как настольное приложение или как веб-интерфейс самого Transmission",
+ "f": [
+  "TrguiNG (openscopeproject/TrguiNG) — удалённый графический интерфейс для торрент-демона Transmission, переписанный с нуля на Tauri: фронтенд на TypeScript, React и Mantine, бэкенд на Rust. По сути это современное переосмысление проекта transgui: тот же подход «тонкий клиент к демону», но с актуальным интерфейсом и поддержкой новых возможностей Transmission.",
+  "Отличительные черты (по README): многотыковая работа — несколько вкладок к разным серверам одновременно (только в нативном приложении); создание торрентов с быстрым многопоточным хешированием (только в нативном приложении); мощная фильтрация списка раздач; поддержка свежих возможностей Transmission — метки, группы ограничения скорости, последовательная загрузка; тёмная и светлая темы. Поддержка геолокации по IP работает через базу GeoIP в формате mmdb (dbip.mmdb): для неё нужно установить приложение установщиком, портативный бинарник работает и без неё. В планах — улучшенная работа с группами скорости, когда появится API.",
+  "Требуется запущенный демон Transmission версии 2.40 или новее с доступом по RPC. TrguiNG_1.5.1_x64-setup.exe (6,84 МБ) — нативный установщик для Windows (есть сборки для Linux и macOS). Режим веб-интерфейса: ассеты TrguiNG кладутся на машину с Transmission, а путь к ним указывается в переменной окружения TRANSMISSION_WEB_HOME — тогда Transmission сам отдаёт этот интерфейс в браузере. Лицензия AGPL-3.0 (LICENSE.txt), интерфейс английский."
+ ],
+ "g": [
+  "Скачайте TrguiNG_1.5.1_x64-setup.exe со страницы релизов openscopeproject/TrguiNG и установите приложение.",
+  "Убедитесь, что демон Transmission версии 2.40 или новее запущен и доступен по RPC: включите удалённое управление в settings.json (rpc-enabled, rpc-username, rpc-password, при необходимости rpc-whitelist).",
+  "Запустите TrguiNG и укажите адрес сервера, порт RPC (по умолчанию 9091), логин и пароль.",
+  "Для нескольких серверов откройте дополнительные вкладки — подключения работают параллельно, у каждой вкладки свой сервер.",
+  "Фильтруйте раздачи, создавайте новые торренты встроенным мастером с многопоточным хешированием, пользуйтесь метками, группами скорости и последовательной загрузкой.",
+  "Переключайте тёмную или светлую тему в настройках.",
+  "Для веб-режима скопируйте веб-ассеты TrguiNG на машину с Transmission, укажите путь в переменной окружения TRANSMISSION_WEB_HOME и откройте веб-интерфейс Transmission в браузере."
+ ],
+ "es": "TrguiNG: an open-source remote GUI for the Transmission daemon (AGPL-3.0) — a Tauri rewrite of transgui (React + Rust) with multi-tab connections to several servers, torrent creation with fast multi-threaded hashing, powerful filtering, labels, bandwidth groups and sequential download; runs as a native desktop app or as the Transmission web interface itself",
+ "ef": [
+  "TrguiNG (openscopeproject/TrguiNG) is a remote GUI for the Transmission torrent daemon, rewritten from scratch with Tauri: a TypeScript, React and Mantine frontend with a Rust backend. It is essentially a modern rethink of the transgui project: the same thin-client-to-daemon approach, but with an up-to-date interface and support for new Transmission features.",
+  "Differentiating features (per README): a multi-tabbed interface for concurrent connections to different servers (native app only); torrent creation with fast multi-threaded hashing (native app only); powerful torrent filtering; support for recent Transmission features such as labels, bandwidth groups and sequential download; dark and white themes. GeoIP lookup uses an mmdb database (dbip.mmdb) and requires the app to be installed with the installer; the portable binary works without it. Better bandwidth group support is planned once the API is ready.",
+  "A running Transmission daemon version 2.40 or later with RPC access is required. TrguiNG_1.5.1_x64-setup.exe (6.84 MB) is the native Windows installer (Linux and macOS builds exist too). Web interface mode: put the TrguiNG web assets on the machine running Transmission and point the TRANSMISSION_WEB_HOME environment variable at them, and Transmission serves the interface in your browser. AGPL-3.0 licence (LICENSE.txt), English UI."
+ ],
+ "eg": [
+  "Download TrguiNG_1.5.1_x64-setup.exe from the openscopeproject/TrguiNG releases page and install it.",
+  "Make sure a Transmission daemon version 2.40 or newer is running with RPC access: enable remote control in settings.json (rpc-enabled, rpc-username, rpc-password and rpc-whitelist if needed).",
+  "Launch TrguiNG and enter the server address, the RPC port (9091 by default), username and password.",
+  "For several servers open extra tabs: each tab has its own connection and they run concurrently.",
+  "Filter torrents, create new torrents with the built-in creator and multi-threaded hashing, use labels, bandwidth groups and sequential download.",
+  "Switch between the dark and white themes in the settings.",
+  "For web mode copy the TrguiNG web assets to the Transmission machine, set TRANSMISSION_WEB_HOME to that folder and open the Transmission web interface in your browser."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11",
+  "bit": "x64",
+  "cpu": "Любой",
+  "ram": "4 ГБ",
+  "disk": "Около 50 МБ",
+  "extra": "Запущенный демон Transmission v2.40 или новее с включённым RPC; WebView2 (в Windows 10/11 обычно уже установлен); интерфейс английский",
+  "cpuEn": "Any",
+  "ramEn": "4 GB",
+  "diskEn": "About 50 MB",
+  "extraEn": "A running Transmission v2.40+ daemon with RPC enabled; WebView2 (usually already present on Windows 10/11); English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"966": {
+ "s": "UUPMediaCreator: открытый набор консольных утилит UUPDownload и UUPMediaConverter (MIT) — скачивает сборки Windows из Unified Update Platform (актуальные, Beta, Dev, Canary, Server, IoT и др.) и собирает из них загрузочный ISO для установки или монтирования; права администратора не нужны; есть сборки для Windows x64/x86 и ARM64, Linux и macOS",
+ "f": [
+  "UUPMediaCreator (OSTooling/UUPMediaCreator) — набор утилит для работы с Microsoft Unified Update Platform (UUP): UUPDownload сканирует, находит и скачивает обновления UUP (Windows Desktop, Windows 10X, Windows Holographic, Windows Server, Windows Mobile, Windows IoT и другие), а UUPMediaConverter превращает скачанный набор файлов UUP для Windows Desktop в готовый ISO-образ, который можно записать на диск или примонтировать.",
+  "Возможности по таблице README: скачивание файлов из UUP, повтор прошлых загрузок, расшифровка ESRP-полезных нагрузок, проверка скачанных файлов, выборка доступных сборок (параметр get-builds) и конвертация файлов Desktop UUP в ISO для одной базовой редакции без прав администратора — всё это доступно в Windows, Linux и macOS. На Windows дополнительно собирается ISO для всех возможных редакций, среда предустановки, близкая к оригинальной, и образ через CDImage с UDF и загрузочным сектором; в Linux и macOS образ собирается через mkisofs. Всё управляется из командной строки: ключи -s (выпуск, например Professional), -v (версия), -r (кольцо Retail или External), -b (канал Retail, ReleasePreview, Beta, Dev, CanaryChannel), -c (ветка vb_release, ni_release, fe_release и т. д.), -t (архитектура), а -e и -l сужают загрузку до нужной редакции и языка. Примеры команд для Windows 10 и 11 Beta, Dev, Canary, Server, Mobile, Holographic и IoT приведены в README.",
+  "Архивы win-x64-binaries.zip и win-x86-binaries.zip (3.1.9.3, 1,53 МБ) содержат готовые консольные утилиты для Windows (есть также win-arm64, linux и osx). Лицензия MIT; в создании участвовали Rafael Rivera (@WithinRafael) и Lucas (@thebookisclosed). README честно предупреждает, что UUPDownload пока сложноват для новичков: параметры -v, -r, -b и -c задают, какую сборку и канал спросить у Windows Update."
+ ],
+ "g": [
+  "Скачайте win-x64-binaries.zip (или win-x86-binaries.zip) со страницы релизов OSTooling/UUPMediaCreator и распакуйте в удобную папку.",
+  "Откройте командную строку или PowerShell в этой папке — права администратора не нужны.",
+  "Получите список доступных сборок с помощью UUPDownload и параметра get-builds (или возьмите готовую команду из таблицы в README).",
+  "Запустите UUPDownload с нужными ключами, например -s Professional -v 10.0.22621.1 -r External -b Beta -c ni_release -t amd64 — это пример для Windows 11 Beta; для Retail, Dev, Canary, Server и других используйте соответствующие строки таблицы.",
+  "При желании добавьте -e с конкретной редакцией и -l с языком, чтобы скачать только необходимые файлы и сэкономить место.",
+  "Когда набор файлов UUP скачан, запустите UUPMediaConverter, укажите папку с файлами — на выходе получится ISO-образ с UDF и загрузочным сектором.",
+  "Запишите ISO на DVD или USB-накопитель (например, через Rufus) либо смонтируйте его в проводнике для установки или обновления."
+ ],
+ "es": "UUPMediaCreator: an open-source set of command-line tools UUPDownload and UUPMediaConverter (MIT) — downloads Windows builds from Unified Update Platform (current, Beta, Dev, Canary, Server, IoT and more) and turns them into a bootable ISO to install from or mount; no admin rights required; builds for Windows x64/x86 and ARM64, Linux and macOS",
+ "ef": [
+  "UUPMediaCreator (OSTooling/UUPMediaCreator) is a set of tools for Microsoft Unified Update Platform (UUP): UUPDownload scans, fetches and downloads UUP updates (Windows Desktop, Windows 10X, Windows Holographic, Windows Server, Windows Mobile, Windows IoT and others), and UUPMediaConverter converts a downloaded UUP file set for Windows Desktop into a ready ISO image to burn or simply mount.",
+  "Features from the README table: downloading files from UUP, replaying past downloads, decrypting ESRP payloads, verifying downloaded payloads, sampling available builds (the get-builds argument) and converting Desktop UUP files to an ISO for one base edition without administrative privileges, all available on Windows, Linux and macOS. On Windows it additionally builds an ISO for all possible editions, a preinstallation environment close to the original and an image made with CDImage using UDF and a boot sector; Linux and macOS build the image with mkisofs. Everything is driven from the command line: -s (edition, e.g. Professional), -v (version), -r (ring: Retail or External), -b (channel: Retail, ReleasePreview, Beta, Dev, CanaryChannel), -c (branch: vb_release, ni_release, fe_release and so on), -t (architecture), while -e and -l narrow the download to a specific edition and language. Ready command lines for Windows 10 and 11 Beta, Dev, Canary, Server, Mobile, Holographic and IoT are listed in the README.",
+  "The win-x64-binaries.zip and win-x86-binaries.zip archives (3.1.9.3, 1.53 MB) contain the ready command-line tools for Windows (win-arm64, linux and osx archives exist too). MIT licence, with contributions from Rafael Rivera (@WithinRafael) and Lucas (@thebookisclosed). The README openly warns that UUPDownload can be a little complicated: -v, -r, -b and -c define which build and channel to ask Windows Update for."
+ ],
+ "eg": [
+  "Download win-x64-binaries.zip (or win-x86-binaries.zip) from the OSTooling/UUPMediaCreator releases page and unpack it into a folder.",
+  "Open a command prompt or PowerShell in that folder: no administrator rights are needed.",
+  "List available builds with UUPDownload and the get-builds argument, or take a ready command from the README table.",
+  "Run UUPDownload with the right keys, for example -s Professional -v 10.0.22621.1 -r External -b Beta -c ni_release -t amd64, which is the Windows 11 Beta example; use the matching rows of the table for Retail, Dev, Canary, Server and others.",
+  "Optionally add -e for a specific edition and -l for a language to download only what you need and save space.",
+  "Once the UUP file set is downloaded, run UUPMediaConverter and point it at that folder: on Windows you get an ISO image with UDF and a boot sector.",
+  "Burn the ISO to a DVD or a USB stick (for example with Rufus) or mount it in Explorer to install or upgrade."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также Linux и macOS)",
+  "bit": "x64 / x86 (есть сборка для ARM64)",
+  "cpu": "Любой",
+  "ram": "2 ГБ",
+  "disk": "От 10 ГБ свободного места под скачанные файлы UUP и ISO",
+  "extra": "Права администратора не требуются; интернет к серверам Microsoft Update; интерфейс командной строки на английском",
+  "cpuEn": "Any",
+  "ramEn": "2 GB",
+  "diskEn": "10 GB+ free for the downloaded UUP files and the ISO",
+  "extraEn": "No admin rights required; internet access to Microsoft Update servers; English command-line interface"
+ },
+ "shot": {"action": "keep"}
+}
+}

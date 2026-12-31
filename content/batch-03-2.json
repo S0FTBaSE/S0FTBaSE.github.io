@@ -1,0 +1,1127 @@
+{
+"296": {
+ "s": "Sysinternals ShareEnum: поиск сетевых папок и анализ прав доступа к ним",
+ "f": [
+  "ShareEnum — графическая утилита Sysinternals, которая сканирует домен/сеть (или указанный список ПК) и показывает общие сетевые ресурсы (шары) с правами доступа: кто может читать/писать, анонимный доступ, ACL-права для групп и пользователей.",
+  "Утилита полезна для аудита безопасности: видно папки с правом записи для Everyone/Users, открытые административные шары (C$, ADMIN$), устаревшие общие ресурсы. ShareEnum поддерживает сканирование Active Directory-домена, рабочей группы или IP-диапазона, экспорт результатов и несколько уровней глубины (показать ACL).",
+  "ShareEnum бесплатна (Sysinternals EULA), работает на Windows 7–11 x64/x86, portable (требуются права администратора и сетевой доступ). В мастерской помогает понять, какие папки расшарены на ПК и не открыты ли лишние ресурсы (например, папки с прошивками/логами), а также проверить доступ перед сбором данных с нескольких машин."
+ ],
+ "g": [
+  "Скачайте ShareEnum.zip с официального сайта Microsoft (live.sysinternals.com) и распакуйте.",
+  "Запустите ShareEnum.exe от имени администратора (при необходимости подтвердите лицензию).",
+  "Для домена: «Domain → Enter domain name» введите имя домена и нажмите «Enumerate» (или выберите свой домен в списке).",
+  "Для списка ПК: «Computer → Enter computer names», вставьте имена/адреса (по одному в строке) и нажмите OK.",
+  "В таблице изучите колонки: Share, Path, Type, Access/ACL — обратите внимание на шары с доступом Everyone/Users (Write).",
+  "Нажмите на знак «+» у шара, чтобы увидеть ACL и пользователей; при необходимости «View → Show ACL».",
+  "Сохраните отчёт: «File → Save» (CSV/TXT) и сравните после изменения прав (общий доступ → новый скан)."
+ ],
+ "es": "Sysinternals ShareEnum: discovering network shares and their permissions",
+ "ef": [
+  "ShareEnum is a Sysinternals GUI tool that scans a domain/network (or a list of PCs) and lists network shares with permissions: who can read/write, anonymous access, ACLs for groups and users.",
+  "Useful for security audits: shares writable by Everyone/Users, open admin shares (C$, ADMIN$), stale shares. ShareEnum scans an Active Directory domain, workgroup or IP range, exports results and shows ACL depth.",
+  "ShareEnum is free (Sysinternals EULA), runs on Windows 7–11 x64/x86 and is portable (admin rights, network access). In a workshop it shows which folders are shared and whether anything sensitive (firmware/logs) is over-shared, and checks access before collecting data."
+ ],
+ "eg": [
+  "Download ShareEnum.zip from Microsoft (live.sysinternals.com) and unpack it.",
+  "Run ShareEnum.exe as administrator (accept the license if prompted).",
+  "For a domain: Domain → Enter domain name, type the domain and press Enumerate.",
+  "For a PC list: Computer → Enter computer names, paste names/addresses and press OK.",
+  "Study the table: Share, Path, Type, Access/ACL — watch shares open to Everyone/Users (Write).",
+  "Expand a share with + to see ACLs and users; View → Show ACL if needed.",
+  "Save: File → Save (CSV/TXT) and re-scan after changing permissions."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ",
+  "disk": "1 МБ свободного места",
+  "extra": "Права администратора; сетевой доступ (SMB/135/445); не требует установки; для домена — доступ к AD",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB",
+  "diskEn": "1 MB free space",
+  "extraEn": "Administrator rights; network access (SMB/135/445); no installation; AD access for domains"
+ },
+ "shot": {"action": "keep"}
+},
+"297": {
+ "s": "Sysinternals ShellRunas: запуск программ от имени другого пользователя из контекстного меню",
+ "f": [
+  "ShellRunas — утилита Sysinternals, добавляющая в контекстное меню Проводника пункт «Run as different user» (Запуск от имени другого пользователя). Она позволяет запустить программу или файл от другой учётной записи без выхода из системы и без переключения пользователя, а также с повышением прав.",
+  "Установка выполняется командой shellrunas /reg (создаёт расширение оболочки), удаление — shellrunas /unreg. После установки правый клик по файлу/ярлыку → «Run as different user» → введите логин/пароль. Для программ, требующих UAC, можно выбрать запуск от администратора.",
+  "ShellRunas бесплатна (Sysinternals EULA), работает на Windows 7–11 x64/x86, portable (нужны права администратора для регистрации). Полезна в мастерской, когда нужно запустить диагностическую программу от имени специалиста/сервисной учётной записи, проверить доступ под другим пользователем или запустить инструмент с правами администратора без смены сеанса."
+ ],
+ "g": [
+  "Скачайте ShellRunas.zip с официального сайта Microsoft (live.sysinternals.com) и распакуйте.",
+  "Откройте командную строку от имени администратора в папке утилиты.",
+  "Зарегистрируйте расширение: shellrunas.exe /reg (появится подтверждение).",
+  "Щёлкните правой кнопкой по .exe/.lnk → «Run as different user» (или удерживайте Shift для расширенного меню).",
+  "В диалоге введите имя пользователя (Домен\\Имя или Имя@домен) и пароль; при необходимости отметьте «Run with elevated privileges».",
+  "Проверьте, что процесс запущен под нужной учётной записью (Диспетчер задач → Пользователь).",
+  "Для удаления расширения выполните shellrunas.exe /unreg и перезапустите Проводник (или выйдите/войдите)."
+ ],
+ "es": "Sysinternals ShellRunas: launching programs as another user from the context menu",
+ "ef": [
+  "ShellRunas is a Sysinternals tool that adds a «Run as different user» entry to the Explorer context menu. It launches a program/file as another account without logging out or switching users, optionally elevated.",
+  "Install with shellrunas /reg (shell extension), remove with shellrunas /unreg. Then right-click a file/shortcut → Run as different user → enter credentials; UAC programs can run elevated.",
+  "ShellRunas is free (Sysinternals EULA), runs on Windows 7–11 x64/x86 and is portable (admin rights to register). Useful in a workshop to run diagnostic software under a technician/service account or test access as another user without switching sessions."
+ ],
+ "eg": [
+  "Download ShellRunas.zip from Microsoft (live.sysinternals.com) and unpack it.",
+  "Open an elevated Command Prompt in the tool folder.",
+  "Register the extension: shellrunas.exe /reg.",
+  "Right-click an .exe/.lnk → Run as different user (hold Shift for the extended menu).",
+  "Enter user name (DOMAIN\\User or user@domain) and password; tick Run with elevated privileges if needed.",
+  "Verify the account in Task Manager → Users/Details.",
+  "To remove: shellrunas.exe /unreg and restart Explorer (or sign out/in)."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "16 МБ",
+  "disk": "1 МБ свободного места",
+  "extra": "Права администратора для /reg и /unreg; не требует установки (portable); права «Вход в систему как другая учётная запись»",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "16 MB",
+  "diskEn": "1 MB free space",
+  "extraEn": "Administrator rights for /reg and /unreg; portable; «Log on as another user» rights"
+ },
+ "shot": {"action": "keep"}
+},
+"298": {
+ "s": "Sysinternals Sigcheck: проверка цифровых подписей, версий и хэшей файлов",
+ "f": [
+  "Sigcheck — консольная утилита Sysinternals для проверки файлов: цифровые подписи (Authenticode), издатель, версия файла/продукта, дата компиляции, хэши MD5/SHA1/SHA256, а также данные VirusTotal (с ключом -vt). Она может сканировать папки, рекурсивно (-s), выводить только неподписанные файлы (-u), CSV-отчёт (-c) и сверять версии с эталоном.",
+  "Типичные сценарии: проверить, подписаны ли драйверы/EXE/DLL после скачивания, найти неподписанные или устаревшие версии, убедиться, что файл из интернета подлинный, сверить версии ПО в папке и хэши файлов (например, при сравнении с сайтом). Ключ -h выводит хэши, -nobanner убирает шапку, -e проверяет подписи с ошибками.",
+  "Sigcheck бесплатна (Sysinternals EULA), работает на Windows 7–11 x64/x86, portable. В мастерской полезна при проверке дистрибутивов диагностических программ/драйверов адаптеров перед установкой (подлинность подписи, версия), поиске подменённых DLL и контроле версий установленного ПО; поддерживает сканирование реестра версий (-m)."
+ ],
+ "g": [
+  "Скачайте Sigcheck.zip с официального сайта Microsoft (live.sysinternals.com) и распакуйте.",
+  "Откройте командную строку в папке утилиты (первый запуск: sigcheck -accepteula).",
+  "Проверьте один файл: sigcheck.exe -a \"C:\\Path\\app.exe\" (сигнатура, версия, издатель, хэши).",
+  "Рекурсивно папку и только неподписанные: sigcheck.exe -s -u \"C:\\Program Files\\Vendor\".",
+  "Экспорт в CSV: sigcheck.exe -s -c \"C:\\Program Files\\Vendor\" > sigcheck.csv.",
+  "Хэши всех файлов: sigcheck.exe -h \"C:\\Path\\file.exe\" (MD5/SHA1/SHA256).",
+  "VirusTotal-репутация (нужен ключ): sigcheck.exe -vt APIKEY \"C:\\Path\\app.exe\"; для реестра — sigcheck.exe -m. Справка: sigcheck -? ."
+ ],
+ "es": "Sysinternals Sigcheck: verifying digital signatures, versions and hashes",
+ "ef": [
+  "Sigcheck is a Sysinternals console tool for file verification: Authenticode digital signatures, publisher, file/product version, compile date, MD5/SHA1/SHA256 hashes and VirusTotal data (with -vt). It scans folders recursively (-s), lists unsigned files (-u), exports CSV (-c) and compares versions.",
+  "Typical uses: verify drivers/EXE/DLL are signed after download, find unsigned or outdated versions, confirm downloaded files are authentic, compare folder versions and hashes. -h prints hashes, -nobanner hides the banner, -e checks signature errors.",
+  "Sigcheck is free (Sysinternals EULA), runs on Windows 7–11 x64/x86 and is portable. In a workshop: verify diagnostic installers/adapter drivers before installing (signature, version), find replaced DLLs and control installed versions; -m scans version registry data."
+ ],
+ "eg": [
+  "Download Sigcheck.zip from Microsoft (live.sysinternals.com) and unpack it.",
+  "Open a Command Prompt in the tool folder (first run: sigcheck -accepteula).",
+  "Check one file: sigcheck.exe -a \"C:\\Path\\app.exe\" (signature, version, publisher, hashes).",
+  "Recursive, unsigned only: sigcheck.exe -s -u \"C:\\Program Files\\Vendor\".",
+  "CSV export: sigcheck.exe -s -c \"C:\\Program Files\\Vendor\" > sigcheck.csv.",
+  "Hashes: sigcheck.exe -h \"C:\\Path\\file.exe\" (MD5/SHA1/SHA256).",
+  "VirusTotal (API key required): sigcheck.exe -vt APIKEY \"C:\\Path\\app.exe\"; registry versions: sigcheck.exe -m. Help: sigcheck -? ."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "32 МБ",
+  "disk": "1 МБ свободного места",
+  "extra": "Не требует установки; интернет для -vt (VirusTotal API key); консоль Windows/PowerShell",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "32 MB",
+  "diskEn": "1 MB free space",
+  "extraEn": "No installation; internet for -vt (VirusTotal API key); Windows console/PowerShell"
+ },
+ "shot": {"action": "keep"}
+},
+"299": {
+ "s": "Sysinternals Streams: просмотр и удаление альтернативных потоков NTFS (ADS)",
+ "f": [
+  "Streams — консольная утилита Sysinternals для работы с альтернативными потоками данных NTFS (Alternate Data Streams, ADS). Она показывает потоки у файлов и папок (имя потока, размер) и позволяет удалить их ключом -d (рекурсивно -s).",
+  "Потоки ADS используются Windows (например, «Откуда скачано» Zone.Identifier для файлов из интернета) и некоторыми программами (метаданные, теги), но также используются для сокрытия данных. Streams помогает увидеть «скрытые» данные в файлах, очистить потоки при подготовке файлов к передаче/архивации и объяснить, почему после удаления файла/потока меняется поведение («файл заблокирован Интернетом»).",
+  "Streams бесплатна (Sysinternals EULA), работает на Windows 7–11 x64/x86, portable (нужны права администратора для системных путей). В мастерской: снять Zone.Identifier с дистрибутивов/прошивок, скачанных из интернета (чтобы не было предупреждений безопасности), проверить, нет ли скрытых потоков в файлах, и привести файлы в «чистый» вид перед отправкой."
+ ],
+ "g": [
+  "Скачайте Streams.zip с официального сайта Microsoft (live.sysinternals.com) и распакуйте.",
+  "Откройте командную строку (права администратора для системных папок) в папке утилиты (streams -accepteula).",
+  "Посмотрите потоки файла: streams.exe \"C:\\Downloads\\setup.exe\" (покажет :Zone.Identifier:$DATA).",
+  "Потоки папки рекурсивно: streams.exe -s \"C:\\Downloads\".",
+  "Удалите потоки у файла: streams.exe -d \"C:\\Downloads\\setup.exe\".",
+  "Рекурсивно во всей папке: streams.exe -s -d \"C:\\Downloads\" (будьте осторожны: некоторые программы хранят в ADS метаданные!).",
+  "Для неразрушающего просмотра больших папок можно ограничиться выводом (без -d); сравните до/после."
+ ],
+ "es": "Sysinternals Streams: viewing and deleting NTFS alternate data streams (ADS)",
+ "ef": [
+  "Streams is a Sysinternals console tool for NTFS Alternate Data Streams (ADS). It lists streams of files and folders (name, size) and removes them with -d (recursive -s).",
+  "ADS are used by Windows (Zone.Identifier «downloaded from internet») and some apps (metadata, tags), but also to hide data. Streams reveals hidden data, cleans streams before transferring/archiving files and explains «blocked from internet» behaviour.",
+  "Streams is free (Sysinternals EULA), runs on Windows 7–11 x64/x86 and is portable (admin rights for system paths). In a workshop: strip Zone.Identifier from downloaded installers/firmware to avoid security warnings, check for hidden streams and clean files before sending."
+ ],
+ "eg": [
+  "Download Streams.zip from Microsoft (live.sysinternals.com) and unpack it.",
+  "Open a Command Prompt (admin for system folders) in the tool folder (streams -accepteula).",
+  "View streams of a file: streams.exe \"C:\\Downloads\\setup.exe\" (shows :Zone.Identifier:$DATA).",
+  "Recursive folder: streams.exe -s \"C:\\Downloads\".",
+  "Delete streams of a file: streams.exe -d \"C:\\Downloads\\setup.exe\".",
+  "Recursive delete: streams.exe -s -d \"C:\\Downloads\" (be careful: some apps keep metadata in ADS!).",
+  "For large folders use listing only (no -d) and compare before/after."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "16 МБ",
+  "disk": "1 МБ свободного места",
+  "extra": "Не требует установки; права администратора для системных путей; NTFS-том; консоль Windows/PowerShell",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "16 MB",
+  "diskEn": "1 MB free space",
+  "extraEn": "No installation; administrator rights for system paths; NTFS volume; Windows console/PowerShell"
+ },
+ "shot": {"action": "keep"}
+},
+"300": {
+ "s": "Sysinternals Strings: поиск текстовых строк в бинарных файлах и дампах",
+ "f": [
+  "Strings — консольная утилита Sysinternals (аналог Unix strings), которая извлекает из бинарных файлов печатаемые ASCII/Unicode строки. Она показывает текст, версии, пути, имена функций, сообщения об ошибках, URL внутри EXE/DLL/драйверов, дампов памяти и образов дисков.",
+  "Параметры: -s (рекурсивно по папкам), -u (только Unicode-строки), -a (все?), -n N (минимальная длина строки, по умолчанию 3), -o (смещение), -nobanner. Утилита помогает искать «человеческие» подсказки в бинарниках: пути к конфигам, имена ключей реестра, тексты ошибок, версии библиотек, пароли/ключи (в тестах безопасности).",
+  "Strings бесплатна (Sysinternals EULA), работает на Windows 7–11 x64/x86, portable. Полезна при диагностике проприетарных драйверов/адаптеров (найти имена COM-портов/файлов/реестра, которые использует DLL), анализе логов/дампов, проверке подозрительных файлов на зашитые URL/команды; результат можно фильтровать findstr."
+ ],
+ "g": [
+  "Скачайте Strings.zip с официального сайта Microsoft (live.sysinternals.com) и распакуйте.",
+  "Откройте командную строку в папке утилиты (первый запуск: strings -accepteula).",
+  "Извлеките строки: strings.exe \"C:\\Path\\driver.dll\" > strings.txt.",
+  "Поиск по ключевому слову: strings.exe \"C:\\Path\\driver.dll\" | findstr /i \"j2534 com port\".",
+  "Unicode-строки: strings.exe -u \"C:\\Path\\app.exe\" (часто содержат тексты Windows-программ).",
+  "Рекурсивно по папке: strings.exe -s \"C:\\Program Files\\Vendor\" > all.txt (большой файл).",
+  "Для смещений: strings.exe -o \"C:\\Path\\file.bin\" (удобно сопоставлять с hex-редактором). Справка: strings -? ."
+ ],
+ "es": "Sysinternals Strings: searching text strings in binaries and dumps",
+ "ef": [
+  "Strings is a Sysinternals console tool (Unix strings analog) extracting printable ASCII/Unicode strings from binaries. It shows text, versions, paths, function names, error messages, URLs inside EXE/DLL/drivers, memory dumps and disk images.",
+  "Options: -s (recursive), -u (Unicode only), -n N (min length, default 3), -o (offsets), -nobanner. Helps find hints in binaries: config paths, registry keys, error texts, library versions (and secrets in security testing).",
+  "Strings is free (Sysinternals EULA), runs on Windows 7–11 x64/x86 and is portable. Useful for analysing proprietary driver DLLs (COM ports/files/registry they use), logs/dumps and suspicious files for embedded URLs/commands; filter with findstr."
+ ],
+ "eg": [
+  "Download Strings.zip from Microsoft (live.sysinternals.com) and unpack it.",
+  "Open a Command Prompt in the tool folder (first run: strings -accepteula).",
+  "Extract strings: strings.exe \"C:\\Path\\driver.dll\" > strings.txt.",
+  "Search: strings.exe \"C:\\Path\\driver.dll\" | findstr /i \"j2534 com port\".",
+  "Unicode strings: strings.exe -u \"C:\\Path\\app.exe\".",
+  "Recursive: strings.exe -s \"C:\\Program Files\\Vendor\" > all.txt (large file).",
+  "With offsets: strings.exe -o \"C:\\Path\\file.bin\" (match in a hex editor). Help: strings -? ."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "16 МБ",
+  "disk": "1 МБ свободного места",
+  "extra": "Не требует установки и прав администратора; консоль Windows/PowerShell",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "16 MB",
+  "diskEn": "1 MB free space",
+  "extraEn": "No installation or admin rights; Windows console/PowerShell"
+ },
+ "shot": {"action": "keep"}
+},
+"301": {
+ "s": "Sysinternals Sync: сброс кэша файловой системы на диск (как утилита sync)",
+ "f": [
+  "Sync — консольная утилита Sysinternals, аналог Unix sync: она вызывает сброс грязных буферов файловой системы на диск (FlushFileBuffers / system sync), гарантируя, что данные записаны на носитель. Может очиститься для всего диска/тома или для отдельного файла.",
+  "Использование: sync.exe (синхронизировать все тома), sync.exe C: D: (указанные), sync -r (только чтение? ; см. справку), sync -e (для съёмных носителей); утилита полезна перед извлечением USB-накопителя/отключением внешнего диска, перед созданием образа диска (Disk2vhd/VHD) и после записи данных в критичные моменты.",
+  "Sync бесплатна (Sysinternals EULA), работает на Windows 7–11 x64/x86, portable (обычно не требует прав администратора). Полезна при работе с загрузочными флешками (Rufus/balenaEtcher), образами дисков и принудительной записи логов/данных перед выключением — уменьшает риск потери данных при резком отключении питания или USB-устройства."
+ ],
+ "g": [
+  "Скачайте Sync.zip с официального сайта Microsoft (live.sysinternals.com) и распакуйте.",
+  "Откройте командную строку в папке утилиты (можно без администратора; при ошибках — от имени администратора).",
+  "Синхронизируйте все тома: sync.exe (или sync.exe -r для чтения/подробностей — см. sync -?).",
+  "Синхронизируйте конкретные тома: sync.exe C: D:.",
+  "Перед извлечением USB-флешки выполните: sync.exe E: (где E: — буква флешки), затем безопасно извлеките.",
+  "Если нужно сбросить только файл/папку — используйте соответствующую команду (см. справку) и проверьте, что диск не «занят».",
+  "Справка: sync.exe -? ; для автоматизации вызывайте sync перед выключением в скриптах."
+ ],
+ "es": "Sysinternals Sync: flushing the file system cache to disk (sync utility)",
+ "ef": [
+  "Sync is a Sysinternals console tool, a Unix sync analog: it flushes dirty file system buffers to disk (FlushFileBuffers / system sync), ensuring data is written. Works for all volumes or specific ones/files.",
+  "Usage: sync.exe (all volumes), sync.exe C: D: (selected), sync -r / -e (see help). Useful before ejecting a USB stick/detaching an external disk, before imaging (Disk2vhd/VHD) and after writing critical data.",
+  "Sync is free (Sysinternals EULA), runs on Windows 7–11 x64/x86 and is portable. Helps with bootable USB tools (Rufus/balenaEtcher), disk images and forced log flushes — reduces data loss risk on power loss or USB removal."
+ ],
+ "eg": [
+  "Download Sync.zip from Microsoft (live.sysinternals.com) and unpack it.",
+  "Open a Command Prompt in the tool folder (admin if errors occur).",
+  "Flush all volumes: sync.exe (or sync.exe -r per help — run sync -?).",
+  "Flush specific volumes: sync.exe C: D:.",
+  "Before ejecting a USB stick run sync.exe E: (E: is the stick), then eject safely.",
+  "See sync.exe -? for more options; call sync before shutdown in scripts.",
+  "Verify the drive is idle after the command completes."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "16 МБ",
+  "disk": "1 МБ свободного места",
+  "extra": "Не требует установки; права администратора могут понадобиться для системных томов; консоль Windows/PowerShell",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "16 MB",
+  "diskEn": "1 MB free space",
+  "extraEn": "No installation; admin rights may be needed for system volumes; Windows console/PowerShell"
+ },
+ "shot": {"action": "keep"}
+},
+"302": {
+ "s": "Sysinternals Sysmon: расширенный мониторинг безопасности и системных событий",
+ "f": [
+  "Sysmon (System Monitor) — служба Sysinternals, которая пишет в журнал событий Windows подробные данные о безопасности: создание процессов с хэшами и родителями (Event ID 1), сетевые подключения (3), загрузка драйверов (6), DLL/изображений (7), доступ к файлам (11, с опцией), реестру (12-14), WMI-события (19-21), DoH/DNS-запросы (22), обход инструментов (25) и другое.",
+  "Sysmon устанавливается как служба и драйвер, работает с конфигурацией XML (фильтры Include/Exclude, хэши, архивация журнала) и отправляет события в Windows Event Log (канал Microsoft-Windows-Sysmon/Operational), где их можно собирать через SIEM/Windows Event Forwarding. Есть Sysmon64.exe -i config.xml -accepteula, обновление -c и удаление -u.",
+  "Sysmon бесплатен (Sysinternals EULA), работает на Windows 7–11 x64/x86. Используйте для аудита безопасности, расследований, обнаружения подозрительной активности (запуск подозрительных процессов, подключения к необычным адресам, загрузка драйверов) и мониторинга парка ПК; перед установкой изучите конфиг (иначе будет много событий) и права (требуются права администратора)."
+ ],
+ "g": [
+  "Скачайте Sysmon.zip с официального сайта Microsoft (live.sysinternals.com) и распакуйте.",
+  "Подготовьте конфигурацию XML (пример — в комплекте/на GitHub SwiftOnSecurity/sysmon-config) или начните с простой.",
+  "Откройте командную строку от имени администратора в папке утилиты.",
+  "Установите службу с конфигом: sysmon64.exe -accepteula -i sysmon-config.xml (или без конфига — sysmon64.exe -i).",
+  "Проверьте службу и журнал: services.msc (Sysmon64) и «Просмотр событий → Журналы приложений и служб → Microsoft → Windows → Sysmon → Operational».",
+  "События 1 (процесс), 3 (сеть), 6 (драйвер), 22 (DNS) — основные для анализа; для фильтрации используйте XML-правила и PowerShell Get-WinEvent -LogName \"Microsoft-Windows-Sysmon/Operational\".",
+  "Для обновления конфигурации: sysmon64.exe -c new-config.xml; для удаления: sysmon64.exe -u."
+ ],
+ "es": "Sysinternals Sysmon: advanced security and system event monitoring",
+ "ef": [
+  "Sysmon (System Monitor) is a Sysinternals service logging detailed security data into the Windows event log: process creation with hashes and parent (Event ID 1), network connections (3), driver loads (6), image/DLL loads (7), file access (11, optional), registry (12-14), WMI (19-21), DNS/DoH queries (22), tampering (25) and more.",
+  "Sysmon installs as a service and driver, works with an XML config (Include/Exclude filters, hashes, archive) and writes to Microsoft-Windows-Sysmon/Operational for SIEM/Windows Event Forwarding. Commands: sysmon64.exe -i config.xml -accepteula, update -c, remove -u.",
+  "Sysmon is free (Sysinternals EULA), runs on Windows 7–11 x64/x86. Use it for security audits, investigations, detecting suspicious activity (processes, connections, driver loads) and fleet monitoring; tune the config to avoid noise and use admin rights."
+ ],
+ "eg": [
+  "Download Sysmon.zip from Microsoft (live.sysinternals.com) and unpack it.",
+  "Prepare an XML config (sample in the package or SwiftOnSecurity/sysmon-config on GitHub) or start simple.",
+  "Open an elevated Command Prompt in the tool folder.",
+  "Install with config: sysmon64.exe -accepteula -i sysmon-config.xml (or sysmon64.exe -i).",
+  "Check services.msc (Sysmon64) and Event Viewer → Applications and Services → Microsoft → Windows → Sysmon → Operational.",
+  "Key events: 1 process, 3 network, 6 driver, 22 DNS; filter via XML rules or PowerShell Get-WinEvent -LogName \"Microsoft-Windows-Sysmon/Operational\".",
+  "Update config: sysmon64.exe -c new-config.xml; remove: sysmon64.exe -u."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ",
+  "disk": "20 МБ свободного места + место под журнал событий",
+  "extra": "Права администратора; подписанный драйвер Sysmon (устанавливается службой); XML-конфигурация (для точной настройки); не требует установщика",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB",
+  "diskEn": "20 MB free space + event log space",
+  "extraEn": "Administrator rights; signed Sysmon driver (installed by the service); XML config for tuning; no installer"
+ },
+ "shot": {"action": "keep"}
+},
+"303": {
+ "s": "Sysinternals TCPView: активные сетевые подключения и процессы в реальном времени",
+ "f": [
+  "TCPView — графическая утилита Sysinternals, показывающая в реальном времени все TCP-подключения (IPv4/IPv6), UDP-эндпоинты и прослушиваемые порты с указанием процесса, который их открыл. Для каждого соединения отображается локальный/удалённый адрес, состояние (ESTABLISHED, LISTENING, TIME_WAIT), PID и имя процесса.",
+  "Утилита умеет: закрывать соединения (Close Connections), завершать процесс (End Process), решать имена/порты (Toggle Resolve Addresses), сохранять лог в CSV, обновлять с заданным интервалом, фильтровать и подсвечивать новые/изменённые подключения. Это быстрый способ узнать, «кто держит порт», «куда стучится программа» и «какие службы слушают снаружи».",
+  "TCPView бесплатна (Sysinternals EULA), работает на Windows 7–11 x64/x86, portable (для закрытия процессов/соединений нужны права администратора). Полезна при диагностике проблем с сетью/адаптерами (занят порт сервера J2534/адаптера, конфликт с другим ПО), проверке, не «фонит» ли программа в интернет, и в мастерской при настройке удалённого доступа."
+ ],
+ "g": [
+  "Скачайте TCPView.zip с официального сайта Microsoft (live.sysinternals.com) и распакуйте.",
+  "Запустите Tcpview.exe от имени администратора (примите лицензию).",
+  "Изучите таблицу: Process, PID, Local/Remote Address, State — найдите нужный процесс или порт.",
+  "Нажмите столбец/меню «View → Resolve Addresses» для отображения имён вместо IP (может замедлить).",
+  "Чтобы закрыть соединение: правый клик → «Close Connection»; завершить процесс: «End Process».",
+  "Сохраните снимок: «File → Save as» (CSV) для отчёта; включите «Options → Update every 1 s».",
+  "Для поиска прослушиваемых портов смотрите State = LISTENING и Local Port; сравните до/после запуска программы."
+ ],
+ "es": "Sysinternals TCPView: active network connections and processes in real time",
+ "ef": [
+  "TCPView is a Sysinternals GUI tool showing all TCP connections (IPv4/IPv6), UDP endpoints and listening ports in real time with the owning process. Columns: local/remote address, state (ESTABLISHED, LISTENING, TIME_WAIT), PID and process name.",
+  "It can close connections, end processes, resolve names/ports, save CSV logs, refresh at an interval, filter and highlight new/changed connections. A quick way to see who holds a port, where an app connects and which services listen externally.",
+  "TCPView is free (Sysinternals EULA), runs on Windows 7–11 x64/x86 and is portable (admin for closing). Useful with network/adapter issues (port used by a J2534 server, conflicts), checking app telemetry and configuring remote access in a workshop."
+ ],
+ "eg": [
+  "Download TCPView.zip from Microsoft (live.sysinternals.com) and unpack it.",
+  "Run Tcpview.exe as administrator (accept the license).",
+  "Study the table: Process, PID, Local/Remote Address, State — find the process or port.",
+  "Toggle View → Resolve Addresses for names instead of IPs (slower).",
+  "Close a connection: right-click → Close Connection; end a process: End Process.",
+  "Save a snapshot: File → Save as (CSV); set Options → Update every 1 s.",
+  "Listening ports show State = LISTENING; compare before/after starting an app."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ",
+  "disk": "5 МБ свободного места",
+  "extra": "Права администратора (закрытие соединений/процессов, полный список); не требует установки; интернет не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB",
+  "diskEn": "5 MB free space",
+  "extraEn": "Administrator rights (closing connections/processes, full list); no installation; no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"304": {
+ "s": "Sysinternals VMMap: карта виртуальной и физической памяти процесса",
+ "f": [
+  "VMMap — графическая утилита Sysinternals для анализа памяти процессов. Она показывает разбиение адресного пространства на типы (Image, Mapped File, Heap, Private Data, Shareable, Stack, Page Table) с размерами committed/private/working set, а также карту и график во времени.",
+  "VMMap помогает понять, почему процесс занимает много памяти: где именно лежит виртуальная память (код DLL, куча, отображённые файлы, стек потока), растёт ли что-то со временем (утечка), какие DLL/файлы отображены. Есть режим «Track Addresses» для отслеживания изменений, снимки (Save) и сводка по типам памяти.",
+  "VMMap бесплатна (Sysinternals EULA), работает на Windows 7–11 x64/x86, portable (требуются права администратора). Полезна для диагностики утечек/перерасхода памяти в диагностических программах и службах адаптеров, оценки, почему приложение не запускается на 32-битной версии (нехватка 2/4 ГБ виртуального адресного пространства), и для сравнения памяти до/после изменений."
+ ],
+ "g": [
+  "Скачайте VMMap.zip с официального сайта Microsoft (live.sysinternals.com) и распакуйте.",
+  "Запустите Vmmap64.exe от имени администратора и примите лицензию.",
+  "Выберите процесс: «File → Select Process» (или запустите новый — «Launch and Trace»).",
+  "Изучите левую панель: сводку по типам памяти (Total/Committed/Private bytes) и разбиение.",
+  "В правой панели/списке найдите крупные блоки: Image (DLL), Mapped File, Heap, Private Data.",
+  "Для поиска утечки используйте «Timeline» / «Trace»: запустите трассировку и понаблюдайте рост категории (Private/Heap).",
+  "Сохраните снимок: «File → Save» (VMMap snapshot), чтобы сравнить с состоянием после операции; сравните два снимка (Open → Compare)."
+ ],
+ "es": "Sysinternals VMMap: virtual and physical memory map of a process",
+ "ef": [
+  "VMMap is a Sysinternals GUI tool for analysing process memory. It breaks the address space into types (Image, Mapped File, Heap, Private Data, Shareable, Stack, Page Table) with committed/private/working set sizes, plus a time graph.",
+  "VMMap explains why a process uses memory: what sits in virtual memory (DLL code, heap, mapped files, thread stacks), whether something grows over time (leak) and which DLLs/files are mapped. Track Addresses, snapshots and a type summary are included.",
+  "VMMap is free (Sysinternals EULA), runs on Windows 7–11 x64/x86 and is portable (admin rights). Useful for memory leaks in diagnostic apps and adapter services, 32-bit address space exhaustion and before/after memory comparisons."
+ ],
+ "eg": [
+  "Download VMMap.zip from Microsoft (live.sysinternals.com) and unpack it.",
+  "Run Vmmap64.exe as administrator and accept the license.",
+  "Select a process: File → Select Process (or Launch and Trace a new one).",
+  "Study the left pane: summary by memory type (Total/Committed/Private bytes).",
+  "In the right pane/list look for big blocks: Image (DLL), Mapped File, Heap, Private Data.",
+  "For leaks use Timeline/Trace: start tracing and watch a category grow (Private/Heap).",
+  "Save a snapshot: File → Save (VMMap snapshot) and compare two snapshots via Open → Compare."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "128 МБ (рекомендуется 512 МБ для больших процессов)",
+  "disk": "10 МБ свободного места",
+  "extra": "Права администратора; не требует установки; символы Microsoft (для подробностей по DLL — опционально)",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "128 MB (512 MB recommended for large processes)",
+  "diskEn": "10 MB free space",
+  "extraEn": "Administrator rights; no installation; Microsoft symbols (for DLL detail — optional)"
+ },
+ "shot": {"action": "keep"}
+},
+"305": {
+ "s": "Sysinternals VolumeId: изменение серийного номера тома (Volume Serial Number)",
+ "f": [
+  "VolumeId — консольная утилита Sysinternals для просмотра и изменения серийного номера тома (Volume Serial Number, VSN) в NTFS/FAT. Она показывает текущий номер (volumeid.exe C:) и позволяет задать новый (volumeid.exe C: 1234-ABCD) — в формате XXXX-XXXX.",
+  "Смена серийного номера используется, когда после клонирования/восстановления диска два тома имеют одинаковый VSN (это путает программы привязки лицензий/резервного копирования, некоторые драйверы и антивирусы), а также для тестирования/имитации диска. Утилита требует перезагрузку, если том занят системой (или отмонтированный том).",
+  "VolumeId бесплатна (Sysinternals EULA), работает на Windows 7–11 x64/x86, portable (требуются права администратора). В мастерской полезна после клонирования системных дисков (Clonezilla/Acronis/Disk2vhd) и переноса Windows на новый SSD — чтобы том получил уникальный идентификатор, а привязанные лицензии/службы работали корректно. Перед сменой сделайте резервную копию."
+ ],
+ "g": [
+  "Скачайте VolumeId.zip с официального сайта Microsoft (live.sysinternals.com) и распакуйте.",
+  "Откройте командную строку от имени администратора в папке утилиты (примите лицензию: volumeid -accepteula).",
+  "Посмотрите текущий номер: volumeid.exe C: (или cmd → vol C: для сравнения).",
+  "Задайте новый номер: volumeid.exe C: 1A2B-3C4D (формат XXXX-XXXX, 0-9 A-F).",
+  "Если выводится ошибка «занят» — согласитесь на перезагрузку (утилита запланирует смену при старте) или выполните на отмонтированном томе.",
+  "После перезагрузки проверьте: cmd → vol C: — должен быть новый номер.",
+  "Проверьте работу Windows и привязанных программ; при проблемах восстановите прежний VSN той же командой."
+ ],
+ "es": "Sysinternals VolumeId: changing the volume serial number",
+ "ef": [
+  "VolumeId is a Sysinternals console tool to view and change the volume serial number (VSN) on NTFS/FAT. It shows the current number (volumeid.exe C:) and sets a new one (volumeid.exe C: 1234-ABCD) in XXXX-XXXX format.",
+  "Changing the VSN is needed when duplicated volumes after cloning/restoring share the same serial (confusing license binding, backup software, drivers/antivirus), and for testing. A reboot may be required for a busy system volume.",
+  "VolumeId is free (Sysinternals EULA), runs on Windows 7–11 x64/x86 and is portable (admin rights). Useful after cloning disks (Clonezilla/Acronis/Disk2vhd) and migrating Windows to a new SSD so the volume gets a unique ID. Back up first."
+ ],
+ "eg": [
+  "Download VolumeId.zip from Microsoft (live.sysinternals.com) and unpack it.",
+  "Open an elevated Command Prompt in the tool folder (accept EULA: volumeid -accepteula).",
+  "View the current serial: volumeid.exe C: (or cmd → vol C:).",
+  "Set a new serial: volumeid.exe C: 1A2B-3C4D (XXXX-XXXX, 0-9 A-F).",
+  "If «in use» — accept the reboot (applied at start) or run on an unmounted volume.",
+  "After reboot verify: cmd → vol C:.",
+  "Check Windows and licensed apps; if issues occur restore the old VSN with the same command."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "16 МБ",
+  "disk": "1 МБ свободного места",
+  "extra": "Права администратора; не требует установки; перезагрузка при смене системного тома; NTFS/FAT-том",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "16 MB",
+  "diskEn": "1 MB free space",
+  "extraEn": "Administrator rights; no installation; reboot when changing the system volume; NTFS/FAT volume"
+ },
+ "shot": {"action": "keep"}
+},
+"306": {
+ "s": "Sysinternals Whois: информация о домене, владельце и IP-адресе",
+ "f": [
+  "Whois — консольная утилита Sysinternals для получения whois-информации о доменных именах и IP-адресах: регистратор, даты регистрации/истечения, NS-серверы, контактные организации и диапазоны адресов. Команда whois example.com или whois 8.8.8.8 обращается к whois-серверам и выводит ответ.",
+  "Утилита поддерживает большие домены (поиск по частям, например whois microsoft.com), вывод дополнительных сведений (-v? см. справку), а также поиск по IP — ARIN/RIPE/APNIC/регистраторы. Результат можно перенаправить в файл для отчёта и использовать в инвентаризации/проверке подлинности сайтов.",
+  "Whois бесплатна (Sysinternals EULA), работает на Windows 7–11 x64/x86, portable (нужен интернет и доступ к 43/TCP whois). Полезна при проверке доменов (кто владелец, когда истекает), анализе IP-адресов из логов (какому провайдеру принадлежит), проверке подозрительных ссылок из писем и сайтов и документировании внешних сервисов."
+ ],
+ "g": [
+  "Скачайте Whois.zip с официального сайта Microsoft (live.sysinternals.com) и распакуйте.",
+  "Откройте командную строку в папке утилиты (первый запуск: whois -accepteula).",
+  "Запрос домена: whois.exe example.com — увидите регистратора, даты, NS и контакты.",
+  "Запрос IP: whois.exe 8.8.8.8 — узнаете сеть, организацию и страну.",
+  "Для родительского домена/зоны: whois.exe -v example.com (подробнее — см. whois -?).",
+  "Сохраните результат: whois.exe example.com > whois.txt.",
+  "Проверьте несколько доменов из письма/списка и сравните регистраторов/даты (подозрительные свежие домены — красный флаг)."
+ ],
+ "es": "Sysinternals Whois: domain, owner and IP address information",
+ "ef": [
+  "Whois is a Sysinternals console tool to query whois information for domain names and IP addresses: registrar, registration/expiry dates, NS servers, contact organisations and IP ranges. Run whois example.com or whois 8.8.8.8.",
+  "It supports partial domain searches (whois microsoft.com), IP lookups via ARIN/RIPE/APNIC/registrars and redirects output to files. Useful for inventory and checking site authenticity.",
+  "Whois is free (Sysinternals EULA), runs on Windows 7–11 x64/x86 and is portable (needs internet and 43/TCP). Useful for checking domains (owner, expiry), analysing IPs from logs, verifying suspicious links and documenting external services."
+ ],
+ "eg": [
+  "Download Whois.zip from Microsoft (live.sysinternals.com) and unpack it.",
+  "Open a Command Prompt in the tool folder (first run: whois -accepteula).",
+  "Domain query: whois.exe example.com — registrar, dates, NS, contacts.",
+  "IP query: whois.exe 8.8.8.8 — network, organisation, country.",
+  "Parent/more detail: whois.exe -v example.com (see whois -?).",
+  "Save: whois.exe example.com > whois.txt.",
+  "Check several domains from a message/list and compare registrars/dates."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "16 МБ",
+  "disk": "1 МБ свободного места",
+  "extra": "Интернет и доступ к TCP-порту 43 (whois); не требует установки и прав администратора; консоль Windows/PowerShell",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "16 MB",
+  "diskEn": "1 MB free space",
+  "extraEn": "Internet and TCP 43 (whois) access; no installation or admin rights; Windows console/PowerShell"
+ },
+ "shot": {"action": "keep"}
+},
+"307": {
+ "s": "Sysinternals WinObj: просмотр дерева объектов ядра Windows (\\Object Manager)",
+ "f": [
+  "WinObj — графическая утилита Sysinternals, показывающая пространство имён менеджера объектов Windows: каталоги \\Device, \\Driver, \\BaseNamedObjects, \\Sessions, \\ArcName, \\FileSystem, \\GLOBAL?? и др., их объекты (устройства, символические ссылки, события, мьютексы, секции), типы, ссылки и права.",
+  "Утилита полезна для понимания, как ПО взаимодействует с ядром: какие устройства/символьные ссылки созданы драйвером (например, COM-порты, \\Device\\VCP0, J2534-устройства), какие мьютексы/события открыты, какие DLL отображены в секциях \\Sessions\\...\\BaseNamedObjects. Есть вкладки свойств объекта с именами и SD (правами).",
+  "WinObj бесплатна (Sysinternals EULA), работает на Windows 7–11 x64/x86, portable (требуются права администратора; также существует WinObj v2 с открытым кодом). Полезна при диагностике драйверов/адаптеров (посмотреть, создал ли драйвер устройство и ссылку \\.\\COMx), конфликтов имён мьютексов между процессами (зависание при запуске) и для проверки корректности установки драйверов."
+ ],
+ "g": [
+  "Скачайте WinObj.zip с официального сайта Microsoft (live.sysinternals.com) и распакуйте.",
+  "Запустите Winobj.exe от имени администратора и примите лицензию.",
+  "В левой панели раскройте нужный каталог: \\Device (устройства), \\Driver (драйверы), \\BaseNamedObjects (мьютексы/события).",
+  "Найдите объект по имени: щёлкните по каталогу и ищите в списке справа (например, Serial0/COM-порт, VCP).",
+  "Двойной щелчок по объекту → свойства: тип (Type), ссылка (Symbolic Link Target), права (SD).",
+  "Для соответствия «COM3 → \\Device\\Serial0» откройте \\GLOBAL?? и найдите COM3 — увидите ссылку на устройство.",
+  "Настройте отображение: «View → Show Symbolic Links»/«Basic Information»; обновите: F5."
+ ],
+ "es": "Sysinternals WinObj: browsing the Windows kernel object namespace (\\Object Manager)",
+ "ef": [
+  "WinObj is a Sysinternals GUI tool showing the Windows object manager namespace: directories \\Device, \\Driver, \\BaseNamedObjects, \\Sessions, \\ArcName, \\FileSystem, \\GLOBAL?? and their objects (devices, symbolic links, events, mutexes, sections), types, links and permissions.",
+  "Useful to understand how software talks to the kernel: devices/symbolic links created by a driver (COM ports, \\Device\\VCP0, J2534 devices), opened mutexes/events, sections. Object properties show type, link target and SD.",
+  "WinObj is free (Sysinternals EULA), runs on Windows 7–11 x64/x86 and is portable (admin rights; WinObj v2 is open source). Useful for driver/adapter diagnostics (did a driver create a device and a \\.\\COMx link), mutex name conflicts and install verification."
+ ],
+ "eg": [
+  "Download WinObj.zip from Microsoft (live.sysinternals.com) and unpack it.",
+  "Run Winobj.exe as administrator and accept the license.",
+  "Expand \\Device (devices), \\Driver (drivers), \\BaseNamedObjects (mutexes/events) in the left pane.",
+  "Find an object: click the folder and look in the right list (Serial0/COM port, VCP).",
+  "Double-click an object → properties: Type, Symbolic Link Target, SD.",
+  "Map COM3 → \\Device\\Serial0 by opening \\GLOBAL?? and finding COM3.",
+  "Adjust display: View → Show Symbolic Links/Basic Information; refresh with F5."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "32 МБ",
+  "disk": "1 МБ свободного места",
+  "extra": "Права администратора; не требует установки; дополнительных компонентов не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "32 MB",
+  "diskEn": "1 MB free space",
+  "extraEn": "Administrator rights; no installation; no extra components"
+ },
+ "shot": {"action": "keep"}
+},
+"308": {
+ "s": "Sysinternals ZoomIt: увеличение экрана, рисование и запись при презентациях",
+ "f": [
+  "ZoomIt — утилита Sysinternals для презентаций, демонстраций и обучения. Она умеет увеличивать экран (Ctrl+1, лупа следит за курсором), рисовать поверх экрана (Ctrl+2 — стрелки, линии, прямоугольники, текст), делать снимки экрана и записывать видео (ZoomIt v6+ — Screen Record, включая микрофон) и показывать обратный таймер (Break Timer).",
+  "Инструмент управляется горячими клавишами и кнопками мыши (колесо — масштаб, правая кнопка — выбор цвета/толщины, E — очистить, Ctrl+S — сохранить скриншот). ZoomIt работает поверх любых окон, не требует прав администратора и не мешает системе — идеален для объяснения работы программ (диагностика, каталог) через демонстрацию экрана.",
+  "ZoomIt бесплатна (Sysinternals EULA), работает на Windows 7–11 x64/x86, portable. В мастерской и обучении полезна для онлайн-уроков/техподдержки: увеличить мелкий текст в CLIP/ODIS, обвести кнопку/ошибку, записать короткую видеоинструкцию со звуком и сохранить скриншоты для документации."
+ ],
+ "g": [
+  "Скачайте ZoomIt.zip с официального сайта Microsoft (live.sysinternals.com) и распакуйте (Zoomit.exe + ZoomIt64.exe).",
+  "Запустите ZoomIt64.exe; значок появится в трее (при первом запуске примите лицензию).",
+  "Увеличьте экран: Ctrl+1 — наведите курсор на область (колесо мыши — зум, движение мыши — прокрутка).",
+  "Рисование: Ctrl+2 — выберите инструмент/цвет (правая кнопка мыши), рисуйте; E — очистить, Esc — выйти.",
+  "Снимок экрана: Ctrl+Shift+S (или в режиме рисования Ctrl+S) — сохранит PNG в папку из настроек.",
+  "Запись экрана: Ctrl+Shift+5 (или меню трея → Record) — выберите область/экран и микрофон, начните запись, остановите по Ctrl+Alt+5 (см. настройки).",
+  "Настройте горячие клавиши и папку: правый клик по значку → Options (Zoom, Draw, Snip, Record)."
+ ],
+ "es": "Sysinternals ZoomIt: screen zoom, drawing and recording for presentations",
+ "ef": [
+  "ZoomIt is a Sysinternals tool for presentations, demos and training. It zooms the screen (Ctrl+1, follows the cursor), lets you draw on screen (Ctrl+2 — arrows, lines, rectangles, text), take screenshots, record video (v6+ Screen Record, including microphone) and show a break timer.",
+  "It is hotkey/mouse-driven (wheel — zoom, right-click — colour/pen, E — erase, Ctrl+S — save screenshot). ZoomIt works over any window, needs no admin rights and is ideal for explaining software (diagnostics, catalog) via screen sharing.",
+  "ZoomIt is free (Sysinternals EULA), runs on Windows 7–11 x64/x86 and is portable. Useful for online lessons/support: zoom tiny text in CLIP/ODIS, highlight a button/error, record a short narrated video and save screenshots for docs."
+ ],
+ "eg": [
+  "Download ZoomIt.zip from Microsoft (live.sysinternals.com) and unpack it (Zoomit.exe + ZoomIt64.exe).",
+  "Run ZoomIt64.exe; the tray icon appears (accept the license on first run).",
+  "Zoom: Ctrl+1 — point at an area (wheel zooms, mouse movement scrolls).",
+  "Draw: Ctrl+2 — choose tool/colour (right mouse button), draw; E erases, Esc exits.",
+  "Screenshot: Ctrl+Shift+S (or Ctrl+S while drawing) saves a PNG to the folder in options.",
+  "Record screen: Ctrl+Shift+5 (or tray menu → Record) — pick area/screen and microphone, stop via Ctrl+Alt+5 (see settings).",
+  "Configure hotkeys/folder: right-click the tray icon → Options (Zoom, Draw, Snip, Record)."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "32 МБ (рекомендуется 256 МБ для записи видео)",
+  "disk": "5 МБ свободного места + место под записи/скриншоты",
+  "extra": "Не требует установки и прав администратора; для записи звука — микрофон; DirectX/видеокарта для захвата экрана",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "32 MB (256 MB recommended for video recording)",
+  "diskEn": "5 MB free space + space for recordings/screenshots",
+  "extraEn": "No installation or admin rights; microphone for audio; DirectX/GPU for screen capture"
+ },
+ "shot": {"action": "keep"}
+},
+"309": {
+ "s": "Orca: запуск «флота» ИИ-ботов (Claude Code, Codex и др.) с собственной подпиской",
+ "f": [
+  "Orca — бесплатное приложение с открытым кодом (stablyai/orca) для управления сразу несколькими ИИ-агентами/ботами. Оно позволяет запускать «флот» ботов на базе Claude Code, Codex, Grok и других с вашей собственной подпиской — на десктопе, мобильном и удалённом рантайме.",
+  "Каждый бот получает задачу в отдельном окружении (проект/рабочая папка), а Orca централизует запуск, мониторинг и результаты: видно, что делает каждый агент, можно ставить новые задачи, останавливать/перезапускать и собирать отчёты. Приложение построено на TypeScript/Electron, поддерживает Windows, macOS и Linux.",
+  "Orca бесплатна, работает на Windows 10/11 x64 (≈260 МБ). Полезна разработчикам и энтузиастам автоматизации: параллельное выполнение однотипных задач (рефакторинг, генерация кода, исследование базы, подготовка текстов) несколькими ИИ-агентами. Требует собственных API-ключей/подписок на используемые модели и интернета."
+ ],
+ "g": [
+  "Скачайте установщик orca-windows-setup.exe со страницы релизов GitHub (stablyai/orca) и установите.",
+  "Запустите Orca и войдите/подключите свой аккаунт или API-ключ нужного провайдера (Claude/Codex/др.) в настройках.",
+  "Создайте проект/рабочее пространство, указав папку с кодом или задачу.",
+  "Добавьте бота: выберите тип агента (Claude Code, Codex и т.п.) и модель.",
+  "Опишите задачу в промпте и запустите; наблюдайте за ходом выполнения и выводом в окне агента.",
+  "Запустите несколько ботов параллельно на разные задачи/папки и отслеживайте статусы.",
+  "Проверьте результаты (файлы/диффы) в рабочей папке; при необходимости остановите/перезапустите бота."
+ ],
+ "es": "Orca: running a fleet of AI bots (Claude Code, Codex, etc.) with your own subscription",
+ "ef": [
+  "Orca is a free open-source app (stablyai/orca) to manage multiple AI agents/bots at once. It runs a fleet of bots powered by Claude Code, Codex, Grok and others using your own subscription — on desktop, mobile and a remote runtime.",
+  "Each bot gets a task in its own environment (project/working folder); Orca centralises launch, monitoring and results, so you see what each agent does, add tasks, stop/restart and collect reports. Built with TypeScript/Electron for Windows, macOS and Linux.",
+  "Orca is free, runs on Windows 10/11 x64 (~260 MB). Useful for developers and automation fans: parallel execution of similar tasks (refactoring, code generation, research, drafting texts) by several AI agents. Needs your own API keys/subscriptions and internet."
+ ],
+ "eg": [
+  "Download orca-windows-setup.exe from GitHub releases (stablyai/orca) and install it.",
+  "Launch Orca and connect your account or API key for the provider (Claude/Codex/etc.) in settings.",
+  "Create a project/workspace pointing to a code folder or task.",
+  "Add a bot: choose the agent type (Claude Code, Codex, etc.) and model.",
+  "Describe the task in the prompt and start; watch progress and output in the agent window.",
+  "Run several bots in parallel on different tasks/folders and monitor statuses.",
+  "Review results (files/diffs) in the working folder; stop/restart a bot if needed."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11",
+  "bit": "x64",
+  "cpu": "4-ядерный 2 ГГц и выше",
+  "ram": "8 ГБ (рекомендуется 16 ГБ для нескольких ботов)",
+  "disk": "600 МБ свободного места",
+  "extra": "Интернет; аккаунт/API-ключ ИИ-провайдера (Claude, Codex и др.); Node.js/CLI агентов по необходимости; права администратора для установки",
+  "cpuEn": "Quad-core 2 GHz or faster",
+  "ramEn": "8 GB (16 GB recommended for several bots)",
+  "diskEn": "600 MB free space",
+  "extraEn": "Internet; AI provider account/API key (Claude, Codex etc.); agent CLIs/Node.js as needed; administrator rights for setup"
+ },
+ "shot": {"action": "keep"}
+},
+"310": {
+ "s": "Clash Verge Rev: современный GUI-клиент Clash/Mihomo для Windows, macOS и Linux",
+ "f": [
+  "Clash Verge Rev — бесплатный графический клиент с открытым кодом для ядра Clash/Mihomo. Он импортирует подписки (ссылки на профили), переключает конфигурации, показывает список прокси/групп с задержками, позволяет выбирать узел вручную или автоматически (url-test/fallback), а также управлять правилами маршрутизации.",
+  "Приложение построено на Tauri (Rust) и WebView2, поддерживает системный прокси, TUN-режим (виртуальный сетевой адаптер), режимы Rule/Global/Direct, тест задержки, обновление подписок по расписанию, профили и резервное копирование, а также небольшой объём памяти и тёмную тему.",
+  "Clash Verge Rev бесплатен (GPL-3.0), работает на Windows 7–11 x64 (нужен WebView2 Runtime — в установщике), macOS и Linux. Используйте только легальные подписки/серверы и соблюдайте законы вашей страны; полезен для маршрутизации трафика по правилам (например, рабочие сервисы отдельно от локальной сети)."
+ ],
+ "g": [
+  "Скачайте установщик Clash.Verge_*_x64-setup.exe со страницы релизов GitHub (clash-verge-rev/clash-verge-rev) и установите.",
+  "Запустите приложение; при первом старте примите запрос на установку службы/прав администратора (для TUN-режима).",
+  "Откройте «Profiles» → «New» → вставьте URL подписки (или импортируйте .yaml).",
+  "Активируйте профиль (кнопка на карточке) — вкладка Proxies заполнится группами.",
+  "На вкладке Proxies выберите группу и узел (или Auto) — нажмите значок задержки для теста.",
+  "Включите «System Proxy» (системный прокси) или «TUN Mode» (перехват всего трафика) на главной.",
+  "В настройках «Settings» задайте режим (Rule/Global), порт, автозапуск и обновление подписки; проверьте IP на сайте провайдера."
+ ],
+ "es": "Clash Verge Rev: modern Clash/Mihomo GUI client for Windows, macOS and Linux",
+ "ef": [
+  "Clash Verge Rev is a free open-source GUI client for the Clash/Mihomo core. It imports subscriptions (profile URLs), switches configs, lists proxy groups with latency, lets you pick a node manually or automatically (url-test/fallback) and manage routing rules.",
+  "Built with Tauri (Rust) and WebView2, it supports system proxy, TUN mode (virtual adapter), Rule/Global/Direct modes, latency tests, scheduled subscription updates, profiles/backups, low memory use and dark theme.",
+  "Clash Verge Rev is free (GPL-3.0), runs on Windows 7–11 x64 (WebView2 Runtime needed, bundled), macOS and Linux. Use only legal subscriptions/servers; handy for rule-based routing (work services separate from the local network)."
+ ],
+ "eg": [
+  "Download Clash.Verge_*_x64-setup.exe from GitHub releases (clash-verge-rev/clash-verge-rev) and install it.",
+  "Launch it; on first start accept the service/admin prompt (needed for TUN mode).",
+  "Open Profiles → New → paste the subscription URL (or import .yaml).",
+  "Activate the profile (card button) — the Proxies tab fills with groups.",
+  "On Proxies pick a group and node (or Auto); click the latency icon to test.",
+  "Enable System Proxy or TUN Mode on the main page.",
+  "In Settings choose mode (Rule/Global), port, autostart and subscription update; verify your IP with the provider."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ",
+  "disk": "150 МБ свободного места",
+  "extra": "WebView2 Runtime (в установщике/Windows 10+); права администратора для TUN-режима; валидная подписка/конфиг; соблюдайте законодательство",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB",
+  "diskEn": "150 MB free space",
+  "extraEn": "WebView2 Runtime (bundled/Win10+); administrator rights for TUN mode; valid subscription/config; obey the law"
+ },
+ "shot": {"action": "keep"}
+},
+"311": {
+ "s": "v2rayN: графический клиент V2Ray/Xray/sing-box для Windows",
+ "f": [
+  "v2rayN — бесплатный графический клиент с открытым кодом (C#/WPF) для ядер Xray/sing-box и др. Он поддерживает протоколы VMess, VLESS, Shadowsocks, Trojan, Socks, HTTP/2 и TUN-режим, импорт подписок и конфигов, маршрутизацию по правилам (домены/страны/IP), балансировку и тесты задержки.",
+  "В интерфейсе есть вкладки «Серверы» (список/подписки), «Настройки» (режим прокси: системный/локальный, порты, TUN, DNS), «Маршрутизация» (правила обхода), «Журналы» и «Обновление ядер». Клиент умеет автоматически выбирать быстрый сервер, переключать группу и работать со схемой «ядро + GUI».",
+  "v2rayN бесплатен (GPL-3.0), работает на Windows 7–11 x64/x86 (нужен .NET Desktop Runtime; в сборке есть self-contained), также Linux/macOS. Используйте легальные серверы/подписки и соблюдайте законы; полезен для разделения трафика (VPN-серверы, локальная сеть напрямую) и управления несколькими профилями."
+ ],
+ "g": [
+  "Скачайте архив v2rayN-windows-64-desktop.zip со страницы релизов GitHub (2dust/v2rayN) и распакуйте в папку (например, C:\\Tools\\v2rayN).",
+  "Запустите v2rayN.exe (при необходимости установите .NET Desktop Runtime 8).",
+  "Добавьте серверы: «Серверы → Добавить сервер» вручную или «Подписка → Подписка на группы → +» и вставьте URL подписки.",
+  "Выберите сервер в списке и нажмите Enter (или «Установить как активный»); проверьте «Серверы → Тест скорости/задержки» (Ctrl+P).",
+  "Внизу включите «Системный прокси» (или «TUN-режим») — трафик пойдёт через выбранный сервер.",
+  "Настройте маршрутизацию: «Настройки → Настройки маршрутизации → Основные» — включите обход локальных адресов/стран.",
+  "Для TUN-режима запустите от имени администратора и установите службу (Настройки → TUN-режим)."
+ ],
+ "es": "v2rayN: GUI client for V2Ray/Xray/sing-box on Windows",
+ "ef": [
+  "v2rayN is a free open-source GUI client (C#/WPF) for Xray/sing-box and other cores. It supports VMess, VLESS, Shadowsocks, Trojan, Socks, HTTP/2 and TUN mode, imports subscriptions and configs, routes by rules (domains/countries/IPs), balances and tests latency.",
+  "Tabs: Servers (list/subscriptions), Settings (proxy mode: system/local, ports, TUN, DNS), Routing (bypass rules), Logs, Core updates. It auto-selects the fastest server and handles the core+GUI scheme.",
+  "v2rayN is free (GPL-3.0), runs on Windows 7–11 x64/x86 (.NET Desktop Runtime; self-contained build exists), Linux/macOS too. Use legal servers/subscriptions; useful for split routing and managing multiple profiles."
+ ],
+ "eg": [
+  "Download v2rayN-windows-64-desktop.zip from GitHub releases (2dust/v2rayN) and unpack it (e.g. C:\\Tools\\v2rayN).",
+  "Run v2rayN.exe (install .NET Desktop Runtime 8 if prompted).",
+  "Add servers: Servers → Add server manually or Subscription → Subscription group → + and paste the URL.",
+  "Select a server and press Enter (set active); test latency/speed with Ctrl+P.",
+  "Enable System Proxy (or TUN mode) at the bottom — traffic goes via the selected server.",
+  "Configure routing: Settings → Routing settings → Basic — enable bypass for local addresses/countries.",
+  "For TUN mode run as administrator and install the service (Settings → TUN mode)."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ",
+  "disk": "200 МБ свободного места",
+  "extra": ".NET Desktop Runtime 8 (или self-contained сборка); права администратора для TUN-режима; валидные серверы/подписки; соблюдайте законодательство",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB",
+  "diskEn": "200 MB free space",
+  "extraEn": ".NET Desktop Runtime 8 (or self-contained build); administrator rights for TUN; valid servers/subscriptions; obey the law"
+ },
+ "shot": {"action": "keep"}
+},
+"312": {
+ "s": "Frp (Fast Reverse Proxy): публикация внутренних сервисов через NAT и брандмауэр",
+ "f": [
+  "frp (Fast Reverse Proxy) — бесплатный инструмент с открытым кодом (Go) для проброса трафика из внутренней сети наружу. Состоит из frps (сервер на публичном IP) и frpc (клиент во внутренней сети): клиент подключается к серверу и открывает порты/сервисы (TCP, UDP, HTTP, HTTPS, STCP) для внешних пользователей.",
+  "frp поддерживает мультиплексирование, шифрование и сжатие, аутентификацию токеном, маршрутизацию HTTP по доменам (vhost), поддомены, плагины (socks5/http proxy, range?), веб-панель управления, горячую перезагрузку конфигурации и ограничения трафика. Это стандартное решение для доступа к домашнему серверу/RDP/SSH/веб-сервису за NAT.",
+  "frp бесплатен (Apache-2.0), работает на Windows 7–11 x64/x86 (archives с amd64/386), Linux/macOS. В мастерской полезен для удалённого доступа к диагностическому стенду или веб-интерфейсу программ за роутером (RDP, SSH, HTTP), но требует собственного VPS с публичным IP и внимания к безопасности (сильный токен, TLS, ограничение портов). Соблюдайте законы и правила провайдера."
+ ],
+ "g": [
+  "Подготовьте сервер с публичным IP (VPS) и установите туда frps (файлы frps.exe + frps.toml).",
+  "На сервере настройте frps.toml (bindPort = 7000, auth.token = \"секрет\", webServer для панели) и запустите frps.exe -c frps.toml (как службу).",
+  "Откройте на VPS порты 7000/tcp и порт публикуемого сервиса (например, 3389) в брандмауэре/security group.",
+  "На внутреннем ПК распакуйте frp_*_windows_amd64.zip и настройте frpc.toml: serverAddr = \"IP_VPS\", serverPort = 7000, auth.token, [[proxies]] name=\"rdp\", type=\"tcp\", localIP=\"127.0.0.1\", localPort=3389, remotePort=3389.",
+  "Запустите frpc.exe -c frpc.toml (для автозапуска — создайте задачу/службу NSSM).",
+  "Проверьте подключение: снаружи подключитесь к IP_VPS:3389 (RDP) — должно попасть на внутренний ПК.",
+  "Для HTTP добавьте type=\"http\" и customDomains; для веб-панели frps откройте http://IP_VPS:7500 и проверьте статус прокси."
+ ],
+ "es": "Frp (Fast Reverse Proxy): publishing internal services through NAT and firewalls",
+ "ef": [
+  "frp (Fast Reverse Proxy) is a free open-source Go tool to expose services from an internal network. It has frps (public server) and frpc (internal client): the client connects to the server and exposes ports/services (TCP, UDP, HTTP, HTTPS, STCP).",
+  "frp supports multiplexing, encryption/compression, token auth, HTTP vhost routing, subdomains, plugins, a web dashboard, hot config reload and traffic limits. A standard solution for accessing a home server/RDP/SSH/web service behind NAT.",
+  "frp is free (Apache-2.0), runs on Windows 7–11 x64/x86 (amd64/386 archives), Linux/macOS. In a workshop it gives remote access to a diagnostic bench or app web UI behind a router (RDP, SSH, HTTP), but needs your own public VPS and care for security (strong token, TLS, port limits). Obey laws."
+ ],
+ "eg": [
+  "Prepare a server with a public IP (VPS) and install frps there (frps.exe + frps.toml).",
+  "Configure frps.toml on the server (bindPort = 7000, auth.token = \"secret\", webServer) and run frps.exe -c frps.toml (as a service).",
+  "Open ports 7000/tcp and the published service port (e.g. 3389) in the VPS firewall/security group.",
+  "On the internal PC unpack frp_*_windows_amd64.zip and create frpc.toml: serverAddr = \"VPS_IP\", serverPort = 7000, auth.token, [[proxies]] name=\"rdp\", type=\"tcp\", localIP=\"127.0.0.1\", localPort=3389, remotePort=3389.",
+  "Run frpc.exe -c frpc.toml (autostart via Scheduled Task/NSSM service).",
+  "Test: from outside connect to VPS_IP:3389 (RDP) — it should reach the internal PC.",
+  "For HTTP use type=\"http\" and customDomains; the dashboard is http://VPS_IP:7500."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "32 МБ",
+  "disk": "20 МБ свободного места",
+  "extra": "Публичный сервер/VPS (frps) и домен для HTTP (опционально); права администратора для службы; сетевой доступ; соблюдайте законодательство и правила провайдера",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "32 MB",
+  "diskEn": "20 MB free space",
+  "extraEn": "Public server/VPS (frps) and domain for HTTP (optional); admin rights for service; network access; obey laws and provider rules"
+ },
+ "shot": {"action": "keep"}
+},
+"313": {
+ "s": "Rtk: CLI-прокси, сокращающий расход токенов LLM на 60–90% в командах разработки",
+ "f": [
+  "Rtk (rtk-ai/rtk) — консольный прокси с открытым кодом (Rust, один бинарник без зависимостей), который сокращает потребление токенов LLM на 60–90% на типичных командах разработки. Он стоит между ИИ-агентом (Claude Code, Codex и др.) и терминалом/файлами и отдаёт модели сжатую/структурированную информацию вместо «сырого» вывода.",
+  "Идея проста: команды вроде ls/git status/grep/чтения файлов возвращают много шума, который «съедает» контекст. Rtk фильтрует и суммаризирует вывод (списки файлов, диффы, результаты поиска), сохраняя суть, тем самым уменьшая счёт за токены и позволяя агенту работать с большим объёмом кода в одном окне контекста.",
+  "Rtk бесплатен (открытый код), работает на Windows 7–11 x64 (zip rtk-proxy-x86_64-pc-windows-msvc.zip), Linux и macOS. Полезен разработчикам и пользователям ИИ-агентов для экономии контекста и денег; настройка — прописать rtk как обёртку/прокси команд в окружении агента (см. README репозитория). Требует API-ключей ваших LLM и понимания того, какие команды вы пропускаете через прокси."
+ ],
+ "g": [
+  "Скачайте rtk-proxy-x86_64-pc-windows-msvc.zip со страницы релизов GitHub (rtk-ai/rtk) и распакуйте в папку (например, C:\\Tools\\rtk).",
+  "Добавьте папку в PATH (Параметры системы → Переменные среды → Path) или указывайте полный путь.",
+  "Проверьте запуск: rtk --help (или rtk --version) в командной строке/PowerShell.",
+  "Настройте интеграцию с вашим агентом по инструкции из README: как правило, rtk используется как обёртка для команд (например, rtk ls, rtk git status) или указывается как MCP/прокси.",
+  "Запустите ИИ-агента (Claude Code/Codex и т.п.) с настроенным прокси и сравните расход токенов/счёт за сессию.",
+  "Для отладки проверьте журнал/вывод rtk (ключи --verbose/--log по документации).",
+  "Обновляйте: скачайте новый архив релиза и замените бинарник (конфигурация остаётся)."
+ ],
+ "es": "Rtk: CLI proxy cutting LLM token consumption by 60–90% on dev commands",
+ "ef": [
+  "Rtk (rtk-ai/rtk) is an open-source console proxy (Rust, single dependency-free binary) that reduces LLM token consumption by 60–90% on typical dev commands. It sits between your AI agent (Claude Code, Codex, etc.) and the terminal/files and gives the model compressed/structured info instead of raw output.",
+  "The idea: ls/git status/grep/file reads return lots of noise that eats context. Rtk filters and summarises output (file lists, diffs, search results) keeping the essence, cutting token bills and letting the agent work with more code in one context window.",
+  "Rtk is free (open source), runs on Windows 7–11 x64 (rtk-proxy-x86_64-pc-windows-msvc.zip), Linux and macOS. Useful for developers using AI agents to save context and money; setup means wiring rtk as a command wrapper/proxy for the agent (see README). Needs your LLM API keys."
+ ],
+ "eg": [
+  "Download rtk-proxy-x86_64-pc-windows-msvc.zip from GitHub releases (rtk-ai/rtk) and unpack it (e.g. C:\\Tools\\rtk).",
+  "Add the folder to PATH or use the full path.",
+  "Check it runs: rtk --help (or rtk --version) in cmd/PowerShell.",
+  "Set up integration with your agent per the README: rtk is used as a command wrapper (e.g. rtk ls, rtk git status) or as a proxy.",
+  "Start your AI agent (Claude Code/Codex) with the proxy configured and compare token usage/bill for a session.",
+  "For debugging check rtk output/logs (--verbose/--log per docs).",
+  "To update, download the new release archive and replace the binary (config stays)."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "32 МБ",
+  "disk": "30 МБ свободного места",
+  "extra": "Не требует установки и прав администратора; ИИ-агент (Claude Code/Codex и др.) и API-ключи LLM; интернет",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "32 MB",
+  "diskEn": "30 MB free space",
+  "extraEn": "No installation or admin rights; AI agent (Claude Code/Codex etc.) and LLM API keys; internet"
+ },
+ "shot": {"action": "keep"}
+},
+"314": {
+ "s": "FlClash: простой кроссплатформенный клиент Clash/Mihomo на Flutter",
+ "f": [
+  "FlClash — бесплатный кроссплатформенный клиент прокси с открытым кодом на основе ClashMeta (Mihomo). Он позиционируется как простой и удобный, без рекламы: загрузка подписок, список серверов с задержками, автовыбор узла, режимы правил/глобальный/прямой, системный прокси и TUN-режим.",
+  "Интерфейс на Flutter (Material 3) с тёмной/светлой темой; поддерживаются профили, переключение конфигураций, статистика трафика, виджеты, уведомления, а также работа на Windows, macOS, Linux, Android и iOS с единым стилем. Ядро Mihomo обеспечивает современные протоколы (VMess/VLESS/Trojan/Hysteria2/TUIC и др.).",
+  "FlClash бесплатен (GPL-3.0), работает на Windows 10/11 x64 (установщик ~36 МБ). Требует валидную подписку/конфиг легального провайдера и интернет; соблюдайте законы. Удобен новичкам из-за простого интерфейса: минимум настроек — загрузил подписку, включил системный прокси/TUN и выбрал узел."
+ ],
+ "g": [
+  "Скачайте FlClash-0.9.7-windows-amd64-setup.exe со страницы релизов GitHub (concord-net/FlClash) и установите.",
+  "Запустите приложение; при первом запуске примите запрос на права/службу (для TUN).",
+  "Откройте раздел «Профили» → «+» → «Импорт из URL»: вставьте ссылку подписки (или импортируйте файл).",
+  "Нажмите на профиль, чтобы активировать его; перейдите в «Прокси/Прокси-группы».",
+  "Выберите узел или «Авто»; нажмите «Проверить задержку» (значок скорости).",
+  "На главной включите «Системный прокси» или «TUN-режим» (VPN-значок) и режим «Правила»/«Глобальный».",
+  "В настройках включите автозапуск и обновление подписок; проверьте IP на сайте провайдера."
+ ],
+ "es": "FlClash: simple cross-platform Clash/Mihomo client built with Flutter",
+ "ef": [
+  "FlClash is a free open-source cross-platform proxy client based on ClashMeta (Mihomo). It aims to be simple and ad-free: subscription import, server list with latency, auto node selection, rule/global/direct modes, system proxy and TUN mode.",
+  "A Material 3 Flutter UI with dark/light themes; supports profiles, config switching, traffic stats, widgets, notifications and works on Windows, macOS, Linux, Android and iOS with a unified look. The Mihomo core supports modern protocols (VMess/VLESS/Trojan/Hysteria2/TUIC etc.).",
+  "FlClash is free (GPL-3.0), runs on Windows 10/11 x64. It needs a valid subscription/config from a legal provider and internet; obey laws. Beginner-friendly: import a subscription, enable system proxy/TUN, pick a node."
+ ],
+ "eg": [
+  "Download FlClash-0.9.7-windows-amd64-setup.exe from GitHub releases (concord-net/FlClash) and install it.",
+  "Launch it; accept the admin/service prompt on first run (TUN).",
+  "Open Profiles → + → Import from URL: paste the subscription link (or import a file).",
+  "Click the profile to activate it; go to Proxies/Proxy groups.",
+  "Pick a node or Auto; press Check latency (speed icon).",
+  "On the main screen enable System Proxy or TUN mode and Rules/Global mode.",
+  "In settings enable autostart and subscription updates; verify your IP at the provider."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ",
+  "disk": "120 МБ свободного места",
+  "extra": "Права администратора для TUN-режима; валидная подписка/конфиг; интернет; соблюдайте законодательство",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB",
+  "diskEn": "120 MB free space",
+  "extraEn": "Administrator rights for TUN mode; valid subscription/config; internet; obey the law"
+ },
+ "shot": {"action": "keep"}
+},
+"315": {
+ "s": "Win11Debloat: PowerShell-скрипт для очистки Windows 10/11 от лишнего ПО, телеметрии и рекламы",
+ "f": [
+  "Win11Debloat (Raphire) — бесплатный лёгкий скрипт на PowerShell для «разгрузки» и настройки Windows 10/11. Он удаляет предустановленные приложения (Bing News, Xbox-приложения по выбору, Copilot, Clipchamp и др.), отключает телеметрию, рекламные и рекомендательные уведомления, виджеты, Bing-поиск в меню «Пуск», рекламу в Проводнике и блокировке экрана, а также может отключить персонализацию рекламы и другую фоновую активность.",
+  "Скрипт имеет интерактивное меню (и поддержку параметров) с выбором действий, режим «Default» и «Custom», возможность применить только к текущему пользователю или ко всем, создать точку восстановления, а также применить изменения к настройкам Проводника и панели задач (расположение кнопки «Пуск», скрытие поиска, виджетов,Chat и т.п.).",
+  "Win11Debloat бесплатен (MIT), работает на Windows 10/11 (PowerShell 5.1+, нужен запуск от администратора). Полезен после чистой установки Windows для мастерской/сервера/домашнего ПК, чтобы убрать лишнюю нагрузку и рекламу; перед запуском создайте точку восстановления, а изменения можно откатить (скрипт имеет опцию revert)."
+ ],
+ "g": [
+  "Скачайте Win11Debloat.zip со страницы релизов GitHub (Raphire/Win11Debloat) и распакуйте в папку.",
+  "Откройте PowerShell от имени администратора в папке скрипта (или щёлкните Install.cmd/Launch Win11Debloat).",
+  "Разрешите выполнение скриптов, если нужно: Set-ExecutionPolicy Bypass -Scope Process -Force.",
+  "Запустите: .\\Win11Debloat.ps1 — появится интерактивное меню.",
+  "Сначала нажмите «Create System Restore Point» (создать точку восстановления).",
+  "Выберите «Default (recommended)» или «Custom»; в Custom отметьте нужные приложения/настройки (Apps, Telemetry, Explorer, Taskbar).",
+  "Подтвердите «Yes» и дождитесь завершения; перезапустите ПК. Для отката используйте опцию «Revert changes» (или восстановите точку)."
+ ],
+ "es": "Win11Debloat: PowerShell script to clean Windows 10/11 of bloat, telemetry and ads",
+ "ef": [
+  "Win11Debloat (Raphire) is a free lightweight PowerShell script to declutter and tune Windows 10/11. It removes preinstalled apps (Bing News, Copilot, Clipchamp, selected Xbox apps etc.), disables telemetry, ads and suggestions, widgets, Bing search in Start, File Explorer and lock screen ads, and personalisation tracking.",
+  "It has an interactive menu and parameters with Default and Custom modes, current user or all users options, a restore point, and Explorer/taskbar tweaks (Start button position, hide search/widgets/Chat).",
+  "Win11Debloat is free (MIT), runs on Windows 10/11 (PowerShell 5.1+, admin needed). Useful after a clean Windows install for a workshop/server/home PC to cut bloat and ads; create a restore point first, changes can be reverted."
+ ],
+ "eg": [
+  "Download Win11Debloat.zip from GitHub releases (Raphire/Win11Debloat) and unpack it.",
+  "Open PowerShell as administrator in the script folder (or run Install.cmd/Launch Win11Debloat).",
+  "If needed allow script execution: Set-ExecutionPolicy Bypass -Scope Process -Force.",
+  "Run: .\\Win11Debloat.ps1 — the interactive menu appears.",
+  "First press Create System Restore Point.",
+  "Choose Default (recommended) or Custom; in Custom tick apps/settings (Apps, Telemetry, Explorer, Taskbar).",
+  "Confirm Yes and wait; reboot. To undo use Revert changes (or restore the point)."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ",
+  "disk": "5 МБ свободного места + место под точку восстановления",
+  "extra": "PowerShell 5.1+; права администратора; точка восстановления/резервная копия до запуска; интернет не требуется (скрипт офлайн)",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB",
+  "diskEn": "5 MB free space + restore point space",
+  "extraEn": "PowerShell 5.1+; administrator rights; restore point/backup first; no internet needed (offline script)"
+ },
+ "shot": {"action": "keep"}
+},
+"316": {
+ "s": "Traefik: облачный обратный прокси и балансировщик с автоматическим SSL",
+ "f": [
+  "Traefik — бесплатный обратный прокси и балансировщик нагрузки с открытым кодом (Go), ориентированный на контейнеры и микросервисы. Он автоматически обнаруживает сервисы (Docker, Kubernetes, файлы/consul/etcd) и маршрутизирует трафик по правилам (Host, Path, Header, IP) без ручного перезапуска конфигурации.",
+  "Traefik умеет автоматически получать TLS-сертификаты Let's Encrypt (ACME), делать балансировку (round-robin, sticky, health checks), поддерживать HTTP/2/HTTP/3, WebSocket, middleware (basic auth, redirect, rate limit, headers, strip prefix), а также предоставляет веб-дашборд и API, метрики Prometheus и трассировку.",
+  "Traefik бесплатен (MIT), работает на Windows 7–11 x64/x86 (traefik_*_windows_amd64.zip — как консольный сервис/процесс), Linux/macOS. В мастерской/инфраструктуре полезен как единая точка входа для веб-сервисов (каталог, панели, API) с HTTPS и маршрутизацией по доменам; требует понимания YAML/TOML/лейблов и открытых портов 80/443."
+ ],
+ "g": [
+  "Скачайте traefik_v3.8.3_windows_amd64.zip со страницы релизов GitHub (traefik/traefik) и распакуйте (traefik.exe).",
+  "Создайте конфигурацию traefik.yml (static): entryPoints (web :80, websecure :443), providers (file/docker), certificatesResolvers (ACME) при необходимости.",
+  "Создайте файл динамической конфигурации (или используйте лейблы Docker) с роутерами и сервисами: http.routers.myapp.rule = Host(`app.example.com`), service.url = http://127.0.0.1:8080.",
+  "Запустите: traefik.exe --configFile=traefik.yml (для отладки добавьте --log.level=DEBUG).",
+  "Откройте дашборд (если включён api.insecure или через роутер api@internal) и проверьте маршруты/сервисы.",
+  "Проверьте доступ к app.example.com — трафик пойдёт на внутренний сервис; сертификат Let's Encrypt выпустится автоматически (DNS/80 порт должны быть доступны).",
+  "Для установки как службы используйте NSSM/планировщик; логи смотрите в консоли или файле (--accesslog.filePath)."
+ ],
+ "es": "Traefik: cloud-native reverse proxy and load balancer with automatic SSL",
+ "ef": [
+  "Traefik is a free open-source reverse proxy and load balancer (Go) for containers and microservices. It auto-discovers services (Docker, Kubernetes, files/consul/etcd) and routes traffic by rules (Host, Path, Header, IP) without manual restarts.",
+  "Traefik obtains TLS certificates from Let's Encrypt (ACME) automatically, balances load (round-robin, sticky, health checks), supports HTTP/2/HTTP/3, WebSocket, middleware (basic auth, redirect, rate limit, headers, strip prefix), plus a web dashboard/API, Prometheus metrics and tracing.",
+  "Traefik is free (MIT), runs on Windows 7–11 x64/x86 (console service), Linux/macOS. Useful as a single entry point for web services (catalog, panels, APIs) with HTTPS and domain routing; requires YAML/TOML/labels knowledge and open ports 80/443."
+ ],
+ "eg": [
+  "Download traefik_v3.8.3_windows_amd64.zip from GitHub releases (traefik/traefik) and unpack it (traefik.exe).",
+  "Create traefik.yml (static): entryPoints (web :80, websecure :443), providers (file/docker), certificatesResolvers (ACME) if needed.",
+  "Create a dynamic config (or Docker labels) with routers/services: http.routers.myapp.rule = Host(`app.example.com`), service.url = http://127.0.0.1:8080.",
+  "Run: traefik.exe --configFile=traefik.yml (add --log.level=DEBUG for debugging).",
+  "Open the dashboard (if api.insecure is enabled or via api@internal router) and check routers/services.",
+  "Test app.example.com — traffic reaches the internal service; Let's Encrypt certificate issues automatically (DNS/port 80 reachable).",
+  "Install as a service via NSSM/Task Scheduler; check logs in console or --accesslog.filePath."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ",
+  "disk": "50 МБ свободного места",
+  "extra": "Открытые порты 80/443; домены с DNS на сервер; права администратора для службы/портов <1024; не требует установщика",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB",
+  "diskEn": "50 MB free space",
+  "extraEn": "Open ports 80/443; domains pointing to the server; admin rights for service/ports <1024; no installer"
+ },
+ "shot": {"action": "keep"}
+},
+"317": {
+ "s": "MarkText: лёгкий Markdown-редактор с живым предпросмотром и фокус-режимом",
+ "f": [
+  "MarkText — бесплатный редактор Markdown с открытым кодом для Windows/Linux/macOS. Он предлагает режим «What You See Is What You Get» (предпросмотр в реальном времени), поддержку CommonMark/GFM (таблицы, списки задач, код, сноски, формулы KaTeX), подсветку кода, диаграммы Mermaid и PlantUML, режим исходного кода и фокус-режим.",
+  "Редактор умеет работать с несколькими вкладками, экспортировать в HTML/PDF (через печать), вставлять изображения (локально/копированием), поддерживать темы (Cadmium Light, Dark, Graphite, Material Dark и др.), настраиваемые шрифты/размеры, поиск/замену, автодополнение и типографику Markdown.",
+  "MarkText бесплатен (MIT), работает на Windows 7–11 x64 (≈150 МБ установщик), portable-версия также доступна. Полезен для написания инструкций, документации, README и статей в Markdown с удобным визуальным редактированием и быстрым экспортом; не требует аккаунтов и облака."
+ ],
+ "g": [
+  "Скачайте marktext-win-x64-0.24.0-setup.exe с официального сайта (marktext.app) или GitHub (marktext/marktext) и установите.",
+  "Запустите MarkText; создайте документ: «File → New Tab» (Ctrl+T) или откройте .md файл (Ctrl+O).",
+  "Пишите в режиме WYSIWYG: заголовки — # , списки — - , код — ``` ; предпросмотр отображается сразу.",
+  "Переключитесь в режим исходника: «View → Source Code Mode» (Ctrl+E).",
+  "Настройте тему/шрифты: «View → Themes», «File → Preferences → Editor».",
+  "Для экспорта: «File → Export → HTML/PDF» (или Ctrl+Shift+E при наличии).",
+  "Для вставки изображения перетащите файл в документ; путь к папке изображений настройте в Preferences → Image."
+ ],
+ "es": "MarkText: lightweight Markdown editor with live preview and focus mode",
+ "ef": [
+  "MarkText is a free open-source Markdown editor for Windows/Linux/macOS. It offers WYSIWYG live preview, CommonMark/GFM (tables, task lists, code, footnotes, KaTeX math), code highlighting, Mermaid and PlantUML diagrams, source mode and focus mode.",
+  "The editor supports multiple tabs, export to HTML/PDF (via print), image insertion, themes (Cadmium Light, Dark, Graphite, Material Dark), custom fonts, find/replace, autocomplete and Markdown typography.",
+  "MarkText is free (MIT), runs on Windows 7–11 x64 (~150 MB installer), with a portable build too. Useful for writing instructions, docs, README and articles in Markdown with visual editing and quick export; no accounts or cloud."
+ ],
+ "eg": [
+  "Download marktext-win-x64-0.24.0-setup.exe from the official site (marktext.app) or GitHub (marktext/marktext) and install it.",
+  "Launch MarkText; create a document: File → New Tab (Ctrl+T) or open a .md file (Ctrl+O).",
+  "Write in WYSIWYG: headings #, lists -, code ``` ; the preview updates live.",
+  "Switch to source: View → Source Code Mode (Ctrl+E).",
+  "Set theme/fonts: View → Themes, File → Preferences → Editor.",
+  "Export: File → Export → HTML/PDF (or Ctrl+Shift+E).",
+  "Drag an image into the document; set the image folder in Preferences → Image."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "512 МБ (рекомендуется 1 ГБ)",
+  "disk": "400 МБ свободного места",
+  "extra": "Electron встроен; права администратора для установки; интернет не требуется (экспорт PDF через встроенный принтер)",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "512 MB (1 GB recommended)",
+  "diskEn": "400 MB free space",
+  "extraEn": "Electron bundled; administrator rights for setup; no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"318": {
+ "s": "Pake: превращение любого сайта в лёгкое настольное приложение одной командой",
+ "f": [
+  "Pake (tw93/Pake) — бесплатный инструмент с открытым кодом (Rust/Tauri), который превращает любую веб-страницу в лёгкое настольное приложение для Windows, macOS и Linux. В отличие от Electron-приложений, Pake-приложения используют системный WebView (WebView2/WebKit), поэтому весят в разы меньше и потребляют меньше памяти.",
+  "Pake умеет: убрать лишние элементы страницы (скрыть рекламу/шапку), добавить мини-режим/прозрачность, системные уведомления, горячие клавиши, трей, закрепление поверх окон, обращение к странице по умолчанию, а также несколько профилей и собственную иконку. Готовые примеры — ChatGPT, DeepL, Twitter/X, YouTube Music и др. (можно собрать свою команду pake).",
+  "Pake бесплатен (MIT), работает на Windows 7–11 x64 (нужен WebView2; готовые .msi/.exe выложены на GitHub). Полезен для быстрого доступа к веб-сервисам как к отдельным приложениям без вкладок браузера: панели диагностики, сервисы документации, ИИ-чаты. Установка не требует прав администратора при использовании portable-сборки."
+ ],
+ "g": [
+  "Вариант 1 (готовое приложение): скачайте нужный .msi/.exe со страницы релизов GitHub (tw93/Pake) и установите.",
+  "Вариант 2 (своё): установите Rust/Node.js и выполните: pnpm i -g pake-cli, затем pake <URL> --name MyApp.",
+  "Запустите приложение и войдите в веб-сервис (для сайтов вроде ChatGPT/DeepL — авторизация сохранится в WebView).",
+  "Настройте окно: мини-режим/всегда поверх окон/прозрачность — из меню приложения или горячими клавишами (см. документацию).",
+  "Добавьте страницу в системный трей и закрепите на панели задач (правый клик по значку).",
+  "Для скрытия элементов сайта используйте команду с параметром --hide или CSS-инъекцию (см. README).",
+  "Обновление: скачайте новый релиз или пересоберите pake с той же командой."
+ ],
+ "es": "Pake: turning any website into a lightweight desktop app with one command",
+ "ef": [
+  "Pake (tw93/Pake) is a free open-source tool (Rust/Tauri) that turns any web page into a lightweight desktop app for Windows, macOS and Linux. Unlike Electron apps, Pake apps use the system WebView (WebView2/WebKit), so they are much smaller and use less RAM.",
+  "Pake can hide page elements (ads/header), add mini mode/transparency, system notifications, hotkeys, tray, always-on-top, multiple profiles and a custom icon. Ready examples: ChatGPT, DeepL, Twitter/X, YouTube Music and more (or build your own with pake).",
+  "Pake is free (MIT), runs on Windows 7–11 x64 (needs WebView2; ready .msi/.exe on GitHub). Useful for web services as standalone apps without browser tabs: diagnostics panels, docs, AI chats."
+ ],
+ "eg": [
+  "Option 1 (ready app): download the desired .msi/.exe from GitHub releases (tw93/Pake) and install.",
+  "Option 2 (custom): install Rust/Node.js and run pnpm i -g pake-cli, then pake <URL> --name MyApp.",
+  "Launch the app and sign in (for ChatGPT/DeepL logins persist in WebView).",
+  "Adjust the window: mini mode/always on top/transparency from the app menu or hotkeys (see docs).",
+  "Add the page to the system tray and pin on the taskbar (right-click the icon).",
+  "To hide site elements use --hide or CSS injection (see README).",
+  "Update: download a new release or rebuild pake with the same command."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11 (для WebView2 — Windows 10+ рекомендуется)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ",
+  "disk": "30–100 МБ свободного места (зависит от WebView2)",
+  "extra": "WebView2 Runtime (в Windows 10/11 или отдельно); для сборки — Node.js/Rust/Visual Studio Build Tools; готовые сборки не требуют компилятора",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB",
+  "diskEn": "30–100 MB free space (depends on WebView2)",
+  "extraEn": "WebView2 Runtime (Win10/11 or separately); building needs Node.js/Rust/VS Build Tools; ready builds need no compiler"
+ },
+ "shot": {"action": "keep"}
+},
+"319": {
+ "s": "ImHex: hex-редактор для реверс-инжиниринга с паттернами и подсветкой структур",
+ "f": [
+  "ImHex (WerWolv) — бесплатный hex-редактор с открытым кодом, созданный для реверс-инжиниринга и анализа бинарных файлов. Он показывает данные в hex + представлении (текст/декодирование), поддерживает паттерны (ImHex Pattern Language) для разбора структур (заголовки файлов, таблицы, байтовые поля) с подсветкой и наложением поверх дампа.",
+  "ImHex умеет: несколько вкладок и файлов, отображение энтропии/гистограммы, поиск и «goto» по смещению, закладки, выбор кодировок, плагины (дизассемблер, декомпилятор, калькулятор, diff, YARA-подобные), встроенный редактор паттернов и поддержку больших файлов (mmap — без загрузки в память).",
+  "ImHex бесплатен (LGPL-2.1), работает на Windows 7–11 x64 (≈40 МБ MSI), Linux/macOS. Полезен при анализе прошивок, дампов памяти, файлов драйверов/адаптеров, форматов данных и отладке бинарников: паттерны позволяют быстро увидеть структуру (заголовки, поля, размеры) и находить нужные байты."
+ ],
+ "g": [
+  "Скачайте imhex-1.38.1-Windows-x86_64.msi со страницы релизов GitHub (WerWolv/ImHex) и установите (или распакуйте portable).",
+  "Запустите ImHex; откройте файл: «File → Open File» (Ctrl+O) или перетащите файл в окно.",
+  "Изучите данные: в hex-области — байты, рядом — представление текста; «View → Data Inspector» покажет типы по текущему смещению.",
+  "Перейдите по смещению: Ctrl+G (Go to) — введите 0x400 и нажмите Enter.",
+  "Поиск: Ctrl+F — строка hex (48 65 6C 6C 6F) или текст; «Search → Find».",
+  "Для разбора структуры: «File → Load Pattern» — выберите/создайте .hexpat (Pattern Editor: View → Pattern Editor) и загрузите — поля подсветятся.",
+  "Сохраните изменения после правки: Ctrl+S; для сравнения файлов используйте плагин Diff (Plugins → Diff)."
+ ],
+ "es": "ImHex: hex editor for reverse engineering with patterns and structure highlighting",
+ "ef": [
+  "ImHex (WerWolv) is a free open-source hex editor built for reverse engineering and binary analysis. It shows hex + decoded views and supports patterns (ImHex Pattern Language) to parse structures (headers, tables, byte fields) with highlighting over the dump.",
+  "ImHex offers tabs and multiple files, entropy/histogram views, search and goto offset, bookmarks, encodings, plugins (disassembler, decompiler, calculator, diff, YARA-like), a built-in pattern editor and large file support (mmap).",
+  "ImHex is free (LGPL-2.1), runs on Windows 7–11 x64 (~40 MB MSI), Linux/macOS. Useful for analysing firmware, memory dumps, driver/adapter binaries and data formats: patterns reveal structure (headers, fields, sizes) and help find bytes."
+ ],
+ "eg": [
+  "Download imhex-1.38.1-Windows-x86_64.msi from GitHub releases (WerWolv/ImHex) and install it (or unpack portable).",
+  "Launch ImHex; open a file: File → Open File (Ctrl+O) or drag it in.",
+  "Study the data: hex bytes with the text view; View → Data Inspector shows types at the cursor.",
+  "Go to offset: Ctrl+G, type 0x400 and press Enter.",
+  "Search: Ctrl+F — hex bytes (48 65 6C 6C 6F) or text; Search → Find.",
+  "To parse a structure: File → Load Pattern — pick/create .hexpat (Pattern Editor: View → Pattern Editor) and load it.",
+  "Save edits with Ctrl+S; compare files with the Diff plugin (Plugins → Diff)."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64",
+  "cpu": "4-ядерный 1,8 ГГц и выше (рекомендуется)",
+  "ram": "2 ГБ (рекомендуется 4 ГБ для больших файлов)",
+  "disk": "200 МБ свободного места",
+  "extra": "OpenGL 3.3+ видеокарта (ImHex использует GLFW/ImGui); Visual C++ 2015-2022; права администратора для MSI",
+  "cpuEn": "Quad-core 1.8 GHz or faster (recommended)",
+  "ramEn": "2 GB (4 GB recommended for large files)",
+  "diskEn": "200 MB free space",
+  "extraEn": "OpenGL 3.3+ GPU (GLFW/ImGui); Visual C++ 2015-2022; administrator rights for MSI"
+ },
+ "shot": {"action": "keep"}
+},
+"320": {
+ "s": "ChatGPT Desktop (lencx): настольное приложение-обёртка для ChatGPT с горячими клавишами",
+ "f": [
+  "ChatGPT Desktop (lencx/ChatGPT) — бесплатная настольная обёртка с открытым кодом для веб-сервиса ChatGPT. Она открывает сервис в отдельном окне на базе Tauri/WebView, поддерживает системные горячие клавиши (быстрый вызов окна), режим «всегда поверх окон», трей, экспорт чатов, тёмную тему и настройки шрифта/масштаба.",
+  "В приложении можно: переключаться между моделями/чатами в веб-интерфейсе, копировать Markdown и код, сохранять историю, закреплять окно поверх других приложений (удобно при работе с кодом/документацией), использовать прокси и собственные настройки WebView. Это не отдельный API-клиент, а удобное окно для сайта chat.openai.com/chatgpt.com.",
+  "ChatGPT Desktop бесплатен (AGPL-3.0), работает на Windows 7–11 x64 (≈6 МБ MSI, требует WebView2), macOS и Linux. Требует интернета и аккаунта OpenAI (доступность зависит от региона); соблюдайте условия OpenAI. Удобен для быстрого доступа к ИИ-помощи при написании описаний, инструкций и кода без постоянно открытой вкладки браузера."
+ ],
+ "g": [
+  "Скачайте ChatGPT_1.1.0_windows_x86_64.msi со страницы релизов GitHub (lencx/ChatGPT) и установите.",
+  "Запустите приложение; при первом запуске войдите в аккаунт OpenAI (или войдите через браузер, если требуется).",
+  "Выберите модель в веб-интерфейсе (GPT-4o/mini и др. — зависит от вашего тарифа).",
+  "Настройте горячие клавиши/трей: правый клик по значку → «Settings» (Hotkeys, Always on top, Theme).",
+  "Включите «Always on Top» (закрепление поверх окон) для работы рядом с документацией.",
+  "Для сохранения/экспорта чата используйте меню приложения или кнопку в интерфейсе ChatGPT (Share/Export).",
+  "Если приложение не загружает сайт — проверьте WebView2 Runtime (Microsoft Edge WebView2) и настройки прокси/сети."
+ ],
+ "es": "ChatGPT Desktop (lencx): desktop wrapper for ChatGPT with hotkeys",
+ "ef": [
+  "ChatGPT Desktop (lencx/ChatGPT) is a free open-source desktop wrapper for the ChatGPT web service. It opens the service in its own Tauri/WebView window and supports global hotkeys (quick open), always-on-top, tray, chat export, dark theme and font/zoom settings.",
+  "You can switch models/chats in the web UI, copy Markdown and code, keep history, pin the window over other apps (handy next to code/docs), use a proxy and WebView options. It is not a separate API client but a convenient window for chat.openai.com/chatgpt.com.",
+  "ChatGPT Desktop is free (AGPL-3.0), runs on Windows 7–11 x64 (~6 MB MSI, needs WebView2), macOS and Linux. Needs internet and an OpenAI account (availability depends on region); obey OpenAI terms. Convenient for quick AI help with descriptions, manuals and code without a browser tab."
+ ],
+ "eg": [
+  "Download ChatGPT_1.1.0_windows_x86_64.msi from GitHub releases (lencx/ChatGPT) and install it.",
+  "Launch the app and sign in to your OpenAI account on first run.",
+  "Pick a model in the web UI (GPT-4o/mini etc. — depends on your plan).",
+  "Configure hotkeys/tray: right-click the icon → Settings (Hotkeys, Always on top, Theme).",
+  "Enable Always on Top to keep the window over other apps.",
+  "Use the app menu or ChatGPT Share/Export to save chats.",
+  "If the site does not load, check WebView2 Runtime and proxy/network settings."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11 (WebView2 requires Windows 10+ for full support)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (рекомендуется 1 ГБ)",
+  "disk": "60 МБ свободного места",
+  "extra": "WebView2 Runtime; интернет; аккаунт OpenAI; права администратора для MSI",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (1 GB recommended)",
+  "diskEn": "60 MB free space",
+  "extraEn": "WebView2 Runtime; internet; OpenAI account; administrator rights for MSI"
+ },
+ "shot": {"action": "keep"}
+}
+}

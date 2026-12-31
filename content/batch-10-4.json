@@ -1,0 +1,360 @@
+{
+"995": {
+ "s": "ImPlay: открытый кроссплатформенный медиаплеер для рабочего стола (GPL-2.0, C++) на базе mpv и Dear ImGui — почти все возможности mpv (аппаратное декодирование GPU, Lua- и JavaScript-скрипты, пользовательские скрипты и конфиги, экранный контроллер OSC, скриншоты, просмотр изображений) плюс графический интерфейс: контекстное меню, палитра команд, быстрые настройки с плейлистом, главами, выбором аудио, видео и субтитров и эквалайзером, открытие DVD, Blu-ray и ISO, встроенная консоль и просмотр свойств mpv; MSI 56,6 МБ для Windows x64",
+ "f": [
+  "ImPlay (tsl0922/ImPlay) — кроссплатформенный медиаплеер для рабочего стола, построенный на mpv и Dear ImGui. Автор ставит целью совместимость с mpv: почти все возможности из руководства mpv в ImPlay уже есть или запланированы. Лицензия GPL-2.0, исходники на C++ собираются через CMake (инструкция — в вики репозитория, раздел Compiling).",
+  "Что внутри (по README): основа mpv даёт аппаратное декодирование GPU, качественный видеовыход, скриптинг на Lua и JavaScript, поддержку пользовательских скриптов и конфигов mpv, управление с клавиатуры и мыши, экранный контроллер OSC (совместим с популярными скриптами mpv-osc-modern и thumbfast), снимки экрана и режим просмотра изображений. Графический интерфейс на ImGui добавляет контекстное меню с частыми командами, палитру команд для быстрого поиска команд и клавиш, представление быстрых настроек с менеджером плейлиста и глав, выбором аудио, видео и субтитров и эквалайзером, диалог открытия файлов и папок, открытие из буфера обмена, DVD, Blu-ray и ISO-образов, тени и скругление элементов интерфейса. Из приятных мелочей — режим одного экземпляра, воспроизведение последнего файла в простое по пробелу и список недавних файлов.",
+  "Для разработчиков скриптов есть визуальный просмотр внутренних свойств mpv, консоль с автодополнением и историей, цветной журнал mpv с фильтрами. Сборки выходят для Windows (MSI и zip), Linux (AppImage, deb) и macOS (dmg): в релизе 1.5.1 это ImPlay-1.5.1-win64.msi (56,6 МБ, ссылка в каталоге) и ImPlay-1.5.1-win64.zip (56,4 МБ). В основе — mpv, Dear ImGui, GLFW, glad, stb_image, fmt, nlohmann json, libromfs, nativefiledialog и другие открытые библиотеки; интерфейс на английском."
+ ],
+ "g": [
+  "Скачайте ImPlay-1.5.1-win64.msi (или переносной ImPlay-1.5.1-win64.zip) со страницы релизов tsl0922/ImPlay.",
+  "Установите программу или распакуйте архив; на системе нужен видеодрайвер с поддержкой OpenGL.",
+  "Откройте файл через диалог или контекстное меню и начните воспроизведение; палитра команд ищет любые команды и назначенные клавиши.",
+  "В разделе быстрых настроек управляйте плейлистом и главами, выбирайте дорожки аудио, видео и субтитров, настраивайте эквалайзер.",
+  "Открывайте из буфера обмена ссылки или пути, а также DVD, Blu-ray и ISO-образы прямо из меню.",
+  "Включите режим одного экземпляра и воспроизведение последнего файла по пробелу, если любите ставить очередь в простое.",
+  "Для тонкой настройки подложите скрипты и конфиги mpv (Lua и JavaScript) и пользуйтесь встроенной консолью и просмотром свойств для отладки."
+ ],
+ "es": "ImPlay: an open-source cross-platform desktop media player (GPL-2.0, C++) built on mpv and Dear ImGui — nearly all mpv features (GPU video decoding, Lua and JavaScript scripting, user scripts and configs, on-screen controller OSC, screenshots, image viewing) plus a graphical UI: context menu, command palette, quick settings with playlist, chapters, audio/video/subtitle selection and equaliser, opening DVDs, Blu-rays and ISO images, a built-in console and an mpv property viewer; a 56.6 MB MSI for Windows x64",
+ "ef": [
+  "ImPlay (tsl0922/ImPlay) is a cross-platform desktop media player built on top of mpv and Dear ImGui. The author aims for mpv compatibility: almost all mpv manual features are available in ImPlay already or planned. GPL-2.0 licence, the C++ sources build with CMake (see the Compiling page in the repository wiki).",
+  "What is inside (per README): the mpv core provides GPU video decoding, high-quality video output, Lua and JavaScript scripting, mpv user scripts and config files, keyboard and mouse control, the on-screen controller OSC (compatible with popular scripts such as mpv-osc-modern and thumbfast), video screenshots and image viewing. The ImGui interface adds a context menu with common commands, a command palette to search commands and keys, a quick settings view with a playlist and chapter manager, audio/video/subtitle selection and an equaliser, an open dialog for files and folders, opening from clipboard, DVD, Blu-ray and ISO images, plus interface shadows and rounding. Nice touches include single instance mode, playing the last file on idle with Space and a recently opened files list.",
+  "For script developers there is a visual view of mpv's internal properties, a console with completion and history, and a colourful mpv log view with filters. Builds ship for Windows (MSI and zip), Linux (AppImage, deb) and macOS (dmg): release 1.5.1 offers ImPlay-1.5.1-win64.msi (56.6 MB, the catalogue link) and ImPlay-1.5.1-win64.zip (56.4 MB). Under the hood: mpv, Dear ImGui, GLFW, glad, stb_image, fmt, nlohmann json, libromfs, nativefiledialog and other open libraries; the UI is in English."
+ ],
+ "eg": [
+  "Download ImPlay-1.5.1-win64.msi (or the portable ImPlay-1.5.1-win64.zip) from the tsl0922/ImPlay releases page.",
+  "Install the app or unpack the archive; the system needs a graphics driver with OpenGL support.",
+  "Open a file via the dialog or context menu and start playback; the command palette finds any command and assigned key.",
+  "Use the quick settings view to manage the playlist and chapters, pick audio, video and subtitle tracks and adjust the equaliser.",
+  "Open links or paths from the clipboard and play DVD, Blu-ray and ISO images straight from the menu.",
+  "Enable single instance mode and Space to play the last file on idle if you like to queue things up while away.",
+  "For deep tuning drop in mpv scripts and configs (Lua and JavaScript) and use the built-in console and property viewer for debugging."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 x64 (также Linux, macOS)",
+  "bit": "x64",
+  "cpu": "Любой x64",
+  "ram": "2 ГБ",
+  "disk": "Около 200 МБ",
+  "extra": "Графический драйвер с OpenGL; аппаратное декодирование — по возможностям GPU; интерфейс английский",
+  "cpuEn": "Any x64",
+  "ramEn": "2 GB",
+  "diskEn": "About 200 MB",
+  "extraEn": "OpenGL-capable graphics driver; hardware decoding depends on the GPU; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"996": {
+ "s": "Heronite: быстрый нативный лаунчер игр для Windows и Linux (GPL-3.0, Rust + GPUI) — собирает в одну коллекцию игры Steam, Epic Games, GOG, Amazon Games, itch.io, Xbox и PC Game Pass, Battle.net, EA app, Ubisoft Connect, Rockstar, эмуляторы и порты; импорт из Heroic, Lutris, Bottles, Playnite; статистика, журнал, достижения, бэкапы сохранений (Ludusavi), синхронизация через rclone, режим консоли, оверлей, 9 языков интерфейса, включая русский; около 150 МБ памяти в простое; установщик x64 28,7 МБ",
+ "f": [
+  "Heronite (RafaelGoulartB/Heronite) — быстрый и красивый лаунчер игр для Windows и Linux, написанный на Rust (фреймворк GPUI). Он собирает игру из Steam, Epic Games, GOG, Amazon Games, itch.io, Xbox и PC Game Pass, Battle.net, EA app, Ubisoft Connect и Rockstar Games, а также эмулируемые, нативные для Linux и Windows-игры в единую коллекцию. Лицензия GPL-3.0-only; текущая версия 2.5.0 опубликована 26 декабря 2026 года.",
+  "Возможности (по README): коллекция с представлениями Focus, Grid и List, сортировкой, фильтрами, поиском с прощением опечаток, группировкой, массовым редактированием с отменой и палитрой команд (Ctrl+K); оценки, заметки и журнал игровых дней со скриншотами; локальные достижения (сканирование JSON- и INI-прогресса сохранений) и моменты достижений со скриншотом; импорт из Heroic, Lutris, Bottles, Faugus и Playnite, включая ZIP-бэкапы Playnite; установка и обновление игр Epic, GOG и Amazon из одной очереди, Steam-библиотека подхватывается сама; эмуляторы обнаруживаются и ставятся из самого лаунчера (AppImage, Flatpak, winget, Scoop) с ROM-сканированием и слотами; в Linux — Wine/Proton, DXVK, Gamescope, FPS-лимит, апгрейды DLSS/FSR и генерация кадров MAKO; оверлей с громкостью, скриншотами и заметками (в Windows — для оконных и безрамочных игр); аудиомикшер с каналами Game, Chat, Media; хуки на запуск и завершение; статистика и «год в обзоре»; бэкапы сохранений через Ludusavi и синхронизация между ПК через общую папку или rclone; режим консоли для телевизора с восемью темами и управлением геймпадом; темы и расширения сообщества.",
+  "Производительность и установка (по README и docs/INSTALL.md): один нативный процесс, рисующий через GPU, без встроенного браузера, как у Electron-лаунчеров, — около 150 МБ памяти в простое (около 80 МБ в трее), примерно 0,1% процессора, 64 МБ на диске, старт до библиотеки за ~215 мс. Windows 10 и 11 x64: Heronite-Setup-x86_64.exe (28,7 МБ, ссылка в каталоге) ставится для пользователя без прав администратора; есть переносной ZIP. Файлы для Windows пока не подписаны, поэтому SmartScreen может предупредить — выберите «Подробнее» и «Выполнить в любом случае». Интерфейс переведён на английский, бразильский португальский, испанский, немецкий, французский, упрощённый китайский, русский, турецкий и польский. Для сборки из исходников нужны стабильный Rust (по Cargo.toml — не ниже 1.95.0), Visual Studio Build Tools с компонентом Desktop development with C++ и CMake в PATH."
+ ],
+ "g": [
+  "Скачайте Heronite-Setup-x86_64.exe (или переносной ZIP) со страницы релизов RafaelGoulartB/Heronite и запустите установщик — права администратора не нужны.",
+  "Если SmartScreen предупредит о неизвестном издателе, нажмите «Подробнее», затем «Выполнить в любом случае».",
+  "Запустите Heronite: игры Steam подхватятся сами, а для Epic, GOG, Amazon Games, itch.io, Xbox и PC Game Pass, Battle.net, EA app, Ubisoft Connect и Rockstar подключите магазины в разделе Stores and apps.",
+  "Для переноса старой библиотеки откройте Settings → Connected apps → Other launchers и импортируйте игры из Heroic, Lutris, Bottles, Faugus или Playnite (в том числе ZIP-бэкапом).",
+  "Включите бэкапы сохранений через Ludusavi и при желании синхронизацию статусов, оценок, заметок и времени через общую папку или rclone.",
+  "По желанию поставьте эмуляторы из самого лаунчера, добавьте ROM-папки и темы или расширения сообщества.",
+  "Для телевизора включите режим консоли (в меню или флагом --console); если тема или расширение мешает запуску — стартуйте с --safe-mode."
+ ],
+ "es": "Heronite: a fast native game launcher for Windows and Linux (GPL-3.0, Rust + GPUI) — pulls Steam, Epic Games, GOG, Amazon Games, itch.io, Xbox and PC Game Pass, Battle.net, EA app, Ubisoft Connect, Rockstar, emulated games and ports into one Collection; imports from Heroic, Lutris, Bottles, Playnite; statistics, journal, achievements, save backups (Ludusavi), sync via rclone, console mode, overlay, UI in 9 languages including Russian; about 150 MB RAM idle; a 28.7 MB x64 installer",
+ "ef": [
+  "Heronite (RafaelGoulartB/Heronite) is a fast, beautiful game launcher for Windows and Linux written in Rust on the GPUI framework. It brings games from Steam, Epic Games, GOG, Amazon Games, itch.io, Xbox and PC Game Pass, Battle.net, EA app, Ubisoft Connect and Rockstar Games, plus emulated, native Linux and Windows games, into one Collection. GPL-3.0-only licence; the current version 2.5.0 was released on 26 December 2026.",
+  "Features (per README): a Collection with Focus, Grid and List views, sorting, filters, typo-tolerant search, grouping, bulk edits with undo and a command palette (Ctrl+K); ratings, notes and a play-day journal with screenshots; local achievements (scanning JSON and INI save progress) and achievement moments with a screenshot; imports from Heroic, Lutris, Bottles, Faugus and Playnite, including Playnite ZIP backups; installing and updating Epic, GOG and Amazon games from one queue while the Steam library arrives by itself; emulators detected and installed from inside the launcher (AppImage, Flatpak, winget, Scoop) with ROM scanning and save states; on Linux Wine/Proton, DXVK, Gamescope, FPS limits, DLSS/FSR upgrades and MAKO frame generation; an overlay with volume, screenshots and notes (windowed and borderless games on Windows); an audio mixer with Game, Chat and Media channels; launch and exit hooks; statistics and a Year in review; Ludusavi save backups and sync across PCs via a shared folder or rclone; a controller-friendly console mode for the TV with eight themes; community themes and extensions.",
+  "Performance and installation (per README and docs/INSTALL.md): a single native GPU-drawn process with no bundled browser like Electron launchers carry — about 150 MB RAM idle (about 80 MB in the tray), roughly 0.1% CPU, 64 MB on disk and a ~215 ms median start to the library screen. Windows 10 and 11 x64: Heronite-Setup-x86_64.exe (28.7 MB, the catalogue link) installs per user without administrator rights; a portable ZIP is also available. Windows files are not code-signed yet, so SmartScreen may warn — choose More info, then Run anyway. The UI is localised into English, Brazilian Portuguese, Spanish, German, French, Simplified Chinese, Russian, Turkish and Polish. Building from source needs stable Rust (Cargo.toml requires 1.95.0 or newer), Visual Studio Build Tools with the Desktop development with C++ workload and CMake on PATH."
+ ],
+ "eg": [
+  "Download Heronite-Setup-x86_64.exe (or the portable ZIP) from the RafaelGoulartB/Heronite releases page and run the installer — no admin rights needed.",
+  "If SmartScreen warns about an unknown publisher, click More info and then Run anyway.",
+  "Launch Heronite: Steam games appear by themselves, and for Epic, GOG, Amazon Games, itch.io, Xbox and PC Game Pass, Battle.net, EA app, Ubisoft Connect and Rockstar connect the stores under Stores and apps.",
+  "To migrate an existing library open Settings → Connected apps → Other launchers and import from Heroic, Lutris, Bottles, Faugus or Playnite, including ZIP backups.",
+  "Turn on Ludusavi save backups and, if you like, sync of statuses, ratings, notes and play time via a shared folder or rclone.",
+  "Optionally install emulators from inside the launcher, add ROM folders and community themes or extensions.",
+  "For the TV enable console mode from the menu or with the --console flag; if a theme or extension keeps the app from opening, start it with --safe-mode."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 x64 (также Windows 11 ARM64 и Linux)",
+  "bit": "x64",
+  "cpu": "Любой x64",
+  "ram": "4 ГБ",
+  "disk": "Около 200 МБ (приложение ~64 МБ плюс данные библиотеки)",
+  "extra": "Установка без прав администратора; неподписанные сборки дают предупреждение SmartScreen; интерфейс на 9 языках, включая русский",
+  "cpuEn": "Any x64",
+  "ramEn": "4 GB",
+  "diskEn": "About 200 MB (the app is ~64 MB plus library data)",
+  "extraEn": "Installs without admin rights; unsigned builds trigger a SmartScreen warning; UI in 9 languages including Russian"
+ },
+ "shot": {"action": "keep"}
+},
+"997": {
+ "s": "Taskr: открытый менеджер задач для macOS эпохи Electron 4 и React (MIT, Bu Kinoshita) — простой список дел; релиз 1.0.0 опубликован в феврале 2018 года и содержит только сборки для macOS (Taskr-1.0.0-mac.zip 47,3 МБ и .dmg 49,1 МБ), Windows-версии нет, проект давно не обновлялся",
+ "f": [
+  "Taskr (bukinoshita/taskr) — «простой менеджер задач» в виде настольного приложения на Electron и React от Бу Киношиты. Опубликован под лицензией MIT; в репозитории лежат дизайн-ассеты (taskr-design), а API для PRO-пользователей и iOS-версия автором закрыты.",
+  "Важно: в релизе 1.0.0 от 13 февраля 2018 года есть только сборки для macOS — Taskr-1.0.0-mac.zip (47,3 МБ, указана в каталоге) и Taskr-1.0.0.dmg (49,1 МБ). Windows-сборки у проекта нет: в package.json настроена только секция mac для electron-builder, а само приложение собрано на Electron 4.0.6, React 16.8 и electron-next. Запустить на Windows без доработки исходников не получится.",
+  "Проект фактически заморожен: README минимальный (разделы Downloads, About и Pricing — это картинки), обновлений после 2018 года не видно. Если всё же хочется собрать: нужны Node.js и yarn, команды yarn install для зависимостей, yarn start для запуска в Electron и yarn dist для сборки бинарника в папку ./dist (под Windows придётся добавить цель win в electron-builder). Исходники открыты и лежат в папках app, main, renderer и electron."
+ ],
+ "g": [
+  "Убедитесь, что задача именно для Windows: у Taskr в релизе 1.0.0 есть только macOS-сборки (zip и dmg) — Windows-версии нет.",
+  "Для macOS: скачайте Taskr-1.0.0.dmg или Taskr-1.0.0-mac.zip со страницы релизов bukinoshita/taskr, перетащите приложение в «Программы» и откройте его.",
+  "Добавляйте задачи в списке и отмечайте выполненные — интерфейс простого списка дел.",
+  "Если хотите собрать сами: установите Node.js и yarn, склонируйте репозиторий и выполните yarn install.",
+  "Запустите проект командой yarn start (Electron); для сборки под Windows добавьте цель win в секцию build файла package.json.",
+  "Соберите бинарник командой yarn dist; результат окажется в папке ./dist."
+ ],
+ "es": "Taskr: an open-source task manager for macOS from the Electron 4 and React era (MIT, Bu Kinoshita) — a simple to-do list; release 1.0.0 from February 2018 ships macOS builds only (Taskr-1.0.0-mac.zip 47.3 MB and a .dmg 49.1 MB), there is no Windows build and the project has long been unmaintained",
+ "ef": [
+  "Taskr (bukinoshita/taskr) is a simple task manager app built with Electron and React by Bu Kinoshita. Published under the MIT licence; the repository holds the design assets (taskr-design), while the PRO API and the iOS app are closed source.",
+  "Important: release 1.0.0 from 13 February 2018 contains macOS builds only — Taskr-1.0.0-mac.zip (47.3 MB, the link in the catalogue) and Taskr-1.0.0.dmg (49.1 MB). There is no Windows build: package.json only configures the mac section for electron-builder, and the app itself is built on Electron 4.0.6, React 16.8 and electron-next. It will not run on Windows without reworking the sources.",
+  "The project is effectively frozen: the README is minimal (the Downloads, About and Pricing sections are just images) and no updates have appeared since 2018. If you still want to build it yourself you need Node.js and yarn; yarn install fetches the dependencies, yarn start runs it in Electron and yarn dist produces the binary in the ./dist folder (on Windows you must add the win target to electron-builder). The sources live in the app, main, renderer and electron folders."
+ ],
+ "eg": [
+  "First check the platform: Taskr 1.0.0 offers macOS builds only (a zip and a dmg) — there is no Windows version.",
+  "On macOS: download Taskr-1.0.0.dmg or Taskr-1.0.0-mac.zip from the bukinoshita/taskr releases page, drag the app into Applications and open it.",
+  "Add tasks to the list and tick off the completed ones — it is a plain to-do list.",
+  "To build it yourself install Node.js and yarn, clone the repository and run yarn install.",
+  "Start the project with yarn start (Electron); for a Windows build add the win target to the build section of package.json.",
+  "Build the binary with yarn dist: the output lands in the ./dist folder."
+ ],
+ "spec": {
+  "os": "macOS (релиз 1.0.0 от февраля 2018 года); Windows-сборки нет",
+  "bit": "x64",
+  "cpu": "Любой",
+  "ram": "500 МБ",
+  "disk": "Около 250 МБ",
+  "extra": "Готовых Windows-сборок не существует; для сборки из исходников — Node.js, yarn и Electron; интерфейс английский",
+  "cpuEn": "Any",
+  "ramEn": "500 MB",
+  "diskEn": "About 250 MB",
+  "extraEn": "No ready Windows build exists; building from source needs Node.js, yarn and Electron; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"998": {
+ "s": "Se7en Pro: открытый мультипротокольный VPN-клиент для Windows (MIT, однопроцессный нативный WPF на .NET 10) — WireGuard Warp и Aether (MASQUE HTTP/3 и HTTP/2), Foxy, Lantern, Veep, Psiphon, Tor с Lyrebird (obfs4, Snowflake, WebTunnel, Conjure), Sing-box и Xray (VLESS, VMess, Trojan, Shadowsocks), SHARD-фрагментация TLS против DPI, многоходовые цепочки, Wintun TUN (Zeptun, Mihomo, tun2socks), раздельное туннелирование по приложениям, доменам и IP, Kill Switch, LAN-шаринг; 4 языка интерфейса, включая русский; установщик x64 без встроенного .NET — 106 МБ (нужен .NET Desktop Runtime 10)",
+ "f": [
+  "Se7en Pro (KNG7-P/Se7en-Pro) — открытый клиент обхода цензуры и мультипротокольный VPN для Windows на современной однопроцессной архитектуре WPF (.NET 10) с интерфейсом Material Design 3. Код репозитория под лицензией MIT; сторонние бинарники в Resources сохраняют лицензии апстримов (psiphon-tunnel-core и tun2socks и mihomo и sing-box — GPLv3, wintun — GPLv2, tor и lyrebird — BSD-3-Clause, xray — MPL-2.0, zeptun — MIT). Версия 1.1.0 опубликована 23 декабря 2026 года.",
+  "Протоколы и движки (по README): WireGuard Warp и ядро Aether 2.5.0 (MASQUE поверх HTTP/3 QUIC и HTTP/2), метод Foxy (Fastly MASQUE HTTP/2 с обходом HelloSplit, мультиаккаунты и автопереключение по квоте), Lantern, Veep, Proton через Aether и VPN Gate с автоподбором живых серверов, движок SHARD (фрагментация TLS ClientHello и «шреддинг» пакетов против DPI со сканером задержек и MTU), Psiphon с multi-CDN фронтом (Akamai, Fastly, Cloudflare), Tor Expert Bundle с транспортами Lyrebird (obfs4, Snowflake, WebTunnel, Conjure) и выбором страны выхода, Sing-box и Xray (VLESS, VMess, Trojan, Shadowsocks с мультиплексированием), а также готовые цепочки: Psiphon поверх WARP, Foxy, Lantern или V2Ray, Tor поверх WARP, Lantern или V2Ray, Proton поверх WARP, VPN Gate поверх Lantern или Foxy, Lantern поверх WARP, Veep поверх WARP.",
+  "Сеть и интерфейс (по README): системный захват через Wintun с выбором Zeptun, Mihomo или tun2socks и без утечек DNS; раздельное туннелирование профилями — списки Bypass (напрямую), Through Tunnel (через прокси) и Block (без сети) для приложений, доменов и IP, плюс Kill Switch и LAN-шаринг с авторизацией. Интерфейс полностью переведён на английский, персидский (шрифт Vazirmatn, RTL), русский и китайский; есть живые графики скорости, пинг, счётчики сессии и поисковый журнал. Сборки v1.1.0: Setup_x64.exe (161 МБ, со встроенным .NET), Setup_x64_without_dotnet.exe (106 МБ, ссылка в каталоге — требует установленного .NET Desktop Runtime 10), Setup_x86.exe и Setup_x86_without_dotnet.exe, а также portable-архивы и контрольные суммы SHA256SUMS. Для сборки из исходников нужны Windows 10/11 и .NET SDK 10.0, установщик собирается Inno Setup 6."
+ ],
+ "g": [
+  "Скачайте Se7enPro_v1.1.0_Setup_x64_without_dotnet.exe (106 МБ, требует установленного .NET Desktop Runtime 10) или полный Setup_x64.exe (161 МБ, .NET внутри) со страницы релизов KNG7-P/Se7en-Pro и установите.",
+  "Запустите Se7en Pro от имени администратора — для драйвера Wintun и изменения маршрутов нужны права.",
+  "Выберите протокол или цепочку (WireGuard Warp, Aether, Foxy, Psiphon, Tor, Sing-box или Xray, многоходовые комбинации) и нажмите подключение.",
+  "В настройках профиля настройте раздельное туннелирование: списки Bypass (напрямую), Through Tunnel (через туннель) и Block (без сети) для приложений, доменов и IP.",
+  "Включите Kill Switch, чтобы IP не утёк при обрыве, и при необходимости LAN-шаринг с авторизацией.",
+  "Следите за скоростью, пингом и журналом на главном экране; язык интерфейса переключается между английским, персидским, русским и китайским.",
+  "При желании сверьте скачанный установщик с SHA256SUMS.txt из релиза."
+ ],
+ "es": "Se7en Pro: an open-source multi-protocol VPN client for Windows (MIT, single-process native WPF on .NET 10) — WireGuard Warp and Aether (MASQUE HTTP/3 and HTTP/2), Foxy, Lantern, Veep, Psiphon, Tor with Lyrebird (obfs4, Snowflake, WebTunnel, Conjure), Sing-box and Xray (VLESS, VMess, Trojan, Shadowsocks), SHARD TLS fragmentation against DPI, multi-hop chains, Wintun TUN (Zeptun, Mihomo, tun2socks), per-app, per-domain and per-IP split tunnelling, Kill Switch, LAN sharing; UI in 4 languages including Russian; the x64 installer without bundled .NET is 106 MB (needs .NET Desktop Runtime 10)",
+ "ef": [
+  "Se7en Pro (KNG7-P/Se7en-Pro) is an open-source anti-censorship client and multi-protocol VPN suite for Windows built on a modern single-process WPF (.NET 10) architecture with a Material Design 3 interface. The repository source is MIT-licensed; bundled third-party binaries keep their upstream licences (psiphon-tunnel-core, tun2socks, mihomo and sing-box — GPLv3, wintun — GPLv2, tor and lyrebird — BSD-3-Clause, xray — MPL-2.0, zeptun — MIT). Version 1.1.0 was published on 23 December 2026.",
+  "Protocols and engines (per README): WireGuard Warp and the Aether 2.5.0 core (MASQUE over HTTP/3 QUIC and HTTP/2), the Foxy method (Fastly MASQUE HTTP/2 with HelloSplit bypass, multi-account management and automatic quota failover), Lantern, Veep, Proton via Aether and VPN Gate with automatic server health selection, the SHARD engine (TLS ClientHello fragmentation and packet shredding against DPI with a latency scanner and MTU tool), Psiphon with multi-CDN fronting (Akamai, Fastly, Cloudflare), Tor Expert Bundle with Lyrebird pluggable transports (obfs4, Snowflake, WebTunnel, Conjure) and country egress selection, Sing-box and Xray (VLESS, VMess, Trojan, Shadowsocks with multiplexing), plus ready-made chains: Psiphon over WARP, Foxy, Lantern or V2Ray, Tor over WARP, Lantern or V2Ray, Proton over WARP, VPN Gate over Lantern or Foxy, Lantern over WARP and Veep over WARP.",
+  "Networking and UI (per README): system-wide capture through Wintun backed by Zeptun, Mihomo or tun2socks with no DNS leaks; profile-based split tunnelling with three independent lists — Bypass (direct), Through Tunnel (proxied) and Block (no network) — for apps, domains and IPs, plus Kill Switch and authenticated LAN proxy sharing. The interface is fully localised into English, Persian (Vazirmatn font, RTL layout), Russian and Chinese, with live throughput graphs, ping, session counters and a searchable log console. v1.1.0 builds: Setup_x64.exe (161 MB, bundled .NET), Setup_x64_without_dotnet.exe (106 MB, the catalogue link — needs .NET Desktop Runtime 10 installed), Setup_x86.exe and Setup_x86_without_dotnet.exe, plus portable archives and SHA256SUMS. Building from source needs Windows 10/11 and the .NET SDK 10.0; the installer is built with Inno Setup 6."
+ ],
+ "eg": [
+  "Download Se7enPro_v1.1.0_Setup_x64_without_dotnet.exe (106 MB, needs .NET Desktop Runtime 10 installed) or the full Setup_x64.exe (161 MB, .NET bundled) from the KNG7-P/Se7en-Pro releases page and install it.",
+  "Run Se7en Pro as administrator — the Wintun driver and route changes require elevated rights.",
+  "Pick a protocol or chain (WireGuard Warp, Aether, Foxy, Psiphon, Tor, Sing-box or Xray, multi-hop combinations) and click connect.",
+  "In the profile settings configure split tunnelling: the Bypass (direct), Through Tunnel (proxied) and Block (no network) lists for applications, domains and IPs.",
+  "Enable Kill Switch so your IP never leaks on a drop, and optionally turn on authenticated LAN sharing.",
+  "Watch speed, ping and the log console on the main screen; the UI language switches between English, Persian, Russian and Chinese.",
+  "Optionally verify the downloaded installer against SHA256SUMS.txt from the release."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64 и x86)",
+  "bit": "x64 / x86",
+  "cpu": "Любой",
+  "ram": "2 ГБ",
+  "disk": "Около 500 МБ",
+  "extra": "Права администратора (драйвер Wintun, маршруты); для сборки without_dotnet — .NET Desktop Runtime 10; интерфейс на 4 языках, включая русский",
+  "cpuEn": "Any",
+  "ramEn": "2 GB",
+  "diskEn": "About 500 MB",
+  "extraEn": "Admin rights (Wintun driver, routes); .NET Desktop Runtime 10 for the without_dotnet build; UI in 4 languages including Russian"
+ },
+ "shot": {"action": "keep"}
+},
+"999": {
+ "s": "CTR NitroFueled PC: открытый порт Crash Team Racing: Nitro-Fueled (PS4, CUSA13795 v1.21) для Windows 10/11 (GPL-2.0, форк SacredFire) — код игры выполняется нативно на x86-64, слой совместимости заменяет библиотеки PS4, рендерер на базе shadPS4 переводит графику на Vulkan; лаунчер с патчами 60 FPS, разрешением от 480p до 4K, FSR 1/3/4 и DLSS, ультравайдом 21:9 и 32:9, генерацией кадров, настройкой геймпадов и бэкапами сохранений; файлов игры в сборке нет — нужен собственный дамп игры и обновления 1.21",
+ "f": [
+  "CTR-NitroFueled-PC (GetLostIn/CTR-NitroFueled-PC) — Windows-форк SacredFire, нативного Linux-порта Crash Team Racing: Nitro-Fueled от T3CHNOLOG1C. Собственный код игры (x86-64, PS4-версия CUSA13795 с обновлением 1.21) исполняется прямо на процессоре, небольшой рантайм заменяет системные библиотеки PS4, а рендерер на базе shadPS4 транслирует работу GPU в Vulkan. Windows-слой (загрузчик, память, TLS, исключения, файлы, таймеры) взят из Windows-порта bbport от Supermedo с необходимыми исправлениями. Лицензия GPL-2.0. Проект не связан с Sony Interactive Entertainment, Activision и Beenox.",
+  "Статус на Windows — играбельно (по README): меню, режимы Adventure и Arcade, гонки, звук, катсцены, геймпады Xbox и SDL, клавиатура, сохранения, патчи сообщества (60 FPS, отключение motion blur), перезапуск из игрового меню и DLC из собственных пакетов. Внутреннее разрешение — от 480p до нативного 4K; апскейлинг AMD FSR 1, AMD FSR 3.1, экспериментальный FSR 4 и NVIDIA DLSS на GeForce RTX; широкоформатные режимы 21:9 (2560x1080, 3440x1440) и 32:9 (5120x1440) с центрированным HUD; генерация кадров FSR 3.1.6, переключаемая на лету. Лаунчер CTR-NitroFueled-PC.exe со встроенным Python настраивает игру, патчи, лимит FPS до 240, экран, монитор, геймпады (живой тест и вибрация, переназначение кнопок), бэкапы и импорт сохранений, включая расшифрованные сохранения PS4, и дополнительный контент. Автор проверял игру на Windows 11 24H2 с GeForce RTX 3070 и Intel i5-9500: 110–130 FPS в гонках с патчем 60 FPS. Языки игры в издании CUSA13795 — английский, латиноамериканский испанский, французский и бразильский португальский; в европейском CUSA14876 — английский, испанский, французский, немецкий, итальянский и арабский. Лаунчер на английском и испанском.",
+  "Важно: файлов игры в сборке нет — нужен собственный дамп (декриптованные папки) базовой игры и обновления 1.21: либо дамп со своей PS4, либо распаковка через PS4 PKG Tool со структурой Image0 и Sc0. Поставка: CTR-NitroFueled-PC-portable-windows.zip (134 МБ, ссылка в каталоге) — переносная сборка: распакуйте куда угодно, откройте CTR-NitroFueled-PC.exe, укажите папки игры и обновления, один раз нажмите «Prepare the game» (жёсткие ссылки, без копирования данных) и затем «Play». Нужен GPU с Vulkan 1.3; при первом показе шейдеров возможны короткие подтормаживания — дальше они берутся из кэша; для широкоформатных разрешений первый запуск готовит около 9 ГБ пропатченных архивов. Клавиша Insert (или L3+R3) открывает меню порта в игре."
+ ],
+ "g": [
+  "Скачайте CTR-NitroFueled-PC-portable-windows.zip со страницы релизов GetLostIn/CTR-NitroFueled-PC и распакуйте в любую папку.",
+  "Подготовьте собственный дамп игры: база CUSA13795 v01.00 и обновление 1.21 в папках декриптованных файлов (с версии v0.4 подходит и европейское издание CUSA14876).",
+  "Запустите CTR-NitroFueled-PC.exe, укажите папки базовой игры и обновления — лаунчер зелёным или красным сообщит, что нашёл.",
+  "Один раз нажмите «Prepare the game» — папки объединятся жёсткими ссылками без лишнего расхода места, — затем «Play».",
+  "В Settings → Display настройте внутреннее разрешение (480p–2160p), апскейлинг (FSR 1, FSR 3.1, FSR 4 или DLSS), генерацию кадров и широкоформатные режимы 21:9 или 32:9.",
+  "В настройках патчей включите 60 FPS и отключение motion blur; лимит FPS до 240, язык игры, монитор, геймпады и клавиатуру настройте в лаунчере.",
+  "Делайте бэкапы и импортируйте сохранения в лаунчере; в игре клавиша Insert (или L3+R3) открывает меню порта. При ошибках смотрите user\\last_run.log."
+ ],
+ "es": "CTR NitroFueled PC: an open-source port of Crash Team Racing: Nitro-Fueled (PS4, CUSA13795 v1.21) for Windows 10/11 (GPL-2.0, a SacredFire fork) — the game's own x86-64 code runs natively, a compatibility layer replaces the PS4 system libraries and a shadPS4-derived renderer translates GPU work to Vulkan; a launcher with 60 FPS patches, 480p to 4K internal resolution, FSR 1/3/4 and DLSS, 21:9 and 32:9 ultrawide, frame generation, controller setup and save backups; no game files included — you need your own dump of the game and the 1.21 update",
+ "ef": [
+  "CTR-NitroFueled-PC (GetLostIn/CTR-NitroFueled-PC) is a Windows fork of SacredFire, T3CHNOLOG1C's native Linux port of Crash Team Racing: Nitro-Fueled. The game's own x86-64 code (the PS4 CUSA13795 release with the 1.21 update) runs directly on the CPU, a small runtime replaces the PS4 system libraries, and a renderer derived from shadPS4 translates the GPU work to Vulkan. The Windows layer (loader, memory, TLS, exceptions, files, timers) comes from Supermedo's Windows port of bbport with the fixes SacredFire needed. GPL-2.0 licence. Not affiliated with or endorsed by Sony Interactive Entertainment, Activision or Beenox.",
+  "Status on Windows — playable (per README): menus, Adventure and Arcade modes, races, sound, cutscenes, Xbox and SDL controllers, keyboard, saving, community patches (60 FPS, no motion blur), restart from the in-game menu and DLC from your own packages. Internal resolution ranges from 480p to native 4K; upscaling via AMD FSR 1, AMD FSR 3.1, experimental FSR 4 and NVIDIA DLSS on GeForce RTX cards; ultrawide modes 21:9 (2560x1080, 3440x1440) and 32:9 (5120x1440) with a centred HUD; FSR 3.1.6 frame generation switched live. The CTR-NitroFueled-PC.exe launcher with bundled Python handles game setup, patches, the FPS limit up to 240, display, monitor, controller settings (live test and rumble, button remapping), save backups and imports including decrypted PS4 saves, and optional DLC. The author tested on Windows 11 24H2 with a GeForce RTX 3070 and Intel i5-9500: 110–130 FPS in races with the 60 FPS patch. Game languages in CUSA13795 are English, Latin American Spanish, French and Brazilian Portuguese; in the European CUSA14876 they are English, Spanish, French, German, Italian and Arabic. The launcher is in English and Spanish.",
+  "Important: no game files are included — you need your own dump (decrypted folders) of the base game and the 1.21 update, either dumped from your own PS4 or extracted with PS4 PKG Tool (Image0 and Sc0 layout). Delivery: CTR-NitroFueled-PC-portable-windows.zip (134 MB, the catalogue link) — a portable build: unzip anywhere, open CTR-NitroFueled-PC.exe, point it at the base game and update folders, press Prepare the game once (hard-link merge, no extra disk space) and then Play. A Vulkan 1.3 GPU is required; shaders seen for the first time cause short stalls and are cached from the next session on; ultrawide resolutions prepare about 9 GB of patched archives on first launch. Insert (or L3+R3) opens the port's in-game menu."
+ ],
+ "eg": [
+  "Download CTR-NitroFueled-PC-portable-windows.zip from the GetLostIn/CTR-NitroFueled-PC releases page and unzip it anywhere.",
+  "Prepare your own game dump: base CUSA13795 v01.00 and the 1.21 update as folders of decrypted files (since v0.4 the European CUSA14876 edition also works).",
+  "Run CTR-NitroFueled-PC.exe and point it at the base game and update folders — the launcher shows in green or red what it found.",
+  "Press Prepare the game once (the folders are merged with hard links, no extra disk space) and then Play.",
+  "In Settings → Display choose the internal resolution (480p–2160p), upscaling (FSR 1, FSR 3.1, FSR 4 or DLSS), frame generation and the 21:9 or 32:9 ultrawide modes.",
+  "In the patches settings enable 60 FPS and disable motion blur; the FPS limit up to 240, game language, monitor, controllers and keyboard are configured in the launcher.",
+  "Make and import save backups in the launcher; in game, Insert (or L3+R3) opens the port's menu. On errors check user\\last_run.log."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11",
+  "bit": "x64",
+  "cpu": "x64 с поддержкой MOVBE, BMI1 и LZCNT (для Sandy Bridge и Ivy Bridge нужен iced-x86 — он входит в переносную сборку)",
+  "ram": "8 ГБ",
+  "disk": "Около 1 ГБ на порт плюс место под дамп игры и ~9 ГБ под ультравайд-архивы",
+  "extra": "GPU с Vulkan 1.3; собственный дамп игры CUSA13795 (или CUSA14876) с обновлением 1.21 — файлов игры в сборке нет; для DLSS — GeForce RTX; лаунчер на английском и испанском",
+  "cpuEn": "x64 with MOVBE, BMI1 and LZCNT (Sandy Bridge and Ivy Bridge need iced-x86, bundled in the portable build)",
+  "ramEn": "8 GB",
+  "diskEn": "About 1 GB for the port plus space for the game dump and ~9 GB for ultrawide archives",
+  "extraEn": "Vulkan 1.3 GPU; your own game dump CUSA13795 (or CUSA14876) with update 1.21 — no game files included; GeForce RTX for DLSS; launcher in English and Spanish"
+ },
+ "shot": {"action": "keep"}
+},
+"1000": {
+ "s": "Бесплатная Open Source-утилита (GPL-3.0), которая ставит Linux (Ubuntu, Mint) на ПК прямо из Windows — без флешки и без настроек BIOS/UEFI",
+ "f": [
+  "Tunic (GPL-3.0, автор Michael Slattery) — необычный установщик Linux для Windows: он ставит Ubuntu, Linux Mint или официальные flavor Ubuntu рядом с Windows либо поверх системы прямо из запущенной Windows, без загрузочной флешки, без изменения BIOS и без ручной разметки диска. Программа проверяет требования ПК, задаёт все вопросы заранее (дистрибутив, имя пользователя, пароль, диск), сама скачивает ISO, ставит GRUB с поддержкой Secure Boot, отключает быстрый запуск Windows, при dual boot сжимает том C: и после перезагрузки автоматически запускает установщик Ubiquity, а затем перезагружает в новую систему.",
+  "Поддерживаются официальные Ubuntu и Linux Mint (а также официальные flavor Ubuntu: Kubuntu, Xubuntu, Lubuntu и др.). Варианты установки: «Install Linux alongside Windows» (dual boot с автоматическим сжатием C:), «Erase entire disk and install Linux» (полная переустановка диска) и «Custom/Advanced» (ручная разметка в графическом разделе Ubiquity). Мастер на GTK сам переводит локаль и учётную запись Windows в Linux-эквивалент.",
+  "Плюсы: флешка не нужна, вопросы задаются до перезагрузки (удобно новичкам), поддержка Secure Boot, открытый код. Ограничения: только Windows 10 x64 с UEFI и одним диском с томом C:, минимум 4 ГБ ОЗУ и 15 ГБ свободного места; перед установкой обязательно сделайте образ диска — Tunic не делает бэкапы, а антивирусы иногда дают ложные срабатывания, так как программа меняет загрузчик и таблицу разделов."
+ ],
+ "g": [
+  "Сделайте резервную копию или образ диска (Tunic не восстанавливает данные) и закройте все программы.",
+  "Скачайте tunic.exe из раздела Releases репозитория mikeslattery/tunic и запустите его от имени администратора (Windows попросит подтверждение UAC).",
+  "В мастере выберите тип установки (рядом с Windows, поверх всего диска или Custom/Advanced), дистрибутив (например, Linux Mint) и заполните имя пользователя, пароль, полное имя и имя компьютера.",
+  "Поставьте галочку согласия с предупреждением о потере данных и нажмите Continue — Tunic скачает ISO (нужен интернет) и начнёт подготовку.",
+  "Дождитесь перезагрузки: установщик Ubiquity выполнится автоматически; при варианте Custom откроется экран ручной разметки диска.",
+  "После завершения ПК перезагрузится в Linux; при dual boot в меню GRUB выбирайте Linux или Windows Boot Manager.",
+  "Если антивирус заблокировал tunic.exe — добавьте файл в исключения (ложное срабатывание) и запустите снова."
+ ],
+ "es": "A free open-source utility (GPL-3.0) that installs Linux (Ubuntu, Mint) on a PC straight from Windows — no flash drive and no BIOS/UEFI tweaks",
+ "ef": [
+  "Tunic (GPL-3.0, by Michael Slattery) is an unusual Linux installer for Windows: it installs Ubuntu, Linux Mint or official Ubuntu flavours alongside or over an existing Windows installation, straight from a running Windows system, with no bootable USB drive, no BIOS changes and no manual partitioning. The app checks the PC requirements, asks all questions up front (distro, user name, password, disk), downloads the ISO itself, installs GRUB with Secure Boot support, disables Windows Fast Startup, shrinks the C: volume for dual boot and, after a reboot, runs the Ubiquity installer automatically before rebooting into the new system.",
+  "Supported distros are official Ubuntu and Linux Mint (plus official Ubuntu flavours such as Kubuntu, Xubuntu and Lubuntu). Install options are 'Install Linux alongside Windows' (dual boot with automatic C: shrinking), 'Erase entire disk and install Linux' (clean wipe) and 'Custom/Advanced' (manual partitioning through the Ubiquity GUI). The simple GTK wizard translates your Windows locale and account into Linux equivalents.",
+  "Pros: no flash drive needed, every question is answered before the reboot (great for beginners), Secure Boot support and open source. Limitations: only 64-bit Windows 10 with UEFI and a single disk hosting C:, at least 4 GB RAM and 15 GB free space; always image your disk first because Tunic does not back up data, and antivirus tools may flag it falsely since it modifies the bootloader and partition table."
+ ],
+ "eg": [
+  "Back up or image the disk first (Tunic cannot restore data) and close all running programs.",
+  "Download tunic.exe from the Releases section of the mikeslattery/tunic repository and run it as administrator (Windows shows a UAC prompt).",
+  "In the wizard choose the install type (alongside Windows, erase the entire disk or Custom/Advanced), the distro (Linux Mint, for example) and fill in the user name, password, full name and computer name.",
+  "Tick the data-loss warning confirmation and click Continue: Tunic downloads the ISO (internet required) and starts preparing.",
+  "Wait for the reboot: the Ubiquity installer runs automatically; with Custom you get the manual partitioning screen.",
+  "Once installation finishes the PC reboots into Linux; in dual boot pick Linux or Windows Boot Manager in the GRUB menu.",
+  "If antivirus blocks tunic.exe, add the file to exclusions (false positive) and run it again."
+ ],
+ "spec": {
+  "os": "Windows 10, только x64 (Windows 7/8/11 разработчиком не заявлены)",
+  "bit": "x64",
+  "cpu": "Любой x86-64 с поддержкой UEFI",
+  "ram": "Минимум 4 ГБ",
+  "disk": "Минимум 15 ГБ свободно на томе C: (один физический диск с томом C:)",
+  "extra": "UEFI-прошивка (Legacy/CSM не поддерживается), права администратора, доступ в интернет для загрузки ISO, питание от сети (ноутбук — от розетки)",
+  "cpuEn": "Any x86-64 CPU with UEFI",
+  "ramEn": "4 GB minimum",
+  "diskEn": "At least 15 GB free on the C: volume (a single physical disk hosting C:)",
+  "extraEn": "UEFI firmware (Legacy/CSM not supported), administrator rights, internet access to download the ISO, AC power (laptop plugged in)"
+ },
+ "shot": {"action": "keep"}
+},
+"1001": {
+ "s": "AIDA64 Extreme 8.50 (FinalWire): коммерческая программа для детальной диагностики и тестирования ПК (пробная версия, затем лицензия) — свыше 50 страниц информации о железе и 50 о ПО и лицензиях, более 250 датчиков температуры, напряжений, вентиляторов и потребления, бенчмарки CPU, кэша, памяти, дисков и GPGPU, обновлённый стресс-тест стабильности, конструктор панелей SensorPanel, вывод на LCD/VFD, OSD и гаджет рабочего стола; 64-битная Windows 10/11, более 40 языков, включая русский; установщик 59,7 МБ",
+ "f": [
+  "AIDA64 Extreme — флагманский продукт венгерской FinalWire Ltd для домашних энтузиастов и оверклокеров: инструмент системной информации с движком определения железа, которому нет равных в классе, плюс диагностика, мониторинг датчиков в реальном времени и бенчмарки. Программа платная: скачанный aida64extreme850.exe (59,7 МБ) — это пробная версия, после её срока для продолжения работы нужна лицензия FinalWire (варианты — в онлайн-магазине на aida64.com).",
+  "Возможности (по сайту aida64.com): диагностика — свыше 50 страниц о конфигурации железа и свыше 50 страниц об установленных программах, лицензиях, системах безопасности и настройках Windows, список процессов, служб, DLL, автозагрузки; база оборудования более чем на 250 000 записей. Бенчмарки — набор 64-битных тестов CPU, многопоточные тесты кэша и памяти (пропускная способность и латентность), тесты дисков и GPGPU. Стресс-тестирование — System Stability Test с 64-битным многопоточным модулем, тестами жёстких дисков, SSD и OpenCL-видеоадаптеров. Датчики — поддержка более 250 устройств, чтение температур, напряжений, скоростей вентиляторов и энергопотребления, вывод на значки трея, OSD-панель, гаджет рабочего стола, LCD-экраны Logitech G15/G19 и Razer, более 50 внешних LCD и VFD-дисплеев, беспроводной мониторинг на смартфонах и планшетах, а также SensorPanel — конструктор собственных панелей с графиками, шкалами и изображениями.",
+  "Версия 8.50.8600 (стабильная, 1 декабря 2026 года): переработанный System Stability Test, более тёмная синяя тема, расчёт состояния HDD с оценкой остаточного срока службы, поддержка процессоров Intel Nova Lake и плат LGA1954, предварительная поддержка Intel Coral Rapids, Razor Lake-AX, Razor Lake-H и Razor Lake-S, датчики ASUS Eurux GR120, блоков питания Corsair HXi Shift и PMIC памяти DDR5, данные GPU для AMD Radeon RX 7500 и Radeon RX 9050 4GB, исправлено измерение латентности памяти на Intel Nova Lake. Важно: начиная с 8.x официально поддерживается только 64-битная Windows 10 или новее; на Vista, 7, 8 и 8.1 программа может не запуститься без вручную установленного Microsoft Visual C++ Redistributable x64, а для 32-битных систем и старых Windows на сайте есть страница Legacy Compatibility со старыми версиями. Языков интерфейса более сорока, включая русский и украинский."
+ ],
+ "g": [
+  "Скачайте aida64extreme850.exe с aida64.com (ссылка в каталоге ведёт на европейское зеркало download.aida64.com) и запустите установщик.",
+  "Примите лицензионное соглашение и завершите установку; программа запустится как пробная версия — для дальнейшей работы купите лицензию в магазине FinalWire.",
+  "В дереве слева откройте нужные страницы: «Компьютер», «Системная плата», «Дисплей», «Хранение данных», «Сеть», «DirectX», «Программы» и «Конфигурация».",
+  "Для мониторинга откройте «Датчики» (Sensor) — температура, напряжения, вентиляторы, потребление; добавьте нужные показатели в OSD-панель или гаджет рабочего стола.",
+  "Запустите стресс-тест (Сервис → Тест стабильности системы), выбрав нагрузку на CPU, FPU, кэш, память, локальные диски или GPU, и наблюдайте графики температур и троттлинга.",
+  "В разделе «Тест» прогоните бенчмарки CPU, кэша и памяти, дисков и GPGPU и сравните с другими системами.",
+  "Для своего оформления откройте SensorPanel и соберите панель из графиков, шкал и картинок; отчёт о конфигурации можно сохранить в HTML или TXT через «Отчёт»."
+ ],
+ "es": "AIDA64 Extreme 8.50 (FinalWire): a commercial PC diagnostics and benchmarking suite (trial version, then a licence) — more than 50 pages of hardware information and 50 of software and licence data, over 250 sensors for temperature, voltage, fan speed and power draw, CPU, cache, memory, disk and GPGPU benchmarks, a reworked system stability test, a SensorPanel builder, output to LCD/VFD screens, OSD and desktop gadgets; 64-bit Windows 10/11, 40+ languages including Russian; a 59.7 MB installer",
+ "ef": [
+  "AIDA64 Extreme is the flagship product of Hungary-based FinalWire Ltd for home enthusiasts and overclockers: a system information tool with a hardware detection engine unrivaled in its class, plus diagnostics, real-time sensor monitoring and benchmarks. The program is commercial: the downloaded aida64extreme850.exe (59.7 MB) is a trial, and after it expires a FinalWire licence is required (options are in the online store at aida64.com).",
+  "Features (per aida64.com): diagnostics — over 50 pages on hardware configuration and over 50 pages on installed software, licences, security software and Windows settings, plus process, service, DLL and startup lists; a hardware database with over 250,000 entries. Benchmarks — a suite of 64-bit CPU tests, multi-threaded cache and memory benchmarks (bandwidth and latency), disk and GPGPU tests. Stress testing — the System Stability Test with a 64-bit multi-threaded module plus hard disk, SSD and OpenCL GPGPU stress tests. Sensors — support for over 250 devices, reading temperatures, voltages, fan speeds and power draw, shown on tray icons, an OSD panel, a desktop gadget, Logitech G15/G19 and Razer LCDs, over 50 external LCD and VFD displays, wireless remote monitoring on phones and tablets, plus SensorPanel, a builder for custom panels with graphs, gauges and images.",
+  "Version 8.50.8600 (stable, 1 December 2026): a revamped System Stability Test, a darker blue theme, HDD condition calculation estimating remaining drive lifetime, support for Intel Nova Lake CPUs and LGA1954 motherboards, preliminary support for Intel Coral Rapids, Razor Lake-AX, Razor Lake-H and Razor Lake-S, sensors for the ASUS Eurux GR120 and Corsair HXi Shift PSUs and DDR5 PMIC, GPU details for AMD Radeon RX 7500 and Radeon RX 9050 4GB, and a fix for memory latency measurement on Intel Nova Lake. Important: since 8.x only 64-bit Windows 10 or newer is officially supported; on Vista, 7, 8 and 8.1 the app may not start without the Microsoft Visual C++ Redistributable x64 installed manually, and the Legacy Compatibility page on the site offers older builds for 32-bit systems and older Windows. The UI ships in more than forty languages, including Russian and Ukrainian."
+ ],
+ "eg": [
+  "Download aida64extreme850.exe from aida64.com (the catalogue link points to the European download.aida64.com mirror) and run the installer.",
+  "Accept the licence agreement and finish the installation; the app starts as a trial — buy a FinalWire licence in the online store to keep using it.",
+  "In the left tree open the pages you need: Computer, Motherboard, Display, Storage, Network, DirectX, Software and Config.",
+  "For monitoring open Sensor: temperatures, voltages, fans and power draw; add the readings you want to the OSD panel or the desktop gadget.",
+  "Run the stability test (Tools → System Stability Test), choosing which stresses to apply — CPU, FPU, cache, memory, local disks or GPU — and watch the temperature and throttling graphs.",
+  "Use the Test pages to run the CPU, cache and memory, disk and GPGPU benchmarks and compare with other systems.",
+  "For your own look open SensorPanel and build a panel from graphs, gauges and images; the configuration report can be saved as HTML or TXT via Report."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 x64 (официально; также Windows Server 2016–2025; на Vista–8.1 возможна ручная установка VC++ x64, для 32-битных и старых систем — Legacy-версии)",
+  "bit": "x64",
+  "cpu": "64-битный процессор AMD или Intel",
+  "ram": "Производитель не нормирует (практически хватает 512 МБ)",
+  "disk": "Около 100 МБ (установка 97,5 МБ)",
+  "extra": "Платная программа: пробная версия, затем лицензия FinalWire; для части датчиков нужны права администратора; интерфейс на 40+ языках, включая русский",
+  "cpuEn": "64-bit AMD or Intel processor",
+  "ramEn": "Not specified by the vendor (512 MB is practically enough)",
+  "diskEn": "About 100 MB (97.5 MB to install)",
+  "extraEn": "Commercial software: trial first, then a FinalWire licence; admin rights for some sensors; UI in 40+ languages including Russian"
+ },
+ "shot": {"action": "keep"}
+},
+"1002": {
+ "s": "CCleaner 6.41 (Gen Digital): бесплатная (Free) версия популярной чистилки Windows — удаление временных файлов, кэша и истории браузеров, очистка реестра, управление автозагрузкой, запланированными задачами, службами и контекстным меню, Health Check со сводкой состояния ПК; платные Pro-функции (Software Updater, Driver Updater, Performance Optimizer, поддержка) — по подписке; Windows 11, 10 и 8.1, 32 и 64 бита; установщик ccsetup641.exe 84,3 МБ, дополнительные предложения установщика можно отклонить",
+ "f": [
+  "CCleaner — одна из самых известных утилит очистки Windows, созданная Piriform и принадлежащая Gen Digital (ранее Avast). Установщик ccsetup641.exe (84,3 МБ, ссылка в каталоге ведёт на download.ccleaner.com) ставит бесплатную версию Free; программа проприетарная, исходников нет. Поддерживаются Windows 11, 10 и 8.1, 32- и 64-битные редакции.",
+  "Возможности Free-версии: Custom Clean — выборочная очистка временных файлов, кэшей и истории браузеров (Edge, Chrome, Firefox и других), корзины, журналов и системных остатков с предварительным анализом; очистка реестра с проверкой и резервной копией; управление автозагрузкой, запланированными задачами, службами и пунктами контекстного меню; Health Check — сводная оценка состояния ПК с быстрыми действиями; инструменты анализа диска, поиска дубликатов, просмотра установленного ПО и стирания дисков. Pro-подписка добавляет автоматическое обновление программ (Software Updater) и драйверов (Driver Updater), Performance Optimizer, расписание очистки и приоритетную поддержку.",
+  "На что обратить внимание: при установке предлагаются дополнительные продукты и партнёрские предложения — их можно отклонить кнопками Decline или Skip, выбирая вариант без установки. Чистка реестра и автозагрузки — операция с риском, поэтому делайте точку восстановления и просматривайте список перед удалением. Стоит помнить и о громком инциденте: в 2017 году злоумышленники скомпрометировали официальную сборку CCleaner 5.33 (пострадавшим рекомендовали обновление и смену паролей) — компания перестроила сборку и подпись, но осмотрительность не помешает. Интерфейс переведён в том числе на русский язык."
+ ],
+ "g": [
+  "Скачайте ccsetup641.exe (84,3 МБ) с ccleaner.com или по ссылке в каталоге и запустите установщик.",
+  "На экранах предложений установщика откажитесь от дополнительных продуктов и смены служб поиска — нажимайте Decline или Skip, затем завершите установку.",
+  "Запустите CCleaner и нажмите Health Check — программа покажет сводку состояния и предложит быстрые действия.",
+  "Откройте Custom Clean, выберите разделы (Windows, приложения, браузеры), просмотрите список тем, что будет удалено (Analyze), и запустите очистку (Run Cleaner).",
+  "В разделе Registry выполните анализ и исправьте найденное, при желании сохранив резервную копию реестра.",
+  "Проверьте разделы Startup (автозагрузка), Scheduled Tasks, Services и Context Menu и отключите лишнее.",
+  "Перед чисткой реестра делайте точку восстановления; Pro-функции подключаются по подписке, а от обновления программ и драйверов можно отказаться в настройках."
+ ],
+ "es": "CCleaner 6.41 (Gen Digital): the free edition of the popular Windows cleaner — removes temporary files, browser caches and history, cleans the registry, manages startup items, scheduled tasks, services and context-menu entries, Health Check gives a PC status summary; paid Pro features (Software Updater, Driver Updater, Performance Optimizer, support) come by subscription; Windows 11, 10 and 8.1, 32 and 64 bit; the ccsetup641.exe installer is 84.3 MB and its extra offers can be declined",
+ "ef": [
+  "CCleaner is one of the best-known Windows cleaning utilities, created by Piriform and owned by Gen Digital (formerly Avast). The ccsetup641.exe installer (84.3 MB, the catalogue link points to download.ccleaner.com) installs the free Free edition; the program is proprietary with no source code. Supported systems are Windows 11, 10 and 8.1, both 32-bit and 64-bit.",
+  "Free edition features: Custom Clean — selective removal of temporary files, browser caches and history (Edge, Chrome, Firefox and others), the Recycle Bin, logs and system leftovers with an analysis pass first; registry cleaning with scanning and backup; management of startup apps, scheduled tasks, services and context-menu entries; Health Check — an at-a-glance PC status summary with quick actions; tools for disk analysis, duplicate finding, installed-software listing and drive wiping. The Pro subscription adds automatic software (Software Updater) and driver (Driver Updater) updates, Performance Optimizer, scheduled cleaning and priority support.",
+  "Things to watch: the installer offers additional products and partner offers — decline them with Decline or Skip and choose the option without installation. Registry and startup cleaning carries risk, so create a restore point and review the list before deleting. Also remember the well-known incident: in 2017 attackers compromised the official CCleaner 5.33 build (affected users were advised to update and change passwords) — the company rebuilt its build and signing process, but caution is still wise. The interface is translated into Russian, among many other languages."
+ ],
+ "eg": [
+  "Download ccsetup641.exe (84.3 MB) from ccleaner.com or via the catalogue link and run the installer.",
+  "On the installer's offer screens decline extra products and search-provider changes with Decline or Skip, then finish the installation.",
+  "Launch CCleaner and click Health Check: it shows a status summary and suggests quick actions.",
+  "Open Custom Clean, pick the areas (Windows, Applications, browsers), review what will be removed with Analyze and then run Run Cleaner.",
+  "In the Registry section scan and fix the findings, optionally saving a registry backup first.",
+  "Review Startup, Scheduled Tasks, Services and Context Menu and disable what you do not need.",
+  "Create a restore point before registry cleaning; Pro features require a subscription, and software or driver updates can be turned off in the settings."
+ ],
+ "spec": {
+  "os": "Windows 11 / 10 / 8.1",
+  "bit": "x64 / x86",
+  "cpu": "Любой",
+  "ram": "1 ГБ",
+  "disk": "Около 500 МБ",
+  "extra": "Проприетарная программа (исходников нет); Free-версия бесплатна, Pro-функции — по подписке; при установке предлагает дополнительные продукты — можно отказаться; интерфейс на русском",
+  "cpuEn": "Any",
+  "ramEn": "1 GB",
+  "diskEn": "About 500 MB",
+  "extraEn": "Proprietary software (no source code); the Free edition is free, Pro features need a subscription; the installer offers extra products that can be declined; Russian UI available"
+ },
+ "shot": {"action": "keep"}
+}
+}

@@ -1,0 +1,346 @@
+{
+"871": {
+ "s": "msstyleEditor: редактор визуальных стилей Windows Vista–11 (.msstyles) без hex-редактора — классы, части, состояния и свойства в наглядном дереве; портативный exe на .NET Framework 4.5; для применения нужен патчер тем",
+ "f": [
+  "msstyleEditor (nptr/msstyleEditor) — бесплатный редактор с открытым кодом (лицензия в репозитории) визуальных стилей Windows Vista, 7, 8, 10 и 11 (.msstyles): меняйте оформление без hex-редактора и программирования.",
+  "Возможности (по README): структура стиля — классы (Button, Window), части (Pushbutton, Left Frame), состояния (Pressed, Disabled) и свойства (BackgroundColor, Margins) с именами, как у разработчиков Microsoft; ограничения: нельзя создать стиль с нуля и добавить новые шрифты, нет предпросмотра элементов в атласах изображений, поддерживаются только .png.",
+  "msstyleEditor.zip (2.1.2.0, 565 КБ, Windows 10/11 x64 — портативный exe, установка не нужна; нужен .NET Framework 4.5, он есть в Windows 8+). Чтобы применить стороннюю тему, Windows нужно пропатчить SecureUxTheme или UltraUXThemePatcher — иначе Microsoft блокирует темы; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте msstyleEditor.zip со страницы релизов GitHub (nptr/msstyleEditor) и распакуйте — это портативный exe.",
+  "Убедитесь, что в системе есть .NET Framework 4.5 (обычно уже есть в Windows 10/11).",
+  "Для применения сторонних тем установите патчер uxtheme (SecureUxTheme или UltraUXThemePatcher по README).",
+  "Откройте msstyleEditor.exe, загрузите .msstyles (например, из aero или своей темы) и сделайте резервную копию файла.",
+  "Найдите нужный класс, часть и состояние (Button → Pushbutton → Pressed) и измените свойства (BackgroundColor, Margins и др.).",
+  "Сохраните стиль и примените в «Параметры → Персонализация»; помните об ограничениях: только .png, без новых шрифтов."
+ ],
+ "es": "msstyleEditor: an editor for Windows Vista–11 visual styles (.msstyles) without a hex editor — classes, parts, states and properties in a clear tree; a portable .NET Framework 4.5 exe; a theme patcher is required to apply styles",
+ "ef": [
+  "msstyleEditor (nptr/msstyleEditor) is a free open-source (licence in repo) editor for Windows Vista, 7, 8, 10 and 11 visual styles (.msstyles): change the look without a hex editor or programming.",
+  "Features (per README): style structure — classes (Button, Window), parts (Pushbutton, Left Frame), states (Pressed, Disabled) and properties (BackgroundColor, Margins) named as by Microsoft developers; limitations: no creating styles from scratch, no adding new fonts, no preview of items in image atlases, .png only.",
+  "msstyleEditor.zip (2.1.2.0, 565 KB, Windows 10/11 x64, a portable exe, no install; needs .NET Framework 4.5, present in Windows 8+). To apply third-party themes Windows must be patched with SecureUxTheme or UltraUXThemePatcher, otherwise Microsoft blocks themes; English UI."
+ ],
+ "eg": [
+  "Download msstyleEditor.zip from the GitHub releases page (nptr/msstyleEditor) and unpack it: it is a portable exe.",
+  "Make sure .NET Framework 4.5 is installed (it usually is on Windows 10/11).",
+  "To apply third-party themes install a uxtheme patcher (SecureUxTheme or UltraUXThemePatcher per README).",
+  "Open msstyleEditor.exe, load a .msstyles file (aero or your own theme) and back the file up first.",
+  "Find the class, part and state you need (Button, Pushbutton, Pressed) and change the properties (BackgroundColor, Margins etc.).",
+  "Save the style and apply it in Settings, Personalization; mind the limits: .png only, no new fonts."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; Vista–11 .msstyles)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "100 МБ (рекомендуется 256 МБ)",
+  "disk": "5 МБ + место под копии стилей",
+  "extra": ".NET Framework 4.5; патчер uxtheme (SecureUxTheme или UltraUXThemePatcher) для сторонних тем; права администратора не нужны; интерфейс английский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "100 MB (256 MB recommended)",
+  "diskEn": "5 MB + room for style copies",
+  "extraEn": ".NET Framework 4.5; a uxtheme patcher (SecureUxTheme or UltraUXThemePatcher) for third-party themes; no admin rights; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"872": {
+ "s": "HaloBattery: уровни заряда беспроводных мышей, клавиатур, гарнитур и геймпадов в трее Windows — кольцо заряда, цветные пороги и предупреждения о низком заряде; 12 языков, без прав администратора",
+ "f": [
+  "HaloBattery (HeyOkay/HaloBattery) — бесплатное приложение с открытым кодом (лицензия в репозитории): показывает заряд беспроводных устройств в системном трее Windows 10/11 (x64).",
+  "Возможности (по README): кольцо для мыши, клавиатуры, гарнитуры и геймпада, у каждого своя настройка оповещений; при пороге 20%: 21–30% — янтарный, 20% и ниже — красный, выше 30% — цвет темы; анимация зарядки; заряд читается напрямую — через USB-приёмник 2,4 ГГц, кабель или Bluetooth Windows (софт производителя можно закрыть); при наведении — заряд и оценка оставшегося времени, двойной клик открывает устройство в настройках; по умолчанию оповещения ждут, пока открыта полноэкранная игра; 12 языков интерфейса.",
+  "HaloBattery-2.1.1-setup.exe (2.1.1, 48,9 МБ, Windows 10/11 x64; есть портативный ZIP). Написан на C# с NativeAOT: самодостаточный exe, Python и .NET Runtime не нужны; установка не требует прав администратора; хеш-суммы SHA-256 в SHA256SUMS.txt релиза; интерфейс многоязычный (12 языков)."
+ ],
+ "g": [
+  "Скачайте HaloBattery-2.1.1-setup.exe со страницы релизов GitHub (HeyOkay/HaloBattery) или портативный ZIP.",
+  "Установите (ярлык появится в меню «Пуск»; права администратора не нужны) или распакуйте ZIP целиком в отдельную папку.",
+  "Запустите HaloBattery — в трее появятся кольца заряда подключённых устройств.",
+  "В настройках выберите устройство и настройте порог оповещений и поведение (ждать ли при полноэкранной игре).",
+  "Наведите курсор на иконку — заряд и оценка времени; двойной клик открывает устройство в настройках.",
+  "При желании смените язык интерфейса в параметрах; проверьте сумму SHA-256 по SHA256SUMS.txt."
+ ],
+ "es": "HaloBattery: battery levels of wireless mice, keyboards, headsets and controllers in the Windows tray — a charge ring, colour thresholds and low-battery alerts; 12 languages, no admin rights",
+ "ef": [
+  "HaloBattery (HeyOkay/HaloBattery) is a free open-source (licence in repo) app: it shows wireless device battery levels in the Windows 10/11 (x64) system tray.",
+  "Features (per README): a ring for your mouse, keyboard, headset and controller, each with its own alert settings; with a 20% threshold: 21–30% is amber, 20% or less is red, above 30% follows the tray theme; charging animation; battery is read directly via a 2.4 GHz USB receiver, a cable or Windows Bluetooth (vendor software can be closed); hover for charge and estimated time left, double-click opens the device in Settings; by default alerts wait while a full-screen game is open; 12 UI languages.",
+  "HaloBattery-2.1.1-setup.exe (2.1.1, 48.9 MB, Windows 10/11 x64; a portable ZIP exists). Written in C# with NativeAOT: a self-contained exe, no Python or .NET Runtime needed; the installer needs no admin rights; SHA-256 hashes in the release's SHA256SUMS.txt; multilingual UI (12 languages)."
+ ],
+ "eg": [
+  "Download HaloBattery-2.1.1-setup.exe from the GitHub releases page (HeyOkay/HaloBattery) or the portable ZIP.",
+  "Install it (a Start menu entry is added; no admin rights needed) or unpack the ZIP entirely into its own folder.",
+  "Launch HaloBattery: charge rings for connected devices appear in the tray.",
+  "In Settings pick a device and set the alert threshold and behaviour (whether to wait during full-screen games).",
+  "Hover over the icon for the charge and time estimate; double-click opens that device in Settings.",
+  "Change the UI language in Settings if you like; verify the SHA-256 hash against SHA256SUMS.txt."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "100 МБ (рекомендуется 256 МБ)",
+  "disk": "100 МБ свободного места",
+  "extra": "Беспроводные устройства с приёмником 2,4 ГГц, кабелем или Bluetooth; права администратора не нужны; интерфейс многоязычный (12 языков)",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "100 MB (256 MB recommended)",
+  "diskEn": "100 MB free space",
+  "extraEn": "Wireless devices with a 2.4 GHz receiver, cable or Bluetooth; no admin rights; multilingual UI (12 languages)"
+ },
+ "shot": {"action": "keep"}
+},
+"873": {
+ "s": "TorrentPlayer: потоковое воспроизведение видео и аудио прямо из торрентов, как из стримингового сервиса — запуск за секунды, перемотка на любой момент, без клиента-качалки, серверов и аккаунтов",
+ "f": [
+  "TorrentPlayer (torrentplayer/torrentplayer) — бесплатное открытое приложение для ПК (лицензия в репозитории, сайт torrentplayer.io): «Stream at the speed of the swarm» — играет любой торрент прямо из BitTorrent, как стриминговый сервис.",
+  "Возможности (по README): фильмы и сериалы, музыка, подкасты, аудиокниги, лекции и открытые медиа; старт за секунды; перемотка на нужный момент почти мгновенно, задолго до того, как скачивание дойдёт до него; не нужны отдельный торрент-клиент, ожидание файла и сервер-посредник.",
+  "TorrentPlayer_0.3.3_x64-setup.exe (0.3.3, 9,25 МБ, Windows 10/11 x64). Нужен интернет и права администратора для установки; версия ранняя (0.3.3); вы отвечаете за наличие прав на скачивание и раздачу того, что смотрите; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте TorrentPlayer_0.3.3_x64-setup.exe со страницы релизов GitHub (torrentplayer/torrentplayer) и установите.",
+  "Запустите TorrentPlayer; сеть и клиент настраивать не нужно.",
+  "Откройте magnet-ссылку, торрент-файл или ссылку на страницу раздачи (по README).",
+  "Нажмите Play — воспроизведение начнётся через несколько секунд.",
+  "Перетащите ползунок на нужный момент — плеер догрузит нужные куски и продолжит с этого места.",
+  "Проверяйте обновления на странице релизов; используйте только легальный и доступный вам контент."
+ ],
+ "es": "TorrentPlayer: stream video and audio straight from torrents like from a streaming service — starts in seconds, seeks to any moment, no download client, servers or accounts",
+ "ef": [
+  "TorrentPlayer (torrentplayer/torrentplayer) is a free open-source desktop app (licence in repo, website torrentplayer.io): Stream at the speed of the swarm — it plays any torrent straight from BitTorrent like a streaming service.",
+  "Features (per README): movies and shows, music, podcasts, audiobooks, lectures and open media; starts in seconds; seeking to any moment is nearly instant, long before the download gets there; no separate torrent client, no waiting for the file and no server in between.",
+  "TorrentPlayer_0.3.3_x64-setup.exe (0.3.3, 9.25 MB, Windows 10/11 x64). Needs internet and admin rights for installation; an early version (0.3.3); you are responsible for having the right to download and share what you play; English UI."
+ ],
+ "eg": [
+  "Download TorrentPlayer_0.3.3_x64-setup.exe from the GitHub releases page (torrentplayer/torrentplayer) and install it.",
+  "Launch TorrentPlayer: no network or client setup is needed.",
+  "Open a magnet link, a torrent file or a torrent page link (per README).",
+  "Press Play: playback starts within seconds.",
+  "Drag the seek bar to the moment you want: the player fetches the needed pieces and continues from there.",
+  "Check for updates on the releases page; use only legal content you have the right to access."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый (2+ ядра)",
+  "ram": "512 МБ (рекомендуется 1 ГБ)",
+  "disk": "100 МБ + место под кэш",
+  "extra": "Интернет; права администратора для установки; только легальный и доступный вам контент; интерфейс английский",
+  "cpuEn": "Any x86-compatible (2+ cores)",
+  "ramEn": "512 MB (1 GB recommended)",
+  "diskEn": "100 MB + room for cache",
+  "extraEn": "Internet; admin rights for installation; legal content you have access to only; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"874": {
+ "s": "Livewallpaper (проект GiantappMan): менеджер живых обоев для Windows — библиотека и установка анимированных обоев рабочего стола; версия III в режиме поддержки, готовится IV; интерфейс на китайском",
+ "f": [
+  "Livewallpaper (GiantappMan/livewallpaper) — бесплатное приложение для Windows с открытым кодом (лицензия в репозитории): менеджер живых (анимированных) обоев рабочего стола; предыдущая ветка — 2.x, текущая — «III».",
+  "Что известно (по README): версия III находится в режиме поддержки, версия IV в разработке; есть версия в Microsoft Store (9MWTG433JV6B) и зеркала; развиваются новый клиент и новое сообщество; подробности, скриншоты и документация — в репозитории.",
+  "LiveWallpaper_Installer_v3.1.4.exe (3.1.4, 42,5 МБ, Windows 10/11 x64). Права администратора нужны для установки; интерфейс китайский; проект в режиме поддержки — крупные обновления ожидаются в версии IV."
+ ],
+ "g": [
+  "Скачайте LiveWallpaper_Installer_v3.1.4.exe со страницы релизов GitHub (GiantappMan/livewallpaper) и установите.",
+  "Запустите приложение — откроется библиотека и менеджер обоев.",
+  "Выберите или загрузите анимированные обои из каталога и примените их к рабочему столу.",
+  "Настройте параметры воспроизведения и производительности в настройках обоев.",
+  "При необходимости отключите паузу или автозапуск в параметрах приложения.",
+  "Следите за обновлениями на странице релизов; версия также есть в Microsoft Store (9MWTG433JV6B); интерфейс китайский."
+ ],
+ "es": "Livewallpaper (by GiantappMan): a live wallpaper manager for Windows — a library and installer of animated desktop wallpapers; version III is in maintenance, IV is in development; Chinese UI",
+ "ef": [
+  "Livewallpaper (GiantappMan/livewallpaper) is a free open-source (licence in repo) app for Windows: a live (animated) desktop wallpaper manager; the previous branch is 2.x and the current one is III.",
+  "What is known (per README): version III is in maintenance mode while version IV is in development; there is a Microsoft Store version (9MWTG433JV6B) and mirrors; a new client and community are being built; details, screenshots and docs are in the repository.",
+  "LiveWallpaper_Installer_v3.1.4.exe (3.1.4, 42.5 MB, Windows 10/11 x64). Admin rights are needed for installation; Chinese UI; the project is in maintenance, major updates are expected in version IV."
+ ],
+ "eg": [
+  "Download LiveWallpaper_Installer_v3.1.4.exe from the GitHub releases page (GiantappMan/livewallpaper) and install it.",
+  "Launch the app: the wallpaper library and manager opens.",
+  "Pick or download animated wallpapers from the catalog and apply one to the desktop.",
+  "Tune playback and performance options in the wallpaper settings.",
+  "Disable pause or autostart in the app settings if you need to.",
+  "Watch for updates on the releases page; a Microsoft Store version (9MWTG433JV6B) also exists; the UI is Chinese."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый (2+ ядра)",
+  "ram": "512 МБ (рекомендуется 1 ГБ)",
+  "disk": "300 МБ + место под обои",
+  "extra": "Права администратора для установки; интернет для каталога обоев; интерфейс китайский",
+  "cpuEn": "Any x86-compatible (2+ cores)",
+  "ramEn": "512 MB (1 GB recommended)",
+  "diskEn": "300 MB + room for wallpapers",
+  "extraEn": "Admin rights for installation; internet for the wallpaper catalog; Chinese UI"
+ },
+ "shot": {"action": "keep"}
+},
+"875": {
+ "s": "NanaBox: лёгкая виртуализация Hyper-V в стиле «из коробки» с XAML-интерфейсом от M2Team — на основе Host Compute System API, Remote Desktop ActiveX и XAML Islands; портативный набор бинарников",
+ "f": [
+  "NanaBox (M2Team/NanaBox) — бесплатное приложение с открытым кодом (лицензия уточняется в репозитории) от команды M2Team: «третьесторонний лёгкий XAML-ориентированный на готовое использование Hyper-V-гипервизор на базе Host Compute System API, Remote Desktop ActiveX и XAML Islands».",
+  "Что это даёт: простая оболочка для виртуальных машин Hyper-V на Windows 10/11 Pro/Enterprise с современным интерфейсом; компактные JSON-конфигурации машин и быстрый запуск без громоздкой консоли; подробности и примеры — в вики и документации репозитория.",
+  "NanaBox_2.0.1701.0_Binaries.zip (2.0.1701.0, 1,19 МБ, Windows 10/11 x64). Требуется включённая компонента «Платформа Windows Hypervisor» (Hyper-V); права администратора для включения компонент и установки драйверов; интерфейс английский."
+ ],
+ "g": [
+  "Включите компонент «Платформа Windows Hypervisor» (Hyper-V) в «Компоненты Windows» и перезагрузите ПК.",
+  "Скачайте NanaBox_2.0.1701.0_Binaries.zip со страницы релизов GitHub (M2Team/NanaBox) и распакуйте в отдельную папку.",
+  "Запустите NanaBox; при необходимости установите дополнительные компоненты из комплекта (по README).",
+  "Создайте новую виртуальную машину и укажите ISO-образ Windows или другой ОС.",
+  "Настройте память, процессоры, сеть и диски в свойствах машины (JSON-конфигурация).",
+  "Запустите машину и подключайтесь к консоли; примеры конфигураций и советы — в вики репозитория."
+ ],
+ "es": "NanaBox: a lightweight out-of-box Hyper-V virtualization front-end with an XAML UI by M2Team — built on the Host Compute System API, Remote Desktop ActiveX and XAML Islands; a portable binaries archive",
+ "ef": [
+  "NanaBox (M2Team/NanaBox) is a free open-source app (check the licence in the repository) by the M2Team: the third-party lightweight XAML-based out-of-box-experience oriented Hyper-V virtualization software based on Host Compute System API, Remote Desktop ActiveX control and XAML Islands.",
+  "What it gives you: a simple shell for Hyper-V virtual machines on Windows 10/11 Pro/Enterprise with a modern interface; compact JSON machine configurations and fast launches without the bulky console; details and examples are in the repository wiki and docs.",
+  "NanaBox_2.0.1701.0_Binaries.zip (2.0.1701.0, 1.19 MB, Windows 10/11 x64). The Windows Hypervisor Platform (Hyper-V) component must be enabled; admin rights are needed to enable components and install drivers; English UI."
+ ],
+ "eg": [
+  "Enable the Windows Hypervisor Platform (Hyper-V) feature in Windows Features and reboot.",
+  "Download NanaBox_2.0.1701.0_Binaries.zip from the GitHub releases page (M2Team/NanaBox) and unpack it into a separate folder.",
+  "Run NanaBox; install any bundled extra components if the README says so.",
+  "Create a new virtual machine and point it to a Windows or other OS ISO image.",
+  "Set memory, processors, network and disks in the machine properties (JSON configuration).",
+  "Start the VM and connect to its console; examples and tips are in the repository wiki."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 Pro / Enterprise (x64)",
+  "bit": "x64",
+  "cpu": "Процессор с аппаратной виртуализацией (Intel VT-x или AMD-V)",
+  "ram": "8 ГБ (рекомендуется 16 ГБ)",
+  "disk": "100 МБ + место под виртуальные диски",
+  "extra": "Включённая «Платформа Windows Hypervisor» (Hyper-V); права администратора для включения компонент; интерфейс английский",
+  "cpuEn": "CPU with hardware virtualization (Intel VT-x or AMD-V)",
+  "ramEn": "8 GB (16 GB recommended)",
+  "diskEn": "100 MB + room for virtual disks",
+  "extraEn": "Windows Hypervisor Platform (Hyper-V) enabled; admin rights to enable components; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"876": {
+ "s": "Kaku: музыкальный плеер с интеграцией онлайн-платформ (YouTube, SoundCloud, Vimeo и др.) — воспроизведение и плейлисты из интернета и локальной фонотеки; Windows, Linux, macOS",
+ "f": [
+  "Kaku (EragonJ/Kaku) — бесплатный музыкальный плеер с открытым кодом (лицензия в репозитории) для Windows, Linux и macOS: «A highly integrated music player that supports different online platforms like YouTube, SoundCloud, Vimeo and more».",
+  "Возможности (по README): воспроизведение музыки из онлайн-платформ (YouTube, SoundCloud, Vimeo и других) в едином интерфейсе плеера; сборки для Windows, Linux (deb) и macOS; поддержка проекта через Open Collective и Patreon.",
+  "Kaku-Setup-2.0.2.exe (2.0.2, 73,3 МБ, Windows 10/11 x64; есть Linux и macOS). Права администратора для установки; интернет нужен для онлайн-платформ; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте Kaku-Setup-2.0.2.exe со страницы релизов GitHub (EragonJ/Kaku) и установите.",
+  "Запустите Kaku — откроется интерфейс плеера с поиском и библиотекой.",
+  "Найдите трек на поддерживаемой платформе (YouTube, SoundCloud, Vimeo и др.) и добавьте в плейлист.",
+  "Управляйте воспроизведением и составьте плейлисты из любимой музыки.",
+  "При необходимости добавьте локальные файлы (по README).",
+  "Обновляйтесь со страницы релизов; интернет нужен для онлайн-источников."
+ ],
+ "es": "Kaku: a music player integrated with online platforms (YouTube, SoundCloud, Vimeo etc.) — play and build playlists from the internet and local library; Windows, Linux, macOS",
+ "ef": [
+  "Kaku (EragonJ/Kaku) is a free open-source (licence in repo) music player for Windows, Linux and macOS: A highly integrated music player that supports different online platforms like YouTube, SoundCloud, Vimeo and more.",
+  "Features (per README): plays music from online platforms (YouTube, SoundCloud, Vimeo and more) in one player interface; builds for Windows, Linux (deb) and macOS; the project is supported via Open Collective and Patreon.",
+  "Kaku-Setup-2.0.2.exe (2.0.2, 73.3 MB, Windows 10/11 x64; Linux and macOS available). Admin rights for installation; internet is needed for online platforms; English UI."
+ ],
+ "eg": [
+  "Download Kaku-Setup-2.0.2.exe from the GitHub releases page (EragonJ/Kaku) and install it.",
+  "Launch Kaku: the player UI with search and library opens.",
+  "Find a track on a supported platform (YouTube, SoundCloud, Vimeo etc.) and add it to a playlist.",
+  "Control playback and build playlists of your favourite music.",
+  "Add local files if needed (per README).",
+  "Update from the releases page; internet is needed for online sources."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также Linux, macOS)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "300 МБ (рекомендуется 512 МБ)",
+  "disk": "200 МБ свободного места",
+  "extra": "Права администратора для установки; интернет для онлайн-платформ; интерфейс английский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "300 MB (512 MB recommended)",
+  "diskEn": "200 MB free space",
+  "extraEn": "Admin rights for installation; internet for online platforms; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"877": {
+ "s": "Tockler: автоматический трекер работы за компьютером — какие приложения и окна открыты, время простоя, интерактивный таймлайн, статистика по дням, неделям и месяцам, календарь и «Wrapped» за год; портативно",
+ "f": [
+  "Tockler (MayGo/tockler) — бесплатное приложение с открытым кодом (лицензия в репозитории) для Windows, macOS и Linux: автоматически отслеживает использование компьютера и рабочее время.",
+  "Возможности (по README): использование приложений и заголовки окон; состояние компьютера (простой, офлайн, онлайн); интерактивный таймлайн; дневная, недельная и месячная статистика; календарь и графики; «Wrapped» — взгляд на год в виде анимированных слайдов с привычками и фазами, рассчитанными на вашем компьютере.",
+  "tockler-4.0.21-portable-win-x64.exe (4.0.21, 85,3 МБ, Windows 10/11 x64 — портативная сборка; в релизе есть установщик). Права администратора не нужны; интернет не нужен (данные локальны); приложение на Electron; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте tockler-4.0.21-portable-win-x64.exe (или установщик) со страницы релизов GitHub (MayGo/tockler) и запустите.",
+  "При желании включите автозапуск вместе с Windows в настройках приложения.",
+  "Работайте как обычно — Tockler сам фиксирует приложения, окна и время простоя.",
+  "Откройте таймлайн, чтобы увидеть, чем вы занимались в любой момент времени.",
+  "Смотрите статистику по дням, неделям и месяцам в календаре и графиках.",
+  "В конце года откройте «Wrapped» — анимированные слайды с вашими привычками, рассчитанные локально."
+ ],
+ "es": "Tockler: an automatic computer usage and work-time tracker — which apps and windows are open, idle time, an interactive timeline, daily, weekly and monthly stats, calendar and a yearly Wrapped; portable",
+ "ef": [
+  "Tockler (MayGo/tockler) is a free open-source (licence in repo) app for Windows, macOS and Linux: it automatically tracks computer usage and working time.",
+  "Features (per README): application usage and window titles; computer state (idle, offline, online); an interactive timeline; daily, weekly and monthly statistics; calendar views and charts; Wrapped — a look back at the year as animated slides with habits and phases worked out on your own computer.",
+  "tockler-4.0.21-portable-win-x64.exe (4.0.21, 85.3 MB, Windows 10/11 x64, a portable build; an installer exists too). No admin rights; no internet (data stays local); an Electron app; English UI."
+ ],
+ "eg": [
+  "Download tockler-4.0.21-portable-win-x64.exe (or the installer) from the GitHub releases page (MayGo/tockler) and run it.",
+  "Optionally enable autostart with Windows in the app settings.",
+  "Work as usual: Tockler records apps, windows and idle time by itself.",
+  "Open the timeline to see what you were doing at any moment.",
+  "Check daily, weekly and monthly statistics in the calendar and charts.",
+  "At the end of the year open Wrapped: animated slides with your habits, computed locally."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "300 МБ (рекомендуется 512 МБ)",
+  "disk": "300 МБ + место под базу трекера",
+  "extra": "Права администратора не нужны; интернет не нужен; интерфейс английский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "300 MB (512 MB recommended)",
+  "diskEn": "300 MB + room for the tracker database",
+  "extraEn": "No admin rights; no internet needed; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"878": {
+ "s": "Skills Manager: единый менеджер навыков (skills) для ИИ-ассистентов программирования — центральное хранилище, синхронизация символическими ссылками с 32 инструментами (Claude Code, Codex, Cursor, Gemini CLI и др.), маркетплейс, ИИ-перевод",
+ "f": [
+  "Skills Manager (jiweiyeah/Skills-Manager) — бесплатное приложение с открытым кодом (лицензия в репозитории; сайт skillsmanager.freeourdays.com) для macOS, Windows и Linux: «A unified desktop application for managing AI coding assistant skills».",
+  "Возможности (по README): центральное управление всеми навыками ИИ-инструментов; синхронизация символическими ссылками — пишете навык один раз и используете во всех 32 поддерживаемых инструментах (Claude Code, Codex, Cursor, Gemini CLI, Windsurf, Trae, Cline, Augment, Goose и др.) без дублирования; включение и отключение навыка для отдельных инструментов; маркетплейс с установкой и обменом навыками; ИИ-перевод названий, описаний и содержимого навыков; командная палитра Ctrl+K; два языка интерфейса (английский и китайский); свои инструменты с произвольными путями; написан на Rust и Tauri 2.",
+  "Skills.Manager_2.2.0_x64-setup.exe (2.2.0, 6,52 МБ, Windows 10/11 x64). Права администратора для установки; интерфейс английский и китайский; интернет нужен для маркетплейса и ИИ-перевода."
+ ],
+ "g": [
+  "Скачайте Skills.Manager_2.2.0_x64-setup.exe со страницы релизов GitHub (jiweiyeah/Skills-Manager) и установите.",
+  "Запустите Skills Manager — откроется единое хранилище навыков.",
+  "Добавьте существующие навыки или установите новые из маркетплейса.",
+  "Включите синхронизацию для нужных инструментов (Claude Code, Codex, Cursor, Gemini CLI и др.) — связи создаются символическими ссылками.",
+  "Управляйте навыками для каждого инструмента отдельно (включать и отключать без удаления файлов), добавляйте свои инструменты с путями.",
+  "Пользуйтесь Ctrl+K для быстрого поиска действий и включите ИИ-перевод описаний при необходимости."
+ ],
+ "es": "Skills Manager: a unified manager of skills for AI coding assistants — a central store, symlink sync with 32 tools (Claude Code, Codex, Cursor, Gemini CLI etc.), a marketplace, AI translation",
+ "ef": [
+  "Skills Manager (jiweiyeah/Skills-Manager) is a free open-source (licence in repo; website skillsmanager.freeourdays.com) app for macOS, Windows and Linux: A unified desktop application for managing AI coding assistant skills.",
+  "Features (per README): centralised management of all AI tool skills; symlink synchronisation — write a skill once and use it across 32 supported tools (Claude Code, Codex, Cursor, Gemini CLI, Windsurf, Trae, Cline, Augment, Goose and more) without duplication; enable or disable a skill per tool; a marketplace to install and share skills; LLM translation of skill names, descriptions and content; a Ctrl+K command palette; two UI languages (English and Chinese); custom tools with custom paths; built with Rust and Tauri 2.",
+  "Skills.Manager_2.2.0_x64-setup.exe (2.2.0, 6.52 MB, Windows 10/11 x64). Admin rights for installation; English and Chinese UI; internet for the marketplace and AI translation."
+ ],
+ "eg": [
+  "Download Skills.Manager_2.2.0_x64-setup.exe from the GitHub releases page (jiweiyeah/Skills-Manager) and install it.",
+  "Launch Skills Manager: the central skill store opens.",
+  "Add existing skills or install new ones from the marketplace.",
+  "Enable sync for the tools you use (Claude Code, Codex, Cursor, Gemini CLI etc.): links are created as symlinks.",
+  "Manage skills per tool (enable or disable without deleting files) and add custom tools with their paths.",
+  "Use Ctrl+K for quick actions and enable AI translation of descriptions if needed."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "200 МБ (рекомендуется 512 МБ)",
+  "disk": "100 МБ свободного места",
+  "extra": "Установленные ИИ-инструменты (Claude Code, Codex, Cursor и др.); права администратора для установки; интернет для маркетплейса; интерфейс английский и китайский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "200 MB (512 MB recommended)",
+  "diskEn": "100 MB free space",
+  "extraEn": "Installed AI tools (Claude Code, Codex, Cursor etc.); admin rights for installation; internet for the marketplace; English and Chinese UI"
+ },
+ "shot": {"action": "keep"}
+}
+}

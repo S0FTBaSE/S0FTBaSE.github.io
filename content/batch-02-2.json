@@ -1,0 +1,1228 @@
+{
+    "196":  {
+                "s":  "Менеджер загрузок с ускорением, докачкой и загрузкой видео с сайтов",
+                "f":  [
+                          "Free Download Manager (FDM) — бесплатный менеджер загрузок для Windows. Он качает файлы в несколько потоков (до 16), поддерживает докачку после разрыва, планировщик, ограничение скорости, перехват ссылок из браузеров (Chrome, Firefox, Edge) и загрузку торрентов через встроенный BitTorrent-движок.",
+                          "FDM умеет загружать видео и музыку с популярных сайтов (YouTube, Vimeo и др.) в разных форматах и качестве, конвертировать MP4 в MP3, а также скачивать по FTP/HTTP/HTTPS. Есть удалённое управление через веб-интерфейс и portable-версия.",
+                          "Программа бесплатна, работает на Windows 7–11 x86/x64, имеет русский интерфейс. Безопасна при загрузке с официальных сайтов (избегайте рекламных страниц-обёрток); полезна для скачивания больших образов, дистрибутивов и файлов по нестабильному соединению."
+                      ],
+                "g":  [
+                          "Скачайте FDM с официального сайта (Windows 64-bit) и установите, сняв галочки с необязательных дополнений.",
+                          "Запустите FDM; при первом запуске разрешите интеграцию с браузерами (расширение FDM).",
+                          "Скопируйте ссылку на файл — FDM перехватит её и предложит загрузку (или вставьте ссылку вручную «+»).",
+                          "Выберите папку назначения и нажмите «Загрузить»; в списке следите за скоростью и потоками.",
+                          "Для докачки после сбоя нажмите «Возобновить»; FDM продолжит с места остановки.",
+                          "Настройте количество потоков: «Настройки → Загрузка → Соединения» (рекомендуется 4–8).",
+                          "Для загрузки видео вставьте ссылку на страницу — FDM предложит форматы; выберите нужный и качество."
+                      ],
+                "es":  "Download manager with acceleration, resume and video downloading from sites",
+                "ef":  [
+                           "Free Download Manager (FDM) is a free Windows download manager. It downloads in multiple threads (up to 16), resumes after interruptions, offers scheduling, speed limits, browser link interception (Chrome, Firefox, Edge) and BitTorrent downloads via a built-in engine.",
+                           "FDM downloads video and music from popular sites (YouTube, Vimeo etc.) in various formats and quality, converts MP4 to MP3 and supports FTP/HTTP/HTTPS. Remote web control and a portable build are included.",
+                           "The program is free, runs on Windows 7–11 x86/x64 and has a Russian UI. Download from official sites to avoid ad wrappers; useful for large images, installers and flaky connections."
+                       ],
+                "eg":  [
+                           "Download FDM from the official site (Windows 64-bit) and install it, skipping optional extras.",
+                           "Launch FDM and allow browser integration (FDM extension) on first run.",
+                           "Copy a file link — FDM intercepts it and offers the download (or paste manually with +).",
+                           "Choose the destination folder and press Download; watch speed and threads in the list.",
+                           "After a failure press Resume; FDM continues from the stop point.",
+                           "Set thread count: Settings → Downloads → Connections (4–8 recommended).",
+                           "For video paste the page URL — FDM offers formats; pick one and the quality."
+                       ],
+                "spec":  {
+                             "os":  "Windows 7 / 8.1 / 10 / 11",
+                             "bit":  "x64/x86",
+                             "cpu":  "Любой x86-совместимый",
+                             "ram":  "512 МБ",
+                             "disk":  "100 МБ свободного места + место под загрузки",
+                             "extra":  "Интернет; расширение FDM для браузера (опционально); для торрентов — встроено; права администратора для установки",
+                             "cpuEn":  "Any x86-compatible",
+                             "ramEn":  "512 MB",
+                             "diskEn":  "100 MB free space + space for downloads",
+                             "extraEn":  "Internet; FDM browser extension (optional); torrents built in; administrator rights for setup"
+                         },
+                "shot":  {
+                             "action":  "keep"
+                         }
+            },
+    "197":  {
+                "s":  "Бесплатный архиватор с 200+ форматами, шифрованием и двухпанельным режимом",
+                "f":  [
+                          "PeaZip — бесплатный архиватор с открытым кодом для Windows и Linux. Он создаёт и распаковывает 7z, ZIP, TAR, GZ, BZ2, XZ, ZST, WIM, UDF, ISO и ещё более 200 форматов (через 7-Zip-бэкенд и плагины), поддерживает разбиение на тома и восстановление архивов.",
+                          "В программе есть шифрование AES-256 и Twofish, двухпанельный файловый менеджер, предпросмотр, проверка контрольных сумм (CRC/SHA), конвертация архивов, режим «Удалить и зашифровать» (PeaZip Free), а также скрипты для автоматизации. Интерфейс переводится на русский язык.",
+                          "PeaZip бесплатен, работает на Windows 7–11 x86/x64, портативная версия не требует установки. Удобен для работы с архивами диагностических программ, сжатия образов и отправки защищённых паролем архивов; не имеет рекламы и всплывающих окон."
+                      ],
+                "g":  [
+                          "Скачайте установщик PeaZip (или portable) с официального сайта и запустите.",
+                          "Откройте архив: «Файл → Открыть» или перетащите архив в окно; содержимое покажется в списке.",
+                          "Для распаковки выберите элементы и нажмите «Распаковать» (или «Распаковать в...»).",
+                          "Для создания архива: «Файл → Новый архив», добавьте файлы, выберите формат (7z/ZIP) и нажмите «Добавить».",
+                          "На вкладке «Шифрование» задайте пароль и алгоритм AES-256; при необходимости включите шифрование имён файлов (для 7z).",
+                          "Для многочастного архива в настройках архива укажите размер тома (например, 1 GiB).",
+                          "Проверьте целостность/хэш: «Файл → Контрольная сумма» или «Тест архива»."
+                      ],
+                "es":  "Free archiver with 200+ formats, encryption and a two-pane mode",
+                "ef":  [
+                           "PeaZip is a free open-source archiver for Windows and Linux. It creates and extracts 7z, ZIP, TAR, GZ, BZ2, XZ, ZST, WIM, UDF, ISO and 200+ more formats (via the 7-Zip backend and plugins), supports multi-volume archives and recovery.",
+                           "It offers AES-256 and Twofish encryption, a two-pane file manager, preview, checksum verification (CRC/SHA), archive conversion, automation scripts and a Russian UI.",
+                           "PeaZip is free, runs on Windows 7–11 x86/x64 and has a portable build. Handy for diagnostic program archives, compressing images and sending password-protected archives; ad-free."
+                       ],
+                "eg":  [
+                           "Download the PeaZip installer (or portable) from the official site and run it.",
+                           "Open an archive: File → Open or drag it into the window; contents appear in the list.",
+                           "To extract select items and press Extract (or Extract to...).",
+                           "To create an archive: File → New Archive, add files, pick format (7z/ZIP) and press Add.",
+                           "On the Encryption tab set a password and AES-256; optionally encrypt filenames (7z).",
+                           "For multi-volume archives set the volume size (e.g. 1 GiB) in archive options.",
+                           "Verify integrity/hash: File → Checksum or Test archive."
+                       ],
+                "spec":  {
+                             "os":  "Windows 7 / 8.1 / 10 / 11",
+                             "bit":  "x64/x86",
+                             "cpu":  "Любой x86-совместимый",
+                             "ram":  "256 МБ",
+                             "disk":  "100 МБ свободного места",
+                             "extra":  "Дополнительных компонентов не требуется; portable-версия не требует установки; права администратора для интеграции в контекстное меню",
+                             "cpuEn":  "Any x86-compatible",
+                             "ramEn":  "256 MB",
+                             "diskEn":  "100 MB free space",
+                             "extraEn":  "No extra components; portable build needs no install; administrator rights for context-menu integration"
+                         },
+                "shot":  {
+                             "action":  "keep"
+                         }
+            },
+    "198":  {
+                "s":  "Проверка хэшей файлов MD5/SHA-1/SHA-256 и сравнение контрольных сумм",
+                "f":  [
+                          "HashTab / OpenHashTab — утилиты, встраивающие вкладку «Хэши файлов» в свойства Проводника Windows. Они позволяют в один клик получить MD5, SHA-1, SHA-256, SHA-512, CRC32 и сравнить контрольную сумму с эталонной (поле «Сравнить с» подсвечивает совпадение).",
+                          "OpenHashTab — современная версия с открытым кодом: поддерживает несколько файлов одновременно, копирование хэшей, проверку sum-файлов и алфавиты (HEX/Base64), а HashTab — классический и привычный вариант. Оба работают через контекстное меню «Свойства → Хэши».",
+                          "Утилиты бесплатны, работают на Windows 7–11 x86/x64 и полезны при проверке целостности дистрибутивов и прошивок после загрузки, сравнении файлов и подтверждении контрольных сумм образов. В сочетании с FM-менеджерами (Total Commander, Far) удобно сверять скачанные файлы."
+                      ],
+                "g":  [
+                          "Скачайте OpenHashTab (или HashTab) с официального сайта и установите.",
+                          "В Проводнике щёлкните правой кнопкой по файлу → «Свойства» → вкладка «Хэши файлов».",
+                          "Дождитесь подсчёта — появятся MD5, SHA-1, SHA-256, SHA-512, CRC32.",
+                          "Вставьте эталонный хэш в поле «Сравнить с» — совпадение подсветится зелёным.",
+                          "Для нескольких файлов выделите их и откройте свойства — вкладка покажет хэши для каждого.",
+                          "Скопируйте нужный хэш кнопкой Copy; для sum-файла используйте вкладку «Проверка» (OpenHashTab).",
+                          "Настройте алгоритмы по умолчанию: «Настройки» в окне свойств/в меню программы."
+                      ],
+                "es":  "Verifying file hashes MD5/SHA-1/SHA-256 and comparing checksums",
+                "ef":  [
+                           "HashTab / OpenHashTab add a File Hashes tab to Windows Explorer properties. They give MD5, SHA-1, SHA-256, SHA-512 and CRC32 in one click and compare a checksum with a reference (the Compare field highlights matches).",
+                           "OpenHashTab is the modern open-source version: multi-file support, hash copy, sum-file verification and HEX/Base64 alphabets; HashTab is the classic option. Both appear in Properties → Hashes.",
+                           "The tools are free, run on Windows 7–11 x86/x64 and help verify installers and firmware after download, compare files and confirm image checksums."
+                       ],
+                "eg":  [
+                           "Download OpenHashTab (or HashTab) from the official site and install it.",
+                           "In Explorer right-click a file → Properties → File Hashes tab.",
+                           "Wait for the calculation — MD5, SHA-1, SHA-256, SHA-512, CRC32 appear.",
+                           "Paste the expected hash into the Compare field — a match is highlighted green.",
+                           "For several files select them and open properties — hashes are shown per file.",
+                           "Copy a hash with the Copy button; verify sum files on the Check tab (OpenHashTab).",
+                           "Pick default algorithms in Settings inside the properties window or the app menu."
+                       ],
+                "spec":  {
+                             "os":  "Windows 7 / 8.1 / 10 / 11",
+                             "bit":  "x64/x86",
+                             "cpu":  "Любой x86-совместимый",
+                             "ram":  "64 МБ",
+                             "disk":  "10 МБ свободного места",
+                             "extra":  "Права администратора для установки; дополнительных компонентов не требуется",
+                             "cpuEn":  "Any x86-compatible",
+                             "ramEn":  "64 MB",
+                             "diskEn":  "10 MB free space",
+                             "extraEn":  "Administrator rights for setup; no extra components"
+                         },
+                "shot":  {
+                             "action":  "keep"
+                         }
+            },
+    "199":  {
+                "s":  "Управление вентиляторами и мониторинг температур ПК по командам",
+                "f":  [
+                          "SpeedFan / FanControl — утилиты для управления кулерами и мониторинга температур. SpeedFan читает датчики материнской платы/дисков, управляет вентиляторами через ШИМ (регулировка скорости в зависимости от температуры) и показывает напряжения/частоты; FanControl — современная открытая альтернатива с гибкими кривыми и профилями.",
+                          "С их помощью можно настроить тихую работу ПК (кривые оборотов по температуре CPU/GPU), снизить шум ночью, следить за перегревом и автоматически повышать обороты при нагрузке. Поддерживаются многие контроллеры Super I/O (Nuvoton, ITE, Fintek), видеокарты NVIDIA/AMD (через плагины) и AIO-помпы.",
+                          "Обе утилиты бесплатны, работают на Windows 7–11 x86/x64 (FanControl требует .NET 8/старше). Требуют прав администратора и аккуратности: неправильная конфигурация может отключить вентилятор, поэтому после настройки проверяйте температуры под нагрузкой."
+                      ],
+                "g":  [
+                          "Скачайте FanControl (или SpeedFan) с официального сайта и установите/распакуйте.",
+                          "Запустите от имени администратора; для FanControl выберите ECU/контроллеры в мастере первого запуска.",
+                          "Откройте список датчиков и вентиляторов; найдите соответствующие кулеры (CPU/корпус/помпа) по скорости.",
+                          "Создайте кривую: «Controls → New → Curve» (FanControl), задайте точки «температура → % оборотов» (например, 30°C → 30%, 70°C → 100%).",
+                          "Привяжите кривую к вентилятору: в карточке контрола выберите Source = ваша кривая.",
+                          "Проверьте работу: нагрузите CPU (AIDA64/OCCT) и убедитесь, что обороты растут, а температуры в норме.",
+                          "Сохраните профиль (Profile/Configuration) и включите автозапуск в свёрнутом виде."
+                      ],
+                "es":  "Fan control and temperature monitoring with curves and profiles",
+                "ef":  [
+                           "SpeedFan / FanControl control fans and monitor temperatures. SpeedFan reads motherboard/disk sensors, manages fans via PWM depending on temperature and shows voltages/clocks; FanControl is a modern open-source alternative with flexible curves and profiles.",
+                           "They enable quiet operation (fan curves by CPU/GPU temp), lower noise at night, overheat monitoring and automatic ramp-up under load. Many Super I/O controllers (Nuvoton, ITE, Fintek), NVIDIA/AMD GPUs (plugins) and AIO pumps are supported.",
+                           "Both are free, run on Windows 7–11 x86/x64 (FanControl needs .NET 8+). They require administrator rights and care: a wrong setup can stop a fan, so verify temperatures under load."
+                       ],
+                "eg":  [
+                           "Download FanControl (or SpeedFan) from the official site and install/unpack it.",
+                           "Run it as administrator; in FanControl complete the first-run controller wizard.",
+                           "Review sensors and fans; identify CPU/case/pump fans by speed.",
+                           "Create a curve: Controls → New → Curve and set temperature → % points (e.g. 30 °C → 30%, 70 °C → 100%).",
+                           "Bind the curve to a fan: set the control Source to your curve.",
+                           "Test: stress the CPU (AIDA64/OCCT) and confirm RPM rises and temperatures stay safe.",
+                           "Save the profile and enable autostart/minimized."
+                       ],
+                "spec":  {
+                             "os":  "Windows 7 / 8.1 / 10 / 11",
+                             "bit":  "x64/x86",
+                             "cpu":  "Любой x86-совместимый",
+                             "ram":  "256 МБ",
+                             "disk":  "50 МБ свободного места",
+                             "extra":  "Права администратора; .NET 8 Desktop Runtime (для FanControl); поддержка ШИМ материнской платы; функции зависят от чипсета",
+                             "cpuEn":  "Any x86-compatible",
+                             "ramEn":  "256 MB",
+                             "diskEn":  "50 MB free space",
+                             "extraEn":  "Administrator rights; .NET 8 Desktop Runtime (FanControl); motherboard PWM support; features depend on chipset"
+                         },
+                "shot":  {
+                             "action":  "keep"
+                         }
+            },
+    "200":  {
+                "s":  "Набор утилит Microsoft PowerToys: FancyZones, PowerRename, Text Extractor и другие",
+                "f":  [
+                          "Microsoft PowerToys — набор мощных утилит для продвинутых пользователей Windows 10/11. В него входят FancyZones (менеджер раскладки окон), PowerRename (пакетное переименование с regex), PowerToys Run (быстрый лаунчер по Alt+Space), Text Extractor (OCR текста с экрана), Color Picker, Image Resizer, Keyboard Manager, Always on Top и многое другое.",
+                          "PowerToys особенно полезны при работе с большим объёмом данных и документации: колонки процессов, Paste as Plain Text, Advanced Paste (форматирование при вставке), File Locksmith (кто держит файл), Environment Variables Editor, Registry Preview, Screen Ruler и Workspaces. Настройки синхронизируются/экспортируются.",
+                          "Набор бесплатен, с открытым кодом, работает на Windows 10 (2004+) и 11 x64 (требует .NET 8 Desktop Runtime и WebView2). Активно обновляется Microsoft; полезен для автоматизации рутины, OCR скриншотов схем и быстрого запуска программ."
+                      ],
+                "g":  [
+                          "Скачайте PowerToys из Microsoft Store или с GitHub (PowerToysSetup-x64.exe) и установите.",
+                          "Запустите PowerToys; в левом меню выберите модуль, который нужно включить (переключатель ON).",
+                          "Включите FancyZones → запустите редактор раскладок (Win+Shift+`), настройте зоны и закрепите окна по Win+стрелки.",
+                          "Включите PowerToys Run и вызовите поиск по Alt+Space; введите имя программы/файла.",
+                          "Включите Text Extractor: Win+Shift+T, выделите область — текст скопируется в буфер.",
+                          "Настройте PowerRename: выделите файлы → правый клик → PowerRename, используйте поиск/замену с regex.",
+                          "В настройках включите «Запуск при входе в систему» и при желании «Запуск от имени администратора»."
+                      ],
+                "es":  "Microsoft PowerToys utility suite: FancyZones, PowerRename, Text Extractor and more",
+                "ef":  [
+                           "Microsoft PowerToys is a suite of power-user tools for Windows 10/11. It includes FancyZones (window layouts), PowerRename (regex batch rename), PowerToys Run (fast launcher via Alt+Space), Text Extractor (OCR from screen), Color Picker, Image Resizer, Keyboard Manager, Always on Top and more.",
+                           "PowerToys help with heavy data and documentation work: process columns, Paste as Plain Text, Advanced Paste, File Locksmith (who holds a file), Environment Variables Editor, Registry Preview, Screen Ruler and Workspaces. Settings can be exported.",
+                           "The suite is free, open-source, runs on Windows 10 (2004+) and 11 x64 (needs .NET 8 Desktop Runtime and WebView2). Actively updated by Microsoft; great for routine automation, OCR of diagrams and quick launching."
+                       ],
+                "eg":  [
+                           "Install PowerToys from Microsoft Store or GitHub (PowerToysSetup-x64.exe).",
+                           "Launch PowerToys and enable the module you need with its toggle.",
+                           "Enable FancyZones → open the layout editor (Win+Shift+`) and arrange zones; snap windows with Win+arrows.",
+                           "Enable PowerToys Run and call search with Alt+Space; type a program/file name.",
+                           "Enable Text Extractor: Win+Shift+T, select an area — text is copied to clipboard.",
+                           "Set up PowerRename: select files → right-click → PowerRename and search/replace with regex.",
+                           "In settings enable Run at startup and optionally Run as administrator."
+                       ],
+                "spec":  {
+                             "os":  "Windows 10 (2004+) / 11",
+                             "bit":  "x64",
+                             "cpu":  "Любой x86-совместимый",
+                             "ram":  "2 ГБ (рекомендуется 4 ГБ)",
+                             "disk":  "300 МБ свободного места",
+                             "extra":  ".NET 8 Desktop Runtime и WebView2 Runtime (ставятся установщиком); права администратора для установки",
+                             "cpuEn":  "Any x86-compatible",
+                             "ramEn":  "2 GB (4 GB recommended)",
+                             "diskEn":  "300 MB free space",
+                             "extraEn":  ".NET 8 Desktop Runtime and WebView2 Runtime (installed by setup); administrator rights for setup"
+                         },
+                "shot":  {
+                             "action":  "keep"
+                         }
+            },
+    "201":  {
+                "s":  "Дилерская диагностика BMW ISTA+ 4.61.40: тест-планы, схемы, программирование",
+                "f":  [
+                          "BMW ISTA+ 4.61.40 (EN_RU) — дилерская диагностическая система BMW для E-, F-, G- и U-серий. Она выполняет идентификацию автомобиля по VIN, считывание и сброс ошибок, ведомые тест-планы (диагностика по симптому), просмотр живых данных, электросхемы WDS, сервисные функции (сброс ТО, замена АКБ, привязка), а также программирование/кодирование блоков.",
+                          "ISTA+ работает через интерфейсы ICOM A/B/C, ENET-кабель (Ethernet → OBD2) и J2534-адаптеры (OpenPort, Scanmatik/VXDIAG при поддержке). В версии 4.61.40 встроены базы SGBD для большинства автомобилей до 2024 года; интерфейс переведён на русский и английский языки.",
+                          "Установка ISTA+ требует Windows 10/11 x64 (или виртуальной машины), 120+ ГБ на SSD, 16 ГБ ОЗУ для комфортной работы и аккуратной настройки (удаление предыдущих версий, правка реестра, интеграция Ediabas). Для программирования нужен стабилизированный блок питания 13,8 В и совпадение уровней I-Step."
+                      ],
+                "g":  [
+                          "Скачайте образ ISTA+ 4.61.40 (Rheingold) и установите через setup.exe от имени администратора (рекомендуется чистый ПК или ВМ с Win10 x64).",
+                          "Установите EDIABAS (если требуется) и настройте интерфейс: ENET / ICOM / J2534 в ISTA.",
+                          "Подключите адаптер: ENET-кабель к OBD2, ICOM по USB/сети; включите зажигание.",
+                          "Запустите ISTA+, введите VIN вручную или нажмите «Read out vehicle data» (автоопределение).",
+                          "Выберите «Vehicle diagnosis → Operations → Vehicle test» для полного сканирования блоков и чтения ошибок.",
+                          "Для ремонта откройте «Service functions»/«Repair procedures» и следуйте ведомым действиям.",
+                          "Для программирования используйте «Vehicle programming» — убедитесь в питании 13,8 В и стабильном соединении; после работ очистите память ошибок."
+                      ],
+                "es":  "BMW ISTA+ 4.61.40 dealer diagnostics: test plans, diagrams, programming",
+                "ef":  [
+                           "BMW ISTA+ 4.61.40 (EN_RU) is the BMW dealer diagnostic system for E, F, G and U series. It identifies the car by VIN, reads and clears faults, runs guided test plans, shows live data, wiring diagrams (WDS), service functions (service reset, battery registration, matching) and module programming/coding.",
+                           "ISTA+ works via ICOM A/B/C, ENET cable (Ethernet → OBD2) and J2534 adapters (OpenPort, Scanmatik/VXDIAG where supported). Version 4.61.40 embeds SGBD data for most cars up to 2024 and has English/Russian UI.",
+                           "Installing needs Windows 10/11 x64 (or a VM), 120+ GB SSD, 16 GB RAM and careful setup. Programming requires a stabilized 13.8 V PSU and matching I-Step levels."
+                       ],
+                "eg":  [
+                           "Download the ISTA+ 4.61.40 (Rheingold) image and install via setup.exe as administrator (a clean PC/VM with Win10 x64 is recommended).",
+                           "Install EDIABAS if required and configure the interface: ENET / ICOM / J2534 in ISTA.",
+                           "Connect the adapter: ENET to OBD2, ICOM via USB/network; switch on the ignition.",
+                           "Launch ISTA+, enter the VIN manually or press Read out vehicle data.",
+                           "Choose Vehicle diagnosis → Operations → Vehicle test for full module scan and faults.",
+                           "For repairs open Service functions/Repair procedures and follow the guided steps.",
+                           "For programming use Vehicle programming with 13.8 V power and stable connection; clear faults afterwards."
+                       ],
+                "spec":  {
+                             "os":  "Windows 10 / 11",
+                             "bit":  "x64",
+                             "cpu":  "4-ядерный 2,5 ГГц и выше",
+                             "ram":  "8 ГБ (рекомендуется 16 ГБ)",
+                             "disk":  "130 ГБ свободного места (SSD)",
+                             "extra":  "ENET-кабель, ICOM или J2534-адаптер; .NET Framework 4.8, Visual C++ 2015-2022, Java (встроена); для программирования — блок питания 13,8 В и интернет/локальный I-Step",
+                             "cpuEn":  "Quad-core 2.5 GHz or faster",
+                             "ramEn":  "8 GB (16 GB recommended)",
+                             "diskEn":  "130 GB free space (SSD)",
+                             "extraEn":  "ENET cable, ICOM or J2534 adapter; .NET Framework 4.8, Visual C++ 2015-2022, bundled Java; for programming — 13.8 V PSU and internet/local I-Step"
+                         },
+                "shot":  {
+                             "action":  "replace",
+                             "src":  "img/shots/201.jpg",
+                             "credit":  "Интерфейс программы BMW ISTA+ 4.61.40"
+                         }
+            },
+    "202":  {
+                "s":  "Быстрый браузер с блокировкой рекламы и трекеров, VPN и крипто-наградами",
+                "f":  [
+                          "Brave Browser — бесплатный браузер с открытым кодом на движке Chromium, который блокирует рекламу, трекеры и фингерпринтинг по умолчанию. Он загружает страницы быстрее обычных браузеров и экономит трафик, поддерживает Shields (управление блокировкой по сайту), приватные окна с Tor и встроенный VPN (в платной/регионально доступной части).",
+                          "Brave умеет синхронизировать закладки/пароли/расширения между устройствами, поддерживает расширения Chrome Web Store, читающий режим, снимки со скроллом, кошелёк Brave Wallet и программу Brave Rewards (награды BAT за просмотр рекламы, опционально). Встроенные поиск и новостная лента настраиваются.",
+                          "Браузер бесплатен, работает на Windows 10/11 x64, не требует настройки для приватности. Подходит для повседневной работы и серфинга без рекламных баннеров; как и любой Chromium-браузер, совместим с диагностическими веб-сервисами."
+                      ],
+                "g":  [
+                          "Скачайте Brave с официального сайта (64-bit) и установите его.",
+                          "Запустите браузер; на первом экране при желании отключите отправку статистики и рекламные уведомления.",
+                          "Откройте «Настройки → Щиты» и проверьте уровни блокировки (Standard/Strict).",
+                          "Установите расширения: меню → Расширения → Chrome Web Store (те же, что для Chrome).",
+                          "Для приватного окна с Tor используйте «Файл → Новое приватное окно с Tor».",
+                          "Настройте синхронизацию: меню → Настройки → Синхронизация → Начать.",
+                          "При желании откройте Brave Rewards/Wallet и настройте отдельно; при несовместимости сайта снизьте Shield для этого сайта."
+                      ],
+                "es":  "Fast browser with ad/tracker blocking, VPN and crypto rewards",
+                "ef":  [
+                           "Brave Browser is a free open-source browser on Chromium that blocks ads, trackers and fingerprinting by default. It loads pages faster than ordinary browsers, saves traffic and supports Shields (per-site blocking), Tor private windows and a built-in VPN (paid/region-limited).",
+                           "Brave syncs bookmarks/passwords/extensions, supports Chrome Web Store extensions, reading mode, full-page screenshots, Brave Wallet and optional Brave Rewards (BAT rewards for viewing ads). Search and news feed are configurable.",
+                           "The browser is free, runs on Windows 10/11 x64 and needs no privacy setup. Great for everyday work without ad banners; being Chromium-based it is compatible with diagnostic web services."
+                       ],
+                "eg":  [
+                           "Download Brave from the official site (64-bit) and install it.",
+                           "Launch the browser; on the first screen disable telemetry and ad notifications if desired.",
+                           "Open Settings → Shields and check the blocking level (Standard/Strict).",
+                           "Install extensions: menu → Extensions → Chrome Web Store (same as Chrome).",
+                           "For a private window with Tor use File → New Private Window with Tor.",
+                           "Set up sync: menu → Settings → Sync → Start.",
+                           "Optionally configure Brave Rewards/Wallet; lower Shields for a site if it misbehaves."
+                       ],
+                "spec":  {
+                             "os":  "Windows 10 / 11",
+                             "bit":  "x64",
+                             "cpu":  "2-ядерный 1,8 ГГц и выше",
+                             "ram":  "4 ГБ (рекомендуется 8 ГБ)",
+                             "disk":  "500 МБ свободного места",
+                             "extra":  "Интернет; DirectX 11-совместимая видеокарта для аппаратного ускорения; права администратора для установки",
+                             "cpuEn":  "Dual-core 1.8 GHz or faster",
+                             "ramEn":  "4 GB (8 GB recommended)",
+                             "diskEn":  "500 MB free space",
+                             "extraEn":  "Internet; DirectX 11 GPU for hardware acceleration; administrator rights for setup"
+                         },
+                "shot":  {
+                             "action":  "keep"
+                         }
+            },
+    "203":  {
+                "s":  "Гибкий браузер для опытных пользователей: боковая панель вкладок, заметки, почта и блокировщик",
+                "f":  [
+                          "Vivaldi Browser — бесплатный браузер на Chromium для продвинутых пользователей. Он предлагает боковую панель вкладок с группами и сессиями, двухпанельный просмотр, встроенные заметки, скриншоты, почтовый клиент, RSS-ридер, календарь и мощный блокировщик рекламы/трекеров.",
+                          "В Vivaldi почти всё настраивается: расположение панелей, горячие клавиши, жесты мышью, темы, стартовая страница с виджетами, табы сверху/снизу/слева, приватные окна и профили. Поддерживаются расширения Chrome Web Store и синхронизация между устройствами.",
+                          "Браузер бесплатен, работает на Windows 10/11 x64 (и Linux/macOS), не содержит рекламы и трекинга. Подходит тем, кто держит десятки вкладок одновременно (например, документация, форумы, каталоги) и ценит продуктивность."
+                      ],
+                "g":  [
+                          "Скачайте Vivaldi (64-bit) с официального сайта и установите.",
+                          "При первом запуске пройдите быструю настройку (тема, панель вкладок, стартовая страница).",
+                          "Настройте панель вкладок: «Настройки → Вкладки → Положение панели вкладок» (слева/справа/сверху).",
+                          "Включите двухпанельный режим: щёлкните иконку страницы → «Добавить на панель» для второй страницы рядом.",
+                          "Откройте боковую панель (F4) и добавьте заметки, закладки, почту, RSS или календарь.",
+                          "Установите расширения: «Расширения → Chrome Web Store».",
+                          "Настройте синхронизацию: меню → «Синхронизация» и войдите в Vivaldi-аккаунт."
+                      ],
+                "es":  "Flexible browser for power users: vertical tabs, notes, mail and ad blocking",
+                "ef":  [
+                           "Vivaldi Browser is a free Chromium browser for power users. It offers a vertical tab bar with stacks and sessions, split-screen view, built-in notes, screenshots, mail client, RSS reader, calendar and strong ad/tracker blocking.",
+                           "Almost everything is configurable: panel positions, hotkeys, mouse gestures, themes, start page widgets, tab bar position and private windows/profiles. Chrome Web Store extensions and device sync are supported.",
+                           "The browser is free, runs on Windows 10/11 x64 (Linux/macOS too) and has no ads or tracking. Suits those with dozens of open tabs (documentation, forums, catalogs) who value productivity."
+                       ],
+                "eg":  [
+                           "Download Vivaldi (64-bit) from the official site and install it.",
+                           "On first run complete quick setup (theme, tab bar, start page).",
+                           "Configure the tab bar: Settings → Tabs → Tab Bar Position (left/right/top).",
+                           "Enable split screen: click the page icon → Add to Panel for a second page alongside.",
+                           "Open the side panel (F4) and add notes, bookmarks, mail, RSS or calendar.",
+                           "Install extensions: Extensions → Chrome Web Store.",
+                           "Configure sync: menu → Sync and sign in to a Vivaldi account."
+                       ],
+                "spec":  {
+                             "os":  "Windows 10 / 11",
+                             "bit":  "x64",
+                             "cpu":  "2-ядерный 1,8 ГГц и выше",
+                             "ram":  "4 ГБ (рекомендуется 8 ГБ)",
+                             "disk":  "500 МБ свободного места",
+                             "extra":  "Интернет; DirectX 11-совместимая видеокарта; права администратора для установки",
+                             "cpuEn":  "Dual-core 1.8 GHz or faster",
+                             "ramEn":  "4 GB (8 GB recommended)",
+                             "diskEn":  "500 MB free space",
+                             "extraEn":  "Internet; DirectX 11 GPU; administrator rights for setup"
+                         },
+                "shot":  {
+                             "action":  "keep"
+                         }
+            },
+    "204":  {
+                "s":  "Анонимный браузер с маршрутизацией трафика через сеть Tor",
+                "f":  [
+                          "Tor Browser — бесплатный браузер на базе Firefox, который направляет трафик через распределённую сеть Tor (три и более узла), скрывая IP-адрес и защищая от слежения. Он поставляется с предустановленными настройками приватности, блокировкой скриптов, защитой от фингерпринтинга и режимом «Самый безопасный».",
+                          "Браузер изолирует каждый сайт, очищает данные при закрытии, поддерживает HTTPS-Only, мосты и Snowflake/obfs4 для обхода блокировок, а также onion-сервисы (.onion). Внутри — расширение NoScript и Torbutton для управления безопасностью.",
+                          "Tor Browser бесплатен, работает на Windows 7–11 x64 (и других ОС), не требует установки (portable-папка). Он не ускоряет работу и не подходит для потокового видео, но полезен для приватного поиска, проверки сайтов глазами внешнего пользователя и обхода цензуры; соблюдайте законы и правила сервисов."
+                      ],
+                "g":  [
+                          "Скачайте Tor Browser с официального сайта (torproject.org, Windows 64-bit) и распакуйте/установите.",
+                          "Запустите «Start Tor Browser» — при первом запуске выберите «Connect» (или настройте прокси/мост, если сеть блокирует Tor).",
+                          "Дождитесь подключения к сети Tor (строка состояния/вкладка Connection).",
+                          "Откройте «Настройки → Безопасность» и выберите уровень: Standard/Safer/Safest в зависимости от нужд.",
+                          "Для onion-сайтов вводите адреса .onion прямо в адресную строку.",
+                          "Если Tor не подключается, выберите «Настроить подключение → Использовать мост», получите мост (obfs4/Snowflake) или введите адрес вручную.",
+                          "После работы нажмите «New Identity» (Ctrl+Shift+U) для сброса сессии или закройте браузер для очистки."
+                      ],
+                "es":  "Anonymous browser routing traffic through the Tor network",
+                "ef":  [
+                           "Tor Browser is a free Firefox-based browser that routes traffic through the distributed Tor network (three or more relays), hiding the IP address and resisting surveillance. It ships with hardened privacy settings, script blocking, fingerprinting protection and a Safest mode.",
+                           "Each site is isolated, data is cleared on exit, HTTPS-Only, bridges and Snowflake/obfs4 bypass blocks and .onion services are supported. NoScript and Torbutton handle security levels.",
+                           "Tor Browser is free, runs on Windows 7–11 x64 (and other OSes) and needs no installation (portable folder). It is slow and not for streaming video, but useful for private search, viewing sites as an outsider and bypassing censorship; obey laws and site rules."
+                       ],
+                "eg":  [
+                           "Download Tor Browser from the official site (torproject.org, Windows 64-bit) and unpack/install it.",
+                           "Run Start Tor Browser — on first launch press Connect (or configure proxy/bridge if Tor is blocked).",
+                           "Wait for the Tor connection (status bar/Connection tab).",
+                           "Open Settings → Security and choose Standard/Safer/Safest as needed.",
+                           "Type .onion addresses directly into the address bar.",
+                           "If Tor fails to connect use Configure Connection → Use a bridge (obfs4/Snowflake) or enter one manually.",
+                           "Press New Identity (Ctrl+Shift+U) to reset the session or close the browser to wipe data."
+                       ],
+                "spec":  {
+                             "os":  "Windows 7 / 8.1 / 10 / 11",
+                             "bit":  "x64",
+                             "cpu":  "Любой x86-совместимый",
+                             "ram":  "1 ГБ (рекомендуется 2 ГБ)",
+                             "disk":  "300 МБ свободного места",
+                             "extra":  "Интернет; для обхода блокировок — мосты obfs4/Snowflake; права администратора не обязательны",
+                             "cpuEn":  "Any x86-compatible",
+                             "ramEn":  "1 GB (2 GB recommended)",
+                             "diskEn":  "300 MB free space",
+                             "extraEn":  "Internet; obfs4/Snowflake bridges to bypass blocks; administrator rights not required"
+                         },
+                "shot":  {
+                             "action":  "keep"
+                         }
+            },
+    "205":  {
+                "s":  "Лёгкий видеоплеер MPC-HC с аппаратным ускорением и поддержкой субтитров",
+                "f":  [
+                          "MPC-HC (Media Player Classic Home Cinema) — бесплатный лёгкий видеоплеер для Windows с открытым кодом. Он воспроизводит MP4, MKV, AVI, MOV, WebM, DVD/Blu-ray-папки и потоковые URL, поддерживает аппаратное декодирование DXVA/D3D11 (для 4K/HEVC), внешние субтитры (SRT/ASS/SSA), звуковые дорожки и главы.",
+                          "Плеер умеет: менять аудио/видео-дорожки, синхронизировать субтитры, делать снимки кадра, записывать поток, корректировать яркость/контраст, выводить OSD и работать с пультами. В сборке K-Lite используется LAV Filters для максимальной совместимости форматов.",
+                          "MPC-HC весит около 15 МБ, работает на Windows 7–11 x64/x86, не требует кодек-паков (встроенные декодеры и LAV), интерфейс переведён на русский. Хороший выбор для просмотра видеоинструкций и записей экрана на слабых ПК."
+                      ],
+                "g":  [
+                          "Скачайте MPC-HC (x64) с официального сайта или из сборки K-Lite Codec Pack — установите.",
+                          "Запустите плеер и откройте файл: «Файл → Открыть» (Ctrl+O) или перетащите видео в окно.",
+                          "Для субтитров: «Вид → Субтитры» или «Файл → Загрузить субтитры»; при рассинхроне используйте «Синхронизация субтитров» (клавиши +/−).",
+                          "Включите аппаратное ускорение: «Вид → Параметры → Воспроизведение → Выход → Видео-рендерер» (DX11/DX9) и LAV Video Decoder → Hardware Decode.",
+                          "Переключение аудиодорожек/субтитров — клавиши A и S; масштаб — 0/1/2, полный экран — Alt+Enter.",
+                          "Для снимка кадра нажмите Alt+I (или «Файл → Сохранить изображение»).",
+                          "Настройте ассоциации и размер буфера в «Параметры → Воспроизведение», при желании включите «Запоминать позицию воспроизведения»."
+                      ],
+                "es":  "Lightweight MPC-HC video player with hardware acceleration and subtitles",
+                "ef":  [
+                           "MPC-HC (Media Player Classic Home Cinema) is a free lightweight open-source video player for Windows. It plays MP4, MKV, AVI, MOV, WebM, DVD/Blu-ray folders and stream URLs, supports hardware decoding DXVA/D3D11 (4K/HEVC), external subtitles (SRT/ASS/SSA), audio tracks and chapters.",
+                           "It switches audio/video tracks, syncs subtitles, captures frames, records streams, adjusts brightness/contrast, shows OSD and works with remotes. The K-Lite build uses LAV Filters for maximum format support.",
+                           "MPC-HC weighs about 15 MB, runs on Windows 7–11 x64/x86, needs no codec packs (built-in decoders and LAV) and has a Russian UI. A good choice for tutorials and screen recordings on weak PCs."
+                       ],
+                "eg":  [
+                           "Download MPC-HC (x64) from the official site or the K-Lite Codec Pack and install it.",
+                           "Launch it and open a file: File → Open (Ctrl+O) or drag the video in.",
+                           "For subtitles use View → Subtitles or File → Load Subtitle; use Subtitle Sync (+/− keys) if out of sync.",
+                           "Enable hardware acceleration: View → Options → Playback → Output (DX11/DX9) and LAV Video Decoder → Hardware Decode.",
+                           "Switch audio tracks/subtitles with A and S; zoom with 0/1/2, fullscreen with Alt+Enter.",
+                           "Save a frame with Alt+I (or File → Save Image).",
+                           "Set associations and buffer in Options → Playback; enable Remember playback position if desired."
+                       ],
+                "spec":  {
+                             "os":  "Windows 7 / 8.1 / 10 / 11",
+                             "bit":  "x64/x86",
+                             "cpu":  "Любой x86-совместимый (GPU-декодер для 4K/HEVC)",
+                             "ram":  "256 МБ (рекомендуется 512 МБ)",
+                             "disk":  "50 МБ свободного места",
+                             "extra":  "DirectX 9/11; LAV Filters (входят в сборку/установщик); дополнительные кодеки не нужны",
+                             "cpuEn":  "Any x86-compatible (GPU decoder for 4K/HEVC)",
+                             "ramEn":  "256 MB (512 MB recommended)",
+                             "diskEn":  "50 MB free space",
+                             "extraEn":  "DirectX 9/11; LAV Filters (included); no extra codecs needed"
+                         },
+                "shot":  {
+                             "action":  "keep"
+                         }
+            },
+    "206":  {
+                "s":  "Универсальный плеер PotPlayer с 3D, аппаратным декодером и тонкими настройками",
+                "f":  [
+                          "PotPlayer — многофункциональный видеоплеер для Windows с поддержкой практически всех форматов (MKV, MP4, AVI, WebM, HEVC, AV1, DVD/Blu-ray, потоков), встроенными кодеками, аппаратным ускорением DXVA/CUDA/QuickSync и 3D-воспроизведением.",
+                          "Плеер умеет менять аудио/субтитры, делать снимки, записывать видео/поток, воспроизводить 360°/VR-видео, поддерживает скины, жесты мыши, горячие клавиши, OSD-информацию и встроенный анализатор кодека. Есть поддержка madVR, внешних фильтров и LAV.",
+                          "PotPlayer бесплатен для личного использования (в установщике есть рекламные предложения — их можно снять), работает на Windows 7–11 x64/x86, интерфейс на русском. Популярен благодаря лёгкости, гибкости и качественной картинке при просмотре видеоинструкций и фильмов."
+                      ],
+                "g":  [
+                          "Скачайте PotPlayer (64-bit) с официального сайта и установите; на экране дополнительных предложений снимите галочки рекламы.",
+                          "Запустите плеер; при первом запуске настройте ассоциации форматов и язык интерфейса.",
+                          "Откройте видео: «Открыть файл» или перетащите файл в окно.",
+                          "Включите аппаратное декодирование: «Настройки (F5) → Воспроизведение → Видео-декодер» → «Аппаратное ускорение» (DXVA2/D3D11).",
+                          "Для субтитров: «Правый клик → Субтитры → Загрузить» или перетащите SRT/ASS в окно.",
+                          "Переключите аудио/субтитры клавишами X/C/Z; отрегулируйте задержку субтитров в меню субтитров.",
+                          "Настройте OSD и снимки: «Настройки → Общие → Клавиши» (снимок — Ctrl+E по умолчанию) и «Запуск после загрузки системы» при желании."
+                      ],
+                "es":  "Versatile PotPlayer with 3D, hardware decoding and deep settings",
+                "ef":  [
+                           "PotPlayer is a feature-rich Windows video player supporting almost all formats (MKV, MP4, AVI, WebM, HEVC, AV1, DVD/Blu-ray, streams) with built-in codecs, hardware acceleration DXVA/CUDA/QuickSync and 3D playback.",
+                           "It switches audio/subtitles, takes snapshots, records video/streams, plays 360°/VR, supports skins, mouse gestures, hotkeys, OSD info and a codec analyser. madVR, external filters and LAV are supported.",
+                           "PotPlayer is free for personal use (the installer has ad offers you can untick), runs on Windows 7–11 x64/x86 and has a Russian UI. Popular for lightness, flexibility and picture quality for tutorials and movies."
+                       ],
+                "eg":  [
+                           "Download PotPlayer (64-bit) from the official site and install it; untick ad offers on the extras screen.",
+                           "Launch it; on first run set format associations and UI language.",
+                           "Open a video via Open File or drag the file in.",
+                           "Enable hardware decoding: F5 → Playback → Video Decoder → Hardware acceleration (DXVA2/D3D11).",
+                           "For subtitles: right-click → Subtitles → Load, or drag SRT/ASS into the window.",
+                           "Switch audio/subtitles with X/C/Z; adjust subtitle delay in the Subtitles menu.",
+                           "Tune OSD and snapshots in Settings → General → Keys (snapshot default Ctrl+E) and enable start with Windows if desired."
+                       ],
+                "spec":  {
+                             "os":  "Windows 7 / 8.1 / 10 / 11",
+                             "bit":  "x64/x86",
+                             "cpu":  "Любой x86-совместимый (GPU-декодер для 4K/HEVC)",
+                             "ram":  "512 МБ (рекомендуется 1 ГБ для 4K)",
+                             "disk":  "100 МБ свободного места",
+                             "extra":  "DirectX 9/11; видеокарта с поддержкой DXVA/CUDA/QuickSync для аппаратного ускорения; права администратора для установки",
+                             "cpuEn":  "Any x86-compatible (GPU decoder for 4K/HEVC)",
+                             "ramEn":  "512 MB (1 GB recommended for 4K)",
+                             "diskEn":  "100 MB free space",
+                             "extraEn":  "DirectX 9/11; GPU with DXVA/CUDA/QuickSync for hardware decoding; administrator rights for setup"
+                         },
+                "shot":  {
+                             "action":  "keep"
+                         }
+            },
+    "207":  {
+                "s":  "Профессиональная цифровая живопись и графика с открытым кодом",
+                "f":  [
+                          "Krita — бесплатный профессиональный графический редактор с открытым кодом для цифровой живописи, иллюстрации и концепт-арта. Он предлагает более 100 кистей с настраиваемыми движками, стабилизаторы штриха, слои с масками и режимами наложения, векторные слои, перспективные направляющие и помощники (линейка, эллипс, кривые).",
+                          "Krita поддерживает мощную систему цветокоррекции, фильтры (размытие, размытие по Гауссу, шум, свечение), анимацию (покадровая и с ключевыми кадрами), обработку тайловых текстур, импорт PSD/KRA/ORA и экспорт PNG/JPEG/TIFF. Есть инструмент «многопанельная» работа и режим планшета.",
+                          "Редактор бесплатен, работает на Windows 7–11 x64 (и Linux/macOS), поддерживает графические планшеты Wacom/Huion/XPPen с чувствительностью к нажатию и наклону. Полезен для рисования иллюстраций, спрайтов и обработки изображений; требует 8+ ГБ ОЗУ для многослойных проектов."
+                      ],
+                "g":  [
+                          "Скачайте установщик Krita (Windows 64-bit) с официального сайта и установите.",
+                          "Запустите Krita; создайте документ: «Файл → Создать» (задайте размер, разрешение, профиль RGB).",
+                          "Настройте планшет: «Настройки → Настроить Krita → Планшет» и проверьте чувствительность к нажатию.",
+                          "Выберите кисть на панели справа и нарисуйте пробный штрих; настройте размер/непрозрачность клавишами [ ] и Shift+[ ].",
+                          "Добавьте слой (панель «Слои» → +) и режим наложения; рисуйте на отдельных слоях.",
+                          "Для анимации включите «Окно → Панели → Временная шкала» и создайте ключевые кадры.",
+                          "Сохраните .kra (Ctrl+S) и экспортируйте PNG/PSD: «Файл → Экспортировать» (Ctrl+Shift+S)."
+                      ],
+                "es":  "Professional digital painting and graphics with open source",
+                "ef":  [
+                           "Krita is a free professional open-source editor for digital painting, illustration and concept art. It offers 100+ brushes with configurable engines, stroke stabilisers, layers with masks and blend modes, vector layers, perspective guides and assistants (ruler, ellipse, curves).",
+                           "Krita has powerful colour adjustments and filters (blur, Gaussian blur, noise, glow), animation (frame-by-frame and keyframes), tiled textures, PSD/KRA/ORA import and PNG/JPEG/TIFF export, multi-document view and tablet mode.",
+                           "The editor is free, runs on Windows 7–11 x64 (Linux/macOS too) and supports Wacom/Huion/XPPen tablets with pressure and tilt. Useful for illustrations, sprites and image processing; 8+ GB RAM is recommended for layered projects."
+                       ],
+                "eg":  [
+                           "Download the Krita installer (Windows 64-bit) from the official site and install it.",
+                           "Launch Krita and create a document: File → New (set size, resolution, RGB profile).",
+                           "Set up the tablet: Settings → Configure Krita → Tablet and test pressure sensitivity.",
+                           "Pick a brush and draw a test stroke; adjust size/opacity with [ ] and Shift+[ ].",
+                           "Add a layer (Layers panel → +) and blend mode; paint on separate layers.",
+                           "For animation enable Window → Dockers → Animation Timeline and add keyframes.",
+                           "Save .kra (Ctrl+S) and export PNG/PSD via File → Export (Ctrl+Shift+S)."
+                       ],
+                "spec":  {
+                             "os":  "Windows 7 / 8.1 / 10 / 11",
+                             "bit":  "x64",
+                             "cpu":  "4-ядерный 2 ГГц и выше",
+                             "ram":  "8 ГБ (рекомендуется 16 ГБ)",
+                             "disk":  "1,5 ГБ свободного места",
+                             "extra":  "OpenGL 2.0+ / DirectX 11 видеокарта; графический планшет с драйвером (Wacom/Huion/XPPen); Visual C++ 2015-2022",
+                             "cpuEn":  "Quad-core 2 GHz or faster",
+                             "ramEn":  "8 GB (16 GB recommended)",
+                             "diskEn":  "1.5 GB free space",
+                             "extraEn":  "OpenGL 2.0+/DirectX 11 GPU; graphics tablet with driver (Wacom/Huion/XPPen); Visual C++ 2015-2022"
+                         },
+                "shot":  {
+                             "action":  "keep"
+                         }
+            },
+    "208":  {
+                "s":  "Векторный редактор для схем, логотипов, иллюстраций и чертежей в SVG",
+                "f":  [
+                          "Inkscape — бесплатный векторный графический редактор с открытым кодом (аналог CorelDRAW/Illustrator). Он работает с форматом SVG как основным, поддерживает контуры и кривые Безье, булевы операции, текст по пути, градиенты, клонирование, слои, маркеры, слои и экспорт в PNG/PDF/EPS.",
+                          "Inkscape умеет трассировать растровые изображения (bitmap tracing), работать с символами, шаблонами, растровыми вставками и Live Path Effects (деформации, скругления, штриховка). В программе есть точные инструменты позиционирования/выравнивания и сетка для черчения схем.",
+                          "Редактор бесплатен, работает на Windows 7–11 x64 (и Linux/macOS), интерфейс на русском. Идеален для создания электросхем, блок-схем, логотипов, диаграмм и подготовки векторных иллюстраций для сайта и инструкций; поддерживает планшеты и горячие клавиши."
+                      ],
+                "g":  [
+                          "Скачайте установщик Inkscape (Windows 64-bit) с официального сайта и установите.",
+                          "Запустите Inkscape; создайте документ («Файл → Создать → default SVG») и задайте размер страницы в «Файл → Свойства документа».",
+                          "Нарисуйте фигуру (R — прямоугольник, E — эллипс, B — кривые Безье) и настройте заливку/обводку в «Заливка и обводка» (Ctrl+Shift+F).",
+                          "Для создания схем используйте сетку («Вид → Сетка») и привязку («Вид → Привязка»).",
+                          "Добавьте текст (T), разместите по пути («Текст → Разместить по контуру»).",
+                          "Для трассировки логотипа из растра: «Контур → Векторизовать растр» (Shift+Alt+B).",
+                          "Сохраните SVG (Ctrl+S) и экспортируйте PNG/PDF: «Файл → Экспорт» (Ctrl+Shift+E)."
+                      ],
+                "es":  "Vector editor for diagrams, logos, illustrations and SVG drawings",
+                "ef":  [
+                           "Inkscape is a free open-source vector graphics editor (a CorelDRAW/Illustrator alternative). It uses SVG as its native format and supports paths and Bezier curves, boolean operations, text on path, gradients, cloning, layers, markers and export to PNG/PDF/EPS.",
+                           "Inkscape traces bitmaps, works with symbols, templates, embedded bitmaps and Live Path Effects (deformations, rounding, hatching) and offers precise positioning/alignment tools and grids for schematic drawing.",
+                           "The editor is free, runs on Windows 7–11 x64 (Linux/macOS too) with a Russian UI. Ideal for wiring diagrams, flowcharts, logos and vector illustrations for the site and manuals; supports tablets and hotkeys."
+                       ],
+                "eg":  [
+                           "Download the Inkscape installer (Windows 64-bit) from the official site and install it.",
+                           "Launch Inkscape, create a document (File → New → default SVG) and set the page size in File → Document Properties.",
+                           "Draw a shape (R rectangle, E ellipse, B Bezier) and set fill/stroke in Fill and Stroke (Ctrl+Shift+F).",
+                           "For diagrams enable Grid (View → Grid) and snapping (View → Snap).",
+                           "Add text (T) or text on path (Text → Put on Path).",
+                           "To trace a logo from a bitmap: Path → Trace Bitmap (Shift+Alt+B).",
+                           "Save SVG (Ctrl+S) and export PNG/PDF via File → Export (Ctrl+Shift+E)."
+                       ],
+                "spec":  {
+                             "os":  "Windows 7 / 8.1 / 10 / 11",
+                             "bit":  "x64",
+                             "cpu":  "Любой x86-совместимый",
+                             "ram":  "2 ГБ (рекомендуется 4 ГБ)",
+                             "disk":  "400 МБ свободного места",
+                             "extra":  "GTK3 (входит в установщик); графический планшет (опционально); права администратора для установки",
+                             "cpuEn":  "Any x86-compatible",
+                             "ramEn":  "2 GB (4 GB recommended)",
+                             "diskEn":  "400 MB free space",
+                             "extraEn":  "GTK3 (bundled); graphics tablet (optional); administrator rights for setup"
+                         },
+                "shot":  {
+                             "action":  "keep"
+                         }
+            },
+    "209":  {
+                "s":  "Бесплатный редактор PDF: текст, страницы, слияние, конвертация и подпись",
+                "f":  [
+                          "PDFgear — бесплатный редактор и читалка PDF для Windows. Он позволяет редактировать текст и изображения в PDF, добавлять/удалять/переставлять страницы, объединять и разделять файлы, заполнять формы, подписывать, добавлять комментарии и создавать PDF из других форматов.",
+                          "В программе есть конвертация PDF ↔ Word/Excel/PPT/JPG (через встроенные инструменты/облако), сжатие, извлечение текста, OCR (через облако/плагины), а также встроенный ИИ-помощник для работы с документами (по желанию). Интерфейс на русском и английском, тёмная тема.",
+                          "PDFgear бесплатен для личного и коммерческого использования без водяных знаков, работает на Windows 10/11 x64 (также macOS), требует около 300 МБ на диске. Полезен для подготовки инструкций, редактирования руководств и сборки документов без Adobe Acrobat."
+                      ],
+                "g":  [
+                          "Скачайте PDFgear с официального сайта и установите (или запустите portable-версию).",
+                          "Откройте PDF: «Файл → Открыть» или перетащите файл в окно.",
+                          "Для редактирования текста выберите «Edit PDF» → щёлкните по тексту и измените; сохраните копию («Файл → Сохранить как»).",
+                          "Для работы со страницами: «Organize Pages» — перетаскивайте страницы, удаляйте или добавляйте новые.",
+                          "Для объединения документов: «Слияние PDF» → добавьте файлы → укажите порядок → «Слияние».",
+                          "Для конвертации: «Конвертировать PDF» → выберите Word/Excel/Изображение → укажите папку.",
+                          "Для подписи/форм: «Заполнить и подписать», поставьте подпись и сохраните; для комментариев используйте «Комментарий»."
+                      ],
+                "es":  "Free PDF editor: text, pages, merging, conversion and signing",
+                "ef":  [
+                           "PDFgear is a free PDF editor and reader for Windows. It edits text and images in PDFs, adds/removes/reorders pages, merges and splits files, fills forms, signs, adds comments and creates PDFs from other formats.",
+                           "It converts PDF ↔ Word/Excel/PPT/JPG, compresses, extracts text, offers OCR (cloud/plugins) and an optional AI assistant. Russian/English UI and dark theme included.",
+                           "PDFgear is free for personal and commercial use without watermarks, runs on Windows 10/11 x64 (macOS too) and needs about 300 MB of disk. Useful for preparing manuals, editing instructions and assembling documents without Adobe Acrobat."
+                       ],
+                "eg":  [
+                           "Download PDFgear from the official site and install it (or run the portable build).",
+                           "Open a PDF: File → Open or drag the file into the window.",
+                           "To edit text choose Edit PDF → click the text and change it; save a copy (File → Save As).",
+                           "For pages use Organize Pages: drag, delete or add pages.",
+                           "To merge: PDF Merge → add files, set the order → Merge.",
+                           "To convert: Convert PDF → choose Word/Excel/Image → pick the output folder.",
+                           "To sign/fill use Fill \u0026 Sign; for comments use Comment."
+                       ],
+                "spec":  {
+                             "os":  "Windows 10 / 11",
+                             "bit":  "x64",
+                             "cpu":  "Любой x86-совместимый",
+                             "ram":  "2 ГБ (рекомендуется 4 ГБ)",
+                             "disk":  "300 МБ свободного места",
+                             "extra":  "Интернет для облачных функций/OCR (опционально); права администратора для установки; .NET/WebView2 (в установщике)",
+                             "cpuEn":  "Any x86-compatible",
+                             "ramEn":  "2 GB (4 GB recommended)",
+                             "diskEn":  "300 MB free space",
+                             "extraEn":  "Internet for cloud/OCR features (optional); administrator rights for setup; .NET/WebView2 (bundled)"
+                         },
+                "shot":  {
+                             "action":  "keep"
+                         }
+            },
+    "210":  {
+                "s":  "Сканирование документов в PDF/PNG с распознаванием текста OCR",
+                "f":  [
+                          "NAPS2 (Not Another PDF Scanner 2) — бесплатная программа с открытым кодом для сканирования документов с МФУ/сканера в PDF, JPEG, PNG и TIFF. Она управляет сканером через WIA/TWAIN, поддерживает пакетный режим с автоподатчиком, выравнивание, удаление пустых страниц, поворот и сжатие.",
+                          "NAPS2 умеет распознавать текст (OCR) на русском и других языках через Tesseract, добавлять слой текста в PDF (делать сканы «поисковыми»), сохранять профили сканирования, объединять страницы и отправлять результат на печать/email. Поддерживается сканирование в чёрно-белом/оттенках серого/цвете с настройкой DPI.",
+                          "Программа бесплатна, работает на Windows 7–11 x86/x64 и Linux, имеет русский интерфейс и portable-версию. Полезна для оцифровки руководств, схем и документов в PDF, а также создания поисковых архивов инструкций."
+                      ],
+                "g":  [
+                          "Скачайте NAPS2 с официального сайта и установите (при необходимости выберите языковые пакеты OCR).",
+                          "Запустите NAPS2; нажмите «Выбрать сканер» и выберите ваше устройство (WIA/TWAIN).",
+                          "В «Профиле» задайте настройки: DPI (300 рекомендуется), цвет, формат (PDF), папку сохранения.",
+                          "Для OCR откройте «Настройки → OCR» и включите «Текст OCR» + язык (русский/английский).",
+                          "Поместите документ в автоподатчик и нажмите «Сканировать» — страницы появятся в списке.",
+                          "При необходимости поверните/обрежьте страницы (инструменты справа) и удалите пустые.",
+                          "Нажмите «Сохранить PDF» и выберите папку; файл будет с текстовым слоем для поиска."
+                      ],
+                "es":  "Scanning documents to PDF/PNG with OCR text recognition",
+                "ef":  [
+                           "NAPS2 (Not Another PDF Scanner 2) is a free open-source tool for scanning documents with MFPs/scanners to PDF, JPEG, PNG and TIFF. It drives scanners via WIA/TWAIN and supports batch ADF scanning, deskew, blank page removal, rotation and compression.",
+                           "NAPS2 performs OCR in Russian and other languages via Tesseract, adds a text layer to PDFs (searchable scans), saves scanning profiles, merges pages and prints/emails results. Black-and-white/greyscale/colour and DPI are configurable.",
+                           "The program is free, runs on Windows 7–11 x86/x64 and Linux, has a Russian UI and a portable build. Useful for digitising manuals, diagrams and documents into PDF and building searchable instruction archives."
+                       ],
+                "eg":  [
+                           "Download NAPS2 from the official site and install it (select OCR language packs if needed).",
+                           "Launch NAPS2, press Select Scanner and choose your device (WIA/TWAIN).",
+                           "In the Profile set DPI (300 recommended), colour, format (PDF) and save folder.",
+                           "For OCR open Settings → OCR and enable OCR Text + language (Russian/English).",
+                           "Put the document in the ADF and press Scan — pages appear in the list.",
+                           "Rotate/crop pages if needed (tools on the right) and delete blank ones.",
+                           "Press Save PDF and choose the folder; the file gets a searchable text layer."
+                       ],
+                "spec":  {
+                             "os":  "Windows 7 / 8.1 / 10 / 11",
+                             "bit":  "x64/x86",
+                             "cpu":  "Любой x86-совместимый",
+                             "ram":  "512 МБ (рекомендуется 2 ГБ для OCR)",
+                             "disk":  "200 МБ свободного места (+ языковые пакеты Tesseract)",
+                             "extra":  "Драйвер сканера WIA/TWAIN (из комплекта устройства); подключённый сканер/МФУ; права администратора для установки",
+                             "cpuEn":  "Any x86-compatible",
+                             "ramEn":  "512 MB (2 GB recommended for OCR)",
+                             "diskEn":  "200 MB free space (+ Tesseract language packs)",
+                             "extraEn":  "WIA/TWAIN scanner driver (from device vendor); connected scanner/MFP; administrator rights for setup"
+                         },
+                "shot":  {
+                             "action":  "keep"
+                         }
+            },
+    "211":  {
+                "s":  "Голосовой и текстовый чат для сообществ и команд с трансляциями экрана",
+                "f":  [
+                          "Discord Desktop — официальный клиент мессенджера для сообществ, геймеров и рабочих команд. Он предлагает текстовые каналы, голосовые комнаты с шумоподавлением, видеозвонки, демонстрацию экрана, передачу файлов до 25 МБ (и больше с Nitro), а также ботов и интеграции (GitHub, вебхуки).",
+                          "В Discord есть серверы с ролями и правами, треды, форумы, события, стримы и режим «Трансляция экрана» (до 1080p/60fps), а также кроссплатформенные приложения для телефона. Для диагностики и техподдержки удобно делиться экраном диагностической программы в реальном времени.",
+                          "Клиент бесплатен, работает на Windows 7–11 x64 (веб-версия — в браузере), требует интернета и аккаунта. Используйте его для общения с коллегами/клиентами, обмена файлами и совместного разбора проблем; при приватности помните, что облачные сообщения хранятся на серверах Discord."
+                      ],
+                "g":  [
+                          "Скачайте Discord для Windows с официального сайта и установите (или откройте веб-версию в браузере).",
+                          "Зарегистрируйте аккаунт или войдите; при желании включите двухфакторную аутентификацию в «Настройки → Моя учётная запись».",
+                          "Создайте сервер: «+ → Создать мой сервер»; пригласите участников по ссылке (Пригласить).",
+                          "Создайте текстовый/голосовой канал (значок «+» у категории) и задайте права ролей.",
+                          "В голосовом канале нажмите «Демонстрация экрана» → выберите окно/экран и качество трансляции.",
+                          "Настройте звук: «Настройки → Голос и видео → Кристеллизация (Krisp)», выбор устройств и «Проверка микрофона».",
+                          "Для обмена файлами перетащите файл в чат (лимит 25 МБ на бесплатном плане, Nitro увеличивает лимит)."
+                      ],
+                "es":  "Voice and text chat for communities and teams with screen sharing",
+                "ef":  [
+                           "Discord Desktop is the official messenger client for communities, gamers and work teams. It offers text channels, voice rooms with noise suppression, video calls, screen sharing, file sharing up to 25 MB (more with Nitro), bots and integrations (GitHub, webhooks).",
+                           "Discord has servers with roles and permissions, threads, forums, events, streams, screen share (up to 1080p/60fps) and mobile apps. For diagnostics and support you can share a diagnostic program screen in real time.",
+                           "The client is free, runs on Windows 7–11 x64 (web version in a browser), needs internet and an account. Use it to talk with colleagues/clients, exchange files and troubleshoot together; for privacy note that cloud messages are stored on Discord servers."
+                       ],
+                "eg":  [
+                           "Download Discord for Windows from the official site and install it (or use the web version).",
+                           "Register or sign in; optionally enable two-factor authentication in Settings → My Account.",
+                           "Create a server: + → Create My Own Server; invite people by link (Invite).",
+                           "Create a text/voice channel (+ near a category) and set role permissions.",
+                           "In a voice channel press Share Your Screen → pick a window/screen and quality.",
+                           "Tune audio: Settings → Voice \u0026 Video → Noise Suppression (Krisp), device selection and Mic Test.",
+                           "Share files by dragging into chat (25 MB limit on free plan, Nitro raises it)."
+                       ],
+                "spec":  {
+                             "os":  "Windows 7 / 8.1 / 10 / 11",
+                             "bit":  "x64",
+                             "cpu":  "2-ядерный 1,8 ГГц и выше (для трансляции экрана)",
+                             "ram":  "4 ГБ",
+                             "disk":  "200 МБ свободного места",
+                             "extra":  "Интернет; гарнитура с микрофоном; аккаунт Discord; права администратора для установки",
+                             "cpuEn":  "Dual-core 1.8 GHz or faster (for screen share)",
+                             "ramEn":  "4 GB",
+                             "diskEn":  "200 MB free space",
+                             "extraEn":  "Internet; headset with microphone; Discord account; administrator rights for setup"
+                         },
+                "shot":  {
+                             "action":  "keep"
+                         }
+            },
+    "212":  {
+                "s":  "Видеозвонки, чаты и обмен файлами по всему миру через Skype",
+                "f":  [
+                          "Skype Desktop — клиент видеозвонков и сообщений от Microsoft. Он позволяет звонить один на один и создавать группы, проводить видеозвонки с демонстрацией экрана, отправлять файлы, фото и голосовые сообщения, звонить на мобильные и городские номера (платно через Skype Credit/подписку).",
+                          "В Skype доступны переводчик речи в реальном времени (Skype Translator), запись звонков, профили с настроением, фоновые эффекты и «Сейчас в эфире» для больших мероприятий. Синхронизация с мобильным приложением и уведомления на рабочем столе.",
+                          "Клиент бесплатен (платные — звонки на телефоны и дополнительные функции), работает на Windows 10/11 x64 (версия для Windows 7/8 — более старая). Требует учётную запись Microsoft/Skype и интернет; для конференций лучше использовать Zoom/Teams, но для простых звонков с клиентами Skype остаётся удобным."
+                      ],
+                "g":  [
+                          "Скачайте Skype для Windows из Microsoft Store/официального сайта и установите.",
+                          "Войдите в аккаунт Microsoft (или создайте новый Skype ID).",
+                          "Разрешите доступ к микрофону и камере; проверьте устройства в «Настройки → Аудио и видео».",
+                          "Найдите контакт в строке поиска и нажмите «Видеозвонок» или «Позвонить».",
+                          "Для группового звонка создайте чат: «Новый чат → Добавить участников» и нажмите кнопку видеозвонка.",
+                          "Во время звонка включите демонстрацию экрана (значок «Поделиться») или запись.",
+                          "Для звонков на телефон нажмите «Набрать номер»: введите номер и оплатите через Skype Credit."
+                      ],
+                "es":  "Video calls, chats and file sharing worldwide via Skype",
+                "ef":  [
+                           "Skype Desktop is Microsoft\u0027s video call and messaging client. It supports one-to-one and group calls, video with screen sharing, file/photo/voice messages and calls to mobile and landline numbers (paid via Skype Credit/subscription).",
+                           "Skype offers real-time speech translation (Skype Translator), call recording, mood profiles, background effects and Live Events. It syncs with the mobile app and shows desktop notifications.",
+                           "The client is free (phone calls and extras are paid), runs on Windows 10/11 x64 (older build for 7/8). It needs a Microsoft/Skype account and internet; for big conferences Zoom/Teams are better, but for simple client calls Skype remains convenient."
+                       ],
+                "eg":  [
+                           "Download Skype for Windows from Microsoft Store/official site and install it.",
+                           "Sign in with a Microsoft account (or create a Skype ID).",
+                           "Allow microphone and camera access; check devices in Settings → Audio \u0026 Video.",
+                           "Find a contact in the search bar and press Video Call or Call.",
+                           "For a group call create a chat: New Chat → Add participants and press the video button.",
+                           "During a call use Share (screen) or start recording.",
+                           "To call a phone press Dial Pad, enter the number and pay via Skype Credit."
+                       ],
+                "spec":  {
+                             "os":  "Windows 10 / 11",
+                             "bit":  "x64",
+                             "cpu":  "Любой x86-совместимый",
+                             "ram":  "2 ГБ",
+                             "disk":  "300 МБ свободного места",
+                             "extra":  "Интернет; аккаунт Microsoft/Skype; веб-камера и микрофон; права администратора для установки",
+                             "cpuEn":  "Any x86-compatible",
+                             "ramEn":  "2 GB",
+                             "diskEn":  "300 MB free space",
+                             "extraEn":  "Internet; Microsoft/Skype account; webcam and microphone; administrator rights for setup"
+                         },
+                "shot":  {
+                             "action":  "keep"
+                         }
+            },
+    "213":  {
+                "s":  "Видеоконференции, вебинары и демонстрация экрана для команд и обучения",
+                "f":  [
+                          "Zoom Workplace — платформа видеоконференций, вебинаров и онлайн-обучения. Она позволяет проводить встречи с демонстрацией экрана, доской (Whiteboard), записью, разбиением на комнаты (Breakout Rooms), чатом и виртуальными фонами, а также управлять микрофонами участников и назначать ко-хостов.",
+                          "Zoom особенно удобен для дистанционной диагностики и обучения: демонстрация экрана с программой (ODIS, E-Sys, PCMflash), управление клавиатурой/мышью (Remote Control по разрешению), запись инструкций и вебинаров. Бесплатный план ограничивает групповые встречи 40 минутами (1-на-1 не ограничено).",
+                          "Клиент бесплатен, работает на Windows 10/11 x64 (и Win7/8 в старых версиях), требует аккаунта и интернета. Для стабильности желательна проводная сеть и гарнитура; для платных функций (вебинары, большие встречи) нужна подписка."
+                      ],
+                "g":  [
+                          "Скачайте Zoom Workplace для Windows с официального сайта и установите.",
+                          "Запустите Zoom, войдите или зарегистрируйте аккаунт; при первом звонке разрешите доступ к микрофону/камере.",
+                          "Нажмите «Новая конференция» для мгновенной встречи; для плановой используйте «Расписание».",
+                          "Пригласите участников: скопируйте ссылку/ID или нажмите «Пригласить».",
+                          "Для показа экрана нажмите «Поделиться экраном» (зелёная иконка) и выберите окно или весь экран.",
+                          "Настройте звук и видео: шестерёнка → «Аудио/Видео»; при эхе используйте гарнитуру и отключите «встроенный динамик».",
+                          "Для записи нажмите «Записать» (в облако/локально); для комнат включите «Breakout Rooms» в панели встречи."
+                      ],
+                "es":  "Video conferences, webinars and screen sharing for teams and training",
+                "ef":  [
+                           "Zoom Workplace is a video conferencing, webinar and online learning platform. It runs meetings with screen sharing, Whiteboard, recording, Breakout Rooms, chat and virtual backgrounds, plus microphone management and co-hosts.",
+                           "Zoom is great for remote diagnostics and training: show a program screen (ODIS, E-Sys, PCMflash), grant keyboard/mouse Remote Control, record instructions and webinars. The free plan limits group meetings to 40 minutes (1-on-1 unlimited).",
+                           "The client is free, runs on Windows 10/11 x64 (older builds for 7/8), needs an account and internet. Wired network and a headset improve stability; webinars and large meetings need a paid plan."
+                       ],
+                "eg":  [
+                           "Download Zoom Workplace for Windows from the official site and install it.",
+                           "Launch Zoom, sign in or register; allow mic/camera on the first call.",
+                           "Press New Meeting for an instant meeting; use Schedule for planned ones.",
+                           "Invite people: copy the link/ID or press Invite.",
+                           "To show the screen press Share Screen (green icon) and pick a window or the full screen.",
+                           "Tune audio/video in the gear → Audio/Video; use a headset to avoid echo.",
+                           "Record via Record (cloud/local); enable Breakout Rooms from the meeting toolbar."
+                       ],
+                "spec":  {
+                             "os":  "Windows 10 / 11",
+                             "bit":  "x64",
+                             "cpu":  "2-ядерный 2 ГГц и выше",
+                             "ram":  "4 ГБ (рекомендуется 8 ГБ)",
+                             "disk":  "300 МБ свободного места",
+                             "extra":  "Интернет (1,5+ Мбит/с для видео); аккаунт Zoom; веб-камера и микрофон/гарнитура; права администратора для установки",
+                             "cpuEn":  "Dual-core 2 GHz or faster",
+                             "ramEn":  "4 GB (8 GB recommended)",
+                             "diskEn":  "300 MB free space",
+                             "extraEn":  "Internet (1.5+ Mbps for video); Zoom account; webcam and mic/headset; administrator rights for setup"
+                         },
+                "shot":  {
+                             "action":  "keep"
+                         }
+            },
+    "214":  {
+                "s":  "Подробная диагностика видеокарты: чип, частота, температура, BIOS и датчики",
+                "f":  [
+                          "GPU-Z — бесплатная портативная утилита TechPowerUp для диагностики видеокарты. Она показывает модель GPU, техпроцесс, количество шейдеров/ROP/TMU, частоты ядра/памяти/шейдеров, объём и тип памяти, ширину шины, версию BIOS, драйвера и интерфейса, а также поддержку технологий (DirectX, CUDA, OpenCL, PhysX, Ray Tracing).",
+                          "Вкладка Sensors выводит в реальном времени температуру, обороты вентилятора, загрузку GPU/памяти/контроллера, напряжение и power draw; есть логирование датчиков в файл, вкладка Validation для проверки подлинности карты, а также встроенный тест рендера (PCI-Express).",
+                          "GPU-Z весит около 10 МБ, не требует установки, работает на Windows 7–11 x86/x64 и поддерживает последние NVIDIA/AMD/Intel GPU. Полезен при покупке б/у видеокарты (проверка фейков, BIOS, ревизии), диагностике перегрева и сравнении характеристик перед апгрейдом."
+                      ],
+                "g":  [
+                          "Скачайте архив GPU-Z (portable) с официального сайта и запустите GPU-Z.exe (или установите версию ASUS/MSI/TechPowerUp).",
+                          "На вкладке Graphics Card изучите модель, ревизию, объём/тип памяти, версию BIOS и драйвера.",
+                          "Перейдите на вкладку Sensors и нажмите на стрелку вверху для включения логирования в файл.",
+                          "Нагрузите видеокарту (игра/бенчмарк) и наблюдайте температуру, обороты и загрузку GPU.",
+                          "Для фейковых карт/подмены используйте кнопку «Lookup» (сравнение с базой TechPowerUp) и вкладку Validation.",
+                          "На вкладке Advanced можно проверить поддержку DXVA, OpenCL, CUDA и технологий; на вкладке «Bus Interface» — скорость PCIe (нагрузка кнопкой ?).",
+                          "Сохраните скриншот/отчёт: нажмите кнопку «Camera» (Save screenshot) для сохранения изображения."
+                      ],
+                "es":  "Detailed GPU diagnostics: chip, clocks, temperature, BIOS and sensors",
+                "ef":  [
+                           "GPU-Z is a free portable TechPowerUp utility for graphics card diagnostics. It shows GPU model, process node, shaders/ROP/TMU, core/memory/shader clocks, VRAM size and type, bus width, BIOS, driver and interface versions plus technology support (DirectX, CUDA, OpenCL, PhysX, Ray Tracing).",
+                           "The Sensors tab shows temperature, fan speed, GPU/memory/controller load, voltage and power draw in real time; it logs sensors to a file. The Validation tab checks authenticity and a built-in render test measures PCI-Express.",
+                           "GPU-Z weighs about 10 MB, needs no installation, runs on Windows 7–11 x86/x64 and supports the latest NVIDIA/AMD/Intel GPUs. Useful when buying used cards (fake check, BIOS, revision), diagnosing overheating and comparing specs."
+                       ],
+                "eg":  [
+                           "Download the GPU-Z archive (portable) from the official site and run GPU-Z.exe (or install the ASUS/MSI/TechPowerUp build).",
+                           "On Graphics Card read the model, revision, memory size/type, BIOS and driver versions.",
+                           "Go to Sensors and press the arrow at the top to start logging to a file.",
+                           "Load the GPU (game/benchmark) and watch temperature, fan speed and load.",
+                           "To spot fakes/rebrands use the Lookup button (TechPowerUp database) and the Validation tab.",
+                           "On Advanced check DXVA/OpenCL/CUDA support; on Bus Interface click ? to measure PCIe bandwidth.",
+                           "Save a report/screenshot with the Camera button."
+                       ],
+                "spec":  {
+                             "os":  "Windows 7 / 8.1 / 10 / 11",
+                             "bit":  "x64/x86",
+                             "cpu":  "Любой x86-совместимый",
+                             "ram":  "128 МБ",
+                             "disk":  "15 МБ свободного места",
+                             "extra":  "Драйвер видеокарты NVIDIA/AMD/Intel; права администратора для чтения датчиков; интернет для Lookup/Validation (опционально)",
+                             "cpuEn":  "Any x86-compatible",
+                             "ramEn":  "128 MB",
+                             "diskEn":  "15 MB free space",
+                             "extraEn":  "NVIDIA/AMD/Intel GPU driver; administrator rights for sensors; internet for Lookup/Validation (optional)"
+                         },
+                "shot":  {
+                             "action":  "keep"
+                         }
+            },
+    "215":  {
+                "s":  "Мониторинг всех датчиков ПК: температуры, напряжения, частоты и вентиляторы",
+                "f":  [
+                          "HWiNFO64 / HWiNFO32 — самая подробная программа мониторинга компьютера. Она показывает датчики процессора, материнской платы, видеокарты, накопителей и памяти: температуры, напряжения, обороты вентиляторов, частоты, загрузку, тайминги памяти и S.M.A.R.T.-данные дисков.",
+                          "HWiNFO умеет вести журнал в CSV, выводить OSD-панель поверх игр и приложений, строить графики, замерять производительность (бенчмарк CPU/диска/памяти), создавать отчёты и уведомлять о превышении порогов. Есть режим «Sensors-only» для минимальной нагрузки.",
+                          "Программа бесплатна, portable и установщик, работает на Windows 7–11 x86/x64, поддерживает новейшие процессоры Intel/AMD, видеокарты и NVMe. Незаменима для диагностики перегрева, нестабильности, разгона и подбора охлаждения; Pro-версия добавляет удалённый мониторинг и автоматизацию."
+                      ],
+                "g":  [
+                          "Скачайте HWiNFO (portable или installer) с официального сайта и запустите от имени администратора.",
+                          "В стартовом окне выберите «Sensors-only» (только датчики) или «Summary-only»; нажмите «Start».",
+                          "В окне датчиков раскройте разделы: CPU, GPU, Motherboard, Drives — изучите температуры и напряжения.",
+                          "Для журнала нажмите «Logging Start» (кнопка с красной точкой) и сохраните CSV по завершении.",
+                          "Включите OSD: «Settings → OSD → Enable OSD», выберите датчики и режим отображения (RTSS).",
+                          "Для отчёта нажмите «Report» (Save) и выберите формат (TXT/HTML/CSV).",
+                          "Проверьте S.M.A.R.T.: прокрутите до раздела Drives и посмотрите «Remaining Life»/ошибки."
+                      ],
+                "es":  "Monitoring of all PC sensors: temperatures, voltages, clocks and fans",
+                "ef":  [
+                           "HWiNFO64 / HWiNFO32 is the most detailed PC monitoring tool. It shows CPU, motherboard, GPU, storage and memory sensors: temperatures, voltages, fan speeds, clocks, load, memory timings and drive S.M.A.R.T.",
+                           "HWiNFO logs to CSV, shows an OSD over games/apps, builds graphs, benchmarks CPU/disk/memory, produces reports and alerts on thresholds. A Sensors-only mode keeps load minimal.",
+                           "The program is free (portable and installer), runs on Windows 7–11 x86/x64 and supports the newest Intel/AMD CPUs, GPUs and NVMe. Indispensable for overheating, instability, overclocking and cooling checks; Pro adds remote monitoring and automation."
+                       ],
+                "eg":  [
+                           "Download HWiNFO (portable or installer) from the official site and run it as administrator.",
+                           "In the start window pick Sensors-only (or Summary-only) and press Start.",
+                           "In the sensors window expand CPU, GPU, Motherboard, Drives and study temperatures and voltages.",
+                           "For logging press Logging Start (red dot button) and save CSV when done.",
+                           "Enable OSD: Settings → OSD → Enable OSD, choose sensors and display mode (RTSS).",
+                           "For a report press Report (Save) and pick TXT/HTML/CSV.",
+                           "Check S.M.A.R.T.: scroll to Drives and look at Remaining Life/errors."
+                       ],
+                "spec":  {
+                             "os":  "Windows 7 / 8.1 / 10 / 11",
+                             "bit":  "x64/x86",
+                             "cpu":  "Любой x86-совместимый",
+                             "ram":  "256 МБ",
+                             "disk":  "50 МБ свободного места",
+                             "extra":  "Права администратора (для чтения датчиков устанавливается драйвер); Visual C++ 2015-2022; RivaTuner Statistics Server для OSD (опционально)",
+                             "cpuEn":  "Any x86-compatible",
+                             "ramEn":  "256 MB",
+                             "diskEn":  "50 MB free space",
+                             "extraEn":  "Administrator rights (driver installed for sensors); Visual C++ 2015-2022; RivaTuner Statistics Server for OSD (optional)"
+                         },
+                "shot":  {
+                             "action":  "keep"
+                         }
+            },
+    "216":  {
+                "s":  "Стресс-тест процессора, памяти и блока питания с контролем температур",
+                "f":  [
+                          "OCCT (OverClock Checking Tool) — бесплатная программа для стресс-тестирования стабильности компьютера и проверки охлаждения/питания. Она нагружает CPU (AVX/AVX2/SSE), память, видеокарту (3D/VRAM) и блок питания (Power Supply test) и отображает температуры, частоты, потребление и троттлинг.",
+                          "OCCT показывает графики в реальном времени, ведёт журнал, выявляет ошибки вычислений (как в Prime95) и может автоматически останавливать тест при перегреве/троттлинге. Есть тест стабильности памяти, VRAM и комбинированный тест CPU+GPU для проверки БП под максимальной нагрузкой.",
+                          "Программа бесплатна для личного использования, работает на Windows 7–11 x64, требует прав администратора и хорошего охлаждения. Полезна для диагностики случайных перезагрузок/синих экранов, проверки разгона и оценки качества блока питания и термопасты; следите за температурами во время теста."
+                      ],
+                "g":  [
+                          "Скачайте OCCT с официального сайта и установите; запустите от имени администратора.",
+                          "На главной вкладке «Тест» выберите «CPU» и проверьте датчики (температура, частота, потребление) в правой панели.",
+                          "Выберите длительность теста (например, 15–30 минут), при желании включите «Остановить при ошибке».",
+                          "Нажмите зелёную кнопку «Старт» и наблюдайте графики; при перегреве (\u003e95°C) остановите вручную.",
+                          "Для проверки БП выберите «Power Supply» — это максимальная комбинированная нагрузка CPU+GPU.",
+                          "Для памяти выберите «Память» и убедитесь в отсутствии ошибок за тест.",
+                          "По окончании сохраните отчёт/скриншот: меню «Отчёт» → Сохранить; сравните температуры до/после замены термопасты."
+                      ],
+                "es":  "Stress testing CPU, memory and PSU with temperature monitoring",
+                "ef":  [
+                           "OCCT (OverClock Checking Tool) is a free stress-testing tool for system stability and cooling/PSU checks. It loads CPU (AVX/AVX2/SSE), memory, GPU (3D/VRAM) and the power supply (Power Supply test) and shows temperatures, clocks, power draw and throttling.",
+                           "OCCT graphs data in real time, logs, detects computation errors (like Prime95) and can stop on overheating/throttling. It includes memory, VRAM and combined CPU+GPU stability tests for maximum PSU load.",
+                           "The program is free for personal use, runs on Windows 7–11 x64, needs admin rights and good cooling. Useful for random reboots/BSODs, overclock validation and PSU/thermal paste quality; watch temperatures during tests."
+                       ],
+                "eg":  [
+                           "Download OCCT from the official site, install it and run as administrator.",
+                           "On the main Test tab choose CPU and check sensors (temp, clocks, power) in the right panel.",
+                           "Pick duration (e.g. 15–30 minutes) and enable Stop on error if desired.",
+                           "Press the green Start button and watch graphs; stop manually if temps exceed ~95 °C.",
+                           "For PSU testing choose Power Supply — maximum combined CPU+GPU load.",
+                           "For memory choose Memory and confirm zero errors.",
+                           "Save the report/screenshot at the end (Report → Save) and compare before/after thermal paste replacement."
+                       ],
+                "spec":  {
+                             "os":  "Windows 7 / 8.1 / 10 / 11",
+                             "bit":  "x64",
+                             "cpu":  "Любой x86-совместимый (AVX для части тестов)",
+                             "ram":  "2 ГБ (рекомендуется 4 ГБ)",
+                             "disk":  "200 МБ свободного места",
+                             "extra":  "Права администратора; драйвер датчиков (ставится OCCT); Visual C++ 2015-2022; исправное охлаждение",
+                             "cpuEn":  "Any x86-compatible (AVX for some tests)",
+                             "ramEn":  "2 GB (4 GB recommended)",
+                             "diskEn":  "200 MB free space",
+                             "extraEn":  "Administrator rights; sensor driver (installed by OCCT); Visual C++ 2015-2022; working cooling"
+                         },
+                "shot":  {
+                             "action":  "keep"
+                         }
+            },
+    "217":  {
+                "s":  "Консольный двухпанельный файловый менеджер с редактором и FTP",
+                "f":  [
+                          "Far Manager — классический консольный двухпанельный файловый менеджер для Windows (наследник Norton Commander). Он работает в текстовом режиме, поддерживает вкладки, панели, просмотр/редактирование файлов, поиск по содержимому, FTP/SFTP/SCP, архиваторы (ZIP/RAR/7z), а также плагины (NetBox, Colorer, MultiArc, EditorConfig).",
+                          "Far Manager умеет быстро копировать/перемещать/удалять файлы с подтверждением и историей, сравнивать каталоги, вести журнал операций, выполнять макросы и командные сценарии. Плагины расширяют функциональность: подсветка синтаксиса, работа с реестром, Git, работа с образами, просмотр PDF/медиа.",
+                          "Far Manager бесплатен (открытый код), работает на Windows 7–11 x86/x64 (консоль Windows/xterm), не требует установки (portable). Идеален для работы на слабых машинах, удалённых серверах через RDP/SSH и для быстрых файловых операций без графики."
+                      ],
+                "g":  [
+                          "Скачайте Far Manager (x64) с официального сайта (farmanager.com) и установите или распакуйте portable-архив.",
+                          "Запустите Far: слева/справа откроются панели. Навигация — стрелки, Enter — вход, Ctrl+PgUp — смена диска.",
+                          "Подключите плагины: «F11 → Plugins manager → Install» (выберите плагины из папки Plugins архива).",
+                          "Для FTP/SFTP установите плагин NetBox: F9 → Options → Plugins → NetBox, затем F11 → NetBox → New connection.",
+                          "Настройте раскладку и клавиши: F9 → Options → Language/Interface, при желании «Editor» и «Viewer».",
+                          "Основные клавиши: F3 — просмотр, F4 — редактор, F5 — копировать, F6 — перенести, F7 — каталог, F8 — удалить, Alt+F4 — выход.",
+                          "Для поиска файлов используйте Alt+F7, для сравнения каталогов — «Commands → Compare folders» (через плагин/меню)."
+                      ],
+                "es":  "Console two-pane file manager with editor and FTP",
+                "ef":  [
+                           "Far Manager is a classic console two-pane file manager for Windows (Norton Commander successor). It runs in text mode, supports tabs, panels, file viewing/editing, content search, FTP/SFTP/SCP, archivers (ZIP/RAR/7z) and plugins (NetBox, Colorer, MultiArc, EditorConfig).",
+                           "Far copies/moves/deletes files with confirmation and history, compares directories, logs operations and supports macros/scripts. Plugins add syntax highlighting, registry, Git, image and media support.",
+                           "Far Manager is free (open source), runs on Windows 7–11 x86/x64 (Windows console/xterm) and needs no installation (portable). Ideal for weak PCs, remote servers via RDP/SSH and fast file operations without graphics."
+                       ],
+                "eg":  [
+                           "Download Far Manager (x64) from the official site (farmanager.com) and install it or unpack the portable archive.",
+                           "Launch Far: panels open left/right. Navigate with arrows, Enter to open, Ctrl+PgUp to change drive.",
+                           "Add plugins: F11 → Plugin manager → Install (choose plugins from the archive Plugins folder).",
+                           "For FTP/SFTP install NetBox: F9 → Options → Plugins → NetBox, then F11 → NetBox → New connection.",
+                           "Configure layout/keys in F9 → Options → Language/Interface, and Editor/Viewer if needed.",
+                           "Key map: F3 view, F4 edit, F5 copy, F6 move, F7 mkdir, F8 delete, Alt+F4 exit.",
+                           "Find files with Alt+F7 and compare folders via the corresponding plugin/menu."
+                       ],
+                "spec":  {
+                             "os":  "Windows 7 / 8.1 / 10 / 11",
+                             "bit":  "x64/x86",
+                             "cpu":  "Любой x86-совместимый",
+                             "ram":  "64 МБ",
+                             "disk":  "20 МБ свободного места",
+                             "extra":  "Консоль Windows (conhost/Windows Terminal); дополнительные компоненты не нужны; интернет для FTP/SFTP",
+                             "cpuEn":  "Any x86-compatible",
+                             "ramEn":  "64 MB",
+                             "diskEn":  "20 MB free space",
+                             "extraEn":  "Windows console (conhost/Windows Terminal); no extra components; internet for FTP/SFTP"
+                         },
+                "shot":  {
+                             "action":  "keep"
+                         }
+            },
+    "218":  {
+                "s":  "Двухпанельный файловый менеджер с вкладками, архивами и встроенным просмотром",
+                "f":  [
+                          "Double Commander — бесплатный кроссплатформенный двухпанельный файловый менеджер (Windows, Linux, macOS) с открытым кодом, вдохновлённый Total Commander. Он поддерживает вкладки, встроенные архиваторы ZIP/RAR/7z/TAR/GZ, FTP/SFTP, просмотр/редактор, пакетное переименование, поиск по содержимому, синхронизацию каталогов и мультипереименование.",
+                          "Double Commander умеет работать с плагинами WCX/WFX/WDX/WLX (совместимыми с Total Commander), поддерживает Unicode, длинные пути, тёмную тему, горячие клавиши Norton-стиля и настраиваемые панели. Есть внутренний терминал, история операций, режим «flat view» и «tree view».",
+                          "Программа бесплатна, работает на Windows 7–11 x86/x64, весит около 30 МБ (portable). Удобна как бесплатная альтернатива Total Commander: интерфейс и хоткеи знакомы, а поддержка плагинов и архивов покрывает повседневные задачи."
+                      ],
+                "g":  [
+                          "Скачайте Double Commander (Windows 64-bit, portable или installer) с официального сайта и распакуйте/установите.",
+                          "Запустите DoubleCmd.exe; откроются две панели с файлами. Вкладки: Ctrl+T — новая, Ctrl+W — закрыть.",
+                          "Настройте клавиатуру и панели: «Настройки → Параметры → Клавиши/Панель», при желании включите тёмную тему.",
+                          "Навигация: Tab — переключение панелей, Enter — вход, Backspace — вверх, Ctrl+PgUp — смена диска.",
+                          "Для архивации выделите файлы и нажмите Alt+F5 (упаковать) или Alt+F9 (распаковать).",
+                          "Для FTP/SFTP: Ctrl+N → новое соединение, введите хост, логин и пароль.",
+                          "Для поиска файлов Alt+F7; для сравнения папок «Команды → Сравнить по содержимому»/синхронизация."
+                      ],
+                "es":  "Two-pane file manager with tabs, archives and built-in viewer",
+                "ef":  [
+                           "Double Commander is a free cross-platform (Windows, Linux, macOS) open-source two-pane file manager inspired by Total Commander. It supports tabs, built-in archivers ZIP/RAR/7z/TAR/GZ, FTP/SFTP, viewer/editor, batch rename, content search, directory sync and multi-rename.",
+                           "Double Commander uses Total Commander-compatible plugins (WCX/WFX/WDX/WLX), supports Unicode, long paths, dark theme, Norton-style hotkeys and custom panels. It has an internal terminal, operation history, flat and tree views.",
+                           "The program is free, runs on Windows 7–11 x86/x64 and weighs about 30 MB (portable). A good free Total Commander alternative: familiar UI and hotkeys with plugins and archive support."
+                       ],
+                "eg":  [
+                           "Download Double Commander (Windows 64-bit, portable or installer) from the official site and unpack/install it.",
+                           "Launch DoubleCmd.exe; two panels open. Tabs: Ctrl+T new, Ctrl+W close.",
+                           "Tune keys/panels: Settings → Options → Keys/Columns; enable dark theme if desired.",
+                           "Navigate: Tab switches panels, Enter opens, Backspace goes up, Ctrl+PgUp changes drive.",
+                           "To archive select files and press Alt+F5 (pack) or Alt+F9 (extract).",
+                           "For FTP/SFTP: Ctrl+N → new connection, enter host, login and password.",
+                           "Find files with Alt+F7; compare folders via Commands → Compare by content or Sync."
+                       ],
+                "spec":  {
+                             "os":  "Windows 7 / 8.1 / 10 / 11",
+                             "bit":  "x64/x86",
+                             "cpu":  "Любой x86-совместимый",
+                             "ram":  "256 МБ",
+                             "disk":  "80 МБ свободного места",
+                             "extra":  "GTK/Qt-совместимые библиотеки поставляются с программой; интернет для FTP/SFTP; права администратора для установщика",
+                             "cpuEn":  "Any x86-compatible",
+                             "ramEn":  "256 MB",
+                             "diskEn":  "80 MB free space",
+                             "extraEn":  "Bundled libraries; internet for FTP/SFTP; administrator rights for installer"
+                         },
+                "shot":  {
+                             "action":  "keep"
+                         }
+            },
+    "219":  {
+                "s":  "История буфера обмена с поиском, вкладками и вставкой из прошлых копий",
+                "f":  [
+                          "CopyQ — бесплатный продвинутый менеджер буфера обмена с открытым кодом. Он запоминает всё, что вы копировали (текст, HTML, изображения, файлы), позволяет вернуться к любому элементу, закрепить избранное, искать по истории, редактировать и вставлять из прошлых копирований по горячей клавише.",
+                          "CopyQ поддерживает вкладки/группы, скрипты автоматизации, синхронизацию между компьютерами через облачную папку, а также плагины (шифрование, проверка JSON, работы с изображениями). Есть строка поиска, фильтры и вставка с форматированием или «простым текстом».",
+                          "Программа бесплатна, работает на Windows 7–11 x86/x64 (и Linux/macOS), сворачивается в трей и может шифровать историю паролем. Удобна при работе с большим количеством копипаста (артикулы, VIN, команды, пути, ссылки) и при заполнении документации."
+                      ],
+                "g":  [
+                          "Скачайте CopyQ (Windows installer/portable) с официального сайта и установите/распакуйте.",
+                          "Запустите CopyQ — значок появится в трее; история начнёт записываться автоматически.",
+                          "Нажмите горячую клавишу (по умолчанию Ctrl+Shift+C) или двойной клик по значку — откроется окно истории.",
+                          "Щёлкните по элементу дважды, чтобы скопировать его обратно в буфер, или нажмите Enter/выберите «Вставить».",
+                          "Для поиска начните вводить текст в поле «Поиск»; для закрепления — значок звезды/«Pin».",
+                          "Настройки: «Настройки → Горячие клавиши/Общие» — включите «Запуск при входе» и «Игнорировать пароли» (по желанию).",
+                          "Для групп создайте вкладки («Вкладки → Новая вкладка») и перетащите элементы; для шифрования включите «Настройки → Элементы → Шифрование»."
+                      ],
+                "es":  "Clipboard history with search, tabs and paste from past copies",
+                "ef":  [
+                           "CopyQ is a free open-source advanced clipboard manager. It remembers everything you copy (text, HTML, images, files) and lets you return to any item, pin favourites, search history, edit and paste from past copies via hotkey.",
+                           "CopyQ supports tabs/groups, automation scripts, sync across computers via a cloud folder and plugins (encryption, JSON checks, image tools). It has search, filters and paste with or without formatting.",
+                           "The program is free, runs on Windows 7–11 x86/x64 (Linux/macOS too), minimizes to tray and can encrypt history with a password. Handy for heavy copy-paste work (part numbers, VIN, commands, paths, links) and documentation."
+                       ],
+                "eg":  [
+                           "Download CopyQ (Windows installer/portable) from the official site and install/unpack it.",
+                           "Launch CopyQ — the tray icon appears and history starts recording.",
+                           "Press the hotkey (default Ctrl+Shift+C) or double-click the tray icon to open history.",
+                           "Double-click an item to copy it back to the clipboard, or press Enter/Paste.",
+                           "Type in the Search field to filter; pin items with the star/Pin action.",
+                           "Settings: Settings → Hotkeys/General — enable Run at startup and Ignore passwords if desired.",
+                           "Create tabs (Tabs → New tab) and drag items; enable encryption in Settings → Items → Encryption."
+                       ],
+                "spec":  {
+                             "os":  "Windows 7 / 8.1 / 10 / 11",
+                             "bit":  "x64/x86",
+                             "cpu":  "Любой x86-совместимый",
+                             "ram":  "128 МБ",
+                             "disk":  "30 МБ свободного места",
+                             "extra":  "Qt-библиотеки включены; права администратора для установки; для синхронизации — папка облака (опционально)",
+                             "cpuEn":  "Any x86-compatible",
+                             "ramEn":  "128 MB",
+                             "diskEn":  "30 MB free space",
+                             "extraEn":  "Qt libraries bundled; administrator rights for setup; cloud folder for sync (optional)"
+                         },
+                "shot":  {
+                             "action":  "keep"
+                         }
+            },
+    "221":  {
+                "s":  "Массовое удаление программ с обнаружением «сирот» и тихой деинсталляцией",
+                "f":  [
+                          "Bulk Crap Uninstaller (BCUninstaller) — бесплатная утилита с открытым кодом для массового удаления программ. Она находит установленные приложения (включая портативные и скрытые), определяет «сирот» (программы без деинсталлятора), автоматически запускает деинсталляцию в тихом режиме и собирает остатки.",
+                          "BCUninstaller поддерживает очереди удаления, фильтры по издателю/размеру/типу (Windows Store, Steam, Chocolatey, Oculus), резервное копирование списка программ, экспорт в CSV/XML, а также поиск и удаление записей из реестра. Есть режим «Quiet» (автоответы на запросы) и проверка удаления.",
+                          "Программа бесплатна, работает на Windows 7–11 x86/x64 (.NET Framework 4.7.2+), требует прав администратора. Полезна при чистой переустановке Windows, очистке ноутбука и удалении «мусорных» программ пачками; перед массовым удалением сохраните список и проверьте, что не удаляете нужные драйверы."
+                      ],
+                "g":  [
+                          "Скачайте BCUninstaller (portable или installer) с официального сайта и запустите от имени администратора.",
+                          "Дождитесь загрузки списка программ; при первом запуске примите настройки сканирования.",
+                          "Отфильтруйте список по «Uninstaller Type» или «Publisher», выделите ненужные программы (Ctrl/Shift).",
+                          "Проверьте галочки «Quiet uninstall» и «Ignore system components», затем нажмите «Uninstall».",
+                          "Подтвердите очередь; BCUninstaller запустит деинсталляторы и соберёт остатки после каждого.",
+                          "Просмотрите найденные остатки (файлы/реестр) и подтвердите их удаление.",
+                          "Сохраните список установленных программ до изменений: «Файл → Экспорт → CSV/XML» — на случай восстановления сведений."
+                      ],
+                "es":  "Bulk program removal with orphan detection and quiet uninstall",
+                "ef":  [
+                           "Bulk Crap Uninstaller (BCUninstaller) is a free open-source bulk uninstall tool. It finds installed apps (including portable and hidden ones), detects orphans (no uninstaller), runs quiet uninstalls automatically and collects leftovers.",
+                           "BCUninstaller supports uninstall queues, filters by publisher/size/type (Windows Store, Steam, Chocolatey, Oculus), list backups, CSV/XML export and registry entry cleanup. Quiet mode and post-uninstall verification are included.",
+                           "It is free, runs on Windows 7–11 x86/x64 (.NET Framework 4.7.2+), needs admin rights. Useful for clean reinstalls, notebook cleanup and batch removing junk; save the list and check you are not deleting needed drivers."
+                       ],
+                "eg":  [
+                           "Download BCUninstaller (portable or installer) from the official site and run it as administrator.",
+                           "Wait for the app list; on first run accept scan settings.",
+                           "Filter by Uninstaller Type or Publisher and select unwanted apps (Ctrl/Shift).",
+                           "Keep Quiet uninstall and Ignore system components ticked, then press Uninstall.",
+                           "Confirm the queue; BCUninstaller runs uninstallers and collects leftovers per app.",
+                           "Review leftovers (files/registry) and confirm their removal.",
+                           "Export the installed list before changes: File → Export → CSV/XML."
+                       ],
+                "spec":  {
+                             "os":  "Windows 7 / 8.1 / 10 / 11",
+                             "bit":  "x64/x86",
+                             "cpu":  "Любой x86-совместимый",
+                             "ram":  "512 МБ",
+                             "disk":  "100 МБ свободного места",
+                             "extra":  ".NET Framework 4.7.2+ (установщик подтянет); права администратора; точка восстановления до массового удаления",
+                             "cpuEn":  "Any x86-compatible",
+                             "ramEn":  "512 MB",
+                             "diskEn":  "100 MB free space",
+                             "extraEn":  ".NET Framework 4.7.2+ (installer handles it); administrator rights; a restore point before bulk removal"
+                         },
+                "shot":  {
+                             "action":  "keep"
+                         }
+            },
+    "1165":  {
+                 "s":  "Диагностика и программирование BMW и MINI до ~2022 года: ISTA+ 4.39.20 (EN/RU), стабильная дилерская версия",
+                 "f":  [
+                           "BMW ISTA+ 4.39.20 (EN_RU, выпуск 12.2022) — дилерская программа диагностики, сервисного обслуживания и программирования BMW и MINI. Покрывает E-, F- и G-серии (и MINI) примерно до 2022 года выпуска: чтение и сброс кодов неисправностей, диагностику блоков по VIN, ведомый поиск неисправностей, электрические схемы, сервисные функции и ремонт. Интерфейс — EN, DE, RU и ZH. Для автомобилей свежее ~2022 года предназначена ветка ISTA+ 4.61.40.",
+                           "Подключение: ICOM A/B/C, ENET-кабель (Ethernet в OBD2), J2534-адаптеры (OpenPort, Scanmatik/VXDIAG и др.), для E-серий также K+DCAN. Возможности: полная идентификация автомобиля, тест-план по результатам диагностики, сервисные функции и ремонтные процедуры, электросхемы WDS. Данные программирования PSdZData (SDP) нужны только для обновления ПО блоков через ICOM: для обычной диагностики достаточно standalone-установщика, архив PSdZData (около 105 ГБ) качать не нужно.",
+                           "Установка на Windows 10/11 x64: нужен SSD с запасом минимум 90–100 ГБ под диагностическую базу, 8 ГБ RAM (16 ГБ комфортнее), сначала ставятся компоненты из Tools\u0026FAQ (EDIABAS, Java, .NET Framework, VCRedist x86 и x64). На практике 4.39.20 выбирают для автомобилей до ~2022 года: версия стабильно работает с EDIABAS и не требует чистой Windows, в отличие от ветки 4.61.x. Перед работой всегда сверяйте совместимость пары «E-Sys + PSdZData» и I-Step автомобиля — см. памятку по совместимости версий."
+                       ],
+                 "g":  [
+                           "Подготовьте Windows 10/11 x64: установите обновления системы, освободите минимум 90–100 ГБ на SSD. На время распаковки и установки временно отключите антивирус/Defender — он может блокировать распаковку больших баз и установщик. При обновлении с прежней ISTA/Rheingold сначала полностью удалите хвосты старых установок.",
+                           "Обязательно предустановите компоненты из папки Tools\u0026FAQ дистрибутива в таком порядке: EDIABAS нужной версии — в корень диска, в C:\\EDIABAS; Java Runtime Environment (JRE); Microsoft .NET Framework; Microsoft Visual C++ Redistributable — обязательно обе архитектуры, x86 и x64.",
+                           "Выберите режим установки. Для обычной диагностики, чтения ошибок, тестов блоков, электросхем и сервисных функций скачивать архив PSdZData 4.39.20 (около 105 ГБ) НЕ нужно — достаточно standalone-установщика. Архив распаковывается в папку данных PSdZData только если планируется программирование и обновление ПО блоков через ICOM (для установки по умолчанию: C:/EC-apps/ISTA/Psdz/Data/psdzdata — BLP-кодирование, C:/EC-apps/ISTA/Psdz/Data_swi/psdzdata — SDP-программирование).",
+                           "Запустите Ista_standalone_installer_4.39.20.exe и следуйте мастеру установки: выберите диск (рекомендуется SSD, минимум 90–100 ГБ свободного места для диагностической базы — в полной конфигурации установщик показывает заметно больше) и нужные языки интерфейса: EN, DE, RU, ZH.",
+                           "Настройте интерфейс связи: в EDIABAS.ini укажите свой адаптер и тип подключения (K+DCAN, ENET или ICOM), затем выберите этот интерфейс в настройках ISTA+ (настройки клиента / сервисный разъём).",
+                           "Подключите адаптер к разъёму OBD2 автомобиля, включите зажигание (клемма 15) и проверьте, что ISTA+ определяет напряжение клемм KL15/KL30 — значения видны в шапке главного окна программы.",
+                           "Запустите полную идентификацию автомобиля, прочитайте коды неисправностей и выполните тест-план, при необходимости откройте электросхемы и сервисные функции. Программирование блоков — только при стабильном питании (зарядное устройство/источник 13,8 В), исправном кабеле и сохранённом исходном FA."
+                       ],
+                 "es":  "Diagnostics and programming for BMW and MINI up to ~2022: ISTA+ 4.39.20 (EN/RU), the stable dealer release",
+                 "ef":  [
+                            "BMW ISTA+ 4.39.20 (EN_RU, December 2022 release) — the dealer program for diagnostics, service and programming of BMW and MINI vehicles. It covers E-, F- and G-series (and MINI) up to roughly the 2022 model year: fault-code reading and clearing, ECU diagnostics by VIN, guided fault finding, wiring diagrams, service functions and repair procedures. Interface languages: EN, DE, RU and ZH. For newer vehicles use the ISTA+ 4.61.40 branch.",
+                            "Connection: ICOM A/B/C, an ENET cable (Ethernet to OBD2), J2534 adapters (OpenPort, Scanmatik/VXDIAG and others), and K+DCAN for E-series. Capabilities: full vehicle identification, a test plan based on diagnostic results, service functions and repair procedures, WDS wiring diagrams. The PSdZData programming data (SDP) is only needed to update ECU software via ICOM: the standalone installer is enough for regular diagnostics, the PSdZData archive (about 105 GB) is not required.",
+                            "Installation on Windows 10/11 x64 needs an SSD with at least 90–100 GB free for the diagnostic database, 8 GB of RAM (16 GB is more comfortable), and the Tools\u0026FAQ prerequisites installed first (EDIABAS, Java, .NET Framework, VCRedist x86 and x64). In practice, 4.39.20 is the choice for vehicles up to ~2022: it works stably with EDIABAS and does not require a clean Windows, unlike the 4.61.x branch. Always match the E-Sys + PSdZData pair and the car I-Step before work — see the compatibility reference."
+                        ],
+                 "eg":  [
+                            "Prepare Windows 10/11 x64: install system updates and free at least 90–100 GB on the SSD. Temporarily disable your antivirus/Defender during unpacking and installation — it may block large database unpacking and the installer. When upgrading from a previous ISTA/Rheingold, fully remove leftovers of old installations first.",
+                            "Install the prerequisites from the distribution Tools\u0026FAQ folder first: the required EDIABAS version into the drive root, C:\\EDIABAS; Java Runtime Environment (JRE); Microsoft .NET Framework; and the Microsoft Visual C++ Redistributable — both architectures, x86 and x64, are required.",
+                            "Choose the installation mode. For regular diagnostics, fault reading, ECU tests, wiring diagrams and service functions you do NOT need to download the PSdZData 4.39.20 archive (about 105 GB) — the standalone installer is enough. Unpack it into the PSdZData data folder only if you plan ECU programming via ICOM (default install: C:/EC-apps/ISTA/Psdz/Data/psdzdata for BLP coding, C:/EC-apps/ISTA/Psdz/Data_swi/psdzdata for SDP programming).",
+                            "Run Ista_standalone_installer_4.39.20.exe and follow the wizard: choose the installation disk (an SSD is recommended, at least 90–100 GB free for the diagnostic database — a full selection needs  noticeably more) and the interface languages you need: EN, DE, RU, ZH.",
+                            "Configure the connection interface: in EDIABAS.ini set your adapter and connection type (K+DCAN, ENET or ICOM), then select that interface in the ISTA+ settings (client settings / service connector).",
+                            "Connect the adapter to the vehicle OBD2 socket, switch on the ignition (terminal 15) and verify that ISTA+ detects the KL15/KL30 terminal voltages — the values are shown in the program main window header.",
+                            "Start full vehicle identification, read fault codes and run the test plan; open wiring diagrams and service functions when needed. Program ECUs only with stable power (charger / 13.8 V supply), a known-good cable and a saved stock FA."
+                        ],
+                 "spec":  {
+                              "os":  "Windows 10 / 11",
+                              "bit":  "x64",
+                              "cpu":  "4-ядерный 2,5 ГГц и выше",
+                              "ram":  "8 ГБ (рекомендуется 16 ГБ)",
+                              "disk":  "90–100 ГБ свободного места (SSD) для диагностической базы",
+                              "extra":  "ENET, K+DCAN или ICOM/J2534-адаптер; EDIABAS в C:\\EDIABAS, Java, .NET Framework, VCRedist x86 и x64 из Tools\u0026FAQ; для программирования — ICOM, питание 13,8 В, проверка I-Step",
+                              "cpuEn":  "Quad-core 2.5 GHz or faster",
+                              "ramEn":  "8 GB (16 GB recommended)",
+                              "diskEn":  "90–100 GB free space (SSD) for the diagnostic database",
+                              "extraEn":  "ENET, K+DCAN or ICOM/J2534 adapter; EDIABAS in C:\\EDIABAS, Java, .NET Framework, VCRedist x86 and x64 from Tools\u0026FAQ; for programming - ICOM, 13.8 V PSU, I-Step check"
+                          },
+                 "shot":  {
+                              "action":  "replace",
+                              "src":  "img/shots/1165.jpg",
+                              "credit":  "Интерфейс программы BMW ISTA+ 4.39.20"
+                          }
+             }
+}

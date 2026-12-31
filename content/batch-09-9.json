@@ -1,0 +1,346 @@
+{
+"935": {
+ "s": "TAP-Windows 6: драйвер виртуального сетевого адаптера TAP для Windows (NDIS 6.20/6.30, GPLv2) от OpenVPN — используется OpenVPN и другими программами для туннелей; архив dist.win10.zip с подписанными файлами драйвера для ручной установки",
+ "f": [
+  "TAP-Windows Driver (OpenVPN/tap-windows6) — открытый драйвер (GPLv2): «This is an NDIS 6.20/6.30 implementation of the TAP-Windows driver, used by OpenVPN and other apps». Драйверы NDIS 6.20 работают на Windows 7 и новее, кроме ARM64-систем, которым нужен NDIS 6.30.",
+  "Что это такое: виртуальный сетевой адаптер TAP, поверх которого OpenVPN и другие программы строят зашифрованные туннели. Обычным пользователям OpenVPN драйвер ставит автоматически вместе с клиентом; отдельный архив OpenVPN/tap-windows6 нужен для ручной установки, обновления драйвера или сборки своей версии из исходников (в репозитории есть скрипт buildtap.py для EWDK/Visual Studio + WDK). В релизе 9.27.0 — dist.win10.zip с подписанными файлами драйвера для Windows 10 и новее.",
+  "dist.win10.zip (9.27.0, 185 КБ). Установка через диспетчер устройств или утилиту tapinstall; нужны права администратора; у драйвера нет собственного интерфейса."
+ ],
+ "g": [
+  "Скачайте dist.win10.zip со страницы релизов GitHub (OpenVPN/tap-windows6) и распакуйте (понадобится архиватор).",
+  "Откройте «Диспетчер устройств» от имени администратора.",
+  "В меню «Действие» выберите «Добавить устаревшее устройство» → «Установить драйвер вручную» → тип «Сетевые адаптеры».",
+  "Нажмите «Установить с диска» и укажите путь к INF-файлу из распакованного архива.",
+  "Выберите модель TAP-Windows Adapter и подтвердите установку (при предупреждении о подписи — «Установить этот драйвер»).",
+  "В сетевых подключениях появится новый адаптер — его можно использовать в OpenVPN или настроить вручную."
+ ],
+ "es": "TAP-Windows 6: the TAP virtual network adapter driver for Windows (NDIS 6.20/6.30, GPLv2) from OpenVPN — used by OpenVPN and other apps for tunnels; dist.win10.zip contains signed driver files for manual installation",
+ "ef": [
+  "TAP-Windows Driver (OpenVPN/tap-windows6) is an open-source (GPLv2) driver: This is an NDIS 6.20/6.30 implementation of the TAP-Windows driver, used by OpenVPN and other apps. NDIS 6.20 drivers run on Windows 7 or higher except on ARM64 desktop systems, where NDIS 6.30 is required.",
+  "What it is: a virtual TAP network adapter over which OpenVPN and other apps build encrypted tunnels. For most users the OpenVPN client installs the driver automatically; the separate OpenVPN/tap-windows6 archive is for manual installation, driver updates or building your own version from source (the repo ships buildtap.py for EWDK or Visual Studio + WDK). Release 9.27.0 ships dist.win10.zip with signed driver files for Windows 10 and newer.",
+  "dist.win10.zip (9.27.0, 185 KB). Install via Device Manager or the tapinstall utility; admin rights required; the driver has no user interface of its own."
+ ],
+ "eg": [
+  "Download dist.win10.zip from the GitHub releases page (OpenVPN/tap-windows6) and unpack it (you will need an archiver).",
+  "Open Device Manager as administrator.",
+  "From the Action menu choose Add legacy hardware, then Next, select Install the hardware that I manually select from a list, then Network adapters.",
+  "Click Have Disk and point to the INF file in the unpacked archive.",
+  "Select the TAP-Windows Adapter model and confirm (click Install this driver software anyway if prompted).",
+  "A new adapter appears in Network Connections: use it with OpenVPN or configure it manually."
+ ],
+ "spec": {
+  "os": "Windows 7 и новее (архив dist.win10.zip — для Windows 10 и новее; на ARM64 нужен NDIS 6.30)",
+  "bit": "x64 / x86",
+  "cpu": "Любой",
+  "ram": "Не требовательна",
+  "disk": "Менее 5 МБ",
+  "extra": "Драйвер подписан; права администратора для установки; собственного интерфейса нет",
+  "cpuEn": "Any",
+  "ramEn": "Not demanding",
+  "diskEn": "Less than 5 MB",
+  "extraEn": "Signed driver; admin rights for installation; no UI of its own"
+ },
+ "shot": {"action": "keep"}
+},
+"936": {
+ "s": "NPP HexEditor: плагин Hex-Editor для Notepad++ (GPLv2) — просмотр и правка файлов в шестнадцатеричном виде прямо в редакторе: hex-панель рядом с текстом, переход по адресу, поиск байтов, вставка и удаление байт; архивы для 64- и 32-битной версии",
+ "f": [
+  "NPP_HexEditor (chcg/NPP_HexEditor) — плагин Hex-Editor для Notepad++, открытый код (GPLv2). Это неофициальный репозиторий с исходным кодом плагина из проекта npp-plugins на SourceForge; сборки выкладываются в релизах для x64 и Win32.",
+  "Что умеет: открывает файл в шестнадцатеричном представлении как вкладку / панель Notepad++ и позволяет просматривать и редактировать байты — hex- и ASCII-области рядом, переход по смещению, поиск и замена байтов, вставка и удаление байт, работа с большими и бинарными файлами, не предназначенными для текстового редактора. Удобно, когда нужно быстро поправить заголовок файла, посмотреть структуру или найти сигнатуру, не запуская отдельный hex-редактор.",
+  "HexEditor_0.9.14_x64.zip (0.9.14, 174 КБ, для 64-битного Notepad++; есть HexEditor_0.9.14_Win32.zip для 32-битного). Нужен установленный Notepad++; права администратора — только если Notepad++ установлен в Program Files; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте архив HexEditor_0.9.14_x64.zip (или Win32 для 32-битного редактора) со страницы релизов GitHub (chcg/NPP_HexEditor).",
+  "Распакуйте архив: внутри DLL плагина и, как правило, файл README.",
+  "Создайте папку HexEditor внутри каталога plugins установленного Notepad++ (Program Files\\Notepad++\\plugins\\HexEditor).",
+  "Скопируйте туда DLL плагина (и сопутствующие файлы, если они есть в архиве).",
+  "Перезапустите Notepad++.",
+  "Откройте любой файл и в меню «Плагины → Hex-Editor» выберите просмотр или редактирование в hex."
+ ],
+ "es": "NPP HexEditor: the Hex-Editor plugin for Notepad++ (GPLv2) — view and edit files in hexadecimal right inside the editor: hex pane next to text, go to address, byte search, insert and delete bytes; archives for 64- and 32-bit builds",
+ "ef": [
+  "NPP_HexEditor (chcg/NPP_HexEditor) is the Hex-Editor plugin for Notepad++, open source under GPLv2. This is an unofficial repository carrying the plugin source from the npp-plugins project on SourceForge; builds are published in releases for x64 and Win32.",
+  "What it does: shows a file in hexadecimal view inside Notepad++ and lets you view and edit bytes — hex and ASCII areas side by side, go to offset, search and replace bytes, insert and delete bytes, handle large and binary files that a text editor is not meant for. Handy for a quick fix of a file header, inspecting structure or finding a signature without launching a separate hex editor.",
+  "HexEditor_0.9.14_x64.zip (0.9.14, 174 KB, for 64-bit Notepad++; HexEditor_0.9.14_Win32.zip is for the 32-bit build). Requires Notepad++ installed; admin rights only if Notepad++ lives in Program Files; English UI."
+ ],
+ "eg": [
+  "Download HexEditor_0.9.14_x64.zip (or Win32 for the 32-bit editor) from the GitHub releases page (chcg/NPP_HexEditor).",
+  "Unpack the archive: it contains the plugin DLL and usually a README.",
+  "Create a HexEditor folder inside the plugins directory of your Notepad++ installation (Program Files\\Notepad++\\plugins\\HexEditor).",
+  "Copy the plugin DLL there (and any companion files from the archive).",
+  "Restart Notepad++.",
+  "Open any file and use the Plugins, Hex-Editor menu to view or edit it as hex."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8 / 10 / 11",
+  "bit": "x64 (есть отдельный архив Win32 для 32-бит)",
+  "cpu": "Любой",
+  "ram": "Хватает памяти Notepad++ (обычно достаточно 256 МБ)",
+  "disk": "Менее 1 МБ",
+  "extra": "Установленный Notepad++ (x64 для x64-архива); права администратора — только если Notepad++ в Program Files; интерфейс английский",
+  "cpuEn": "Any",
+  "ramEn": "Within Notepad++ memory use (256 MB is usually enough)",
+  "diskEn": "Less than 1 MB",
+  "extraEn": "Notepad++ installed (x64 for the x64 archive); admin rights only if Notepad++ is in Program Files; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"937": {
+ "s": "WeChat for Windows Version Archive: архив официальных установщиков WeChat (Weixin) 4.x для Windows (MIT) — GitHub Actions каждый час проверяет обновления и публикует свежий установщик в релизах; только официальные стабильные версии, плюс ссылки Scoop и Chocolatey",
+ "f": [
+  "WeChat for Windows Version Archive (cscnk52/wechat-windows-versions) — архив с открытым кодом (MIT): «This project uses GitHub Actions to automatically check for updates every hour, download the latest version of the WeChat installer, and push it to Releases».",
+  "Зачем нужно: официальный сайт WeChat отдаёт только последнюю версию, а иногда нужна конкретная или просто зеркало установщика. Репозиторий автоматически каждый час проверяет обновления и выкладывает свежий официальный установщик Weixin (weixin_4.2.2.13.exe) в релизы GitHub; также в README приводятся сведения о версиях и ссылки из каталогов Scoop (Extras) и Chocolatey. Отслеживаются только официальные релизы; бета-версии — в отдельном Telegram-канале. Лицензия самого проекта — MIT, установщики принадлежат правообладателям, проект существует только для архивации и ничего не модифицирует.",
+  "weixin_4.2.2.13.exe (4.2.2.13, 248 МБ, Windows 10/11 x64). Для работы мессенджера нужен аккаунт WeChat; права администратора для установки; интерфейс китайский."
+ ],
+ "g": [
+  "Откройте страницу релизов GitHub (cscnk52/wechat-windows-versions) и выберите нужную версию.",
+  "Скачайте файл weixin_<версия>.exe из раздела Assets.",
+  "Сверьте контрольную сумму, если она указана в описании релиза.",
+  "Запустите установщик и следуйте его шагам.",
+  "Войдите в свой аккаунт WeChat или отсканируйте QR-код с телефона.",
+  "В настройках мессенджера при желании смените язык интерфейса на английский."
+ ],
+ "es": "WeChat for Windows Version Archive: an archive of official WeChat (Weixin) 4.x installers for Windows (MIT) — GitHub Actions checks for updates every hour and publishes the fresh installer to Releases; official stable versions only, plus Scoop and Chocolatey links",
+ "ef": [
+  "WeChat for Windows Version Archive (cscnk52/wechat-windows-versions) is an open-source (MIT) archive: This project uses GitHub Actions to automatically check for updates every hour, download the latest version of the WeChat installer, and push it to Releases.",
+  "Why it exists: the official WeChat site only serves the latest version, while sometimes you need a specific one or just a mirror of the installer. The repo checks for updates every hour and publishes the fresh official Weixin installer (weixin_4.2.2.13.exe) to GitHub releases; the README also lists version info and download links from the Scoop Extras and Chocolatey buckets. Only official stable releases are tracked; betas live in a separate Telegram channel. The project itself is MIT, the installers belong to their respective owners, and the repository is for archival purposes only and modifies nothing.",
+  "weixin_4.2.2.13.exe (4.2.2.13, 248 MB, Windows 10/11 x64). A WeChat account is needed; admin rights for installation; Chinese UI."
+ ],
+ "eg": [
+  "Open the GitHub releases page (cscnk52/wechat-windows-versions) and pick the version you need.",
+  "Download the weixin_<version>.exe file from the Assets section.",
+  "Verify the checksum if the release notes list one.",
+  "Run the installer and follow its steps.",
+  "Sign in to your WeChat account or scan the QR code from your phone.",
+  "Optionally switch the messenger UI language to English in its settings."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый x64",
+  "ram": "4 ГБ (рекомендуется 8 ГБ)",
+  "disk": "1 ГБ свободного места",
+  "extra": "Аккаунт WeChat и интернет; права администратора для установки; интерфейс китайский",
+  "cpuEn": "Any x86-64 compatible",
+  "ramEn": "4 GB (8 GB recommended)",
+  "diskEn": "1 GB free space",
+  "extraEn": "A WeChat account and internet access; admin rights for installation; Chinese UI"
+ },
+ "shot": {"action": "keep"}
+},
+"938": {
+ "s": "SubnetDesk: удалённый рабочий стол для локальной сети и VPN на основе RustDesk (AGPL-3.0) — находит устройства поблизости по mDNS и подключается напрямую по IP или имени хоста без сервера-посредника и ретранслятора; порт 21118, защита по паролю, отпечатку устройства и CIDR-списку",
+ "f": [
+  "SubnetDesk (zibo-chen/SubnetDesk) — открытый (AGPL-3.0) проект: «SubnetDesk 2.0 — Remote desktop for your LAN and VPN. Discover nearby devices and connect directly by IP or hostname, without a rendezvous or relay server. An independently maintained RustDesk fork for Windows, macOS, Linux, and Android».",
+  "Для чего: удалённое управление между устройствами, которые и так видят друг друга — домашняя лаборатория, офис, класс, выездная поддержка, частные сети на WireGuard, Tailscale, OpenVPN и других VPN. В отличие от типового развёртывания RustDesk, подключение идёт по прямому IP или имени, а не по публичному ID через сервер-посредник; соседние устройства находятся автоматически по mDNS, порт по умолчанию — TCP 21118. Возможности 2.0: единая тема и представления «Главная», «Устройства», «Это устройство»; недавние и избранные устройства с группами; раздельные локальные политики обнаружения и входящего доступа; инструменты сеанса — управление, передача файлов, терминал, буфер обмена и звук (по возможностям платформы); вкладки сеансов и плавающая панель; аутентификация по логину и паролю (пароль хранится как хеш Argon2id), проверка отпечатка устройства, разрешённые источники по CIDR; опциональный доступ к рабочим столам из браузера по HTTPS (WebCodecs). Публичного rendezvous/relay нет: оба устройства должны быть в одной локальной или маршрутизируемой сети либо в VPN.",
+  "subnetdesk-2.0.0-x86_64-setup.exe (2.0.0, 25 МБ, Windows x64; пакеты рассчитаны на Win7 SP1 и новее, есть отдельные для Win10+ и ARM64). Права администратора для установки; интерфейс китайский (README на английском); использовать только на своих или доверенных системах."
+ ],
+ "g": [
+  "Установите subnetdesk-2.0.0-x86_64-setup.exe (или распакуйте портативный ZIP) на оба устройства — управляемое и управляющее.",
+  "На управляемом устройстве откройте «Это устройство → Задать пароль» и сохраните имя и пароль доступа в настройках LAN.",
+  "Выполните требования в разделе «Это устройство»: запись экрана, управление вводом, права администратора (если нужно).",
+  "На главной включите «Удалённый доступ», а для автопоиска — «Обнаружим»; скопируйте адрес подключения и порт (по умолчанию 21118).",
+  "На управляющем устройстве откройте «Устройства» — найдите ПК по mDNS или введите IP/имя хоста и подключитесь, введя пароль.",
+  "При желании настройте разрешённые подсети CIDR, порт, отпечаток устройства и доступ из браузера по HTTPS."
+ ],
+ "es": "SubnetDesk: a LAN and VPN remote desktop built on RustDesk (AGPL-3.0) — discovers nearby devices via mDNS and connects directly by IP or hostname with no rendezvous or relay server; port 21118, password, device fingerprint and CIDR allowlist protection",
+ "ef": [
+  "SubnetDesk (zibo-chen/SubnetDesk) is an open-source (AGPL-3.0) project: SubnetDesk 2.0 — Remote desktop for your LAN and VPN. Discover nearby devices and connect directly by IP or hostname, without a rendezvous or relay server. An independently maintained RustDesk fork for Windows, macOS, Linux, and Android.",
+  "What it is for: remote control between devices that can already reach each other — home labs, offices, classrooms, on-site support, private networks on WireGuard, Tailscale, OpenVPN and other VPNs. Unlike a typical RustDesk deployment, connection goes by direct IP or hostname rather than a public ID through a rendezvous server; nearby devices are found automatically via mDNS, the default port is TCP 21118. 2.0 features: unified theme and Home, Devices, This device views; recents and favourites with groups; separate local discovery and incoming access controls; session tools — remote control, file transfer, terminal, clipboard and audio (per platform support); session tabs and a floating toolbar; username/password authentication (password stored as an Argon2id hash), device fingerprint verification, CIDR source allowlists; optional HTTPS browser access to desktop hosts (WebCodecs). There is no public rendezvous or relay: both devices must share a LAN, a routed private network or a VPN.",
+  "subnetdesk-2.0.0-x86_64-setup.exe (2.0.0, 25 MB, Windows x64; packages target Win7 SP1 and later, with separate Win10+ and ARM64 builds). Admin rights for installation; Chinese UI (English README); use only on systems you own or are authorised to administer."
+ ],
+ "eg": [
+  "Install subnetdesk-2.0.0-x86_64-setup.exe (or unpack the portable ZIP) on both devices: the host and the controller.",
+  "On the host open This device, Set password and save the access username and password in LAN settings.",
+  "Complete the prerequisites shown in This device: screen recording, input control, admin access if needed.",
+  "On Home enable Remote access and, for auto-discovery, Discoverable; copy the connection address and port (default 21118).",
+  "On the controller open Devices: find the PC via mDNS or enter its IP/hostname and connect with the password.",
+  "Optionally configure CIDR allowlists, port, device fingerprint and HTTPS browser access."
+ ],
+ "spec": {
+  "os": "Windows 7 SP1 и новее (есть отдельные пакеты для Windows 10+; также ARM64, macOS, Linux, Android)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый x64",
+  "ram": "512 МБ (рекомендуется 1 ГБ)",
+  "disk": "150 МБ свободного места",
+  "extra": "Оба устройства в одной LAN/VPN; порт TCP 21118; права администратора для установки; интерфейс китайский",
+  "cpuEn": "Any x86-64 compatible",
+  "ramEn": "512 MB (1 GB recommended)",
+  "diskEn": "150 MB free space",
+  "extraEn": "Both devices on the same LAN/VPN; TCP port 21118; admin rights for installation; Chinese UI"
+ },
+ "shot": {"action": "keep"}
+},
+"939": {
+ "s": "Aptakube: лёгкий мультикластерный GUI для Kubernetes на Rust/Tauri (проприетарная, бесплатна для кластеров до 5 узлов) — все кластеры в одном окне, вкладки, обзор нагрузок, сводные логи, метрики, порт-форвардинг в один клик, diff ресурсов, правка YAML; читает существующий kubeconfig",
+ "f": [
+  "Aptakube (aptakube/aptakube) — «The multi-cluster Kubernetes UI. Connect all your clusters and manage everything from one desktop app. No kubectl expertise required». Написан на Rust с Tauri: быстрый запуск, небольшой размер, нативный вид на Windows, macOS и Linux.",
+  "Возможности (по README): несколько кластеров одновременно; вкладки как в браузере; обзор нагрузок — сразу видны падающие поды, сломанные деплойменты, нехватка ресурсов и события-предупреждения; сводный просмотр логов нескольких подов и контейнеров с фильтрацией и экспортом; метрики подов и нод (CPU/память) через metrics-server и Prometheus; порт-форвардинг в один клик без запоминания синтаксиса kubectl; сравнение ресурсов между кластерами и пространствами имён; мультивыбор неймспейсов; человекочитаемый вид ресурсов и полноценное редактирование YAML; быстрые действия — перезапуск, масштабирование, удаление; нулевая настройка — читает ваш существующий kubeconfig и не трогает CLI; работает локально — подключается напрямую к API-серверу кластера, данные не покидают машину. Подходит для любых кластеров: on-prem, GKE, EKS, AKS, OpenShift, Talos, Rancher.",
+  "Aptakube_1.23.2_x64_en-US.msi (1.23.2, 11,8 МБ, Windows 10+ x64). Программа проприетарная: бесплатна для кластеров до 5 узлов со всеми функциями, для больших кластеров нужна платная лицензия; права администратора для MSI; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте Aptakube_1.23.2_x64_en-US.msi со страницы релизов GitHub (aptakube/aptakube) и установите.",
+  "Запустите Aptakube — он прочитает существующий kubeconfig и покажет кластеры.",
+  "Выберите кластер и откройте нужные ресурсы в отдельных вкладках.",
+  "Следите за нагрузками в Workload Overview и смотрите логи через Aggregated Log Viewer.",
+  "Подключайте метрики (metrics-server или Prometheus) и пользуйтесь порт-форвардингом в один клик.",
+  "При необходимости открывайте YAML-редактор, сравнивайте ресурсы (Resource Diff) и выполняйте быстрые действия."
+ ],
+ "es": "Aptakube: a lightweight multi-cluster Kubernetes GUI on Rust/Tauri (proprietary, free for clusters up to 5 nodes) — all clusters in one window, tabs, workload overview, aggregated logs, metrics, one-click port forwarding, resource diff, YAML editing; reads your existing kubeconfig",
+ "ef": [
+  "Aptakube (aptakube/aptakube) is The multi-cluster Kubernetes UI. Connect all your clusters and manage everything from one desktop app. No kubectl expertise required. Written in Rust with Tauri: fast startup, small footprint, native feel on Windows, macOS and Linux.",
+  "Features (per README): multiple clusters at once; browser-like tabs; Workload Overview to spot failing pods, broken deployments, undersized containers and warning events; a log viewer streaming live and historical logs from multiple pods and containers with filtering and export; pod and node metrics (CPU/memory) via metrics-server and Prometheus; one-click port forwarding without remembering kubectl syntax; resource diff across clusters and namespaces; multi-namespace selector; human-friendly resource view and full YAML editing; quick actions — restart, scale, delete; zero-config setup that reads your existing kubeconfig and leaves your CLI workflow alone; runs locally, connecting directly to the cluster API server so data never leaves the machine. Works with any Kubernetes cluster: on-prem, GKE, EKS, AKS, OpenShift, Talos, Rancher.",
+  "Aptakube_1.23.2_x64_en-US.msi (1.23.2, 11.8 MB, Windows 10+ x64). Proprietary software: free on clusters with up to 5 nodes with every feature included, larger clusters need a paid licence; admin rights for the MSI; English UI."
+ ],
+ "eg": [
+  "Download Aptakube_1.23.2_x64_en-US.msi from the GitHub releases page (aptakube/aptakube) and install it.",
+  "Launch Aptakube: it reads your existing kubeconfig and lists your clusters.",
+  "Pick a cluster and open the resources you need in separate tabs.",
+  "Watch workloads in Workload Overview and read logs in the Aggregated Log Viewer.",
+  "Connect metrics (metrics-server or Prometheus) and use one-click port forwarding.",
+  "Open the YAML editor when needed, compare resources with Resource Diff and run quick actions."
+ ],
+ "spec": {
+  "os": "Windows 10 и новее (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый x64",
+  "ram": "300 МБ (рекомендуется 512 МБ)",
+  "disk": "100 МБ свободного места",
+  "extra": "Доступ к API-серверу кластера (kubeconfig); бесплатно до 5 узлов в кластере; права администратора для MSI; интерфейс английский",
+  "cpuEn": "Any x86-64 compatible",
+  "ramEn": "300 MB (512 MB recommended)",
+  "diskEn": "100 MB free space",
+  "extraEn": "Access to the cluster API server (kubeconfig); free for clusters up to 5 nodes; admin rights for the MSI; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"940": {
+ "s": "Peel: бесплатный открытый деинсталлятор и чистильщик для macOS (GPLv3) — находит оставшиеся после удаления приложения файлы и объясняет, почему каждый относится к нему; чистит кеши и дубликаты, показывает фоновые процессы, расширения, плагины и Homebrew, возвращает удалённое из истории; ВЕРСИИ ДЛЯ WINDOWS НЕТ — в релизе только сборки macOS",
+ "f": [
+  "Peel (TuguiDragos/Peel) — «a free, open source uninstaller and cleaner for macOS» с открытым кодом (GPLv3), подписанный и нотаризованный Apple. ВАЖНО: программа работает только на macOS Tahoe 26 и новее (Apple silicon или Intel Mac, поддерживающие macOS 26); версии для Windows не существует, и оба файла релиза (Peel-1.4.1.dmg и Peel-1.4.1.zip, ~42 МБ) — это сборки для macOS.",
+  "Что делает (по README и GUIDE): простое перетаскивание приложения в Корзину оставляет кеши, настройки, контейнеры, launch agents и вспомогательные файлы на гигабайты — Peel находит эти остатки, объясняет, почему каждый файл относится к приложению и насколько уверен, и переносит выбранное в Корзину; История (последние 20 000 элементов) может вернуть удалённое, а Исключения — защитить нужное. Есть полное удаление приложений с проверкой обновлений; освобождение диска — поиск остатков удалённых программ, кешей разработчика, папок сборки, дубликатов, установщиков и локальных копий файлов iCloud; просмотр фоновых элементов, расширений, плагинов, квитанций установщиков, программ с Rosetta и Homebrew; твики уже существующих настроек macOS; настройка Терминала; экспорт списка установленного, инструмент для Shortcuts и строка меню, команда peel в терминале. Интерфейс на английском и ещё 17 языках.",
+  "Peel-1.4.1.zip (1.4.1, 42,5 МБ) — архив приложения для macOS; установка: скачать Peel-1.4.1.dmg или архив, перетащить в «Программы» (или brew install --cask peel). Для Windows установщика, portable-версии или аналога в этом релизе нет."
+ ],
+ "g": [
+  "Убедитесь, что у вас Mac с macOS Tahoe 26 или новее (Apple silicon либо Intel из списка поддержки macOS 26): на Windows Peel не запускается.",
+  "Скачайте Peel-1.4.1.dmg (или Peel-1.4.1.zip) со страницы релизов GitHub (TuguiDragos/Peel); альтернатива — brew install --cask peel.",
+  "Откройте образ, перетащите Peel в папку «Программы» и запустите.",
+  "Откройте раздел удаления: выберите приложение и посмотрите список файлов с причиной совпадения, затем перенесите ненужное в Корзину.",
+  "При нехватке места воспользуйтесь инструментом очистки диска: остатки удалённых программ, кеши разработчика, дубликаты и установщики.",
+  "Удалённое можно вернуть через История; лишнее занесите в Исключения; обновления — Check for Updates в меню Peel."
+ ],
+ "es": "Peel: a free open-source uninstaller and cleaner for macOS (GPLv3) — finds files left behind by removed apps and explains why each belongs to it; cleans caches and duplicates, shows background items, extensions, plug-ins and Homebrew, restores from history; THERE IS NO WINDOWS BUILD — the release contains macOS builds only",
+ "ef": [
+  "Peel (TuguiDragos/Peel) is a free, open source uninstaller and cleaner for macOS (GPLv3), signed by its team and notarized by Apple. IMPORTANT: it runs only on macOS Tahoe 26 or later (Apple silicon or Intel Macs that run macOS 26); there is no Windows version, and both release files (Peel-1.4.1.dmg and Peel-1.4.1.zip, ~42 MB) are macOS builds.",
+  "What it does (per README and GUIDE): dragging an app to the Trash leaves caches, settings, containers, launch agents and support files behind, sometimes gigabytes of them — Peel finds those leftovers, tells you why each file belongs to the app and how sure it is, and moves what you choose to the Trash; History (latest 20,000 items) can put things back and Exclusions leave chosen items alone. It also uninstalls apps completely and shows updates; frees disk space by finding leftovers of removed apps, developer caches, build folders, duplicates, installers and local copies of iCloud files; lists background items, extensions, plug-ins, installer receipts, software still needing Rosetta and Homebrew; offers tweaks for settings macOS already has; sets up Terminal; exports what is installed, offers a Shortcuts/menu bar tool and the peel command in Terminal. English and 17 other languages.",
+  "Peel-1.4.1.zip (1.4.1, 42.5 MB) is the macOS app archive; install from Peel-1.4.1.dmg or the zip, drag into Applications (or brew install --cask peel). There is no Windows installer, portable build or equivalent in this release."
+ ],
+ "eg": [
+  "Make sure you have a Mac with macOS Tahoe 26 or later (Apple silicon or an Intel Mac that runs macOS 26): Peel does not run on Windows.",
+  "Download Peel-1.4.1.dmg (or Peel-1.4.1.zip) from the GitHub releases page (TuguiDragos/Peel); alternatively brew install --cask peel.",
+  "Open the image, drag Peel into Applications and launch it.",
+  "Open the uninstall section: pick an app, review the matched files with the reason for each, then move what you do not need to the Trash.",
+  "When disk space is tight use the disk tools: leftovers of removed apps, developer caches, duplicates and installers.",
+  "Restore removed items via History; add what must stay to Exclusions; updates are under Check for Updates in the Peel menu."
+ ],
+ "spec": {
+  "os": "macOS Tahoe 26 и новее (версии для Windows нет)",
+  "bit": "Apple silicon или Intel x64",
+  "cpu": "Любой Mac, поддерживающий macOS 26",
+  "ram": "200 МБ (рекомендуется 512 МБ)",
+  "disk": "100 МБ свободного места",
+  "extra": "Только macOS; на Windows не запускается; интерфейс английский и ещё 17 языков",
+  "cpuEn": "Any Mac that supports macOS 26",
+  "ramEn": "200 MB (512 MB recommended)",
+  "diskEn": "100 MB free space",
+  "extraEn": "macOS only; does not run on Windows; English and 17 more languages"
+ },
+ "shot": {"action": "keep"}
+},
+"941": {
+ "s": "Edge Drop: полка буфера обмена у края экрана (Apache-2.0) — подведите курсор к краю, и откроется всё скопированное: текст, ссылки, картинки, скриншоты и файлы; клик или перетаскивание в любое окно, Alt+C, заметки, поиск, закрепление, стеки, предпросмотр с HEX/RGB/HSL, перевод на 31 язык; Electron 45",
+ "f": [
+  "Edge Drop (Deepender25/Edge-Drop) — «A clipboard shelf that lives on the edge of your screen. Move your pointer to the edge and it opens. Everything you copy is there, ready to paste or drag into any app. Or press Alt + C» — открытый проект (Apache-2.0), не связанный с Microsoft и браузером Edge.",
+  "Как работает: копируйте как обычно — текст, ссылки, изображения, скриншоты и файлы сразу попадают на полку; подведите указатель к краю экрана (левому, правому или верхнему — на выбранном мониторе), полка откроется и закроется, когда курсор уйдёт; клик по карточке вставляет её в текущее приложение, а перетаскивание — в любое окно; файлы и ссылки можно бросать на полку и вытаскивать обратно. Возможности 0.4.0: заметки и контекстное меню у карточек (вставить, вставить простым текстом, копировать, заметка, закрепить, предпросмотр, удалить; для ссылок — открыть или скопировать без трекинговых параметров); карточки ссылок с названием сайта и типом страницы для 400+ сайтов офлайн; миниатюры файлов, раскрывающиеся папки; стеки и сетка изображений; предпросмотр с размером картинки и значениями HEX/RGB/HSL для цветов; поиск, который находит и заметки; закреплённые карточки не удаляются автоматически; задержка открытия 0–1000 мс, звуки, плавная анимация; все строки переведены на 31 язык.",
+  "Edge-Drop-Setup-0.4.0.exe (0.4.0, 130 МБ, Windows 10/11 x64; есть версия в Microsoft Store). Установщик с GitHub пока не подписан — SmartScreen может предупредить («Подробнее → Выполнить в любом случае»); установка для текущего пользователя в выбранную папку; обновления встроенные (авто / уведомлять / выкл.); интерфейс на 31 языке, включая русский."
+ ],
+ "g": [
+  "Скачайте Edge-Drop-Setup-0.4.0.exe со страницы релизов GitHub (Deepender25/Edge-Drop); при предупреждении SmartScreen нажмите «Подробнее → Выполнить в любом случае» (либо ставьте из Microsoft Store).",
+  "Установите программу в удобную папку — права администратора не требуются.",
+  "Запустите Edge Drop: он поселится в системном трее и покажет короткое обучающее знакомство.",
+  "Выберите в настройках край экрана (левый, правый, верхний) и монитор, при желании задайте задержку открытия.",
+  "Скопируйте текст, ссылку, картинку или файл и подведите курсор к краю — полка откроется.",
+  "Кликните по карточке для вставки или перетащите её в нужное окно; правый клик — заметка, закрепление, предпросмотр и другие действия."
+ ],
+ "es": "Edge Drop: a clipboard shelf on the edge of your screen (Apache-2.0) — move the pointer to the edge and everything you copied is there: text, links, images, screenshots and files; click or drag into any window, Alt+C, notes, search, pinning, stacks, preview with HEX/RGB/HSL, 31 languages; Electron 45",
+ "ef": [
+  "Edge Drop (Deepender25/Edge-Drop) is an open-source (Apache-2.0) project: A clipboard shelf that lives on the edge of your screen. Move your pointer to the edge and it opens. Everything you copy is there, ready to paste or drag into any app. Or press Alt + C. It is not affiliated with Microsoft or the Edge browser.",
+  "How it works: copy as usual — text, links, images, screenshots and files land on the shelf at once; move the pointer to a screen edge (left, right or top, on the display you choose) and the shelf opens, closing when you leave; click a card to paste it into the app you are in, or drag it into any window; files and links can be dropped onto the shelf and pulled back out. New in 0.4.0: notes and a right-click menu (paste, paste as plain text, copy, note, pin, preview, delete; for links — open or copy without tracking parameters); link cards with site and page type for 400+ sites offline; file thumbnails, folders opening on hover; stacks and a photo grid; preview sizing images and listing HEX/RGB/HSL values for colours; search that finds notes; pinned or noted cards are never auto-deleted; Open Delay 0–1000 ms, softer UI sounds, spring animation; every string translated into 31 languages.",
+  "Edge-Drop-Setup-0.4.0.exe (0.4.0, 130 MB, Windows 10/11 x64; also on the Microsoft Store). The GitHub installer is not code-signed yet, so SmartScreen may warn (More info, then Run anyway); installs for your account in a folder of your choice; built-in updates (Automatic, Notify me or Off); UI in 31 languages including Russian."
+ ],
+ "eg": [
+  "Download Edge-Drop-Setup-0.4.0.exe from the GitHub releases page (Deepender25/Edge-Drop); on a SmartScreen warning click More info, then Run anyway (or install from the Microsoft Store).",
+  "Install into a folder you like: admin rights are not needed.",
+  "Launch Edge Drop: it lives in the system tray and shows a short welcome tour.",
+  "In settings pick the screen edge (left, right or top) and display, and adjust the open delay if you like.",
+  "Copy text, a link, an image or a file and move the pointer to the edge: the shelf opens.",
+  "Click a card to paste or drag it into the target window; right-click for a note, pin, preview and other actions."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (64-бит)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый x64",
+  "ram": "200 МБ (рекомендуется 512 МБ)",
+  "disk": "300 МБ свободного места",
+  "extra": "Установщик с GitHub не подписан (возможен SmartScreen); права администратора не нужны; интерфейс на 31 языке, включая русский",
+  "cpuEn": "Any x86-64 compatible",
+  "ramEn": "200 MB (512 MB recommended)",
+  "diskEn": "300 MB free space",
+  "extraEn": "The GitHub installer is not signed (SmartScreen may warn); no admin rights needed; UI in 31 languages including Russian"
+ },
+ "shot": {"action": "keep"}
+},
+"942": {
+ "s": "File Meta: метаданные (теги, комментарии и др.) для любых файлов в Проводнике Windows (MS-PL) — связывает систему свойств Проводника с NTFS-хранилищем свойств в приложении к файлу, так что метаданные можно видеть, редактировать и искать в Проводнике и «Поиске» Windows; менеджер ассоциаций включает поддержку по расширениям",
+ "f": [
+  "File Meta (Dijji/FileMeta) — проект с открытым кодом (MS-PL): «Enable Explorer in Vista, Windows 7 and later to see, edit and search on tags and other metadata for any file type». Ещё в Windows XP Проводник позволял видеть и редактировать метаданные (комментарии, теги) для любого типа файлов, а в Vista и новее — только для отдельных (Office, JPEG, MP3).",
+  "Как это работает (по README): пакет связывает возможности Проводника по просмотру и правке метаданных с поддержкой NTFS хранить данные свойств в приложении к любому файлу — и метаданные появляются у файлов любого типа. Поскольку «Поиск Windows» использует те же хуки системы свойств, искать по этим метаданным можно и в Проводнике, и из меню «Пуск». Всё ядро — DLL размером около 19 КБ (64-битная версия). Особенности: метаданные переживают перенос между NTFS-дисками, но теряются при отправке по почте или копировании на FAT; редакторы, сохраняющие файл по схеме «записать новый, удалить старый, переименовать», удаляют и метаданные. Менеджер ассоциаций File Meta управляет настройками реестра и включает поддержку по одному расширению (по умолчанию для новых расширений она выключена), не вмешиваясь туда, где Проводник уже умеет работать с типом файла. В версии 1.6 пересмотрена работа при уже существующем обработчике, так как Windows 10 не позволяет подменять некоторые встроенные обработчики.",
+  "FileMeta.x64.msi (1.6, 1,73 МБ; есть FileMeta.x86.msi для 32-бит). Права администратора для установки; файлы должны лежать на NTFS; интерфейс мастера на английском, подробная документация — в вики репозитория (Getting Started, Using the File Meta Association Manager)."
+ ],
+ "g": [
+  "Скачайте FileMeta.x64.msi (или FileMeta.x86.msi для 32-битной системы) со страницы релизов GitHub (Dijji/FileMeta) и установите от имени администратора.",
+  "Прочитайте раздел Getting Started в вики репозитория и запустите File Meta Association Manager из меню «Пуск».",
+  "Включите поддержку метаданных для нужных расширений файлов (например, .txt, .mkv, .zip) — по умолчанию она выключена.",
+  "Если у типа файла уже есть обработчик, изучите «Using the File Meta Association Manager», чтобы понять, что произойдёт.",
+  "Откройте в Проводнике свойства файла: на вкладке подробных сведений появятся поля метаданных (теги, комментарий и др.).",
+  "Заполните их и проверьте поиск: введите тег в поиске Проводника или меню «Пуск»."
+ ],
+ "es": "File Meta: metadata (tags, comments and more) for any file type in Windows Explorer (MS-PL) — wires Explorer's property system to NTFS property storage in a file annex so metadata can be seen, edited and searched in Explorer and Windows Search; an association manager enables support per extension",
+ "ef": [
+  "File Meta (Dijji/FileMeta) is an open-source (MS-PL) project: Enable Explorer in Vista, Windows 7 and later to see, edit and search on tags and other metadata for any file type. In Windows XP Explorer could see and edit metadata (comments, tags) for any file type; in Vista and later only for certain types such as Office documents, JPEGs and MP3s.",
+  "How it works (per README): the package wires together pieces built into Windows — Explorer's ability to see and edit metadata and NTFS's support for storing property data in an annex to any file — so metadata becomes available for files of any type. Since Windows Search uses the same property system hooks, you can search that metadata in Explorer and from the Start menu too. The core is a 19 KB DLL (64-bit build). Notes: metadata survives moves between NTFS drives but is lost when a file is emailed or copied to FAT; editors that save by writing a new file, deleting the original and renaming lose the annexed metadata. The File Meta Association Manager manages the registry settings that turn support on per extension (off by default for new extensions) and refuses to interfere where Explorer already knows how to handle a file type. Version 1.6 revised the behaviour when a handler is already present, because Windows 10 does not allow some built-in handlers to be substituted.",
+  "FileMeta.x64.msi (1.6, 1.73 MB; FileMeta.x86.msi for 32-bit). Admin rights for installation; files must be on NTFS; English wizard, detailed docs in the repository wiki (Getting Started, Using the File Meta Association Manager)."
+ ],
+ "eg": [
+  "Download FileMeta.x64.msi (or FileMeta.x86.msi for 32-bit Windows) from the GitHub releases page (Dijji/FileMeta) and install it as administrator.",
+  "Read the Getting Started page in the repository wiki and open File Meta Association Manager from the Start menu.",
+  "Enable metadata support for the extensions you need (for example .txt, .mkv, .zip): it is off by default.",
+  "If a file type already has a handler, read Using the File Meta Association Manager to know what will happen.",
+  "Open a file's properties in Explorer: the Details tab now shows metadata fields (tags, comments and others).",
+  "Fill them in and test search: type a tag in Explorer search or the Start menu."
+ ],
+ "spec": {
+  "os": "Windows Vista / 7 / 8 / 10 / 11",
+  "bit": "x64 (есть отдельный MSI для x86)",
+  "cpu": "Любой",
+  "ram": "Не требовательна",
+  "disk": "5 МБ свободного места",
+  "extra": "Права администратора для MSI; метаданные работают только на дисках NTFS; интерфейс мастера английский",
+  "cpuEn": "Any",
+  "ramEn": "Not demanding",
+  "diskEn": "5 MB free space",
+  "extraEn": "Admin rights for the MSI; metadata works on NTFS volumes only; English wizard"
+ },
+ "shot": {"action": "keep"}
+}
+}

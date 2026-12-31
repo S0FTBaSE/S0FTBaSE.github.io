@@ -1,0 +1,1127 @@
+{
+"246": {
+ "s": "Sysinternals BgInfo: информация о системе и IP на рабочем столе",
+ "f": [
+  "BgInfo — утилита Sysinternals, которая выводит на рабочий стол (обои) текстовую информацию о компьютере: имя ПК, пользователь, домен/рабочая группа, IP-адрес, версия ОС, модель, сервисный тег, дата/время загрузки, версия BIOS, свободное место на дисках и многое другое из десятков макросов.",
+  "Утилита создаёт настроенные обои и регистрирует их в системе, а также может запускаться при каждом входе/обновляться по таймеру или по расписанию. Внешний вид настраивается: шрифт, цвет, фон, положение, дополнительные поля и логотип; конфигурацию можно сохранить в файл .bgi и раздать на парк ПК.",
+  "BgInfo бесплатна (Sysinternals EULA), работает на Windows 7–11 x64/x86, не требует установки. Очень полезна в мастерской и сервисе: сразу видно имя ПК, IP, версию Windows и дату загрузки на рабочем столе — удобно для удалённого доступа, инвентаризации и переключения между стендами."
+ ],
+ "g": [
+  "Скачайте BgInfo.zip с официального сайта Microsoft (live.sysinternals.com), распакуйте и запустите Bginfo64.exe.",
+  "Нажмите «Propety...»/«Properties» — откроется редактор настроек отображения.",
+  "Выберите поля (Username, Computer Name, OS Version, IP Address, Boot Time и др.) и настройте шрифт/цвет/положение/фон.",
+  "Нажмите «Preview» для проверки вида на рабочем столе.",
+  "В меню «File → Save As» сохраните конфигурацию как файл .bgi (например, C:\\Tools\\bginfo.bgi).",
+  "Для автозапуска нажмите «File → Install» и укажите .bgi — утилита создаст задачу/плагин «Task Scheduler» для входа в систему.",
+  "При необходимости обновления нажмите «Refresh» или перезапустите Bginfo с параметром /timer:0 /nolicprompt /bgi."
+ ],
+ "es": "Sysinternals BgInfo: system and IP info on the desktop",
+ "ef": [
+  "BgInfo is a Sysinternals tool that puts textual system info on the desktop wallpaper: PC name, user, domain/workgroup, IP, OS version, model, service tag, boot time, BIOS and free disk space via dozens of macros.",
+  "It generates the wallpaper and registers it in the system, can run at every logon or refresh on a timer/schedule. Layout is configurable (font, colour, background, position, logo); save the config as a .bgi file and deploy across PCs.",
+  "BgInfo is free (Sysinternals EULA), runs on Windows 7–11 x64/x86 and needs no install. Very useful in a workshop: PC name, IP, Windows version and boot time are visible at a glance."
+ ],
+ "eg": [
+  "Download BgInfo.zip from Microsoft (live.sysinternals.com), unpack it and run Bginfo64.exe.",
+  "Press Properties to open the display settings editor.",
+  "Pick fields (Username, Computer Name, OS Version, IP Address, Boot Time etc.) and set font/colour/position/background.",
+  "Press Preview to check the desktop look.",
+  "Use File → Save As to store the configuration as a .bgi file (e.g. C:\\Tools\\bginfo.bgi).",
+  "For autostart press File → Install and pick the .bgi — it creates a Task Scheduler entry at logon.",
+  "To refresh press Refresh or run Bginfo with /timer:0 /nolicprompt /bgi."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "32 МБ",
+  "disk": "2 МБ свободного места",
+  "extra": "Не требует установки; права администратора для установки задачи автозапуска; дополнительных компонентов не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "32 MB",
+  "diskEn": "2 MB free space",
+  "extraEn": "No installation; administrator rights to install the autostart task; no extra components"
+ },
+ "shot": {"action": "keep"}
+},
+"247": {
+ "s": "Sysinternals BlueScreen: имитация синего экрана Windows (BSOD-заставка)",
+ "f": [
+  "BlueScreen — маленькая утилита Sysinternals, отображающая полноэкранный «синий экран смерти» (BSOD) в стиле Windows. Это не авария системы, а обычная заставка/программа: она показывает код остановки, параметры и предупреждение, полезное для обучения, тестирования и демонстрации.",
+  "Утилита запускается в оконном/полноэкранном режиме, позволяет выбрать код STOP (например, 0x0000007B), текст и время показа; завершается по движению мыши или нажатию клавиши (Ctrl+Alt+Del). Подходит для проверки реакции пользователей на BSOD и снятия скриншотов.",
+  "BlueScreen бесплатна (Sysinternals EULA), работает на Windows 7–11 x64/x86, portable. Используйте для обучения персонала, демонстраций и розыгрышей коллег (без «пугания» клиентов); она не изменяет систему и безопасна — реальный BSOD вызывается другим инструментом (NotMyFault)."
+ ],
+ "g": [
+  "Скачайте BlueScreen.zip с официального сайта Microsoft (live.sysinternals.com) и распакуйте.",
+  "Запустите BlueScreen.exe (или bluescreen64.exe); экран станет синим с текстом STOP.",
+  "Нажмите любую клавишу/двиньте мышь, чтобы выйти (или подождите — утилита завершится по таймеру).",
+  "Для выбора кода: запустите BlueScreen.exe /? или с параметром /stopcode:0x000000D1 (пример).",
+  "Управление параметрами: BlueScreen /f (полный экран) /t (текст) /s (код) /? (справка).",
+  "Для демонстрации на проекторе используйте ключ /fullscreen и заранее предупредите зрителей.",
+  "Если нужно «настоящее» аварийное завершение для теста дампа — используйте Sysinternals NotMyFault (см. отдельную запись)."
+ ],
+ "es": "Sysinternals BlueScreen: simulated Windows blue screen (BSOD screensaver)",
+ "ef": [
+  "BlueScreen is a tiny Sysinternals tool that shows a full-screen Windows-style blue screen (BSOD). It is not a real crash but a normal program: it displays a stop code, parameters and a warning — useful for training, testing and demos.",
+  "Run it in windowed/full-screen mode, pick a STOP code (e.g. 0x0000007B), text and time; exit by moving the mouse or pressing a key. Great for testing user reactions and taking screenshots.",
+  "BlueScreen is free (Sysinternals EULA), runs on Windows 7–11 x64/x86 and is portable. Use it for staff training and demos; it does not modify the system. To trigger a real crash for dump testing use NotMyFault."
+ ],
+ "eg": [
+  "Download BlueScreen.zip from Microsoft (live.sysinternals.com) and unpack it.",
+  "Run BlueScreen.exe (or bluescreen64.exe); the screen turns blue with a STOP text.",
+  "Press any key/move the mouse to exit (or wait for the timer).",
+  "To pick a code run BlueScreen.exe /? or pass /stopcode:0x000000D1.",
+  "Parameters: /f full screen, /t text, /s stop code, /? help.",
+  "For projector demos use /fullscreen and warn viewers beforehand.",
+  "For a real crash to test dumps use Sysinternals NotMyFault."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "16 МБ",
+  "disk": "1 МБ свободного места",
+  "extra": "Не требует установки; не вносит изменений в систему; дополнительных компонентов не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "16 MB",
+  "diskEn": "1 MB free space",
+  "extraEn": "No installation; makes no system changes; no extra components"
+ },
+ "shot": {"action": "keep"}
+},
+"248": {
+ "s": "Sysinternals CacheSet: управление размером системного кэша (Working Set)",
+ "f": [
+  "CacheSet — утилита Sysinternals для просмотра и изменения максимального и минимального размера рабочего набора (working set) файлового кэша Windows. С её помощью можно увеличить кэш для интенсивной работы с файлами (например, сканирование дисков, архивация) или вернуть значения по умолчанию.",
+  "Утилита показывает текущее значение кэша и позволяет задать новое в реальном времени через SetSystemFileCacheSize; изменения действуют до перезагрузки, если не настроены политики. Это инструмент для тонкой настройки производительности серверов и рабочих станций при больших объёмах дисковых операций.",
+  "CacheSet бесплатна (Sysinternals EULA), работает на Windows 7–11 x64/x86, portable; требует прав администратора (SeIncreaseQuotaPrivilege). Используйте осторожно: слишком большой кэш может привести к нехватке памяти для приложений, поэтому тестируйте изменения и возвращайте значения по умолчанию («Reset»)."
+ ],
+ "g": [
+  "Скачайте CacheSet.zip с официального сайта Microsoft (live.sysinternals.com) и распакуйте.",
+  "Запустите Cacheset.exe от имени администратора.",
+  "Ознакомьтесь с текущими значениями Maximum и Minimum (в байтах/страницах).",
+  "Чтобы задать новый размер, нажмите «Change» и введите значение (например, 1 ГБ = 1073741824) в «Maximum».",
+  "Нажмите «OK» — изменение вступает в силу немедленно для системного кэша.",
+  "Проверьте работу системы и приложения; при нестабильности нажмите «Reset» (вернуть значения по умолчанию).",
+  "Для постоянного применения настройте политики Windows (Memory Management) или скрипт запуска от администратора."
+ ],
+ "es": "Sysinternals CacheSet: managing the system file cache (working set)",
+ "ef": [
+  "CacheSet is a Sysinternals tool to view and change the maximum and minimum size of the Windows system file cache working set. Increase the cache for file-heavy tasks (disk scans, archiving) or restore defaults.",
+  "It shows the current cache size and lets you set a new value at runtime via SetSystemFileCacheSize; changes last until reboot unless policies apply. A tuning tool for servers and workstations under heavy disk I/O.",
+  "CacheSet is free (Sysinternals EULA), runs on Windows 7–11 x64/x86 and is portable; requires admin rights. Use with care: an oversized cache can starve apps of memory, so test and reset defaults (Reset)."
+ ],
+ "eg": [
+  "Download CacheSet.zip from Microsoft (live.sysinternals.com) and unpack it.",
+  "Run Cacheset.exe as administrator.",
+  "Review the current Maximum and Minimum values (bytes/pages).",
+  "To change size press Change and enter a value (e.g. 1 GB = 1073741824) in Maximum.",
+  "Press OK — the change applies to the system cache immediately.",
+  "Test system and apps; if unstable press Reset to restore defaults.",
+  "For persistence configure Windows Memory Management policies or an admin startup script."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "32 МБ",
+  "disk": "1 МБ свободного места",
+  "extra": "Права администратора (SeIncreaseQuotaPrivilege); не требует установки; дополнительных компонентов не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "32 MB",
+  "diskEn": "1 MB free space",
+  "extraEn": "Administrator rights; no installation; no extra components"
+ },
+ "shot": {"action": "keep"}
+},
+"249": {
+ "s": "Sysinternals ClockRes: проверка разрешения системного таймера Windows",
+ "f": [
+  "ClockRes — утилита Sysinternals, показывающая текущее разрешение системного таймера (clock resolution) и максимальное разрешение таймера. Она выводит значения в миллисекундах (например, 15,625 мс по умолчанию или 0,5 мс при активных мультимедиа-таймерах) и помогает понять причины «плавающей» производительности и проблем со звуком/видео.",
+  "Таймеры с высоким разрешением (1 мс и меньше) может выставлять любое приложение (браузер, плеер, Skype/Discord), что увеличивает энергопотребление и иногда снижает FPS; ClockRes/ClockRes v2 позволяют это обнаружить. Вывод: текущее разрешение, максимальное разрешение, системное время.",
+  "ClockRes бесплатна (Sysinternals EULA), работает на Windows 7–11 x64/x86, portable, запускается из консоли. Полезна администраторам и любителям разгона/оптимизации для диагностики повышенного энергопотребления в простое и нестабильности времени; для изменения разрешения используйте специализированные утилиты (TimerResolution) отдельно."
+ ],
+ "g": [
+  "Скачайте ClockRes.zip с официального сайта Microsoft (live.sysinternals.com) и распакуйте.",
+  "Откройте командную строку/PowerShell в папке с программой.",
+  "Запустите clockres.exe (или clockres64.exe) без параметров — получите текущее и максимальное разрешение таймера.",
+  "Для наблюдения за изменениями запустите clockres.exe -n 5 (обновление каждые 5 секунд).",
+  "Пока утилита работает, запустите браузер/плеер/игру — если разрешение упало до 0,5–1 мс, приложение использует высокоточный таймер.",
+  "Сравните поведение системы в простое и под нагрузкой; зафиксируйте результат (скриншот/копия вывода).",
+  "Для снижения энергопотребления выясните, какое приложение меняет таймер, и закройте его; системных изменений утилита не вносит."
+ ],
+ "es": "Sysinternals ClockRes: checking the Windows system timer resolution",
+ "ef": [
+  "ClockRes is a Sysinternals tool that shows the current system timer resolution and maximum timer resolution. It prints values in milliseconds (e.g. 15.625 ms by default or 0.5 ms with active multimedia timers) and helps explain stutter, sound/video issues and idle power draw.",
+  "High-resolution timers (1 ms or less) can be requested by any app (browser, player, Discord), raising power use and sometimes lowering FPS; ClockRes/ClockRes v2 reveals this. Output: current resolution, maximum resolution, system time.",
+  "ClockRes is free (Sysinternals EULA), runs on Windows 7–11 x64/x86, portable and console-based. Useful for admins and tuning enthusiasts; to change resolution use dedicated tools separately."
+ ],
+ "eg": [
+  "Download ClockRes.zip from Microsoft (live.sysinternals.com) and unpack it.",
+  "Open a Command Prompt/PowerShell in the tool folder.",
+  "Run clockres.exe (or clockres64.exe) with no args to get current and maximum resolution.",
+  "To watch changes run clockres.exe -n 5 (refresh every 5 seconds).",
+  "While it runs, start a browser/player/game — if resolution drops to 0.5–1 ms, the app uses a high-res timer.",
+  "Compare idle and loaded behaviour and note the result.",
+  "To lower power draw find the app changing the timer and close it; the tool makes no system changes."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "16 МБ",
+  "disk": "1 МБ свободного места",
+  "extra": "Не требует установки; прав администратора не требуется; консоль Windows/PowerShell",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "16 MB",
+  "diskEn": "1 MB free space",
+  "extraEn": "No installation; no admin rights needed; Windows console/PowerShell"
+ },
+ "shot": {"action": "keep"}
+},
+"250": {
+ "s": "Sysinternals Contig: дефрагментация отдельных файлов и проверка фрагментации",
+ "f": [
+  "Contig — консольная утилита Sysinternals, которая проверяет и дефрагментирует отдельные файлы (в том числе очень большие образы и базы данных) до максимально непрерывного размещения. Она работает быстрее и точечно, чем полная дефрагментация диска, и не затрагивает остальные файлы.",
+  "Утилита умеет: -a (анализ файла — вывести фрагменты), -q (быстрый режим), -s (рекурсивно по подкаталогам), -v (подробно), -n (в текстовый файл/список). Регулярное использование помогает ускорить чтение больших файлов (образы дисков, ISO, VHD, логи) и улучшить производительность SSD/HDD.",
+  "Contig бесплатна (Sysinternals EULA), работает на Windows 7–11 x64/x86, portable, запускается от имени администратора. Полезна после установки/обновления больших программ (образы виртуальных машин, файлы-контейнеры, базы данных), а также для проверки фрагментации перед бэкапом или записью на медленный носитель."
+ ],
+ "g": [
+  "Скачайте Contig.zip с официального сайта Microsoft (live.sysinternals.com) и распакуйте.",
+  "Откройте командную строку от имени администратора в папке с contig.exe.",
+  "Проверьте фрагментацию файла: contig.exe -a \"D:\\Images\\disk.vhdx\".",
+  "Дефрагментируйте файл: contig.exe \"D:\\Images\\disk.vhdx\" (программа выведет количество фрагментов до/после).",
+  "Для папки рекурсивно: contig.exe -s \"D:\\VM\\*.vmdk\".",
+  "Для сохранения результата в файл: contig.exe -v -n \"files.txt\" \"D:\\Data\".",
+  "Запустите анализ после операции (-a), чтобы убедиться в уменьшении фрагментов."
+ ],
+ "es": "Sysinternals Contig: defragmenting individual files and checking fragmentation",
+ "ef": [
+  "Contig is a Sysinternals console tool that analyses and defragments individual files (including very large images and databases) to contiguous placement. It is faster and targeted than full-volume defrag and leaves other files alone.",
+  "It supports -a (analysе file/show fragments), -q (quick), -s (recursive), -v (verbose), -n (log to file). Regular use speeds up reading big files (disk images, ISO, VHD, logs) and helps SSD/HDD performance.",
+  "Contig is free (Sysinternals EULA), runs on Windows 7–11 x64/x86 and is portable; run as administrator. Useful after installing/updating big apps (VM images, containers, databases) and before backups or small drive writes."
+ ],
+ "eg": [
+  "Download Contig.zip from Microsoft (live.sysinternals.com) and unpack it.",
+  "Open an elevated Command Prompt in the contig folder.",
+  "Check fragmentation: contig.exe -a \"D:\\Images\\disk.vhdx\".",
+  "Defragment: contig.exe \"D:\\Images\\disk.vhdx\" (it prints fragments before/after).",
+  "For a folder recursively: contig.exe -s \"D:\\VM\\*.vmdk\".",
+  "Log to file: contig.exe -v -n \"files.txt\" \"D:\\Data\".",
+  "Re-analyse (-a) to confirm fewer fragments."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "32 МБ",
+  "disk": "1 МБ свободного места + свободное место на томе для дефрагментации",
+  "extra": "Права администратора; не требует установки; NTFS-том (рекомендуется); консоль Windows/PowerShell",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "32 MB",
+  "diskEn": "1 MB free space + free volume space for defrag",
+  "extraEn": "Administrator rights; no installation; NTFS volume (recommended); Windows console/PowerShell"
+ },
+ "shot": {"action": "keep"}
+},
+"251": {
+ "s": "Sysinternals Coreinfo: подробная информация о процессоре, кэше и NUMA",
+ "f": [
+  "Coreinfo — консольная утилита Sysinternals, показывающая детальную топологию процессора: количество физических ядер и логических потоков, соответствие ядер/потоков, размеры кэшей L1/L2/L3, набор инструкций (SSE, AVX, AVX2, AVX-512, AES, VT-x/AMD-V), NUMA-узлы и принадлежность памяти.",
+  "Coreinfo выводит понятную карту «ядро → поток → кэш → узел NUMA», что помогает понять, какие ядра гиперпоточные (HT/SMT), а какие физические, и на каких узлах выделяется память. Поддерживаются ключи -c (кэш), -f (возможности), -l (логические процессоры), -n (NUMA), -m (память), -v (виртуализация), -s (подробно о кэше).",
+  "Coreinfo бесплатна (Sysinternals EULA), работает на Windows 7–11 x64/x86, portable. Полезна при настройке виртуализации, разгоне/планировании нагрузки, выборе ОЗУ (ECC/каналы памяти) и диагностике проблем с NUMA на многопроцессорных системах; результат можно перенаправить в файл для отчёта."
+ ],
+ "g": [
+  "Скачайте Coreinfo.zip с официального сайта Microsoft (live.sysinternals.com) и распакуйте.",
+  "Откройте командную строку от имени администратора в папке утилиты.",
+  "Запустите Coreinfo.exe (или Coreinfo64.exe) без параметров для сводной информации.",
+  "Для карты кэшей выполните: Coreinfo -c (или -s для подробностей).",
+  "Для набора инструкций: Coreinfo -f; для NUMA: Coreinfo -n.",
+  "Сохраните отчёт: Coreinfo.exe -f -c > cpu-info.txt (перенаправление вывода).",
+  "Изучите соответствие «Logical Processor to Cache Map» и «Core to Logical Processor Map» для планирования нагрузки/виртуализации."
+ ],
+ "es": "Sysinternals Coreinfo: detailed CPU, cache and NUMA information",
+ "ef": [
+  "Coreinfo is a Sysinternals console tool showing detailed CPU topology: physical cores and logical processors, core/thread mapping, L1/L2/L3 cache sizes, instruction sets (SSE, AVX, AVX2, AVX-512, AES, VT-x/AMD-V), NUMA nodes and memory placement.",
+  "It prints a clear core → thread → cache → NUMA map, helping distinguish hyper-threaded from physical cores and NUMA memory allocation. Switches: -c cache, -f features, -l logical processors, -n NUMA, -m memory, -v virtualisation, -s cache details.",
+  "Coreinfo is free (Sysinternals EULA), runs on Windows 7–11 x64/x86 and is portable. Useful for virtualisation setup, overclocking/load planning, memory choices (ECC/channels) and NUMA troubleshooting; redirect output to a file for reports."
+ ],
+ "eg": [
+  "Download Coreinfo.zip from Microsoft (live.sysinternals.com) and unpack it.",
+  "Open an elevated Command Prompt in the tool folder.",
+  "Run Coreinfo.exe (or Coreinfo64.exe) with no args for a summary.",
+  "For cache maps run Coreinfo -c (or -s for details).",
+  "For instruction sets: Coreinfo -f; for NUMA: Coreinfo -n.",
+  "Save a report: Coreinfo.exe -f -c > cpu-info.txt.",
+  "Review Logical Processor to Cache Map and Core to Logical Processor Map for load planning."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86/ARM64-совместимый",
+  "ram": "16 МБ",
+  "disk": "1 МБ свободного места",
+  "extra": "Права администратора; не требует установки; консоль Windows/PowerShell",
+  "cpuEn": "Any x86/ARM64-compatible",
+  "ramEn": "16 MB",
+  "diskEn": "1 MB free space",
+  "extraEn": "Administrator rights; no installation; Windows console/PowerShell"
+ },
+ "shot": {"action": "keep"}
+},
+"252": {
+ "s": "Sysinternals Ctrl2Cap: переназначение Caps Lock в Ctrl на уровне драйвера",
+ "f": [
+  "Ctrl2Cap — драйвер-фильтр клавиатуры от Sysinternals, который превращает клавишу Caps Lock в левый Ctrl. В отличие от программ-перехватчиков (AutoHotkey), он работает на уровне драйвера: срабатывает в консоли, играх, UAC-окне и до загрузки графической оболочки, без задержек и конфликтов.",
+  "Установка выполняется командой ctrl2cap /install (копирует драйвер в System32\\drivers и создаёт запись службы), удаление — ctrl2cap /uninstall. После установки требуется перезагрузка. Драйвер подписан Microsoft/Sysinternals и поддерживает 32/64-битные Windows.",
+  "Утилита бесплатна (Sysinternals EULA), работает на Windows 7–11 x64/x86. Полезна тем, кто много работает в консоли/редакторах (Far, PowerShell, IDE) и хочет использовать Caps Lock как Ctrl; вернуть исходное поведение можно удалением драйвера и перезагрузкой."
+ ],
+ "g": [
+  "Скачайте Ctrl2cap.zip с официального сайта Microsoft (live.sysinternals.com) и распакуйте (ctrl2cap.amd.sys/ctrl2cap.ia64.sys/ctrl2cap.exe).",
+  "Откройте командную строку от имени администратора в папке с файлами.",
+  "Установите драйвер: ctrl2cap /install (появится сообщение об успешной установке).",
+  "Перезагрузите компьютер — Caps Lock начнёт работать как левый Ctrl.",
+  "Проверьте: в консоли/Блокноте нажмите Caps Lock + C (должно скопировать) или Caps Lock + L (очистка в cmd).",
+  "Для удаления выполните: ctrl2cap /uninstall и перезагрузитесь.",
+  "На 64-битной системе используйте 64-битную версию ctrl2cap.exe (в архиве x64) и подтвердите установку драйвера в диалоге UAC."
+ ],
+ "es": "Sysinternals Ctrl2Cap: remapping Caps Lock to Ctrl at driver level",
+ "ef": [
+  "Ctrl2Cap is a Sysinternals keyboard filter driver that turns Caps Lock into left Ctrl. Unlike hooks (AutoHotkey) it works at the driver level: in console, games, UAC prompts and before the shell loads, with no delay or conflicts.",
+  "Install with ctrl2cap /install (copies the driver to System32\\drivers and creates a service), uninstall with ctrl2cap /uninstall; a reboot is required. The driver is signed by Microsoft/Sysinternals and supports 32/64-bit Windows.",
+  "The tool is free (Sysinternals EULA), runs on Windows 7–11 x64/x86. Useful for heavy console/editor users (Far, PowerShell, IDE) who want Caps Lock as Ctrl; remove the driver and reboot to restore."
+ ],
+ "eg": [
+  "Download Ctrl2cap.zip from Microsoft (live.sysinternals.com) and unpack it (ctrl2cap.exe and drivers).",
+  "Open an elevated Command Prompt in the folder.",
+  "Install: ctrl2cap /install (a success message appears).",
+  "Reboot — Caps Lock now acts as left Ctrl.",
+  "Test: Caps Lock + C copies text in console/Notepad, Caps Lock + L clears cmd.",
+  "To remove run ctrl2cap /uninstall and reboot.",
+  "On 64-bit Windows use the x64 Ctrl2Cap build and confirm the driver prompt under UAC."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "8 МБ",
+  "disk": "1 МБ свободного места",
+  "extra": "Права администратора; перезагрузка после установки/удаления; подписанный драйвер (Secure Boot не блокирует); не требует установщика",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "8 MB",
+  "diskEn": "1 MB free space",
+  "extraEn": "Administrator rights; reboot after install/remove; signed driver (Secure Boot OK); no installer"
+ },
+ "shot": {"action": "keep"}
+},
+"253": {
+ "s": "Sysinternals DebugView: просмотр отладочных сообщений (OutputDebugString) в реальном времени",
+ "f": [
+  "DebugView — утилита Sysinternals, показывающая отладочный вывод приложений и драйверов (OutputDebugString / DbgPrint) на локальном ПК или удалённо по сети. Она захватывает сообщения Win32-, ядра и .NET-программ, фильтрует по процессу/имени, выделяет цветом и сохраняет в файл.",
+  "Утилита поддерживает режимы ядра (Capture Kernel, требует прав администратора и драйвера), фильтры Include/Exclude, поиск, временные метки, копирование в буфер и логирование в файл. Особенно полезна разработчикам и продвинутым пользователям: можно смотреть отладочный вывод программ без отладчика (WinDbg) и диагностировать проблемы драйверов.",
+  "DebugView бесплатна (Sysinternals EULA), работает на Windows 7–11 x64/x86, portable. Используйте для анализа работы сторонних утилит, драйверов устройств (J2534/адаптеры) и своих программ; в режиме ядра просматривайте сообщения осторожно — они могут содержать адреса/данные системы."
+ ],
+ "g": [
+  "Скачайте DebugView.zip с официального сайта Microsoft (live.sysinternals.com) и распакуйте.",
+  "Запустите Dbgview.exe (или Dbgview64.exe) от имени администратора для захвата сообщений ядра.",
+  "В меню «Capture» включите «Capture Win32» и при необходимости «Capture Kernel» (DbgView64.exe).",
+  "Запустите приложение, которое нужно отладить, и наблюдайте сообщения в окне.",
+  "Отфильтруйте по процессу: «Edit → Filter/Highlight», введите имя процесса (например, *diagnostic*).",
+  "Настройте отображение: «Options → Clock/Timestamp», «Auto Scroll», цвет фона/текста.",
+  "Сохраните журнал: «File → Save As» (Log); для удалённого захвата используйте «Connect → Remote Machine» (порт 12345)."
+ ],
+ "es": "Sysinternals DebugView: viewing debug messages (OutputDebugString) in real time",
+ "ef": [
+  "DebugView is a Sysinternals tool that shows debug output from apps and drivers (OutputDebugString / DbgPrint) locally or remotely over the network. It captures Win32, kernel and .NET messages, filters by process/name, highlights and saves to a file.",
+  "It supports Capture Kernel mode (admin rights and driver), Include/Exclude filters, search, timestamps, clipboard copy and file logging. Useful for developers and power users: see program debug output without a debugger and diagnose driver issues.",
+  "DebugView is free (Sysinternals EULA), runs on Windows 7–11 x64/x86 and is portable. Use it to analyse third-party tools, device drivers (J2534 adapters) and your own apps; kernel output may contain addresses — treat it carefully."
+ ],
+ "eg": [
+  "Download DebugView.zip from Microsoft (live.sysinternals.com) and unpack it.",
+  "Run Dbgview.exe (or Dbgview64.exe) as administrator for kernel capture.",
+  "In Capture menu enable Capture Win32 and optionally Capture Kernel (DbgView64.exe).",
+  "Start the app to debug and watch messages in the window.",
+  "Filter by process: Edit → Filter/Highlight, enter a process name (e.g. *diagnostic*).",
+  "Adjust display: Options → Clock/Timestamp, Auto Scroll, colours.",
+  "Save the log: File → Save As; for remote capture use Connect → Remote Machine (port 12345)."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "32 МБ",
+  "disk": "1 МБ свободного места",
+  "extra": "Права администратора для захвата ядра (устанавливается драйвер); не требует установки; для удалённого захвата — доступ по сети (порт 12345)",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "32 MB",
+  "diskEn": "1 MB free space",
+  "extraEn": "Administrator rights for kernel capture (installs a driver); no installation; network access for remote capture (port 12345)"
+ },
+ "shot": {"action": "keep"}
+},
+"254": {
+ "s": "Sysinternals Desktops: несколько независимых виртуальных рабочих столов",
+ "f": [
+  "Desktops — бесплатная утилита Sysinternals для создания до четырёх виртуальных рабочих столов, каждый со своими окнами. В отличие от «Виртуальных рабочих столов» Windows 10/11, Desktops использует объекты Desktop API и позволяет держать разные наборы программ на разных столах, переключаясь горячими клавишами или значком в трее.",
+  "Настройка проста: укажите горячие клавиши (по умолчанию Alt+1..4) и запустите Desktops.exe; окна, открытые на столе, остаются только на нём. Есть настройка «зеркалировать» окна на всех столах, а также возможность запускать Desktops определённого пользователя (несколько сеансов).",
+  "Desktops бесплатна (Sysinternals EULA), работает на Windows 7–11 x64/x86 (Desktop API ограничен: некоторые окна/приложения могут не поддерживаться). Удобна для разделения работы (диагностика, каталог, документы) без переключения пользователей; легко закрывается правым кликом по значку → Exit."
+ ],
+ "g": [
+  "Скачайте Desktops.zip с официального сайта Microsoft (live.sysinternals.com) и распакуйте.",
+  "Запустите Desktops.exe — значок появится в области уведомлений.",
+  "Правый клик по значку → «Options»: задайте горячие клавиши (Alt+1..4 — переключение, Win+Alt+стрелки — перемещение окон).",
+  "Нажмите Alt+2 — переключитесь на второй рабочий стол (пустой).",
+  "Откройте нужные программы на этом столе; они останутся на нём при переключении.",
+  "Чтобы перенести окно на другой стол, используйте горячие клавиши или «отправить» через меню окна.",
+  "Для завершения: правый клик по значку → «Exit» (окна на других столах закрываются вместе с утилитой)."
+ ],
+ "es": "Sysinternals Desktops: several independent virtual desktops",
+ "ef": [
+  "Desktops is a free Sysinternals tool that creates up to four virtual desktops, each with its own windows. Unlike Windows 10/11 Virtual Desktops it uses Desktop API objects, letting you keep different app sets on each desktop and switch by hotkey or tray icon.",
+  "Setup is simple: set hotkeys (Alt+1..4 by default) and run Desktops.exe; windows stay on their desktop. You can also mirror windows across desktops and run Desktops under a specified user.",
+  "Desktops is free (Sysinternals EULA), runs on Windows 7–11 x64/x86 (the Desktop API excludes some apps). Great for separating work (diagnostics, catalog, documents) without switching users; exit from the tray icon."
+ ],
+ "eg": [
+  "Download Desktops.zip from Microsoft (live.sysinternals.com) and unpack it.",
+  "Run Desktops.exe — an icon appears in the notification area.",
+  "Right-click the icon → Options: set hotkeys (Alt+1..4 to switch, Win+Alt+arrows to move windows).",
+  "Press Alt+2 to switch to the second (empty) desktop.",
+  "Open the apps you need on that desktop; they stay there when switching.",
+  "Move a window to another desktop with the hotkey or the window menu.",
+  "To exit: right-click the icon → Exit (windows on other desktops close)."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "32 МБ",
+  "disk": "1 МБ свободного места",
+  "extra": "Не требует установки; не все приложения поддерживаются Desktop API; дополнительных компонентов не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "32 MB",
+  "diskEn": "1 MB free space",
+  "extraEn": "No installation; some apps unsupported by the Desktop API; no extra components"
+ },
+ "shot": {"action": "keep"}
+},
+"255": {
+ "s": "Sysinternals Disk2vhd: преобразование физического диска в виртуальный VHD/VHDX",
+ "f": [
+  "Disk2vhd — утилита Sysinternals для создания образа физического диска (P2V) в форматах VHD или VHDX. Она копирует занятые сектора тома «на лету» (с помощью VSS-снимка), поэтому систему можно продолжить использовать во время копирования, а полученный образ — подключить в Hyper-V/VirtualBox/VMware (VHD→VMDK).",
+  "Утилита поддерживает выбор томов, настройку размера диска (VHDX), «Prepopulate» для фиксированного размера, а также создание образа без простоев. После создания VHD можно загрузиться с него в Hyper-V (добавить диск в виртуальную машину), сделать резервную копию или перенести систему на новое железо.",
+  "Disk2vhd бесплатна (Sysinternals EULA), работает на Windows 7–11 x64/x86 (запуск от имени администратора). Полезна для резервного копирования системного диска с диагностическим ПО, архивирования настроенных стендов и переноса Windows на виртуальную машину; помните, что для загрузки образа в другой системе потребуется генерация имени/адаптеров."
+ ],
+ "g": [
+  "Скачайте Disk2vhd.zip с официального сайта Microsoft (live.sysinternals.com) и распакуйте.",
+  "Запустите Disk2vhd.exe (x64) от имени администратора и примите лицензию.",
+  "В списке «Volumes to create» отметьте нужные тома (например, C: и загрузочный раздел) или «Use Vhdx»/«Use volume shadow copy».",
+  "Укажите файл образа в поле «VHD File name» (папка на другом диске, а не на копируемом!).",
+  "Нажмите «Create» — начнётся копирование; прогресс отображается в окне.",
+  "После завершения проверьте образ: «Файл → Подключить VHD» в Windows (Управление дисками → Действие → Присоединить VHD) или в Hyper-V.",
+  "Для загрузки в ВМ создайте виртуальную машину и выберите «Использовать существующий виртуальный жёсткий диск» с вашим VHDX."
+ ],
+ "es": "Sysinternals Disk2vhd: converting a physical disk to virtual VHD/VHDX",
+ "ef": [
+  "Disk2vhd is a Sysinternals tool for physical-to-virtual (P2V) imaging of a disk into VHD or VHDX. It copies used sectors online using a VSS snapshot, so the system stays usable during the copy, and the image can be attached in Hyper-V/VirtualBox/VMware.",
+  "It supports selecting volumes, VHDX size, Prepopulate for fixed size and zero-downtime imaging. The VHD can be booted in Hyper-V (attach to a VM), archived or used to migrate Windows to new hardware.",
+  "Disk2vhd is free (Sysinternals EULA), runs on Windows 7–11 x64/x86 as administrator. Useful for backing up a system drive with diagnostic software, archiving configured benches and moving Windows to a VM; booting may need reconfiguring drivers/hostname."
+ ],
+ "eg": [
+  "Download Disk2vhd.zip from Microsoft (live.sysinternals.com) and unpack it.",
+  "Run Disk2vhd.exe (x64) as administrator and accept the license.",
+  "In Volumes to create tick the volumes (e.g. C: and the boot partition) or enable Use VHDx.",
+  "Set the VHD File name to a folder on another disk (not the one being copied!).",
+  "Press Create — copying starts and progress is shown.",
+  "After completion verify: attach the VHD in Windows (Disk Management → Action → Attach VHD) or Hyper-V.",
+  "To boot in a VM create a virtual machine and choose Use an existing virtual hard disk with your VHDX."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (рекомендуется 1 ГБ)",
+  "disk": "Место под образ VHD/VHDX (размер томов) на отдельном диске",
+  "extra": "Права администратора; служба VSS (Теневое копирование томов) включена; не требует установки",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (1 GB recommended)",
+  "diskEn": "Space for the VHD/VHDX image (volume sizes) on a separate disk",
+  "extraEn": "Administrator rights; Volume Shadow Copy (VSS) service enabled; no installation"
+ },
+ "shot": {"action": "keep"}
+},
+"256": {
+ "s": "Sysinternals DiskExt: сведения о дисках, разделах и их расположении",
+ "f": [
+  "DiskExt — консольная утилита Sysinternals, показывающая для каждого тома/раздела диски (PhysicalDrive), на которых он находится, тип/смещение и размер. Особенно полезна для RAID/динамических дисков/томов с несколькими extent-ами, где стандартные средства не показывают физическое расположение.",
+  "Вывод содержит: том (C:, D:), количество extent-ов, диск (\\Device\\Harddisk0), смещение (Offset) и размер (Length). Утилита позволяет понять, на каком физическом диске расположен раздел, не «размазан» ли том по нескольким дискам, и проверить динамические тома (Simple/Spanned/Stripe).",
+  "DiskExt бесплатна (Sysinternals EULA), работает на Windows 7–11 x64/x86, portable, требует прав администратора. Полезна при диагностике проблем с загрузкой (смещение системного раздела), настройке RAID, проверке, что образы/базы лежат на нужном SSD, и при восстановлении разделов."
+ ],
+ "g": [
+  "Скачайте DiskExt.zip с официального сайта Microsoft (live.sysinternals.com) и распакуйте.",
+  "Откройте командную строку от имени администратора в папке утилиты.",
+  "Запустите diskext.exe без параметров — получите таблицу томов и экстентов.",
+  "Изучите строки: буква тома, номер физического диска, смещение и размер в байтах.",
+  "Для проверки конкретного диска отфильтруйте вывод: diskext.exe | findstr Harddisk1.",
+  "При необходимости сохраните отчёт: diskext.exe > diskext.txt и приложите к описанию проблемы.",
+  "Сопоставьте номер диска с моделью в «Управление дисками» (diskmgmt.msc) или в DiskExt (HarddiskN)."
+ ],
+ "es": "Sysinternals DiskExt: disk, partition and layout information",
+ "ef": [
+  "DiskExt is a Sysinternals console tool showing, for each volume/partition, the physical disks (PhysicalDrive) hosting it, type/offset and size. Especially useful for RAID, dynamic disks and multi-extent volumes where standard tools hide physical placement.",
+  "Output lists volume (C:, D:), extent count, disk (\\Device\\Harddisk0), offset and length. It reveals which physical disk holds a partition and whether a volume spans multiple disks.",
+  "DiskExt is free (Sysinternals EULA), runs on Windows 7–11 x64/x86, is portable and needs admin rights. Useful for boot troubleshooting (system partition offset), RAID setup and verifying images/databases sit on the right SSD."
+ ],
+ "eg": [
+  "Download DiskExt.zip from Microsoft (live.sysinternals.com) and unpack it.",
+  "Open an elevated Command Prompt in the tool folder.",
+  "Run diskext.exe with no args to get the volumes/extents table.",
+  "Read the rows: drive letter, physical disk number, offset and size in bytes.",
+  "To check a specific disk filter the output: diskext.exe | findstr Harddisk1.",
+  "Save a report if needed: diskext.exe > diskext.txt.",
+  "Match the disk number with Disk Management (diskmgmt.msc) or HarddiskN."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "16 МБ",
+  "disk": "1 МБ свободного места",
+  "extra": "Права администратора; не требует установки; консоль Windows/PowerShell",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "16 MB",
+  "diskEn": "1 MB free space",
+  "extraEn": "Administrator rights; no installation; Windows console/PowerShell"
+ },
+ "shot": {"action": "keep"}
+},
+"257": {
+ "s": "Sysinternals Diskmon: монитор дисковых операций в реальном времени",
+ "f": [
+  "Diskmon — графическая утилита Sysinternals, показывающая в реальном времени все операции ввода-вывода с физических дисков: чтение/запись, смещение, длину, время выполнения и процесс-инициатор. Она полезна для диагностики «медленных» дисков, поиска приложений, создающих высокую нагрузку, и проверки реакции на ошибки.",
+  "Интерфейс напоминает светофор: красные/зелёные полосы-сектора показывают активность; внизу — журнал операций с возможностью фильтрации по процессу/диску и сохранения в файл. Есть режим захвата ядра (драйвер Diskmon) и пауза/очистка журнала.",
+  "Diskmon бесплатна (Sysinternals EULA), работает на Windows 7–11 x64/x86, требует прав администратора (установка драйвера для событий ядра). Полезна при зависаниях диска, диагностике SMART/перегрева накопителя, анализе работы программ (в т.ч. диагностических с активным логированием) и тестировании пропускной способности."
+ ],
+ "g": [
+  "Скачайте Diskmon.zip с официального сайта Microsoft (live.sysinternals.com) и распакуйте.",
+  "Запустите Diskmon.exe от имени администратора (при запросе разрешите установку драйвера).",
+  "В окне увидите «светофор» дисков и список операций; при необходимости нажмите «Pause» для остановки.",
+  "Запустите тестируемое приложение и понаблюдайте за операциями чтения/записи в журнале.",
+  "Отфильтруйте по процессу: меню «Filter → by Process», укажите имя (например, odis).",
+  "Сохраните журнал: «File → Save As» (CSV/TXT) для анализа времени отклика.",
+  "Для сравнения дисков/RAID используйте разные фильтры по физическому диску и сравнивайте среднее время операций."
+ ],
+ "es": "Sysinternals Diskmon: real-time disk I/O monitor",
+ "ef": [
+  "Diskmon is a Sysinternals GUI tool showing physical disk I/O in real time: reads/writes, offset, length, duration and the issuing process. Useful for diagnosing slow disks, finding I/O-heavy apps and checking error handling.",
+  "Its UI resembles a traffic light: coloured sectors show activity; the bottom log lists operations with process/disk filtering and file export. Kernel capture (Diskmon driver) and pause/clear controls are included.",
+  "Diskmon is free (Sysinternals EULA), runs on Windows 7–11 x64/x86 and needs admin rights (kernel driver). Useful for disk hangs, SMART/overheat checks, app I/O analysis (including diagnostic tools with logging) and throughput testing."
+ ],
+ "eg": [
+  "Download Diskmon.zip from Microsoft (live.sysinternals.com) and unpack it.",
+  "Run Diskmon.exe as administrator (allow the driver prompt).",
+  "The window shows disk traffic lights and an operations list; press Pause if needed.",
+  "Start the app under test and watch read/write operations in the log.",
+  "Filter by process: Filter → by Process, enter a name (e.g. odis).",
+  "Save the log: File → Save As (CSV/TXT) to analyse response times.",
+  "Compare disks/RAID using per-disk filters and average operation times."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ",
+  "disk": "5 МБ свободного места",
+  "extra": "Права администратора (устанавливается драйвер Diskmon); не требует установки; для загрузки символов не требуется интернет",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB",
+  "diskEn": "5 MB free space",
+  "extraEn": "Administrator rights (Diskmon driver installed); no installation; no internet needed for symbols"
+ },
+ "shot": {"action": "keep"}
+},
+"258": {
+ "s": "Sysinternals DU (Disk Usage): подсчёт размеров каталогов и поиск «тяжёлых» папок",
+ "f": [
+  "DU (Disk Usage) — консольная утилита Sysinternals для подсчёта размера каталогов и файлов на диске. Она рекурсивно обходит папки и выводит размеры с сортировкой, помогая быстро найти, что занимает место (логи, кэши, образы, временные файлы).",
+  "Ключи: -l 1 (глубина), -n (показывать только N крупных), -c (csv), -u (уникальные) и другие. DU может принимать список файлов и работать с жёсткими ссылками; версия DU v2 с открытым кодом (github.com/sysinternals/du) умеет кэшировать и ускоряет повторные сканирования.",
+  "DU бесплатна (Sysinternals EULA), работает на Windows 7–11 x64/x86, portable, не требует установки. Незаменима для быстрой очистки диска (найти папки с логами/бэкапами), оценки объёма перед архивацией и мониторинга роста данных в мастерской; альтернатива графическому анализу дисков (TreeSize/WinDirStat)."
+ ],
+ "g": [
+  "Скачайте DU.zip с официального сайта Microsoft (live.sysinternals.com) и распакуйте.",
+  "Откройте командную строку в папке с du.exe (можно без администратора).",
+  "Подсчитайте размер папки: du \"C:\\ProgramData\" -l 1 (глубина 1 — только подпапки верхнего уровня).",
+  "Отсортируйте крупнейшие папки: du \"C:\\\" -n 20 -l 1 — выведет 20 самых больших.",
+  "Для CSV-отчёта: du \"C:\\Users\" -c > users.csv.",
+  "Чтобы найти большие файлы, используйте ду с параметром -l 1 и далее углубляйтесь в каждую найденную папку.",
+  "Для быстрого повторного сканирования используйте DU v2 (du64.exe) с кэшем (файл .du.cache) — поведение по умолчанию."
+ ],
+ "es": "Sysinternals DU (Disk Usage): directory sizes and heavy folder search",
+ "ef": [
+  "DU (Disk Usage) is a Sysinternals console tool that measures the size of directories and files. It walks folders recursively and prints sizes sorted, helping find what consumes space (logs, caches, images, temp files).",
+  "Switches: -l (depth), -n (top N), -c (CSV), -u (unique) and more. DU handles file lists and hard links; the open-source DU v2 caches results to speed up rescans.",
+  "DU is free (Sysinternals EULA), runs on Windows 7–11 x64/x86, is portable and needs no install. Essential for quick disk cleanup (find log/backup folders), sizing before archiving and monitoring data growth in a workshop; a console alternative to TreeSize/WinDirStat."
+ ],
+ "eg": [
+  "Download DU.zip from Microsoft (live.sysinternals.com) and unpack it.",
+  "Open a Command Prompt in the du folder (no admin required).",
+  "Measure a folder: du \"C:\\ProgramData\" -l 1 (depth 1 — top-level subfolders only).",
+  "List the biggest folders: du \"C:\\\" -n 20 -l 1.",
+  "CSV report: du \"C:\\Users\" -c > users.csv.",
+  "To find big files, start with depth 1 and drill into the biggest folders.",
+  "For fast rescans use DU v2 (du64.exe) with its cache file (.du.cache)."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "16 МБ",
+  "disk": "1 МБ свободного места",
+  "extra": "Не требует установки и прав администратора; консоль Windows/PowerShell; доступ на чтение к сканируемым папкам",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "16 MB",
+  "diskEn": "1 MB free space",
+  "extraEn": "No installation or admin rights; Windows console/PowerShell; read access to scanned folders"
+ },
+ "shot": {"action": "keep"}
+},
+"259": {
+ "s": "Sysinternals EFSDump: список зашифрованных файлов EFS и их владельцев",
+ "f": [
+  "EFSDump (Encrypting File System Dump) — консольная утилита Sysinternals, показывающая информацию о зашифрованных файлах Windows EFS: имя файла, пользователя-владельца ключа и его SID. Она полезна администраторам при аудите шифрования и восстановлении данных, когда нужно понять, кто зашифровал файл.",
+  "EFSDump выводит для указанного пути список EFS-файлов с именем пользователя, SID и (в новых версиях) отпечатком сертификата; поддерживает рекурсивный обход каталога и ключ -a для всех файлов. Информация берётся из метаданных NTFS ($EFS-атрибутов), без расшифровки.",
+  "EFSDump бесплатна (Sysinternals EULA), работает на Windows 7–11 x64/x86, portable. Используйте для проверки папок после переноса профилей/дисков, поиска забытых зашифрованных файлов (которые не открываются под другой учётной записью) и аудита политик EFS; помните, что для расшифровки нужен сертификат/ключ владельца или агент восстановления."
+ ],
+ "g": [
+  "Скачайте EFSDump.zip с официального сайта Microsoft (live.sysinternals.com) и распакуйте.",
+  "Откройте командную строку в папке утилиты (права администратора рекомендуется).",
+  "Запустите Efsdump.exe \"C:\\Users\\Имя\\Documents\" — получите список зашифрованных файлов.",
+  "Для рекурсивного вывода добавьте -s: Efsdump.exe -s \"C:\\Users\\Имя\".",
+  "Изучите колонки: путь файла, имя пользователя, SID, отпечаток ключа/сертификата.",
+  "Сохраните результат: Efsdump.exe -s \"C:\\Data\" > efs-list.txt для отчёта.",
+  "Если файл зашифрован недоступным пользователем — обратитесь к владельцу за экспортом сертификата или агенту восстановления данных (DRA)."
+ ],
+ "es": "Sysinternals EFSDump: list of EFS-encrypted files and their owners",
+ "ef": [
+  "EFSDump (Encrypting File System Dump) is a Sysinternals console tool showing information about Windows EFS encrypted files: file name, key owner and SID. Useful for admins auditing encryption and recovering data — it shows who encrypted a file.",
+  "For a given path EFSDump lists EFS files with user name, SID and certificate thumbprint (in newer builds); it supports recursive traversal with -a. Data comes from NTFS $EFS metadata, without decryption.",
+  "EFSDump is free (Sysinternals EULA), runs on Windows 7–11 x64/x86 and is portable. Use it after profile/disk migration, to find files unreadable by another account and for EFS policy audits; decryption needs the owner certificate/key or a recovery agent."
+ ],
+ "eg": [
+  "Download EFSDump.zip from Microsoft (live.sysinternals.com) and unpack it.",
+  "Open a Command Prompt in the tool folder (admin recommended).",
+  "Run Efsdump.exe \"C:\\Users\\Name\\Documents\" to list encrypted files.",
+  "For recursive output add -s: Efsdump.exe -s \"C:\\Users\\Name\".",
+  "Read columns: file path, user name, SID, key/certificate thumbprint.",
+  "Save results: Efsdump.exe -s \"C:\\Data\" > efs-list.txt.",
+  "If a file belongs to an unavailable user, ask the owner for the certificate export or contact the Data Recovery Agent (DRA)."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "16 МБ",
+  "disk": "1 МБ свободного места",
+  "extra": "Права администратора (рекомендуется); NTFS-тома с EFS; не требует установки; консоль Windows/PowerShell",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "16 MB",
+  "diskEn": "1 MB free space",
+  "extraEn": "Administrator rights (recommended); NTFS volumes with EFS; no installation; Windows console/PowerShell"
+ },
+ "shot": {"action": "keep"}
+},
+"260": {
+ "s": "Sysinternals FindLinks: поиск жёстких ссылок (hard links) на файл",
+ "f": [
+  "FindLinks — консольная утилита Sysinternals, которая находит все жёсткие ссылки на указанный файл (или файлы) в пределах тома. Жёсткие ссылки — это несколько имён одного и того же файла на диске; утилита помогает понять, почему удаление «одного» файла не освобождает место или почему изменения видны в другом месте.",
+  "FindLinks обходит указанный каталог (обычно корень тома) и сравнивает индексные идентификаторы (file index) с целевым файлом, выводя все пути-ссылки. Ключ -n показывает число ссылок, -v выводит подробности; работает с административными правами для полного доступа к системным папкам.",
+  "FindLinks бесплатна (Sysinternals EULA), работает на Windows 7–11 x64/x86, portable. Полезна при диагностике дублирующихся файлов (Windows\\WinSxS, системные утилиты, профили пользователей), анализе «пропавшего» места на диске и в задачах криминалистики/восстановления данных, где важно найти все имена файла."
+ ],
+ "g": [
+  "Скачайте FindLinks.zip с официального сайта Microsoft (live.sysinternals.com) и распакуйте.",
+  "Откройте командную строку от имени администратора в папке утилиты.",
+  "Запустите: findlinks.exe \"C:\\Windows\\System32\\notepad.exe\" — увидите все жёсткие ссылки на файл.",
+  "Для поиска по всему диску укажите корень тома: findlinks -s \"D:\\\" \"D:\\Path\\file.txt\" (может занять время).",
+  "Проверьте число ссылок: команда fsutil hardlink list \"C:\\Path\\file\" (для сравнения).",
+  "Для нескольких файлов передайте их в списке или используйте цикл в PowerShell: Get-Content files.txt | ForEach-Object { findlinks $_ }.",
+  "Сохраните вывод в файл (findlinks ... > links.txt) для отчёта; удаляйте файл только когда убедитесь, что все ссылки найдены."
+ ],
+ "es": "Sysinternals FindLinks: finding hard links to a file",
+ "ef": [
+  "FindLinks is a Sysinternals console tool that finds all hard links to a specified file (or files) within a volume. Hard links are multiple names for the same file; the tool explains why deleting one name does not free space or why changes appear elsewhere.",
+  "FindLinks scans the given directory (usually the volume root), compares file index identifiers with the target and prints every link path. Switches include -n and -v; admin rights give full access to system folders.",
+  "FindLinks is free (Sysinternals EULA), runs on Windows 7–11 x64/x86 and is portable. Useful for duplicate file diagnosis (WinSxS, system tools, profiles), disk space mysteries and forensics/recovery where all names of a file matter."
+ ],
+ "eg": [
+  "Download FindLinks.zip from Microsoft (live.sysinternals.com) and unpack it.",
+  "Open an elevated Command Prompt in the tool folder.",
+  "Run: findlinks.exe \"C:\\Windows\\System32\\notepad.exe\" to see all hard links.",
+  "For a whole disk use the volume root: findlinks -s \"D:\\\" \"D:\\Path\\file.txt\" (can take time).",
+  "Cross-check the link count with fsutil hardlink list \"C:\\Path\\file\".",
+  "For many files loop in PowerShell: Get-Content files.txt | ForEach-Object { findlinks $_ }.",
+  "Save output (findlinks ... > links.txt); delete the file only after confirming all links."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "16 МБ",
+  "disk": "1 МБ свободного места",
+  "extra": "Права администратора (для полного обхода); NTFS-том; не требует установки; консоль Windows/PowerShell",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "16 MB",
+  "diskEn": "1 MB free space",
+  "extraEn": "Administrator rights (full scan); NTFS volume; no installation; Windows console/PowerShell"
+ },
+ "shot": {"action": "keep"}
+},
+"261": {
+ "s": "Sysinternals Handle: какие процессы удерживают файл, папку или порт",
+ "f": [
+  "Handle — консольная утилита Sysinternals, показывающая открытые дескрипторы (handles) процессов: файлы, папки, ключи реестра, события, сетевые порты и т.д. Она незаменима, когда Windows не даёт удалить/переименовать файл или папку («файл занят другим процессом») — Handle покажет, какой именно процесс держит объект.",
+  "Утилита выводит таблицу PID → процесс → тип → имя объекта; поиск по подстроке (handle.exe -a -p explorer.exe или handle.exe name) фильтрует результаты. Ключ -c закрывает указанные дескрипторы (осторожно!), -s задаёт поиск по имени объекта, -u показывает владельца (требует прав администратора).",
+  "Handle бесплатна (Sysinternals EULA), работает на Windows 7–11 x64/x86, portable (требует принятия EULA ключом -accepteula). Особенно полезна в работе с диагностическими программами, которые держат COM-порты/адаптеры и не отпускают файлы: позволяет найти «зависший» процесс и корректно его закрыть."
+ ],
+ "g": [
+  "Скачайте Handle.zip с официального сайта Microsoft (live.sysinternals.com) и распакуйте.",
+  "Откройте командную строку от имени администратора и примите лицензию: handle.exe -accepteula",
+  "Найдите, кто держит файл: handle.exe \"C:\\Program Files\\App\\config.ini\".",
+  "Или выполните общий поиск по имени: handle.exe -a config.ini (ключ -a ищет подстроку).",
+  "Сузьте по процессу: handle.exe -p notepad.exe.",
+  "Закройте дескриптор (осторожно): handle.exe -c <hex_handle> -p <PID> -y — сначала закройте программу штатно.",
+  "Для проверки освобождения повторите первый поиск; для автоматизации используйте PowerShell и перенаправление в файл."
+ ],
+ "es": "Sysinternals Handle: which processes hold a file, folder or port",
+ "ef": [
+  "Handle is a Sysinternals console tool that lists open handles of processes: files, folders, registry keys, events, network ports and more. It is essential when Windows refuses to delete/rename a file (in use by another process) — Handle shows which process holds it.",
+  "Output is a table PID → process → type → object name; substring search (handle.exe -a or handle.exe name) filters results. -c closes handles (careful!), -s searches object names, -u shows the owner (admin rights required).",
+  "Handle is free (Sysinternals EULA), runs on Windows 7–11 x64/x86 and is portable (accept EULA with -accepteula). Especially useful with diagnostic apps that hold COM ports/adapters and do not release files: find the stuck process and close it properly."
+ ],
+ "eg": [
+  "Download Handle.zip from Microsoft (live.sysinternals.com) and unpack it.",
+  "Open an elevated Command Prompt and accept the license: handle.exe -accepteula",
+  "Find who holds a file: handle.exe \"C:\\Program Files\\App\\config.ini\".",
+  "Or search by name: handle.exe -a config.ini (-a searches substrings).",
+  "Narrow by process: handle.exe -p notepad.exe.",
+  "Close a handle (careful): handle.exe -c <hex_handle> -p <PID> -y — first try closing the app normally.",
+  "Re-run the first search to confirm release; redirect output to a file for automation."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "16 МБ",
+  "disk": "1 МБ свободного места",
+  "extra": "Права администратора (для полного просмотра дескрипторов); не требует установки; консоль Windows/PowerShell",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "16 MB",
+  "diskEn": "1 MB free space",
+  "extraEn": "Administrator rights (full handle visibility); no installation; Windows console/PowerShell"
+ },
+ "shot": {"action": "keep"}
+},
+"262": {
+ "s": "Sysinternals Hex2dec: быстрая конвертация шестнадцатеричных чисел в десятичные и обратно",
+ "f": [
+  "Hex2dec — маленькая консольная утилита Sysinternals, которая конвертирует шестнадцатеричные числа в десятичные и наоборот. При вводе одного числа она выводит оба представления, а при запуске без параметров переходит в интерактивный режим, где можно вводить значения построчно.",
+  "Утилита поддерживает отрицательные значения и 64-битные числа, полезна при разборе логов, дампов, кодов ошибок Windows (STOP-коды, HRESULT), адресов смещений и размеров в байтах. В PowerShell также есть встроенные функции ([convert]::ToString), но Hex2dec — самый быстрый способ без написания команд.",
+  "Hex2dec бесплатна (Sysinternals EULA), работает на Windows 7–11 x64/x86, portable, не требует прав администратора. Пригодится при диагностике: перевести шестнадцатеричный код ошибки в десятичный, размер сектора/смещение из HEX-дампера и т. п."
+ ],
+ "g": [
+  "Скачайте Hex2dec.zip с официального сайта Microsoft (live.sysinternals.com) и распакуйте.",
+  "Откройте командную строку в папке с утилитой.",
+  "Запустите в интерактивном режиме: hex2dec.exe — вводите число и Enter, получите HEX и DEC.",
+  "Для конвертации из HEX в DEC запустите: hex2dec.exe 0x1A2B (или 1A2B) — вывод покажет оба значения.",
+  "Для отрицательных чисел вводите со знаком «-»: hex2dec.exe -1A.",
+  "Выход из интерактивного режима: Ctrl+C или Ctrl+Z+Enter.",
+  "Для пакетной обработки списка используйте PowerShell: 1A2B,FF | % { hex2dec $_ } или встроенные [convert]."
+ ],
+ "es": "Sysinternals Hex2dec: quick hex/decimal conversion",
+ "ef": [
+  "Hex2dec is a tiny Sysinternals console tool that converts hexadecimal numbers to decimal and back. With one value it prints both representations; without arguments it runs interactively line by line.",
+  "It handles negative and 64-bit numbers. Useful when reading logs, dumps, Windows error codes (STOP codes, HRESULTs), offsets and byte sizes. PowerShell has [convert]::ToString too, but Hex2dec is the fastest no-code option.",
+  "Hex2dec is free (Sysinternals EULA), runs on Windows 7–11 x64/x86, is portable and needs no admin rights. Handy for diagnostics: convert a hex error code or a sector size/offset from a hex dumper."
+ ],
+ "eg": [
+  "Download Hex2dec.zip from Microsoft (live.sysinternals.com) and unpack it.",
+  "Open a Command Prompt in the tool folder.",
+  "Run interactively: hex2dec.exe — type a value and Enter to get HEX and DEC.",
+  "Convert a single value: hex2dec.exe 0x1A2B (or 1A2B) — both values are shown.",
+  "For negative numbers add a minus: hex2dec.exe -1A.",
+  "Exit interactive mode with Ctrl+C or Ctrl+Z+Enter.",
+  "Batch in PowerShell: 1A2B,FF | % { hex2dec $_ } or use the built-in [convert] methods."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "8 МБ",
+  "disk": "1 МБ свободного места",
+  "extra": "Не требует установки и прав администратора; консоль Windows/PowerShell",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "8 MB",
+  "diskEn": "1 MB free space",
+  "extraEn": "No installation or admin rights; Windows console/PowerShell"
+ },
+ "shot": {"action": "keep"}
+},
+"263": {
+ "s": "Sysinternals Junction: создание и просмотр точек соединения (NTFS junction points)",
+ "f": [
+  "Junction — утилита Sysinternals для работы с NTFS-точками соединения (junction points) — «ссылками» на каталоги, которые выглядят как обычные папки. Она позволяет создать точку соединения (junction.exe C:\\Link D:\\Target), удалить её (junction -d C:\\Link) и просмотреть все точки соединения в системе (junction -s C:\\).",
+  "Точки соединения широко используются в Windows для совместимости (например, C:\\Documents and Settings → C:\\Users) и могут перенаправлять каталоги программ на другой диск без изменения путей. Утилита показывает список существующих junction-ов с целями и помогает найти «подозрительные» точки, созданные программами/вирусами.",
+  "Junction бесплатна (Sysinternals EULA), работает на Windows 7–11 x64/x86, portable (требует принятия EULA). Полезна при обустройстве рабочего места (перенос тяжёлых папок на другой SSD без изменения путей), аудите безопасности (поиск неожиданных ссылок) и отладке проблем с «папками-призраками»."
+ ],
+ "g": [
+  "Скачайте Junction.zip с официального сайта Microsoft (live.sysinternals.com) и распакуйте.",
+  "Откройте командную строку от имени администратора в папке утилиты (примите лицензию: junction -accepteula).",
+  "Просмотрите точки соединения в папке: junction C:\\Users.",
+  "Создайте ссылку: junction C:\\ProgramData\\BigData D:\\BigData (папка-цель должна существовать).",
+  "Проверьте: dir C:\\ProgramData | findstr JUNCTION — увидите <JUNCTION> на цель.",
+  "Удалите ссылку: junction -d C:\\ProgramData\\BigData (целевая папка и файлы не удаляются!).",
+  "Для поиска по диску выполните: junction -s D:\\ > junctions.txt и изучите список на неожиданные ссылки."
+ ],
+ "es": "Sysinternals Junction: creating and listing NTFS junction points",
+ "ef": [
+  "Junction is a Sysinternals tool for NTFS junction points — directory «links» that look like normal folders. It creates a junction (junction.exe C:\\Link D:\\Target), deletes it (junction -d C:\\Link) and lists all junctions (junction -s C:\\).",
+  "Junctions are used by Windows for compatibility and can redirect program folders to another disk without changing paths. The tool lists junctions with their targets and helps find unexpected ones created by software or malware.",
+  "Junction is free (Sysinternals EULA), runs on Windows 7–11 x64/x86 and is portable. Useful for relocating heavy folders to another SSD, security audits and debugging «ghost folder» issues."
+ ],
+ "eg": [
+  "Download Junction.zip from Microsoft (live.sysinternals.com) and unpack it.",
+  "Open an elevated Command Prompt in the tool folder (accept EULA: junction -accepteula).",
+  "List junctions in a folder: junction C:\\Users.",
+  "Create a link: junction C:\\ProgramData\\BigData D:\\BigData (target must exist).",
+  "Verify: dir C:\\ProgramData | findstr JUNCTION shows <JUNCTION> to the target.",
+  "Delete a link: junction -d C:\\ProgramData\\BigData (target files are NOT deleted!).",
+  "Scan a disk: junction -s D:\\ > junctions.txt and review for unexpected links."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "16 МБ",
+  "disk": "1 МБ свободного места",
+  "extra": "Права администратора для создания/удаления точек; NTFS; не требует установки; консоль Windows/PowerShell",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "16 MB",
+  "diskEn": "1 MB free space",
+  "extraEn": "Administrator rights to create/delete junctions; NTFS; no installation; Windows console/PowerShell"
+ },
+ "shot": {"action": "keep"}
+},
+"264": {
+ "s": "Sysinternals LDMDump: дамп базы данных логических дисков (LDM) Windows",
+ "f": [
+  "LDMDump — консольная утилита Sysinternals, которая выводит содержимое базы данных LDM (Logical Disk Manager) с физического диска: структуру разделов, тома, отображаемые диски, GUID и атрибуты. Она полезна при анализе динамических дисков (Simple, Spanned, Striped, Mirrored), которые не показываются стандартными средствами после сбоя.",
+  "Утилита читает сектор LDM (обычно по смещению 0x7E00/0x8000) и печатает таблицы PRIVHEAD, TOCBLOCK, VBLK — сведения о заголовке, оглавлении и блоках томов. Позволяет увидеть «скрытые» динамические разделы и понять, какие физические диски входят в том.",
+  "LDMDump бесплатна (Sysinternals EULA), работает на Windows 7–11 x64/x86, portable (требуются права администратора для прямого доступа к диску). Используйте на запасном/нерабочем диске для диагностики структуры LDM перед восстановлением данных; не редактирует диск, только читает."
+ ],
+ "g": [
+  "Скачайте LDMDump.zip с официального сайта Microsoft (live.sysinternals.com) и распакуйте.",
+  "Откройте командную строку от имени администратора в папке утилиты.",
+  "Посмотрите список физических дисков: wmic diskdrive list brief (нужен номер HarddiskN).",
+  "Запустите дамп: ldmdump.exe \\\\.\\Harddisk1 (укажите нужный физический диск).",
+  "Изучите вывод: PRIVHEAD (заголовок LDM), TOCBLOCK (оглавление), VBLK (тома/компоненты).",
+  "Для сохранения вывода в файл: ldmdump.exe \\\\.\\Harddisk1 > ldm1.txt.",
+  "При необходимости разбора в Hex используйте вкладку/вывод и сопоставляйте GUID томов с томами в «Управление дисками»."
+ ],
+ "es": "Sysinternals LDMDump: dumping the Windows Logical Disk Manager database",
+ "ef": [
+  "LDMDump is a Sysinternals console tool that dumps the LDM (Logical Disk Manager) database from a physical disk: partition layout, volumes, spanned disks, GUIDs and attributes. Useful for dynamic disks (Simple, Spanned, Striped, Mirrored) that standard tools hide after a failure.",
+  "It reads the LDM sector (typically at offset 0x7E00/0x8000) and prints PRIVHEAD, TOCBLOCK and VBLK records — headers, table of contents and volume blocks. It reveals «hidden» dynamic partitions and which physical disks belong to a volume.",
+  "LDMDump is free (Sysinternals EULA), runs on Windows 7–11 x64/x86 and is portable (admin rights for raw disk access). Use it on a spare/non-working disk to diagnose LDM structure before recovery; it is read-only."
+ ],
+ "eg": [
+  "Download LDMDump.zip from Microsoft (live.sysinternals.com) and unpack it.",
+  "Open an elevated Command Prompt in the tool folder.",
+  "List physical disks: wmic diskdrive list brief (note HarddiskN).",
+  "Run the dump: ldmdump.exe \\\\.\\Harddisk1 (your disk number).",
+  "Study the output: PRIVHEAD (LDM header), TOCBLOCK (contents), VBLK (volumes/components).",
+  "Save to a file: ldmdump.exe \\\\.\\Harddisk1 > ldm1.txt.",
+  "In hex analysis match volume GUIDs with Disk Management."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "16 МБ",
+  "disk": "1 МБ свободного места",
+  "extra": "Права администратора; поддержка LDM (динамические диски); не требует установки; консоль Windows/PowerShell",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "16 MB",
+  "diskEn": "1 MB free space",
+  "extraEn": "Administrator rights; LDM support (dynamic disks); no installation; Windows console/PowerShell"
+ },
+ "shot": {"action": "keep"}
+},
+"265": {
+ "s": "Sysinternals ListDLLs: список загруженных DLL в процессах и их пути/версии",
+ "f": [
+  "ListDLLs — консольная утилита Sysinternals, показывающая все DLL, загруженные в конкретный процесс (или во все процессы), с полным путём, версией, размером и базовым адресом. Она помогает понять, какую библиотеку реально использует программа, и найти конфликты версий.",
+  "Утилита умеет выводить подписанные/неподписанные модули (ключ -u и -s), искать DLL, которые «не должны» быть в процессе, показывать версию продукта/файла и загруженные модули для временных остановленных процессов. Фильтр по имени процесса: listdlls.exe имя.exe.",
+  "ListDLLs бесплатна (Sysinternals EULA), работает на Windows 7–11 x64/x86, portable (требует прав администратора для полного списка). Незаменима при диагностике проблем с драйверами/библиотеками адаптеров (J2534 DLL, K-Line/DLL от разных поставщиков), поиске подменённых DLL и проверке, загружен ли нужный модуль после установки."
+ ],
+ "g": [
+  "Скачайте ListDLLs.zip с официального сайта Microsoft (live.sysinternals.com) и распакуйте.",
+  "Откройте командную строку от имени администратора в папке утилиты (listdlls64.exe на x64).",
+  "Посмотрите DLL процесса: listdlls.exe notepad.exe (или PID).",
+  "Выведите все процессы: listdlls.exe > dlls.txt (может быть большой).",
+  "Найдите DLL по имени/пути: listdlls.exe explorer.exe | findstr \"untrusted\".",
+  "Проверьте подпись/версии: ключ -u выведет неподписанные DLL, -v — версии.",
+  "Для конкретного процесса после установки адаптера сравните список до/после (diff в текстовом файле)."
+ ],
+ "es": "Sysinternals ListDLLs: DLLs loaded by processes with paths and versions",
+ "ef": [
+  "ListDLLs is a Sysinternals console tool listing all DLLs loaded into a process (or all processes) with full path, version, size and base address. It shows which library a program really uses and reveals version conflicts.",
+  "It reports signed/unsigned modules (-u, -s), flags unexpected DLLs and prints product/file versions. Filter by process: listdlls.exe name.exe.",
+  "ListDLLs is free (Sysinternals EULA), runs on Windows 7–11 x64/x86 and is portable (admin rights for the full list). Invaluable when debugging adapter libraries (J2534 DLLs, different K-Line vendors), finding replaced DLLs and confirming a module is loaded after installation."
+ ],
+ "eg": [
+  "Download ListDLLs.zip from Microsoft (live.sysinternals.com) and unpack it.",
+  "Open an elevated Command Prompt in the folder (listdlls64.exe on x64).",
+  "List a process DLLs: listdlls.exe notepad.exe (or PID).",
+  "Dump all processes: listdlls.exe > dlls.txt (may be large).",
+  "Find a DLL by name/path: listdlls.exe explorer.exe | findstr \"untrusted\".",
+  "Check signatures/versions: -u lists unsigned DLLs, -v adds versions.",
+  "Compare the list before/after installing an adapter driver (diff the text files)."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "16 МБ",
+  "disk": "1 МБ свободного места",
+  "extra": "Права администратора (для полного просмотра); не требует установки; консоль Windows/PowerShell",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "16 MB",
+  "diskEn": "1 MB free space",
+  "extraEn": "Administrator rights (full visibility); no installation; Windows console/PowerShell"
+ },
+ "shot": {"action": "keep"}
+},
+"266": {
+ "s": "Sysinternals LiveKd: анализ «живой» системы через отладчик WinDbg без перезагрузки",
+ "f": [
+  "LiveKd — утилита Sysinternals, которая позволяет запустить отладчик WinDbg/KD на работающей системе, сняв образ ядра в память через LiveKd.dll (без полного дампа на диск). Она полезна для анализа причин зависаний, утечек пула, блокировок и производительности без перезагрузки ПК.",
+  "LiveKd поддерживает создание «живого» дампа в виде файла (livekd -o dump.dmp), подключение отладчика (livekd -k windbg.exe), а также режим только для чтения. После запуска в WinDbg доступны команды анализа: !analyze -v, !process, !poolused, lm, !stacks, !lock и др.",
+  "LiveKd бесплатна (Sysinternals EULA), работает на Windows 7–11 x64/x86 (требуется Windows Debugging Tools из Windows SDK и права администратора). Пригодится администраторам/разработчикам для разбора проблем с драйверами (в т.ч. адаптеров и диагностического ПО), «синих экранов» и зависаний без пересоздания дампа."
+ ],
+ "g": [
+  "Установите Windows Debugging Tools (входит в Windows SDK) — убедитесь, что windbg.exe/kd.exe доступны в PATH.",
+  "Скачайте LiveKd.zip с официального сайта Microsoft (live.sysinternals.com) и распакуйте.",
+  "Откройте командную строку от имени администратора в папке LiveKd.",
+  "Запустите LiveKd с отладчиком: livekd -k windbg.exe (или livekd -k kd.exe -y srv*C:\\symbols*https://msdl.microsoft.com/download/symbols).",
+  "В консоли отладчика выполните: !analyze -v (если есть дамп/стоп), !process 0 0, !poolused 2, lm — для анализа.",
+  "Для сохранения живого дампа в файл: livekd -o C:\\Dumps\\live.dmp и откройте его позже в WinDbg (File → Open Crash Dump).",
+  "Завершите отладчик (q) — система продолжит работу; не изменяйте память командами записи."
+ ],
+ "es": "Sysinternals LiveKd: analysing the live system with WinDbg without rebooting",
+ "ef": [
+  "LiveKd is a Sysinternals tool that starts WinDbg/KD against a running system, snapshotting the kernel in memory via LiveKd.dll without a full disk dump. Useful for analysing hangs, pool leaks, locks and performance issues without rebooting.",
+  "LiveKd creates a «live» dump file (livekd -o dump.dmp), attaches a debugger (livekd -k windbg.exe) and runs read-only. WinDbg commands then work: !analyze -v, !process, !poolused, lm, !stacks, !lock.",
+  "LiveKd is free (Sysinternals EULA), runs on Windows 7–11 x64/x86 (needs Windows Debugging Tools from the SDK and admin rights). Useful for driver issues (adapters, diagnostic software), blue screens and hangs without recreating dumps."
+ ],
+ "eg": [
+  "Install Windows Debugging Tools (Windows SDK) and make sure windbg.exe/kd.exe are in PATH.",
+  "Download LiveKd.zip from Microsoft (live.sysinternals.com) and unpack it.",
+  "Open an elevated Command Prompt in the LiveKd folder.",
+  "Start with a debugger: livekd -k windbg.exe (or livekd -k kd.exe with symbols).",
+  "In the debugger run: !analyze -v, !process 0 0, !poolused 2, lm for analysis.",
+  "To save a live dump: livekd -o C:\\Dumps\\live.dmp and open it later in WinDbg (File → Open Crash Dump).",
+  "Quit the debugger (q) — the system keeps running; avoid write commands."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "512 МБ (рекомендуется 2 ГБ для анализа)",
+  "disk": "50 МБ свободного места + место под дамп/символы",
+  "extra": "Windows Debugging Tools (Windows SDK); права администратора; интернет для сервера символов Microsoft (опционально)",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "512 MB (2 GB recommended for analysis)",
+  "diskEn": "50 MB free space + space for dumps/symbols",
+  "extraEn": "Windows Debugging Tools (Windows SDK); administrator rights; internet for Microsoft symbol server (optional)"
+ },
+ "shot": {"action": "keep"}
+},
+"267": {
+ "s": "Sysinternals LoadOrder: порядок загрузки драйверов и устройств в Windows",
+ "f": [
+  "LoadOrder — консольная утилита Sysinternals, показывающая порядок загрузки драйверов устройств и служб в системе. Она выводит упорядоченный список групп загрузки (Boot, System, Auto и т. д.), драйверы в каждой группе и их порядок, помогая понять последовательность инициализации драйверов.",
+  "Для каждого драйвера утилита показывает имя службы, описание, группу загрузки, «тег» порядка (таг), файл и статус. Это помогает диагностировать проблемы, связанные с порядком загрузки (например, драйвер адаптера не успевает загрузиться до нужной службы), и конфликты устройств в диспетчере.",
+  "LoadOrder бесплатна (Sysinternals EULA), работает на Windows 7–11 x64/x86, portable (требует прав администратора). Полезна при разборе ошибок запуска драйверов, «жёлтых восклицательных знаков» в диспетчере устройств, а также при настройке оборудования (J2534/COM-адаптеры) и поиске конфликтов ПО."
+ ],
+ "g": [
+  "Скачайте LoadOrder.zip с официального сайта Microsoft (live.sysinternals.com) и распакуйте.",
+  "Откройте командную строку от имени администратора в папке утилиты.",
+  "Запустите LoadOrder.exe — получите список драйверов в порядке загрузки.",
+  "Для списка групп и описаний используйте LoadOrder.exe -v (подробно) или -l (группы).",
+  "Отфильтруйте нужное: LoadOrder.exe | findstr /i \"usbser\\|j2534\\|ftdi\" (пример).",
+  "Сохраните отчёт: LoadOrder.exe -v > loadorder.txt.",
+  "Сравните порядок драйверов до/после установки/переустановки драйвера адаптера — это поможет при проблемах запуска."
+ ],
+ "es": "Sysinternals LoadOrder: driver and device load order in Windows",
+ "ef": [
+  "LoadOrder is a Sysinternals console tool showing the load order of device drivers and services in Windows. It prints ordered load groups (Boot, System, Auto, etc.), the drivers in each group and their order, revealing the driver initialisation sequence.",
+  "For each driver it shows service name, description, load group, order tag, file and status. Helps diagnose order-related issues (an adapter driver loading after the service that needs it) and device conflicts in Device Manager.",
+  "LoadOrder is free (Sysinternals EULA), runs on Windows 7–11 x64/x86 and is portable (admin rights). Useful for driver startup errors, yellow exclamation marks in Device Manager and hardware setup (J2534/COM adapters)."
+ ],
+ "eg": [
+  "Download LoadOrder.zip from Microsoft (live.sysinternals.com) and unpack it.",
+  "Open an elevated Command Prompt in the tool folder.",
+  "Run LoadOrder.exe to get the driver list in load order.",
+  "For groups/details use LoadOrder.exe -v or -l.",
+  "Filter: LoadOrder.exe | findstr /i \"usbser\\|j2534\\|ftdi\".",
+  "Save a report: LoadOrder.exe -v > loadorder.txt.",
+  "Compare the driver order before/after reinstalling an adapter driver to troubleshoot startup."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "16 МБ",
+  "disk": "1 МБ свободного места",
+  "extra": "Права администратора; не требует установки; консоль Windows/PowerShell",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "16 MB",
+  "diskEn": "1 MB free space",
+  "extraEn": "Administrator rights; no installation; Windows console/PowerShell"
+ },
+ "shot": {"action": "keep"}
+},
+"268": {
+ "s": "Sysinternals LogonSessions: активные сеансы входа и связанные с ними процессы",
+ "f": [
+  "LogonSessions — консольная утилита Sysinternals, перечисляющая активные сеансы входа (logon sessions) в Windows: LUID, пользователь, тип входа (Interactive, Network, Batch, Service, RemoteInteractive), время входа и процессы, работающие в этом сеансе.",
+  "Утилита помогает понять, под какими учётными записями и каким способом открыты сеансы (локально, по RDP, через сеть, как служба), увидеть «забытые» сеансы и связанные процессы (в том числе служебные). Ключ -p показывает процессы сеанса, -s — службы/сеансы.",
+  "LogonSessions бесплатна (Sysinternals EULA), работает на Windows 7–11 x64/x86, portable (требуются права администратора). Полезна для аудита безопасности, диагностики проблем с профилями (не освобождается профиль, заняты файлы), поиска скрытых удалённых сеансов и понимания, какой процесс работает от имени служебной учётной записи."
+ ],
+ "g": [
+  "Скачайте LogonSessions.zip с официального сайта Microsoft (live.sysinternals.com) и распакуйте.",
+  "Откройте командную строку от имени администратора в папке утилиты.",
+  "Запустите LogonSessions.exe — вы получите список сеансов с LUID, пользователем и типом входа.",
+  "Для просмотра процессов сеанса используйте LogonSessions.exe -p.",
+  "Для вывода всех сеансов с учётом служебных добавьте -s (или -t для времени).",
+  "Сохраните отчёт: LogonSessions.exe -p > sessions.txt для сравнения/аудита.",
+  "Для завершения чужого сеанса используйте «Диспетчер задач → Пользователи → Выйти» (LogonSessions только отображает данные)."
+ ],
+ "es": "Sysinternals LogonSessions: active logon sessions and their processes",
+ "ef": [
+  "LogonSessions is a Sysinternals console tool listing active logon sessions in Windows: LUID, user, logon type (Interactive, Network, Batch, Service, RemoteInteractive), logon time and the processes in each session.",
+  "It shows which accounts have sessions and how (locally, RDP, network, service), reveals forgotten sessions and lists associated processes. -p prints session processes, -s includes services.",
+  "LogonSessions is free (Sysinternals EULA), runs on Windows 7–11 x64/x86 and is portable (admin rights). Useful for security audits, profile lock diagnostics, hidden remote sessions and checking which process runs under a service account."
+ ],
+ "eg": [
+  "Download LogonSessions.zip from Microsoft (live.sysinternals.com) and unpack it.",
+  "Open an elevated Command Prompt in the tool folder.",
+  "Run LogonSessions.exe — sessions with LUID, user and logon type appear.",
+  "For session processes use LogonSessions.exe -p.",
+  "To include service/session details add -s (or -t for time).",
+  "Save a report: LogonSessions.exe -p > sessions.txt.",
+  "To end someone else's session use Task Manager → Users → Sign out (LogonSessions is read-only)."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "16 МБ",
+  "disk": "1 МБ свободного места",
+  "extra": "Права администратора; не требует установки; консоль Windows/PowerShell",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "16 MB",
+  "diskEn": "1 MB free space",
+  "extraEn": "Administrator rights; no installation; Windows console/PowerShell"
+ },
+ "shot": {"action": "keep"}
+},
+"269": {
+ "s": "Sysinternals NotMyFault: намеренный крах системы для тестирования дампов и перезагрузок",
+ "f": [
+  "NotMyFault — утилита Sysinternals для намеренного вызова «синего экрана» (BSOD), зависания или переполнения пула ядра, чтобы протестировать настройки дампов памяти и восстановление после сбоя. Она устанавливает драйвер (myfault.sys), который выполняет выбранное действие по команде пользователя.",
+  "В интерфейсе доступны опции: High IRQL Fault, Pool Corruption, Buffer Overflow, Stack Overflow, High IRQL Hang и др., а также кнопка «Crash» для немедленного BSOD, «Hang» для зависания и «Leak» для утечки памяти пула. Перед запуском можно выбрать тип и нажать «Do Bug». Также есть консольный режим для автоматизации.",
+  "NotMyFault бесплатна (Sysinternals EULA), работает на Windows 7–11 x64/x86 (требует прав администратора и тестового ПК!). Используйте только на тестовых машинах или виртуальных машинах: после BSOD проверьте создание дампа (%SystemRoot%\\MEMORY.DMP), настройте crash dump и отладку. Не запускайте на рабочих станциях без сохранения данных."
+ ],
+ "g": [
+  "Используйте ТОЛЬКО тестовую/виртуальную машину; сохраните данные и сделайте снимок ВМ (checkpoint).",
+  "Скачайте NotMyFault.zip с официального сайта Microsoft (live.sysinternals.com) и распакуйте.",
+  "Запустите NotMyFault.exe (x64) от имени администратора и примите лицензию.",
+  "В списке выберите действие, например «High IRQL Fault (Kernelmode)» или «Buffer Overflow».",
+  "Для немедленного краха нажмите «Crash» (или «Do Bug» для выбранного действия).",
+  "После перезагрузки проверьте дамп: C:\\Windows\\MEMORY.DMP или Minidump (откройте WinDbg → !analyze -v).",
+  "Для удаления драйвера нажмите «Uninstall» в окне или используйте sc delete myfault (после завершения тестов)."
+ ],
+ "es": "Sysinternals NotMyFault: deliberate system crash to test dumps and recovery",
+ "ef": [
+  "NotMyFault is a Sysinternals utility that deliberately triggers a blue screen (BSOD), hang or kernel pool corruption to test dump settings and crash recovery. It installs a driver (myfault.sys) that performs the chosen action on demand.",
+  "Options include High IRQL Fault, Pool Corruption, Buffer Overflow, Stack Overflow and High IRQL Hang, plus Crash for an immediate BSOD, Hang and Leak. A console mode exists for automation.",
+  "NotMyFault is free (Sysinternals EULA), runs on Windows 7–11 x64/x86 (admin rights and a TEST PC!). Use only on test or virtual machines: after the BSOD verify the dump (%SystemRoot%\\MEMORY.DMP) and crash dump settings. Never run on a production workstation without backups."
+ ],
+ "eg": [
+  "Use ONLY a test/virtual machine; save data and take a VM checkpoint.",
+  "Download NotMyFault.zip from Microsoft (live.sysinternals.com) and unpack it.",
+  "Run NotMyFault.exe (x64) as administrator and accept the license.",
+  "Choose an action, e.g. High IRQL Fault (Kernelmode) or Buffer Overflow.",
+  "For an immediate crash press Crash (or Do Bug for the selected action).",
+  "After reboot check the dump: C:\\Windows\\MEMORY.DMP or Minidump (open in WinDbg → !analyze -v).",
+  "To remove the driver press Uninstall in the window or run sc delete myfault after testing."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "32 МБ",
+  "disk": "5 МБ свободного места + место под дамп памяти",
+  "extra": "Права администратора; ТОЛЬКО тестовый ПК/виртуальная машина; драйвер myfault.sys (устанавливается утилитой); настройки записи дампа памяти",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "32 MB",
+  "diskEn": "5 MB free space + space for memory dump",
+  "extraEn": "Administrator rights; TEST PC/virtual machine ONLY; myfault.sys driver (installed by the tool); crash dump settings"
+ },
+ "shot": {"action": "keep"}
+},
+"270": {
+ "s": "Sysinternals NTFSInfo: подробная информация о томе NTFS, размерах кластера и MFT",
+ "f": [
+  "NTFSInfo — консольная утилита Sysinternals, показывающая подробные параметры NTFS-тома: размер кластера, размер сектора, размер MFT и её записи, зоны MFT, количество байт на индекс, размер Allocation Unit, версию NTFS и зарезервированные зоны ($Mft, $LogFile и др.).",
+  "Утилита помогает оценить, почему том медленный/фрагментированный, сколько места занимает MFT, какие параметры использовались при форматировании (сравнение с 4K/64K кластерами) и совместимость с другими ОС. Для каждого тома выводится сводка по метафайлам NTFS с размерами.",
+  "NTFSInfo бесплатна (Sysinternals EULA), работает на Windows 7–11 x64/x86, portable (требует прав администратора). Полезны при настройке дисков для больших баз данных/образов (выбор размера кластера), анализе занятого места служебными файлами и выборе формата тома; поддерживает указание буквы тома или точки монтирования."
+ ],
+ "g": [
+  "Скачайте NTFSInfo.zip с официального сайта Microsoft (live.sysinternals.com) и распакуйте.",
+  "Откройте командную строку от имени администратора в папке утилиты.",
+  "Запустите ntfsinfo.exe (ntfsinfo64.exe на x64) с указанием тома: ntfsinfo -m C (или ntfsinfo C:).",
+  "Изучите вывод: Bytes Per Cluster, MFT Size/Zone, Index Buffer Size, NTFS Version, Reserved Zones.",
+  "Проверьте размеры метафайлов ($Mft, $LogFile, $Bitmap) — если MFT занимает много места, это сигнал о большом числе файлов.",
+  "Для справки по ключам выполните ntfsinfo /? (например, -s для вывода секторa, -v подробно).",
+  "Сохраните отчёт: ntfsinfo -m C > ntfs-c.txt для сравнения томов."
+ ],
+ "es": "Sysinternals NTFSInfo: NTFS volume details, cluster and MFT sizes",
+ "ef": [
+  "NTFSInfo is a Sysinternals console tool showing detailed NTFS volume parameters: cluster size, sector size, MFT size and record size, MFT zones, index buffer sizes, allocation unit, NTFS version and reserved zones ($Mft, $LogFile etc.).",
+  "It helps assess why a volume is slow/fragmented, how much space MFT uses, which formatting parameters were used (4K vs 64K clusters) and cross-OS compatibility. Each volume gets a metadata summary with sizes.",
+  "NTFSInfo is free (Sysinternals EULA), runs on Windows 7–11 x64/x86 and is portable (admin rights). Useful when tuning disks for large databases/images (cluster size choice), analysing metadata space and choosing volume format; accepts a drive letter or mount point."
+ ],
+ "eg": [
+  "Download NTFSInfo.zip from Microsoft (live.sysinternals.com) and unpack it.",
+  "Open an elevated Command Prompt in the tool folder.",
+  "Run ntfsinfo (ntfsinfo64.exe on x64) for a volume: ntfsinfo -m C (or ntfsinfo C:).",
+  "Study the output: Bytes Per Cluster, MFT Size/Zone, Index Buffer Size, NTFS Version, Reserved Zones.",
+  "Check $Mft, $LogFile, $Bitmap sizes — large MFT signals many files.",
+  "For switch help run ntfsinfo /? (-s sector info, -v verbose).",
+  "Save a report: ntfsinfo -m C > ntfs-c.txt to compare volumes."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "16 МБ",
+  "disk": "1 МБ свободного места",
+  "extra": "Права администратора; NTFS-том; не требует установки; консоль Windows/PowerShell",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "16 MB",
+  "diskEn": "1 MB free space",
+  "extraEn": "Administrator rights; NTFS volume; no installation; Windows console/PowerShell"
+ },
+ "shot": {"action": "keep"}
+}
+}

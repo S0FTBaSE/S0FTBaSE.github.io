@@ -1,0 +1,346 @@
+{
+"943": {
+ "s": "IAP Desktop от Google Cloud: клиент удалённого рабочего стола и SSH для виртуальных машин Google Compute Engine через Identity-Aware Proxy (Apache-2.0) — подключение к ВМ без публичного IP, несколько сессий RDP и SSH во вкладках, SFTP, автогенерация учётных данных, доступ к SQL Server; установка без прав администратора",
+ "f": [
+  "IAP Desktop (GoogleCloudPlatform/iap-desktop) — открытый клиент (Apache-2.0) от команды Google Cloud Solutions Architects: «IAP Desktop is a Remote Desktop and SSH client that lets you connect to your Google Cloud VM instances from anywhere». Работает на Windows 10 и 11, права администратора не требуются.",
+  "Как устроен доступ: подключение идёт через Identity-Aware Proxy (IAP) — можно заходить на ВМ без публичного IP из любой точки интернета и применять принципы zero-trust: детальные права «кто к какой ВМ имеет доступ», уровни доступа с ограничением по времени и местоположению, BeyondCorp Enterprise для доверенных устройств. Приложение само управляет IAP TCP-туннелями и защищает их от других пользователей и программ. RDP: несколько сеансов одновременно, полноэкранный и вкладочный режимы, загрузка и выгрузка файлов по SFTP, автоматическое создание учётных данных Windows через гостевого агента Compute Engine и их локальное зашифрованное хранение. SSH: несколько параллельных сессий во вкладках, SFTP, автоматическое создание и публикация ключей в OS Login или метаданные, двухфакторная аутентификация OS Login, локальное хранение ключей в Windows CNG. Управление ВМ в нескольких проектах и организациях: логи и вывод последовательного порта, удалённое ввод ВМ в Active Directory, запуск и остановка. Серверные приложения через IAP-туннели: SQL Server Management Studio (Windows- и SQL-аутентификация), MySQL Shell, Chrome, свои приложения.",
+  "IapDesktopX64.msi (2.51.1839, 4,29 МБ; есть x86 и ARM64-сборки). Нужен аккаунт Google с доступом к проекту и настроенным IAP; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте IapDesktopX64.msi со страницы релизов GitHub (GoogleCloudPlatform/iap-desktop) и установите — права администратора не нужны.",
+  "Запустите IAP Desktop и войдите в свой аккаунт Google.",
+  "Выберите проекты и зоны: приложение покажет список виртуальных машин, к которым у вас есть доступ.",
+  "Дважды щёлкните по Windows-ВМ для RDP-сеанса (или откройте в новой вкладке); учётные данные Windows можно сгенерировать автоматически через гостевого агента.",
+  "Для Linux-ВМ выберите SSH — ключи создадутся и опубликуются в OS Login или метаданные автоматически.",
+  "Передавайте файлы через SFTP, открывайте окна свойств, журнала событий и последовательного порта; для SQL Server выберите приложение в контекстном меню ВМ."
+ ],
+ "es": "Google Cloud IAP Desktop: a Remote Desktop and SSH client for Google Compute Engine VMs through Identity-Aware Proxy (Apache-2.0) — connect to VMs without a public IP, multiple tabbed RDP and SSH sessions, SFTP, automatic credential generation, SQL Server access; no admin rights to install",
+ "ef": [
+  "IAP Desktop (GoogleCloudPlatform/iap-desktop) is an open-source (Apache-2.0) client from the Google Cloud Solutions Architects team: IAP Desktop is a Remote Desktop and SSH client that lets you connect to your Google Cloud VM instances from anywhere. It runs on Windows 10 and 11 and needs no admin rights.",
+  "How access works: connections go through Identity-Aware Proxy (IAP) — you can reach VMs without a public IP from anywhere on the internet and apply zero-trust: fine-grained controls over who can access which VM, access levels restricting by time or location, BeyondCorp Enterprise for trusted devices. The app manages the IAP TCP tunnels itself and protects them from other users and programs. RDP: multiple sessions at once, full-screen and tabbed mode, SFTP upload and download, automatic Windows credentials via the Compute Engine guest agent environment stored encrypted locally. SSH: multiple parallel tabbed sessions, SFTP, automatic key creation and publishing to OS Login or metadata, OS Login 2-factor authentication, keys stored locally via Windows CNG. VM management across projects and organisations: logs and serial port output, remotely joining a VM to Active Directory, starting and stopping VMs. Server apps through IAP tunnels: SQL Server Management Studio (Windows and SQL authentication), MySQL Shell, Chrome and custom applications.",
+  "IapDesktopX64.msi (2.51.1839, 4.29 MB; x86 and ARM64 builds exist). Requires a Google account with project access and IAP configured; English UI."
+ ],
+ "eg": [
+  "Download IapDesktopX64.msi from the GitHub releases page (GoogleCloudPlatform/iap-desktop) and install it — no admin rights needed.",
+  "Launch IAP Desktop and sign in with your Google account.",
+  "Select projects and zones: the app lists the VM instances you can access.",
+  "Double-click a Windows VM for an RDP session (or open it in a new tab); Windows credentials can be generated automatically through the guest agent.",
+  "For Linux VMs choose SSH: keys are created and published to OS Login or metadata automatically.",
+  "Transfer files over SFTP, open the properties, event log and serial port windows; for SQL Server pick the application from the VM context menu."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11",
+  "bit": "x64 (есть x86 и ARM64)",
+  "cpu": "Любой",
+  "ram": "300 МБ (рекомендуется 512 МБ)",
+  "disk": "50 МБ свободного места",
+  "extra": "Аккаунт Google с доступом к проекту и включённым IAP; права администратора не нужны; интерфейс английский",
+  "cpuEn": "Any",
+  "ramEn": "300 MB (512 MB recommended)",
+  "diskEn": "50 MB free space",
+  "extraEn": "A Google account with project access and IAP enabled; no admin rights needed; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"944": {
+ "s": "Rebound: WinUI-переписывание системных приложений Windows 11 (MIT) — Rebound Hub ставит современные версии «О системе», «Очистки диска» и большой «Панели управления» (системные свойства, ClearType, калибровка цвета, UAC, DirectX, диспетчер учётных данных, приватность и debloat); установка для пользователя, API-хуки через DLL-инъекции, ARM64-сборка",
+ "f": [
+  "Rebound (IviriusCommunity/Rebound) — открытый проект (MIT): «WinUI rewrite project of Windows 11 system apps» от сообщества Ivirius. ReboundHubInstaller-x64.exe — бесплатный установщик Rebound Hub, через который устанавливаются и запускаются переработанные системные приложения.",
+  "Что внутри (по релизу v0.0.11): Rebound About — замена окна «О системе»; Rebound Disk Cleanup — «Очистка диска» с расширенными макетами; Rebound Control Panel — полноценная замена разрозненных утилит: системные свойства, системная конфигурация, панель управления DirectX, настройка ClearType, калибровка цвета дисплея, параметры UAC, монитор надёжности, диспетчер учётных данных и другие страницы, а также раздел «Приватность и выбор пользователя» — телеметрия, настройки Центра обновления, присутствие ИИ в системе, требования Digital Markets Act и лёгкий debloat (можно удалить «Edge» и OneDrive). В v0.0.11 встроенные приложения переписаны под Fluent Design и подключаются в систему через DLL-инъекции с API-хукингом (как Windhawk и TranslucentTB) вместо IFEO-хайджеков — установка стала полностью для текущего пользователя; добавлены поддержка системной композиции (размытие через DWM), компактные и расширенные макеты и отдельный ARM64-установщик; размер установщика сокращён примерно на 95 % по сравнению с 0.0.10 (с 1,2 ГБ архива).",
+  "ReboundHubInstaller-x64.exe (0.0.11, 70,2 МБ; есть ARM64-версия). Только Windows 11; установка для пользователя, права администратора могут понадобиться приложению для отдельных операций; бесплатный установщик с GitHub (в Microsoft Store ожидается платная версия); интерфейс английский."
+ ],
+ "g": [
+  "Скачайте ReboundHubInstaller-x64.exe со страницы релизов GitHub (IviriusCommunity/Rebound) и запустите.",
+  "Следуйте шагам установщика — Rebound Hub установится для вашего пользователя.",
+  "Запустите Rebound Hub: из него ставятся и открываются переработанные системные приложения.",
+  "Установите Rebound About и Rebound Disk Cleanup — они заменят стандартные окна «О системе» и «Очистка диска».",
+  "Установите Rebound Control Panel, чтобы получить единую панель: системные свойства, ClearType, калибровка цвета, DirectX, UAC, монитор надёжности, учётные данные.",
+  "На странице «Приватность и выбор пользователя» аккуратно настройте телеметрию, Windows Update, присутствие ИИ и при желании удалите ненужные встроенные приложения."
+ ],
+ "es": "Rebound: a WinUI rewrite of Windows 11 system apps (MIT) — Rebound Hub installs modern versions of About, Disk Cleanup and a full Control Panel (system properties, ClearType, colour calibration, UAC, DirectX, Credential Manager, privacy and debloat); per-user install, API hooks via DLL injection, ARM64 build",
+ "ef": [
+  "Rebound (IviriusCommunity/Rebound) is an open-source (MIT) project: a WinUI rewrite project of Windows 11 system apps by the Ivirius community. ReboundHubInstaller-x64.exe is the free installer of Rebound Hub, through which the reworked system apps are installed and launched.",
+  "What is inside (per release v0.0.11): Rebound About replaces the About page; Rebound Disk Cleanup brings a modern Disk Cleanup with extended layouts; Rebound Control Panel replaces scattered utilities: system properties, system configuration, DirectX control panel, ClearType tuning, Display Colour Calibration, UAC settings, Reliability Monitor, Credential Manager and other pages, plus a Privacy and User Choice page — telemetry, Windows Update configuration, AI presence across the OS, Digital Markets Act options and light debloating (uninstalling Edge and OneDrive is possible). In v0.0.11 the apps are redesigned for Fluent Design and plug into the system via DLL injection with API hooking (like Windhawk and TranslucentTB) instead of IFEO hijacking, making the install fully per-user; system composition support (blur through DWM), compact and extended layouts and a separate ARM64 installer were added, and the installer size dropped by about 95 % versus 0.0.10 (down from a 1.2 GB archive).",
+  "ReboundHubInstaller-x64.exe (0.0.11, 70.2 MB; an ARM64 build exists). Windows 11 only; per-user install, admin rights may be needed for some operations inside the apps; the GitHub installer is free (a paid version is planned for the Microsoft Store); English UI."
+ ],
+ "eg": [
+  "Download ReboundHubInstaller-x64.exe from the GitHub releases page (IviriusCommunity/Rebound) and run it.",
+  "Follow the installer steps: Rebound Hub is installed for your user.",
+  "Launch Rebound Hub: the reworked system apps are installed and opened from there.",
+  "Install Rebound About and Rebound Disk Cleanup: they replace the standard About and Disk Cleanup windows.",
+  "Install Rebound Control Panel for one place with system properties, ClearType, colour calibration, DirectX, UAC, Reliability Monitor and Credential Manager.",
+  "On the Privacy and User Choice page carefully adjust telemetry, Windows Update, AI presence and optionally remove unwanted built-in apps."
+ ],
+ "spec": {
+  "os": "Windows 11",
+  "bit": "x64 (есть отдельный ARM64-установщик)",
+  "cpu": "Любой x86-совместимый x64",
+  "ram": "300 МБ (рекомендуется 512 МБ)",
+  "disk": "200 МБ свободного места",
+  "extra": "Только Windows 11; установка для текущего пользователя; для части действий может понадобиться подтверждение UAC; интерфейс английский",
+  "cpuEn": "Any x86-64 compatible",
+  "ramEn": "300 MB (512 MB recommended)",
+  "diskEn": "200 MB free space",
+  "extraEn": "Windows 11 only; per-user installation; UAC confirmation may be required for some actions; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"945": {
+ "s": "BetterSPICE: симулятор электронных схем, который считает прямо во время рисования (AGPL-3.0 с Commons Clause) — провода окрашиваются по напряжению и показывают ток, микроконтроллеры выполняют вашу программу внутри схемы; F5/F7/F9 — переходный, AC и рабочая точка, Монте-Карло, FFT, петлевое усиление; сверка с ngspice сигнал за сигналом",
+ "f": [
+  "BetterSPICE (arwidcool/BetterSPICE) — «A circuit simulator that runs while you draw, and answers to ngspice when you need the number. Wires show voltage and current as you edit, and microcontrollers run your program inside the circuit. One key runs a full transient, AC or DC analysis on the same schematic. A native app for Windows, macOS and Linux».",
+  "Возможности (по README): живой расчёт с первой цепи — как только есть источник и земля, провода принимают цвет напряжения (единая шкала от 1 мВ до 1 кВ, от бледно-жёлтого через зелёный 48 В к красному), точки показывают ток, а осциллограф и инспектор обновляются на лету; ядро на Rust (WebAssembly и нативный движок для больших плат — от 100 деталей), решатель на модифицированном узловом анализе и итерациях Ньютона. Симуляция по F5 (переходный анализ), F7 (AC-развёртка), F9 (рабочая точка), а также DC-развёртка, FFT, шаг параметров, шум как в ngspice .noise, полюса и нули, петлевое усиление с запасом по фазе и усилению, анализ допусков Монте-Карло (Shift+F9), температура и углы, отключение детали без удаления, именованные измерения с PASS/FAIL, энергобаланс (Alt+E), отчёты в HTML. Мастер деталей — 133 типа, обширная библиотека вендорских моделей (160 527); проверка bspice verify: 475 из 475 тестовых схем и 5901 из 5901 сигналов проходят (4735 против ngspice), осциллограф до 144 кадров/с, графики на видеокарте (WebGL2).",
+  "BetterSPICE-1.2.0-Model-Library-Setup.exe (1.2.0, 864 МБ — установщик с библиотекой моделей). Лицензия: AGPL-3.0 с условием Commons Clause (открытый исходный код, но без права продажи). Права администратора для установки; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте BetterSPICE-1.2.0-Model-Library-Setup.exe со страницы релизов GitHub (arwidcool/BetterSPICE) и установите.",
+  "Запустите BetterSPICE: откроется пустая схема с панелью деталей и инспектором.",
+  "Поставьте источник и землю и соберите первую цепь — провода сразу окрасятся по напряжению, а точки покажут ток.",
+  "Выбирайте детали в Мастере деталей и меняйте их значения на лету; клавиши 1–4 меняют скорость, Ctrl+R запускает и ставит паузу.",
+  "Нажмите F5 для переходного анализа, F7 для AC-развёртки, F9 для рабочей точки; Shift+F9 — анализ допусков, Shift+F7 — шаг параметров.",
+  "Добавьте пробы напряжения и тока, включите осциллограф, FFT и энергобаланс (Alt+E); готовый отчёт сохраните в HTML."
+ ],
+ "es": "BetterSPICE: a circuit simulator that computes while you draw (AGPL-3.0 with Commons Clause) — wires are coloured by voltage and show current, microcontrollers run your program inside the circuit; F5/F7/F9 for transient, AC and operating point, Monte Carlo, FFT, loop gain; verified against ngspice signal by signal",
+ "ef": [
+  "BetterSPICE (arwidcool/BetterSPICE) — A circuit simulator that runs while you draw, and answers to ngspice when you need the number. Wires show voltage and current as you edit, and microcontrollers run your program inside the circuit. One key runs a full transient, AC or DC analysis on the same schematic. A native app for Windows, macOS and Linux.",
+  "Features (per README): live solving from the first wire — once there is a source and a ground, wires take the colour of their voltage (one scale from 1 mV to 1 kV, pale yellow through green at 48 V to red) and dots show current while the scope and inspector follow; the live engine is Rust compiled to WebAssembly, with a native engine for big boards (100+ parts), using modified nodal analysis and Newton iteration. Simulate with F5 (transient), F7 (AC sweep), F9 (operating point), plus DC sweep, FFT, parameter step, noise equal to ngspice .noise, poles and zeros, loop gain with crossover and phase/gain margin, Monte Carlo tolerance analysis (Shift+F9), temperature and corners, bypassing a part without deleting it, named measurements with PASS/FAIL, an energy ledger (Alt+E) and HTML reports. Part Wizard with 133 part types, a vendor model library (160,527 models); bspice verify passes 475 of 475 test circuits and 5,901 of 5,901 signals (4,735 against ngspice); the scope reaches 144 fps and plots draw on the GPU (WebGL2).",
+  "BetterSPICE-1.2.0-Model-Library-Setup.exe (1.2.0, 864 MB — installer with the model library). Licence: AGPL-3.0 with a Commons Clause condition (open source, but no right to sell). Admin rights for installation; English UI."
+ ],
+ "eg": [
+  "Download BetterSPICE-1.2.0-Model-Library-Setup.exe from the GitHub releases page (arwidcool/BetterSPICE) and install it.",
+  "Launch BetterSPICE: an empty schematic opens with the parts pane and inspector.",
+  "Place a source and a ground and build your first circuit: wires are coloured by voltage at once and dots show current.",
+  "Pick parts in the Part Wizard and change values live; keys 1 to 4 change speed, Ctrl+R runs or pauses.",
+  "Press F5 for transient analysis, F7 for an AC sweep, F9 for the operating point; Shift+F9 is tolerance analysis, Shift+F7 parameter step.",
+  "Add voltage and current probes, enable the scope, FFT and the energy view (Alt+E); export the report as HTML."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "x64 с поддержкой SSE2 (для больших плат — многоядерный)",
+  "ram": "4 ГБ (рекомендуется 8 ГБ)",
+  "disk": "1,5 ГБ свободного места (установщик 864 МБ + библиотека моделей)",
+  "extra": "Права администратора для установки; видеокарта с WebGL2 для быстрых графиков; интерфейс английский",
+  "cpuEn": "x64 with SSE2 (multi-core recommended for big boards)",
+  "ramEn": "4 GB (8 GB recommended)",
+  "diskEn": "1.5 GB free space (864 MB installer + model library)",
+  "extraEn": "Admin rights for installation; a WebGL2-capable GPU for fast plots; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"946": {
+ "s": "Sidra: Apple Music как полноценное настольное приложение для Windows, macOS и Linux (Blue Oak Model License) — оборачивает music.apple.com напрямую без собственной обработки звука, 8 тем и своя тема, скробблинг Last.fm, Discord Rich Presence, уведомления с управлением, 32 языка, Apple Music Classical; самообновляемый NSIS-установщик",
+ "f": [
+  "Sidra (wimpysworld/sidra) — открытый проект (Blue Oak Model License 1.0.0): «Sidra is Apple Music as a proper desktop citizen on Linux, macOS, and Windows — wired into each platform's native media subsystem, not bolted on top». Автор — Martin Wimpress (wimpysworld).",
+  "Подход (по README): вместо самодельного интерфейса и аудиоконвейера Sidra напрямую оборачивает music.apple.com и пропускает звук нетронутым — без собственного AudioContext, DSP и ресемплинга; на Windows и macOS — lossless через CastLabs Electron с Widevine DRM. Возможности: восемь встроенных тем (Catppuccin, Dracula, Everforest, Gruvbox, Nord, Rosé Pine, Solarized, Tokyo Night) плюс своя тема из custom-theme.json; скробблинг Last.fm по желанию (через браузер или свой эндпоинт); Discord Rich Presence; уведомления о треках с кнопками Play/Pause, Previous, Next; 32 языка; кнопки «Назад», «Вперёд», «Обновить» в Apple Music и Apple Music Classical; навигация с геймпада; быстрый старт плейлистов (1–3 с после первого открытия); прокрутка для изменения громкости; переключение на Apple Music Classical в настройках или трее; сворачивание в трей; автообновление через GitHub Releases с запросом перезапуска; интеграция с медиасистемой Windows.",
+  "Sidra-1.3.5-win-x64.exe (1.3.5, 119 МБ, Windows 10/11 x64 — самообновляемый NSIS-установщик). Нужны аккаунт и подписка Apple Music и интернет; установщик пока не подписан — SmartScreen может предупредить («Подробнее → Выполнить в любом случае»); интерфейс на 32 языках, включая русский."
+ ],
+ "g": [
+  "Скачайте Sidra-1.3.5-win-x64.exe со страницы релизов GitHub (wimpysworld/sidra); при предупреждении SmartScreen нажмите «Подробнее → Выполнить в любом случае».",
+  "Установите приложение и запустите его.",
+  "Войдите в свой аккаунт Apple Music (нужна подписка) — вход выполняется на странице music.apple.com внутри приложения.",
+  "Откройте «Настройки» (шестерёнка рядом с кнопками или Ctrl+запятая): выберите тему, стартовую страницу, язык интерфейса и масштаб.",
+  "При желании подключите скробблинг Last.fm и Discord Rich Presence, включите уведомления с кнопками управления.",
+  "Слушайте музыку: громкость меняется прокруткой над ползунком; переключить Apple Music Classical можно через Player в настройках или в трее."
+ ],
+ "es": "Sidra: Apple Music as a proper desktop app for Windows, macOS and Linux (Blue Oak Model License) — wraps music.apple.com directly with no audio processing of its own, 8 themes plus a custom one, Last.fm scrobbling, Discord Rich Presence, notifications with controls, 32 languages, Apple Music Classical; self-updating NSIS installer",
+ "ef": [
+  "Sidra (wimpysworld/sidra) is an open-source project (Blue Oak Model License 1.0.0): Sidra is Apple Music as a proper desktop citizen on Linux, macOS, and Windows — wired into each platform's native media subsystem, not bolted on top. Author: Martin Wimpress (wimpysworld).",
+  "Approach (per README): instead of a custom interface and audio pipeline, Sidra wraps music.apple.com directly and lets audio through untouched — no AudioContext, DSP or resampling of its own; on Windows and macOS audio is lossless via CastLabs Electron with Widevine DRM. Features: eight bundled themes (Catppuccin, Dracula, Everforest, Gruvbox, Nord, Rosé Pine, Solarized, Tokyo Night) plus a custom theme from custom-theme.json; opt-in Last.fm scrobbling (browser approval or a custom endpoint); Discord Rich Presence; track notifications with Play/Pause, Previous and Next buttons; 32 languages; Back, Forward and Reload injected into Apple Music and Apple Music Classical; controller navigation; fast playlist start (1–3 s after the first open); scroll over the volume control to change volume; switching to Apple Music Classical via Player in Settings or the tray; close to tray; auto-update via GitHub Releases with a restart prompt; native Windows media integration.",
+  "Sidra-1.3.5-win-x64.exe (1.3.5, 119 MB, Windows 10/11 x64 — a self-updating NSIS installer). Needs an Apple Music account and subscription plus internet; the installer is not signed yet, so SmartScreen may warn (More info, then Run anyway); UI in 32 languages including Russian."
+ ],
+ "eg": [
+  "Download Sidra-1.3.5-win-x64.exe from the GitHub releases page (wimpysworld/sidra); on a SmartScreen warning click More info, then Run anyway.",
+  "Install the app and launch it.",
+  "Sign in to your Apple Music account (a subscription is required): sign-in happens on music.apple.com inside the app.",
+  "Open Settings (the gear next to the buttons or Ctrl+comma): pick a theme, start page, interface language and zoom.",
+  "Optionally connect Last.fm scrobbling and Discord Rich Presence, enable track notifications with controls.",
+  "Listen: scroll over the volume control to change volume; switch to Apple Music Classical via Player in Settings or the tray."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый x64",
+  "ram": "500 МБ (рекомендуется 1 ГБ)",
+  "disk": "300 МБ свободного места",
+  "extra": "Аккаунт и подписка Apple Music, интернет; установщик не подписан (возможен SmartScreen); интерфейс на 32 языках, включая русский",
+  "cpuEn": "Any x86-64 compatible",
+  "ramEn": "500 MB (1 GB recommended)",
+  "diskEn": "300 MB free space",
+  "extraEn": "An Apple Music account and subscription, internet; installer is unsigned (SmartScreen may warn); UI in 32 languages including Russian"
+ },
+ "shot": {"action": "keep"}
+},
+"947": {
+ "s": "RAWeb: веб-интерфейс и workspace-провайдер для RemoteApp и удалённых рабочих столов на Windows 10, 11 и Server (MIT) — поиск, избранное, сортировка, скачивание RDP-файлов или запуск в Windows App и mstsc, добавление RemoteApp прямо из браузера, webfeed в меню «Пуск» Windows и приложениях Windows App, свои наборы приложений для групп пользователей; установщик сам ставит IIS",
+ "f": [
+  "RAWeb (kimmknight/raweb) — открытый проект (MIT): «A web interface and workspace provider for your RemoteApps and Desktops hosted on Windows 10, 11, and Server» — веб-интерфейс и поставщик рабочих пространств для RemoteApp и удалённых рабочих столов.",
+  "Возможности (по README): веб-интерфейс для просмотра и управления подключениями RemoteApp и Desktop по RDP — поиск по приложениям и устройствам, избранное, сортировка по имени, дате изменения и терминальному серверу, кэширование stale-while-revalidate, прогрессивное веб-приложение, скачивание RDP-файлов или запуск в Windows App / mstsc.exe, добавление, изменение и удаление RemoteApp и рабочих столов прямо из интерфейса, оформление в стиле Fluent 2 (WinUI 3). Полноценный webfeed (workspace): подключения появляются в меню «Пуск» Windows-клиентов и в приложении Windows App для Android, iOS, iPadOS и macOS. Есть метод подключения через веб-клиент (требует WSL2 на сервере RAWeb), ассоциации типов файлов в webfeed-клиентах, разные наборы RemoteApp для разных пользователей и групп и скрипт установки. Установщик кладёт RAWeb в C:\\Program Files\\RAWeb и сам доустанавливает IIS, если его нет; по умолчанию адрес https://127.0.0.1/RAWeb.",
+  "raweb_v2026.07.14.4__no_web_connect__no_docs.zip (2026.07.14.4, 14,6 МБ — архив для ручной установки в IIS без веб-клиента и документации; обычный установщик лежит на странице релизов). Нужны права администратора и IIS; интерфейс английский (переводы приветствуются)."
+ ],
+ "g": [
+  "Скачайте raweb_v2026.07.14.4__no_web_connect__no_docs.zip со страницы релизов GitHub (kimmknight/raweb) — либо обычный установщик оттуда же, если хотите простую установку с автоподбором IIS.",
+  "При установке через установщик запустите его от администратора и следуйте подсказкам: RAWeb будет установлен в C:\\Program Files\\RAWeb.",
+  "Для ручной установки из zip распакуйте архив и разверните приложение в IIS по документации raweb.app/docs/installation.",
+  "Откройте https://127.0.0.1/RAWeb (с других компьютеров — по имени хоста или сервера) и войдите под учётной записью Windows.",
+  "Опубликуйте RemoteApp и рабочие столы: список, избранное, сортировку и добавление приложений можно делать прямо в веб-интерфейсе.",
+  "Подключите webfeed в меню «Пуск» Windows-клиентов или в Windows App на Android/iOS/macOS; для веб-клиента следуйте инструкции по WSL2 на raweb.app."
+ ],
+ "es": "RAWeb: a web interface and workspace provider for RemoteApps and desktops on Windows 10, 11 and Server (MIT) — search, favourites, sorting, download RDP files or launch in Windows App and mstsc, add RemoteApps from the browser, webfeed into the Windows Start menu and Windows App, per-group app sets; the installer sets up IIS automatically",
+ "ef": [
+  "RAWeb (kimmknight/raweb) is an open-source (MIT) project: A web interface and workspace provider for your RemoteApps and Desktops hosted on Windows 10, 11, and Server.",
+  "Features (per README): a web interface for viewing and managing RemoteApp and Desktop RDP connections — search across apps and devices, favourites, sorting by name, date modified and terminal server, stale-while-revalidate caching, a progressive web app, downloading RDP files or launching directly in Windows App or mstsc.exe, adding, editing and removing RemoteApps and desktops right from the interface, styled after Fluent 2 (WinUI 3). A fully compliant webfeed (workspace) places connections in the Start menu of Windows clients and in the Windows App on Android, iOS, iPadOS and macOS. A web client connection method exists (it requires WSL2 on the RAWeb server), along with file type associations on webfeed clients, different RemoteApps for different users and groups, and a setup script. The installer puts RAWeb in C:\\Program Files\\RAWeb and installs IIS if it is missing; by default the site is at https://127.0.0.1/RAWeb.",
+  "raweb_v2026.07.14.4__no_web_connect__no_docs.zip (2026.07.14.4, 14.6 MB — an archive for manual IIS installation without the web client and docs; the regular installer is on the releases page). Admin rights and IIS required; English UI (translations welcome)."
+ ],
+ "eg": [
+  "Download raweb_v2026.07.14.4__no_web_connect__no_docs.zip from the GitHub releases page (kimmknight/raweb), or the regular installer from the same page for an easy install that fetches IIS.",
+  "With the installer: run it as administrator and follow the prompts — RAWeb is installed to C:\\Program Files\\RAWeb.",
+  "For a manual install from the zip: unpack it and deploy into IIS following raweb.app/docs/installation.",
+  "Open https://127.0.0.1/RAWeb (from other computers use the host or server name) and sign in with your Windows account.",
+  "Publish RemoteApps and desktops: browse, favourite, sort and add apps directly in the web interface.",
+  "Subscribe to the webfeed in the Windows client Start menu or in Windows App on Android/iOS/macOS; for the web client follow the WSL2 prerequisites on raweb.app."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 / Windows Server",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый x64",
+  "ram": "500 МБ (рекомендуется 1 ГБ)",
+  "disk": "100 МБ свободного места",
+  "extra": "Права администратора, IIS; веб-клиент требует WSL2; интерфейс английский",
+  "cpuEn": "Any x86-64 compatible",
+  "ramEn": "500 MB (1 GB recommended)",
+  "diskEn": "100 MB free space",
+  "extraEn": "Admin rights, IIS; the web client requires WSL2; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"948": {
+ "s": "ZenLink: зеркалирование экрана iPhone, iPad и Android на ПК с Windows (GPL-3.0) — нативный Rust и аппаратное декодирование H.264/H.265, 60 fps на iPhone/iPad и до 120 fps на Android, кабель или Wi-Fi, без приложения на Android; AirPlay, OBS, OCR по Alt+C, мышь и клавиатура, синхронный звук; один exe без Python и WebView2",
+ "f": [
+  "ZenLink (zenvyzenshiro/zenlink) — открытый проект (GPL-3.0): «Your phone, on your PC. iPhone, iPad & Android screen mirroring for Windows — native Rust, hardware-decoded H.264 / H.265, smooth in OBS. 60 fps on iPhone & iPad, up to 120 fps on Android. Cable or Wi-Fi. No app on Android. Free and open source».",
+  "Возможности (по README): один файл ZenLink.exe на Rust — драйвер Apple, ZenLink Studio, AirPlay, Android и настройки драйверов; выбор устройства из списка подключённых iPhone/iPad (USB или Wi-Fi, версия iOS) и Android; Android 5.0+ по USB или Wi-Fi (переключение в один клик с USB или беспроводная отладка Android 11+ по QR-коду), без установки приложения на телефон (используется сервер scrcpy); два режима Apple — Apple Driver (родной драйвер Apple, полное управление: касания, клавиатура, кнопки, iOS 17+ с режимом разработчика) и ZenLink Studio (захват QuickTime по кабелю в H.264 в нативном разрешении, измерено 2360×1640 на iPad 11-го поколения, или приём AirPlay по Wi-Fi без драйвера и кабеля); лончер приложений Android и сброс файлов на окно (APK устанавливается, файлы — в Download); аппаратное декодирование Media Foundation в Direct3D 11 и интерфейс Slint; захват окна в OBS Game Capture; синхронный звук WASAPI с адаптивным буфером; OCR по Alt+C (Windows OCR, склейка прокрученных страниц); скрытое затемнение Alt+D, разблокировка с сохранённым кодом Alt+U, блокировка Alt+L; безопасный менеджер драйверов с резервной копией и откатом; сворачивание в трей, автозапуск, обновления в приложении.",
+  "ZenLink-v2.5.17-Setup-Direct.exe (2.5.17, 19,8 МБ). Нужны Windows 10 (1809+) или 11 x64; для iPhone/iPad — Apple Devices из Microsoft Store или iTunes, режим Apple Driver требует iOS 17+ и режима разработчика (нативно проверено на iOS 27; iOS 16 и старше — через ZenLink Studio); для Android — включённая отладка по USB; интерфейс на английском, индонезийском, упрощённом китайском и японском."
+ ],
+ "g": [
+  "Скачайте ZenLink-v2.5.17-Setup-Direct.exe со страницы релизов GitHub (zenvyzenshiro/zenlink) и установите (или распакуйте архив и запустите Start ZenLink.bat).",
+  "Запустите ZenLink и выберите тип устройства: iPhone/iPad или Android, затем Continue.",
+  "iPhone/iPad: установите Apple Devices из Microsoft Store (или iTunes), подключите кабель и нажмите «Доверять этому компьютеру»; для управления — включите режим разработчика (iOS 17+).",
+  "Android: включите отладку по USB в «Для разработчиков», подключите кабель и подтвердите разрешение на телефоне.",
+  "Нажмите Start mirroring: экран появится в окне, кликами и клавиатурой можно управлять устройством.",
+  "При желании переключитесь на Wi-Fi (AirPlay для Studio или беспроводная отладка Android), выберите вывод звука, задайте горячие клавиши и добавьте окно в OBS через Game Capture."
+ ],
+ "es": "ZenLink: iPhone, iPad and Android screen mirroring for Windows (GPL-3.0) — native Rust with hardware H.264/H.265 decoding, 60 fps on iPhone/iPad and up to 120 fps on Android, cable or Wi-Fi, no app needed on Android; AirPlay, OBS, OCR on Alt+C, mouse and keyboard, synced sound; one exe with no Python or WebView2",
+ "ef": [
+  "ZenLink (zenvyzenshiro/zenlink) is an open-source (GPL-3.0) project: Your phone, on your PC. iPhone, iPad & Android screen mirroring for Windows — native Rust, hardware-decoded H.264 / H.265, smooth in OBS. 60 fps on iPhone & iPad, up to 120 fps on Android. Cable or Wi-Fi. No app on Android. Free and open source.",
+  "Features (per README): a single ZenLink.exe in Rust runs the Apple driver, ZenLink Studio, AirPlay, Android and driver settings; a device picker lists connected iPhone/iPad (USB or Wi-Fi, iOS version) and Android phones; Android 5.0+ over USB or Wi-Fi (one click from USB, or Android 11+ wireless debugging via a QR code), with no app installed on the phone (the official scrcpy server is used); two Apple modes — Apple Driver (Apple's own driver, full control: touch, keyboard, buttons; iOS 17+ with Developer Mode) and ZenLink Studio (QuickTime capture over USB in H.264 at native resolution, measured 2360×1640 on an iPad 11th gen, or AirPlay receiver over Wi-Fi with no driver or cable); an Android apps launcher and dropping files on the window (APK is installed, other files go to Download); Media Foundation hardware decoding into Direct3D 11 with a Slint UI; OBS Game Capture friendly; synced WASAPI sound with an adaptive buffer; OCR on Alt+C (Windows OCR, stitches scrolled pages); stealth dim Alt+D, wake with saved passcode Alt+U, lock Alt+L; a safe driver manager with backup and rollback; tray, autostart and in-app updates.",
+  "ZenLink-v2.5.17-Setup-Direct.exe (2.5.17, 19.8 MB). Needs Windows 10 (1809+) or 11 x64; for iPhone/iPad install Apple Devices from the Microsoft Store or iTunes, Apple Driver mode requires iOS 17+ and Developer Mode (natively tested on iOS 27; iOS 16 and older — use ZenLink Studio); for Android enable USB debugging; UI in English, Indonesian, Simplified Chinese and Japanese."
+ ],
+ "eg": [
+  "Download ZenLink-v2.5.17-Setup-Direct.exe from the GitHub releases page (zenvyzenshiro/zenlink) and install it (or unpack the archive and run Start ZenLink.bat).",
+  "Launch ZenLink and pick the device type: iPhone/iPad or Android, then Continue.",
+  "iPhone/iPad: install Apple Devices from the Microsoft Store (or iTunes), plug in the cable and tap Trust This Computer; for control enable Developer Mode (iOS 17+).",
+  "Android: enable USB debugging in Developer options, plug in the cable and tap Allow on the phone.",
+  "Press Start mirroring: the screen appears in a window and you can control the device with clicks and keyboard.",
+  "Optionally switch to Wi-Fi (AirPlay for Studio or Android wireless debugging), choose where sound plays, set hotkeys and add the window to OBS via Game Capture."
+ ],
+ "spec": {
+  "os": "Windows 10 (1809+) / Windows 11 (64-бит)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый x64",
+  "ram": "300 МБ (рекомендуется 512 МБ)",
+  "disk": "100 МБ свободного места",
+  "extra": "iPhone/iPad — Apple Devices или iTunes, iOS 17+ и режим разработчика для управления; Android 5.0+ с отладкой по USB; интерфейс на 4 языках",
+  "cpuEn": "Any x86-64 compatible",
+  "ramEn": "300 MB (512 MB recommended)",
+  "diskEn": "100 MB free space",
+  "extraEn": "iPhone/iPad — Apple Devices or iTunes, iOS 17+ and Developer Mode for control; Android 5.0+ with USB debugging; UI in 4 languages"
+ },
+ "shot": {"action": "keep"}
+},
+"949": {
+ "s": "SageThumbs 2K: расширение Проводника Windows 10/11, написанное на Rust, — миниатюры для 521 типа файлов (фото, 36 форматов камер RAW, PSD, комиксы, EPUB, видео, 3D-модели, PDF, SVG), конвертация и изменение размера из контекстного меню, быстрый просмотр по Space, скриншоты, OCR и пипетка; бесплатно для личного использования",
+ "f": [
+  "SageThumbs 2K (LunarWerxs/SageThumbs-2k) — «A Windows 11 and 10 shell extension that shows thumbnails for photos, camera RAW, Photoshop files, comics, ebooks, videos and 3D models in File Explorer. It covers 521 file types». Это переписанная с нуля на Rust альтернатива классическому SageThumbs, изолированная от Проводника: сбойный файл не роняет Explorer.",
+  "Возможности (по README): миниатюры для 521 расширения прямо в Проводнике — встроенные превью камер RAW (36 форматов), прозрачность и шахматный фон, значки форматов, облачные папки OneDrive и Synology Drive с локальными файлами, обложки книг и комиксов с естественной сортировкой страниц, PDF, SVG, DOCX, FLAC-обложки, кадры MKV, STL и G-code, игровое видео Bink и Smacker; предпросмотр в панели Проводника и подробности с EXIF и тегами; конвертация, изменение размера, поворот, водяной знак, удаление метаданных, «сжатие до размера» и «уменьшить для почты», переименование по шаблону, раскладка по папкам, иконка папки, сборка страниц в PDF или CBZ; быстрый просмотр по Space (фото, аудио, видео, письма, код с подсветкой, Markdown, PDF с поиском) с отметками pick/reject и сравнением двух фото; скриншоты с горячими клавишами и до 12 пресетов; OCR текста с картинки или выделенной области, поисковый PDF; пипетка цвета в любой точке экрана; настраиваемый порядок команд в меню.",
+  "SageThumbs2K-Setup-8.0.0-amd64.exe (8.0.0, 18,9 МБ; установщик Personal или Business). Бесплатно для личного использования: миниатюры, панель предпросмотра Проводника, конвертация, изменение размера и организация файлов; быстрый просмотр, скриншоты и OCR — каждый с отдельным 14-дневным пробным периодом. Закрытый код, лицензии в репозитории нет; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте SageThumbs2K-Setup-8.0.0-amd64.exe со страницы релизов GitHub (LunarWerxs/SageThumbs-2k) и запустите.",
+  "Выберите редакцию Personal и следуйте шагам установки (портативный zip тоже есть — распакуйте и зарегистрируйте расширение в настройках).",
+  "Откройте Проводник, выберите «Вид → Крупные значки» — у файлов появятся миниатюры.",
+  "Нажмите правый клик по файлу и откройте меню SageThumbs 2K → Convert или Resize для пакетной обработки.",
+  "В настройках расставьте команды меню в удобном порядке и включите нужные инструменты (Quick preview, Screenshots, OCR).",
+  "Для быстрого просмотра выделите файл и нажмите Space; для скриншотов назначьте горячую клавишу в настройках."
+ ],
+ "es": "SageThumbs 2K: a Rust-written Windows 10/11 Explorer extension — thumbnails for 521 file types (photos, 36 camera RAW formats, PSD, comics, EPUB, video, 3D models, PDF, SVG), convert and resize from the context menu, Space quick preview, screenshots, OCR and eyedropper; free for personal use",
+ "ef": [
+  "SageThumbs 2K (LunarWerxs/SageThumbs-2k) — A Windows 11 and 10 shell extension that shows thumbnails for photos, camera RAW, Photoshop files, comics, ebooks, videos and 3D models in File Explorer. It covers 521 file types. It is a ground-up Rust rewrite of classic SageThumbs, isolated from Explorer so a broken file does not take Explorer down with it.",
+  "Features (per README): thumbnails for 521 extensions in File Explorer — embedded camera RAW previews (36 formats), transparency and checkerboard, format badges, local files in OneDrive and Synology Drive synced folders, book and comic covers with natural page sorting, PDF, SVG, DOCX, FLAC album art, MKV frames, STL and G-code, Bink and Smacker game video; the Explorer preview and details panes with EXIF and tags; convert, resize, rotate, watermark, strip metadata, Compress to size and Shrink for email, rename a selection by pattern, sort files into folders, folder icons, combine pages into PDF or CBZ; Space Quick preview (photos, audio, video, email, highlighted code, Markdown, PDF with search) with pick/reject marks and photo comparison; screenshots with hotkeys and up to 12 presets; OCR on a file or screen selection with a searchable PDF; a colour picker anywhere on screen; reorderable right-click menu.",
+  "SageThumbs2K-Setup-8.0.0-amd64.exe (8.0.0, 18.9 MB; Personal or Business installer). Free for personal use: thumbnails, Explorer preview pane, conversion, resizing and file organisation; Quick preview, screenshots and OCR each have a separate 14-day trial. Closed source, no licence file in the repository; English UI."
+ ],
+ "eg": [
+  "Download SageThumbs2K-Setup-8.0.0-amd64.exe from the GitHub releases page (LunarWerxs/SageThumbs-2k) and run it.",
+  "Choose the Personal edition and follow the installer (a portable zip exists too: extract it and register the extension in Settings).",
+  "Open File Explorer and pick View, Large icons: files now show thumbnails.",
+  "Right-click a file and open SageThumbs 2K, Convert or Resize for batch processing.",
+  "In Settings arrange the menu commands as you like and enable the tools you need (Quick preview, Screenshots, OCR).",
+  "For a quick look select a file and press Space; assign a hotkey for screenshots in Settings."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый x64",
+  "ram": "200 МБ (рекомендуется 512 МБ)",
+  "disk": "100 МБ свободного места",
+  "extra": "Права администратора для установщика (портативный zip — без прав); Quick preview, скриншоты и OCR — 14-дневный триал; интерфейс английский",
+  "cpuEn": "Any x86-64 compatible",
+  "ramEn": "200 MB (512 MB recommended)",
+  "diskEn": "100 MB free space",
+  "extraEn": "Admin rights for the installer (portable zip needs none); Quick preview, screenshots and OCR are 14-day trials; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"950": {
+ "s": "Musike: личный музыкальный плеер по каталогу YouTube (MIT) — любая песня или клип как аудио или видео, без рекламы, аккаунта и подписки; поиск по YouTube Music, жанры, альбомы, тексты, очередь, радио, SponsorBlock, сон-таймер, импорт из Spotify, «Итоги года»; десктоп Windows/macOS/Linux, Android, iPhone, Android TV, PWA и Docker",
+ "f": [
+  "Musike (Ernani1234/musike) — открытый проект (MIT): «Your music, uninterrupted. A personal music player for YouTube's catalog: any song or music video, as audio or video, with no ads, no account and no subscription». Работает как приложение для Windows, macOS и Linux, как приложения для Android, Android TV и iPhone, в любом браузере (устанавливаемая PWA) и как Docker-образ.",
+  "Как устроено (по README): локальный сервер (Fastify) получает оригинальный поток через yt-dlp и передаёт байты плееру — без рекламы и аккаунта; одна и та же песня переключается между аудио и видео с того же места (для песен находится официальный клип с канала исполнителя). Поиск по YouTube Music с вкладками «Песни», «Видео», «Альбомы» и подсказками; вставка ссылки YouTube или ссылки на плейлист (до 5000 треков); жанры, исполнители (хиты, альбомы, синглы), альбомы в исходном порядке; поиск списком через запятую; текст песни с подсветкой строки; очередь, перемешивание, повтор, авторадио; мгновенная перемотка (HTTP Range), предзагрузка следующего трека, выравнивание громкости, пропуск немзыкальных вступлений по SponsorBlock, сон-таймер; видеорежим с режимом кинотеатра. Библиотека: плейлисты, избранное, история, «Итоги года», резервная копия в файл, импорт плейлистов из Spotify через Exportify. Темы, акцентные цвета, английский и бразильский португальский. Десктоп: нативное окно Electron, Discord Rich Presence, обновления с автосохранением библиотеки, сам скачивает и обновляет yt-dlp, Deno и FFmpeg.",
+  "Musike-Setup-1.6.0-Windows.exe (1.6.0, 107 МБ, Windows 10/11 x64). Нужен интернет; аккаунт не нужен; права администратора для установки; интерфейс английский и бразильский португальский."
+ ],
+ "g": [
+  "Скачайте Musike-Setup-1.6.0-Windows.exe со страницы релизов GitHub (Ernani1234/musike) и установите — появятся ярлыки на рабочем столе и в меню «Пуск».",
+  "Запустите Musike: приложение само скачает и настроит нужные инструменты (yt-dlp, Deno, FFmpeg).",
+  "Найдите песню или исполнителя во вкладках поиска либо вставьте ссылку YouTube — воспроизведение начнётся сразу.",
+  "Переключайте режим Audio/Video в боковой панели, открывайте текст кнопкой с микрофоном (или клавишей Y).",
+  "Сохраняйте альбомы и плейлисты в библиотеку; при желании импортируйте плейлисты из Spotify через Exportify в настройках.",
+  "В настройках выберите язык, тему и акцентный цвет, включите или отключите Discord Rich Presence и сон-таймер."
+ ],
+ "es": "Musike: a personal music player over YouTube's catalogue (MIT) — any song or music video as audio or video, no ads, account or subscription; YouTube Music search, genres, albums, lyrics, queue, radio, SponsorBlock, sleep timer, Spotify import, Year in review; Windows/macOS/Linux desktop, Android, iPhone, Android TV, PWA and Docker",
+ "ef": [
+  "Musike (Ernani1234/musike) is an open-source (MIT) project: Your music, uninterrupted. A personal music player for YouTube's catalog: any song or music video, as audio or video, with no ads, no account and no subscription. It runs as a Windows, macOS and Linux desktop app, as Android, Android TV and iPhone apps, in any browser (installable PWA) and as a Docker image.",
+  "How it works (per README): a local server (Fastify) fetches the original stream with yt-dlp and passes the bytes to the player — no ads, no account; the same track switches between audio and video from the same point (for songs the artist's official music video is found automatically). Search YouTube Music with Songs, Videos and Albums tabs and suggestions; paste a YouTube link or a playlist link (up to 5,000 tracks); genres, artists (greatest hits, albums, singles), albums in original order; search a comma-separated list of songs; lyrics with the sung line highlighted; queue, shuffle, repeat, autoplay radio; instant seeking (HTTP Range), next-track preload, even volume, SponsorBlock skips of non-music intros, sleep timer; video mode with cinema mode. Library: playlists, favourites, history, Year in review, backup to a file, import from Spotify via Exportify. Themes and accent colours, English and Brazilian Portuguese. Desktop: native Electron window, Discord Rich Presence, updates that keep the library, downloads and maintains yt-dlp, Deno and FFmpeg.",
+  "Musike-Setup-1.6.0-Windows.exe (1.6.0, 107 MB, Windows 10/11 x64). Internet required; no account needed; admin rights for installation; UI in English and Brazilian Portuguese."
+ ],
+ "eg": [
+  "Download Musike-Setup-1.6.0-Windows.exe from the GitHub releases page (Ernani1234/musike) and install it: desktop and Start menu shortcuts are created.",
+  "Launch Musike: it downloads and sets up the tools it needs (yt-dlp, Deno, FFmpeg).",
+  "Search for a song or artist in the search tabs, or paste a YouTube link: playback starts right away.",
+  "Switch between Audio and Video in the side panel and open lyrics with the mic button (or the Y key).",
+  "Save albums and playlists to the library; optionally import Spotify playlists with Exportify in Settings.",
+  "In Settings pick language, theme and accent colour, toggle Discord Rich Presence and use the sleep timer."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый x64",
+  "ram": "500 МБ (рекомендуется 1 ГБ)",
+  "disk": "500 МБ свободного места",
+  "extra": "Интернет; аккаунт не нужен; права администратора для установки; интерфейс английский и бразильский португальский",
+  "cpuEn": "Any x86-64 compatible",
+  "ramEn": "500 MB (1 GB recommended)",
+  "diskEn": "500 MB free space",
+  "extraEn": "Internet; no account needed; admin rights for installation; UI in English and Brazilian Portuguese"
+ },
+ "shot": {"action": "keep"}
+}
+}

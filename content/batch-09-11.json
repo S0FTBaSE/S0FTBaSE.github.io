@@ -1,0 +1,346 @@
+{
+"951": {
+ "s": "Folcolor: утилита для раскрашивания папок Windows в 14 цветов палитры Google Material Design (MIT) — один исполняемый файл меньше мегабайта, без установки служб и без shell-расширений Проводника, ноль сетевых обращений; после установки — правый клик по папке → Color Folder → цвет",
+ "f": [
+  "Folcolor (kweatherman/Folcolor) — «The Windows folder color utility. Open Source, 100% free, minimalist, and secure»: раскрашивание папок помогает организовать пространство и сразу узнавать папки по цвету, не вчитываясь в названия — особенно полезно программистам, разработчикам, дизайнерам и всем, у кого десятки вложенных папок.",
+  "Возможности (по README): 14 цветов на основе приятной палитры Google Material Design; один исполняемый файл со встроенными значками общим размером меньше мегабайта; минимальное использование системных API и ноль сетевых обращений — без рекламы, назойливых окон, сбора данных и без уязвимого shell-расширения Проводника (цвета работают на уровне самой папки, поэтому не грузят и не ломают Explorer). Поддерживаются Windows 7–11, 32 и 64 бита. Лицензия MIT.",
+  "Folcolor.zip (1.2.0, 1,14 МБ) — внутри Folcolor.exe. Установка: запустить Folcolor.exe и нажать кнопку Install; права администратора для установки; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте Folcolor.zip со страницы релизов GitHub (kweatherman/Folcolor) и распакуйте.",
+  "Запустите Folcolor.exe (от имени администратора, если система попросит) и нажмите кнопку Install.",
+  "Щёлкните правой кнопкой по любой папке в Проводнике и выберите Color Folder.",
+  "Выберите один из 14 цветов — папка окрасится сразу.",
+  "Чтобы вернуть обычный вид, снова откройте Color Folder и выберите стандартный цвет.",
+  "Утилиту можно держать под рукой для быстрой смены цветов; она не требует фоновых служб и не обращается к сети."
+ ],
+ "es": "Folcolor: a utility to colour Windows folders in 14 colours of the Google Material Design palette (MIT) — a single executable under a megabyte, no services and no Explorer shell extensions, zero network calls; after install right-click a folder, Color Folder, pick a colour",
+ "ef": [
+  "Folcolor (kweatherman/Folcolor) — The Windows folder color utility. Open Source, 100% free, minimalist, and secure: colouring folders helps organise your workspace and makes folders recognisable by colour without reading their names — especially useful for programmers, developers, designers and anyone with dozens of nested folders.",
+  "Features (per README): 14 colours based on the pleasant Google Material Design palette; a single executable with embedded icons, under a megabyte in total; minimal API usage and zero network calls — no adware, no nag screens, no data collection and no vulnerable Explorer shell extension (colours work at the folder level, so Explorer is never weighed down or broken). Supports Windows 7 to 11, 32 and 64 bit. MIT licence.",
+  "Folcolor.zip (1.2.0, 1.14 MB) contains Folcolor.exe. Installation: run Folcolor.exe and click Install; admin rights for installation; English UI."
+ ],
+ "eg": [
+  "Download Folcolor.zip from the GitHub releases page (kweatherman/Folcolor) and unpack it.",
+  "Run Folcolor.exe (as administrator if prompted) and click the Install button.",
+  "Right-click any folder in Explorer and choose Color Folder.",
+  "Pick one of the 14 colours: the folder is coloured at once.",
+  "To restore the default look open Color Folder again and pick the standard colour.",
+  "Keep the tool at hand for quick colour changes; it needs no background services and never touches the network."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8 / 10 / 11",
+  "bit": "x64 / x86",
+  "cpu": "Любой",
+  "ram": "Не требовательна",
+  "disk": "Менее 2 МБ",
+  "extra": "Права администратора для установки; сетевые обращения отсутствуют; интерфейс английский",
+  "cpuEn": "Any",
+  "ramEn": "Not demanding",
+  "diskEn": "Less than 2 MB",
+  "extraEn": "Admin rights for installation; zero network calls; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"952": {
+ "s": "BiliDesk: неофициальный открытый Windows-клиент видеоплатформы Bilibili на WPF, .NET 10 и libmpv (GPL-3.0) — DASH до 4K без логина в 1080p, скачивание до 8K, SponsorBlock, режим «слушать видео», умные заставки и живой чат-данмаку, трансляции с чатом, вход по QR, темы, шрифты и настраиваемые горячие клавиши; интерфейс китайский",
+ "f": [
+  "BiliDesk (ABING1111/BiliDesk) — неофициальный некоммерческий клиент с открытым кодом (GPL-3.0) для Bilibili на Windows: чистый и плавный сторонний настольный клиент, собран на WPF, .NET 10 и libmpv. Не связан с Bilibili; контент и права принадлежат платформе и авторам.",
+  "Возможности (по README): воспроизведение на ядре libmpv с DASH-потоками до 4K (приоритет HEVC), 1080p без входа в аккаунт; предвыбор качества с автоматическим понижением, линия раздачи по выбору сервера или вручную; скорость 0.25x–4.0x и произвольная; заполнение окна, полный экран, поверх окон, мини-окно 16:9; удержание — ускорение 1.5x/2x/3x; переход «предыдущее/следующее» по Alt+стрелки; режим «слушать видео» (плеер как подкаст); короткие ролики до минуты автоматически скачиваются и склеиваются в MP4; скачивание видео до 8K с бесшовным слиянием DASH-потоков; SponsorBlock (по умолчанию выключен); превью кадров на полосе прогресса и число зрителей в реальном времени; страница окончания с рекомендациями, автором и автопереходом. Данмаку: скролл, верх, низ, умные фильтры, цвет, зона показа, прозрачность, размер и скорость, капсульная подложка; в трансляциях — приём чата по WebSocket, отправка (после входа, до 20 символов), список и бейджи, переключение качества (Dolby, 4K, оригинал, Blu-ray). Обзор: вход по QR-коду, история, избранное, «позже», динамика, сообщения, рекомендации, популярное, кино, трансляции, аниме, категории и поиск; страница автора. Оформление: светлая, тёмная и системная темы, свой акцентный цвет, свой шрифт (системный или .ttf/.otf/.ttc), акрил и слюда, переназначаемые горячие клавиши с проверкой конфликтов, значок в трее, проверка обновлений.",
+  "BiliDesk-2.0.7-setup.exe (2.0.7, 29,6 МБ; установщику нужен .NET 10 Desktop Runtime — приложение само его обнаружит и предложит скачать; есть самодостаточные портативные сборки 7z). Windows 10 и новее, x64. Интерфейс китайский."
+ ],
+ "g": [
+  "Скачайте BiliDesk-2.0.7-setup.exe со страницы релизов GitHub (ABING1111/BiliDesk) и запустите — при отсутствии .NET 10 Desktop Runtime установщик предложит его установить (либо возьмите портативный 7z-архив).",
+  "Запустите BiliDesk и при желании войдите по QR-коду через приложение Bilibili на телефоне — откроются подписки, история и просмотр в 1080p и выше.",
+  "На главной выберите раздел (рекомендации, популярное, кино, трансляции, аниме) или воспользуйтесь поиском.",
+  "Настройте воспроизведение: качество, линию, скорость, режим «слушать видео», заставки и SponsorBlock в настройках плеера.",
+  "В «Настройках → Горячие клавиши» переназначьте действия (Space, F, D, L, Alt+стрелки, боковые кнопки мыши и др.).",
+  "Для скачивания до 8K и мини-окна используйте кнопки в плеере и меню; при желании выберите тему, акцентный цвет и шрифт."
+ ],
+ "es": "BiliDesk: an unofficial open-source Windows client for the Bilibili video platform built on WPF, .NET 10 and libmpv (GPL-3.0) — DASH up to 4K, 1080p without login, downloads up to 8K, SponsorBlock, audio-only mode, smart danmaku and live chat, QR login, themes, fonts and remappable hotkeys; Chinese UI",
+ "ef": [
+  "BiliDesk (ABING1111/BiliDesk) is an unofficial, non-commercial open-source (GPL-3.0) client for Bilibili on Windows: a clean, smooth third-party desktop client built with WPF, .NET 10 and libmpv. It is not affiliated with Bilibili; content and rights belong to the platform and its creators.",
+  "Features (per README): playback on the libmpv core with DASH streams up to 4K (HEVC preferred) and 1080p without signing in; quality preselect with automatic fallback, CDN line following the server or chosen manually; speed 0.25x–4.0x and custom; fill window, fullscreen, always on top, 16:9 mini window; hold-to-boost 1.5x/2x/3x; previous/next video on Alt+arrows; an audio-only listen mode that turns the app into a podcast player; videos of a minute or less are auto-downloaded and merged into a cached MP4; downloads up to 8K with lossless DASH merging; SponsorBlock (off by default); sprite thumbnails on the progress bar and live viewer count; an end page with recommendations, the uploader and autoplay countdown. Danmaku: scrolling, top and bottom rendering, smart filters, colour toggle, display area, opacity, font size and speed, rounded capsule backing; in live rooms real-time danmaku over WebSocket, sending (logged in, up to 20 characters), list and badges, quality switch (Dolby, 4K, original, Blu-ray). Browsing: QR login, history, favourites, Watch Later, feeds, messages, home recommendations, trending, movies, live, anime, categories and search; uploader pages. Personalisation: light, dark and system themes, custom accent colour, custom font (system or .ttf/.otf/.ttc), acrylic and mica materials, remappable hotkeys with conflict detection, tray icon and update checks.",
+  "BiliDesk-2.0.7-setup.exe (2.0.7, 29.6 MB; the installer needs .NET 10 Desktop Runtime and offers to fetch it; self-contained portable 7z builds exist too). Windows 10 or newer, x64. Chinese UI."
+ ],
+ "eg": [
+  "Download BiliDesk-2.0.7-setup.exe from the GitHub releases page (ABING1111/BiliDesk) and run it: if .NET 10 Desktop Runtime is missing the installer offers to get it (or use the portable 7z archive).",
+  "Launch BiliDesk and optionally sign in by scanning the QR code with the Bilibili phone app: subscriptions, history and 1080p+ playback become available.",
+  "On the home page pick a section (recommendations, trending, movies, live, anime) or use search.",
+  "Tune playback: quality, line, speed, the listen-only mode, danmaku filters and SponsorBlock in the player settings.",
+  "In Settings, Hotkeys remap actions (Space, F, D, L, Alt+arrows, mouse side buttons and more).",
+  "For 8K downloads and the mini window use the player buttons and menu; optionally choose a theme, accent colour and font."
+ ],
+ "spec": {
+  "os": "Windows 10 и новее (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый x64",
+  "ram": "500 МБ (рекомендуется 1 ГБ)",
+  "disk": "300 МБ свободного места",
+  "extra": "Для установщика нужен .NET 10 Desktop Runtime (ставится автоматически); аккаунт Bilibili для 1080p и выше — по желанию; интерфейс китайский",
+  "cpuEn": "Any x86-64 compatible",
+  "ramEn": "500 MB (1 GB recommended)",
+  "diskEn": "300 MB free space",
+  "extraEn": "The installer needs .NET 10 Desktop Runtime (auto-installed); a Bilibili account is optional for 1080p and above; Chinese UI"
+ },
+ "shot": {"action": "keep"}
+},
+"953": {
+ "s": "Kcptun Gclient: графическая оболочка для KCPTun-клиента в Windows — все параметры командной строки в одном окне и в XML-файле, одновременное управление несколькими клиентами, консольный вывод по каждому узлу, импорт по QR-ссылкам kcptun://; требует отдельный kcptun.exe; интерфейс китайский",
+ "f": [
+  "kcptun_gclient (dfdragon/kcptun_gclient) — «GUI for KCPTun windows client»: управление консольным KCPTun-клиентом (kcptun.exe из проекта xtaci/kcptun) без ручного набора командной строки.",
+  "Возможности (по README): все параметры командной строки превращены в элементы интерфейса и сохраняются в приложенном XML-файле; можно одновременно запускать и вести несколько клиентов — клик по узлу слева показывает консольный вывод соответствующего процесса; вначале укажите путь к Windows-клиенту kcptun (32- или 64-бит, файл можно перетащить в окно), добавьте клиент и введите базовые параметры (локальный порт, IP или домен сервера и порт), при необходимости отметьте дополнительные опции; кнопка автозапуска прописывает запись автозапуска менеджера настроек KCPTun-клиента в HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Run — для записи в реестр нужны права администратора, в обычной работе они не требуются. Поддерживаются ссылки kcptun://: base64-строка из пар «ключ=значение» через точку с запятой (r — ip:port, key, crypt, nocomp, datashard, parityshard, conn, mtu, sndwnd, rcvwnd, dscp, autoexpire, mode, а для manual — nodelay, interval, resend, nc; remark в base64).",
+  "kcptun_gclientv.1.1.3.zip (1.1.3, 976 КБ). Нужен отдельно скачанный kcptun.exe и настроенный сервер KCPTun; лицензия в репозитории не указана; интерфейс китайский."
+ ],
+ "g": [
+  "Скачайте kcptun_gclientv.1.1.3.zip со страницы релизов GitHub (dfdragon/kcptun_gclient) и распакуйте.",
+  "Скачайте подходящий kcptun.exe (Windows amd64) из релизов проекта xtaci/kcptun.",
+  "Запустите kcptun_gclient и укажите путь к kcptun.exe (или перетащите файл в окно).",
+  "Нажмите «Добавить клиент» и введите локальный порт прослушивания, адрес сервера и порт, ключ и остальные параметры.",
+  "При необходимости вставьте ссылку kcptun:// из QR-кода — поля заполнятся автоматически.",
+  "Запустите клиент и смотрите его консольный вывод по клику на узел; для автозапуска нажмите кнопку автозагрузки (потребуются права администратора)."
+ ],
+ "es": "Kcptun Gclient: a GUI shell for the KCPTun client on Windows — every command-line option in one window and in an XML file, several clients managed at once, per-node console output, import via kcptun:// QR links; needs a separate kcptun.exe; Chinese UI",
+ "ef": [
+  "kcptun_gclient (dfdragon/kcptun_gclient) — GUI for KCPTun windows client: it drives the console KCPTun client (kcptun.exe from the xtaci/kcptun project) without typing command lines by hand.",
+  "Features (per README): every command-line parameter becomes a UI element and is stored in a bundled XML file; several clients can run and be managed at the same time — clicking a node on the left shows that client's console output; first point the tool to the kcptun Windows client (32- or 64-bit, drag and drop onto the window), add a client and enter the base parameters (local listen port, server IP or host and port), ticking extra options if needed; the autostart button writes a KCPTun client manager entry to HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Run — admin rights are only needed for that registry write and not for normal use. kcptun:// links are supported: a base64 string of key=value pairs separated by semicolons (r is ip:port, then key, crypt, nocomp, datashard, parityshard, conn, mtu, sndwnd, rcvwnd, dscp, autoexpire, mode, plus nodelay, interval, resend, nc for manual mode; remark in base64).",
+  "kcptun_gclientv.1.1.3.zip (1.1.3, 976 KB). Requires a separately downloaded kcptun.exe and a configured KCPTun server; no licence file in the repository; Chinese UI."
+ ],
+ "eg": [
+  "Download kcptun_gclientv.1.1.3.zip from the GitHub releases page (dfdragon/kcptun_gclient) and unpack it.",
+  "Download a matching kcptun.exe (Windows amd64) from the releases of the xtaci/kcptun project.",
+  "Launch kcptun_gclient and point it to kcptun.exe (or drag the file onto the window).",
+  "Click Add client and enter the local listen port, server address and port, key and other parameters.",
+  "Optionally paste a kcptun:// link from a QR code: the fields fill in automatically.",
+  "Start the client and watch its console output by clicking the node; for autostart use the startup button (admin rights required)."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8 / 10 / 11",
+  "bit": "x64 / x86",
+  "cpu": "Любой",
+  "ram": "50 МБ свободной памяти",
+  "disk": "5 МБ свободного места",
+  "extra": "Отдельный файл kcptun.exe и настроенный сервер KCPTun; права администратора нужны только для автозапуска; интерфейс китайский",
+  "cpuEn": "Any",
+  "ramEn": "50 MB of free memory",
+  "diskEn": "5 MB free space",
+  "extraEn": "A separate kcptun.exe and a configured KCPTun server; admin rights only for autostart; Chinese UI"
+ },
+ "shot": {"action": "keep"}
+},
+"954": {
+ "s": "Consumer ESU Enrollment: PowerShell-скрипт для бесплатного подключения Windows 10 к программе расширенных обновлений безопасности Consumer ESU через опцию «резервная копия» — как с учётной записью Microsoft, так и с локальной (Unlicense, общественное достояние); проверяет обновление KB5061087, включает компонент ESU и выводит статус зачисления",
+ "f": [
+  "Consumer ESU Enrollment (abbodi1406/ConsumerESU) — «Windows Powershell script to enroll in Windows 10 Consumer Extended Security Updates (ESU) program via the free Backup option, with or without Microsoft Account». Выпущен в общественное достояние (Unlicense).",
+  "Назначение: Windows 10 после окончания поддержки может получать обновления безопасности ещё год по программе Consumer ESU, и один из бесплатных способов — привязать устройство к опции резервного копирования. Скрипт автоматизирует это: включает компонент Consumer ESU, проверяет условия и запускает зачисление. По умолчанию действия идут по порядку и при ошибке шага выполняется следующий: зачисление через учётную запись Microsoft, под которой выполнен вход в Windows; через учётную запись Microsoft, с которой выполнен вход в Microsoft Store; через текущую локальную учётную запись. По состоянию на 2025-11-12 зачисление с локальной учётной записью снова работает, а получение лицензии без зачисления — пока нет. Требования: предварительные условия Consumer ESU от Microsoft, накопительное обновление 2025-06 KB5061087 (сборка 19045.6036) или новее, включённый компонент Consumer ESU, учётная запись администратора, интернет и регион пользователя не из геоблокируемого списка (Россия, Беларусь, Иран, Куба, Северная Корея, Сирия, Судан, Ливан, Венесуэла).",
+  "Consumer_ESU_Enrollment-v0.0.8.zip (0.0.8, 12,2 КБ) — архив со скриптом и командным файлом запуска. Консольный интерфейс на английском."
+ ],
+ "g": [
+  "Проверьте, что установлена сборка Windows 10 19045.6036 или новее (обновление KB5061087) и соблюдены предварительные условия Consumer ESU с сайта Microsoft.",
+  "Скачайте Consumer_ESU_Enrollment-v0.0.8.zip со страницы релизов GitHub (abbodi1406/ConsumerESU) и распакуйте все файлы в папку.",
+  "Зайдите под учётной записью администратора и запустите Consumer_ESU_Enrollment_run.cmd от имени администратора.",
+  "Дождитесь завершения: скрипт попробует зачислить устройство через текущую учётную запись Microsoft, затем через Microsoft Store, затем через локальную учётную запись.",
+  "Проверьте статус (ожидается DeviceEnrolled) в разделе обновлений Windows; при необходимости перезагрузитесь.",
+  "Для управления из консоли используйте параметры: -Online, -Store, -Local (только один из трёх), а также -Remove, -Reset и -Proceed."
+ ],
+ "es": "Consumer ESU Enrollment: a PowerShell script to enrol Windows 10 in the free Consumer Extended Security Updates program via the Backup option — with or without a Microsoft account (Unlicense, public domain); checks update KB5061087, enables the ESU feature and reports the enrolment status",
+ "ef": [
+  "Consumer ESU Enrollment (abbodi1406/ConsumerESU) — Windows Powershell script to enroll in Windows 10 Consumer Extended Security Updates (ESU) program via the free Backup option, with or without Microsoft Account. Released into the public domain (Unlicense).",
+  "Purpose: Windows 10 after end of support can keep receiving security updates for another year via the Consumer ESU program, and one of the free ways is linking the device to the backup option. The script automates this: it enables the Consumer ESU feature, checks the prerequisites and starts enrolment. By default steps run in order and if one fails the next is executed: enrol using the Microsoft account currently logged in as the Windows user; enrol using the Microsoft account currently logged in with Microsoft Store; enrol using the current Local account. As of 2025-11-12 enrolment with a local account works again, while acquiring a licence without enrolment still does not. Requirements: Microsoft Consumer ESU prerequisites, Cumulative Update 2025-06 KB5061087 (build 19045.6036) or later, enabled Consumer ESU feature, an administrative account, internet connectivity, and a user region that is not geo-blocked (Russia, Belarus, Iran, Cuba, North Korea, Syria, Sudan, Lebanon, Venezuela).",
+  "Consumer_ESU_Enrollment-v0.0.8.zip (0.0.8, 12.2 KB) — archive with the script and a command file. English console interface."
+ ],
+ "eg": [
+  "Make sure Windows 10 build 19045.6036 or later is installed (update KB5061087) and the Consumer ESU prerequisites from Microsoft are met.",
+  "Download Consumer_ESU_Enrollment-v0.0.8.zip from the GitHub releases page (abbodi1406/ConsumerESU) and extract all files to a folder.",
+  "Sign in as an administrator and run Consumer_ESU_Enrollment_run.cmd as administrator.",
+  "Wait for it to finish: the script tries to enrol the device via the current Microsoft account, then via Microsoft Store, then via the local account.",
+  "Check the status (DeviceEnrolled is expected) in Windows Update; reboot if needed.",
+  "For command-line control use switches -Online, -Store, -Local (only one of the three), plus -Remove, -Reset and -Proceed."
+ ],
+ "spec": {
+  "os": "Windows 10 (сборка 19045.6036+: обновление KB5061087 и новее)",
+  "bit": "x64 / x86",
+  "cpu": "Любой",
+  "ram": "Не требовательна",
+  "disk": "Менее 1 МБ",
+  "extra": "Права администратора, интернет; регион не из геоблокируемого списка (Россия, Беларусь, Иран, Куба, КНДР, Сирия, Судан, Ливан, Венесуэла); консоль на английском",
+  "cpuEn": "Any",
+  "ramEn": "Not demanding",
+  "diskEn": "Less than 1 MB",
+  "extraEn": "Admin rights, internet; region not geo-blocked (Russia, Belarus, Iran, Cuba, North Korea, Syria, Sudan, Lebanon, Venezuela); English console"
+ },
+ "shot": {"action": "keep"}
+},
+"955": {
+ "s": "Bramble: менеджер паролей без облака (GPL-3.0) — хранилище зашифровано и лежит только на ваших устройствах, синхронизация между ними напрямую по P2P с сквозным шифрованием; расширение для Firefox и Chromium, приложения для Windows, macOS, Linux, iOS и Android; Rust-ядро с Argon2id, AES-256-GCM, пасскейлами, TOTP, SSH-агентом, автозаполнением и бэкапами в S3/WebDAV/Google Drive/Dropbox",
+ "f": [
+  "Bramble (bramble-sh/bramble) — менеджер паролей с открытым кодом (GPL-3.0): «Bramble is not your typical password manager: we don't store your data in the cloud — you own your data», при этом сохраняя удобство облачных менеджеров. Работает как расширение для Firefox и Chromium, настольное приложение для macOS, Windows и Linux (Tauri) и мобильные приложения для iOS и Android; устройства синхронизируются напрямую по P2P со сквозным шифрованием.",
+  "Возможности (по README): данные шифруются и хранятся только на устройстве — криптография в Rust-ядре (wasm в браузере, нативный код на мобильных); Argon2id для ключа, AES-256-GCM для данных, конвертная шифровка — у каждой записи свой ключ; шифруются даже названия сайтов, логины и заметки. Умное автозаполнение с сопоставлением поддоменов и защитой от кликджекинга; пасскейлы (браузеры, мобильные, macOS; на Windows ожидаются); типы записей — логины, банковские карты, защищённые заметки, SSH-ключи; генератор паролей и фраз; почтовые алиасы (Addy.io, SimpleLogin, Fastmail); разблокировка мастер-паролем, аппаратным ключом (YubiKey, Touch ID, Windows Hello), биометрией на мобильных или аварийным кодом; TOTP/2FA; синхронизация P2P с умным слиянием по полям; необязательная проверка на утечки через Have I Been Pwned (k-анонимность); автоблокировка; несколько хранилищ; импорт из 1Password, Bitwarden, Proton Pass, LastPass, Dashlane, NordPass, Enpass, AliasVault, RoboForm, mSecure, KeePass и через Credential Exchange Protocol. Бэкапы: шифрованный экспорт .bramble и .kdbx для KeePass, запланированные автокопии в S3-совместимое хранилище, WebDAV, Google Drive или Dropbox, работающие даже при заблокированном хранилище. На десктопе — быстрый доступ по Ctrl+Shift+Space, связка с браузером по локальному каналу и SSH-агент. Важно: при потере всех устройств без бэкапа пароли пропадут, а забытый мастер-пароль без аварийного кода не восстановить.",
+  "Bramble_0.30.0_x64-setup.exe (0.30.0-desktop, 9,07 МБ, Windows 10/11 x64). Установка приложения локальная; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте Bramble_0.30.0_x64-setup.exe со страницы релизов GitHub (bramble-sh/bramble) и установите.",
+  "Запустите Bramble, создайте хранилище и сохраните мастер-пароль и аварийный код.",
+  "Установите расширение для браузера (Chrome Web Store или Firefox Add-ons) и свяжите его с приложением для автозаполнения.",
+  "Подключите второе устройство к синхронизации P2P — хранилище зашифруется и передастся напрямую.",
+  "Настройте автобэкапы в S3, WebDAV, Google Drive или Dropbox и при необходимости импортируйте записи из другого менеджера паролей.",
+  "Включите быстрый доступ Ctrl+Shift+Space, SSH-агент, пасскейлы и проверку на утечки по желанию."
+ ],
+ "es": "Bramble: a password manager with no cloud (GPL-3.0) — the vault is encrypted and lives only on your devices and syncs peer-to-peer with end-to-end encryption; Firefox and Chromium extensions, apps for Windows, macOS, Linux, iOS and Android; a Rust core with Argon2id, AES-256-GCM, passkeys, TOTP, an SSH agent, autofill and backups to S3/WebDAV/Google Drive/Dropbox",
+ "ef": [
+  "Bramble (bramble-sh/bramble) is an open-source (GPL-3.0) password manager: Bramble is not your typical password manager: we don't store your data in the cloud — you own your data, while keeping the conveniences of cloud managers. It runs as a Firefox and Chromium extension, a desktop app for macOS, Windows and Linux (Tauri) and mobile apps for iOS and Android; devices sync directly peer-to-peer, end-to-end encrypted.",
+  "Features (per README): data is encrypted and stored on your device only — crypto lives in a Rust core (wasm in the browser, native on mobile); Argon2id for the key, AES-256-GCM for data, envelope encryption so every entry has its own key; even site names, usernames and notes are encrypted. Smart autofill matching subdomains with clickjacking protection; passkeys (browsers, mobile, macOS; Windows coming soon); entry types — logins, payment cards, secure notes, SSH keys; password and passphrase generator; email aliases (Addy.io, SimpleLogin, Fastmail); unlock with master password, hardware key (YubiKey, Touch ID, Windows Hello), mobile biometrics or an emergency code; TOTP/2FA; P2P sync with intelligent field merging; opt-in breach checking via Have I Been Pwned (k-anonymity); auto-lock; multiple vaults; import from 1Password, Bitwarden, Proton Pass, LastPass, Dashlane, NordPass, Enpass, AliasVault, RoboForm, mSecure, KeePass and via the Credential Exchange Protocol. Backups: encrypted .bramble export and .kdbx for KeePass, scheduled automatic backups to S3-compatible storage, WebDAV, Google Drive or Dropbox that run while the vault is locked. On desktop: quick access on Ctrl+Shift+Space, browser linking over a local channel and an SSH agent. Note: losing every device without a backup means losing the passwords, and a forgotten master password without the emergency code cannot be recovered.",
+  "Bramble_0.30.0_x64-setup.exe (0.30.0-desktop, 9.07 MB, Windows 10/11 x64). Local installation; English UI."
+ ],
+ "eg": [
+  "Download Bramble_0.30.0_x64-setup.exe from the GitHub releases page (bramble-sh/bramble) and install it.",
+  "Launch Bramble, create a vault and save your master password and emergency code.",
+  "Install the browser extension (Chrome Web Store or Firefox Add-ons) and link it to the app for autofill.",
+  "Pair a second device over P2P sync: the vault is encrypted and transferred directly.",
+  "Set up automatic backups to S3, WebDAV, Google Drive or Dropbox and optionally import entries from another password manager.",
+  "Enable quick access on Ctrl+Shift+Space, the SSH agent, passkeys and breach checking as you like."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый x64",
+  "ram": "200 МБ (рекомендуется 512 МБ)",
+  "disk": "100 МБ свободного места",
+  "extra": "Для синхронизации нужно второе устройство с Bramble; для бэкапов — выбранное хранилище; интерфейс английский",
+  "cpuEn": "Any x86-64 compatible",
+  "ramEn": "200 MB (512 MB recommended)",
+  "diskEn": "100 MB free space",
+  "extraEn": "A second device with Bramble for sync; a chosen storage for backups; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"956": {
+ "s": "3z9wOpt: портативный набор инструментов для Windows 10/11 в одном exe на ~15 МБ (GPLv3) — 93 цели очистки в 9 группах (включая кеши ИИ-приложений и веса локальных LLM), 156 обратимых твиков системы, 32 средства починки, деинсталлятор с чисткой хвостов, анализ диска через MFT NTFS, менеджер автозапуска, экспорт драйверов, разбор синих экранов; без установки, сети и телеметрии",
+ "f": [
+  "3z9wOpt (3z9w/3z9wopt) — открытый набор инструментов с лицензией GPLv3: «A portable Windows cleaner and optimizer in a single 15 MB executable» — портативный набор для чистки, оптимизации, удаления программ, управления автозапуском, анализа диска, резервного копирования драйверов, разбора BSOD и просмотра конфигурации ПК. Windows 10 и 11, без установки, телеметрии и аккаунта.",
+  "Возможности (по README): обзор — пять проверок (мусор, автозапуск, место на диске, память, ожидание перезагрузки), три следующих действия и оценка здоровья; конфигурация ПК — прямое чтение CPUID/SMBIOS/WMI/DXGI: модель, слот, частота и канал модулей памяти, кеш и кодовое имя CPU, плата, BIOS, видеокарта, экспорт отчёта. Очистка — 9 групп и 93 цели: временные файлы, корзина, системные кеши (Windows Update, Delivery Optimization, Prefetch, шейдеры DirectX, миниатюры, шрифты, индекс поиска, WinSxS temp, RDP, .NET), глубокая очистка (WinSxS с /ResetBase, кеш установщика, исходники Office, остатки драйверов), логи и реестр (WER, дампы, журналы IIS, битые MuiCache/App Paths/SharedDLLs, ключи удалённых программ, неверные COM-регистрации), кеши браузеров, кеши приложений (WPS, Office, Adobe, QQ/WeChat/DingTalk, Thunder, облака, Steam, VS Code, JetBrains, Discord, Zoom и др.), кеши ИИ-приложений (Doubao, Jianying, Kimi, Yuanbao, Tongyi, Ernie, Jimeng, ChatGPT, Claude, Cursor, Trae, DeepSeek, WorkBuddy и веса локальных LLM Ollama/LM Studio) и следы использования (Run, адресная строка, недавние документы Office). Оптимизатор — 156 твиков в 7 категориях (производительность 44, приватность 35, внешний вид и Проводник 33, системные настройки 16, Edge 12, Windows Update 7, безопасность 9), пресеты «базовый» (84) и «глубокий» (122), у каждого пункта свой переключатель и откат. Деинсталлятор (обычные и UWP-приложения, чистка хвостов реестра и папок), анализ диска через прямой доступ к MFT NTFS с поиском дубликатов по полному хешу, менеджер автозапуска по пяти механизмам с оценкой сэкономленных секунд, экспорт и возврат драйверов по классам, анализатор BSOD без WinDbg (Minidump и MEMORY.DMP, код ошибки, стек x64, подозрительный драйвер) и набор из 32 средств в 7 категориях с подсказками по 10 симптомам.",
+  "3z9wOpt_v1.2.1.exe (1.2.1, 14,6 МБ, Windows 10/11 x64, портативный). Программа не подписана — антивирусы могут давать ложные срабатывания, добавьте в исключения заранее; интерфейс китайский (есть английский README)."
+ ],
+ "g": [
+  "Скачайте 3z9wOpt_v1.2.1.exe со страницы релизов GitHub (3z9w/3z9wopt); при предупреждении антивируса добавьте файл в исключения.",
+  "Запустите exe — установка не требуется; при первом запуске посмотрите обзор с пятью проверками и оценкой здоровья.",
+  "Откройте «Очистка мусора», просмотрите группы и отметьте нужные цели (следы использования по умолчанию не отмечены).",
+  "Перейдите в «Оптимизатор системы», выберите базовый или глубокий пресет либо отдельные твики — каждый можно потом откатить.",
+  "Удалите ненужные программы через деинсталлятор с чисткой остатков; проверьте автозапуск и при желании экспортируйте драйверы.",
+  "Для диагностики откройте анализ диска, разбор BSOD (если есть дампы) и набор средств с 32 инструментами."
+ ],
+ "es": "3z9wOpt: a portable Windows 10/11 toolbox in a single ~15 MB exe (GPLv3) — 93 cleanup targets in 9 groups (including AI app caches and local LLM weights), 156 reversible system tweaks, 32 repair tools, an uninstaller that sweeps leftovers, NTFS MFT disk analysis, a startup manager, driver export, a BSOD analyzer; no install, network or telemetry",
+ "ef": [
+  "3z9wOpt (3z9w/3z9wopt) is an open-source (GPLv3) toolbox: A portable Windows cleaner and optimizer in a single 15 MB executable — a kit for cleaning, optimising, uninstalling apps, managing startup, analysing disk space, backing up drivers, decoding BSODs and reading hardware info. Windows 10 and 11, no installer, no telemetry, no account.",
+  "Features (per README): Overview — five checks (junk, startup, disk space, RAM, pending reboot), three next actions and a health score; Hardware info — direct CPUID/SMBIOS/WMI/DXGI reads: memory model, slot, frequency and channel, CPU cache and codename, motherboard, BIOS, GPU, report export. Cleanup — 9 groups, 93 targets: temp files, recycle bin, system caches (Windows Update, Delivery Optimization, Prefetch, DirectX shaders, thumbnails, fonts, search index, WinSxS temp, RDP, .NET), deep clean (WinSxS with /ResetBase, installer cache, Office sources, driver leftovers), logs and registry (WER, dumps, IIS logs, dead MuiCache/App Paths/SharedDLLs links, keys of uninstalled software, invalid COM registrations), browser caches, app caches (WPS, Office, Adobe, QQ/WeChat/DingTalk, Thunder, cloud drives, Steam, VS Code, JetBrains, Discord, Zoom and more), AI app caches (Doubao, Jianying, Kimi, Yuanbao, Tongyi, Ernie, Jimeng, ChatGPT, Claude, Cursor, Trae, DeepSeek, WorkBuddy and local LLM weights Ollama/LM Studio) and usage traces (Run box, address bar, Office recent documents). Optimizer — 156 tweaks in 7 categories (performance 44, privacy 35, appearance/Explorer 33, system settings 16, Edge 12, Windows Update 7, security 9), Basic (84) and Deep (122) presets, every item with its own switch and undo. An app uninstaller (desktop and UWP apps, leftover registry keys and folders), disk analysis reading the NTFS MFT directly with duplicates compared by full-content hash, a startup manager covering five mechanisms with seconds-saved estimates, driver export and reinstall by device class, a BSOD analyzer with no WinDbg (Minidump and MEMORY.DMP, bug check code, x64 stack, suspect driver) and a toolbox of 32 tools in 7 categories with guided troubleshooting for 10 symptoms.",
+  "3z9wOpt_v1.2.1.exe (1.2.1, 14.6 MB, Windows 10/11 x64, portable). The program is not code-signed, so antivirus tools may flag it as a false positive: whitelist it beforehand; Chinese UI (an English README is provided)."
+ ],
+ "eg": [
+  "Download 3z9wOpt_v1.2.1.exe from the GitHub releases page (3z9w/3z9wopt); if your antivirus complains, add the file to exclusions.",
+  "Run the exe — no installation; first look at the Overview with five checks and a health score.",
+  "Open Junk cleanup, review the groups and tick the targets you want (usage traces are unticked by default).",
+  "Go to System optimizer and choose the Basic or Deep preset or individual tweaks: each one can be reverted later.",
+  "Uninstall unwanted apps with the uninstaller and its leftover sweep; review startup items and optionally export drivers.",
+  "For diagnostics open Disk space, the BSOD analyzer (if dumps exist) and the Toolbox with 32 tools."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый x64",
+  "ram": "200 МБ (рекомендуется 512 МБ)",
+  "disk": "20 МБ свободного места",
+  "extra": "Портативный exe, установка не требуется; программа не подписана (возможны ложные срабатывания антивирусов); часть действий требует прав администратора; интерфейс китайский",
+  "cpuEn": "Any x86-64 compatible",
+  "ramEn": "200 MB (512 MB recommended)",
+  "diskEn": "20 MB free space",
+  "extraEn": "Portable exe, no installation; unsigned (antivirus false positives possible); some actions need admin rights; Chinese UI"
+ },
+ "shot": {"action": "keep"}
+},
+"957": {
+ "s": "Caption Trans: перевод субтитров видео с помощью ИИ-моделей с оптимизацией под японский (MIT по README) — поддерживает Google Gemini, OpenAI, DeepSeek и другие OpenAI-совместимые API; транскрибация японской речи с автоматическим ускорением на GPU NVIDIA в Windows и Apple Silicon в macOS; переносной zip для Windows x64",
+ "f": [
+  "Caption Trans (cddqssc/Caption-Trans) — «Caption Translator: use AI large language models to translate video subtitles. Especially optimized for Japanese». Написано на Flutter; выпускается для Windows (x64) и macOS (Apple Silicon).",
+  "Что умеет (по README): перевод видео-субтитров через большие языковые модели — поддерживаются Google Gemini, OpenAI, DeepSeek и любые сервисы с OpenAI-совместимым API; транскрибация (распознавание речи в текст) особенно оптимизирована под японский язык. Ускорение на GPU: в Windows при наличии видеокарты NVIDIA включается автоматически, в macOS — на чипах Apple. Автор рекомендует для перевода модель gemini flash lite как быструю, качественную и недорогую, способную работать и с чувствительным содержимым. Нужен собственный API-ключ выбранного провайдера и интернет; файлы субтитров и видео обрабатываются на вашей машине.",
+  "caption_trans-windows-x64.zip (1.1.3, 27 МБ, Windows 10/11 x64, портативная сборка). Права администратора не нужны; интерфейс китайский (README на английском и китайском); по заявлению README лицензия MIT."
+ ],
+ "g": [
+  "Скачайте caption_trans-windows-x64.zip со страницы релизов GitHub (cddqssc/Caption-Trans) и распакуйте в удобную папку.",
+  "Запустите caption_trans.exe.",
+  "В настройках укажите провайдера (Google Gemini, OpenAI, DeepSeek или свой OpenAI-совместимый адрес) и вставьте API-ключ.",
+  "Выберите модель перевода — автор советует gemini flash lite.",
+  "Загрузите видео или субтитры: выполните транскрибацию японской речи (при NVIDIA-видеокарте GPU-ускорение включится само) и запустите перевод.",
+  "Проверьте результат и сохраните переведённые субтитры рядом с видео."
+ ],
+ "es": "Caption Trans: AI-powered video subtitle translation optimised for Japanese (MIT per README) — supports Google Gemini, OpenAI, DeepSeek and other OpenAI-compatible APIs; Japanese speech transcription with automatic GPU acceleration on NVIDIA cards in Windows and Apple Silicon on macOS; portable zip for Windows x64",
+ "ef": [
+  "Caption Trans (cddqssc/Caption-Trans) — Caption Translator: use AI large language models to translate video subtitles. Especially optimized for Japanese. Built with Flutter; released for Windows (x64) and macOS (Apple Silicon).",
+  "What it does (per README): translates video subtitles through large language models — Google Gemini, OpenAI, DeepSeek and any OpenAI-compatible API services are supported; transcription (speech to text) is especially optimized for Japanese. GPU acceleration: on Windows it turns on automatically with an NVIDIA graphics card, on macOS on Apple chips. The author recommends the gemini flash lite model for translation as fast, good quality, affordable and able to translate some sensitive content. You need your own API key from the chosen provider and internet access; subtitle and video files are processed on your machine.",
+  "caption_trans-windows-x64.zip (1.1.3, 27 MB, Windows 10/11 x64, portable build). No admin rights needed; Chinese UI (README in English and Chinese); MIT licence stated in the README."
+ ],
+ "eg": [
+  "Download caption_trans-windows-x64.zip from the GitHub releases page (cddqssc/Caption-Trans) and unpack it into a folder.",
+  "Run caption_trans.exe.",
+  "In Settings pick the provider (Google Gemini, OpenAI, DeepSeek or your own OpenAI-compatible endpoint) and paste the API key.",
+  "Choose the translation model: the author recommends gemini flash lite.",
+  "Load a video or subtitles: transcribe the Japanese speech (with an NVIDIA GPU acceleration turns on automatically) and start the translation.",
+  "Review the output and save the translated subtitles next to the video."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также macOS Apple Silicon)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый x64 (GPU NVIDIA ускоряет транскрибацию)",
+  "ram": "1 ГБ (рекомендуется 2 ГБ)",
+  "disk": "500 МБ свободного места + место под видео и субтитры",
+  "extra": "API-ключ Google Gemini, OpenAI, DeepSeek или совместимого сервиса; интернет; права администратора не нужны; интерфейс китайский",
+  "cpuEn": "Any x86-64 compatible (an NVIDIA GPU accelerates transcription)",
+  "ramEn": "1 GB (2 GB recommended)",
+  "diskEn": "500 MB free space + room for video and subtitles",
+  "extraEn": "An API key for Google Gemini, OpenAI, DeepSeek or a compatible service; internet; no admin rights needed; Chinese UI"
+ },
+ "shot": {"action": "keep"}
+},
+"958": {
+ "s": "Linker: прокси-клиент нового поколения для людей и ИИ-агентов (GPL-3.0) — десктоп-приложение, CLI, локальный HTTP API и MCP-сервер; живые соединения и разбор маршрутов («почему эта линия»), маршрутизация по приложениям и сайтам, скорости и страны выхода, шлюз для LAN-устройств, импорт подписок Clash/sing-box/Surge, VLESS REALITY, VMess, Trojan, Hysteria2, TUIC, Shadowsocks; интерфейс на русском",
+ "f": [
+  "Linker (chenhg5/linker) — открытый проект (GPL-3.0): «Your network, with clear control. A proxy client for people and agents. Desktop app · CLI · Local API · MCP». Настольное приложение для Windows, macOS и Linux с единым прокси-движком для ручного управления и автоматизации агентами; интерфейс на английском, упрощённом и традиционном китайском, русском и персидском языках (следует системе или выбирается в настройках).",
+  "Возможности (по README): видимость сети — живые соединения и приложения, состояние сети, объяснение, какое правило и узел использованы запросом, журналы ядра и Linker; маршрутизация — приложения и сайты через конкретный узел, страну, самую быструю линию, DIRECT или REJECT, режимы Rule/Global/Direct; измеримые результаты — фактическая страна и город выхода узла, автоматические маршруты по реальной скорости скачивания, а не только по задержке; дополнительные локальные порты (listeners) с собственными таблицами подправил; шлюз для устройств LAN — телефоны, ТВ и консоли с этим ПК как шлюзом и DNS идут через Linker, весь TCP и UDP; импорт своих конфигураций — ссылки, подписки (base64, Clash и sing-box JSON), конфигурации Clash/mihomo, профили Surge (.conf); помощь агентам — тот же движок через CLI, локальный HTTP API, MCP-сервер и установочный навык, структурированный вывод и dry-run; отдельные профили браузера (расширение Dia/Chromium). Протоколы: VLESS (REALITY/Vision), VMess, Shadowsocks (включая 2022 и плагины), Trojan, Hysteria2, TUIC, Mieru, SOCKS5 и HTTP(S). Сборки проверяются через GitHub attestation, в релизах есть SHA256SUMS.",
+  "Linker_v0.7.24_windows_amd64.exe (0.7.24, 60,4 МБ, Windows x64 — настольное приложение одним файлом; нужен Microsoft WebView2, который есть в Windows 11 и большинстве установок Windows 10). Данные — в %AppData%\\linker; окно можно закрыть, демон продолжит работу; сборки Windows могут быть без подписи; нужны свои узлы или подписка."
+ ],
+ "g": [
+  "Скачайте Linker_v0.7.24_windows_amd64.exe со страницы релизов GitHub (chenhg5/linker) и при желании сверьте контрольную сумму из SHA256SUMS.",
+  "Запустите файл — при первом старте трёхшаговый мастер поможет импортировать линии (в том числе перенос из Surge/Clash), проверить их и выбрать линию.",
+  "Импортируйте ссылку на узел или подписку и включите системный прокси; для маршрутизации по приложениям и сайтам используйте режим Rule.",
+  "Откройте разделы Apps и Sites, чтобы задать, как подключаются отдельные приложения и сайты, и проверьте результат в живых соединениях и диагностике сети.",
+  "Для LAN-устройств включите режим шлюза и укажите этот компьютер как шлюз и DNS на телефонах, ТВ и консолях.",
+  "Подключите ИИ-агента: linker skill install и claude mcp add linker -- linker mcp либо другой MCP-клиент с командой linker mcp."
+ ],
+ "es": "Linker: a next-generation proxy client for people and AI agents (GPL-3.0) — desktop app, CLI, local HTTP API and MCP server; live connections and route explanations (why this line), per-app and per-site routing, speeds and exit countries, a LAN gateway, import of Clash/sing-box/Surge subscriptions, VLESS REALITY, VMess, Trojan, Hysteria2, TUIC, Shadowsocks; Russian UI",
+ "ef": [
+  "Linker (chenhg5/linker) is an open-source (GPL-3.0) project: Your network, with clear control. A proxy client for people and agents. Desktop app, CLI, Local API, MCP. A desktop app for Windows, macOS and Linux with one proxy engine for manual control and agent automation; the interface speaks English, Simplified and Traditional Chinese, Russian and Persian (following the system or chosen in Settings).",
+  "Features (per README): see your network — live traffic and app connections, network health, which rule and node a request uses, core and Linker logs; choose how traffic travels — route apps and sites through a specific node, a country, the fastest line, DIRECT or REJECT, in Rule, Global or Direct mode; use measured results — a node's actual exit country and city, automatic routes by real download speed rather than latency alone; extra local proxy ports (listeners) each with its own sub-rule table; a gateway for LAN devices — phones, TVs and consoles that set this PC as gateway and DNS go through Linker for all TCP and UDP; bring your own configuration — share links, subscriptions (base64, Clash and sing-box JSON), Clash/mihomo configs, Surge profiles (.conf); let an agent help — the same engine via CLI, local HTTP API, MCP server and an installable skill, with structured output and dry-run; separate browser profiles via an optional Dia/Chromium extension. Protocols: VLESS (REALITY/Vision), VMess, Shadowsocks (including 2022 and plugins), Trojan, Hysteria2, TUIC, Mieru, SOCKS5 and HTTP(S). Builds are verifiable via GitHub attestation and SHA256SUMS is published with every release.",
+  "Linker_v0.7.24_windows_amd64.exe (0.7.24, 60.4 MB, Windows x64 — the desktop app as a single file; needs Microsoft WebView2, present on Windows 11 and most Windows 10 installs). Data lives in %AppData%\\linker; closing the window leaves the daemon running; Windows builds may be unsigned; you need your own nodes or subscription."
+ ],
+ "eg": [
+  "Download Linker_v0.7.24_windows_amd64.exe from the GitHub releases page (chenhg5/linker) and optionally verify the checksum from SHA256SUMS.",
+  "Run the file: on first start a three-step guide helps import lines (including migration from Surge or Clash), check them and pick a line.",
+  "Import a node link or subscription and enable the system proxy; use Rule mode for per-app and per-site routing.",
+  "Open Apps and Sites to decide how individual apps and sites connect, then check live connections and network diagnostics.",
+  "For LAN devices enable gateway mode and point phones, TVs and consoles at this PC as gateway and DNS.",
+  "Connect an AI agent: linker skill install and claude mcp add linker -- linker mcp, or any other MCP client with linker mcp."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; есть ARM64-сборка)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый x64",
+  "ram": "300 МБ (рекомендуется 512 МБ)",
+  "disk": "150 МБ свободного места",
+  "extra": "Microsoft WebView2; собственные узлы или подписка; сборки могут быть без подписи; интерфейс на русском, английском, китайском и персидском",
+  "cpuEn": "Any x86-64 compatible",
+  "ramEn": "300 MB (512 MB recommended)",
+  "diskEn": "150 MB free space",
+  "extraEn": "Microsoft WebView2; your own nodes or subscription; builds may be unsigned; UI in Russian, English, Chinese and Persian"
+ },
+ "shot": {"action": "keep"}
+}
+}

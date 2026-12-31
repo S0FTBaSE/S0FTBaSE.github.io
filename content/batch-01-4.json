@@ -1,0 +1,1127 @@
+{
+"122": {
+ "s": "Профессиональные виртуальные машины: производительность, снимки, сеть и USB-проброс",
+ "f": [
+  "VMware Workstation Pro 26H1u1 — профессиональная система виртуализации для запуска нескольких операционных систем одновременно (Windows, Linux, ESXi, дилерский автософт) с высокой производительностью и отказоустойчивостью. Поддерживает снимки состояния, клонирование, вложенную виртуализацию, шифрование ВМ и GPU-ускорение.",
+  "Workstation Pro умеет работать с USB-устройствами (диагностические адаптеры OpenPort, VCM II, J2534), сетевыми режимами NAT/Bridged/Host-only, общими папками и буфером обмена. Версия 26H1u1 оптимизирована под Windows 11 и современные процессоры, включая гибридные Intel Core Ultra и AMD Ryzen.",
+  "Программа платная, но с 2024 года бесплатна для личного использования. Для диагноста это идеальный вариант для запуска ODIS, Techstream, Xentry и IDS в отдельных виртуальных машинах; требует включённой виртуализации VT-x/AMD-V и 16+ ГБ ОЗУ для комфортной работы."
+ ],
+ "g": [
+  "Скачайте установщик VMware Workstation Pro 26H1u1 и установите его от имени администратора, перезагрузите ПК.",
+  "При первом запуске примите условия и введите ключ (или выберите бесплатную личную лицензию).",
+  "Нажмите «Create a New Virtual Machine», выберите ISO-образ и тип ОС (Windows/Linux), задайте имя и папку.",
+  "Укажите объём ОЗУ (4–8 ГБ), количество ядер (2–4) и размер диска (60+ ГБ, разбивка на файлы).",
+  "В «Settings → USB» включите USB 3.1, в «Network Adapter» выберите Bridged для сети авто.",
+  "Запустите ВМ и установите гостевую ОС; затем установите «VMware Tools» (VM → Install VMware Tools).",
+  "Для адаптера вставьте его в ПК и выберите в меню «VM → Removable Devices → [устройство] → Connect (Disconnect from Host)»."
+ ],
+ "es": "Professional virtual machines: performance, snapshots, networking and USB passthrough",
+ "ef": [
+  "VMware Workstation Pro 26H1u1 is a professional virtualisation platform for running multiple OSes at once (Windows, Linux, ESXi, dealer software) with high performance and resilience. It supports snapshots, cloning, nested virtualisation, VM encryption and GPU acceleration.",
+  "Workstation Pro handles USB devices (diagnostic adapters OpenPort, VCM II, J2534), NAT/Bridged/Host-only networking, shared folders and clipboard. Version 26H1u1 is optimised for Windows 11 and modern CPUs including hybrid Intel Core Ultra and AMD Ryzen.",
+  "The program is commercial but free for personal use since 2024. For a diagnostician it is ideal for running ODIS, Techstream, Xentry and IDS in separate VMs; it needs VT-x/AMD-V enabled and 16+ GB RAM for comfortable use."
+ ],
+ "eg": [
+  "Download the VMware Workstation Pro 26H1u1 installer, install as administrator and reboot.",
+  "On first launch accept the terms and enter the key (or choose the free personal licence).",
+  "Press Create a New Virtual Machine, pick the ISO and OS type (Windows/Linux), set name and folder.",
+  "Assign RAM (4–8 GB), cores (2–4) and disk size (60+ GB, split into files).",
+  "In Settings → USB enable USB 3.1; in Network Adapter choose Bridged for the car network.",
+  "Start the VM and install the guest OS; then install VMware Tools (VM → Install VMware Tools).",
+  "For an adapter plug it into the PC and use VM → Removable Devices → [device] → Connect (Disconnect from Host)."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (64-bit)",
+  "bit": "x64",
+  "cpu": "64-битный с VT-x/AMD-V (включено в BIOS), 4 ядра и выше",
+  "ram": "8 ГБ (рекомендуется 16–32 ГБ под ВМ)",
+  "disk": "1 ГБ для программы + 60+ ГБ на виртуальную машину",
+  "extra": "Права администратора; включённая аппаратная виртуализация; Visual C++ 2015-2022",
+  "cpuEn": "64-bit with VT-x/AMD-V (enabled in BIOS), 4 cores or more",
+  "ramEn": "8 GB (16–32 GB recommended for VMs)",
+  "diskEn": "1 GB for the app + 60+ GB per VM",
+  "extraEn": "Administrator rights; hardware virtualisation enabled; Visual C++ 2015-2022"
+ },
+ "shot": {"action": "keep"}
+},
+"123": {
+ "s": "Резервное копирование, клонирование дисков и восстановление системы на случай сбоя",
+ "f": [
+  "AOMEI Backupper / Macrium Reflect 8.1 — программы для резервного копирования, клонирования и восстановления Windows. Они создают полные, инкрементальные и дифференциальные образы системы и разделов, клонируют диск на SSD/HDD, восстанавливают отдельные файлы из образа и загружают систему с аварийного носителя.",
+  "Обе программы поддерживают создание загрузочного WinPE/Linux-носителя (CD/USB), планировщик задач по расписанию, проверку целостности образов, шифрование и сжатие. Macrium Reflect славится быстрым восстановлением и надёжным «Rescue Media», AOMEI — простым интерфейсом и бесплатной лицензией с базовыми функциями.",
+  "Это обязательный инструмент перед обновлением Windows, установкой драйверов диагностического софта, шифрованием диска и заменой HDD на SSD. Работает на Windows 7–11 x86/x64, требует места на внешнем диске под образы (рекомендуется 1–2 копии)."
+ ],
+ "g": [
+  "Установите AOMEI Backupper (Standard/Pro) или Macrium Reflect Free и запустите от имени администратора.",
+  "Создайте загрузочный носитель: Backupper → «Утилиты → Создать загрузочный диск»; Reflect → «Other Tasks → Create Rescue Media».",
+  "Подключите внешний диск/флешку с достаточным местом для образа (50–200 ГБ).",
+  "Выберите «Резервное копирование → Системный бэкап» (Backupper) или «Create an Image» → выберите диски (Reflect).",
+  "Укажите путь на внешнем диске, при желании включите сжатие (Normal/High) и шифрование.",
+  "Нажмите «Старт» и дождитесь окончания; проверьте образ кнопкой «Проверка» (Verify).",
+  "Для восстановления загрузитесь с аварийного носителя, выберите образ и диск-цель, нажмите «Восстановить»."
+ ],
+ "es": "System backup, disk cloning and recovery in case of failure",
+ "ef": [
+  "AOMEI Backupper / Macrium Reflect 8.1 are tools for Windows backup, cloning and recovery. They create full, incremental and differential images of the system and partitions, clone disks to SSD/HDD, restore single files from an image and boot into recovery media.",
+  "Both support bootable WinPE/Linux media (CD/USB), scheduling, image verification, encryption and compression. Macrium Reflect stands out for fast restore and reliable Rescue Media, AOMEI for a simple UI and a free basic licence.",
+  "This is a must-have before Windows updates, installing diagnostic drivers, disk encryption or moving HDD to SSD. Runs on Windows 7–11 x86/x64 and needs external storage for images (keep 1–2 copies)."
+ ],
+ "eg": [
+  "Install AOMEI Backupper (Standard/Pro) or Macrium Reflect Free and run it as administrator.",
+  "Create bootable media: Backupper → Utilities → Create Bootable Media; Reflect → Other Tasks → Create Rescue Media.",
+  "Connect an external drive/USB with enough space (50–200 GB).",
+  "Choose Backup → System Backup (Backupper) or Create an Image → select disks (Reflect).",
+  "Set the destination on the external drive and enable compression (Normal/High) and encryption if desired.",
+  "Press Start and wait; verify the image with the Verify button.",
+  "To restore boot from the rescue media, choose the image and target disk and press Restore."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "1 ГБ (рекомендуется 2 ГБ для WinPE)",
+  "disk": "300 МБ для программы + место под образы на внешнем диске",
+  "extra": "Права администратора; внешний HDD/SSD или флешка для бэкапов; пустой DVD/USB для загрузочного носителя",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "1 GB (2 GB recommended for WinPE)",
+  "diskEn": "300 MB for the app + external space for images",
+  "extraEn": "Administrator rights; external HDD/SSD or USB for backups; blank DVD/USB for rescue media"
+ },
+ "shot": {"action": "keep"}
+},
+"124": {
+ "s": "Удалённый доступ к рабочему столу, передача файлов и онлайн-поддержка",
+ "f": [
+  "TeamViewer 15.61 (QuickSupport / Full) — решение для удалённого доступа к рабочему столу, передачи файлов, онлайн-встреч и удалённого управления. QuickSupport запускается без установки и выдаёт ID/пароль для разового подключения, Full-версия работает постоянно и позволяет подключаться к другим ПК.",
+  "Программа поддерживает управление мышью/клавиатурой, обмен файлами и буфером, перезагрузку удалённого ПК, Wake-on-LAN, запись сеансов, несколько мониторов и шифрование AES. Есть режим онлайн-презентации и видеозвонков, а также мобильные приложения для управления с телефона.",
+  "TeamViewer удобен для помощи коллегам и владельцам диагностических ноутбуков: подключение через NAT, прокси и нестабильные сети. Бесплатен для личного использования; коммерческое использование требует лицензии. Работает на Windows 7–11 x86/x64."
+ ],
+ "g": [
+  "Скачайте TeamViewer QuickSupport (разовый доступ) или Full (постоянное использование) с официального сайта.",
+  "Запустите программу: в главном окне появятся «Ваш ID» и «Пароль».",
+  "Передайте ID и пароль партнёру (для разового сеанса) — он введёт их в окне «Управление удалённым компьютером».",
+  "Для подключения к другому ПК откройте Full-версию, введите ID партнёра и нажмите «Подключиться».",
+  "Подтвердите запрос на управление и согласитесь на доступ к экрану.",
+  "Для передачи файлов откройте «Передача файлов» в меню сеанса или перетащите файлы на удалённый экран.",
+  "Настройте безопасность: в Full-версии задайте пароль для неконтролируемого доступа и белую/чёрную списки в «Настройках → Безопасность»."
+ ],
+ "es": "Remote desktop access, file transfer and online support",
+ "ef": [
+  "TeamViewer 15.61 (QuickSupport / Full) is a remote desktop access, file transfer, online meeting and remote management solution. QuickSupport runs without installation and shows an ID/password for one-off access; the Full version runs permanently and can connect to other PCs.",
+  "The program supports mouse/keyboard control, file and clipboard exchange, remote reboot, Wake-on-LAN, session recording, multiple monitors and AES encryption. It includes online presentation/video calls and mobile apps.",
+  "TeamViewer helps colleagues and owners of diagnostic laptops: connections work through NAT, proxies and unstable networks. Free for personal use; commercial use needs a licence. Runs on Windows 7–11 x86/x64."
+ ],
+ "eg": [
+  "Download TeamViewer QuickSupport (one-off) or Full (permanent) from the official site.",
+  "Launch the app: the main window shows Your ID and Password.",
+  "Share ID and password with the partner (for a one-off session); they enter them in the Remote Control window.",
+  "To connect to another PC open the Full version, enter the partner ID and press Connect.",
+  "Accept the control request and allow screen access.",
+  "For file transfer open File Transfer in the session menu or drag files onto the remote screen.",
+  "Configure security: in Full set an unattended access password and white/black lists in Settings → Security."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "512 МБ (рекомендуется 1 ГБ)",
+  "disk": "100 МБ свободного места",
+  "extra": "Интернет; для входящих подключений — работающая служба TeamViewer; микрофон/камера для звонков (опционально)",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "512 MB (1 GB recommended)",
+  "diskEn": "100 MB free space",
+  "extraEn": "Internet; running TeamViewer service for incoming connections; mic/camera for calls (optional)"
+ },
+ "shot": {"action": "keep"}
+},
+"125": {
+ "s": "SSH-клиент, Telnet и терминал COM-порта для оборудования и серверов",
+ "f": [
+  "PuTTY 0.82 — бесплатный классический клиент для удалённого подключения по SSH, Telnet, Rlogin, Serial (COM-порт) и Raw. Он позволяет зайти на серверы, сетевые устройства, а также работать с диагностическим оборудованием через последовательный порт (VAG KKL, ELM327, программаторы, консоли Android).",
+  "В состав входят PuTTY, PuTTYgen (генерация ключей), Pageant (SSH-агент), PSFTP и PSCP (передача файлов). Поддерживается сохранение профилей сессий, логирование, копирование текста, настройка клавиш, таймаутов и прокси, а также подключение с ключами Ed25519/RSA.",
+  "Portable-версия (один exe) работает без установки на Windows 7–11 x86/x64 и хранит настройки в реестре или файле. Для работы с COM-портом достаточно указать номер порта, скорость (9600/38400/115200), чётность и управление потоком."
+ ],
+ "g": [
+  "Скачайте putty-0.82-installer.msi или portable putty.exe с официального сайта и запустите.",
+  "Для SSH-сессии: в Host Name введите IP/домен, Port 22, Connection type: SSH, нажмите Open.",
+  "При первом подключении примите отпечаток ключа, введите логин и пароль (пароль не отображается).",
+  "Для COM-порта: Connection type: Serial, в Serial line укажите COMx, Speed — скорость (например 115200), нажмите Open.",
+  "Сохраните профиль: введите имя в Saved Sessions и нажмите Save, чтобы не вводить параметры заново.",
+  "Для ключей сгенерируйте пару в PuTTYgen, сохраните private key и укажите его в Connection → SSH → Auth.",
+  "Включите логирование: Session → Logging → All session output, чтобы сохранить вывод терминала в файл."
+ ],
+ "es": "SSH client, Telnet and COM port terminal for hardware and servers",
+ "ef": [
+  "PuTTY 0.82 is a free classic client for remote connections over SSH, Telnet, Rlogin, Serial (COM port) and Raw. It connects to servers and network devices and works with diagnostic hardware via a serial port (VAG KKL, ELM327, programmers, Android consoles).",
+  "The package includes PuTTY, PuTTYgen (key generation), Pageant (SSH agent), PSFTP and PSCP (file transfer). It supports saved sessions, logging, copy, key/timeout/proxy settings and Ed25519/RSA keys.",
+  "The portable build (single exe) runs without installation on Windows 7–11 x86/x64 and stores settings in the registry or a file. For COM work just set port number, speed (9600/38400/115200), parity and flow control."
+ ],
+ "eg": [
+  "Download putty-0.82-installer.msi or portable putty.exe from the official site and run it.",
+  "For SSH: enter Host Name (IP/domain), Port 22, Connection type: SSH and press Open.",
+  "Accept the host key fingerprint on first connect, enter login and password.",
+  "For COM: Connection type: Serial, set Serial line to COMx and Speed (e.g. 115200), press Open.",
+  "Save the profile: type a name in Saved Sessions and press Save.",
+  "For keys generate a pair in PuTTYgen, save the private key and select it in Connection → SSH → Auth.",
+  "Enable logging: Session → Logging → All session output to keep terminal output in a file."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ",
+  "disk": "10 МБ свободного места",
+  "extra": "Дополнительных компонентов не требуется; для COM-порта — установленный драйвер USB-UART; интернет/сеть для SSH",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB",
+  "diskEn": "10 MB free space",
+  "extraEn": "No extra components; USB-UART driver for COM ports; network/internet for SSH"
+ },
+ "shot": {"action": "keep"}
+},
+"126": {
+ "s": "Двухпанельный FTP/SFTP-клиент с очередью передач, докачкой и синхронизацией",
+ "f": [
+  "FileZilla Client 3.72.1 — популярный бесплатный FTP- и SFTP-клиент с удобным двухпанельным интерфейсом: слева локальные файлы, справа удалённый сервер. Он поддерживает FTP/FTPS (TLS) и SFTP (SSH), перетаскивание файлов, очередь передач с докачкой, ограничение скорости и синхронизацию каталогов.",
+  "Программа умеет сравнивать папки по размеру/дате, фильтровать файлы, сохранять закладки сайтов и пароли в защищённом хранилище, работает через прокси и с большими файлами. Есть мастер настройки подключения и журнал передач с диагностикой ошибок.",
+  "FileZilla Client работает на Windows 7–11 x86/x64 и на Linux/macOS, поддерживает IPv6 и Unicode-имена. Удобен для загрузки обновлений каталога на хостинг, обмена большими файлами и автоматизации через командную строку."
+ ],
+ "g": [
+  "Скачайте FileZilla Client 3.72.1 (Windows x64) с официального сайта и установите (или используйте portable).",
+  "Откройте «Файл → Менеджер сайтов → Новый сайт», задайте имя, протокол FTP/SFTP, хост, порт, тип входа и пароль.",
+  "Нажмите «Соединиться»: слева появится локальная папка, справа — каталог на сервере.",
+  "Откройте нужные папки (локально — Ctrl+L для пути, на сервере — двойной клик).",
+  "Перетащите файлы из левой панели в правую; в очереди внизу следите за статусом передач.",
+  "Для обновления сайта включите сравнение: «Вид → Сравнить панели по размеру/времени» и перенесите изменённые файлы.",
+  "В «Правка → Настройки → Передачи» настройте количество одновременных передач, лимит скорости и таймаут."
+ ],
+ "es": "Dual-pane FTP/SFTP client with transfer queue, resume and synchronisation",
+ "ef": [
+  "FileZilla Client 3.72.1 is a popular FTP and SFTP client with a convenient dual-pane interface: local files on the left, remote server on the right. It supports FTP/FTPS (TLS) and SFTP (SSH), drag-and-drop, a transfer queue with resume, speed limits and directory synchronisation.",
+  "The program compares folders by size/date, filters files, stores site bookmarks and passwords in a secure store, works through proxies and handles large files. It includes a connection wizard and a transfer log with error diagnostics.",
+  "FileZilla Client runs on Windows 7–11 x86/x64 and Linux/macOS, supports IPv6 and Unicode names. It is handy for uploading catalog updates to hosting, exchanging large files and CLI automation."
+ ],
+ "eg": [
+  "Download FileZilla Client 3.72.1 (Windows x64) from the official site and install it (or use portable).",
+  "Open File → Site Manager → New site, set name, protocol FTP/SFTP, host, port, logon type and password.",
+  "Press Connect: local folder appears on the left, the server directory on the right.",
+  "Open the required folders (Ctrl+L for local path, double-click on the server).",
+  "Drag files from the left pane to the right; watch transfer status in the queue at the bottom.",
+  "For site updates enable View → Compare panes by size/time and move changed files.",
+  "In Edit → Settings → Transfers tune simultaneous transfers, speed limit and timeout."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ",
+  "disk": "50 МБ свободного места",
+  "extra": "Интернет; учётные данные FTP/SFTP-сервера; плагин FileZilla не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB",
+  "diskEn": "50 MB free space",
+  "extraEn": "Internet; FTP/SFTP server credentials; no plugins required"
+ },
+ "shot": {"action": "keep"}
+},
+"127": {
+ "s": "SFTP/FTP-клиент с двухпанельным Norton-интерфейсом и синхронизацией",
+ "f": [
+  "WinSCP 6.3.6 — свободный графический SFTP- и FTP-клиент для Windows с двухпанельным интерфейсом в стиле Norton Commander. Он поддерживает SFTP (SSH), FTP/FTPS, SCP, WebDAV и S3, шифрование, работу с ключами PuTTY/OpenSSH и хранилище паролей.",
+  "WinSCP умеет синхронизировать каталоги по расписанию, редактировать файлы на сервере во внешнем редакторе, выполнять скрипты и команды по SSH, сравнивать папки и строить очередь передач. Есть Commander- и Explorer-режимы интерфейса, а также режим «две панели» с локальным и удалённым каталогами.",
+  "Программа бесплатна (GPL), работает на Windows 7–11 x86/x64, поддерживает portable-режим с флешки и командную строку для автоматизации загрузок. Особенно удобна для администрирования Linux-серверов и веб-хостинга."
+ ],
+ "g": [
+  "Скачайте WinSCP 6.3.6 (Installer или Portable) с официального сайта и установите/распакуйте.",
+  "Запустите WinSCP, в окне «Новое соединение» выберите протокол SFTP или FTP, введите хост, порт, логин и пароль/ключ.",
+  "Нажмите «Сохранить» и «Войти»; при первом подключении примите SSH-ключ сервера.",
+  "В двухпанельном режиме слева локальный диск, справа сервер; перетаскивайте файлы для передачи.",
+  "Для синхронизации: «Команды → Синхронизировать», выберите «Локально → Удалённо» и нажмите «OK».",
+  "Для редактирования удалённого файла нажмите F4 — он откроется во внешнем редакторе и сохранится автоматически.",
+  "Для автоматизации используйте меню «Сессии → Генератор кода» и вставьте команду winSCP.com /script в планировщик."
+ ],
+ "es": "SFTP/FTP client with a two-pane Norton interface and synchronisation",
+ "ef": [
+  "WinSCP 6.3.6 is a free graphical SFTP and FTP client for Windows with a Norton Commander-style two-pane interface. It supports SFTP (SSH), FTP/FTPS, SCP, WebDAV and S3, encryption, PuTTY/OpenSSH keys and a password store.",
+  "WinSCP can synchronise directories on a schedule, edit remote files in an external editor, run SSH commands/scripts, compare folders and queue transfers. It offers Commander and Explorer UI modes plus a two-pane local/remote view.",
+  "The program is free (GPL), runs on Windows 7–11 x86/x64, supports portable USB mode and CLI automation. Especially handy for managing Linux servers and web hosting."
+ ],
+ "eg": [
+  "Download WinSCP 6.3.6 (Installer or Portable) from the official site and install/unpack it.",
+  "Launch WinSCP, in New Session pick SFTP or FTP, enter host, port, login and password/key.",
+  "Press Save and Login; accept the server SSH key on first connection.",
+  "In two-pane mode the local disk is left, the server right; drag files to transfer.",
+  "To sync: Commands → Synchronize, choose Local → Remote and press OK.",
+  "To edit a remote file press F4 — it opens in the external editor and saves back automatically.",
+  "For automation use Session → Generate Session URL/Code and add winSCP.com /script to Task Scheduler."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ",
+  "disk": "50 МБ свободного места",
+  "extra": "Интернет; .NET Framework 4.x (для расширения .NET); учётные данные сервера",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB",
+  "diskEn": "50 MB free space",
+  "extraEn": "Internet; .NET Framework 4.x (for the .NET assembly); server credentials"
+ },
+ "shot": {"action": "keep"}
+},
+"128": {
+ "s": "Быстрый просмотр фото, схем и сканов с конвертацией и пакетной обработкой",
+ "f": [
+  "IrfanView 4.70 — компактный и сверхбыстрый просмотрщик графических файлов, который открывает JPG, PNG, GIF, BMP, TIFF, WebP, RAW (частично) и десятки других форматов. В нём есть режим слайд-шоу, масштабирование и поворот, просмотр EXIF/метаданных, палитра цветов и полноэкранный режим.",
+  "Помимо просмотра, IrfanView умеет пакетно конвертировать и переименовывать файлы, изменять размер, обрезать, добавлять водяные знаки, создавать PDF и скриншоты, обрабатывать сканы (автоуровни, резкость), а также просматривать многостраничные TIFF и PANO. Плагины расширяют набор форматов и инструментов.",
+  "Программа бесплатна для личного использования, весит около 4 МБ, работает на Windows 7–11 x86/x64 и поддерживает русский интерфейс. Идеальна для быстрого просмотра схем, фотографий вскрытых блоков, скриншотов и подготовки изображений для инструкций."
+ ],
+ "g": [
+  "Скачайте IrfanView 4.70 (64-bit) и плагины с официального сайта; установите оба пакета.",
+  "Запустите IrfanView, ассоциируйте нужные форматы (при желании — только для текущего пользователя).",
+  "Откройте изображение: Файл → Открыть (Ctrl+O) или перетащите файлы в окно.",
+  "Листайте каталог стрелками/колесом, поворачивайте клавишами Shift+L/R, масштабируйте +/-.",
+  "Для пакетной конвертации: Файл → Пакетная конвертация, добавьте файлы, выберите формат, размер и папку вывода.",
+  "Для создания PDF: Файл → Экспорт в PDF или «Пакетная обработка» → формат PDF.",
+  "Для сканов: Изображение → Автоуровни/Обесцвечивание; сохраняйте копию (Файл → Сохранить как), не перезаписывая оригинал."
+ ],
+ "es": "Fast viewing of photos, diagrams and scans with conversion and batch processing",
+ "ef": [
+  "IrfanView 4.70 is a compact ultra-fast image viewer that opens JPG, PNG, GIF, BMP, TIFF, WebP, RAW (partial) and dozens of other formats. It has slideshow, zoom and rotate, EXIF/metadata display, colour picker and fullscreen mode.",
+  "Besides viewing, IrfanView batch-converts and renames files, resizes, crops, adds watermarks, creates PDFs and screenshots, processes scans (auto levels, sharpening) and views multi-page TIFF and PANO. Plugins extend formats and tools.",
+  "The program is free for personal use, weighs about 4 MB, runs on Windows 7–11 x86/x64 and has a Russian UI. Ideal for quickly viewing wiring diagrams, ECU photos, screenshots and preparing images for instructions."
+ ],
+ "eg": [
+  "Download IrfanView 4.70 (64-bit) and Plugins from the official site and install both.",
+  "Launch IrfanView and associate the needed formats (optionally per user).",
+  "Open an image: File → Open (Ctrl+O) or drag files into the window.",
+  "Browse the folder with arrows/wheel, rotate with Shift+L/R, zoom with +/-.",
+  "For batch conversion: File → Batch Conversion, add files, choose format, size and output folder.",
+  "To make a PDF: File → Export to PDF or Batch Processing → PDF format.",
+  "For scans: Image → Auto Adjust Levels/Desaturate; save a copy (File → Save As) without overwriting the original."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ",
+  "disk": "30 МБ свободного места",
+  "extra": "Пакет IrfanView PlugIns для дополнительных форматов (HEIC, RAW, PDF и др.); дополнительных библиотек не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB",
+  "diskEn": "30 MB free space",
+  "extraEn": "IrfanView PlugIns pack for extra formats (HEIC, RAW, PDF etc.); no extra libraries"
+ },
+ "shot": {"action": "keep"}
+},
+"129": {
+ "s": "Сверхлёгкий PDF-ридер с мгновенным открытием и вкладками",
+ "f": [
+  "SumatraPDF 3.5.2 — минималистичная программа для мгновенного открытия и чтения PDF, EPUB, MOBI, DjVu, XPS, CBZ/CBR и CHM. Она запускается за доли секунды, не нагружает систему, поддерживает вкладки, поиск по тексту, оглавление и масштабирование.",
+  "В читалке есть режим презентации, инвертированные цвета (тёмный фон), поворот страниц, закладки, печать и копирование текста, а также поддержка ссылок и встроенных шрифтов. Есть портативная версия, работающая с флешки без установки.",
+  "SumatraPDF бесплатна, имеет открытый исходный код и работает на Windows 7–11 x86/x64. Это лучший выбор для быстрого чтения многотомных руководств, электросхем и документации на слабых ноутбуках и диагностических ПК."
+ ],
+ "g": [
+  "Скачайте SumatraPDF 3.5.2 (installer или portable x64) с официального сайта и установите/распакуйте.",
+  "Откройте файл: Файл → Открыть или перетащите PDF/DjVu/EPUB в окно.",
+  "Включите вкладки: «Настройки → Параметры → Открывать документы во вкладках» и Ctrl+T для новой вкладки.",
+  "Для поиска нажмите Ctrl+F и введите слово; для перехода по оглавлению нажмите F12 (боковая панель).",
+  "Для чтения с тёмным фоном нажмите «Настройки → Цветовая гамма → Инверсия» или используйте режим презентации (F5).",
+  "Настройте масштаб по ширине страницы: Ctrl+0 / «Вид → По ширине страницы».",
+  "Для печати нажмите Ctrl+P; при необходимости задайте чётные/нечётные страницы."
+ ],
+ "es": "Ultra-light PDF reader with instant opening and tabs",
+ "ef": [
+  "SumatraPDF 3.5.2 is a minimalist viewer that opens PDF, EPUB, MOBI, DjVu, XPS, CBZ/CBR and CHM instantly. It launches in a fraction of a second, is light on the system and supports tabs, text search, bookmarks outline and zoom.",
+  "The reader has presentation mode, inverted colours (dark), page rotation, bookmarks, printing and text copy, plus links and embedded fonts. A portable build runs from USB with no installation.",
+  "SumatraPDF is free, open-source and runs on Windows 7–11 x86/x64. It is the best choice for reading multi-volume manuals, wiring diagrams and documentation on weak laptops and diagnostic PCs."
+ ],
+ "eg": [
+  "Download SumatraPDF 3.5.2 (installer or portable x64) from the official site and install/unpack it.",
+  "Open a file: File → Open or drag a PDF/DjVu/EPUB into the window.",
+  "Enable tabs: Settings → Options → Open documents in tabs and use Ctrl+T for a new tab.",
+  "Search with Ctrl+F; open the outline sidebar with F12.",
+  "For dark reading choose Settings → Colour scheme → Inverted or use presentation mode (F5).",
+  "Fit to page width via Ctrl+0 or View → Fit Page Width.",
+  "Print with Ctrl+P, choosing even/odd pages if needed."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ",
+  "disk": "20 МБ свободного места",
+  "extra": "Дополнительных компонентов не требуется; для CHM/EPUB/DjVu используется встроенная поддержка",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB",
+  "diskEn": "20 MB free space",
+  "extraEn": "No extra components; CHM/EPUB/DjVu are supported natively"
+ },
+ "shot": {"action": "keep"}
+},
+"130": {
+ "s": "Глубокая очистка Windows от кэшей, журналов, временных файлов и следов работы",
+ "f": [
+  "BleachBit 4.6.2 — бесплатная утилита с открытым кодом для очистки системы от временных файлов, кэша браузеров (Chrome, Firefox, Edge), журналов, корзины, недавних документов, кэша Java/Python, обновлений и других следов работы. Перед удалением показывает предварительный список и объём.",
+  "Помимо очистки, BleachBit умеет безопасно перезаписывать свободное место (Shred), очищать отдельные папки и файлы, а также работать в командной строке для автоматизации. Есть портативная версия и поддержка расширенных правил очистки для многих программ.",
+  "Утилита работает на Windows 7–11 x86/x64 и Linux, имеет русский интерфейс. Полезна для освобождения места и удаления следов перед передачей ПК; перед очисткой стоит посмотреть список очищаемых файлов и не снимать важные галочки."
+ ],
+ "g": [
+  "Скачайте BleachBit 4.6.2 (installer или portable) с официального сайта и запустите от имени администратора.",
+  "Нажмите «Предпросмотр» или отметьте разделы в левом дереве (System, Browsers, Applications) — справа появится объём к очистке.",
+  "Осторожно снимите галочки с нужных данных: например, пароли и автозаполнение браузеров, cookies активных сессий.",
+  "Нажмите «Очистить» и подтвердите действие; дождитесь завершения и просмотрите отчёт.",
+  "Для перезаписи свободного места: «Файл → Перезаписать свободное место» (Shred) — операция может занять время.",
+  "Для автоматизации создайте задачу: «Правка → Настройки → Очистить вручную/по расписанию» или запустите bleachbit.exe -c из планировщика.",
+  "Очищайте кэш браузеров при закрытых браузерах, чтобы файлы не были заблокированы."
+ ],
+ "es": "Deep Windows cleanup of caches, logs, temporary files and usage traces",
+ "ef": [
+  "BleachBit 4.6.2 is a free open-source tool for cleaning temporary files, browser caches (Chrome, Firefox, Edge), logs, the Recycle Bin, recent documents, Java/Python caches, updates and other traces. It previews the file list and size before deletion.",
+  "Besides cleaning, BleachBit can securely overwrite free space (Shred), wipe specific folders/files and run from the command line. A portable build and extended cleaning rules for many apps are included.",
+  "The tool runs on Windows 7–11 x86/x64 and Linux with a Russian UI. Useful to free space and remove traces before handing a PC over; review the preview list and untick items you want to keep."
+ ],
+ "eg": [
+  "Download BleachBit 4.6.2 (installer or portable) from the official site and run it as administrator.",
+  "Press Preview or tick sections in the tree (System, Browsers, Applications) — the size appears on the right.",
+  "Carefully untick data you need: browser passwords/autofill, cookies of active sessions.",
+  "Press Delete and confirm; wait for completion and check the report.",
+  "To overwrite free space use File → Shred Free Disk Space (may take a while).",
+  "For automation set schedules in Edit → Preferences or run bleachbit.exe -c from Task Scheduler.",
+  "Clean browser caches with browsers closed so files are not locked."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ",
+  "disk": "60 МБ свободного места",
+  "extra": "Права администратора для очистки системных и чужих профилей; Python не требуется (portable-сборка включает всё)",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB",
+  "diskEn": "60 MB free space",
+  "extraEn": "Administrator rights to clean system/other user profiles; no Python needed (portable build is self-contained)"
+ },
+ "shot": {"action": "keep"}
+},
+"131": {
+ "s": "Виртуальная локальная сеть между компьютерами через интернет без настройки роутера",
+ "f": [
+  "Radmin VPN 1.4.4642 — бесплатная программа для создания виртуальной локальной сети (VPN) между компьютерами через интернет. Она позволяет объединять ПК в одну сеть без публичного IP, проброса портов и настройки роутера — достаточно создать сеть (или присоединиться по имени и паролю).",
+  "Внутри виртуальной сети работают общие папки, Remote Desktop, Radmin, TeamViewer, игры, программы диагностики, передача файлов и сетевые приложения. Соединение защищено шифрованием, поддерживается до 50–100 узлов в сети (в зависимости от версии), а также подключение к серверу как к локальному.",
+  "Radmin VPN работает на Windows 7–11 x86/x64, не требует регистрации и настройки маршрутизатора, но оба ПК должны быть в интернете и запущена служба. Удобна для связи с удалёнными рабочими местами и коллегами в мастерской."
+ ],
+ "g": [
+  "Скачайте Radmin VPN с официального сайта и установите от имени администратора.",
+  "Запустите программу; на главной странице нажмите «Создать сеть» — задайте имя и пароль сети.",
+  "На других компьютерах запустите Radmin VPN, нажмите «Присоединиться к сети» и введите имя и пароль.",
+  "После подключения все участники появятся в списке с IP-адресами (обычно 26.x.x.x).",
+  "Проверьте связь: ping IP-адрес удалённого узла из командной строки.",
+  "Для доступа к ресурсам используйте сетевой IP: \\\\26.x.x.x\\c$ или Remote Desktop → mstsc → IP адрес.",
+  "Для безопасности используйте сеть только с доверенными участниками и следите за паролем сети."
+ ],
+ "es": "Virtual local network between computers over the internet without router setup",
+ "ef": [
+  "Radmin VPN 1.4.4642 is a free tool for creating a virtual LAN (VPN) between computers over the internet. It joins PCs into one network without a public IP, port forwarding or router setup — just create a network (or join by name and password).",
+  "Inside the virtual network shared folders, Remote Desktop, Radmin, TeamViewer, games, diagnostic tools, file transfer and networked apps work. Traffic is encrypted, up to 50–100 nodes are supported per network depending on version, and servers can be reached as local.",
+  "Radmin VPN runs on Windows 7–11 x86/x64, needs no registration or router configuration, but both PCs must have internet and the service running. Handy for connecting remote workstations and colleagues in a workshop."
+ ],
+ "eg": [
+  "Download Radmin VPN from the official site and install it as administrator.",
+  "Launch it and press Create Network — set a network name and password.",
+  "On other PCs launch Radmin VPN, press Join Network and enter the name and password.",
+  "After connecting all members appear in the list with IP addresses (usually 26.x.x.x).",
+  "Test connectivity: ping the remote IP from a command prompt.",
+  "Access resources via the network IP: \\\\26.x.x.x\\c$ or Remote Desktop → mstsc → IP address.",
+  "For security use the network only with trusted members and keep the network password safe."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ",
+  "disk": "50 МБ свободного места",
+  "extra": "Интернет на обоих компьютерах; права администратора для установки сетевого драйвера",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB",
+  "diskEn": "50 MB free space",
+  "extraEn": "Internet on both PCs; administrator rights to install the network driver"
+ },
+ "shot": {"action": "keep"}
+},
+"132": {
+ "s": "Удалённое использование USB-устройств и диагностических адаптеров через сеть",
+ "f": [
+  "USB Redirector Technician Edition 2.3 — утилита для перенаправления и совместного использования USB-устройств по сети. Она позволяет подключить USB-адаптер (J2534, VCM II, KESS, программатор) к удалённому компьютеру так, будто он вставлен локально — идеально для удалённой диагностики и работы через RDP.",
+  "Решение состоит из серверной части (на ПК с устройством) и клиентской (на ПК с программой): вы выбираете USB-устройство, делаете его доступным по сети, а на удалённой машине оно появляется как локальное USB-устройство с драйвером. Поддерживаются несколько устройств, авторизация и шифрование трафика.",
+  "Техническая редакция ориентирована на сервисные службы: удалённая помощь клиентам, диагностика через интернет, использование лицензионных ключей USB на виртуальных машинах. Работает на Windows 7–11 x86/x64; проброс стабилен при хорошем канале связи."
+ ],
+ "g": [
+  "Установите USB Redirector Technician Edition на ПК с USB-устройством (сервер) и на удалённый ПК (клиент).",
+  "На сервере запустите USB Redirector Server и найдите нужный адаптер в списке USB-устройств.",
+  "Нажмите «Share» (или включите общий доступ) и задайте пароль/права для удалённого подключения.",
+  "Убедитесь, что порт TCP 7575 (по умолчанию) открыт в брандмауэре или доступен через VPN/Radmin VPN.",
+  "На клиентском ПК запустите USB Redirector Client, введите IP сервера и пароль, нажмите «Connect».",
+  "После подключения устройство появится в Диспетчере устройств клиента как локальное USB — установите его драйвер при необходимости.",
+  "Запустите диагностическую программу на клиенте — адаптер будет работать как обычно."
+ ],
+ "es": "Remote use of USB devices and diagnostic adapters over the network",
+ "ef": [
+  "USB Redirector Technician Edition 2.3 redirects and shares USB devices over the network. It attaches a USB adapter (J2534, VCM II, KESS, programmer) to a remote PC as if plugged in locally — ideal for remote diagnostics and RDP work.",
+  "The solution has a server part (on the PC with the device) and a client part (on the PC with the software): share a USB device, and on the remote machine it appears as a local USB device with its driver. Multiple devices, authentication and traffic encryption are supported.",
+  "The Technician edition targets service companies: remote help for customers, diagnostics over the internet and USB licence keys in virtual machines. Runs on Windows 7–11 x86/x64; passthrough is stable on a good link."
+ ],
+ "eg": [
+  "Install USB Redirector Technician Edition on the PC with the USB device (server) and on the remote PC (client).",
+  "Start USB Redirector Server and locate the needed adapter in the USB device list.",
+  "Press Share and set a password/permissions for remote access.",
+  "Make sure TCP port 7575 (default) is open in the firewall or reachable via VPN/Radmin VPN.",
+  "On the client start USB Redirector Client, enter the server IP and password and press Connect.",
+  "The device now appears in Device Manager as a local USB device — install its driver if needed.",
+  "Launch your diagnostic software on the client — the adapter works as usual."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x86/x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "512 МБ",
+  "disk": "50 МБ свободного места",
+  "extra": "Сеть/VPN между ПК (Radmin VPN, прямой IP или проброс порта), права администратора, лицензия Technician Edition",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "512 MB",
+  "diskEn": "50 MB free space",
+  "extraEn": "Network/VPN between PCs (Radmin VPN, public IP or port forward), administrator rights, Technician Edition licence"
+ },
+ "shot": {"action": "keep"}
+},
+"133": {
+ "s": "Портативная версия VeraCrypt для шифрования контейнеров и флешек без установки",
+ "f": [
+  "VeraCrypt Portable 1.26.31 — портативная сборка VeraCrypt, которую можно запускать с флешки на любом ПК без установки. Она создаёт и подключает зашифрованные контейнеры и шифрует USB-накопители с помощью AES, Serpent, Twofish, Camellia и каскадов, поддерживая скрытые тома и ключевые файлы.",
+  "Портативный режим удобен для шифрования рабочей флешки с прошивками и документацией, контейнеров с базами клиентов и переноса данных между компьютерами без следов на чужой системе. После подключения контейнера создаётся виртуальный диск, доступный в Проводнике до отключения.",
+  "Как и полная версия, Portable работает на Windows 7–11 x86/x64. Для запуска нужны права администратора (для монтирования тома с буквой диска) и 64-битный/32-битный вариант файла под систему; на флешку рекомендуется положить оба exe."
+ ],
+ "g": [
+  "Распакуйте архив VeraCrypt Portable на флешку (в корень или папку VeraCrypt) — скопируйте VeraCrypt.exe и VeraCrypt-x86.exe.",
+  "На нужном компьютере запустите VeraCrypt.exe от имени администратора.",
+  "Для создания контейнера: «Создать том» → «Зашифрованный файл-контейнер», путь и размер.",
+  "Выберите алгоритм (AES-256) и хеш, задайте пароль (при желании — ключевые файлы).",
+  "Перемешайте мышь для энтропии, отформатируйте том (NTFS/exFAT/FAT) и завершите создание.",
+  "Подключите том: выберите файл, букву диска, введите пароль и нажмите «Подключить».",
+  "После работы нажмите «Отключить», затем безопасно извлеките флешку; в настройках включите «Не сохранять историю» для приватности."
+ ],
+ "es": "Portable VeraCrypt for encrypting containers and USB drives without installation",
+ "ef": [
+  "VeraCrypt Portable 1.26.31 is a portable build of VeraCrypt that runs from a USB stick on any PC without installation. It creates and mounts encrypted containers and encrypts USB drives using AES, Serpent, Twofish, Camellia and cascades, with hidden volumes and key files.",
+  "Portable mode is handy for encrypting a work USB with firmware and documents, containers with client databases and moving data between PCs without traces on a foreign system. A mounted container appears as a virtual drive until dismounted.",
+  "Like the full version, Portable runs on Windows 7–11 x86/x64. It needs administrator rights to mount a volume letter, and matching 32/64-bit executables; keep both exe files on the stick."
+ ],
+ "eg": [
+  "Unpack the VeraCrypt Portable archive onto the USB stick (root or a VeraCrypt folder) — copy VeraCrypt.exe and VeraCrypt-x86.exe.",
+  "On the target PC run VeraCrypt.exe as administrator.",
+  "To create a container: Create Volume → Encrypted file container, set path and size.",
+  "Choose the algorithm (AES-256) and hash, set a password (optionally key files).",
+  "Move the mouse for entropy, format the volume (NTFS/exFAT/FAT) and finish.",
+  "Mount the volume: pick the file and drive letter, enter the password and press Mount.",
+  "After work press Dismount, safely eject the stick; enable 'Don't save history' in settings for privacy."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "1 ГБ (рекомендуется 2 ГБ)",
+  "disk": "50 МБ свободного места на флешке",
+  "extra": "Права администратора для подключения томов; USB-флешка; ключевые файлы (опционально)",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "1 GB (2 GB recommended)",
+  "diskEn": "50 MB free space on the USB stick",
+  "extraEn": "Administrator rights to mount volumes; USB flash drive; key files (optional)"
+ },
+ "shot": {"action": "keep"}
+},
+"134": {
+ "s": "Расширенный системный монитор: дерево процессов, DLL, сеть и дескрипторы",
+ "f": [
+  "Process Explorer 17.06 — расширенный системный монитор от Microsoft (Sysinternals), показывающий подробную информацию о процессах, загруженных DLL, открытых файлах, ключах реестра, сетевых соединениях и производительности. Он заменяет и дополняет Диспетчер задач.",
+  "Утилита отображает дерево процессов с родителями, подписантами (Verified Signer), временем ЦП, объёмом памяти (Private/Working Set/GPU), а также позволяет искать, какой процесс держит файл или папку (Find Handle), убивать процессы, приостанавливать их, изменять приоритеты и проверять файлы на VirusTotal.",
+  "Process Explorer показывает графики CPU/памяти/диска/сети в реальном времени, системные сведения, а также позволяет настроить замену Диспетчера задач. Portable-версия не требует установки, работает на Windows 7–11 x86/x64; полезна при поиске зависших драйверов и блокирующих файлы процессов."
+ ],
+ "g": [
+  "Скачайте архив Process Explorer (Sysinternals) и распакуйте (или запустите procexp64.exe сразу).",
+  "Запустите procexp64.exe от имени администратора — откроется дерево процессов с цветовой индикацией.",
+  "Нажмите Ctrl+F, введите имя файла или папки (например, «EDIABAS») — программа покажет процесс, который их использует.",
+  "Дважды кликните по процессу, чтобы открыть свойства: вкладки Image, Performance, TCP/IP, Strings, .NET, Environment.",
+  "Для проверки файла на VirusTotal нажмите «Options → VirusTotal.com → Check VirusTotal.com».",
+  "Для настройки графика нажмите Ctrl+I (System Information) и включите Show Details.",
+  "При необходимости замените Диспетчер задач: Options → Replace Task Manager; для убийства процесса — правой кнопкой → Kill Process."
+ ],
+ "es": "Advanced system monitor: process tree, DLLs, network and handles",
+ "ef": [
+  "Process Explorer 17.06 is an advanced system monitor from Microsoft (Sysinternals) showing detailed information about processes, loaded DLLs, open files, registry keys, network connections and performance. It complements and replaces Task Manager.",
+  "It shows a process tree with parents and Verified Signer info, CPU time, memory (Private/Working Set/GPU) and lets you find which process holds a file or folder (Find Handle), kill or suspend processes, change priorities and check files on VirusTotal.",
+  "Process Explorer graphs CPU/memory/disk/network in real time, shows system info and can replace Task Manager. The portable build needs no installation and runs on Windows 7–11 x86/x64; useful for finding stuck drivers and processes locking files."
+ ],
+ "eg": [
+  "Download the Process Explorer (Sysinternals) archive and unpack it (or run procexp64.exe directly).",
+  "Run procexp64.exe as administrator — the process tree opens with colour highlighting.",
+  "Press Ctrl+F and type a file or folder name (e.g. EDIABAS) — the program shows the process using it.",
+  "Double-click a process to open properties: tabs Image, Performance, TCP/IP, Strings, .NET, Environment.",
+  "To check a file on VirusTotal use Options → VirusTotal.com → Check VirusTotal.com.",
+  "For graphs press Ctrl+I (System Information) and enable Show Details.",
+  "To replace Task Manager use Options → Replace Task Manager; to kill a process right-click → Kill Process."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ",
+  "disk": "20 МБ свободного места",
+  "extra": "Права администратора (или запуск от SYSTEM через Options → Show Details) для полного доступа; интернет для VirusTotal (опционально)",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB",
+  "diskEn": "20 MB free space",
+  "extraEn": "Administrator rights (or run as SYSTEM via Options → Show Details) for full access; internet for VirusTotal (optional)"
+ },
+ "shot": {"action": "keep"}
+},
+"135": {
+ "s": "Полный контроль автозагрузки: программы, службы, драйверы, задачи и расширения",
+ "f": [
+  "Autoruns 14.11 — официальная утилита Microsoft (Sysinternals) для полного контроля над всем, что запускается при включении Windows и входе в систему: программы автозапуска, службы, драйверы, задачи планировщика, расширения Проводника, модули Winlogon, LSA-провайдеры, сетевые провайдеры и многое другое.",
+  "Утилита показывает подписантов (Verified/Publishers), путь к файлу, время, описание и позволяет отключать/удалять записи (галочка в чекбоксе — необратимый временный запрет до перевключения), искать запись по имени, открывать расположение файла и проверять на VirusTotal.",
+  "Autoruns полезна для ускорения загрузки, поиска вредоносных и лишних автозапусков, а также диагностики конфликтов драйверов. Portable-версия запускается от имени администратора на Windows 7–11 x86/x64; вкладка Logon и Services — основные для чистки."
+ ],
+ "g": [
+  "Скачайте архив Autoruns (Sysinternals), распакуйте и запустите Autoruns64.exe от имени администратора.",
+  "Дождитесь сканирования (строка состояния внизу) — появится список автозапусков по вкладкам.",
+  "Вкладка Logon — программы автозагрузки; снимите галочку с ненужных (запись отключается из автозапуска).",
+  "Вкладка Services — службы; не трогайте системные службы Microsoft, отключайте только сторонние и подозрительные.",
+  "Вкладка Scheduled Tasks — задачи планировщика; удалите лишние или отключите галочкой.",
+  "Для поиска записи нажмите Ctrl+F и введите имя; для проверки файла используйте «Options → Scan Options → Check VirusTotal.com».",
+  "Для скрытия записей без подписи Microsoft включите «Options → Filter Options → Hide Microsoft entries» и проверьте оставшиеся."
+ ],
+ "es": "Full autostart control: programs, services, drivers, tasks and extensions",
+ "ef": [
+  "Autoruns 14.11 is an official Microsoft (Sysinternals) tool for full control over everything that runs at Windows startup and logon: startup programs, services, drivers, scheduled tasks, Explorer extensions, Winlogon modules, LSA providers, network providers and more.",
+  "It shows signers (Verified/Publishers), file paths, times and descriptions, lets you disable or delete entries (unchecking disables the entry until rechecked), search by name, open the file location and check on VirusTotal.",
+  "Autoruns helps speed up boot, find malicious and unwanted autostarts and diagnose driver conflicts. The portable build runs as administrator on Windows 7–11 x86/x64; the Logon and Services tabs are the main ones for cleanup."
+ ],
+ "eg": [
+  "Download the Autoruns (Sysinternals) archive, unpack it and run Autoruns64.exe as administrator.",
+  "Wait for the scan (status bar at the bottom) — autostart entries appear per tab.",
+  "Logon tab — startup programs; untick unneeded ones to disable them.",
+  "Services tab — do not touch Microsoft system services, disable only third-party and suspicious ones.",
+  "Scheduled Tasks tab — remove or untick extra tasks.",
+  "Search with Ctrl+F; check files via Options → Scan Options → Check VirusTotal.com.",
+  "To focus on non-Microsoft entries enable Options → Filter Options → Hide Microsoft entries and review the rest."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ",
+  "disk": "15 МБ свободного места",
+  "extra": "Права администратора обязательны; интернет для VirusTotal (опционально)",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB",
+  "diskEn": "15 MB free space",
+  "extraEn": "Administrator rights required; internet for VirusTotal (optional)"
+ },
+ "shot": {"action": "keep"}
+},
+"148": {
+ "s": "Справочник Bosch ESI[tronic] по системам впрыска, дизелю и диагностике неисправностей",
+ "f": [
+  "Bosch ESI[tronic] 2.0 (2020) — крупнейший электронный справочник по диагностике систем Bosch: бензиновые и дизельные системы впрыска, насосы, распредвалы, тормоза ABS/ESP, стартеры и генераторы, освещение. Он содержит описания кодов неисправностей (DTC), пошаговые поисковые предписания (SIS), электросхемы и расположение компонентов.",
+  "В программе есть база автомобилей (привязка к марке/модели/году), тест-планы для диагностики, таблицы значений датчиков, сведения о разъёмах ЭБУ и распиновках, а также режим «Симптом → неисправность». Материалы доступны офлайн на DVD/образе и обновляются до 2020 года.",
+  "ESI[tronic] используют автоэлектрики и диагносты для поиска неисправностей систем Bosch и подбора данных по ремонту. Для установки требуются Windows 7/10, 50+ ГБ места, SQL-база и гибкая настройка; данные актуальны до 2020 года выпуска."
+ ],
+ "g": [
+  "Распакуйте/смонтируйте образ Bosch ESI[tronic] 2.0 (2020) на диск с 60+ ГБ свободного места.",
+  "Запустите установщик ESI[tronic] от имени администратора и следуйте мастеру; при запросе установите компоненты (SQL/базу).",
+  "Скопируйте файлы активации/ключ из папки Crack в папку установки согласно README (или используйте ключ из комплекта).",
+  "Запустите ESI[tronic] и выполните вход в систему (логин по умолчанию из README).",
+  "Выберите «Марка → Модель → Год → Система» или введите код неисправности в разделе «Поиск».",
+  "Откройте «Поисковые предписания» (SIS) для диагностики или электросхемы для проверки цепей.",
+  "Пользуйтесь печатью/экспортом отдельных страниц; при медленной работе увеличьте память SQL/кэш."
+ ],
+ "es": "Bosch ESI[tronic] reference for injection systems, diesel and fault diagnostics",
+ "ef": [
+  "Bosch ESI[tronic] 2.0 (2020) is a major electronic reference for Bosch system diagnostics: petrol and diesel injection, pumps, camshafts, ABS/ESP brakes, starters and alternators, lighting. It contains DTC descriptions, diagnostic search instructions (SIS), wiring diagrams and component locations.",
+  "The program includes a vehicle database (make/model/year), test plans, sensor value tables, ECU connector and pinout data and a symptom → fault mode. Content is available offline on DVD/image and is updated up to 2020.",
+  "ESI[tronic] is used by auto electricians and diagnosticians to troubleshoot Bosch systems and find repair data. Installation needs Windows 7/10, 50+ GB of disk, an SQL database and careful setup; data is current up to model year 2020."
+ ],
+ "eg": [
+  "Unpack/mount the Bosch ESI[tronic] 2.0 (2020) image on a drive with 60+ GB free.",
+  "Run the ESI[tronic] installer as administrator and follow the wizard; install SQL/database components when asked.",
+  "Copy the activation files/key from the Crack folder into the install folder per README (or use the supplied key).",
+  "Start ESI[tronic] and sign in (default login as in README).",
+  "Choose Make → Model → Year → System or enter a fault code in Search.",
+  "Open Search Instructions (SIS) for diagnostics or wiring diagrams to check circuits.",
+  "Print/export individual pages; for slow performance increase SQL memory/cache."
+ ],
+ "spec": {
+  "os": "Windows 7 / 10",
+  "bit": "x86/x64",
+  "cpu": "2-ядерный 2 ГГц и выше",
+  "ram": "4 ГБ (рекомендуется 8 ГБ)",
+  "disk": "60 ГБ свободного места",
+  "extra": "SQL Server 2005/2008 Express или встроенная БД, .NET Framework 3.5/4.x, Visual C++ 2005-2010; ключ/активация из комплекта",
+  "cpuEn": "Dual-core 2 GHz or faster",
+  "ramEn": "4 GB (8 GB recommended)",
+  "diskEn": "60 GB free space",
+  "extraEn": "SQL Server 2005/2008 Express or bundled DB, .NET Framework 3.5/4.x, Visual C++ 2005-2010; included key/activation"
+ },
+ "shot": {"action": "hide"}
+},
+"149": {
+ "s": "База ремонта и диагностики американских автомобилей: схемы, мануалы, TSB",
+ "f": [
+  "Mitchell OnDemand5 / ShopKey Pro (2015) — полная база по ремонту, электросхемам и диагностике автомобилей американского рынка: Ford, Chevrolet, Dodge, Chrysler, GM, Jeep, Lincoln, Buick и др. Она содержит заводские руководства, процедуры разборки, моменты затяжки, электросхемы, расположение компонентов и бюллетени TSB.",
+  "В OnDemand5 есть разделы Maintenance (регламенты ТО), Estimator (нормы времени и оценка ремонта), Quick Lookups (быстрые справки), Wiring Diagrams (цветные схемы), Component Locations и Diagnostic Trouble Codes с процедурами. База работает офлайн с DVD/образа и обновлена до 2015 года.",
+  "Программа востребована автосервисами, работающими с американскими авто, и импортёрами. Установка требует Windows 7/10, 150+ ГБ места и настройки базы данных; после установки нужен ключ/патч из комплекта. Данные покрывают модели примерно 1980–2015 годов."
+ ],
+ "g": [
+  "Распакуйте все части архива OnDemand5 (2015) на диск с 160+ ГБ свободного места.",
+  "Запустите установщик (setup/Install.exe) от имени администратора; выберите компоненты базы (ShopKey/Mitchell).",
+  "Установите SQL Server/базу данных, если мастер предложит; дождитесь импорта данных (может занять часы).",
+  "Примените ключ/патч из папки Crack согласно README (скопируйте файлы в папку установки).",
+  "Запустите Mitchell OnDemand5, войдите с логином/паролем из README или создайте локального пользователя.",
+  "Выберите марку → модель → год → двигатель/систему; откройте Repair, Wiring Diagrams, TSB или Maintenance.",
+  "Пользуйтесь оценкой ремонта (Estimator) и печатью страниц; при необходимости настройте принтер PDF."
+ ],
+ "es": "Repair and diagnostic database for US-market cars: wiring, manuals, TSBs",
+ "ef": [
+  "Mitchell OnDemand5 / ShopKey Pro (2015) is a complete repair, wiring and diagnostic database for US-market vehicles: Ford, Chevrolet, Dodge, Chrysler, GM, Jeep, Lincoln, Buick and others. It contains factory manuals, disassembly procedures, torques, wiring diagrams, component locations and TSBs.",
+  "OnDemand5 includes Maintenance schedules, Estimator (labour times and repair costing), Quick Lookups, colour Wiring Diagrams, Component Locations and Diagnostic Trouble Codes with procedures. The database works offline from DVD/image and is updated to 2015.",
+  "The program is popular in workshops servicing US cars and with importers. Installation needs Windows 7/10, 150+ GB of disk and database setup; a key/patch from the package is required. Coverage is roughly model years 1980–2015."
+ ],
+ "eg": [
+  "Unpack all OnDemand5 (2015) archive parts to a drive with 160+ GB free.",
+  "Run the installer as administrator and choose database components (ShopKey/Mitchell).",
+  "Install SQL Server/the database if prompted and wait for data import (may take hours).",
+  "Apply the key/patch from the Crack folder per README (copy files into the install folder).",
+  "Start Mitchell OnDemand5 and log in with the credentials from README or create a local user.",
+  "Select make → model → year → engine/system and open Repair, Wiring Diagrams, TSB or Maintenance.",
+  "Use Estimator for repair costing and print pages (install a PDF printer if needed)."
+ ],
+ "spec": {
+  "os": "Windows 7 / 10",
+  "bit": "x86/x64",
+  "cpu": "2-ядерный 2 ГГц и выше",
+  "ram": "4 ГБ (рекомендуется 8 ГБ)",
+  "disk": "160 ГБ свободного места",
+  "extra": "SQL Server 2005/2008 Express (входит в комплект), .NET Framework 3.5/4.x, Internet Explorer 8-11; ключ/патч из комплекта",
+  "cpuEn": "Dual-core 2 GHz or faster",
+  "ramEn": "4 GB (8 GB recommended)",
+  "diskEn": "160 GB free space",
+  "extraEn": "SQL Server 2005/2008 Express (included), .NET Framework 3.5/4.x, Internet Explorer 8-11; included key/patch"
+ },
+ "shot": {"action": "keep"}
+},
+"150": {
+ "s": "Заводские мануалы, электросхемы и бюллетени TSB для американских и азиатских авто",
+ "f": [
+  "Alldata Repair 10.53 — профессиональная база автоданных для автомобилей американского и азиатского рынков: Ford, GM (Chevrolet, Buick, Cadillac, GMC), Chrysler, Dodge, Jeep, Toyota, Honda, Nissan, Hyundai, Kia, Subaru, Mazda и др. Она содержит заводские руководства по ремонту, электросхемы, расположение компонентов, процедуры диагностики, нормы времени и бюллетени TSB.",
+  "Alldata особенно полезна для диагностики по кодам, поиска разъёмов и распиновок, электрических цепей (Wiring Diagrams), моментов затяжки и регламентов ТО. В программе есть быстрый поиск по VIN/модели/году и разделы Maintenance, Repair, Diagnostic, TSB, Component Locations.",
+  "База распространяется на внешних дисках/образах (520 ГБ полный комплект) и требует Windows 7/10, SQL-базу и много места. Установка занимает часы, поэтому обычно хранится на внешнем HDD/SSD и разворачивается по мере необходимости; данные актуальны примерно до 2013–2015 годов в зависимости от раздела."
+ ],
+ "g": [
+  "Подключите внешний диск/образ Alldata Repair 10.53 с достаточным местом (520+ ГБ) и запустите установщик.",
+  "Выберите при установке нужные марки/разделы, чтобы не занимать весь диск сразу.",
+  "Установите компоненты SQL Server/Reporting Services из комплекта, если мастер предложит.",
+  "Примените ключ/патч или файл лицензии из комплекта согласно README.txt.",
+  "Запустите Alldata, введите логин/пароль (по умолчанию — из README) или зарегистрируйте пользователя.",
+  "Найдите автомобиль по VIN/марке/году и откройте нужный раздел: Repair, Wiring, TSB, Maintenance.",
+  "Для печати используйте «Print» или экспорт в PDF; при медленной работе перезапустите SQL-службу."
+ ],
+ "es": "Factory manuals, wiring diagrams and TSBs for US and Asian cars",
+ "ef": [
+  "Alldata Repair 10.53 is a professional automotive database for US and Asian vehicles: Ford, GM (Chevrolet, Buick, Cadillac, GMC), Chrysler, Dodge, Jeep, Toyota, Honda, Nissan, Hyundai, Kia, Subaru, Mazda and others. It contains factory repair manuals, wiring diagrams, component locations, diagnostic procedures, labour times and TSBs.",
+  "Alldata is especially useful for code-based diagnostics, connector/pinout lookup, electrical circuits, torques and service schedules. It offers quick search by VIN/model/year and sections Maintenance, Repair, Diagnostic, TSB, Component Locations.",
+  "The database ships on external disks/images (520 GB full set) and needs Windows 7/10, SQL and lots of disk. Installation takes hours, so it is usually kept on an external HDD/SSD and deployed as needed; data is current to roughly 2013–2015 depending on the section."
+ ],
+ "eg": [
+  "Connect the external drive/image Alldata Repair 10.53 with enough space (520+ GB) and run the installer.",
+  "Select the needed makes/sections during setup to avoid filling the disk at once.",
+  "Install SQL Server/Reporting Services components from the package if prompted.",
+  "Apply the key/patch or licence file from the package per README.txt.",
+  "Start Alldata, enter login/password (defaults in README) or register a user.",
+  "Find the vehicle by VIN/make/year and open Repair, Wiring, TSB or Maintenance.",
+  "Print or export to PDF; if slow, restart the SQL service."
+ ],
+ "spec": {
+  "os": "Windows 7 / 10",
+  "bit": "x86/x64",
+  "cpu": "4-ядерный 2 ГГц и выше",
+  "ram": "8 ГБ (рекомендуется 16 ГБ)",
+  "disk": "520 ГБ на внешнем диске + 50 ГБ на системном",
+  "extra": "SQL Server 2008/2012 Express, .NET Framework 3.5/4.x, Internet Explorer 8-11; ключ/патч из комплекта; внешний HDD/SSD",
+  "cpuEn": "Quad-core 2 GHz or faster",
+  "ramEn": "8 GB (16 GB recommended)",
+  "diskEn": "520 GB on an external drive + 50 GB system",
+  "extraEn": "SQL Server 2008/2012 Express, .NET Framework 3.5/4.x, Internet Explorer 8-11; included key/patch; external HDD/SSD"
+ },
+ "shot": {"action": "keep"}
+},
+"152": {
+ "s": "E-Sys 24.06 для кодирования и программирования BMW G- и U-серий",
+ "f": [
+  "BMW E-Sys 24.06 + PSdZData Lite — свежая 64-битная версия инженерного ПО BMW для кодирования, программирования и диагностики современных G- и U-серий (G20, G30, G01, G05, U06 и др.). E-Sys работает со всеми блоками через ENET-кабель и позволяет включать скрытые функции (кодирование CAFD), обновлять прошивки и выполнять кодирование отдельных модулей.",
+  "Комплект включает E-Sys 24.06 (x64), PSdZData Lite с актуальными CAFD и базами SWE, лаунчер/токен-генератор (E-Sys Launcher / BimmerUtility / EsysX) для активации и работу с FDL-редактором. Режимы Expert Mode → Coding/Programming позволяют редактировать параметры и прошивать блоки.",
+  "E-Sys требует ENET-кабель (Ethernet → OBD2), ZGW-связь и питание 13,8 В при программировании. Обязательно делайте бэкап CAFD/NAV перед изменениями; PSdZData Lite обновляется до версии, соответствующей I-Step автомобиля. Работает на Windows 10/11 x64."
+ ],
+ "g": [
+  "Распакуйте комплект E-Sys 24.06 и PSdZData Lite в папки без пробелов, например C:\\E-Sys и C:\\PSdZData.",
+  "Установите E-Sys (Setup) и при желании Launcher/EsysX; проверьте наличие Java/Visual C++ из папки Redist.",
+  "Укажите папку PSdZData в настройках E-Sys: Options → Settings → PSdZData path.",
+  "Подключите ENET-кабель к OBD2 и ПК; настройте сетевую карту (IP 169.254.0.1/16 или автоматический).",
+  "Запустите E-Sys → Expert Mode → VCM; нажмите «Connect», выберите Target (автомобиль/серия) и нажмите «Read FA/SVT».",
+  "Для кодирования: Expert Mode → Coding → FDL Editor, откройте CAFD нужного модуля, измените параметры, «Save» → «Code FDL».",
+  "Для программирования: Expert Mode → Programming → TAL-Calculating → TAL-Processing, выберите SVT и действуйте по инструкции; держите питание 13,8 В."
+ ],
+ "es": "E-Sys 24.06 for coding and programming BMW G and U series",
+ "ef": [
+  "BMW E-Sys 24.06 + PSdZData Lite is the latest 64-bit BMW engineering software for coding, programming and diagnostics of modern G and U series (G20, G30, G01, G05, U06 and others). E-Sys works with all modules via an ENET cable and enables hidden features (CAFD coding), firmware updates and single-module coding.",
+  "The kit includes E-Sys 24.06 (x64), PSdZData Lite with current CAFD and SWE databases, and a Launcher/token generator (E-Sys Launcher / BimmerUtility / EsysX) for activation and the FDL editor. Expert Mode → Coding/Programming edits parameters and flashes modules.",
+  "E-Sys needs an ENET cable (Ethernet → OBD2), ZGW connection and 13.8 V power for programming. Always back up CAFD/NAV before changes; PSdZData Lite should match the car's I-Step. Runs on Windows 10/11 x64."
+ ],
+ "eg": [
+  "Unpack E-Sys 24.06 and PSdZData Lite into paths without spaces, e.g. C:\\E-Sys and C:\\PSdZData.",
+  "Install E-Sys (Setup) and optionally the Launcher/EsysX; check Java/Visual C++ from the Redist folder.",
+  "Point E-Sys to PSdZData: Options → Settings → PSdZData path.",
+  "Connect the ENET cable to OBD2 and the PC; configure the NIC (IP 169.254.0.1/16 or automatic).",
+  "Start E-Sys → Expert Mode → VCM; press Connect, choose the Target (car/series) and press Read FA/SVT.",
+  "For coding: Expert Mode → Coding → FDL Editor, open the module CAFD, change parameters, Save → Code FDL.",
+  "For programming: Expert Mode → Programming → TAL-Calculating → TAL-Processing, select SVT and follow the guide; keep 13.8 V power."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11",
+  "bit": "x64",
+  "cpu": "2-ядерный 2 ГГц и выше",
+  "ram": "8 ГБ (рекомендуется 16 ГБ)",
+  "disk": "30 ГБ свободного места (PSdZData Lite + C:\\Data)",
+  "extra": "ENET-кабель OBD2→Ethernet; Java 8+ (или встроенная JRE E-Sys), Visual C++ 2015-2022; активатор EsysX/BimmerUtility/Launcher; стабилизированный блок питания 13,8 В для программирования",
+  "cpuEn": "Dual-core 2 GHz or faster",
+  "ramEn": "8 GB (16 GB recommended)",
+  "diskEn": "30 GB free space (PSdZData Lite + C:\\Data)",
+  "extraEn": "ENET OBD2→Ethernet cable; Java 8+ (or bundled JRE), Visual C++ 2015-2022; EsysX/BimmerUtility/Launcher activator; stabilized 13.8 V PSU for programming"
+ },
+ "shot": {"action": "keep"}
+},
+"155": {
+ "s": "Драйверы и утилита обновления прошивки адаптеров ELS27, STN1170 и OBDLink",
+ "f": [
+  "ELS27 / STN1170 / OBDLink Firmware & Drivers 5.6.5 — пакет драйверов виртуального COM-порта и утилита обновления прошивки для популярных OBD-адаптеров на чипах STN1170/STN2120: ELS27 (v3/v4), OBDLink EX, MX, SX, LX и STN1170-совместимых.",
+  "Драйвер создаёт порт STN1170/ELS27 USB Serial (COMx) для программ ForScan, Forscan Lite, ScanXL, Car Scanner, ELM327-совместимых и диагностических приложений. Утилита STN Firmware Updater (OBDLink/ELS27 Update) позволяет обновить прошивку адаптера через USB, проверить версию и поддерживаемые протоколы (HS-CAN, MS-CAN, ISO, J1850, SW-CAN).",
+  "Пакет поддерживает Windows 7–11 x86/x64. Для ELS27 используется собственный драйвер STN1170 Serial (или FTDI при наличии), для OBDLink — OBDLink USB Driver. После установки адаптер определяется как COM-порт с названием STN1170; прошивку обновляйте только от стабильного источника питания."
+ ],
+ "g": [
+  "Подключите адаптер ELS27/OBDLink к USB и запустите установщик драйвера от имени администратора (для ELS27 — STN1170/ELS27 Driver, для OBDLink — OBDLink Driver).",
+  "Завершите установку и при запросе подтвердите установку USB-драйвера.",
+  "Откройте Диспетчер устройств → Порты (COM и LPT): появится «STN1170 USB Serial Port (COMx)» или «OBDLink…».",
+  "Запустите утилиту обновления прошивки (OBDLink Firmware Updater / ELS27 Update Tool).",
+  "Нажмите «Connect/Detect», проверьте текущую версию прошивки и выберите новую из папки Firmware.",
+  "Нажмите «Update/Flash» и дождитесь окончания, не отключая USB-кабель.",
+  "В ForScan/другой программе выберите этот COM-порт и тип адаптера (STN1170/ELM327); проверьте связь с автомобилем."
+ ],
+ "es": "Drivers and firmware update tool for ELS27, STN1170 and OBDLink adapters",
+ "ef": [
+  "ELS27 / STN1170 / OBDLink Firmware & Drivers 5.6.5 is a package of virtual COM port drivers and a firmware update tool for popular OBD adapters on STN1170/STN2120 chips: ELS27 (v3/v4), OBDLink EX, MX, SX, LX and STN1170-compatible devices.",
+  "The driver creates a STN1170/ELS27 USB Serial (COMx) port for ForScan, ScanXL, Car Scanner, ELM327-compatible and diagnostic apps. The STN Firmware Updater updates adapter firmware over USB, checks the version and supported protocols (HS-CAN, MS-CAN, ISO, J1850, SW-CAN).",
+  "The package supports Windows 7–11 x86/x64. ELS27 uses its own STN1170 Serial driver (or FTDI), OBDLink uses the OBDLink USB Driver. After installation the adapter appears as a COM port named STN1170; update firmware only from stable power."
+ ],
+ "eg": [
+  "Plug the ELS27/OBDLink adapter into USB and run the driver installer as administrator (STN1170/ELS27 Driver for ELS27, OBDLink Driver for OBDLink).",
+  "Finish setup and confirm the USB driver prompt if shown.",
+  "Open Device Manager → Ports (COM & LPT): STN1170 USB Serial Port (COMx) or OBDLink appears.",
+  "Launch the firmware updater (OBDLink Firmware Updater / ELS27 Update Tool).",
+  "Press Connect/Detect, check the current firmware version and select the new one from the Firmware folder.",
+  "Press Update/Flash and wait without unplugging USB.",
+  "In ForScan or other software select this COM port and adapter type (STN1170/ELM327) and test the car link."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x86/x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "512 МБ",
+  "disk": "50 МБ свободного места",
+  "extra": "Адаптер ELS27 v3/v4 или OBDLink EX/MX/SX/LX; USB-порт; права администратора; питание от USB/авто при обновлении",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "512 MB",
+  "diskEn": "50 MB free space",
+  "extraEn": "ELS27 v3/v4 or OBDLink EX/MX/SX/LX adapter; USB port; administrator rights; stable power during flashing"
+ },
+ "shot": {"action": "keep"}
+},
+"156": {
+ "s": "Драйверы и конфигуратор головок VAS5054A и VNCI 6154A для ODIS",
+ "f": [
+  "Vas5054A / VNCI 6154A PassThru Drivers (2024.2) — набор драйверов для диагностических головок VAG: оригинальной VAS5054A (Softing), клонов VAS5054A, а также VNCI 6154A/B (DoIP/J2534) и VAS6154. Пакет позволяет работать с ODIS Service/Engineering, VCDS, VCP и дилерскими программами VAG.",
+  "В комплекте — драйверы Softing VAS5054A (VAS-PC/EDIC), D-PDU API, VNCI Driver и VCI Config/Update Tool, утилиты настройки сети головки и прошивки. Утилита позволяет указать IP-адрес/режим эмуляции, проверить связь и выбрать интерфейс VAS5054 / D-PDU / J2534 для ODIS.",
+  "Драйверы поддерживают Windows 7–11 x86/x64. Для VAS5054A важно отключить подпись драйверов (Windows 7) или установить подписанную версию Softing; для VNCI 6154 — настроить сетевой адаптер и DoIP. После установки проверьте головку в «Диспетчере устройств» и в диагностической программе."
+ ],
+ "g": [
+  "Подключите головку (VAS5054A по USB, VNCI 6154A по USB/Ethernet) и запустите установщик соответствующего драйвера от имени администратора.",
+  "Для VAS5054A установите Softing VAS5054A Driver и VAS5054A Manager (при блокировке подписи — отключите проверку драйверов или установите подписанную версию).",
+  "Для VNCI 6154 установите VNCI Driver + VCI Config/Update Tool; прошейте головку прошивкой из папки Firmware.",
+  "Проверьте головку в Диспетчере устройств (Softing EDIC / VNCI USB) и в утилите производителя.",
+  "Для сетевых головок настройте IP-адрес адаптера (например, 192.168.0.1/24) и убедитесь, что головка пингуется.",
+  "В ODIS Service → «Настройки → Интерфейс» выберите VAS5054 (для головки) или D-PDU API; проверьте «Тест интерфейса».",
+  "Подключите головку к OBD2, включите зажигание и проверьте чтение идентификации автомобиля."
+ ],
+ "es": "Drivers and configurator for VAS5054A and VNCI 6154A heads for ODIS",
+ "ef": [
+  "Vas5054A / VNCI 6154A PassThru Drivers (2024.2) is a driver set for VAG diagnostic heads: genuine VAS5054A (Softing), VAS5054A clones, VNCI 6154A/B (DoIP/J2534) and VAS6154. The pack enables ODIS Service/Engineering, VCDS, VCP and VAG dealer programs.",
+  "It bundles Softing VAS5054A drivers (VAS-PC/EDIC), D-PDU API, VNCI Driver and VCI Config/Update Tool, head network setup utilities and firmware. The config tool sets the IP/emulation mode, tests the link and chooses VAS5054 / D-PDU / J2534 for ODIS.",
+  "Drivers support Windows 7–11 x86/x64. For VAS5054A disable driver signature enforcement (Windows 7) or install the signed Softing build; for VNCI 6154 configure the NIC and DoIP. After setup verify the head in Device Manager and diagnostic software."
+ ],
+ "eg": [
+  "Connect the head (VAS5054A via USB, VNCI 6154A via USB/Ethernet) and run the matching driver installer as administrator.",
+  "For VAS5054A install the Softing VAS5054A Driver and VAS5054A Manager (disable driver signing or use the signed build if blocked).",
+  "For VNCI 6154 install VNCI Driver + VCI Config/Update Tool and flash firmware from the Firmware folder.",
+  "Check the head in Device Manager (Softing EDIC / VNCI USB) and the vendor utility.",
+  "For network heads set the adapter IP (e.g. 192.168.0.1/24) and make sure the head pings.",
+  "In ODIS Service → Settings → Interface choose VAS5054 (for the head) or D-PDU API and run Interface Test.",
+  "Connect the head to OBD2, switch on the ignition and verify vehicle identification."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x86/x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "1 ГБ",
+  "disk": "500 МБ свободного места",
+  "extra": "Головка VAS5054A или VNCI 6154A/B с USB/Ethernet; права администратора; отключение подписи драйверов на Win7 при необходимости",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "1 GB",
+  "diskEn": "500 MB free space",
+  "extraEn": "VAS5054A or VNCI 6154A/B head with USB/Ethernet; administrator rights; driver signing off on Win7 if needed"
+ },
+ "shot": {"action": "keep"}
+},
+"157": {
+ "s": "Бенчмарк скорости SSD, HDD и флешек: последовательные и случайные чтение/запись",
+ "f": [
+  "CrystalDiskMark 9.0.2 — популярный бенчмарк для измерения скорости накопителей: SSD, HDD, NVMe, USB-флешек и карт памяти. Он измеряет последовательные (SEQ1M Q8T1) и случайные (RND4K Q32T1/Q1T1) операции чтения и записи, а также смешанный режим, в МБ/с и IOPS.",
+  "Утилита позволяет выбрать количество прогонов и размер тестового файла (до 64 ГБ), тестировать отдельные разделы/буквы дисков, сохранять результаты в текстовый файл и сравнивать накопители. Высокоскоростные SSD дают тысячи МБ/с, что хорошо видно в результатах.",
+  "CrystalDiskMark не требует установки (есть portable-версия), работает на Windows 7–11 x86/x64 и поддерживает быстрые NVMe-диски. Полезна при проверке нового SSD, оценке скорости флешек и сравнении накопителей перед покупкой."
+ ],
+ "g": [
+  "Скачайте архив CrystalDiskMark 9.0.2 (или установщик) и распакуйте/установите.",
+  "Запустите DiskMark x64 от имени администратора (для теста раздела с системой).",
+  "В окне выберите накопитель/букву раздела в списке справа.",
+  "Задайте параметры: количество прогонов (5 — по умолчанию), размер тестового файла (1 GiB для быстрого теста).",
+  "Нажмите «ALL» — результаты появятся в таблице после завершения (1–3 минуты).",
+  "Для теста свободного места выберите раздел с достаточным объёмом; для NVMe убедитесь, что драйвер установлен.",
+  "Сохраните результат: Файл → Сохранить (или кнопка экспорта) для сравнения."
+ ],
+ "es": "SSD, HDD and USB drive benchmark: sequential and random read/write",
+ "ef": [
+  "CrystalDiskMark 9.0.2 is a popular benchmark for drives: SSD, HDD, NVMe, USB sticks and memory cards. It measures sequential (SEQ1M Q8T1) and random (RND4K Q32T1/Q1T1) read/write plus mixed mode, in MB/s and IOPS.",
+  "The tool lets you set passes and test file size (up to 64 GB), test individual partitions/letters, save results to a text file and compare drives. Fast SSDs show thousands of MB/s.",
+  "CrystalDiskMark needs no installation (portable build), runs on Windows 7–11 x86/x64 and supports fast NVMe drives. Useful to verify a new SSD, rate USB sticks and compare drives before buying."
+ ],
+ "eg": [
+  "Download the CrystalDiskMark 9.0.2 archive (or installer) and unpack/install it.",
+  "Run DiskMark x64 as administrator (for testing the system partition).",
+  "Select the drive/partition letter from the list on the right.",
+  "Set passes (5 by default) and test file size (1 GiB for a quick run).",
+  "Press ALL — results fill the table when done (1–3 minutes).",
+  "Test partitions with enough free space; for NVMe ensure the driver is installed.",
+  "Save the result via File → Save (or Export) for comparison."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ",
+  "disk": "100 МБ + место под тестовый файл (до 64 ГБ)",
+  "extra": "Права администратора для теста системного диска; драйвер NVMe (встроенный Windows 10/11); дополнительных компонентов не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB",
+  "diskEn": "100 MB + space for test file (up to 64 GB)",
+  "extraEn": "Administrator rights for system drive testing; NVMe driver (built into Windows 10/11); no extra components"
+ },
+ "shot": {"action": "keep"}
+},
+"158": {
+ "s": "Диагностика, тестирование и восстановление HDD/SSD по S.M.A.R.T. и поверхностным тестам",
+ "f": [
+  "Victoria SSD/HDD 5.37 — профессиональная диагностическая программа для тестирования и восстановления жёстких дисков и SSD. Она читает S.M.A.R.T., показывает SMART-таблицу с расшифровкой, проводит поверхностные тесты (чтение, запись, стирание) с графиком скорости и картой секторов, а также умеет выполнять ремап (переназначение) бэд-блоков.",
+  "Victoria имеет встроенный редактор HDD (изменение параметров диска), тест разных моделей доступа (PIO/API), просмотр лога и экспорт отчётов. В режиме «Запись» можно проверить состояние поверхности и «вылечить» нестабильные сектора (осторожно: данные на диске будут уничтожены).",
+  "Программа работает под Windows и DOS (загрузочная версия), на Windows 7–11 x64/x86 (в 64-битной версии — через драйвер порта). Полезна при проверке б/у HDD/SSD перед покупкой, поиске причин зависаний и оценке износа накопителя; перед записью сохраняйте данные."
+ ],
+ "g": [
+  "Скачайте Victoria 5.37 (portable) и запустите victoria.exe от имени администратора.",
+  "В главном окне выберите диск в правом верхнем списке (например, HDD0).",
+  "Откройте вкладку «SMART» и нажмите «Get SMART» — изучите атрибуты (05, C5, C6, 09, 0C).",
+  "Перейдите на вкладку «Test & Repair» и выберите режим «Read» (безопасно) для проверки поверхности.",
+  "Нажмите «Scan» и дождитесь завершения; оцените карту секторов и среднюю скорость.",
+  "Для проверки записи выберите «Write» только на диске без нужных данных; для ремапа включите «Remap».",
+  "После теста сохраните отчёт (вкладка «Report» → Save) и при необходимости скопируйте данные с диска."
+ ],
+ "es": "HDD/SSD diagnostics, testing and recovery via S.M.A.R.T. and surface scans",
+ "ef": [
+  "Victoria SSD/HDD 5.37 is a professional tool for testing and recovering HDDs and SSDs. It reads S.M.A.R.T., shows a decoded SMART table, runs surface tests (read, write, erase) with a speed graph and sector map and can remap bad blocks.",
+  "Victoria includes an HDD editor (drive parameters), multiple access modes (PIO/API), a log view and report export. In Write mode it checks the surface and can 'heal' unstable sectors (warning: data on the disk will be destroyed).",
+  "The program runs on Windows and DOS (bootable version), on Windows 7–11 x64/x86. Useful to check used drives before purchase, find freeze causes and assess wear; back up data before writing tests."
+ ],
+ "eg": [
+  "Download Victoria 5.37 (portable) and run victoria.exe as administrator.",
+  "Select the drive in the top-right list (e.g. HDD0).",
+  "Open the SMART tab and press Get SMART to study the attributes (05, C5, C6, 09, 0C).",
+  "Go to Test & Repair and choose Read mode (safe) for a surface check.",
+  "Press Scan and wait; evaluate the sector map and average speed.",
+  "For a write test choose Write only on a disk without needed data; enable Remap if desired.",
+  "Save the report (Report tab → Save) and copy data off the drive if needed."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11 (также DOS-версия)",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ",
+  "disk": "20 МБ свободного места",
+  "extra": "Права администратора; драйвер порта для прямого доступа (входит в комплект); SATA/IDE-контроллер; для теста записи — диск без важных данных",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB",
+  "diskEn": "20 MB free space",
+  "extraEn": "Administrator rights; port driver for direct access (bundled); SATA/IDE controller; for write tests — a disk with no important data"
+ },
+ "shot": {"action": "keep"}
+},
+"159": {
+ "s": "Работа с разделами диска: создание, изменение размера, конвертация MBR/GPT, клонирование",
+ "f": [
+  "MiniTool Partition Wizard 12.8 — менеджер разделов жёсткого диска для создания, изменения размера, форматирования, удаления, перемещения и восстановления разделов. Он умеет конвертировать MBR↔GPT, менять тип и метку, выравнивать разделы под SSD, проверять поверхность и восстанавливать данные.",
+  "В программе есть пошаговые мастера «Migrate OS to SSD», «Extend Partition», «Copy Disk/Partition», «Merge Partitions» и «Bootable Media Builder» для работы с разделами вне Windows. Список операций можно выполнить пакетно (Apply) с предварительным предпросмотром.",
+  "Partition Wizard поддерживает Windows 7–11 x86/x64 и UEFI/Secure Boot. Это удобный инструмент для изменения размера C:, создания разделов под данные, конвертации системного диска в GPT и переноса системы на новый SSD; перед операциями с разделами делайте резервные копии."
+ ],
+ "g": [
+  "Скачайте MiniTool Partition Wizard и установите (или используйте загрузочный ISO для работы вне Windows).",
+  "Запустите программу от имени администратора; убедитесь, что диск определился корректно.",
+  "Для изменения размера: щёлкните правой кнопкой по разделу → «Resize/Move», потяните границы или введите размер в МБ/ГБ.",
+  "Для создания раздела: «Create», укажите размер, файловую систему и букву.",
+  "Для конвертации MBR↔GPT: «Convert MBR Disk to GPT Disk» (для системного диска потребуется загрузка в UEFI).",
+  "Для переноса системы: «Migrate OS to SSD» → выберите SSD и следуйте мастеру.",
+  "Проверьте список операций и нажмите «Apply»; при запросе перезагрузки перезагрузите ПК и не выключайте питание."
+ ],
+ "es": "Disk partitioning: creating, resizing, MBR/GPT conversion, cloning",
+ "ef": [
+  "MiniTool Partition Wizard 12.8 is a disk partition manager for creating, resizing, formatting, deleting, moving and recovering partitions. It converts MBR↔GPT, changes type and label, aligns partitions for SSDs, checks surface and recovers data.",
+  "It includes wizards: Migrate OS to SSD, Extend Partition, Copy Disk/Partition, Merge Partitions and Bootable Media Builder for offline work. Operations are queued and applied in batch with a preview.",
+  "Partition Wizard supports Windows 7–11 x86/x64 and UEFI/Secure Boot. It is handy for resizing C:, creating data partitions, converting to GPT and moving the OS to a new SSD; always back up before partition operations."
+ ],
+ "eg": [
+  "Download MiniTool Partition Wizard and install it (or use the ISO for bootable mode).",
+  "Run the program as administrator and confirm the disk is detected correctly.",
+  "To resize: right-click a partition → Resize/Move, drag borders or type a size in MB/GB.",
+  "To create a partition: Create, set size, file system and letter.",
+  "To convert MBR↔GPT: Convert MBR Disk to GPT Disk (the system disk needs UEFI boot afterwards).",
+  "To migrate the OS: Migrate OS to SSD → choose the SSD and follow the wizard.",
+  "Review the operation list and press Apply; reboot when prompted and do not cut power."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "512 МБ",
+  "disk": "300 МБ свободного места",
+  "extra": "Права администратора; для загрузочного режима — пустой USB/DVD; перед операциями — резервная копия данных",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "512 MB",
+  "diskEn": "300 MB free space",
+  "extraEn": "Administrator rights; blank USB/DVD for bootable mode; data backup before operations"
+ },
+ "shot": {"action": "keep"}
+},
+"160": {
+ "s": "Мультизагрузочная USB-флешка с ISO-образами, добавляемыми простым копированием",
+ "f": [
+  "Ventoy 1.0.99 — инструмент с открытым кодом для создания мультизагрузочных USB-флешек и SSD. Один раз установив Ventoy на флешку, вы просто копируете на неё ISO/WIM/IMG/VHD(x)/EFI-образы — при загрузке появляется меню выбора образа, без переформатирования и дополнительных утилит.",
+  "Ventoy поддерживает BIOS/UEFI (в том числе Secure Boot с плагином), загрузку Windows, Linux, WinPE, диагностических образов, а также меню с темой, паролем и возможность обновлять встроенные компоненты без потери файлов. Есть версии для Windows и Linux, а также плагины (автоменю, шифрование, автоматическая установка).",
+  "Инструмент бесплатен, работает на Windows 7–11 x86/x64 и поддерживает флешки от 4 ГБ. Это самый удобный способ держать в кармане набор «Windows + Linux + диагностика» и обновлять образы простым копированием; для больших файлов используйте файловую систему exFAT/NTFS."
+ ],
+ "g": [
+  "Скачайте Ventoy для Windows (архив) и распакуйте; подключите USB-флешку (данные будут стёрты).",
+  "Запустите Ventoy2Disk.exe от имени администратора; в списке «Устройство» выберите вашу флешку.",
+  "Нажмите «Установить» (в опциях включите «Secure Boot» и при желании «Разметка как GPT»), подтвердите очистку.",
+  "После установки флешка станет разделом с файловой системой exFAT/NTFS — скопируйте на неё ISO-образы (Windows, Linux, Hiren's и др.).",
+  "Загрузитесь с флешки в BIOS/UEFI — появится меню Ventoy; выберите образ стрелками и Enter.",
+  "Для обновления Ventoy: «Обновить» в Ventoy2Disk без потери данных; при добавлении образов просто копируйте их на флешку.",
+  "Для Secure Boot при первом запуске пройдите MOK Enroll (следуйте подсказкам на экране)."
+ ],
+ "es": "Multi-boot USB drive with ISO images added by plain copy",
+ "ef": [
+  "Ventoy 1.0.99 is an open-source tool for multi-boot USB sticks and SSDs. Once Ventoy is installed on the stick, just copy ISO/WIM/IMG/VHD(x)/EFI images onto it — a boot menu lets you pick an image without reformatting or extra tools.",
+  "Ventoy supports BIOS/UEFI (including Secure Boot via plugin), boots Windows, Linux, WinPE and diagnostic images, offers themed menus, passwords and in-place updates. Windows and Linux builds plus plugins (menu, auto-install, encryption) are available.",
+  "The tool is free, runs on Windows 7–11 x86/x64 and supports sticks from 4 GB. It is the easiest way to carry a Windows + Linux + diagnostics kit and refresh images by copying; use exFAT/NTFS for large files."
+ ],
+ "eg": [
+  "Download Ventoy for Windows (archive) and unpack it; plug in a USB stick (its data will be erased).",
+  "Run Ventoy2Disk.exe as administrator and select your stick in the Device list.",
+  "Press Install (enable Secure Boot in Options and GPT if desired) and confirm the wipe.",
+  "The stick becomes an exFAT/NTFS partition — copy ISO images (Windows, Linux, Hiren's etc.) onto it.",
+  "Boot from the stick in BIOS/UEFI — the Ventoy menu appears; pick an image with arrows and Enter.",
+  "To update Ventoy press Update in Ventoy2Disk without data loss; add images by copying.",
+  "For Secure Boot complete MOK Enroll on first boot (follow on-screen prompts)."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11 (также Linux)",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "512 МБ",
+  "disk": "20 МБ свободного места + флешка 4+ ГБ",
+  "extra": "USB-флешка 4+ ГБ (данные будут стёрты); права администратора; ISO-образы для копирования; для Secure Boot — MOK Enroll или отключение Secure Boot",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "512 MB",
+  "diskEn": "20 MB free space + 4+ GB USB stick",
+  "extraEn": "4+ GB USB stick (data will be wiped); administrator rights; ISO images to copy; MOK Enroll or Secure Boot off"
+ },
+ "shot": {"action": "keep"}
+},
+"161": {
+ "s": "Загрузочная флешка с несколькими версиями Windows и сервисными утилитами",
+ "f": [
+  "WinSetupFromUSB 1.10 — утилита для создания загрузочной USB-флешки с несколькими дистрибутивами Windows (XP, Vista, 7, 8, 10, 11) и сервисными утилитами (WinPE, Linux, Hiren's BootCD, MemTest, Acronis). Она позволяет устанавливать разные версии ОС с одной флешки через меню grub4dos.",
+  "Программа поддерживает форматирование флешки (FAT32/NTFS), режим UEFI/BIOS, выбор образа/папки с дистрибутивом, а также добавление драйверов AHCI/RAID (DPMS) для Windows XP/2003. Есть редактор меню и настройка загрузчика, а также подготовка флешки для установки на несколько разделов.",
+  "WinSetupFromUSB работает на Windows 7–11 x86/x64 (требует .NET Framework 2.0/4.x) и бесплатна для личного использования. Полезна для сервисных мастерских, где нужно ставить Windows разных версий и держать диагностику в одном накопителе."
+ ],
+ "g": [
+  "Скачайте архив WinSetupFromUSB 1.10 (x64) и распакуйте; подключите USB-флешку 8+ ГБ.",
+  "Запустите WinSetupFromUSB_x64.exe или WinSetupFromUSB_1.10_x64.exe от имени администратора.",
+  "Выберите флешку в списке «USB disk selection» (данные будут стёрты) и нажмите «RMPrepUSB / Format».",
+  "Для первой ОС: в блоке «Windows Vista/7/8/10/11 based» нажмите «...» и укажите ISO-образ или папку с дистрибутивом.",
+  "Для второй/третьей ОС добавьте следующий образ в другой блок (Windows XP, Linux, UBCD) и отметьте «Add to USB disk».",
+  "Нажмите «GO» и подтвердите форматирование, затем дождитесь копирования (10–20 минут).",
+  "Загрузитесь с флешки в BIOS/UEFI: в меню выберите нужную ОС или утилиту, нажмите Enter."
+ ],
+ "es": "Bootable USB drive with several Windows versions and service utilities",
+ "ef": [
+  "WinSetupFromUSB 1.10 is a tool for creating a bootable USB drive with several Windows distributions (XP, Vista, 7, 8, 10, 11) and service utilities (WinPE, Linux, Hiren's BootCD, MemTest, Acronis). Multiple OS versions install from one stick via a grub4dos menu.",
+  "It supports stick formatting (FAT32/NTFS), UEFI/BIOS mode, source folder/image selection and adding AHCI/RAID drivers (DPMS) for Windows XP/2003. It also offers menu editing and bootloader setup.",
+  "WinSetupFromUSB runs on Windows 7–11 x86/x64 (needs .NET Framework 2.0/4.x) and is free for personal use. Useful for workshops that install several Windows versions and keep diagnostics on one drive."
+ ],
+ "eg": [
+  "Download the WinSetupFromUSB 1.10 (x64) archive, unpack it and plug in an 8+ GB USB stick.",
+  "Run WinSetupFromUSB_1.10_x64.exe as administrator.",
+  "Select the stick in the USB disk selection list (data will be wiped) and press RMPrepUSB / Format.",
+  "For the first OS: in the Windows Vista/7/8/10/11 based block press ... and point to the ISO or distribution folder.",
+  "For a second/third OS add the next image in another block (Windows XP, Linux, UBCD) and tick Add to USB disk.",
+  "Press GO, confirm formatting and wait for copying (10–20 minutes).",
+  "Boot from the stick in BIOS/UEFI: pick the OS or utility from the menu and press Enter."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "1 ГБ",
+  "disk": "200 МБ свободного места + флешка 8+ ГБ",
+  "extra": ".NET Framework 2.0/4.x; права администратора; ISO-образы Windows/утилит; флешка 8+ ГБ (данные будут стёрты)",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "1 GB",
+  "diskEn": "200 MB free space + 8+ GB USB stick",
+  "extraEn": ".NET Framework 2.0/4.x; administrator rights; Windows/utility ISO images; 8+ GB USB stick (data will be wiped)"
+ },
+ "shot": {"action": "keep"}
+}
+}

@@ -1,0 +1,362 @@
+{
+"1079": {
+ "s": "Free PC Audit 5.4.1: бесплатный инструмент для сбора полной информации о компьютере — оборудование, установленные программы, процессы, автозагрузка и сеть, а также отчёт, который можно сохранить в файл; портативный; 14,5 МБ",
+ "f": [
+  "Free PC Audit — бесплатная утилита для инвентаризации компьютера: собирает подробные сведения о железе (процессор, материнская плата, память, видеокарты, диски, сетевые адаптеры, мониторы), операционной системе, установленных программах и обновлениях, а также о запущенных процессах, автозагрузке и сетевых подключениях.",
+  "Конструктор отчётов (Report Wizard) позволяет выбрать нужные разделы и сохранить полный отчёт в текстовый файл или HTML. Основные сценарии: приёмочная проверка нового или б/у компьютера, аудит ПО в организации, подготовка заявки на апгрейд, диагностика при странном поведении системы и документация конфигурации перед переустановкой Windows.",
+  "Лицензия и нюансы: утилита бесплатная (freeware); в каталоге portable-файл freepcaudit.exe (14,5 МБ) с зеркала SoftPortal. Для полного сбора данных нужны права администратора; программа старая, но на Windows 10 и 11 запускается и корректно читает большинство разделов. Версия — 5.4.1; интерфейс на английском."
+ ],
+ "g": [
+  "Запустите скачанный freepcaudit.exe от имени администратора — установка не требуется.",
+  "Нажмите кнопку «Start» на главном экране, чтобы начать сбор данных.",
+  "Дождитесь окончания сканирования: в дереве слева появятся разделы Hardware, Operational System, Installed Programs, Processes, Startup, Networks.",
+  "Просматривайте разделы по очереди и копируйте нужные сведения, например серийные номера или список программ.",
+  "Для полного отчёта нажмите «File → Save as Text» или «Save as HTML».",
+  "Для выборочного отчёта откройте «Report → Report Wizard» и отметьте только нужные разделы.",
+  "Сохраните отчёт в папку и передайте его специалисту или оставьте в архиве перед переустановкой системы."
+ ],
+ "es": "Free PC Audit 5.4.1: a free tool to collect full computer information — hardware, installed programs, processes, startup and network, plus a report that can be saved to a file; portable; 14.5 MB",
+ "ef": [
+  "Free PC Audit is a free computer inventory tool: it collects detailed hardware data (CPU, motherboard, memory, graphics cards, disks, network adapters, monitors), the operating system, installed programs and updates, plus running processes, startup items and network connections.",
+  "The Report Wizard lets you pick the sections you need and save a full report as a text file or HTML. Main use cases: inspecting a new or used PC before purchase, software audits in an organisation, upgrade requests, diagnosing odd behaviour and documenting the configuration before reinstalling Windows.",
+  "Licence and caveats: the tool is freeware; the catalog ships the portable freepcaudit.exe (14.5 MB) from a SoftPortal mirror. Full collection needs administrator rights; the program is old but runs on Windows 10 and 11 and reads most sections correctly. Version 5.4.1; the UI is in English."
+ ],
+ "eg": [
+  "Run the downloaded freepcaudit.exe as administrator — no installation is needed.",
+  "Click Start on the main screen to begin collecting data.",
+  "Wait for the scan to finish: the tree on the left shows Hardware, Operational System, Installed Programs, Processes, Startup and Networks.",
+  "Browse the sections and copy the details you need, such as serial numbers or the software list.",
+  "For a full report use File → Save as Text or Save as HTML.",
+  "For a selective report open Reports → Report Wizard and tick only the sections you need.",
+  "Store the report in a folder to hand over to a technician or keep as an archive before reinstalling Windows."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x86 и x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 256 МБ",
+  "disk": "Около 50 МБ",
+  "extra": "Права администратора для полного сбора данных; бесплатно; портативный запуск",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "256 MB or more",
+  "diskEn": "About 50 MB",
+  "extraEn": "Administrator rights for full data collection; free; portable launch"
+ },
+ "shot": {"action": "keep"}
+},
+"1080": {
+ "s": "PrivaZer 5.0.1: программа для глубокой очистки компьютера от системного мусора и следов работы в интернете — удаляет временные файлы, остатки программ, историю браузеров и записи в реестре, затирает свободное место; бесплатно; 29,1 МБ",
+ "f": [
+  "PrivaZer (Goversoft, Франция) — инструмент глубокой очистки Windows от системного мусора и следов пребывания в сети: анализирует диски, находит временные файлы, кэши, журналы, историю браузеров, куки, следы программ, эскизы и записи реестра, а затем безопасно удаляет их, в том числе затирая свободное пространство на диске.",
+  "Возможности: сканирование и чистка в несколько уровней (базовая, глубокая, параноидальная), очистка конкретных браузеров (Chrome, Firefox, Edge, Opera и других), удаление остатков программ и старых обновлений, безопасное уничтожение файлов и следов на свободном месте, очистка реестра, «Глубокая очистка» по расписанию, список исключений для важных файлов и отчёт о найденном.",
+  "Лицензия и нюансы: программа бесплатная для личного использования (есть версия с установщиком и portable), ссылка в каталоге — официальный сайт privazer.com (файл PrivaZer.exe 29,1 МБ). Версия — 5.0.1. Перед глубокой чисткой сделайте точку восстановления и проверьте исключения: затирание следов необратимо. Поддерживаются Windows 7–11 (x86 и x64), интерфейс на русском."
+ ],
+ "g": [
+  "Запустите скачанный PrivaZer.exe и выберите язык интерфейса (русский).",
+  "На первом экране выберите режим: «Только очистка» или «Очистка и защита» и укажите диски для сканирования.",
+  "Нажмите «Сканировать» и дождитесь анализа системы.",
+  "Просмотрите отчёт: временные файлы, браузеры, реестр, остатки программ, свободное место.",
+  "Откройте «Дополнительно» и проверьте список исключений, чтобы не удалить нужное.",
+  "Нажмите «Очистить» и подтвердите; при желании включите безопасную перезапись данных (затирание).",
+  "Для регулярной работы включите «Глубокая очистка» по расписанию в разделе настроек."
+ ],
+ "es": "PrivaZer 5.0.1: a deep cleaner for system junk and web activity traces — removes temp files, program leftovers, browser history and registry entries, wipes free disk space; free; 29.1 MB",
+ "ef": [
+  "PrivaZer (Goversoft, France) is a deep cleaner for Windows system junk and online traces: it analyses disks, finds temp files, caches, logs, browser history, cookies, program traces, thumbnails and registry entries, then deletes them securely, including wiping free disk space.",
+  "Features: multi-level scan and clean (basic, deep, paranoid), cleaning of specific browsers (Chrome, Firefox, Edge, Opera and others), removal of program leftovers and old updates, secure file deletion and free-space wiping, registry cleaning, scheduled Deep Cleaning, an exclusion list for important files and a scan report.",
+  "Licence and caveats: free for personal use (installer and portable builds exist), the catalog link is the official privazer.com (file PrivaZer.exe, 29.1 MB). Version 5.0.1. Create a restore point before deep cleaning and review exclusions: wiping is irreversible. Windows 7–11 are supported (x86 and x64), with a Russian UI."
+ ],
+ "eg": [
+  "Run the downloaded PrivaZer.exe and pick the interface language (Russian).",
+  "On the first screen choose the mode (Clean only or Clean and protect) and tick the drives to scan.",
+  "Click Scan and wait for the analysis.",
+  "Review the report: temp files, browsers, registry, program leftovers, free space.",
+  "Open Advanced and check the exclusions list so nothing important gets deleted.",
+  "Click Clean and confirm; optionally enable secure overwrite (wiping).",
+  "For regular use enable scheduled Deep Cleaning in the settings."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x86 и x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 512 МБ",
+  "disk": "Около 100 МБ",
+  "extra": "Права администратора для полной очистки; точка восстановления перед чисткой; бесплатно",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "512 MB or more",
+  "diskEn": "About 100 MB",
+  "extraEn": "Administrator rights for full cleaning; a restore point before cleaning; free"
+ },
+ "shot": {"action": "keep"}
+},
+"1081": {
+ "s": "HDDScan 3.3: бесплатная программа для проверки жёстких дисков и SSD — чтение S.M.A.R.T., тесты поверхности (Verify, Read, Erase), проверка температуры и скорости, а также управление AAM/APM для накопителей SATA, USB и NVMe; 3,6 МБ",
+ "f": [
+  "HDDScan — бесплатная утилита диагностики накопителей: показывает S.M.A.R.T.-атрибуты (для ATA/SATA, SSD, NVMe и части USB-устройств), температуру, серийный номер, прошивку и состояние здоровья, а также умеет выполнять тесты поверхности: Verify (проверка без стирания), Read, Erase и Butterfly.",
+  "Возможности: тесты производительности (чтение, запись, случайная выборка), выбор диапазона блоков и размера блока, графики и цветовая карта результатов (быстрые/медленные/битые сектора), управление функциями AAM, APM и Thermal Management, смарт-лог и сохранение отчётов, поддержка внешних USB-дисков и флешек, а также горячее подключение.",
+  "Лицензия и нюансы: программа бесплатная (freeware, сайт hddscan.com); в каталоге архив HDDScan_3.3.zip (3,6 МБ) с зеркала SoftPortal, распаковывается без установки. Тест Erase безвозвратно стирает данные — используйте только на пустом или подлежащем утилизации диске. Версия — 3.3; поддерживаются Windows 7–11 (x86 и x64), интерфейс на русском."
+ ],
+ "g": [
+  "Распакуйте скачанный архив HDDScan_3.3.zip и запустите HDDScan.exe от имени администратора.",
+  "В выпадающем списке «Select Device» выберите нужный накопитель.",
+  "Нажмите «S.M.A.R.T.» и посмотрите атрибуты (Reallocated Sectors, Pending Sectors, Temperature, Power On Hours).",
+  "Чтобы проверить поверхность, нажмите «Tests» → «Surface Tests» и выберите режим Verify (чтение без изменения данных).",
+  "При желании задайте диапазон и размер блока, нажмите «Add Test» — начнётся сканирование с цветной картой.",
+  "После завершения сохраните отчёт кнопкой «Report» и проверьте, нет ли секторов с медленным откликом или ошибок чтения.",
+  "Для просмотра температуры и производительности используйте кнопки «Temp» и «Speed»."
+ ],
+ "es": "HDDScan 3.3: a free tool to test hard drives and SSDs — S.M.A.R.T. reading, surface tests (Verify, Read, Erase), temperature and speed checks, plus AAM/APM control for SATA, USB and NVMe drives; 3.6 MB",
+ "ef": [
+  "HDDScan is a free drive diagnostics utility: it shows S.M.A.R.T. attributes (for ATA/SATA, SSD, NVMe and some USB drives), temperature, serial number, firmware and health, and runs surface tests: Verify (read-only), Read, Erase and Butterfly.",
+  "Features: speed tests (read, write, random access), selectable block range and size, graphs and a colour map of results (fast, slow, bad sectors), AAM, APM and Thermal Management controls, a SMART log and saving reports, support for external USB drives, flash drives and hot-plugging.",
+  "Licence and caveats: freeware (site hddscan.com); the catalog ships HDDScan_3.3.zip (3.6 MB) from a SoftPortal mirror, no installation required. The Erase test destroys data — use it only on empty or decommissioned drives. Version 3.3; Windows 7–11 are supported (x86 and x64), the UI is in Russian."
+ ],
+ "eg": [
+  "Unpack the downloaded HDDScan_3.3.zip and run HDDScan.exe as administrator.",
+  "Pick the target drive in the Select Device drop-down.",
+  "Click S.M.A.R.T. and review attributes (Reallocated Sectors, Pending Sectors, Temperature, Power On Hours).",
+  "To check the surface click Tests → Surface Tests and choose Verify (reads without changing data).",
+  "Optionally set the range and block size, then click Add Test to start scanning with a colour map.",
+  "When finished, save the report with Report and check for slow or unreadable sectors.",
+  "Use the Temp and Speed buttons for temperature and performance."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x86 и x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 256 МБ",
+  "disk": "Около 20 МБ",
+  "extra": "Права администратора для доступа к накопителям; тест Erase безвозвратно стирает данные; бесплатно",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "256 MB or more",
+  "diskEn": "About 20 MB",
+  "extraEn": "Administrator rights for drive access; the Erase test destroys data; free"
+ },
+ "shot": {"action": "keep"}
+},
+"1082": {
+ "s": "WinHex 21.8 (X-Ways): универсальный HEX-редактор и редактор дисков — работает с файлами, жёсткими дисками, образами, флешками и ОЗУ, ищет и правит данные, восстанавливает удалённые файлы, анализирует структуры файловых систем; условно-бесплатная; 4,2 МБ",
+ "f": [
+  "WinHex от немецкой X-Ways Software Technology AG — профессиональный шестнадцатеричный редактор и дисковый редактор: открывает файлы любых размеров, физические диски, флешки, CD/DVD, образы дисков и оперативную память, позволяет искать, сравнивать, копировать и править байты с точностью до сектора.",
+  "Возможности: поиск по тексту и шестнадцатеричным шаблонам, вычисление контрольных сумм и хэшей (MD5, SHA), работа с файловыми системами NTFS/FAT/ext и восстановление удалённых файлов, клонирование и создание образов дисков, шаблоны структур данных, анализ RAM, конвертация между форматами (hex, base64, бинарный), сравнение файлов и синхронизация, скрипты и макросы в коммерческих редакциях.",
+  "Лицензия и нюансы: программа условно-бесплатная — ознакомительная версия ограничена по функциям записи и размеру файлов, полные редакции (Standard, Specialist, Forensic) платные. Версия в каталоге — 21.8 (официальный сайт x-ways.net, архив winhex.zip 4,2 МБ); поддерживаются Windows 7–11 (x86 и x64), интерфейс на английском."
+ ],
+ "g": [
+  "Распакуйте скачанный архив winhex.zip в папку и запустите WinHex.exe от имени администратора.",
+  "Откройте рабочий стол: «File → Open» для файла или диска («Edit → Open RAM», «Open Disk»).",
+  "Переходите по данным: вкладка «Position → Go to Offset» позволяет перейти к нужному смещению (Ctrl+G).",
+  "Для поиска нажмите Ctrl+F или Ctrl+Alt+F и выберите текст или hex-значение; «Find All» покажет все совпадения.",
+  "Для удалённого файла откройте «Tools → Open Disk» → выберите том → «Tools → File Recovery» → «Recover Deleted Files».",
+  "Правьте данные только в копии: сохраняйте изменения в новый файл или образ («File → Save As»).",
+  "Для контрольных сумм используйте «Tools → Compute Hash» и сравните хэши до и после операций."
+ ],
+ "es": "WinHex 21.8 (X-Ways): a universal hex and disk editor — works with files, hard drives, images, flash drives and RAM, searches and edits data, recovers deleted files, parses file system structures; shareware; 4.2 MB",
+ "ef": [
+  "WinHex by Germany's X-Ways Software Technology AG is a professional hex editor and disk editor: it opens files of any size, physical disks, flash drives, CD/DVD, disk images and RAM, and lets you search, compare, copy and edit bytes down to the sector level.",
+  "Features: text and hex pattern search, checksum and hash computation (MD5, SHA), working with NTFS/FAT/ext file systems and recovering deleted files, disk cloning and imaging, data structure templates, RAM analysis, format conversion (hex, base64, binary), file comparison and synchronisation, scripts and macros in commercial editions.",
+  "Licence and caveats: shareware — the evaluation version is limited in writing features and file size, while full editions (Standard, Specialist, Forensic) are paid. The catalog version is 21.8 (official x-ways.net, archive winhex.zip, 4.2 MB); Windows 7–11 are supported (x86 and x64), the UI is in English."
+ ],
+ "eg": [
+  "Unpack the downloaded winhex.zip and run WinHex.exe as administrator.",
+  "Open a file via File → Open or a device via Tools → Open Disk; Edit → Open RAM opens memory.",
+  "Navigate with Position → Go to Offset (Ctrl+G) to reach the needed address.",
+  "Search with Ctrl+F or Ctrl+Alt+F for text or hex values; Find All lists every match.",
+  "To recover deleted files use Tools → Open Disk, pick the volume, then Tools → File Recovery → Recover Deleted Files.",
+  "Edit only a copy: save changes to a new file or image via File → Save As.",
+  "Use Tools → Compute Hash for checksums and compare hashes before and after operations."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x86 и x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 256 МБ",
+  "disk": "Около 20 МБ",
+  "extra": "Права администратора для доступа к дискам и ОЗУ; условно-бесплатная (пробная версия с ограничениями); работайте с копиями данных",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "256 MB or more",
+  "diskEn": "About 20 MB",
+  "extraEn": "Administrator rights for disk and RAM access; shareware (limited evaluation); work on copies of data"
+ },
+ "shot": {"action": "keep"}
+},
+"1083": {
+ "s": "Sandboxie 5.74.2: утилита для безопасного запуска программ в изолированной песочнице — изменения файлов и реестра не затрагивают систему и легко отменяются; открытый исходный код (Sandboxie Classic, проект Sandboxie-Plus); 3,0 МБ",
+ "f": [
+  "Sandboxie — утилита для запуска программ в изолированной «песочнице»: всё, что приложение записывает в файлы и реестр, попадает не в систему, а в отдельную папку песочницы. После работы содержимое можно удалить одной кнопкой, и система останется нетронутой — это защищает от нежелательных изменений, вирусов-вымогателей и мусора после теста новых программ.",
+  "Возможности: запуск браузеров и любых программ в песочнице (контекстное меню «Запустить в песочнице»), принудительный запуск (Forced Programs/Folders), несколько песочниц с разными настройками, ограничение доступа к ресурсам (интернет, файлы, буфер обмена), перенос файлов из песочницы в реальную систему, сохранение песочницы для повторного использования, журнал и просмотр содержимого.",
+  "Лицензия и нюансы: Sandboxie был открыт в 2020 году и теперь развивается сообществом как проект Sandboxie-Plus (Open Source, GPL-3.0); в каталоге — Sandboxie Classic 5.74.2 (классический интерфейс, соответствует Sandboxie Plus 1.19.2). Установка требует драйвера и перезагрузки; на Windows 11 с включённой изоляцией ядра (Memory Integrity) возможны проблемы. Поддерживаются Windows 7–11 (x64)."
+ ],
+ "g": [
+  "Запустите скачанный Sandboxie-Classic-x64-v5.74.2.exe от имени администратора и завершите установку, приняв соглашение.",
+  "Перезагрузите компьютер, если установщик попросит, — драйвер песочницы загружается при старте.",
+  "Запустите Sandboxie Control (значок в трее).",
+  "Правой кнопкой по любому ярлыку или файлу выберите «Запустить в песочнице» (Run Sandboxed).",
+  "Поработайте с программой; её изменения копятся только в песочнице.",
+  "Чтобы удалить следы, откройте Sandboxie Control → «Песочница → Удалить содержимое».",
+  "Для постоянной изоляции добавьте программу в «Принудительные программы» в настройках песочницы."
+ ],
+ "es": "Sandboxie 5.74.2: a tool to run programs safely in an isolated sandbox — file and registry changes do not touch the system and are easily undone; open source (Sandboxie Classic, Sandboxie-Plus project); 3.0 MB",
+ "ef": [
+  "Sandboxie runs programs in an isolated sandbox: everything an app writes to files and the registry goes not into the system but into a separate sandbox folder. After work you delete the contents with one click and the system stays untouched — protecting against unwanted changes, ransomware and clutter from testing new programs.",
+  "Features: running browsers and any apps sandboxed (context menu “Run Sandboxed”), forced programs/folders, several sandboxes with separate settings, resource restrictions (internet, files, clipboard), recovering files from the sandbox to the real system, keeping a sandbox for reuse, a log and content viewer.",
+  "Licence and caveats: Sandboxie was open-sourced in 2020 and is now developed by the community as Sandboxie-Plus (open source, GPL-3.0); the catalog ships Sandboxie Classic 5.74.2 (classic GUI, corresponds to Sandboxie Plus 1.19.2). It installs a driver and may need a reboot; on Windows 11 with Memory Integrity enabled issues are possible. Windows 7–11 are supported (x64)."
+ ],
+ "eg": [
+  "Run the downloaded Sandboxie-Classic-x64-v5.74.2.exe as administrator and finish setup, accepting the agreement.",
+  "Reboot if the installer asks — the sandbox driver loads at startup.",
+  "Open Sandboxie Control (tray icon).",
+  "Right-click any shortcut or file and choose “Run Sandboxed”.",
+  "Work with the program; its changes accumulate only in the sandbox.",
+  "To wipe traces open Sandboxie Control → Sandbox → Delete Contents.",
+  "For permanent isolation add the program to Forced Programs in the sandbox settings."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 512 МБ",
+  "disk": "Около 50 МБ плюс место под содержимое песочницы",
+  "extra": "Права администратора; перезагрузка после установки; на Windows 11 может конфликтовать с изоляцией ядра; бесплатно (GPL-3.0)",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "512 MB or more",
+  "diskEn": "About 50 MB plus space for sandbox contents",
+  "extraEn": "Administrator rights; a reboot after installation; may conflict with core isolation on Windows 11; free (GPL-3.0)"
+ },
+ "shot": {"action": "keep"}
+},
+"1084": {
+ "s": "DS4Windows 3.3.3: портативная программа, которая превращает геймпад Sony DualShock 4 и DualSense в контроллер Xbox 360/One на ПК — переназначение кнопок, профили, макросы, подсветка, тачпад как мышь; бесплатно, открытый исходный код; 4,1 МБ",
+ "f": [
+  "DS4Windows (форк Ryochan7, развивающий проект Jays2Kings) — программа, которая делает геймпады Sony DualShock 4 и DualSense полноценными контроллерами Xbox 360/One для Windows: игры, не знающие о «соньках», начинают видеть стандартный XInput-геймпад. Работает по USB и Bluetooth, хранит настройки в профилях.",
+  "Возможности: переназначение кнопок и стиков, профили под игры с автопереключением, макросы и комбинации, цвет и яркость подсветки DualShock 4, тачпад в роли мыши или дополнительных кнопок, вибрация, настройка порогов стиков и «мёртвых зон», гироскоп как управление мышью, индикатор заряда, эмуляция клавиатуры и мыши, специальные действия (например, Ctrl+Shift для печати без перезаписи буфера).",
+  "Лицензия и нюансы: бесплатно, открытый исходный код (GPL-3.0, GitHub Ryochan7/DS4Windows); в каталоге архив DS4Windows_3.3.3_x64.zip с зеркала SoftPortal, распаковывается без установки. Для эмуляции контроллера нужен драйвер ViGEmBus (программа предложит его установить); права администратора — для работы с HID-устройствами. Windows 7–11 (x64); интерфейс на русском."
+ ],
+ "g": [
+  "Распакуйте скачанный архив DS4Windows_3.3.3_x64.zip в папку и запустите DS4Windows.exe от имени администратора.",
+  "При первом запуске установите драйвер ViGEmBus, если программа предложит, и перезагрузите компьютер.",
+  "Подключите геймпад DualShock 4 или DualSense по USB или Bluetooth (для Bluetooth включите сопряжение в параметрах Windows).",
+  "На вкладке «Контроллеры» проверьте, что геймпад отображается и его состояние активно.",
+  "Откройте профиль и перенастройте кнопки, стики, подсветку и вибрацию под свои задачи.",
+  "Для игр создайте отдельные профили с автопереключением, а при необходимости — макросы.",
+  "Сохраните настройки; при желании включите запуск при старте Windows в настройках."
+ ],
+ "es": "DS4Windows 3.3.3: a portable app that turns Sony DualShock 4 and DualSense gamepads into Xbox 360/One controllers on PC — button remapping, profiles, macros, lightbar, touchpad as a mouse; free and open source; 4.1 MB",
+ "ef": [
+  "DS4Windows (Ryochan7 fork of the Jays2Kings project) makes Sony DualShock 4 and DualSense gamepads act as proper Xbox 360/One controllers for Windows: games unaware of DualShock see a standard XInput pad. It works over USB and Bluetooth and stores settings in profiles.",
+  "Features: button and stick remapping, per-game profiles with auto-switching, macros and combos, DualShock 4 lightbar colour and brightness, touchpad as a mouse or extra buttons, rumble, stick thresholds and dead zones, gyro as mouse control, battery level, keyboard and mouse emulation and special actions.",
+  "Licence and caveats: free and open source (GPL-3.0, GitHub Ryochan7/DS4Windows); the catalog ships DS4Windows_3.3.3_x64.zip from a SoftPortal mirror, unpacked without installation. Controller emulation needs the ViGEmBus driver (the app offers to install it); administrator rights are needed for HID access. Windows 7–11 (x64); the UI is in Russian."
+ ],
+ "eg": [
+  "Unpack the downloaded DS4Windows_3.3.3_x64.zip into a folder and run DS4Windows.exe as administrator.",
+  "On first launch install the ViGEmBus driver if offered and reboot.",
+  "Connect the DualShock 4 or DualSense over USB or Bluetooth (enable pairing in Windows settings for Bluetooth).",
+  "On the Controllers tab check that the gamepad appears and its state is active.",
+  "Open the profile and remap buttons, sticks, lightbar and rumble for your needs.",
+  "For games create separate profiles with auto-switching, and macros if needed.",
+  "Save the settings and optionally enable Start with Windows."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 256 МБ",
+  "disk": "Около 50 МБ",
+  "extra": "Геймпад DualShock 4 или DualSense; драйвер ViGEmBus и права администратора; Bluetooth-адаптер для беспроводного подключения; бесплатно (GPL-3.0)",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "256 MB or more",
+  "diskEn": "About 50 MB",
+  "extraEn": "A DualShock 4 or DualSense gamepad; the ViGEmBus driver and admin rights; a Bluetooth adapter for wireless; free (GPL-3.0)"
+ },
+ "shot": {"action": "keep"}
+},
+"1085": {
+ "s": "Classic Shell 4.3.1: возвращает классическое меню «Пуск» в Windows 7/8/8.1/10, добавляет панели инструментов в Проводник, классический интерфейс копирования и расширяет навигацию по файлам; бесплатно, открытый исходный код (проект завершён, есть наследник Open-Shell); 7,0 МБ",
+ "f": [
+  "Classic Shell (IvoSoft, автор Иво Белчев) — легендарная программа, возвращающая привычный классический интерфейс: меню «Пуск» в стиле Windows 2000/XP/7 для Windows 8, 8.1 и 10, панели инструментов и кнопку «Наверх» в Проводнике, классический диалог копирования файлов с подробностями, расширенные возможности навигации и поиска.",
+  "Возможности: несколько стилей меню «Пуск» (классический, Windows XP, Windows 7) с настройкой скинов, иконок, прозрачности и списка программ, настраиваемые кнопки и панели, отдельный классический стиль Проводника, меню «Пуск» в полноэкранном режиме, поиск по программам, настройкам, файлам и реестру, горячие клавиши, редактор скинов и тонкая настройка под себя.",
+  "Лицензия и нюансы: программа бесплатная и с открытым исходным кодом (MIT), но проект завершён в 2017 году — последняя версия 4.3.1 хорошо работает на Windows 7–10, а для Windows 11 лучше подходит наследник Open-Shell. В каталоге локальная русская сборка ClassicShellSetup_4_3_1-ru.exe (зеркало SoftPortal). Перед установкой создайте точку восстановления."
+ ],
+ "g": [
+  "Запустите скачанный ClassicShellSetup_4_3_1-ru.exe и выберите компоненты: Classic Start Menu, Classic Explorer, Classic IE.",
+  "Нажмите «Далее», примите соглашение и завершите установку; при предложении перезапустить Проводник согласитесь.",
+  "Откройте меню «Пуск» — в его верхней части появится кнопка «Настройки Classic Shell».",
+  "На вкладке «Стиль меню» выберите стиль (Классический, Windows XP, Windows 7) и настройте оформление.",
+  "В разделе «Кнопка» и «Базовые настройки» задайте вид кнопки, режим открытия и горячие клавиши.",
+  "На вкладке «Проводник» включите панели инструментов и классический интерфейс копирования, если нужно.",
+  "Для поиска и списка программ настройте соответствующие вкладки и нажмите «ОК»."
+ ],
+ "es": "Classic Shell 4.3.1: brings the classic Start menu back to Windows 7/8/8.1/10, adds Explorer toolbars, the classic copy dialog and better file navigation; free and open source (project ended, Open-Shell is its successor); 7.0 MB",
+ "ef": [
+  "Classic Shell (IvoSoft, by Ivo Beltchev) is a legendary program that restores the familiar classic interface: a Windows 2000/XP/7-style Start menu for Windows 8, 8.1 and 10, Explorer toolbars, an Up button, the classic file copy dialog with details and extended navigation and search.",
+  "Features: several Start menu styles (Classic, Windows XP, Windows 7) with skins, icons, transparency and program list settings, customisable buttons and toolbars, a separate classic Explorer style, a full-screen Start menu, search across programs, settings, files and the registry, hotkeys, a skin editor and fine tuning.",
+  "Licence and caveats: free and open source (MIT), but the project ended in 2017 — the final 4.3.1 works well on Windows 7–10, while Windows 11 is better served by its successor Open-Shell. The catalog ships a local Russian build ClassicShellSetup_4_3_1-ru.exe (SoftPortal mirror). Create a restore point before installing."
+ ],
+ "eg": [
+  "Run the downloaded ClassicShellSetup_4_3_1-ru.exe and pick components: Classic Start Menu, Classic Explorer, Classic IE.",
+  "Click Next, accept the agreement and finish; allow Explorer to restart if prompted.",
+  "Open the Start menu — a “Classic Shell settings” button appears at its top.",
+  "On the Menu style tab pick Classic, Windows XP or Windows 7 and tune the look.",
+  "Under Button and Basic settings set the button look, open behaviour and hotkeys.",
+  "On the Explorer tab enable toolbars and the classic copy dialog if needed.",
+  "Configure search and program list tabs, then click OK."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10 (для Windows 11 используйте Open-Shell)",
+  "bit": "x86 и x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 256 МБ",
+  "disk": "Около 50 МБ",
+  "extra": "Права администратора; точка восстановления перед установкой; бесплатно (MIT), проект не обновляется с 2017 года",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "256 MB or more",
+  "diskEn": "About 50 MB",
+  "extraEn": "Administrator rights; a restore point before installation; free (MIT), not updated since 2017"
+ },
+ "shot": {"action": "keep"}
+},
+"1086": {
+ "s": "StartIsBack++ 2.9.19: возвращает в Windows 10 привычное меню «Пуск» из Windows 7 с настройкой оформления, кнопок, поиска и поведения панели задач; лёгкий и быстрый; пробный период, затем недорогая платная лицензия; 1,5 МБ",
+ "f": [
+  "StartIsBack++ — программа, возвращающая в Windows 10 классическое меню «Пуск» в стиле Windows 7: список программ, закреплённые значки, поиск, список «Все программы» и единый интерфейс без плиток. Работает как нативная надстройка, почти не потребляет ресурсов и заметно быстрее встроенного меню.",
+  "Возможности: настройка скинов и оформления (стили Windows 7 и Windows 10 с разными цветами), настраиваемая кнопка «Пуск» и её значок, контекстные меню панели задач, переходники для классических меню и быстрых ссылок, параметры поиска, поведение панели задач и меню при нажатии Win, настройка «Панель задач → Пуск» с точным контролем, профили установки в обход ограничений Windows.",
+  "Лицензия и нюансы: программа платная с бесплатным пробным периодом (около 30 дней), лицензия недорогая (порядка 4–5 долларов на один ПК) и постоянная; после выхода Windows 11 актуальнее стал преемник StartAllBack (автор делает и его). Версия в каталоге — 2.9.19 (ссылка на зеркало SoftPortal, файл StartIsBackPlusPlus_setup.exe); поддерживаются Windows 10 (x64 и x86), для Windows 11 программа не предназначена."
+ ],
+ "g": [
+  "Запустите скачанный StartIsBackPlusPlus_setup.exe от имени администратора.",
+  "Нажмите «Install for me only» или «Install for all users» и дождитесь установки.",
+  "Щёлкните правой кнопкой по кнопке «Пуск» → «Свойства» (или откройте StartIsBack Configuration).",
+  "На вкладке «Внешний вид» выберите стиль меню, цвет и кнопку Пуск.",
+  "На вкладке «Настройки» задайте горячие клавиши, поведение меню и список закреплённых программ.",
+  "На вкладке «Панель задач» настройте внешний вид и контекстные меню.",
+  "Активируйте программу после пробного периода, введя ключ в окне «О программе», или удалите её через «Установка и удаление программ»."
+ ],
+ "es": "StartIsBack++ 2.9.19: brings back the familiar Windows 7 Start menu to Windows 10 with customisable look, buttons, search and taskbar behaviour; light and fast; trial period, then an inexpensive paid licence; 1.5 MB",
+ "ef": [
+  "StartIsBack++ returns the classic Windows 7-style Start menu to Windows 10: program list, pinned icons, search, the All Programs list and a uniform interface without tiles. It works as a native add-on, uses almost no resources and feels noticeably faster than the built-in menu.",
+  "Features: skins and appearance settings (Windows 7 and Windows 10 styles in various colours), customisable Start button and icon, taskbar context menus, jumpers for classic menus and quick links, search options, taskbar and menu behaviour when pressing Win, and precise Start menu and taskbar control.",
+  "Licence and caveats: the program is paid with a free trial (about 30 days); the licence is inexpensive (around 4–5 USD per PC) and perpetual. After Windows 11 arrived, its successor StartAllBack became the relevant option (same author). The catalog version is 2.9.19 (link to a SoftPortal mirror, file StartIsBackPlusPlus_setup.exe); Windows 10 is supported (x64 and x86), the program is not meant for Windows 11."
+ ],
+ "eg": [
+  "Run the downloaded StartIsBackPlusPlus_setup.exe as administrator.",
+  "Click “Install for me only” or “Install for all users” and wait for setup.",
+  "Right-click the Start button → Properties (or open StartIsBack Configuration).",
+  "On the Appearance tab pick the menu style, colour and Start button.",
+  "On the Settings tab set hotkeys, menu behaviour and the pinned program list.",
+  "On the Taskbar tab tune the look and context menus.",
+  "Activate the program after the trial by entering the key under About, or uninstall it via Programs and Features."
+ ],
+ "spec": {
+  "os": "Windows 10 (x86 и x64); для Windows 11 используйте StartAllBack",
+  "bit": "x86 и x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 128 МБ",
+  "disk": "Около 10 МБ",
+  "extra": "Права администратора; пробный период, затем недорогая лицензия",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "128 MB or more",
+  "diskEn": "About 10 MB",
+  "extraEn": "Administrator rights; a trial period, then an inexpensive licence"
+ },
+ "shot": {"action": "keep"}
+}
+}

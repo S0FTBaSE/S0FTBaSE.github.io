@@ -1,0 +1,362 @@
+{
+"1095": {
+ "s": "BurnAware Free 19.6 (Burnaware Technologies): бесплатная программа для записи CD, DVD и Blu-ray — диски с данными, аудио-CD, DVD-видео, загрузочные диски, работа с ISO-образами, стирание перезаписываемых дисков и проверка; лёгкая и простая; 11,9 МБ",
+ "f": [
+  "BurnAware Free — бесплатная редакция популярного «прожига» от канадской компании Burnaware Technologies: запись CD, DVD и Blu-ray с данными, аудио-CD, DVD-видео, MP3-дисков, загрузочных дисков, а также создание, запись и копирование ISO-образов. Программа лёгкая (установщик около 12 МБ), работает быстро и не нагружает систему.",
+  "Возможности: мастера создания дисков с данными и мультимедиа, запись ISO-образов и образов других форматов, копирование дисков и создание образов, стирание перезаписываемых CD-RW/DVD-RW/BD-RE (быстрое и полное), проверка записанного диска, выбор скорости и числа копий, работа с несколькими приводами, поддержка Blu-ray (в том числе BD-R/RE) и загрузочных ISO.",
+  "Лицензия и нюансы: редакция Free бесплатна для личного и коммерческого использования, но не умеет записывать диски с сессиями (multisession), разбивать большие архивы на несколько дисков и напрямую копировать «диск в диск» — эти возможности есть в платной Premium. Версия в каталоге — 19.6 (файл burnaware_free_19.6.exe с зеркала SoftPortal); поддерживаются Windows 7–11 (x86 и x64); интерфейс на русском языке."
+ ],
+ "g": [
+  "Вставьте чистый диск и запустите скачанный burnaware_free_19.6.exe, установите программу.",
+  "Запустите BurnAware Free; в главном окне выберите задачу, например «Записать данные» или «Записать ISO».",
+  "Перетащите файлы и папки в окно проекта; при необходимости задайте метку диска и файловую систему (ISO 9660, UDF).",
+  "Выберите привод, скорость записи и число копий; отметьте «Проверять записанные данные».",
+  "Нажмите «Записать» и дождитесь завершения; при ошибке снизьте скорость.",
+  "Для копии диска используйте «Создать образ с диска», затем «Записать ISO» на новый носитель.",
+  "Для аудио-CD выберите «Аудио CD», добавьте треки (WAV/MP3/WMA) и запишите в режиме Audio CD."
+ ],
+ "es": "BurnAware Free 19.6 (Burnaware Technologies): a free tool for burning CD, DVD and Blu-ray — data discs, audio CDs, DVD-Video, bootable media, ISO images, erasing rewritable discs and verification; lightweight and simple; 11.9 MB",
+ "ef": [
+  "BurnAware Free is the free edition of the popular burning suite from Canada's Burnaware Technologies: writing CD, DVD and Blu-ray with data, audio CDs, DVD-Video, MP3 discs, bootable discs, plus creating, burning and copying ISO images. The program is light (installer about 12 MB), fast and easy on the system.",
+  "Features: wizards for data and multimedia discs, burning ISO and other image formats, disc copying and image creation, erasing rewritable CD-RW/DVD-RW/BD-RE (quick or full), post-burn verification, speed and copy count selection, multi-drive support, Blu-ray (BD-R/RE) and bootable ISO support.",
+  "Licence and caveats: the Free edition is free for personal and commercial use but lacks multisession discs, disc spanning for large archives and direct disc-to-disc copy — those live in paid Premium. The catalog version is 19.6 (file burnaware_free_19.6.exe from a SoftPortal mirror); Windows 7–11 are supported (x86 and x64); the UI is in Russian."
+ ],
+ "eg": [
+  "Insert a blank disc, run the downloaded burnaware_free_19.6.exe and install.",
+  "Launch BurnAware Free and pick a task in the main window, e.g. Burn Data Disc or Burn ISO.",
+  "Drag files and folders into the project; set the disc label and file system (ISO 9660, UDF) if needed.",
+  "Choose the drive, burn speed and number of copies; tick Verify written data.",
+  "Click Burn and wait; lower the speed if an error occurs.",
+  "To copy a disc use Create Image from Disc, then Burn ISO Image onto a new disc.",
+  "For an audio CD pick Audio CD, add tracks (WAV/MP3/WMA) and burn in Audio CD mode."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x86 и x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 256 МБ",
+  "disk": "Около 100 МБ",
+  "extra": "Записывающий привод CD/DVD/Blu-ray и чистые диски; права администратора; Free-редакция без multisession, Premium — платная",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "256 MB or more",
+  "diskEn": "About 100 MB",
+  "extraEn": "A CD/DVD/Blu-ray recorder and blank discs; administrator rights; the Free edition lacks multisession, Premium is paid"
+ },
+ "shot": {"action": "keep"}
+},
+"1096": {
+ "s": "CDBurnerXP 4.5.8.7128: бесплатная программа для записи CD, DVD и Blu-ray с поддержкой ISO, загрузочных дисков, аудио-CD и копирования дисков; работает на всех версиях Windows (x86 и x64); 5,1 МБ",
+ "f": [
+  "CDBurnerXP — популярная бесплатная программа для записи дисков на Windows: данные на CD/DVD/Blu-ray, аудио-CD с нормализацией громкости и паузами, загрузочные диски, создание и запись ISO-образов, копирование дисков, стирание перезаписываемых носителей. Лёгкая, но с богатым набором опций.",
+  "Возможности: мультисессии (дописывание дисков), запись и создание ISO (в том числе загрузочных с загрузочным сектором El Torito), запись аудио-CD с поддержкой WAV, MP3, WMA и OGG с конвертацией в PCM, копирование дисков и образов, стирание CD-RW/DVD-RW/BD-RE, проверка записанных данных, работа с Blu-ray (BD-R/RE), командная строка и планировщик задач, сохранение проектов записей.",
+  "Лицензия и нюансы: программа бесплатная (freeware, Canneverbe Limited, проект CDBurnerXP), лицензия допускает личное и коммерческое использование. Установщик может предлагать установить дополнительное ПО — снимите лишние галочки. Версия в каталоге — 4.5.8.7128 (файл downloadsetup.exe с зеркала SoftPortal); поддерживаются Windows 7–11 (x86 и x64); интерфейс на русском."
+ ],
+ "g": [
+  "Вставьте чистый диск, запустите скачанный downloadsetup.exe и установите CDBurnerXP (в бесплатном мастере можно выбрать редакцию Free).",
+  "При первом запуске отметьте «Бесплатная» и при желании снимите галочку проверки обновлений.",
+  "В главном окне выберите «Записать файлы и папки» или «Записать ISO-образ».",
+  "Добавьте файлы, задайте метку диска и при необходимости отметьте «Продолжить мультисессию».",
+  "Выберите привод и скорость; нажмите «Записать».",
+  "Для аудио-CD выберите «Записать аудио-CD», добавьте треки и настройте паузы между ними.",
+  "Для загрузочного диска выберите «Записать загрузочный ISO» или укажите загрузочный образ в проекте."
+ ],
+ "es": "CDBurnerXP 4.5.8.7128: a free disc-burning tool for CD, DVD and Blu-ray with ISO, bootable discs, audio CDs and disc copying; runs on all Windows versions (x86 and x64); 5.1 MB",
+ "ef": [
+  "CDBurnerXP is a popular free Windows disc-burning program: data on CD/DVD/Blu-ray, audio CDs with volume normalisation and gaps, bootable discs, creating and burning ISO images, disc copying and erasing rewritable media. Lightweight, yet rich in options.",
+  "Features: multisession (appending) discs, ISO creation and burning (including bootable ones with an El Torito boot sector), audio CD burning from WAV, MP3, WMA and OGG with PCM conversion, disc and image copying, erasing CD-RW/DVD-RW/BD-RE, post-burn verification, Blu-ray (BD-R/RE), command line and task scheduler, saveable burn projects.",
+  "Licence and caveats: freeware (Canneverbe Limited, the CDBurnerXP project), licensed for personal and commercial use. The installer may offer extra software — untick what you do not need. The catalog version is 4.5.8.7128 (file downloadsetup.exe from a SoftPortal mirror); Windows 7–11 are supported (x86 and x64); the UI is in Russian."
+ ],
+ "eg": [
+  "Insert a blank disc, run the downloaded downloadsetup.exe and install CDBurnerXP (the free wizard can pick the Free edition).",
+  "On first launch choose Free and untick the update check if you do not want it.",
+  "In the main window pick Burn files and folders or Burn ISO image.",
+  "Add files, set the disc label and tick Continue multisession if needed.",
+  "Choose the drive and speed and click Burn.",
+  "For an audio CD pick Burn audio CD, add tracks and adjust track gaps.",
+  "For a bootable disc choose Burn bootable ISO or supply the boot image in the project."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x86 и x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 512 МБ",
+  "disk": "Около 100 МБ (нужен .NET Framework 4.x)",
+  "extra": "Записывающий привод и чистые диски; права администратора; в установщике снимите дополнительные предложения",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "512 MB or more",
+  "diskEn": "About 100 MB (.NET Framework 4.x required)",
+  "extraEn": "A recorder drive and blank discs; administrator rights; untick extra offers in the installer"
+ },
+ "shot": {"action": "keep"}
+},
+"1097": {
+ "s": "PowerISO 9.5: универсальная программа для работы с ISO-образами — создание, редактирование, монтирование в виртуальные приводы, запись на диск, конвертация между форматами ISO/BIN/CUE/NRG/DAA и извлечение файлов; пробная версия с ограничением, полная — платная; 8,2 МБ",
+ "f": [
+  "PowerISO — один из ветеранов рынка образов дисков: создаёт ISO-образы из файлов и папок и с дисков, конвертирует между форматами ISO, BIN/CUE, NRG, DAA, UIF, MDF/MDS, монтирует образы в виртуальные CD/DVD-приводы, записывает их на болванки и извлекает содержимое без прожига.",
+  "Возможности: редактирование ISO (добавление, удаление и переименование файлов, создание загрузочных ISO), монтирование до 23 виртуальных приводов, копирование дисков и стирание перезаписываемых, создание загрузочной USB-флешки, извлечение аудиотреков, работа с образами Xbox/PlayStation и DVD-видео, интеграция в проводник Windows, поддержка UDF и HFS+, сжатие образов.",
+  "Лицензия и нюансы: программа условно-бесплатная — незарегистрированная версия позволяет работать с файлами и образами, но ограничивает создание и запись образов размером свыше 300 МБ (и не имеет части функций), для снятия ограничений нужна платная лицензия. Версия в каталоге — 9.5 (файл poweriso_setup.exe с зеркала SoftPortal); поддерживаются Windows 7–11 (x86 и x64), есть 64-битная версия; интерфейс на русском."
+ ],
+ "g": [
+  "Запустите скачанный poweriso_setup.exe, установите программу и при первом запуске нажмите «Продолжить пробный период».",
+  "Чтобы смонтировать образ: «Файл → Монтировать образ» или выберите «Mount» в меню диска; виртуальные приводы появятся в «Моём компьютере».",
+  "Для создания образа: «Инструменты → Создать образ файла/образа папки → Добавить файлы/папки» и «Сохранить как ISO».",
+  "Для записи: «Инструменты → Записать образ на диск», выберите образ, привод и скорость.",
+  "Для создания загрузочной флешки: «Инструменты → Создать загрузочный USB» (нужен образ или дистрибутив).",
+  "Для конвертации используйте «Инструменты → Конвертировать» и выберите выходной формат.",
+  "Чтобы извлечь файлы из образа, откройте его и нажмите «Извлечь»."
+ ],
+ "es": "PowerISO 9.5: a universal ISO image tool — create, edit, mount into virtual drives, burn to disc, convert between ISO/BIN/CUE/NRG/DAA and extract files; limited trial, full version paid; 8.2 MB",
+ "ef": [
+  "PowerISO is a veteran of the disc image market: it creates ISO images from files, folders and discs, converts between ISO, BIN/CUE, NRG, DAA, UIF and MDF/MDS, mounts images into virtual CD/DVD drives, burns them to media and extracts contents without burning.",
+  "Features: ISO editing (add, delete, rename files; bootable ISO creation), mounting up to 23 virtual drives, disc copying and erasing rewritable media, bootable USB creation, audio track extraction, Xbox/PlayStation and DVD-Video image handling, Windows Explorer integration, UDF and HFS+ support, image compression.",
+  "Licence and caveats: shareware — the unregistered version works with files and images but limits creating and burning images over 300 MB (and some features), lifted by a paid licence. The catalog version is 9.5 (file poweriso_setup.exe from a SoftPortal mirror); Windows 7–11 are supported (x86 and x64), there is a 64-bit build; the UI is in Russian."
+ ],
+ "eg": [
+  "Run the downloaded poweriso_setup.exe, install and click Continue trial on first launch.",
+  "To mount an image: File → Mount Image or Mount in the drive menu; virtual drives appear in This PC.",
+  "To create an image: Tools → Create File Image/Create Folder Image → Add files and folders, then Save as ISO.",
+  "To burn: Tools → Burn Image to Disc, pick the image, drive and speed.",
+  "To make a bootable USB: Tools → Create Bootable USB Drive (an image or distribution needed).",
+  "To convert use Tools → Convert and choose the output format.",
+  "To extract files from an image, open it and click Extract."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x86 и x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 256 МБ",
+  "disk": "Около 50 МБ плюс место под образы",
+  "extra": "Права администратора для установки драйвера виртуального привода; для записи — привод и диски; пробная версия ограничена, полная — платная",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "256 MB or more",
+  "diskEn": "About 50 MB plus space for images",
+  "extraEn": "Administrator rights to install the virtual drive driver; for burning a recorder and discs; the trial is limited, the full version is paid"
+ },
+ "shot": {"action": "keep"}
+},
+"1098": {
+ "s": "DAEMON Tools Ultra 7.0.0.1863: профессиональная версия эмулятора приводов — монтаж десятков форматов образов в виртуальные диски, создание загрузочных USB, RAM-диск, конвертация и запись образов, бэкап дисков; пробная версия, полная — по лицензии; 40,5 МБ",
+ "f": [
+  "DAEMON Tools Ultra — старшая редакция легендарного эмулятора CD/DVD-приводов: монтирует ISO, MDF/MDS, NRG, BIN/CUE, IMG, VHD, VMDK, VDI, WIM и десятки других форматов в виртуальные приводы, позволяя запускать игры и программы, требующие диска, без физического носителя.",
+  "Возможности: до 32 виртуальных приводов (в зависимости от редакции), создание образов дисков и их запись, конвертация форматов, загрузочная USB-флешка (в том числе с Windows), RAM-диск для ускорения работы браузеров и темп-файлов, «Продвинутое создание образов» с редактированием, клонирование и резервное копирование дисков, виртуальный жёсткий диск (VHD), интеграция в проводник и подключение образов по сети.",
+  "Лицензия и нюансы: программа платная, в каталоге ссылка на установщик DAEMONToolsUltra700-1863.exe с зеркала SoftPortal — это пробная версия (обычно 14 дней), после чего нужна лицензия (есть личная и коммерческая). Бесплатная альтернатива — DAEMON Tools Lite. Версия — 7.0.0.1863; поддерживаются Windows 7–11 (x86 и x64); интерфейс на русском."
+ ],
+ "g": [
+  "Запустите скачанный DAEMONToolsUltra700-1863.exe и установите программу (потребуется перезагрузка для драйвера).",
+  "При первом запуске выберите «Пробный период» или введите ключ.",
+  "Чтобы смонтировать образ, перетащите его в окно программы или нажмите «Смонтировать» и укажите файл — он появится в «Моём компьютере».",
+  "Для создания образа выберите «Создать образ»: с диска, папки или файла, и укажите выходной формат.",
+  "Для загрузочной флешки используйте «Записать образ на USB» и выберите ISO и накопитель.",
+  "Чтобы подключить RAM-диск, отметьте в настройках «RAM Disk», задайте размер и отображаемую букву.",
+  "Для конвертации образа откройте «Конвертировать» и выберите целевой формат."
+ ],
+ "es": "DAEMON Tools Ultra 7.0.0.1863: the professional edition of the virtual drive emulator — mount dozens of image formats, create bootable USBs, RAM disks, convert and burn images, back up discs; trial version, full use by licence; 40.5 MB",
+ "ef": [
+  "DAEMON Tools Ultra is the senior edition of the famous CD/DVD drive emulator: it mounts ISO, MDF/MDS, NRG, BIN/CUE, IMG, VHD, VMDK, VDI, WIM and dozens of other formats into virtual drives, so games and apps that require a disc run without physical media.",
+  "Features: up to 32 virtual drives (depending on the edition), disc imaging and burning, format conversion, bootable USB creation (Windows included), a RAM disk to speed up browsers and temp files, advanced image creation with editing, disc cloning and backup, a virtual hard drive (VHD), Explorer integration and network image mounting.",
+  "Licence and caveats: paid software; the catalog link points to DAEMONToolsUltra700-1863.exe from a SoftPortal mirror — a trial (usually 14 days) that needs a licence afterwards (personal or commercial). DAEMON Tools Lite is the free alternative. Version 7.0.0.1863; Windows 7–11 are supported (x86 and x64); the UI is in Russian."
+ ],
+ "eg": [
+  "Run the downloaded DAEMONToolsUltra700-1863.exe and install (a reboot is needed for the driver).",
+  "On first launch pick the trial period or enter a key.",
+  "To mount an image drag it into the window or click Mount and pick the file — it appears in This PC.",
+  "To create an image choose Create Image: from a disc, folder or file, and pick the output format.",
+  "For a bootable USB use Burn Image to USB and pick the ISO and the drive.",
+  "To enable a RAM disk tick RAM Disk in settings, set the size and drive letter.",
+  "To convert an image open Convert and choose the target format."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x86 и x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 512 МБ (для RAM-диска — по его размеру)",
+  "disk": "Около 150 МБ плюс место под образы",
+  "extra": "Права администратора; перезагрузка после установки драйвера; пробная версия ограничена по времени, полная — платная",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "512 MB or more (plus the RAM disk size)",
+  "diskEn": "About 150 MB plus space for images",
+  "extraEn": "Administrator rights; a reboot after driver install; the trial is time-limited, the full version is paid"
+ },
+ "shot": {"action": "keep"}
+},
+"1099": {
+ "s": "Advanced IP Scanner 2.5.4594.1 (Famatech): бесплатный сканер локальной сети — находит компьютеры, серверы, принтеры, роутеры и камеры, показывает IP и MAC-адреса, открытые сетевые ресурсы и позволяет подключаться по RDP и Radmin, а также включать по сети; 20,1 МБ",
+ "f": [
+  "Advanced IP Scanner от Famatech (разработчика Radmin) — бесплатный и очень быстрый сканер локальной сети: в один клик находит все устройства в подсети, показывает их IP-адреса, MAC-адреса, имена и производителей, а также открытые папки и сетевые сервисы. Отлично подходит админам, монтажникам и домашним пользователям.",
+  "Возможности: сканирование диапазона IP или всей подсети, определение сетевых ресурсов (общие папки и их права), встроенные подключения по RDP и Radmin, Wake-on-LAN (включение ПК по сети), удалённое выключение, экспорт результатов в CSV/HTML, настройка диапазонов, запуск как портативная программа, удобная фильтрация и поиск, поддержка VPN-подключений и списка избранных устройств.",
+  "Лицензия и нюансы: программа бесплатная для домашнего и коммерческого использования (freeware, famatech.com), работает на Windows XP–11 (x86 и x64), есть русский интерфейс. Сканировать можно только свою сеть — сканирование чужих сетей без разрешения незаконно. Версия в каталоге — 2.5.4594.1 (официальная ссылка advanced-ip-scanner.com, файл Advanced_IP_Scanner_2.5.4594.1.exe)."
+ ],
+ "g": [
+  "Запустите скачанный Advanced_IP_Scanner_2.5.4594.1.exe и установите программу (есть портативный режим).",
+  "При первом запуске выберите диапазон — обычно программа сама подставляет вашу подсеть (например, 192.168.0.1–192.168.0.254).",
+  "Нажмите «Сканировать» и дождитесь завершения — список устройств появится в таблице.",
+  "Щёлкните по устройству, чтобы открыть его карточку: открытые порты, ресурсы, MAC-адрес, тип.",
+  "Для подключения к компьютеру нажмите «RDP» или «Radmin»; для включения — «Wake-on-LAN».",
+  "Разверните строку компьютера, чтобы увидеть общие папки и перейти в них.",
+  "Сохраните результаты: «Результаты сканирования → Сохранить в CSV/HTML»."
+ ],
+ "es": "Advanced IP Scanner 2.5.4594.1 (Famatech): a free LAN scanner — finds PCs, servers, printers, routers and cameras, shows IP and MAC addresses, open shares and connects via RDP and Radmin or wakes devices over the network; 20.1 MB",
+ "ef": [
+  "Advanced IP Scanner by Famatech (maker of Radmin) is a free and very fast LAN scanner: in one click it finds every device in a subnet, showing IP and MAC addresses, names, manufacturers and open folders and services. Great for sysadmins, installers and home users.",
+  "Features: scanning an IP range or a whole subnet, detecting network shares and their permissions, built-in RDP and Radmin connections, Wake-on-LAN, remote shutdown, CSV/HTML export, custom ranges, a portable mode, handy filtering and search, VPN support and a favourites list.",
+  "Licence and caveats: freeware for home and commercial use (famatech.com), runs on Windows XP–11 (x86 and x64), Russian UI available. Scan only your own network — scanning others without permission is illegal. The catalog version is 2.5.4594.1 (official advanced-ip-scanner.com link, file Advanced_IP_Scanner_2.5.4594.1.exe)."
+ ],
+ "eg": [
+  "Run the downloaded Advanced_IP_Scanner_2.5.4594.1.exe and install (there is a portable mode).",
+  "On first launch pick the range — the tool usually fills in your subnet (e.g. 192.168.0.1–192.168.0.254).",
+  "Click Scan and wait — the devices list appears in the table.",
+  "Click a device to open its card: open ports, shares, MAC address, type.",
+  "To connect to a PC hit RDP or Radmin; to power it on use Wake-on-LAN.",
+  "Expand a PC row to see its shared folders and open them.",
+  "Save results: Scan results → Save to CSV/HTML."
+ ],
+ "spec": {
+  "os": "Windows XP, Vista, 7, 8, 8.1, 10, 11",
+  "bit": "x86 и x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 256 МБ",
+  "disk": "Около 50 МБ",
+  "extra": "Локальная сеть или Wi-Fi; права администратора для установки; бесплатно; сканируйте только собственную сеть",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "256 MB or more",
+  "diskEn": "About 50 MB",
+  "extraEn": "A local network or Wi-Fi; administrator rights for installation; free; scan only your own network"
+ },
+ "shot": {"action": "keep"}
+},
+"1100": {
+ "s": "Wireshark 5.0.0: эталонный анализатор сетевых протоколов с открытым исходным кодом — перехват и глубокий разбор пакетов, сотни протоколов, мощные фильтры, статистика и расшифровка TLS; бесплатно (GPL); 94,0 МБ",
+ "f": [
+  "Wireshark — мировой стандарт для анализа сетевого трафика: перехватывает пакеты на выбранном интерфейсе, разбирает их до уровня полей (Ethernet, IP, TCP, UDP, HTTP, DNS, TLS, VoIP, Diameter и сотни других протоколов) и показывает в удобном древовидном виде. Незаменим для диагностики сетевых проблем и изучения протоколов.",
+  "Возможности: захват в реальном времени с фильтрами (BPF) и отображение с мощными дисплейными фильтрами, реконструкция потоков TCP/UDP, расшифровка TLS при наличии ключей (SSLKEYLOGFILE), анализ VoIP-звонков, кольцевые буферы для длительного захвата, статистика по протоколам и узлам, I/O-графики, поиск и цветовая подсветка пакетов, экспорт в pcapng/CSV/XML, перехват Wi-Fi-трафика, tshark и dumpcap в комплекте.",
+  "Лицензия и нюансы: бесплатно, открытый исходный код под GPL-2.0 (wireshark.org). Для перехвата пакетов в Windows нужен драйвер Npcap (устанавливается вместе с Wireshark либо отдельно). Версия в каталоге — 5.0.0 (официальная ссылка wireshark.org, файл Wireshark-5.0.0-x64.exe); современные сборки требуют Windows 10/11 x64 (на Windows 7/8 ставятся старые версии 3.x); интерфейс на русском."
+ ],
+ "g": [
+  "Запустите скачанный Wireshark-5.0.0-x64.exe; при установке согласитесь установить Npcap и USBPcap.",
+  "Запустите Wireshark от имени администратора — список интерфейсов появится в приветственном окне.",
+  "Дважды щёлкните по активному адаптеру (Wi-Fi или Ethernet) — начнётся захват пакетов.",
+  "Введите фильтр отображения, например http, dns или ip.addr == 192.168.1.10, и нажмите Enter.",
+  "Остановите захват (красный квадрат) и щёлкните пакет — внизу появятся его уровни и байты.",
+  "Чтобы проследить соединение: правый клик → Follow → TCP Stream / UDP Stream.",
+  "Сохраните трассу: File → Save As (.pcapng); для расшифровки TLS укажите SSLKEYLOGFILE в настройках."
+ ],
+ "es": "Wireshark 5.0.0: the reference open-source network protocol analyzer — capture and deep packet dissection, hundreds of protocols, powerful filters, statistics and TLS decryption; free (GPL); 94.0 MB",
+ "ef": [
+  "Wireshark is the global standard for network traffic analysis: it captures packets on a chosen interface, dissects them down to fields (Ethernet, IP, TCP, UDP, HTTP, DNS, TLS, VoIP, Diameter and hundreds more) and shows them in a handy tree view. Indispensable for network troubleshooting and protocol study.",
+  "Features: live capture with BPF filters and powerful display filters, TCP/UDP stream reconstruction, TLS decryption given keys (SSLKEYLOGFILE), VoIP call analysis, ring buffers for long captures, protocol and endpoint statistics, I/O graphs, search and colouring rules, export to pcapng/CSV/XML, Wi-Fi capture, and bundled tshark and dumpcap.",
+  "Licence and caveats: free and open source under GPL-2.0 (wireshark.org). Capturing on Windows needs the Npcap driver (installed with Wireshark or separately). The catalog version is 5.0.0 (official wireshark.org link, file Wireshark-5.0.0-x64.exe); current builds require Windows 10/11 x64 (older 3.x builds cover Windows 7/8); Russian UI available."
+ ],
+ "eg": [
+  "Run the downloaded Wireshark-5.0.0-x64.exe; during setup agree to install Npcap and USBPcap.",
+  "Launch Wireshark as administrator — the interface list appears on the welcome screen.",
+  "Double-click the active adapter (Wi-Fi or Ethernet) to start capturing.",
+  "Type a display filter such as http, dns or ip.addr == 192.168.1.10 and press Enter.",
+  "Stop the capture (red square) and click a packet — its layers and bytes show below.",
+  "To follow a session: right-click → Follow → TCP Stream / UDP Stream.",
+  "Save the trace: File → Save As (.pcapng); for TLS decryption set SSLKEYLOGFILE in preferences."
+ ],
+ "spec": {
+  "os": "Windows 10, 11 (x64); для Windows 7/8 — старые версии 3.x",
+  "bit": "x64",
+  "cpu": "Двухъядерный процессор или лучше",
+  "ram": "От 4 ГБ",
+  "disk": "Около 500 МБ",
+  "extra": "Драйвер Npcap (ставится вместе с программой); права администратора; сетевой адаптер; бесплатно (GPL-2.0)",
+  "cpuEn": "Dual-core CPU or better",
+  "ramEn": "4 GB or more",
+  "diskEn": "About 500 MB",
+  "extraEn": "Npcap driver (installed with the program); administrator rights; a network adapter; free (GPL-2.0)"
+ },
+ "shot": {"action": "keep"}
+},
+"1101": {
+ "s": "Nmap 7.993 (Nmap Security Scanner Project): лучший сканер портов и сетевой разведки — обнаружение узлов, открытых портов, служб и операционных систем, сотни NSE-скриптов, графическая оболочка Zenmap; бесплатно (GPL); 36,2 МБ",
+ "f": [
+  "Nmap (Network Mapper) — легендарный сканер сети с открытым исходным кодом: определяет, какие узлы живы, какие порты открыты, какие сервисы и версии на них работают, тип операционной системы и маршрутизацию. Используется администраторами для инвентаризации сети, аудита безопасности и проверки собственной инфраструктуры.",
+  "Возможности: десятки методов сканирования (SYN, Connect, UDP, ACK, FIN, Ping), обнаружение хостов и версий служб (-sV), определение ОС (-O), Nmap Scripting Engine (NSE) с сотнями готовых скриптов для проверки уязвимостей и сервисов, трассировка маршрута, сохранение результатов в XML/JSON/HTML, графическая оболочка Zenmap с профилями сканирования и картой сети.",
+  "Лицензия и нюансы: бесплатно, открытый исходный код (GPL-2.0, nmap.org, автор Гордон Лайон). Для Windows-сборки требуется драйвер Npcap — установщик nmap-7.993-setup.exe может поставить его вместе с Nmap. Версия в каталоге — 7.993 (официальная ссылка nmap.org). Внимание: сканирование чужих сетей и серверов без разрешения — нарушение закона; используйте только на своих ресурсах или в рамках тестирования."
+ ],
+ "g": [
+  "Запустите скачанный nmap-7.993-setup.exe, примите лицензию и установите Nmap вместе с Npcap и Zenmap.",
+  "Для проверки установки откройте командную строку и введите nmap -V.",
+  "Просканируйте свой шлюз: nmap 192.168.1.1 — появятся открытые порты и службы.",
+  "Для глубокого анализа используйте nmap -sV -O 192.168.1.1 (версии служб и ОС, требует прав администратора).",
+  "Для быстрого обзора всей подсети: nmap -sn 192.168.1.0/24 (только список живых узлов).",
+  "Запустите NSE-скрипты: nmap --script http-title,ssl-enum-ciphers -p 443 192.168.1.1.",
+  "Для визуального режима откройте Zenmap (пуск → Zenmap) и сохраните результат в HTML/XML."
+ ],
+ "es": "Nmap 7.993 (Nmap Security Scanner Project): the leading port scanner and network reconnaissance tool — host discovery, open ports, services and OS detection, hundreds of NSE scripts, Zenmap GUI; free (GPL); 36.2 MB",
+ "ef": [
+  "Nmap (Network Mapper) is the legendary open-source network scanner: it finds live hosts, open ports, services and versions, OS fingerprints and routing. Administrators use it for network inventory, security audits and checking their own infrastructure.",
+  "Features: dozens of scan techniques (SYN, Connect, UDP, ACK, FIN, Ping), host and service version detection (-sV), OS detection (-O), the Nmap Scripting Engine (NSE) with hundreds of ready scripts for service and vulnerability checks, traceroute, XML/JSON/HTML output, and the Zenmap GUI with scan profiles and a network map.",
+  "Licence and caveats: free and open source (GPL-2.0, nmap.org, by Gordon Lyon). The Windows build needs the Npcap driver — the nmap-7.993-setup.exe installer can install it with Nmap. The catalog version is 7.993 (official nmap.org link). Note: scanning third-party networks without permission is illegal; use it only on your own resources or during authorised testing."
+ ],
+ "eg": [
+  "Run the downloaded nmap-7.993-setup.exe, accept the licence and install Nmap with Npcap and Zenmap.",
+  "To check the install open a command prompt and type nmap -V.",
+  "Scan your gateway: nmap 192.168.1.1 — open ports and services appear.",
+  "For deeper analysis run nmap -sV -O 192.168.1.1 (service versions and OS, needs administrator rights).",
+  "For a quick subnet overview: nmap -sn 192.168.1.0/24 (live hosts only).",
+  "Run NSE scripts: nmap --script http-title,ssl-enum-ciphers -p 443 192.168.1.1.",
+  "For the GUI open Zenmap and save the result as HTML/XML."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x86 и x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 512 МБ",
+  "disk": "Около 150 МБ",
+  "extra": "Драйвер Npcap (ставится вместе с Nmap); права администратора для ряда режимов сканирования; бесплатно (GPL-2.0)",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "512 MB or more",
+  "diskEn": "About 150 MB",
+  "extraEn": "Npcap driver (installed with Nmap); administrator rights for some scan modes; free (GPL-2.0)"
+ },
+ "shot": {"action": "keep"}
+},
+"1102": {
+ "s": "InSSIDer 5.5.0.0 (MetaGeek): анализатор Wi-Fi — показывает все сети и точки доступа вблизи, силу сигнала, каналы и загрузку диапазонов 2,4 и 5 ГГц, помогает выбрать лучший канал для роутера; базовая версия бесплатна; 32,3 МБ",
+ "f": [
+  "inSSIDer от MetaGeek — один из самых известных анализаторов Wi-Fi: сканирует эфир и показывает все видимые сети (SSID), их каналы, уровень сигнала (RSSI), ширину канала, тип безопасности и загрузку диапазонов 2,4 и 5 ГГц в наглядных графиках. Помогает понять, почему интернет тормозит, и выбрать оптимальный канал для роутера.",
+  "Возможности: список сетей с сортировкой по сигналу и каналу, график «каналы × сигнал», отображение перекрытия каналов и загрузки диапазона, история наблюдений (в платной версии — дольше), отображение 802.11ax/ac/n, определение скрытых SSID, индикация каналов 6 ГГц (в новых версиях), кнопка «Link Score» с оценкой качества канала и советом по выбору канала.",
+  "Лицензия и нюансы: в каталоге inSSIDer 5.5.0.0 (файл inSSIDerSetup.exe с зеркала SoftPortal) — бесплатная версия MetaGeek с базовыми функциями и рекламой/предложением Pro; расширенные возможности (длинная история, несколько адаптеров) — в платной версии MetaGeek Pro. Требуется Wi-Fi-адаптер; Windows 10/11 (x64) для версии 5.x."
+ ],
+ "g": [
+  "Убедитесь, что Wi-Fi-адаптер включён; запустите скачанный inSSIDerSetup.exe и установите программу.",
+  "При первом запуске примите лицензию и выберите Wi-Fi-адаптер для сканирования.",
+  "Подождите 10–20 секунд — inSSIDer покажет список окружающих сетей.",
+  "Откройте вкладку Channels: посмотрите график каналов 2,4 ГГц (1–13) и 5 ГГц.",
+  "Найдите свободный или наименее загруженный канал для вашего роутера, обращая внимание на ширину канала (20/40/80 МГц).",
+  "Войдите в настройки роутера и задайте этот канал вручную (обычно 1, 6 или 11 для 2,4 ГГц).",
+  "Повторите сканирование через несколько минут и убедитесь, что сигнал вашей сети стабилен."
+ ],
+ "es": "InSSIDer 5.5.0.0 (MetaGeek): a Wi-Fi analyzer — shows nearby networks and access points, signal strength, channels and 2.4/5 GHz band usage, helping pick the best router channel; the basic version is free; 32.3 MB",
+ "ef": [
+  "inSSIDer by MetaGeek is one of the best-known Wi-Fi analyzers: it scans the air and lists every visible network (SSID) with channel, signal level (RSSI), channel width, security type and 2.4/5 GHz band usage in clear charts. It helps find why Wi-Fi slows down and choose the optimal router channel.",
+  "Features: a network list sortable by signal and channel, a channels-vs-signal graph, channel overlap and band occupancy, observation history (longer in the paid version), 802.11ax/ac/n display, hidden SSID detection, 6 GHz channel indication in newer builds and a Link Score button suggesting the best channel.",
+  "Licence and caveats: the catalog ships inSSIDer 5.5.0.0 (file inSSIDerSetup.exe from a SoftPortal mirror) — MetaGeek's free edition with basic features and Pro offers; extended features (long history, multiple adapters) are in paid MetaGeek Pro. A Wi-Fi adapter is required; Windows 10/11 (x64) for version 5.x."
+ ],
+ "eg": [
+  "Make sure the Wi-Fi adapter is on; run the downloaded inSSIDerSetup.exe and install.",
+  "On first launch accept the licence and pick the Wi-Fi adapter to scan with.",
+  "Wait 10–20 seconds — inSSIDer lists the nearby networks.",
+  "Open the Channels tab: inspect the 2.4 GHz (1–13) and 5 GHz channel graphs.",
+  "Find a free or least loaded channel for your router, watching the channel width (20/40/80 MHz).",
+  "Open the router settings and set that channel manually (usually 1, 6 or 11 for 2.4 GHz).",
+  "Rescan after a few minutes and make sure your network signal is stable."
+ ],
+ "spec": {
+  "os": "Windows 10, 11 (x64); для старых Windows — версии inSSIDer 4/3",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 2 ГБ",
+  "disk": "Около 150 МБ",
+  "extra": "Wi-Fi-адаптер; права администратора для установки; базовые функции бесплатны, Pro — платный",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "2 GB or more",
+  "diskEn": "About 150 MB",
+  "extraEn": "A Wi-Fi adapter; administrator rights for installation; basic features free, Pro is paid"
+ },
+ "shot": {"action": "keep"}
+}
+}

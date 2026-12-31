@@ -1,0 +1,356 @@
+{
+"779": {
+ "s": "alass: автоматическая синхронизация субтитров с фильмом из командной строки — исправляет сдвиг, разрывы (реклама, director's cut) и разную частоту кадров; Windows-архив",
+ "f": [
+  "alass (kaegi/alass) — бесплатная консольная утилита с открытым кодом (лицензия в репозитории): «command line tool to synchronize subtitles to movies. It can automatically correct constant offsets, splits due to advertisement breaks, directors cut, ..., different framerates» — автоматическая синхронизация субтитров, не зависящая от языка: программа сравнивает звуковую дорожку и тайминги реплик.",
+  "Возможности (по README): исправление постоянного сдвига (offset), разрывов (рекламные вставки, расширенная версия фильма и т.п.), разной частоты кадров (23.976/25 fps и др.); привязка к аудиодорожке видео или к эталонным субтитрам; форматы субтитров .srt, .ssa/.ass, .idx; в качестве эталона подходит любой распространённый видеоформат; настройки --split-penalty (0–1000, по умолчанию 7; полезно 5–20) и --no-splits (быстрое исправление только сдвига); по данным автора половина строк попадает в точность 50 мс; время работы — извлечение аудио 10–20 с, выравнивание 5–10 с.",
+  "alass бесплатен (открытый код, лицензия в репозитории), Windows-архив alass-windows64.zip (2.0.0, 25,2 МБ, Windows 10/11 x64; распаковать и запускать через alass.bat). Примеры: alass movie.mp4 bad_subtitle.srt output.srt или alass reference.ssa bad.ssa output.ssa. ВАЖНО: никогда не перезаписывайте оригинал — указывайте новый выходной файл; язык субтитров не важен для выравнивания (сравнивается аудио), но язык файла сохраняется; права администратора не нужны, интернет не нужен; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте alass-windows64.zip со страницы релизов GitHub (kaegi/alass) и распакуйте в постоянную папку (например, C:\\Tools\\alass).",
+  "Проверьте, что ffmpeg доступен (в Windows-сборке обычно всё необходимое уже есть; если при синхронизации по видео возникает ошибка про ffmpeg — скачайте ffmpeg и положите рядом с alass.bat или в PATH).",
+  "Синхронизация по видео: откройте терминал в папке и выполните alass movie.mp4 bad_subtitle.srt output.srt.",
+  "Либо синхронизация по эталонным субтитрам: alass reference_subtitle.srt bad_subtitle.srt output.srt (форматы .srt, .ssa/.ass, .idx).",
+  "Если субтитр просто сдвинут целиком — добавьте --no-splits для быстрого исправления только сдвига.",
+  "Если разрывов много или мало — поэкспериментируйте с --split-penalty N (по умолчанию 7; попробуйте 5, 10, 15).",
+  "Откройте output.srt в плеере и проверьте синхронность; оригинал остался нетронутым."
+ ],
+ "es": "alass: automatic subtitle synchronization to a movie from the command line — fixes constant offsets, splits (ads, director's cut) and different framerates; Windows archive",
+ "ef": [
+  "alass (kaegi/alass) is a free open-source (licence in repo) command-line tool: command line tool to synchronize subtitles to movies. It can automatically correct constant offsets, splits due to advertisement breaks, directors cut, ..., different framerates — language-agnostic subtitle synchronization that compares the audio track with the line timings.",
+  "Features (per README): fixes constant offsets, splits (ad breaks, extended cuts etc.) and different framerates (23.976/25 fps etc.); aligns to the video audio track or to reference subtitles; subtitle formats .srt, .ssa/.ass, .idx; any common video format can be the reference; options --split-penalty (0–1000, default 7; 5–20 is useful) and --no-splits (quick shift-only fix); per the author half of the lines land within 50 ms; runtime: audio extraction 10–20 s, alignment 5–10 s.",
+  "alass is free (open source, licence in repo), Windows archive alass-windows64.zip (2.0.0, 25.2 MB, Windows 10/11 x64; unpack and run via alass.bat). Examples: alass movie.mp4 bad_subtitle.srt output.srt or alass reference.ssa bad.ssa output.ssa. NOTE: never overwrite the original — name a new output file; the subtitle language does not matter for alignment (audio is compared) and the file language is preserved; no admin rights, no internet; English UI."
+ ],
+ "eg": [
+  "Download alass-windows64.zip from the GitHub releases page (kaegi/alass) and unpack it to a permanent folder (for example C:\\Tools\\alass).",
+  "Make sure ffmpeg is available (the Windows build normally bundles everything; if video-based sync reports an ffmpeg error, download ffmpeg and put it next to alass.bat or in PATH).",
+  "Sync against the video: open a terminal in the folder and run alass movie.mp4 bad_subtitle.srt output.srt.",
+  "Or sync against reference subtitles: alass reference_subtitle.srt bad_subtitle.srt output.srt (formats .srt, .ssa/.ass, .idx).",
+  "If the subtitle is simply shifted as a whole, add --no-splits for a quick shift-only fix.",
+  "If there are too many or too few splits, experiment with --split-penalty N (default 7; try 5, 10, 15).",
+  "Open output.srt in a player and check sync; the original file stays untouched."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; портативно)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый (2+ ядра желательно)",
+  "ram": "100 МБ (рекомендуется 256 МБ)",
+  "disk": "50 МБ свободного места (плюс место под видео)",
+  "extra": "Командная строка; ffmpeg/ffprobe (обычно включены в Windows-сборку — иначе положите рядом или в PATH); права администратора не требуются; интернет не нужен; интерфейс английский",
+  "cpuEn": "Any x86-compatible (2+ cores recommended)",
+  "ramEn": "100 MB (256 MB recommended)",
+  "diskEn": "50 MB free space (plus room for the video)",
+  "extraEn": "Command line; ffmpeg/ffprobe (usually bundled in the Windows build — otherwise put them nearby or in PATH); no admin rights; no internet; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"780": {
+ "s": "Vial GUI: настройка совместимых клавиатур с прошивкой Vial в реальном времени — переназначение клавиш, слои, комбо, макросы, энкодеры; Windows-установщик, GPL-2.0",
+ "f": [
+  "Vial GUI (vial-kb/vial-gui) — бесплатное приложение с открытым кодом (GPL-2.0): «Vial is an open-source cross-platform (Windows, Linux and Mac) GUI and a QMK fork for configuring your keyboard in real time» — графическая оболочка для настройки клавиатур с прошивкой Vial (форк QMK).",
+  "Возможности (по возможностям конкретной прошивки Vial): переназначение клавиш и слоёв в реальном времени (без перепрошивки), комбо (combo), tap dance, макросы, key overrides, энкодеры, настройки QMK, несколько раскладок/слоёв, сброс к заводским настройкам. Документация — на сайте get.vial.today. Поддерживаются клавиатуры, собранные с прошивкой Vial; для обычных клавиатур QMK без Vial приложение не подходит.",
+  "Vial GUI бесплатен (GPL-2.0), Windows-установщик Vial-v0.7.5-setup.exe (0.7.5, 23 МБ, Windows 10/11 x64; права администратора для установки). Подключите клавиатуру USB-кабелем — приложение определит устройство. ВАЖНО: работает только с клавиатурами на прошивке Vial; изменения применяются сразу и сохраняются в клавиатуре — сброс возможен из приложения или кнопкой сброса на плате (по инструкции клавиатуры); интерфейс английский."
+ ],
+ "g": [
+  "Скачайте Vial-v0.7.5-setup.exe со страницы релизов GitHub (vial-kb/vial-gui) и установите приложение (права администратора).",
+  "Подключите клавиатуру с прошивкой Vial по USB; Windows установит стандартный драйвер HID.",
+  "Запустите Vial GUI — в списке появится клавиатура; выберите её.",
+  "Переназначьте клавиши и слои, попробуйте комбо, tap dance, макросы, key overrides, энкодеры — те возможности, которые поддерживает ваша прошивка.",
+  "Проверьте результат в текстовом редакторе: изменения действуют сразу, без перепрошивки.",
+  "При необходимости сбросьте раскладку к заводской через приложение (или удерживайте кнопку сброса платы по инструкции клавиатуры).",
+  "Сохраните резервную копию раскладки (если приложение позволяет экспорт) перед обновлением прошивки клавиатуры."
+ ],
+ "es": "Vial GUI: configure compatible keyboards with Vial firmware in real time — key remapping, layers, combos, macros, encoders; Windows installer, GPL-2.0",
+ "ef": [
+  "Vial GUI (vial-kb/vial-gui) is a free open-source (GPL-2.0) app: Vial is an open-source cross-platform (Windows, Linux and Mac) GUI and a QMK fork for configuring your keyboard in real time — a graphical front-end for keyboards running Vial firmware (a QMK fork).",
+  "Features (depending on your Vial firmware): remap keys and layers in real time (no reflashing), combos, tap dance, macros, key overrides, encoders, QMK settings, multiple layouts/layers, reset to factory defaults. Documentation lives at get.vial.today. It works with keyboards built with Vial firmware; plain QMK keyboards without Vial are not supported.",
+  "Vial GUI is free (GPL-2.0), Windows installer Vial-v0.7.5-setup.exe (0.7.5, 23 MB, Windows 10/11 x64; admin rights for the installer). Connect the keyboard over USB and the app detects it. NOTE: only Vial-firmware keyboards are supported; changes apply immediately and are stored on the keyboard — reset via the app or the board reset button (per the keyboard manual); English UI."
+ ],
+ "eg": [
+  "Download Vial-v0.7.5-setup.exe from the GitHub releases page (vial-kb/vial-gui) and install (admin rights).",
+  "Connect the keyboard with Vial firmware over USB; Windows installs the standard HID driver.",
+  "Launch Vial GUI: the keyboard appears in the list; select it.",
+  "Remap keys and layers, try combos, tap dance, macros, key overrides and encoders, whatever your firmware supports.",
+  "Test the result in a text editor: changes apply immediately, with no reflashing.",
+  "If needed, reset the layout to factory defaults via the app (or hold the board reset button per the keyboard manual).",
+  "Keep a layout backup (if the app allows export) before updating keyboard firmware."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "200 МБ (рекомендуется 400 МБ)",
+  "disk": "100 МБ свободного места",
+  "extra": "Клавиатура с прошивкой Vial и USB-кабелем; права администратора для установки; интернет не нужен; интерфейс английский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "200 MB (400 MB recommended)",
+  "diskEn": "100 MB free space",
+  "extraEn": "A keyboard with Vial firmware and a USB cable; admin rights for the installer; no internet; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"781": {
+ "s": "Oleafly: бесплатный локальный редактор LaTeX, Typst и Markdown для научных статей — совместная работа в реальном времени, компиляция, Git-чекпоинты, Zotero, поиск по arXiv/Crossref; бета, x64",
+ "f": [
+  "Oleafly (Oleafly/Oleafly) — бесплатный редактор LaTeX, Typst и Markdown для научных исследований с открытым кодом (лицензия в репозитории): «A live collaborative LaTeX, Typst & Markdown editor for research». Это рабочее пространство для написания статей, диссертаций, слайдов и постеров: без аккаунта Oleafly, данные — локально, каждый проект — Git-репозиторий.",
+  "Возможности (по README): совместное редактирование в реальном времени (общие курсоры, комментарии) через сервер, который лаборатория разворачивает одной командой; дополнение меток, цитирований и команд, проверка ошибок на лету, структура документа, Vim/Emacs-клавиши, палитра из 236 символов LaTeX; локальная компиляция встроенными Tectonic, Typst и Pandoc, поддержка TeX Live/MiKTeX/TinyTeX; перепрыгивание PDF ↔ исходник, последний удачный PDF остаётся на экране; чекпоинты после каждой успешной компиляции и push в GitHub/GitLab/Gitea/Forgejo/Codeberg/свой git; цитирование Zotero при наборе; поиск arXiv, Semantic Scholar, Crossref, PubMed, OpenAlex из редактора; орфография и грамматика для научных текстов; preflight (битые ссылки, пропавшие рисунки, шрифты, доступность); рисунки TikZ/Typst/Mermaid; 1700+ шаблонов статей, диссертаций, слайдов, постеров и CV.",
+  "Oleafly распространяется бесплатно (открытый код, лицензия в репозитории), Windows-установщик Oleafly_0.5.0_x64-setup.exe (0.5.0 beta, 187 МБ, Windows 10/11 x64; права администратора для установки). ВАЖНО: бета-версия — возможны ошибки; для совместной работы нужен сервер, развёрнутый лабораторией; интернет нужен для arXiv/Zotero/ИИ/совместной работы; рекомендуется 8+ ГБ ОЗУ и 2+ ГБ на диске; делайте резервные копии и пушьте проект в Git; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте Oleafly_0.5.0_x64-setup.exe со страницы релизов GitHub (Oleafly/Oleafly) и установите (права администратора).",
+  "Запустите приложение, создайте проект или откройте папку с существующим документом (проект становится Git-репозиторием).",
+  "Напишите документ на LaTeX, Typst или Markdown и нажмите «Компилировать» — встроенные Tectonic/Typst/Pandoc соберут PDF (для полной коллекции пакетов подключите TeX Live/MiKTeX/TinyTeX в настройках).",
+  "Кликните по месту в PDF, чтобы перейти к исходнику, и обратно; при ошибке компиляции на экране остаётся последний удачный PDF.",
+  "Подключите Zotero и поиск по базам (arXiv, Crossref, PubMed и др.), проверьте дополнение меток и цитат при наборе (по README).",
+  "Инициализируйте удалённый репозиторий (GitHub/GitLab/Gitea/свой git) и включите push с чекпоинтами после компиляции.",
+  "Для совместной работы разверните сервер Oleafly по README (одна команда в лаборатории) и пригласите соавторов."
+ ],
+ "es": "Oleafly: free local LaTeX, Typst and Markdown editor for research papers — live collaboration, compilation, Git checkpoints, Zotero, arXiv/Crossref search; beta, x64",
+ "ef": [
+  "Oleafly (Oleafly/Oleafly) is a free open-source (licence in repo) LaTeX, Typst and Markdown editor for research: A live collaborative LaTeX, Typst & Markdown editor for research. It is a workspace for writing papers, theses, slides and posters: no Oleafly account, data stays local, every project is a Git repository.",
+  "Features (per README): real-time collaborative editing (shared cursors, comments) via a server the lab deploys with one command; completion of labels, citations and commands, live error checking, document outline, Vim/Emacs keys, a palette of 236 LaTeX symbols; local compilation with bundled Tectonic, Typst and Pandoc, support for TeX Live/MiKTeX/TinyTeX; PDF-to-source click-through, the last good PDF stays on screen; checkpoints after each successful compile and push to GitHub/GitLab/Gitea/Forgejo/Codeberg or your own git; Zotero citation as you type; arXiv, Semantic Scholar, Crossref, PubMed and OpenAlex search inside the editor; spelling and grammar for academic writing; preflight (broken refs, missing figures, fonts, accessibility); figures as TikZ/Typst/Mermaid; 1700+ templates for papers, theses, slides, posters and CVs.",
+  "Oleafly is free (open source, licence in repo), Windows installer Oleafly_0.5.0_x64-setup.exe (0.5.0 beta, 187 MB, Windows 10/11 x64; admin rights for the installer). NOTE: beta software — expect bugs; live collaboration needs a server hosted by your lab; internet is needed for arXiv/Zotero/AI/collaboration; 8+ GB RAM and 2+ GB disk recommended; keep backups and push to Git; English UI."
+ ],
+ "eg": [
+  "Download Oleafly_0.5.0_x64-setup.exe from the GitHub releases page (Oleafly/Oleafly) and install (admin rights).",
+  "Launch the app, create a project or open a folder with an existing document (the project becomes a Git repository).",
+  "Write a document in LaTeX, Typst or Markdown and press Compile: bundled Tectonic/Typst/Pandoc build the PDF (connect TeX Live/MiKTeX/TinyTeX in settings for the full package set).",
+  "Click a spot in the PDF to jump to the source and back; on a compile error the last good PDF stays on screen.",
+  "Connect Zotero and the database search (arXiv, Crossref, PubMed, etc.) and check label and citation completion while typing (per README).",
+  "Initialise a remote repository (GitHub/GitLab/Gitea/your own git) and enable push with checkpoints after compilation.",
+  "For collaboration, deploy an Oleafly server per README (one command in the lab) and invite co-authors."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый (2+ ядра)",
+  "ram": "8 ГБ (рекомендуется 16 ГБ)",
+  "disk": "2 ГБ свободного места",
+  "extra": "Права администратора для установки; интернет для совместной работы, Zotero, arXiv/Crossref и ИИ; бета-версия; для сотрудничества — сервер Oleafly; интерфейс английский",
+  "cpuEn": "Any x86-compatible (2+ cores)",
+  "ramEn": "8 GB (16 GB recommended)",
+  "diskEn": "2 GB free space",
+  "extraEn": "Admin rights for the installer; internet for collaboration, Zotero, arXiv/Crossref and AI; beta software; an Oleafly server for collaboration; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"782": {
+ "s": "mesa-dist-win: готовые сборки Mesa3D для Windows (OpenGL/GLES/Vulkan/OpenCL) — zink, llvmpipe, lavapipe, dozen, vaon12; per-app или системная установка DLL, 7z-архив",
+ "f": [
+  "mesa-dist-win (pal1000/mesa-dist-win) — бесплатные готовые сборки Mesa3D для Windows с открытым кодом (Mesa — открытый проект, лицензии в репозитории и на сайте Mesa): «Mesa 26.3.3 builds with Visual Studio and MSYS2 Mingw-w64». Mesa — открытые реализации OpenGL, OpenGL ES, Vulkan, OpenCL, VA-API и видеокодеков.",
+  "Состав сборки 26.3.3 (по readme): libgallium_wgl.dll (Gallium-мегадрайвер OpenGL), opengl32.dll (WGL-загрузчик), dxil.dll; OpenGL-драйверы llvmpipe (программный рендеринг, лёгкие игры), softpipe, GLonD3D12, zink (OpenGL поверх Vulkan); libEGL.dll, libGLESv1_CM.dll/libGLESv2.dll; Vulkan-драйверы lavapipe (программный) и dozen (на D3D12), Vulkan-слои; OpenCL (clon12 и др.); Direct3D-драйверы; VA-API vaon12_drv_video.dll и MFT-кодеки H.264/H.265/AV1 (нужна Windows 11 24H2+). Развёртывание: per-app (perappdeploy.cmd), system-wide (systemwidedeploy.cmd) или вручную — скопировать DLL рядом с exe приложения; есть скрипт удаления.",
+  "Сборка mesa3d-26.3.3-release-mingw.7z (26.3.3, 53,4 МБ, Windows 10/11 x64/x86; для распаковки нужен 7-Zip). Полезна для старых видеокарт/драйверов, виртуальных машин, ретро-игр и разработки. ВАЖНО: заменять системный opengl32.dll рискованно — предпочтительна per-app установка; llvmpipe медленный (только для лёгких задач); перед системной установкой сделайте точку восстановления и бэкап оригиналов; после распаковки — около 150 МБ на диске; интерфейс скриптов английский."
+ ],
+ "g": [
+  "Установите 7-Zip и распакуйте mesa3d-26.3.3-release-mingw.7z в отдельную папку.",
+  "Для одного приложения откройте консоль в папке x64 архива и запустите perappdeploy.cmd — либо скопируйте нужные DLL (opengl32.dll, libgallium_wgl.dll, dxil.dll, при необходимости libEGL.dll, libGLESv2.dll и др.) рядом с exe приложения.",
+  "Запустите приложение и проверьте, что используется нужный рендерер (в настройках/логе игры или утилит диагностики).",
+  "Для системной установки сначала создайте точку восстановления Windows, затем запустите systemwidedeploy.cmd от имени администратора и выберите нужный набор.",
+  "Для отката используйте скрипт удаления из архива либо восстановитесь из точки восстановления/бэкапа оригинальных DLL.",
+  "Если нужен zink (OpenGL поверх Vulkan), установите соответствующую конфигурацию/переменную окружения согласно readme и проверьте работу с установленным Vulkan-драйвером."
+ ],
+ "es": "mesa-dist-win: ready-made Mesa3D builds for Windows (OpenGL/GLES/Vulkan/OpenCL) — zink, llvmpipe, lavapipe, dozen, vaon12; per-app or system-wide DLL deployment, 7z archive",
+ "ef": [
+  "mesa-dist-win (pal1000/mesa-dist-win) is a free open-source set of ready-made Mesa3D builds for Windows (Mesa is an open project, licences in the repo and on the Mesa site): Mesa 26.3.3 builds with Visual Studio and MSYS2 Mingw-w64. Mesa provides open implementations of OpenGL, OpenGL ES, Vulkan, OpenCL, VA-API and video codecs.",
+  "Contents of the 26.3.3 build (per readme): libgallium_wgl.dll (Gallium OpenGL megadriver), opengl32.dll (WGL loader), dxil.dll; OpenGL drivers llvmpipe (software rendering, light gaming), softpipe, GLonD3D12, zink (OpenGL over Vulkan); libEGL.dll, libGLESv1_CM.dll/libGLESv2.dll; Vulkan drivers lavapipe (software) and dozen (on D3D12), Vulkan layers; OpenCL (clon12 etc.); Direct3D drivers; VA-API vaon12_drv_video.dll and MFT codecs H.264/H.265/AV1 (needs Windows 11 24H2+). Deployment: per-app (perappdeploy.cmd), system-wide (systemwidedeploy.cmd) or manual — copy DLLs next to the app exe; an uninstall script is included.",
+  "Archive mesa3d-26.3.3-release-mingw.7z (26.3.3, 53.4 MB, Windows 10/11 x64/x86; 7-Zip required to unpack). Useful for old GPUs/drivers, virtual machines, retro games and development. NOTE: replacing the system opengl32.dll is risky — prefer per-app deployment; llvmpipe is slow (light workloads only); before system-wide deployment create a restore point and back up originals; about 150 MB on disk after unpacking; scripts are in English."
+ ],
+ "eg": [
+  "Install 7-Zip and unpack mesa3d-26.3.3-release-mingw.7z into a separate folder.",
+  "For a single app, open a console in the archive's x64 folder and run perappdeploy.cmd, or copy the required DLLs (opengl32.dll, libgallium_wgl.dll, dxil.dll, plus libEGL.dll, libGLESv2.dll etc. if needed) next to the app exe.",
+  "Launch the app and verify the right renderer is in use (game settings or logs, diagnostics utilities).",
+  "For a system-wide install, create a Windows restore point first, then run systemwidedeploy.cmd as administrator and choose the needed set.",
+  "To roll back, use the uninstall script from the archive or restore from the restore point or backup of the original DLLs.",
+  "If you need zink (OpenGL over Vulkan), apply the matching configuration or environment variable per the readme and verify it works with your installed Vulkan driver."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64 и x86)",
+  "bit": "x64 / x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "512 МБ (программный рендеринг llvmpipe — больше)",
+  "disk": "150 МБ свободного места",
+  "extra": "7-Zip для распаковки; per-app установка не требует прав администратора, system-wide — требует; интернет не нужен; для кодеков MFT — Windows 11 24H2+; замена системных DLL — на свой риск",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "512 MB (more for llvmpipe software rendering)",
+  "diskEn": "150 MB free space",
+  "extraEn": "7-Zip to unpack; per-app deployment needs no admin rights, system-wide does; no internet; MFT codecs need Windows 11 24H2+; replacing system DLLs is at your own risk"
+ },
+ "shot": {"action": "keep"}
+},
+"783": {
+ "s": "Moonfin: медиаклиент на Flutter для Jellyfin, Emby, Plex и Silo — фильмы, музыка, книги/аудиокниги, ретро-игры, офлайн-загрузки, Live TV, мини-плеер; Windows x64",
+ "f": [
+  "Moonfin (Moonfin-Client/Moonfin-Core) — бесплатный медиаклиент с открытым кодом (лицензия в репозитории) для серверов Jellyfin, Emby, Plex и Silo, написанный на Flutter: «Media client for Jellyfin, Emby, Plex and Silo servers». Поддерживаются Jellyfin 10.8.0+, Emby 4.8.0.0+ (админ-панель — 4.9+), Plex Media Server 1.43+ (часть функций Moonbase — с плагином), Silo API v2; Windows 10/11 x64 и ARM64.",
+  "Возможности (по README): кодеки AV1, HEVC, Dolby Vision, Dolby Atmos, HDR10+ и аудиопропуск; мини-плеер на десктопе; офлайн-загрузки с организацией по папкам и автоскачиванием новых серий; электронные и аудиокниги (EPUB, MOBI, AZW/AZW3, PDF, комиксы) с синхронизацией прогресса; ретро-игры с геймпадами и сохранениями; объединённая библиотека нескольких серверов; варианты навигации, «Surprise Me», десять стилей экрана детальной страницы, темы и Theme Store, встроенная админ-панель Jellyfin/Emby, Seerr, Smart Search, календарь Sonarr/Radarr, Live TV и DVR, Trickplay-перемотка, Cinema Mode (пре-ролл, интро, титры, SponsorBlock), трансляция Google Cast/DLNA/AirPlay, Watch Parties с чатом и голосованием, личные рейтинги, Kids Mode с PIN.",
+  "Moonfin распространяется бесплатно (открытый код, лицензия в репозитории), Windows-установщик Moonfin_Windows_v3.2.0.exe (3.2.0, 83,2 МБ, Windows 10/11 x64; права администратора для установки). ВАЖНО: нужен собственный медиасервер и аккаунт; Plex и Silo поддерживаются не полностью; не открывайте сервер в интернет без защиты (пароль, HTTPS); интерфейс английский."
+ ],
+ "g": [
+  "Скачайте Moonfin_Windows_v3.2.0.exe со страницы релизов GitHub (Moonfin-Client/Moonfin-Core) и установите (права администратора).",
+  "Запустите приложение и в мастере настройки укажите адрес вашего сервера Jellyfin, Emby, Plex или Silo и войдите в аккаунт.",
+  "Выберите стили навигации и детальной страницы, тему, включите нужные библиотеки (фильмы, музыка, книги, игры).",
+  "Для поездок включите офлайн-загрузки и (по необходимости) мини-плеер; скачайте нужные серии/альбомы.",
+  "Проверьте воспроизведение с вашими кодеками (HEVC, AV1, Dolby Vision/Atmos) — при проблемах смените профиль или путь воспроизведения; для Trickplay/перемотки пересканируйте метаданные.",
+  "При желании подключите Live TV/DVR (HDHomeRun и др.), Seerr и календарь Sonarr/Radarr в настройках (по README).",
+  "Обновляйтесь через релизы; при использовании каста убедитесь, что устройства в одной сети и брандмауэр разрешает Discovery."
+ ],
+ "es": "Moonfin: a Flutter media client for Jellyfin, Emby, Plex and Silo — movies, music, books/audiobooks, retro games, offline downloads, Live TV, mini player; Windows x64",
+ "ef": [
+  "Moonfin (Moonfin-Client/Moonfin-Core) is a free open-source (licence in repo) media client for Jellyfin, Emby, Plex and Silo servers built with Flutter: Media client for Jellyfin, Emby, Plex and Silo servers. Supported: Jellyfin 10.8.0+, Emby 4.8.0.0+ (admin panel 4.9+), Plex Media Server 1.43+ (some Moonbase features need a plugin), Silo API v2; Windows 10/11 x64 and ARM64.",
+  "Features (per README): AV1, HEVC, Dolby Vision, Dolby Atmos, HDR10+ codecs and audio passthrough; desktop mini player; offline downloads with folder organisation and auto-download of new episodes; ebooks and audiobooks (EPUB, MOBI, AZW/AZW3, PDF, comics) with progress sync; retro games with gamepads and save states; unified library across servers; navigation variants, Surprise Me, ten detail screen styles, themes and a Theme Store, built-in Jellyfin/Emby admin panel, Seerr, Smart Search, Sonarr/Radarr calendar, Live TV and DVR, Trickplay scrubbing, Cinema Mode (pre-roll, intros, credits, SponsorBlock), Google Cast/DLNA/AirPlay casting, Watch Parties with chat and voting, personal ratings, Kids Mode with PIN.",
+  "Moonfin is free (open source, licence in repo), Windows installer Moonfin_Windows_v3.2.0.exe (3.2.0, 83.2 MB, Windows 10/11 x64; admin rights for the installer). NOTE: you need your own media server and account; Plex and Silo are not fully supported; do not expose your server to the internet without protection (password, HTTPS); English UI."
+ ],
+ "eg": [
+  "Download Moonfin_Windows_v3.2.0.exe from the GitHub releases page (Moonfin-Client/Moonfin-Core) and install (admin rights).",
+  "Launch the app and in the setup wizard enter your Jellyfin, Emby, Plex or Silo server address and sign in.",
+  "Pick navigation and detail screen styles, a theme, and enable the libraries you need (movies, music, books, games).",
+  "For travel, enable offline downloads and (if needed) the mini player; download the episodes or albums you want.",
+  "Test playback of your codecs (HEVC, AV1, Dolby Vision/Atmos); if there are issues, switch profile or playback path; rescan metadata for Trickplay scrubbing.",
+  "Optionally connect Live TV/DVR (HDHomeRun etc.), Seerr and the Sonarr/Radarr calendar in settings (per README).",
+  "Update via the releases; when casting, make sure the devices are on the same network and the firewall allows discovery."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64 и ARM64)",
+  "bit": "x64 / ARM64",
+  "cpu": "Любой x86-совместимый (2+ ядра)",
+  "ram": "1 ГБ (рекомендуется 2 ГБ)",
+  "disk": "300 МБ свободного места (плюс место под офлайн-загрузки)",
+  "extra": "Собственный медиасервер Jellyfin/Emby/Plex/Silo и аккаунт; локальная сеть или интернет; права администратора для установки; интерфейс английский",
+  "cpuEn": "Any x86-compatible (2+ cores)",
+  "ramEn": "1 GB (2 GB recommended)",
+  "diskEn": "300 MB free space (plus room for offline downloads)",
+  "extraEn": "Your own Jellyfin/Emby/Plex/Silo media server and account; LAN or internet; admin rights for the installer; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"784": {
+ "s": "CUI: библиотека immediate-mode GUI для C — ~210 компонентов (кнопки, таблицы, графики, редактор кода, док-панели), рисует сама через OpenGL или программный рендер; без зависимостей, MIT",
+ "f": [
+  "CUI (yappologistic/CUI) — бесплатная библиотека UI для языка C с открытым кодом (MIT): «A UI library for C that draws its own components». Immediate-mode: каждый кадр экран описывается вызовами функций, CUI сама считает раскладку, обрабатывает мышь и клавиатуру и рисует в окне через OpenGL или собственный программный рендерер.",
+  "Возможности (по README): около 210 компонентов — кнопки, текстовые поля, таблицы данных (data grid), графики, редактор кода, док-панели и др.; без зависимостей — один таргет CMake или два файла cui.h и cui.c; компактность — приложение с окном и шрифтами около 270 КБ; не нужен браузер или рантайм; живое демо WebAssembly на сайте проекта; в каждом релизе — примеры приложений для Windows/macOS/Linux; туториал — приложение-список дел примерно в 130 строках; документация getting-started.md, tutorial.md, components.md.",
+  "CUI бесплатна (MIT), Windows-архив cui-1.6.0-examples-windows-x64.zip (1.6.0, 3,64 МБ, Windows 10/11 x64) — готовые примеры приложений, а не установщик; сама библиотека подключается в C-проект как cui.h/cui.c. Полезна C-разработчикам, создающим лёгкие десктопные приложения и инструменты. ВАЖНО: молодая библиотека (1.6.0) — API может меняться; права администратора не нужны, интернет не нужен; интерфейс и документация английские."
+ ],
+ "g": [
+  "Скачайте cui-1.6.0-examples-windows-x64.zip со страницы релизов GitHub (yappologistic/CUI) и распакуйте в отдельную папку.",
+  "Запустите примеры из архива, чтобы увидеть компоненты: кнопки, таблицы, графики, редактор кода, док-панели.",
+  "Для своего проекта скопируйте cui.h и cui.c в каталог исходников (C99; подключите OpenGL или встроенный программный рендерер по getting-started.md).",
+  "Соберите минимальное окно по getting-started.md: опишите интерфейс вызовами CUI каждый кадр, обрабатывая ввод.",
+  "Пройдите tutorial.md — приложение-список дел примерно в 130 строках; подглядывайте в components.md для нужных компонентов.",
+  "Проверьте сборку через CMake (один таргет) или напрямую в вашей IDE; отлаживайте примеры из архива как эталон."
+ ],
+ "es": "CUI: an immediate-mode GUI library for C — about 210 components (buttons, tables, charts, code editor, docking panels), draws itself via OpenGL or software renderer; zero dependencies, MIT",
+ "ef": [
+  "CUI (yappologistic/CUI) is a free open-source (MIT) UI library for C: A UI library for C that draws its own components. Immediate mode: every frame you describe the screen with function calls, and CUI handles layout, mouse/keyboard input and drawing in a window via OpenGL or its own software renderer.",
+  "Features (per README): about 210 components — buttons, text fields, data grids, charts, code editor, docking panels and more; zero dependencies — one CMake target or just cui.h and cui.c; tiny — a complete app window with fonts is about 270 KB; no browser or runtime needed; a live WebAssembly demo on the project site; every release ships example apps for Windows/macOS/Linux; the tutorial builds a to-do app in about 130 lines; docs: getting-started.md, tutorial.md, components.md.",
+  "CUI is free (MIT), Windows archive cui-1.6.0-examples-windows-x64.zip (1.6.0, 3.64 MB, Windows 10/11 x64) contains ready example apps, not an installer; the library itself is added to a C project as cui.h/cui.c. Useful for C developers building light desktop apps and tools. NOTE: a young library (1.6.0) — the API may change; no admin rights, no internet; English UI and docs."
+ ],
+ "eg": [
+  "Download cui-1.6.0-examples-windows-x64.zip from the GitHub releases page (yappologistic/CUI) and unpack it into a separate folder.",
+  "Run the bundled examples to see the components: buttons, tables, charts, code editor, docking panels.",
+  "For your own project, copy cui.h and cui.c into your sources (C99; wire OpenGL or the built-in software renderer per getting-started.md).",
+  "Build a minimal window following getting-started.md: describe the UI with CUI calls every frame and handle input.",
+  "Go through tutorial.md, a to-do app in about 130 lines; look up components in components.md.",
+  "Verify the build via CMake (one target) or directly in your IDE; use the archive examples as a reference."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; примеры)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ (рекомендуется 128 МБ)",
+  "disk": "50 МБ свободного места",
+  "extra": "Для примеров — только распаковать; для своей разработки — компилятор C (C99) и CMake; права администратора не требуются; интернет не нужен; интерфейс и документация английские",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB (128 MB recommended)",
+  "diskEn": "50 MB free space",
+  "extraEn": "Examples just need unpacking; own development needs a C compiler (C99) and CMake; no admin rights; no internet; English UI and docs"
+ },
+ "shot": {"action": "keep"}
+},
+"785": {
+ "s": "SmartTaskbar: автоматически скрывает панель задач Windows, когда активное окно её перекрывает (Auto Mode); лёгкая утилита в трее, MIT; установщик для Windows 10 1809+",
+ "f": [
+  "SmartTaskbar (Oliviaophia/SmartTaskbar, форк и продолжение ChanpleCai/SmartTaskbar) — бесплатная лёгкая утилита с открытым кодом (MIT): «SmartTaskbar is a lightweight utility which can automatically switch the display state of the Windows Taskbar».",
+  "Режимы (по README): Auto Mode — панель задач скрывается, когда окно в фокусе пересекается с ней, и появляется при подведении курсора к краю экрана; двойной клик по значку в трее переключает Show/Auto-Hide; настройки — в контекстном меню значка в трее. Полезно для максимального рабочего пространства на ноутбуках и мониторах с небольшим разрешением.",
+  "SmartTaskbar бесплатна (MIT), Windows-установщик SmartTaskbar_Setup_Win10_1809.exe (1.4.5, 2,96 МБ, Windows 10 1809 и новее; права администратора для установки). ВАЖНО: некоторые программы с собственной логикой максимизации некорректно ведут себя с автоскрытием (панель не всплывает — WIN+T вызывает её принудительно, по README); на Windows 11 совместимость проверьте; при нескольких мониторах возможны особенности; не скрывайте панель на терминальном сервере без необходимости; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте SmartTaskbar_Setup_Win10_1809.exe со страницы релизов GitHub (Oliviaophia/SmartTaskbar) и установите (права администратора).",
+  "Запустите SmartTaskbar — в области уведомлений появится значок; при желании добавьте автозапуск (по настройкам приложения/трея).",
+  "Двойным кликом по значку переключайте режимы Show/Auto-Hide; выберите Auto Mode.",
+  "Откройте окно и разверните его на весь экран — панель задач скроется; наведите курсор на нижний край экрана — панель появится.",
+  "Если в каком-то приложении панель не всплывает — нажмите WIN+T, чтобы вызвать её принудительно (описано в README).",
+  "В контекстном меню значка в трее настройте нужные параметры; при проблемах на Windows 11 сравните поведение с системным автоскрытием панели задач."
+ ],
+ "es": "SmartTaskbar: automatically hides the Windows taskbar when the focused window overlaps it (Auto Mode); lightweight tray utility, MIT; installer for Windows 10 1809+",
+ "ef": [
+  "SmartTaskbar (Oliviaophia/SmartTaskbar, a fork and continuation of ChanpleCai/SmartTaskbar) is a free lightweight open-source (MIT) utility: SmartTaskbar is a lightweight utility which can automatically switch the display state of the Windows Taskbar.",
+  "Modes (per README): Auto Mode hides the taskbar when the focused window intersects it and shows it when the pointer reaches the screen edge; double-clicking the tray icon toggles Show/Auto-Hide; settings are in the tray context menu. Useful for maximum workspace on laptops and low-resolution monitors.",
+  "SmartTaskbar is free (MIT), Windows installer SmartTaskbar_Setup_Win10_1809.exe (1.4.5, 2.96 MB, Windows 10 1809+; admin rights for the installer). NOTE: some apps with custom maximise logic misbehave with auto-hide (the taskbar will not pop up — WIN+T forces it, per README); check compatibility on Windows 11; multi-monitor setups may have quirks; do not hide the taskbar on a terminal server without reason; English UI."
+ ],
+ "eg": [
+  "Download SmartTaskbar_Setup_Win10_1809.exe from the GitHub releases page (Oliviaophia/SmartTaskbar) and install (admin rights).",
+  "Launch SmartTaskbar: an icon appears in the notification area; enable autostart if desired (per app or tray settings).",
+  "Double-click the icon to toggle Show/Auto-Hide modes; choose Auto Mode.",
+  "Open a window and maximise it: the taskbar hides; move the pointer to the bottom edge and the taskbar appears.",
+  "If the taskbar fails to pop up in some app, press WIN+T to force it (described in the README).",
+  "Adjust options in the tray icon context menu; on Windows 11 compare behaviour with the built-in taskbar auto-hide if issues occur."
+ ],
+ "spec": {
+  "os": "Windows 10 (1809 и новее) / Windows 11 (x64 и x86)",
+  "bit": "x64 / x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "32 МБ (рекомендуется 64 МБ)",
+  "disk": "10 МБ свободного места",
+  "extra": "Права администратора для установки; интернет не нужен; на Windows 11 проверьте совместимость; интерфейс английский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "32 MB (64 MB recommended)",
+  "diskEn": "10 MB free space",
+  "extraEn": "Admin rights for the installer; no internet; check compatibility on Windows 11; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"786": {
+ "s": "WTG Assistant (WTGA): развёртывание Windows To Go на USB-накопитель или внешний диск — установка полной Windows из ISO/WIM на флешку, опции UEFI+MBR/GPT и VHD/VHDX; утилита сообщества, китайский интерфейс",
+ "f": [
+  "WTG Assistant (nkc3g4/wtg-assistant) — бесплатная утилита сообщества (форум bbs.luobotou.org) для создания Windows To Go: «Windows To Go Assistant (WTGA) provides a convenient and quick method to deploy Windows To Go on USB devices» — полноценная Windows, установленная на USB-флешку или внешний диск и запускаемая на разном железе (не WinPE и не упрощённая версия).",
+  "Возможности (по интерфейсу/README): выбор образа Windows (ISO/install.wim/esd), выбор редакции, выбор целевого USB-диска, параметры разметки и режима (UEFI+MBR или UEFI+GPT, VHD/VHDX, компактная установка, пропуск OOBE, отключение WinRE и др.), разбиение/форматирование носителя и установка загрузчика для запуска с USB. Интерфейс преимущественно китайский (есть англоязычные версии/форки — проверяйте по релизам).",
+  "WTGA распространяется бесплатно (открытый код, лицензия в репозитории), Windows-архив wtga5610.zip (5.6.1, 1,84 МБ, Windows 7/10/11 x64; права администратора обязательны). ВАЖНО: полностью стирает все данные на выбранном USB-диске — перепроверьте букву и модель; рекомендуется быстрый USB 3.0+ накопитель (32+ ГБ); Microsoft официально свернула Windows To Go в Windows 10 2004, поэтому это инструмент сообщества «на свой риск»; на разных ПК может потребоваться переактивация Windows; интерфейс китайский."
+ ],
+ "g": [
+  "Подготовьте быстрый USB-накопитель 32+ ГБ (все данные на нём будут стёрты) и образ Windows (ISO или install.wim/esd).",
+  "Скачайте wtga5610.zip со страницы релизов GitHub (nkc3g4/wtg-assistant), распакуйте и запустите WTGA от имени администратора.",
+  "В интерфейсе выберите образ Windows и требуемую редакцию (для ISO программа сама найдёт install.wim).",
+  "Выберите целевой USB-диск и ещё раз перепроверьте его букву и модель — при ошибке нажмите «Отмена» до начала записи.",
+  "Задайте параметры разметки и загрузки: UEFI+MBR или UEFI+GPT, VHD/VHDX, компактная установка, пропуск OOBE, отключение WinRE (по возможностям версии).",
+  "Запустите создание и дождитесь завершения; не извлекайте накопитель во время записи.",
+  "Загрузитесь с USB-накопителя через Boot Menu (UEFI/BIOS), завершите первичную настройку Windows и установите драйверы."
+ ],
+ "es": "WTG Assistant (WTGA): deploy Windows To Go to a USB drive or external disk — install full Windows from an ISO/WIM onto a flash drive with UEFI+MBR/GPT and VHD/VHDX options; community tool, Chinese UI",
+ "ef": [
+  "WTG Assistant (nkc3g4/wtg-assistant) is a free community utility (bbs.luobotou.org forum) for creating Windows To Go: Windows To Go Assistant (WTGA) provides a convenient and quick method to deploy Windows To Go on USB devices — full Windows installed on a USB flash drive or external disk and bootable on different hardware (not WinPE and not a cut-down edition).",
+  "Features (per UI/README): choose a Windows image (ISO/install.wim/esd), choose the edition, pick the target USB disk, set layout and mode options (UEFI+MBR or UEFI+GPT, VHD/VHDX, compact install, skip OOBE, disable WinRE and more), partition/format the drive and install a bootloader for USB boot. The UI is primarily Chinese (English versions/forks may exist — check the releases).",
+  "WTGA is free (open source, licence in repo), Windows archive wtga5610.zip (5.6.1, 1.84 MB, Windows 7/10/11 x64; admin rights required). NOTE: it completely erases everything on the selected USB disk — double-check the drive letter and model; a fast USB 3.0+ drive (32+ GB) is recommended; Microsoft officially retired Windows To Go in Windows 10 2004, so this is a community tool used at your own risk; reactivation may be needed on different PCs; Chinese UI."
+ ],
+ "eg": [
+  "Prepare a fast 32+ GB USB drive (all data on it will be erased) and a Windows image (ISO or install.wim/esd).",
+  "Download wtga5610.zip from the GitHub releases page (nkc3g4/wtg-assistant), unpack it and run WTGA as administrator.",
+  "In the UI pick the Windows image and the edition you need (for an ISO the tool locates install.wim itself).",
+  "Select the target USB disk and double-check its letter and model; press Cancel before writing if it is wrong.",
+  "Set layout and boot options: UEFI+MBR or UEFI+GPT, VHD/VHDX, compact install, skip OOBE, disable WinRE (per version features).",
+  "Start the deployment and wait for completion; do not unplug the drive while writing.",
+  "Boot from the USB drive via the Boot Menu (UEFI/BIOS), finish Windows first-run setup and install drivers."
+ ],
+ "spec": {
+  "os": "Windows 7 / 10 / 11 (x64); цель — USB-накопитель с Windows To Go",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "512 МБ (рекомендуется 1 ГБ)",
+  "disk": "50 МБ свободного места на диске ПК; USB-накопитель 32+ ГБ (будет полностью очищен)",
+  "extra": "Права администратора обязательны; образ Windows (ISO или install.wim/esd); быстрый USB 3.0+ накопитель; интернет не нужен; интерфейс китайский; данные на целевом USB-диске уничтожаются",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "512 MB (1 GB recommended)",
+  "diskEn": "50 MB free on the PC disk; a 32+ GB USB drive (will be completely erased)",
+  "extraEn": "Admin rights required; a Windows image (ISO or install.wim/esd); a fast USB 3.0+ drive; no internet; Chinese UI; data on the target USB drive is destroyed"
+ },
+ "shot": {"action": "keep"}
+}
+}

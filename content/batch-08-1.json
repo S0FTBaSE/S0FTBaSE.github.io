@@ -1,0 +1,352 @@
+{
+"771": {
+ "s": "RedisStudio: лёгкий графический клиент Redis для Windows — ключи, типы данных, консоль, мониторинг; портативный exe ~1 МБ, English-сборка для Redis 2.6+",
+ "f": [
+  "RedisStudio (cinience/RedisStudio) — бесплатный графический клиент Redis для Windows с открытым кодом (лицензия в репозитории): «RedisStudio — a Redis GUI client for Windows», построенный на ядре MSOpen hiredis и библиотеке интерфейса duilib. В карточке — английская сборка RedisStudio-en-0.1.5.exe.",
+  "Возможности (по README и приложению): подключение к серверу Redis по хосту и порту (с паролем — по приложению), просмотр баз данных и ключей в виде дерева, просмотр значений разных типов (строки, списки, хеши, множества, сортированные множества), редактирование, добавление и удаление ключей, установка TTL, встроенная консоль для команд Redis, мониторинг команд/информации о сервере и статистики, поиск и фильтр ключей. Заявлена поддержка официального Redis 2.6, 2.7, 2.8 и новее.",
+  "RedisStudio бесплатен (открытый код, лицензия в репозитории), Windows-исполняемый файл RedisStudio-en-0.1.5.exe (0.1.5, 1,03 МБ; по README поддерживались Windows XP/Vista/7/8/8.1/10, работать должен и на Windows 11 x64). Полезен разработчикам и администраторам, которым нужен маленький портативный GUI к Redis без тяжёлых зависимостей. Требует запущенный сервер Redis (хост/порт/пароль), права администратора не нужны, интернет не нужен. ВАЖНО: проект старый (0.1.5) — новые возможности Redis 6/7 (Streams, ACL, TLS) могут не поддерживаться, проверяйте; операции записи применяются к серверу сразу — на рабочем сервере делайте бэкап и не подключайтесь к недоверенным серверам; если сервер не слушает localhost, используйте SSH-туннель; интерфейс английский."
+ ],
+ "g": [
+  "Убедитесь, что сервер Redis запущен и доступен (локально или по сети), узнайте хост, порт и при необходимости пароль.",
+  "Скачайте RedisStudio-en-0.1.5.exe со страницы релизов GitHub (cinience/RedisStudio) и запустите файл; права администратора не нужны.",
+  "В окне подключения укажите хост (например, 127.0.0.1), порт (6379), при необходимости пароль и нажмите Connect.",
+  "Разверните дерево баз данных (db0 и т.д.), найдите нужный ключ и откройте его — посмотрите тип и значение.",
+  "Создайте/измените ключ и TTL через интерфейс или выполните команды в консоли (например, PING, INFO) и посмотрите мониторинг/статистику.",
+  "На рабочем сервере сначала сделайте резервную копию (BGSAVE) и помните, что изменения применяются сразу; интернет не нужен. При проблемах с новыми типами Redis проверяйте их через redis-cli."
+ ],
+ "es": "RedisStudio: a lightweight Redis GUI client for Windows — keys, data types, console, monitoring; portable exe about 1 MB, English build for Redis 2.6+",
+ "ef": [
+  "RedisStudio (cinience/RedisStudio) is a free open-source (licence in repo) Redis GUI client for Windows: RedisStudio — a Redis GUI client for Windows, built on the MSOpen hiredis core and the duilib GUI library. The card ships the English build RedisStudio-en-0.1.5.exe.",
+  "Features (per README/app): connect to a Redis server by host and port (with password per app), browse databases and keys as a tree, view values of different types (strings, lists, hashes, sets, sorted sets), edit, add and delete keys, set TTL, a built-in console for Redis commands, monitoring of commands/server info and statistics, key search and filtering. Official Redis 2.6, 2.7, 2.8 and newer are claimed to be supported.",
+  "RedisStudio is free (open source, licence in repo), Windows executable RedisStudio-en-0.1.5.exe (0.1.5, 1.03 MB; README lists Windows XP/Vista/7/8/8.1/10, expected to run on Windows 11 x64 too). Useful for developers and admins who want a tiny portable Redis GUI without heavy dependencies. Needs a running Redis server (host/port/password), no admin rights, no internet. NOTE: the project is old (0.1.5) — newer Redis 6/7 features (Streams, ACL, TLS) may be unsupported, verify; write operations hit the server immediately — back up a production server and never connect to untrusted servers; if the server is not on localhost, use an SSH tunnel; English UI."
+ ],
+"eg": [
+  "Make sure the Redis server is running and reachable (locally or over the network); note the host, port and password if any.",
+  "Download RedisStudio-en-0.1.5.exe from the GitHub releases page (cinience/RedisStudio) and run it; no admin rights needed.",
+  "In the connection window enter the host (e.g. 127.0.0.1), port (6379) and password if required, then click Connect.",
+  "Expand the databases tree (db0 and so on), find the key you need and open it to view its type and value.",
+  "Create or edit a key and its TTL via the UI, or run commands in the built-in console (e.g. PING, INFO) and check the monitoring/statistics.",
+  "On a production server take a backup first (BGSAVE) and remember that changes apply immediately; no internet needed. If a newer Redis type misbehaves, check it with redis-cli."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8 / 10 / 11 (x64; по README XP–10)",
+  "bit": "x64 (32-битный exe)",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ (рекомендуется 128 МБ)",
+  "disk": "10 МБ свободного места",
+  "extra": "Запущенный сервер Redis (хост, порт, пароль); права администратора не требуются; интернет не нужен; интерфейс английский; проект старый (0.1.5) — новые типы Redis 6/7 могут не поддерживаться, на рабочем сервере нужен бэкап",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB (128 MB recommended)",
+  "diskEn": "10 MB free space",
+  "extraEn": "A running Redis server (host, port, password); no admin rights; no internet; English UI; an old project (0.1.5) — newer Redis 6/7 features may be unsupported, back up production servers"
+ },
+ "shot": {"action": "keep"}
+},
+"772": {
+ "s": "Xleak: просмотр Excel-файлов прямо в терминале (TUI на Rust) — таблицы, несколько листов, поиск, экспорт в CSV/JSON, без Microsoft Excel; Windows MSI, MIT",
+ "f": [
+  "Xleak (bgreenwell/xleak) — бесплатный консольный просмотрщик таблиц Excel с открытым кодом (MIT), написанный на Rust (требуется Rust 1.88+): «Expose Excel files in your terminal — no Microsoft Excel required». Рендерит файлы .xlsx в терминале в виде аккуратных форматированных таблиц и вдохновлён doxx.",
+  "Возможности (по README): интерактивный TUI с клавиатурной навигацией; умная обработка типов (числа выравниваются по правому краю, текст по левому, логические значения по центру); переключение листов Tab/Shift+Tab; поддержка именованных таблиц Excel (Excel Table, .xlsx); экспорт в CSV, JSON и обычный текст с настраиваемыми разделителями; флаги --color/--no-color и --no-header; полнотекстовый поиск (/) с переходами n/N; копирование ячеек (c) и строк (C) в буфер обмена (OSC 52 и системный буфер — работает и по SSH); показ формул (Enter); переход по Ctrl+G к строке/столбцу/ячейке (A100, 500, 10,5); ленивая загрузка больших файлов (1000+ строк), вертикальная прокрутка и индикаторы прогресса.",
+  "Xleak бесплатен (MIT), Windows-установщик xleak-x86_64-pc-windows-msvc.msi (0.2.6, 1,41 МБ, Windows 10/11 x64; также ставится через Scoop bucket bgreenwell и другие менеджеры пакетов). Полезен аналитикам и разработчикам, которые работают в терминале или по SSH и хотят быстро заглянуть в таблицу без Excel. Требует современный терминал (лучше Windows Terminal — для цветов и системного буфера), права администратора для установки. ВАЖНО: это просмотрщик, а не редактор — файлы не изменяются; основная поддержка — .xlsx (старые .xls при необходимости конвертируйте); интерфейс английский."
+ ],
+ "g": [
+  "Скачайте xleak-x86_64-pc-windows-msvc.msi со страницы релизов GitHub (bgreenwell/xleak) и установите (либо через Scoop bucket bgreenwell, если он настроен).",
+  "Откройте Windows Terminal или PowerShell и проверьте установку: xleak --help.",
+  "Запустите xleak book.xlsx — откроется таблица с форматированным выводом.",
+  "Tab / Shift+Tab — переключение листов; стрелки или j/k — перемещение; Enter — показать формулу ячейки; / — поиск, n/N — следующее/предыдущее совпадение.",
+  "Экспортируйте данные через флаги из xleak --help (CSV/JSON/текст, --no-header, --color/--no-color).",
+  "Скопируйте ячейку (c) или строку (C) и вставьте в редактор; выход — по клавише из справки (q/Esc)."
+ ],
+ "es": "Xleak: view Excel files right in the terminal (Rust TUI) — tables, multiple sheets, search, CSV/JSON export, no Microsoft Excel required; Windows MSI, MIT",
+ "ef": [
+  "Xleak (bgreenwell/xleak) is a free open-source (MIT) terminal viewer for Excel spreadsheets written in Rust (requires Rust 1.88+): Expose Excel files in your terminal — no Microsoft Excel required. It renders .xlsx files as neat formatted tables in the terminal and is inspired by doxx.",
+  "Features (per README): interactive TUI with keyboard navigation; smart data type handling (numbers right-aligned, text left, booleans centered); sheet switching with Tab/Shift+Tab; Excel Table support (named tables, .xlsx); export to CSV, JSON and plain text with custom delimiters; --color/--no-color and --no-header flags; full-text search (/) with n/N navigation; copy cells (c) and rows (C) to the clipboard (OSC 52 plus system clipboard — works over SSH); formula display (Enter); Ctrl+G jump to row/column/cell (A100, 500, 10,5); lazy loading of large files (1000+ rows), vertical scrollbar and progress indicators.",
+  "Xleak is free (MIT), Windows MSI xleak-x86_64-pc-windows-msvc.msi (0.2.6, 1.41 MB, Windows 10/11 x64; also available via the bgreenwell Scoop bucket and other package managers). Useful for analysts and developers working in a terminal or over SSH who want a quick look at a sheet without Excel. Needs a modern terminal (Windows Terminal recommended for colours and system clipboard), admin rights for the installer. NOTE: it is a viewer, not an editor — files are not modified; primary support is .xlsx (convert legacy .xls if needed); English UI."
+ ],
+"eg": [
+  "Download xleak-x86_64-pc-windows-msvc.msi from GitHub releases (bgreenwell/xleak) and install it (or use the bgreenwell Scoop bucket if configured).",
+  "Open Windows Terminal or PowerShell and verify: xleak --help.",
+  "Run xleak book.xlsx — the table opens with formatted output.",
+  "Tab / Shift+Tab switch sheets; arrows or j/k move; Enter shows the cell formula; / searches and n/N jump to the next or previous match.",
+  "Export data with the flags from xleak --help (CSV/JSON/text, --no-header, --color/--no-color).",
+  "Copy a cell (c) or a row (C) and paste it into your editor; quit with the key from the help (q/Esc)."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ (для больших файлов — больше)",
+  "disk": "10 МБ свободного места",
+  "extra": "Современный терминал (Windows Terminal) с OSC 52 для копирования; права администратора для установки MSI; интернет не нужен; только просмотр .xlsx, редактирование не поддерживается",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB (more for large files)",
+  "diskEn": "10 MB free space",
+  "extraEn": "A modern terminal (Windows Terminal) with OSC 52 clipboard support; admin rights for the MSI; no internet; .xlsx viewing only, no editing"
+ },
+ "shot": {"action": "keep"}
+},
+"773": {
+ "s": "keyStats: лёгкий счётчик активности в трее Windows — нажатия клавиш, клики мыши (левый/правый), пройденная мышью дистанция и прокрутка; дневная статистика, E2E-шифрованная синхронизация",
+ "f": [
+  "keyStats (debugtheworldbot/keyStats) — бесплатная утилита с открытым кодом (лицензия в репозитории) для Windows и macOS: «lightweight native menu bar app that tracks your daily keyboard keystrokes, mouse clicks, mouse movement distance, scroll distance». На Windows это .NET-приложение без дополнительных зависимостей: .NET Framework 4.8 уже входит в Windows 10 1903+ и Windows 11.",
+  "Возможности (по README): счётчик нажатий клавиш в реальном времени, раздельный подсчёт левых и правых кликов мыши, суммарная дистанция движения мыши, накопленная дистанция прокрутки, отображение в области уведомлений (трее) с детальной панелью по клику, ежедневный автосброс в полночь, сохранение данных, опциональная сквозная (end-to-end) шифрованная синхронизация между сопряжёнными устройствами.",
+  "keyStats бесплатен (открытый код, лицензия в репозитории), Windows-архив KeyStats-Windows-1.58.zip (1.58, 4,62 МБ, Windows 10 1903+ / 11 x64; распаковать и запустить KeyStats.exe; права администратора не нужны). Полезен тем, кто хочет личную статистику активности и эргономики без «тяжёлых» программ. ВАЖНО: утилита считает нажатия клавиш — данные хранятся локально, но антивирусы могут насторожиться из-за перехвата ввода; скачивайте только из релизов GitHub; синхронизация включается только по желанию (по настройке приложения); не запускайте на чужих компьютерах; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте KeyStats-Windows-1.58.zip со страницы релизов GitHub (debugtheworldbot/keyStats) и распакуйте в постоянную папку.",
+  "Запустите KeyStats.exe (.NET Framework 4.8 в Windows 10 1903+/11 уже есть; права администратора не нужны).",
+  "Значок появится в трее; нажмите на него — откроется детальная панель со статистикой за день: клавиши, клики, дистанция мыши, прокрутка.",
+  "Поработайте и проверьте, что счётчики растут; убедитесь, что данные переживают перезапуск приложения.",
+  "Если нужна синхронизация между устройствами — включите её в настройках и сопрягите устройства (детали — по README/приложению).",
+  "Для автозапуска добавьте ярлык в папку автозагрузки; обновляйтесь через релизы (данные при этом сохраняются)."
+ ],
+ "es": "keyStats: a lightweight activity counter in the Windows tray — keystrokes, mouse clicks (left/right), mouse travel distance and scrolling; daily stats, E2E-encrypted sync",
+ "ef": [
+  "keyStats (debugtheworldbot/keyStats) is a free open-source (licence in repo) utility for Windows and macOS: a lightweight native menu bar app that tracks your daily keyboard keystrokes, mouse clicks, mouse movement distance and scroll distance. On Windows it is a .NET app with no extra dependencies: .NET Framework 4.8 ships with Windows 10 1903+ and Windows 11.",
+  "Features (per README): real-time key press counter, separate left and right click counters, total mouse movement distance, cumulative scroll distance, a tray display with a detailed panel on click, automatic daily reset at midnight, data persistence and optional end-to-end encrypted sync across paired devices.",
+  "keyStats is free (open source, licence in repo), Windows archive KeyStats-Windows-1.58.zip (1.58, 4.62 MB, Windows 10 1903+ / 11 x64; unpack and run KeyStats.exe; no admin rights). Useful for anyone wanting personal activity/ergonomics stats without heavy software. NOTE: it counts keystrokes — data stays local, but antivirus tools may flag input tracking; download only from GitHub releases; sync is opt-in in the app settings; do not run it on someone else's computer; English UI."
+ ],
+"eg": [
+  "Download KeyStats-Windows-1.58.zip from GitHub releases (debugtheworldbot/keyStats) and unpack it into a permanent folder.",
+  "Run KeyStats.exe (.NET Framework 4.8 is already in Windows 10 1903+/11; no admin rights needed).",
+  "A tray icon appears; click it to open the detailed panel with today's stats: keys, clicks, mouse distance, scrolling.",
+  "Work for a while and check that the counters grow; make sure the data survives an app restart.",
+  "If you need multi-device sync, enable it in the settings and pair the devices (details in the README/app).",
+  "For autostart add a shortcut to the Startup folder; update via releases (data is kept)."
+ ],
+ "spec": {
+  "os": "Windows 10 (1903 и новее) / Windows 11 (x64; также macOS)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ (рекомендуется 128 МБ)",
+  "disk": "20 МБ свободного места",
+  "extra": ".NET Framework 4.8 (входит в Windows 10 1903+/11); права администратора не требуются; интернет не нужен (только для синхронизации); антивирус может реагировать на перехват ввода; интерфейс английский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB (128 MB recommended)",
+  "diskEn": "20 MB free space",
+  "extraEn": ".NET Framework 4.8 (built into Windows 10 1903+/11); no admin rights; no internet (sync only); antivirus may react to input hooks; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"774": {
+ "s": "Sakura Editor: бесплатный текстовый редактор для Windows (Zlib) с вкладками, множеством кодировок (Shift_JIS, UTF-8/16, EUC-JP), регуляркой, grep, макросами и подсветкой; портативный zip или установщик",
+ "f": [
+  "Sakura Editor (sakura-editor/sakura) — бесплатный текстовый редактор для Windows с открытым кодом (лицензия Zlib), развиваемый японским сообществом с 1998 года: «Sakura Editor — a free text editor for Windows». В релизе 2.4.3 (build 2916) — установщик Win32-Release-Installer.zip и портативный Win32-Release-Exe.zip.",
+  "Возможности (по README/дистрибутиву): вкладки и несколько документов в одном окне, разделение окна, подсветка синтаксиса (C/C++, Java, HTML, Perl, Python, Ruby, BAT, INI и др. — настраиваемые типы файлов), множество кодировок (Shift_JIS, UTF-8, UTF-16, JIS, EUC-JP, Latin1) с перекодировкой, переводы строк CR/LF/CRLF, обычный и регулярный поиск и замена, grep по файлам, закладки, список функций/меток (outline), автодополнение слов, макросы, вызов внешних инструментов, просмотр только для чтения, печать и настройка шрифтов/цветов.",
+  "Sakura Editor бесплатен (Zlib), Windows-архивы Win32-Release-Installer.zip (установщик) и Win32-Release-Exe.zip (портативный, 6,09 МБ, Windows 7/10/11; 32-битная сборка Win32 работает и в x64-системах). Полезен разработчикам, администраторам и всем, кому нужен очень быстрый лёгкий редактор с вкладками. ВАЖНО: интерфейс по умолчанию японский (есть варианты локализации/переводы сообщества — проверьте настройки языка); сборка 32-битная; проект ориентирован на японскую аудиторию, поэтому некоторые функции и справка — на японском; интернет не нужен; права администратора только для установщика."
+ ],
+ "g": [
+  "Скачайте Win32-Release-Installer.zip (установщик) или Win32-Release-Exe.zip (портативный) со страницы релизов GitHub (sakura-editor/sakura).",
+  "Установщик: распакуйте архив и запустите установку; портативный вариант: распакуйте в папку (например, C:\\Tools\\Sakura) и запустите sakura.exe.",
+  "В меню настроек (Общие/Тип файла) выберите язык интерфейса, если доступен перевод, кодировку по умолчанию (UTF-8), шрифт и цветовую схему.",
+  "Откройте файл (Файл → Открыть) или перетащите его в окно; создайте несколько вкладок и проверьте разделение окна.",
+  "Настройте тип файла для вашего языка (подсветка синтаксиса) в окне настроек типа файла.",
+  "Проверьте поиск/замену (Ctrl+F / Ctrl+H) с регулярными выражениями и grep по папке (отдельное окно).",
+  "Сохраните файл в нужной кодировке (в свойствах/статус-баре) и при желании настройте внешние инструменты и макросы."
+ ],
+ "es": "Sakura Editor: a free Windows text editor (Zlib) with tabs, many encodings (Shift_JIS, UTF-8/16, EUC-JP), regex, grep, macros and highlighting; portable zip or installer",
+ "ef": [
+  "Sakura Editor (sakura-editor/sakura) is a free open-source (Zlib licence) Windows text editor developed by the Japanese community since 1998: Sakura Editor — a free text editor for Windows. Release 2.4.3 (build 2916) ships a Win32-Release-Installer.zip installer and a portable Win32-Release-Exe.zip.",
+  "Features (per README/build): tabs and multiple documents in one window, split view, syntax highlighting (C/C++, Java, HTML, Perl, Python, Ruby, BAT, INI and more via configurable file types), many encodings (Shift_JIS, UTF-8, UTF-16, JIS, EUC-JP, Latin1) with conversion, CR/LF/CRLF line endings, plain and regular-expression search and replace, grep across files, bookmarks, function/tag outline, word completion, macros, external tools, read-only mode, printing, font and colour settings.",
+  "Sakura Editor is free (Zlib), Windows archives Win32-Release-Installer.zip (installer) and Win32-Release-Exe.zip (portable, 6.09 MB, Windows 7/10/11; a 32-bit Win32 build also runs on x64 systems). Useful for developers, admins and anyone wanting a very fast lightweight tabbed editor. NOTE: the default UI is Japanese (community translations may exist — check language settings); the build is 32-bit; the project targets a Japanese audience, so some features and help are in Japanese; no internet; admin rights only for the installer."
+ ],
+"eg": [
+  "Download Win32-Release-Installer.zip (installer) or Win32-Release-Exe.zip (portable) from GitHub releases (sakura-editor/sakura).",
+  "Installer: unpack and run the setup; portable: unpack into a folder (e.g. C:\\Tools\\Sakura) and run sakura.exe.",
+  "In the settings menu (General/File type) choose the UI language if a translation is available, the default encoding (UTF-8), font and colour scheme.",
+  "Open a file (File - Open) or drag it into the window; open several tabs and try split view.",
+  "Configure the file type for your language (syntax highlighting) in the file type settings window.",
+  "Try search/replace (Ctrl+F / Ctrl+H) with regular expressions and grep across a folder (separate window).",
+  "Save the file in the required encoding (properties/status bar) and optionally configure external tools and macros."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8 / 10 / 11 (x64 и x86; сборка Win32)",
+  "bit": "Win32 (32-битная, работает и на x64)",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ (рекомендуется 128 МБ)",
+  "disk": "30 МБ свободного места",
+  "extra": "Права администратора не нужны (портативный вариант); интернет не нужен; интерфейс по умолчанию японский (локализация сообщества — проверьте настройки); сборка 32-битная",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB (128 MB recommended)",
+  "diskEn": "30 MB free space",
+  "extraEn": "No admin rights (portable option); no internet; Japanese UI by default (community localisation — check settings); 32-bit build"
+ },
+ "shot": {"action": "keep"}
+},
+"775": {
+ "s": "Windows11DragAndDropToTaskbarFix: возвращает перетаскивание файлов на панель задач Windows 11 21H2; лёгкий exe 633 КБ, без взлома реестра; в Windows 11 22H2+ функция уже встроенная",
+ "f": [
+  "Windows11DragAndDropToTaskbarFix (HerMajestyDrMona) — бесплатная утилита с открытым кодом (лицензия в репозитории), возвращающая в Windows 11 21H2 возможность перетаскивать файлы и ярлыки на кнопки панели задач (Drag & Drop to the Taskbar), которую Microsoft убрала в новой панели задач. Работает с новой панелью задач без UndockingDisabled и «классической» панели, не меняет системные ключи реестра (кроме автозапуска и подобных пользовательских настроек).",
+  "Как работает (по README): отслеживает нажатие кнопки мыши и наведение на значок панели задач; при удержании перетаскиваемого объекта над значком запускается/активируется соответствующее приложение. Значок в трее (Mona Lisa) с меню: Check for updates, Read the changelog, Configure, Open program folder, Restart, Quit. Настройки — в файле Windows11DragAndDropToTaskbarFixConfig.txt рядом с exe: автозапуск, задержки, переназначение клавиш; DetectKnownPixelColorsToPreventAccidentalEvents=0 для нестандартных тем оформления.",
+  "Windows-файл Windows11DragAndDropToTaskbarFix_Static.exe (v.2.4.0.0-release, 633 КБ, Windows 11 x64; нестатической сборке может понадобиться Visual C++ 2015-2022 Redistributable x64, если в системе нет VCRUNTIME140_1.dll). ВАЖНО: в Windows 11 22H2 (сборки 22621/22622, сентябрь 2022) Microsoft вернула Drag & Drop в панель задач — на 22H2 и новее утилита не нужна, она полезна только на 21H2 и более старых сборках; перетаскивание для закрепления (pinning) на панель задач не поддерживается; права администратора не нужны; интерфейс английский."
+ ],
+ "g": [
+  "Проверьте версию Windows (winver): утилита нужна только на Windows 11 21H2 — на 22H2+ перетаскивание на панель задач уже есть в системе.",
+  "Скачайте Windows11DragAndDropToTaskbarFix_Static.exe со страницы релизов GitHub (HerMajestyDrMona) и положите в постоянную папку.",
+  "Запустите exe; если появится предупреждение SmartScreen — «Подробнее» → «Выполнить в любом случае».",
+  "Значок Mona Lisa появится в трее; откройте его меню → Configure, чтобы включить автозапуск с Windows и при необходимости изменить задержки/клавиши.",
+  "Проверьте работу: начните перетаскивать файл на значок приложения в панели задач и удерживайте указатель, пока окно приложения не активизируется.",
+  "Если тема панели задач нестандартная и случаются ложные срабатывания — в Windows11DragAndDropToTaskbarFixConfig.txt рядом с exe установите DetectKnownPixelColorsToPreventAccidentalEvents=0 и перезапустите программу из меню трея.",
+  "Для обновления используйте пункт Check for updates в меню трея; после обновления Windows до 22H2+ утилиту можно закрыть и удалить."
+ ],
+ "es": "Windows11DragAndDropToTaskbarFix: restores drag-and-drop onto the taskbar in Windows 11 21H2; tiny 633 KB exe, no registry hacks; built into Windows 11 22H2+",
+ "ef": [
+  "Windows11DragAndDropToTaskbarFix (HerMajestyDrMona) is a free open-source (licence in repo) utility that brings back dragging files and shortcuts onto taskbar buttons (Drag & Drop to the Taskbar) in Windows 11 21H2, where Microsoft removed it from the new taskbar. It works with the new taskbar without UndockingDisabled or the classic taskbar and does not change system registry keys (only autostart and similar user settings).",
+  "How it works (per README): it watches for a mouse button press and hover over a taskbar icon; when you hold a dragged item over an icon, the matching app is launched/activated. The tray icon (Mona Lisa) offers Check for updates, Read the changelog, Configure, Open program folder, Restart, Quit. Settings live in Windows11DragAndDropToTaskbarFixConfig.txt next to the exe: autostart, timings, key remapping; DetectKnownPixelColorsToPreventAccidentalEvents=0 for custom themes.",
+  "Windows file Windows11DragAndDropToTaskbarFix_Static.exe (v.2.4.0.0-release, 633 KB, Windows 11 x64; the non-static build may need the Visual C++ 2015-2022 x64 Redistributable if VCRUNTIME140_1.dll is missing). NOTE: Windows 11 22H2 (builds 22621/22622, September 2022) restored drag and drop on the taskbar natively — the utility is not needed on 22H2+ and only helps on 21H2 and older builds; pinning by drag is not supported; no admin rights; English UI."
+ ],
+"eg": [
+  "Check your Windows version (winver): the utility is only needed on Windows 11 21H2 — on 22H2+ taskbar drag and drop is built in.",
+  "Download Windows11DragAndDropToTaskbarFix_Static.exe from GitHub releases (HerMajestyDrMona) into a permanent folder.",
+  "Run the exe; if SmartScreen warns, click More info, then Run anyway.",
+  "The Mona Lisa icon appears in the tray; open its menu, choose Configure to enable autostart with Windows and adjust timings or keys if needed.",
+  "Test it: start dragging a file onto an app icon in the taskbar and hold the pointer until the app window activates.",
+  "If your taskbar theme is non-standard and false triggers occur, set DetectKnownPixelColorsToPreventAccidentalEvents=0 in Windows11DragAndDropToTaskbarFixConfig.txt next to the exe and restart from the tray menu.",
+  "Use Check for updates in the tray menu to update; after upgrading Windows to 22H2+ you can close and remove the utility."
+ ],
+ "spec": {
+  "os": "Windows 11 21H2 (на 22H2+ функция уже встроена)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "32 МБ (рекомендуется 64 МБ)",
+  "disk": "5 МБ свободного места",
+  "extra": "Права администратора не требуются; интернет не нужен (кроме проверки обновлений); для нестатической сборки — Visual C++ 2015-2022 Redistributable x64; на Windows 11 22H2+ не требуется; интерфейс английский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "32 MB (64 MB recommended)",
+  "diskEn": "5 MB free space",
+  "extraEn": "No admin rights; no internet (except update checks); Visual C++ 2015-2022 x64 Redistributable for the non-static build; not needed on Windows 11 22H2+; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"776": {
+ "s": "NeuralScreen: нейронный апскейлер всего рабочего стола Windows в реальном времени на RTX (DLSS 5 Neural Rendering) — игры, видео, фото; полный архив 398 МБ со своим Python, горячие клавиши цифрового блока",
+ "f": [
+  "NeuralScreen (perseval-BLR/NeuralScreen) — экспериментальное приложение с открытым кодом (лицензия в репозитории), применяющее нейросетевой рендеринг DLSS 5 ко всему рабочему столу Windows в реальном времени: «NVIDIA's DLSS 5 neural renderer, applied to your whole Windows desktop in real time» — игры, видео и фото проходят через ту же нейросеть. Проект не связан с NVIDIA; используются неизменённые runtime-библиотеки NVIDIA (nvngx_dlssnr.dll, nvngx_dlssg.dll) для исследования и обучения, без гарантий.",
+  "Возможности (по README): источник — полный экран или конкретное окно; режимы NR (Neural Rendering) и FG (Frame Generation) / Camera, пресеты, сила эффекта, версия NR Full/Lite; Num2 — быстрое меню с плитками NR/FG/Camera, профилями, скриншотом, записью (со звуком) и выбором окна; горячие клавиши на цифровом блоке (NumLock включён): Num1 — вкл/выкл NR, Num7/Num8 — FG/Camera, Num3 — скриншот, Num0 — запись, Num4/Num6 — понизить/повысить разрешение, Num5 — захват окна под курсором, Ctrl+Alt+Q — аварийный выход; клавиши переназначаются; настройки и пресеты — в config.json.",
+  "Требования (по README): видеокарта NVIDIA RTX — RTX 50 валидирована (RTX 5070 Ti), RTX 40 — по отчётам пользователей, RTX 30 — NR не проверен (FG ниже Ada не работает), RTX 20 — не работает; свежий драйвер NVIDIA и обновлённая Windows; гибридные ноутбуки и мульти-GPU — экспериментально. Архив neuralscreen-v3.0.1-full.zip (3.0.1, 398 МБ) — полная сборка со своим Python: распаковать и запустить NeuralScreen.exe (если SmartScreen предупреждает о неподписанном файле — NeuralScreen.vbs). ВАЖНО: не запускайте в соревновательных онлайн-играх (античиты); большая нагрузка на GPU; проект экспериментальный; перед обновлением сохраните config.json и после распаковки новой версии скопируйте его в новую папку; интерфейс английский (есть русский README.ru.md)."
+ ],
+ "g": [
+  "Проверьте требования: видеокарта NVIDIA RTX (лучше RTX 40/50), свежий драйвер NVIDIA, обновлённая Windows 11; обновитесь перед установкой.",
+  "Скачайте neuralscreen-v3.0.1-full.zip со страницы релизов GitHub (perseval-BLR/NeuralScreen) и распакуйте в отдельную папку (архив большой, ~398 МБ, свой Python уже внутри).",
+  "Запустите NeuralScreen.exe; если SmartScreen предупредит о неподписанном файле — запустите NeuralScreen.vbs или выберите «Подробнее → Выполнить в любом случае».",
+  "Приложение появится в трее; нажмите Num2 (NumLock включён), чтобы открыть быстрое меню: выберите источник (полный экран или окно), профиль и силу NR/FG.",
+  "Включите/выключите NR клавишей Num1, FG — Num7/Num8; Num5 — захват окна под курсором; Num3 — скриншот, Num0 — запись; Ctrl+Alt+Q — аварийный выход (работает, даже если интерфейс завис).",
+  "Настройте параметры в config.json (или через меню) и при необходимости переназначьте клавиши; следите за нагрузкой на GPU и температурой.",
+  "Для обновления распакуйте новую версию в новую папку и скопируйте туда свой config.json; не используйте приложение в онлайн-играх с античитом."
+ ],
+ "es": "NeuralScreen: real-time DLSS 5 neural upscaling for the whole Windows desktop on RTX — games, video, photos; full 398 MB archive with bundled Python, numpad hotkeys",
+ "ef": [
+  "NeuralScreen (perseval-BLR/NeuralScreen) is an experimental open-source (licence in repo) app that applies DLSS 5 neural rendering to your whole Windows desktop in real time: NVIDIA's DLSS 5 neural renderer, applied to your whole Windows desktop in real time — games, video and photos go through the same neural network. Not affiliated with NVIDIA; it uses unmodified NVIDIA runtime DLLs (nvngx_dlssnr.dll, nvngx_dlssg.dll) for research and education, with no warranty.",
+  "Features (per README): source is fullscreen or a specific window; NR (Neural Rendering), FG (Frame Generation) and Camera modes, presets, effect strength, NR Full/Lite; Num2 opens a quick menu with NR/FG/Camera tiles, profiles, screenshot, recording (with sound) and window picking; numpad hotkeys (NumLock on): Num1 toggles NR, Num7/Num8 FG/Camera, Num3 screenshot, Num0 record, Num4/Num6 lower/raise resolution, Num5 capture the window under the cursor, Ctrl+Alt+Q emergency quit; keys are remappable; settings and presets live in config.json.",
+  "Requirements (per README): NVIDIA RTX GPU — RTX 50 validated (RTX 5070 Ti), RTX 40 reported working, RTX 30 NR unverified (FG does not work below Ada), RTX 20 unsupported; a fresh NVIDIA driver and updated Windows; hybrid laptops/multi-GPU are experimental. Archive neuralscreen-v3.0.1-full.zip (3.0.1, 398 MB) is a full build with its own Python: unpack and run NeuralScreen.exe (or NeuralScreen.vbs if SmartScreen warns about the unsigned file). NOTE: do not use in competitive online games (anti-cheat); heavy GPU load; experimental project; keep config.json and copy it when updating; English UI (README.ru.md exists)."
+ ],
+"eg": [
+  "Check the requirements: an NVIDIA RTX GPU (RTX 40/50 preferred), a fresh NVIDIA driver, updated Windows 11; update before installing.",
+  "Download neuralscreen-v3.0.1-full.zip from GitHub releases (perseval-BLR/NeuralScreen) and unpack it into a separate folder (about 398 MB, Python is bundled).",
+  "Run NeuralScreen.exe; if SmartScreen warns about the unsigned file, run NeuralScreen.vbs or choose More info, then Run anyway.",
+  "The app appears in the tray; press Num2 (NumLock on) to open the quick menu: pick the source (fullscreen or a window), a profile and NR/FG strength.",
+  "Toggle NR with Num1 and FG with Num7/Num8; Num5 captures the window under the cursor; Num3 takes a screenshot, Num0 records; Ctrl+Alt+Q is the emergency quit (works even if the UI hangs).",
+  "Tune parameters in config.json (or via the menu) and remap keys if needed; watch GPU load and temperature.",
+  "To update, unpack the new version into a new folder and copy your config.json there; do not use it in online games with anti-cheat."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; актуальная сборка и свежий драйвер NVIDIA)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "8 ГБ (рекомендуется 16 ГБ)",
+  "disk": "1 ГБ свободного места (архив 398 МБ + распаковка)",
+  "extra": "Видеокарта NVIDIA RTX (RTX 40/50 рекомендуется; RTX 30 — без проверки; RTX 20 не поддерживается), свежий драйвер NVIDIA; права администратора не требуются; интерфейс приложения неподписан (SmartScreen); интернет не нужен; высокая нагрузка на GPU; не для онлайн-игр с античитом",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "8 GB (16 GB recommended)",
+  "diskEn": "1 GB free space (398 MB archive plus unpacked files)",
+  "extraEn": "NVIDIA RTX GPU (RTX 40/50 recommended; RTX 30 unverified; RTX 20 unsupported), fresh NVIDIA driver; no admin rights; unsigned app (SmartScreen); no internet; heavy GPU load; not for online games with anti-cheat"
+ },
+ "shot": {"action": "keep"}
+},
+"777": {
+ "s": "NTop: системный монитор в стиле htop с Vi-управлением для Windows — графики ядер CPU, память, процессы, завершение задач; один exe 39 КБ, GPLv3, запуск в терминале",
+ "f": [
+  "NTop (gsass1/NTop) — бесплатный консольный системный монитор для Windows с открытым кодом (GPLv3): «htop-like system-monitor with Vi-emulation for Windows. Because using Task Manager is not cool enough». Это один исполняемый файл NTop.exe размером около 39 КБ, работающий в терминале (Windows Terminal, PowerShell, CMD).",
+  "Возможности (по README и демо): сводка по системе, загрузка каждого ядра CPU, память и файл подкачки, список процессов с PID, потреблением CPU/памяти, деревом процессов, сортировкой и поиском/фильтром; завершение процессов; управление в стиле Vi: перемещение j/k и стрелками, F1 — справка, F10 — выход, поиск и фильтры (клавиши — в справке программы и README); опции запуска перечислены в README.",
+  "NTop бесплатен (GPLv3), Windows-файл NTop.exe (0.3.21, 39,5 КБ, Windows 10/11 x64, терминал с поддержкой ANSI/UTF-8 — рекомендуется Windows Terminal; есть также в Chocolatey, Scoop и Winget: choco install ntop.portable, scoop install ntop, winget install gsass1.NTop). Полезен разработчикам, системным администраторам и любителям терминала. Права администратора не нужны для просмотра (для завершения чужих процессов запускайте от имени администратора); интернет не нужен; память практически не расходует; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте NTop.exe со страницы релизов GitHub (gsass1/NTop) в папку из PATH (или установите: choco install ntop.portable / scoop install ntop / winget install gsass1.NTop).",
+  "Откройте Windows Terminal (рекомендуется) и запустите NTop.exe; опции запуска посмотрите в NTop.exe --help и README.",
+  "Осмотритесь: список процессов, полосы загрузки ядер CPU и памяти; перемещение — j/k или стрелки.",
+  "Нажмите F1 — справка с клавишами; найдите поиск/фильтр процессов и сортировку.",
+  "Попробуйте завершить процесс (клавиша — по справке/README); для чужих процессов запустите терминал от имени администратора.",
+  "Выход — F10 (или по справке). Для ежедневного использования держите папку с exe в PATH и запускайте NTop из любого терминала."
+ ],
+ "es": "NTop: an htop-like system monitor with Vi emulation for Windows — CPU core meters, memory, process tree, kill tasks; a single 39 KB exe, GPLv3, runs in the terminal",
+ "ef": [
+  "NTop (gsass1/NTop) is a free open-source (GPLv3) console system monitor for Windows: an htop-like system-monitor with Vi-emulation for Windows. Because using Task Manager is not cool enough. It is a single NTop.exe of about 39 KB that runs in a terminal (Windows Terminal, PowerShell, CMD).",
+  "Features (per README/demo): system summary, per-core CPU meters, memory and swap, process list with PID, CPU/memory usage, process tree, sorting and search/filter; killing processes; Vi-style keys: move with j/k or arrows, F1 help, F10 quit, search and filters (keys in the built-in help and README); launch options are listed in the README.",
+  "NTop is free (GPLv3), Windows file NTop.exe (0.3.21, 39.5 KB, Windows 10/11 x64, ANSI/UTF-8 terminal — Windows Terminal recommended; also in Chocolatey, Scoop and Winget: choco install ntop.portable, scoop install ntop, winget install gsass1.NTop). Useful for developers, sysadmins and terminal fans. No admin rights for viewing (run as administrator to kill other users' processes); no internet; almost no memory use; English UI."
+ ],
+"eg": [
+  "Download NTop.exe from GitHub releases (gsass1/NTop) into a folder in PATH (or install: choco install ntop.portable / scoop install ntop / winget install gsass1.NTop).",
+  "Open Windows Terminal (recommended) and run NTop.exe; see NTop.exe --help and the README for launch options.",
+  "Look around: process list, CPU core and memory bars; move with j/k or the arrow keys.",
+  "Press F1 for the key help; find the process search/filter and sorting.",
+  "Try killing a process (key per help/README); for processes of other users run the terminal as administrator.",
+  "Quit with F10 (or per help). For daily use keep the folder in PATH and run NTop from any terminal."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "20 МБ",
+  "disk": "1 МБ свободного места",
+  "extra": "Терминал с поддержкой ANSI/UTF-8 (Windows Terminal); права администратора не требуются (кроме завершения чужих процессов); интернет не нужен; интерфейс английский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "20 MB",
+  "diskEn": "1 MB free space",
+  "extraEn": "An ANSI/UTF-8 terminal (Windows Terminal); no admin rights (except killing other users' processes); no internet; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"778": {
+ "s": "wush: передача файлов и SSH-доступ между компьютерами по P2P-туннелю WireGuard из командной строки — без аккаунтов и релей-серверов; один exe для Windows amd64",
+ "f": [
+  "wush (coder/wush) — бесплатный консольный инструмент с открытым кодом (лицензия в репозитории) для передачи файлов и открытия shell по одноранговой сети WireGuard: «a command line tool that lets you easily transfer files and open shells over a peer-to-peer WireGuard connection». Аналог magic-wormhole, но без доверия к релей-серверу для аутентификации: под капотом tsnet из Tailscale (встроенный контрольный сервер на каждый запуск CLI и публичные DERP-релеи Tailscale), аккаунт Tailscale не нужен, ключи x25519.",
+  "Возможности (по README): wush serve — на принимающей стороне печатает ключ авторизации; wush cp файл — отправить файл (после ввода ключа); wush ssh — открыть удалённую оболочку; передача идёт напрямую по UDP (автоматические P2P-соединения, при необходимости через DERP); трафик шифруется WireGuard; подходит для больших файлов и работы через любые релеи (пример из README — 1gb.txt); команды и флаги — по wush --help.",
+  "wush бесплатен (открытый код, лицензия в репозитории), Windows-архив wush_0.4.1_windows_amd64.zip (0.4.1, 14,2 МБ, Windows 10/11 x64; распаковать и запускать wush.exe из терминала; права администратора не нужны). ВАЖНО: ключ авторизации — секрет, передавайте его по защищённому каналу; при первом запуске Windows Firewall может запросить доступ к сети — разрешите для частных сетей; проверьте, что UDP не блокируется провайдером/роутером; интерфейс английский; интернет нужен для координации/DERP-релеев."
+ ],
+ "g": [
+  "Скачайте wush_0.4.1_windows_amd64.zip со страницы релизов GitHub (coder/wush), распакуйте в постоянную папку (например, C:\\Tools\\wush) и добавьте её в PATH.",
+  "На компьютере-приёмнике откройте терминал и запустите: wush serve — программа напечатает ключ авторизации и будет ждать.",
+  "Передайте ключ отправителю по защищённому каналу (мессенджер с шифрованием, лично); не публикуйте ключ.",
+  "На компьютере-отправителе выполните: wush cp video.mp4 — введите ключ и дождитесь завершения передачи (данные идут по P2P WireGuard).",
+  "Для удалённой оболочки на отправителе выполните: wush ssh — введите ключ; на приёмнике подтвердите сеанс (по приглашению программы).",
+  "Изучите wush --help и wush cp --help на предмет флагов и ограничений; при запросе брандмауэра разрешите доступ к сети."
+ ],
+ "es": "wush: transfer files and open SSH shells between computers over a P2P WireGuard tunnel from the CLI — no accounts and no relay trust; single Windows amd64 exe",
+ "ef": [
+  "wush (coder/wush) is a free open-source (licence in repo) command-line tool to transfer files and open shells over a peer-to-peer WireGuard connection: a command line tool that lets you easily transfer files and open shells over a peer-to-peer WireGuard connection. It is similar to magic-wormhole but does not require trusting a relay server for authentication: under the hood it uses Tailscale's tsnet (an in-memory control server per CLI run plus Tailscale public DERP relays), no Tailscale account needed, x25519 keys.",
+  "Features (per README): wush serve prints an auth key on the receiving side; wush cp file sends a file after entering the key; wush ssh opens a remote shell; traffic goes directly over UDP (automatic peer-to-peer connections, DERP relays when needed); WireGuard encryption; suitable for large files and any relay (the README example is 1gb.txt); commands and flags via wush --help.",
+  "wush is free (open source, licence in repo), Windows archive wush_0.4.1_windows_amd64.zip (0.4.1, 14.2 MB, Windows 10/11 x64; unpack and run wush.exe in a terminal; no admin rights). NOTE: the auth key is a secret — share it over a secure channel; Windows Firewall may ask for network access on first run — allow it on private networks; make sure UDP is not blocked; English UI; internet is needed for coordination/DERP relays."
+ ],
+"eg": [
+  "Download wush_0.4.1_windows_amd64.zip from GitHub releases (coder/wush), unpack into a permanent folder (e.g. C:\\Tools\\wush) and add it to PATH.",
+  "On the receiving computer open a terminal and run: wush serve — it prints an auth key and waits.",
+  "Send the key to the sender over a secure channel (encrypted messenger, in person); do not publish it.",
+  "On the sending computer run: wush cp video.mp4 — enter the key and wait for the transfer to finish (data goes over P2P WireGuard).",
+  "For a remote shell run on the sender: wush ssh — enter the key; confirm the session on the receiver (per the app prompt).",
+  "Check wush --help and wush cp --help for flags and limits; allow network access if the firewall asks."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ (рекомендуется 128 МБ)",
+  "disk": "30 МБ свободного места (плюс место под передаваемые файлы)",
+  "extra": "Терминал; исходящий UDP (для P2P и DERP-релеев) и интернет; права администратора не требуются; ключ авторизации передавайте по защищённому каналу; интерфейс английский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB (128 MB recommended)",
+  "diskEn": "30 MB free space (plus space for transferred files)",
+  "extraEn": "A terminal; outbound UDP (P2P and DERP relays) and internet; no admin rights; share the auth key over a secure channel; English UI"
+ },
+ "shot": {"action": "keep"}
+}
+}

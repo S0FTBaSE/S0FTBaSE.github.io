@@ -1,0 +1,41 @@
+<h2>Что понадобится</h2>
+<ul>
+<li>Windows 10 x64 (именно 10: на 11 сборка капризничает при установке компонентов), ОЗУ 8 ГБ.</li>
+<li>Установка только на диск C:, сама программа занимает около 40 ГБ — держите свободными от 80 ГБ с учётом аддонов.</li>
+<li>Адаптер J2534 (OpenPort 2.0 и аналоги) или оригинальный Mercedes C4/C5/C6.</li>
+<li>В BIOS отключённый Secure Boot, выключенные антивирус и интернет на время установки.</li>
+</ul>
+<div class="warn">Распаковывайте многотомный архив только на диск, отличный от C: — на системном диске не хватит места под временные файлы, и установка упадёт посередине.</div>
+<h2>Установка по шагам</h2>
+<div class="gsteps">
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">1</span><b>Скачайте все тома архива целиком</b></div>
+<p>Дистрибутив Xentry PassThru разбит на тома <code>XPT_21.6.3.part01 … part13</code> по ~1,7 ГБ. Скачайте ВСЕ части в одну папку: без последнего малого тома WinRAR не соберёт архив и молча отдаст битую папку.</p>
+<figure class="gfig"><img src="img/guides/xentry-install/parts-archive.jpg" alt="Проводник Windows: список томов многотомного архива XPT_21.6.3.part01-part13"><figcaption><b>Папка с томами:</b> part01…part13 лежат рядом, последний том маленький — это норма. Проверяйте, что скачались все 13.</figcaption></figure></div>
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">2</span><b>Открывайте в WinRAR только part01</b></div>
+<p>Двойной клик по <code>XPT_21.6.3.part01.rar</code> — WinRAR сам подтянет остальные тома. Внутри одна папка <code>XPT_21.6.3</code> размером ~21 ГБ. Не открывайте средние части по отдельности: получите «не является архивом».</p>
+<figure class="gfig"><img src="img/guides/xentry-install/winrar-part01.jpg" alt="WinRAR: открыт том part01, внутри одна папка XPT_21.6.3 размером 21 ГБ"><figcaption><b>WinRAR, том part01:</b> внутри единственная папка XPT_21.6.3 (21 416 955 459 байт) — это и есть установщик.</figcaption></figure></div>
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">3</span><b>Извлеките папку на диск, отличный от C:</b></div>
+<p>Выделите папку и нажмите «Извлечь» — в диалоге укажите, например, <code>D:\XPT</code>. Распаковка 21 ГБ займёт 10–20 минут.</p>
+<figure class="gfig"><img src="img/guides/xentry-install/extract-path.jpg" alt="WinRAR: кнопка Извлечь выделена красной рамкой со стрелкой, внутри та же папка XPT_21.6.3"><figcaption><b>Кнопка «Извлечь»:</b> через неё задаётся целевая папка на несистемном диске.</figcaption></figure></div>
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">4</span><b>Установщик: «Клиент из США» и «Без Retail storage»</b></div>
+<p>Запустите setup из распакованной папки от администратора. В окне выбора конфигурации отметьте «Клиент из США» и «Без Retail storage» — это рабочий офлайн-вариант для PassThru. Установка идёт около двух часов, в конце обязательна перезагрузка.</p></div>
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">5</span><b>Лицензия: проверка состояния в ConfigAssist</b></div>
+<p>После перезагрузки запустите ConfigAssist с рабочего стола: он показывает состояние лицензии StartKey, доступность серверов и статус XENTRY Update Service («Активировано (без Retail Data Storage)»). Зелёные галки в первых двух блоках — установка здорова. Готовый комплект с оформленной лицензией берите в каталоге: сторонние утилиты взлома мы не публикуем и не советуем — они ломают файлы Xentry в случайных местах.</p>
+<figure class="gfig"><img src="img/guides/xentry-install/config-assist.jpg" alt="ConfigAssist Mercedes-Benz: обзор конфигурации, серверы доступны, XENTRY Update Service активирован без Retail Data Storage, StartKey действителен"><figcaption><b>ConfigAssist:</b> серверы доступны, Update Service активирован без Retail Data Storage, StartKey с сроком действия. «Подключение к серверам не всегда активно» для офлайн-работы — норма, онлайн не нужен.</figcaption></figure></div>
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">6</span><b>Пропишите J2534-адаптер в PassThruServices.xml</b></div>
+<p>Для работы через J2534 откройте блокнотом (от администратора) <code>C:\Program Files (x86)\Mercedes-Benz\Xentry\bin\PassThruServices.xml</code> и в конце файла оставьте активным только блок вашего адаптера, остальные закомментируйте символами <code>&lt;!-- --&gt;</code>. Ту же операцию проделайте с <code>XentryServices.xml</code> в той же папке. После этого Xentry видит адаптер в списке интерфейсов.</p></div>
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">7</span><b>Проверьте версию и положите IgnitionEnabler на рабочий стол</b></div>
+<p>Контрольная точка: Xentry → «Системные установки» → «Версия системы и данных XENTRY Diagnosis» — сверьте номер сборки и месяц данных (например 29.8.2.0 / 06-2021). На рабочий стол положите <code>IgnitionEnabler.exe</code> из комплекта: им включают зажигание при диагностике без ключа в замке.</p>
+<figure class="gfig"><img src="img/guides/xentry-install/xentry-version.jpg" alt="Xentry: раздел Системные установки, пункт Версия системы и данных XENTRY Diagnosis со списком версий 29.8.2.0, 06/2021, CAESAR 1.3.5.1, Softing 8.17.10"><figcaption><b>«Версия системы и данных»:</b> сборка XENTRY Diagnosis, месяц базы данных и версии серверов ASAM (CAESAR/Softing). Пустой список = база не встала.</figcaption></figure></div>
+</div>
+<h2 id="trouble">Частые ошибки и что с ними делать</h2>
+<table>
+<tr><th>Симптом</th><th>Причина</th><th>Решение</th></tr>
+<tr><td>ConfigAssist ругается на ключ лицензии</td><td>в BIOS включён Secure Boot</td><td>отключить Secure Boot, перегенерировать лицензию</td></tr>
+<tr><td>Лицензия слетает после выхода в интернет</td><td>файлы лицензии в <code>C:\ProgramData\LicDir</code> перезаписываются</td><td>выставить обоим файлам лицензии атрибут «Только чтение»</td></tr>
+<tr><td>«Подключение к серверам не активно»</td><td>офлайн-режим, это не ошибка</td><td>игнорировать: на диагностику не влияет</td></tr>
+<tr><td>Установка падает на нехватке места</td><td>архив распакован на диск C:</td><td>распаковка и сборка томов — на другой диск (шаг 3)</td></tr>
+<tr><td>Xentry не видит J2534-адаптер</td><td>в PassThruServices.xml активен чужой блок</td><td>оставить только свой адаптер, остальное закомментировать (шаг 6)</td></tr>
+<tr><td>Квадраты/кракозябры в интерфейсе</td><td>не хватает языковых компонентов</td><td>переустановить с набором языков DE/EN/RU из дистрибутива</td></tr>
+</table>
+<div class="note">Сборку Xentry PassThru (XDOS) с комплектом лицензий берите в <a href="../prog/8-mercedes-xentry-passthru.html">каталоге SOFTBASE</a>; инженерные Vediamo и DTS Monaco — в <a href="vediamo-dts.html">отдельном гайде</a>. Помощь с установкой — Telegram <a href="https://t.me/Igorjan29">@Igorjan29</a>.</div>

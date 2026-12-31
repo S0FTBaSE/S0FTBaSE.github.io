@@ -1,0 +1,35 @@
+<h2>Что понадобится</h2>
+<ul>
+<li>Windows 10/11 x64, 8 ГБ ОЗУ, от 40 ГБ свободного места (полная psdZData занимает до 30 ГБ).</li>
+<li>E-Sys 3.30.1 + Launcher PRO для F-серии или E-Sys 24.06+ для G-серии, и psdZData, подходящая по I-Step автомобиля.</li>
+<li>ENET-кабель OBD→RJ45 для F/G-серии или ICOM A/B/C для E-серии.</li>
+</ul>
+<div class="warn">До распаковки добавьте папку с архивом и будущую папку установки в исключения Защитника Windows: файлы Launcher PRO он считает подозрительными и молча удаляет прямо во время установки.</div>
+<h2>Установка по шагам</h2>
+<div class="gsteps">
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">1</span><b>Поставьте одну-единственную Java нужной версии</b></div>
+<p>E-Sys 3.30.1 работает на Java 8 x64 — она обычно уже лежит в дистрибутиве в папке <code>jre</code>, ставьте её оттуда. Для E-Sys 24.06 и новее нужна Java 11 или 17 x64 из комплекта сборки. Несколько Java в системе — причина №1 ситуации «дважды кликнул и ничего не произошло»: Launcher берёт не ту JVM.</p></div>
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">2</span><b>Установите E-Sys и Launcher PRO в C:\EC-Apps</b></div>
+<p>Установщик запускайте от имени администратора и оставляйте путь по умолчанию <code>C:\EC-Apps\ESYS</code> — E-Sys жёстко прописан на этот каталог. При первом запуске программа сама создаёт пару <code>C:\EC-Apps</code> и <code>C:\Data</code>: вторая — дом для базы psdZData. Launcher PRO распакуйте в ту же папку <code>C:\EC-Apps</code>, он подхватит установленный E-Sys автоматически.</p></div>
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">3</span><b>Разложите psdZData в C:\Data\psdzdata</b></div>
+<p>Распакуйте тома базы 7-Zip строго по порядку и перенесите содержимое в <code>C:\Data\psdzdata</code> (именно строчными буквами, с заменой, если папка уже есть). Распаковка в <code>C:\Data</code> напрямую или на другой диск без символической ссылки — классическая ошибка «E-Sys не видит базу».</p>
+</div>
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">4</span><b>Токен EST и первый запуск через Launcher PRO</b></div>
+<p>Запускайте E-Sys только через Launcher PRO: он выбирает версию, подставляет токен и параметры запуска. Если Launcher просит токен вручную — в настройках E-Sys (Options → Connection) укажите файл <code>C:\Data\FreeToken.est</code> из комплекта и нажмите Generate Token, после чего перезапустите Launcher.</p></div>
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">5</span><b>Сверьте I-Step базы и автомобиля</b></div>
+<p>Подключитесь к машине и посмотрите её I-Step (Connection → read FA). База psdZData должна быть той же версии или новее: CAFD-файлы блоков из старой базы на свежий I-Step просто не найдутся. Таблица соответствий версий E-Sys, ISTA+ и psdZData — в <a href="bmw-psdzdata-esys-ista-compat.html">гайде по совместимости</a>.</p></div>
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">6</span><b>Кодирование: CAFD и редактор FDL</b></div>
+<p>Дальше рабочий цикл такой: Expert Mode → Coding → читать CAFD блока → в редакторе FDL менять нужные параметры → Save → FDL → Code FDL. Окна выбора CAFD и редактора выглядят так:</p>
+<figure class="gfig"><img src="img/guides/gh/esys-caf-selection.png" alt="E-Sys: окно выбора CAFD (CAF Selection)"><figcaption><b>E-Sys: окно CAF Selection</b> — здесь выбирается CAFD-файл блока перед чтением параметров.</figcaption></figure>
+<figure class="gfig"><img src="img/guides/gh/esys-fdl-editor.png" alt="E-Sys: редактор FDL блока HU_NBT2"><figcaption><b>Редактор FDL (CAFD):</b> дерево функций блока и список параметров — то, что меняют при кодировании скрытых функций.</figcaption></figure></div>
+</div>
+<h2 id="trouble">Частые ошибки и что с ними делать</h2>
+<table>
+<tr><th>Симптом</th><th>Причина</th><th>Решение</th></tr>
+<tr><td>E-Sys запускается и сразу закрывается</td><td>Defender удалил файлы Launcher PRO</td><td>исключения для папки C:\EC-Apps, распаковать Launcher заново</td></tr>
+<tr><td>«Token error» / окно с просьбой указать EST</td><td>токен не создан или лежит не там</td><td>Options → Connection → <code>C:\Data\FreeToken.est</code>, Generate Token</td></tr>
+<tr><td>База не видна, список CAFD пуст</td><td>psdZData распакована не в <code>C:\Data\psdzdata</code></td><td>перенести папку psdzdata внутрь C:\Data, перезапустить E-Sys</td></tr>
+<tr><td>CAFD блока не найден</td><td>I-Step базы старее I-Step автомобиля</td><td>обновить psdZData по таблице совместимости</td></tr>
+<tr><td>«Java not found» при старте</td><td>в системе несколько Java или стоит x86</td><td>оставить одну Java x64 нужной версии (шаг 1)</td></tr>
+</table>
+<div class="note">Дистрибутив E-Sys + Launcher PRO и базы psdZData берите в <a href="../prog/1-bmw-e-sys-3-30-1-launcher-pro.html">каталоге SOFTBASE</a>. Застряли на каком-то шаге — пишите в Telegram <a href="https://t.me/Igorjan29">@Igorjan29</a>.</div>

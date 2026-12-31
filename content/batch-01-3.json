@@ -1,0 +1,1127 @@
+{
+"86": {
+ "s": "Мгновенный поиск файлов и папок по всему компьютеру через индекс NTFS",
+ "f": [
+  "Everything 1.4.1 — бесплатная утилита, которая находит файлы и папки на всех локальных дисках NTFS практически мгновенно: индекс строится из журнала USN и занимает секунды, а результаты появляются по мере ввода в строку поиска.",
+  "Программа поддерживает сложные фильтры (по расширению, размеру, дате, содержимому атрибутов), регулярные выражения, поиск по сети через ETP-сервер, запуск файлов и открытие папок прямо из результатов, а также интеграцию в Проводник и контекстное меню. По сравнению со встроенным поиском Windows скорость выше в десятки и сотни раз.",
+  "Everything почти не нагружает систему: портативная версия весит около 2 МБ, работает на Windows 7–11 x86/x64, поддерживает русский язык и настраивается в Service-режиме для фоновой индексации. Идеальна для быстрого поиска прошивок, документации и драйверов среди тысяч файлов."
+ ],
+ "g": [
+  "Скачайте Everything (x64 или Portable) и запустите установщик/программу от имени администратора для установки службы индексации.",
+  "При первом запуске примите лицензию и дождитесь построения индекса NTFS (обычно 5–30 секунд).",
+  "Введите в строку поиска часть имени файла — результаты появятся сразу.",
+  "Уточните запрос фильтрами: ext:bin, size:>10mb, dm:today, path:\"прошивки\".",
+  "Откройте расположение файла двойным щелчком или через правую кнопку мыши (Open Path).",
+  "Для поиска по сетевому диску включите Инструменты → Параметры → HTTP/ETP-сервер или добавьте папку в индексацию через «Папки».",
+  "Настройте горячую клавишу вызова окна (Параметры → Клавиши) и исключите ненужные диски/папки."
+ ],
+ "es": "Instant file and folder search across the whole PC via the NTFS index",
+ "ef": [
+  "Everything 1.4.1 is a free tool that finds files and folders on all local NTFS drives almost instantly: the index is built from the USN journal in seconds and results appear as you type.",
+  "It supports advanced filters (extension, size, date), regular expressions, network search via the ETP server, launching files and opening folders straight from results, and integration with Explorer. It is tens to hundreds of times faster than Windows Search.",
+  "Everything barely loads the system: the portable build is about 2 MB, runs on Windows 7–11 x86/x64, has a Russian UI and can run as a background service. Ideal for quickly locating firmware, manuals and drivers among thousands of files."
+ ],
+ "eg": [
+  "Download Everything (x64 or Portable) and run the installer/app as administrator to enable the indexing service.",
+  "On first launch accept the licence and wait for the NTFS index to build (5–30 seconds).",
+  "Type part of a file name in the search box — results appear immediately.",
+  "Refine the query with filters: ext:bin, size:>10mb, dm:today, path:\"firmware\".",
+  "Open the file location by double-click or via the context menu (Open Path).",
+  "For network shares enable Tools → Options → HTTP/ETP Server or add folders via Folders.",
+  "Set a global hotkey (Options → Keyboard) and exclude unneeded drives/folders."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (рекомендуется 512 МБ для больших индексов)",
+  "disk": "30 МБ свободного места",
+  "extra": "Права администратора для службы индексации; файловая система NTFS для мгновенного поиска",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (512 MB recommended for large indexes)",
+  "diskEn": "30 MB free space",
+  "extraEn": "Administrator rights for the indexing service; NTFS file system for instant search"
+ },
+ "shot": {"action": "keep"}
+},
+"87": {
+ "s": "Полное удаление программ с очисткой остатков, реестра, служб и автозапуска",
+ "f": [
+  "Revo Uninstaller 2.5.5 — утилита для корректного удаления программ, когда стандартный деинсталлятор оставляет хвосты. Она запускает штатный деинсталлятор, а затем сканирует реестр, папки, службы, задачи планировщика и расширения Проводника, удаляя всё, что осталось.",
+  "В состав входят инструменты «Охотник за автозагрузкой», очистка временных файлов и браузерных следов, удаление неиспользуемых записей реестра, менеджер служб и управление восстановлением системы. Есть режимы Force Uninstall (для программ без деинсталлятора) и Traced Install — отслеживание установки.",
+  "Бесплатная версия покрывает основные функции, Pro добавляет мониторинг установки, принудительное удаление и командную строку. Программа работает на Windows 7–11 x86/x64 и полезна при чистке системы от «мусорного» и плохо удаляемого софта."
+ ],
+ "g": [
+  "Установите Revo Uninstaller 2.5.5 и запустите от имени администратора.",
+  "В списке найдите программу для удаления (поиск вверху), щёлкните правой кнопкой → «Удалить».",
+  "Выберите режим сканирования: «Умеренное» (безопасно) или «Продвинутое» (глубже, с проверкой).",
+  "Подождите, пока штатный деинсталлятор завершит работу, затем отметьте найденные остатки в реестре и на диске.",
+  "Нажмите «Удалить» → «Да», подтверждая удаление вручную отобранных записей.",
+  "Откройте «Инструменты → Автозагрузка» и отключите ненужные элементы автозапуска.",
+  "Для самоочистки выберите «Инструменты → Очистка следов» — очистите кэш и историю браузеров, временные файлы."
+ ],
+ "es": "Complete program removal with cleanup of leftovers, registry, services and autorun",
+ "ef": [
+  "Revo Uninstaller 2.5.5 removes programs cleanly when the standard uninstaller leaves leftovers. It runs the stock uninstaller and then scans the registry, folders, services, scheduled tasks and Explorer extensions, deleting what remains.",
+  "It includes an Autorun Hunter, junk and browser trace cleanup, unused registry entry removal, a service manager and system restore management. Force Uninstall (for apps without an uninstaller) and Traced Install modes are available.",
+  "The free edition covers core features; Pro adds install monitoring, forced removal and a CLI. The program runs on Windows 7–11 x86/x64 and is handy for cleaning out junk and hard-to-remove software."
+ ],
+ "eg": [
+  "Install Revo Uninstaller 2.5.5 and run it as administrator.",
+  "Find the target program in the list (top search box), right-click → Uninstall.",
+  "Choose the scan mode: Moderate (safe) or Advanced (deeper scan).",
+  "Wait for the stock uninstaller to finish, then tick the found registry and disk leftovers.",
+  "Press Delete → Yes to confirm removal of the selected entries.",
+  "Open Tools → Autorun Manager and disable unneeded startup items.",
+  "For self-cleaning use Tools → Junk Files Cleaner to clear browser caches and temp files."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x86/x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ",
+  "disk": "50 МБ свободного места",
+  "extra": "Права администратора; .NET Framework 2.0/4.x для части инструментов",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB",
+  "diskEn": "50 MB free space",
+  "extraEn": "Administrator rights; .NET Framework 2.0/4.x for some tools"
+ },
+ "shot": {"action": "keep"}
+},
+"88": {
+ "s": "Универсальный проигрыватель видео и потоков: любые форматы, субтитры, конвертация",
+ "f": [
+  "VLC media player 3.0.21 — бесплатный кроссплатформенный проигрыватель с открытым кодом, который воспроизводит практически всё: MP4, MKV, AVI, MOV, WebM, DVD/Blu-ray, аудио MP3/FLAC, интернет-потоки (HTTP, RTSP, RTMP, IPTV плейлисты) и сетевые шары.",
+  "Встроенные кодеки делают его независимым от кодека-паков системы. VLC умеет подгружать субтитры, менять аудиодорожки и задержку, делать снимки кадра, записывать поток, конвертировать файлы (в том числе в MP3/MP4), воспроизводить видео с телефонов/веб-камер и трансляцию экрана.",
+  "Проигрыватель идёт в 64-битной и 32-битной сборках, работает на Windows 7–11, поддерживает плагины и тёмную тему. Записанные потоки и снимки полезны при проверке диагностических видео и скриншотов интерфейсов."
+ ],
+ "g": [
+  "Скачайте VLC 3.0.21 (64-bit) с официального сайта и установите (или распакуйте portable-архив).",
+  "Откройте видеофайл: Медиа → Открыть файл, или перетащите файл в окно проигрывателя.",
+  "Для субтитров: Субтитры → Добавить файл субтитров; при рассинхроне — Субтитры → Дорожка синхронизации.",
+  "Для воспроизведения потока: Медиа → Открыть поток, введите URL (mms/http/rtsp) или вкладка «Сеть».",
+  "Чтобы сделать снимок кадра: Видео → Сделать снимок (сохранится в папку изображений).",
+  "Конвертация: Медиа → Конвертировать/Сохранить, выберите профиль (MP4, MP3) и файл назначения.",
+  "Запись потока: Видео → Режим записи; настройки кодеков — Инструменты → Настройки → Ввод/кодеки."
+ ],
+ "es": "Universal video and stream player: any format, subtitles, conversion",
+ "ef": [
+  "VLC media player 3.0.21 is a free open-source cross-platform player that plays almost anything: MP4, MKV, AVI, MOV, WebM, DVD/Blu-ray, MP3/FLAC audio, internet streams (HTTP, RTSP, RTMP, IPTV playlists) and network shares.",
+  "Built-in codecs make it independent of system codec packs. VLC loads subtitles, switches audio tracks and delay, captures frames, records streams, converts files (to MP3/MP4) and plays video from phones/webcams or screen broadcasts.",
+  "The player ships in 64-bit and 32-bit builds, runs on Windows 7–11, supports plugins and a dark theme. Stream recording and frame capture help when checking diagnostic videos and UI screenshots."
+ ],
+ "eg": [
+  "Download VLC 3.0.21 (64-bit) from the official site and install it (or unpack the portable archive).",
+  "Open a video: Media → Open File, or drag the file into the player window.",
+  "For subtitles: Subtitle → Add Subtitle File; use Subtitle → Track Synchronization if out of sync.",
+  "To play a stream: Media → Open Network Stream, enter the URL (http/rtsp/mms) or use the Network tab.",
+  "To capture a frame: Video → Take Snapshot (saved to Pictures).",
+  "Conversion: Media → Convert/Save, pick a profile (MP4, MP3) and target file.",
+  "Stream recording: Video → Record; codec settings live in Tools → Preferences → Input/Codecs."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый (рекомендуется 2 ядра для HD)",
+  "ram": "512 МБ (рекомендуется 1 ГБ для HD-видео)",
+  "disk": "150 МБ свободного места",
+  "extra": "Аудио/видео драйверы Windows; дополнительных компонентов и кодеков не требуется",
+  "cpuEn": "Any x86-compatible (2 cores recommended for HD)",
+  "ramEn": "512 MB (1 GB recommended for HD video)",
+  "diskEn": "150 MB free space",
+  "extraEn": "Windows audio/video drivers; no extra components or codec packs required"
+ },
+ "shot": {"action": "keep"}
+},
+"89": {
+ "s": "Лёгкий просмотрщик PDF с комментариями, формами и защитой документов",
+ "f": [
+  "Foxit PDF Reader 2026.2.2 — быстрый и лёгкий просмотрщик PDF-документов, альтернатива тяжёлому Adobe Reader. Он открывает большие файлы за секунды, поддерживает комментарии, выделение, закладки, подписи, заполнение форм, а также защиту документов и подпись отпечатком пальца/сертификатом.",
+  "Имеется встроенный конвертер в Word/Excel (в Pro), облачная синхронизация Foxit Cloud, вкладки для нескольких документов, тёмный режим и инструменты редактирования текста и изображений (в Pro-версии). Просмотрщик также умеет работать с портфелями PDF и 3D-содержимым.",
+  "Foxit PDF Reader удобен для чтения руководств, схем и отчётов: лёгкий, стабильный, с русским интерфейсом. Бесплатная версия позволяет просматривать, комментировать, заполнять формы и подписывать; платные функции помечены."
+ ],
+ "g": [
+  "Скачайте Foxit PDF Reader 2026.2.2 и установите, сняв галочки с необязательных дополнений на экране выбора компонентов.",
+  "Откройте PDF: Файл → Открыть или перетащите файл в окно; при необходимости откройте вкладкой (Ctrl+T).",
+  "Для комментария выберите «Комментарий → Заметка/Выделение» и отметьте текст; ответы и статусы сохраняются в файле.",
+  "Чтобы заполнить форму, щёлкните по полю и введите данные; затем Файл → Сохранить как.",
+  "Для подписи: «Защита → Подписать → Поместить подпись», создайте рукописную или сертификатную подпись.",
+  "Настройте вкладки и тёмный режим в Файл → Настройки → Интерфейс.",
+  "Для печати и экспорта используйте Файл → Печать/Экспорт; при защите документа — «Защита → Зашифровать паролем»."
+ ],
+ "es": "Light PDF viewer with comments, forms and document protection",
+ "ef": [
+  "Foxit PDF Reader 2026.2.2 is a fast lightweight PDF viewer and an alternative to the heavy Adobe Reader. It opens large files in seconds and supports comments, highlights, bookmarks, signatures, form filling and document protection with certificates.",
+  "It features a Word/Excel converter (in Pro), Foxit Cloud sync, document tabs, dark mode and text/image editing (Pro). The viewer also handles PDF portfolios and 3D content.",
+  "Foxit PDF Reader suits manuals, diagrams and reports: light, stable and with a Russian UI. The free version views, comments, fills forms and signs; paid features are marked."
+ ],
+ "eg": [
+  "Download Foxit PDF Reader 2026.2.2 and install it, unticking optional extras in the component screen.",
+  "Open a PDF: File → Open or drag the file into the window; use Ctrl+T for a new tab.",
+  "To comment choose Comment → Note/Highlight and mark the text; replies and statuses are saved in the file.",
+  "To fill a form click the field and type; then File → Save As.",
+  "To sign: Protect → Sign → Place Signature, create a handwritten or certificate signature.",
+  "Set tabs and dark mode in File → Preferences → Interface.",
+  "Print/export via File → Print/Export; to protect a file use Protect → Encrypt with Password."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "512 МБ (рекомендуется 1 ГБ)",
+  "disk": "300 МБ свободного места",
+  "extra": "Дополнительные компоненты не требуются; для подписи по сертификату — установленный сертификат",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "512 MB (1 GB recommended)",
+  "diskEn": "300 MB free space",
+  "extraEn": "No extra components; a certificate is required for certificate-based signing"
+ },
+ "shot": {"action": "keep"}
+},
+"90": {
+ "s": "Бесплатный офисный пакет: документы, таблицы, презентации и диаграммы",
+ "f": [
+  "LibreOffice 24.8 — мощный бесплатный офисный пакет с открытым кодом и полной совместимостью с форматами Microsoft Office (DOCX, XLSX, PPTX), а также ODF. В состав входят Writer (тексты), Calc (таблицы с формулами и сводными), Impress (презентации), Draw (схемы и векторная графика), Base (Базы данных) и Math.",
+  "Пакет поддерживает экспорт в PDF, работу с шаблонами, макросы на Basic/Python, расширения и облачные сервисы, а также тёмную тему. Calc хорошо справляется с большими таблицами прайсов и каталогов, Draw — со схемами и блок-схемами.",
+  "LibreOffice не требует подписки, работает на Windows 7–11 x86/x64 и на Linux/macOS, поддерживает русский язык и корректно открывает документы Word/Excel. Удобен для офисной работы и ведения документации без лицензионных платежей."
+ ],
+ "g": [
+  "Скачайте установщик LibreOffice 24.8 (Windows x86-64) с официального сайта и запустите его.",
+  "Пройдите мастер установки; при желании снимите галочки с ненужных модулей (Base, Math).",
+  "При первом запуске выберите русский язык интерфейса и проверьте ассоциации файлов.",
+  "Создайте документ: Файл → Создать → Текстовый документ/Таблица/Презентация.",
+  "Для открытия файла DOCX/XLSX используйте Файл → Открыть; при проблемах с форматированием — «Открыть с помощью» → LibreOffice.",
+  "Сохраняйте в родных форматах или в совместимых: Файл → Сохранить как → Word/Excel 2007–365.",
+  "Настройте расширения через «Сервис → Управление расширениями», а для PDF-экспорта используйте «Файл → Экспорт в PDF»."
+ ],
+ "es": "Free office suite: documents, spreadsheets, presentations and diagrams",
+ "ef": [
+  "LibreOffice 24.8 is a powerful free open-source office suite with full Microsoft Office compatibility (DOCX, XLSX, PPTX) plus ODF. It includes Writer (text), Calc (spreadsheets with formulas and pivots), Impress (presentations), Draw (diagrams and vector graphics), Base (databases) and Math.",
+  "The suite exports to PDF, supports templates, Basic/Python macros, extensions and cloud services, and offers a dark theme. Calc handles large price/catalog tables well, Draw is good for diagrams and flowcharts.",
+  "LibreOffice needs no subscription, runs on Windows 7–11 x86/x64 and Linux/macOS, has a Russian UI and opens Word/Excel files reliably. Convenient for office work and documentation without licence fees."
+ ],
+ "eg": [
+  "Download the LibreOffice 24.8 installer (Windows x86-64) from the official site and run it.",
+  "Follow the setup wizard; untick unneeded modules (Base, Math) if desired.",
+  "On first launch select Russian UI language and check file associations.",
+  "Create a document: File → New → Text Document/Spreadsheet/Presentation.",
+  "Open DOCX/XLSX via File → Open; on formatting issues use Open with → LibreOffice.",
+  "Save in native or compatible formats: File → Save As → Word/Excel 2007–365.",
+  "Manage extensions via Tools → Extension Manager and export PDFs with File → Export as PDF."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый (рекомендуется 2 ядра)",
+  "ram": "2 ГБ (рекомендуется 4 ГБ)",
+  "disk": "1,5 ГБ свободного места (рекомендуется 3 ГБ)",
+  "extra": "Visual C++ 2015-2022 Redistributable; Java (опционально, для Base и некоторых мастеров)",
+  "cpuEn": "Any x86-compatible (2 cores recommended)",
+  "ramEn": "2 GB (4 GB recommended)",
+  "diskEn": "1.5 GB free space (3 GB recommended)",
+  "extraEn": "Visual C++ 2015-2022 Redistributable; Java (optional, for Base and some wizards)"
+ },
+ "shot": {"action": "keep"}
+},
+"91": {
+ "s": "Быстрый браузер с синхронизацией, вкладками-группами и инструментами безопасности",
+ "f": [
+  "Google Chrome 132 (x64) — один из самых популярных браузеров с движком Blink/V8, обеспечивающий высокую скорость загрузки страниц, аппаратное ускорение и стабильность. Он поддерживает синхронизацию закладок, паролей, истории и открытых вкладок между устройствами Google-аккаунта.",
+  "В браузере есть группы вкладок, боковая панель, встроенный переводчик, проверка утечек паролей, безопасный просмотр Safe Browsing, менеджер паролей и генератор паролей, а также режим инкогнито и вкладка «Производительность». Расширения из Chrome Web Store добавляют функции для диагностики, скачивания и работы с документацией.",
+  "Offline-установщик (115 МБ) ставит браузер без интернета, что удобно при развёртывании на нескольких ПК. Chrome обновляется автоматически и поддерживает 64-битные Windows 10/11; для работы нужен интернет при первом запуске и синхронизации."
+ ],
+ "g": [
+  "Запустите offline-установщик ChromeOfflineSetup.exe от имени администратора (или установите из интернета).",
+  "После установки откройте Chrome, при желании войдите в Google-аккаунт для синхронизации.",
+  "Настройте стартовую страницу, закладки и домашнюю страницу: «Настройки → При запуске».",
+  "Установите нужные расширения: меню → Расширения → Открыть Chrome Web Store.",
+  "Включите аппаратное ускорение: «Настройки → Система → Использовать аппаратное ускорение».",
+  "Для нескольких профилей создайте отдельные профили вместо окон инкогнито.",
+  "Проверьте обновления: «Настройки → О браузере Chrome → Обновить»."
+ ],
+ "es": "Fast browser with sync, tab groups and security tools",
+ "ef": [
+  "Google Chrome 132 (x64) is one of the most popular browsers, built on Blink/V8 for fast page loading, hardware acceleration and stability. It syncs bookmarks, passwords, history and open tabs across devices via a Google account.",
+  "Chrome offers tab groups, a side panel, built-in translation, password leak checks, Safe Browsing, a password manager and generator, Incognito mode and a Performance tab. Extensions from the Chrome Web Store add tools for diagnostics, downloads and documentation.",
+  "The offline installer (115 MB) sets up the browser without internet, handy for deploying on several PCs. Chrome updates automatically and supports 64-bit Windows 10/11; internet is needed for first run and sync."
+ ],
+ "eg": [
+  "Run the offline installer ChromeOfflineSetup.exe as administrator (or install online).",
+  "Open Chrome and optionally sign in to a Google account for sync.",
+  "Set the startup page, bookmarks and home page in Settings → On startup.",
+  "Install extensions: menu → Extensions → Open Chrome Web Store.",
+  "Enable hardware acceleration: Settings → System → Use hardware acceleration.",
+  "Create separate profiles for multiple accounts instead of Incognito windows.",
+  "Check updates: Settings → About Chrome → Update."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11",
+  "bit": "x64",
+  "cpu": "2-ядерный 1,8 ГГц и выше",
+  "ram": "4 ГБ (рекомендуется 8 ГБ)",
+  "disk": "500 МБ свободного места",
+  "extra": "Интернет для первого запуска и синхронизации; DirectX 11-совместимая видеокарта для аппаратного ускорения",
+  "cpuEn": "Dual-core 1.8 GHz or faster",
+  "ramEn": "4 GB (8 GB recommended)",
+  "diskEn": "500 MB free space",
+  "extraEn": "Internet for first run and sync; DirectX 11 compatible GPU for hardware acceleration"
+ },
+ "shot": {"action": "keep"}
+},
+"92": {
+ "s": "Свободный браузер с усиленной защитой приватности и гибкой настройкой",
+ "f": [
+  "Mozilla Firefox 134 (x64) — свободный браузер с движком Gecko, сильной защитой конфиденциальности и гибкими настройками. Встроенная защита от трекинга блокирует аналитические и рекламные скрипты, cookie-баннеры, фингерпринтинг и криптомайнеры, а «Totally Cookie Protection» изолирует куки по сайтам.",
+  "Firefox поддерживает вкладки со сворачиванием и группы, вертикальные вкладки, снимок экрана со скроллом, Pocket, синхронизацию Firefox Account, чтение документов PDF встроенным просмотрщиком и контейнеры аккаунтов для разделения сессий.",
+  "Браузер бесплатен, не принадлежит рекламной корпорации, поддерживает расширения (uBlock Origin, Bitwarden, Dark Reader) и настраиваемые темы. Версия 134 работает на Windows 10/11 x64; для установки нужны интернет и около 300 МБ места."
+ ],
+ "g": [
+  "Скачайте установщик Firefox 134 (64-bit) и запустите его; проследите за установкой дополнительных предложений.",
+  "На первом запуске выберите, надо ли импортировать данные из Chrome/Edge, и настройте панель закладок.",
+  "Проверьте защиту: «Настройки → Приватность и защита → Усиленная защита от отслеживания» — выберите «Строгая» при желании.",
+  "Установите расширения через меню → Дополнения и темы (uBlock Origin, Bitwarden).",
+  "Настройте синхронизацию: меню → Войти в синхронизацию Firefox (по желанию).",
+  "Для разделения сессий используйте «Контейнеры вкладок» (через расширение Multi-Account Containers).",
+  "Включите сохранение вкладок: «Настройки → Основные → Открывать предыдущие сессии»."
+ ],
+ "es": "Free browser with enhanced privacy protection and flexible settings",
+ "ef": [
+  "Mozilla Firefox 134 (x64) is a free browser with the Gecko engine, strong privacy protection and flexible settings. Its Enhanced Tracking Protection blocks analytics/ads, cookie banners, fingerprinting and cryptominers, while Total Cookie Protection isolates cookies per site.",
+  "Firefox supports tab groups, vertical tabs, full-page screenshots, Pocket, Firefox Account sync, a built-in PDF viewer and Multi-Account Containers for session separation.",
+  "The browser is free, not owned by an ad corporation, supports extensions (uBlock Origin, Bitwarden, Dark Reader) and themes. Version 134 runs on Windows 10/11 x64; installing needs internet and about 300 MB of disk."
+ ],
+ "eg": [
+  "Download the Firefox 134 (64-bit) installer and run it, watching for bundled offers.",
+  "On first launch choose whether to import data from Chrome/Edge and set up the bookmarks bar.",
+  "Check protection: Settings → Privacy & Security → Enhanced Tracking Protection — choose Strict if desired.",
+  "Install extensions via menu → Add-ons and Themes (uBlock Origin, Bitwarden).",
+  "Set up sync: menu → Sign in to Firefox (optional).",
+  "Use Multi-Account Containers extension for separate sessions.",
+  "Enable session restore: Settings → General → Open previous windows and tabs."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11",
+  "bit": "x64",
+  "cpu": "2-ядерный 1,8 ГГц и выше",
+  "ram": "4 ГБ (рекомендуется 8 ГБ)",
+  "disk": "300 МБ свободного места",
+  "extra": "Интернет для установки и синхронизации; дополнительных компонентов не требуется",
+  "cpuEn": "Dual-core 1.8 GHz or faster",
+  "ramEn": "4 GB (8 GB recommended)",
+  "diskEn": "300 MB free space",
+  "extraEn": "Internet for installation and sync; no extra components"
+ },
+ "shot": {"action": "keep"}
+},
+"93": {
+ "s": "Официальный десктопный клиент Telegram: чаты, файлы, каналы и звонки",
+ "f": [
+  "Telegram Desktop 5.10 (x64) — официальный компьютерный клиент мессенджера Telegram. Он даёт быстрый доступ к чатам, каналам, ботам, секретным чатам (E2E-шифрование), облачным файлам до 2 ГБ, голосовым и видеозвонкам, а также к папкам с чатами и темам.",
+  "Клиент поддерживает синхронизацию с телефоном и другими устройствами, отправку файлов перетаскиванием, предпросмотр медиа, поиск по чатам и глобальный поиск, экспорт чатов, блокировку паролем и автоблокировку, ночной режим и настраиваемые уведомления.",
+  "Telegram Desktop удобен для обмена прошивками, схемами и ссылками между устройствами и коллегами, а также для подписки на технические каналы. Работает на Windows 7–11 x64; portable-версия не требует установки, но требует телефон для входа."
+ ],
+ "g": [
+  "Скачайте установщик Telegram Desktop 5.10 (64-bit) с официального сайта и установите его (или распакуйте portable-версию).",
+  "Запустите клиент, введите номер телефона и код подтверждения из SMS/приложения.",
+  "При необходимости задайте облачный пароль (Настройки → Конфиденциальность → Облачный пароль) и автоблокировку.",
+  "Создайте папки чатов для группировки (Настройки → Папки с чатами).",
+  "Настройте скачивание файлов: Настройки → Продвинутые → Автозагрузка медиа (папка и лимиты).",
+  "Для отправки файла перетащите его в окно чата или нажмите скрепку; можно отправить без сжатия.",
+  "Включите ночной режим и уведомления в Настройках → Уведомления."
+ ],
+ "es": "Official Telegram desktop client: chats, files, channels and calls",
+ "ef": [
+  "Telegram Desktop 5.10 (x64) is the official Telegram desktop client. It provides fast access to chats, channels, bots, secret chats (E2E encryption), cloud files up to 2 GB, voice and video calls, chat folders and topics.",
+  "The client syncs with the phone and other devices, supports drag-and-drop file sending, media previews, chat and global search, chat export, password lock and auto-lock, night mode and configurable notifications.",
+  "Telegram Desktop is great for sharing firmware, diagrams and links between devices and colleagues and for following technical channels. Runs on Windows 7–11 x64; a portable build needs no install but still requires a phone to sign in."
+ ],
+ "eg": [
+  "Download the Telegram Desktop 5.10 (64-bit) installer from the official site and install it (or unpack the portable build).",
+  "Launch the client, enter your phone number and the confirmation code.",
+  "Optionally set a cloud password (Settings → Privacy → Two-step verification) and auto-lock.",
+  "Create chat folders for grouping (Settings → Folders).",
+  "Configure downloads: Settings → Advanced → Auto-download media (folder and limits).",
+  "Send a file by dragging it into the chat or pressing the paperclip; send without compression if needed.",
+  "Enable night mode and notifications in Settings → Notifications."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "512 МБ (рекомендуется 1 ГБ)",
+  "disk": "300 МБ свободного места",
+  "extra": "Интернет; номер телефона для входа; веб-камера и микрофон для звонков (опционально)",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "512 MB (1 GB recommended)",
+  "diskEn": "300 MB free space",
+  "extraEn": "Internet; phone number to sign in; webcam and microphone for calls (optional)"
+ },
+ "shot": {"action": "keep"}
+},
+"94": {
+ "s": "Скриншоты, запись экрана и загрузка на хостинг по горячей клавише",
+ "f": [
+  "ShareX 16.1 — бесплатная утилита с открытым кодом для снятия скриншотов, записи видео и GIF, захвата окон и прокрутки, создания скриншотов с разметкой (стрелки, текст, размытие, нумерация) и автоматической загрузки на выбранный хостинг.",
+  "После снятия скриншота можно выполнить цепочку действий (Workflows): сохранить в папку, скопировать в буфер, загрузить на Imgur/свой сервер, сократить ссылку, отправить в Telegram. Есть OCR (распознавание текста), цветовая пипетка, запись экрана без водяных знаков и конвертер файлов.",
+  "ShareX настраивается под задачи: горячие клавиши на каждый тип захвата, шаблоны имён, папки по датам. Portable-версия работает без установки на Windows 7–11 x86/x64; используется для оформления инструкций, скриншотов программ и отчётов."
+ ],
+ "g": [
+  "Установите ShareX 16.1 (или запустите portable) и примите стандартные горячие клавиши при первом запуске.",
+  "В «После захвата» → «Действия после захвата» выберите действия: сохранить, буфер, загрузка, редактор, конвертер.",
+  "Настройте папку сохранения: «Программа → Настройки → Пути» и шаблон имени по дате.",
+  "Сделайте скриншот: PrintScreen (весь экран), Alt+PrintScreen (окно), Ctrl+PrintScreen (область).",
+  "В открывшемся редакторе добавьте стрелки, текст, размытие; нажмите «Копировать в буфер» или «Сохранить».",
+  "Для записи экрана нажмите «Захват → Запись экрана» (или горячую клавишу), выберите область и начните запись.",
+  "Для OCR выберите «Инструменты → Текст (OCR)» и выделите область с текстом (нужен установленный языковой пакет)."
+ ],
+ "es": "Screenshots, screen recording and hotkey uploads to hosting",
+ "ef": [
+  "ShareX 16.1 is a free open-source tool for screenshots, video and GIF recording, window and scrolling capture, annotated screenshots (arrows, text, blur, numbers) and automatic upload to a chosen host.",
+  "After capture you can run a workflow: save to folder, copy to clipboard, upload to Imgur/own server, shorten the URL, send to Telegram. It includes OCR, a colour picker, watermark-free screen recording and a file converter.",
+  "ShareX is fully configurable: hotkeys per capture type, name templates, date folders. The portable build runs without install on Windows 7–11 x86/x64 and is used for instructions, app screenshots and reports."
+ ],
+ "eg": [
+  "Install ShareX 16.1 (or run the portable build) and accept the default hotkeys on first run.",
+  "In After capture → After capture tasks pick save, clipboard, upload, editor, converter.",
+  "Set the save folder: Application → Settings → Paths, and a date-based name template.",
+  "Take a screenshot: PrintScreen (full screen), Alt+PrintScreen (window), Ctrl+PrintScreen (region).",
+  "In the editor add arrows, text, blur; press Copy to clipboard or Save.",
+  "To record the screen choose Capture → Screen recording (or its hotkey), pick the region and start.",
+  "For OCR use Tools → Text capture (OCR) and select the text area (requires a language pack)."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "512 МБ",
+  "disk": "100 МБ свободного места",
+  "extra": ".NET Framework 4.8 (в комплекте установщика); FFmpeg для записи видео (скачивается и кладётся в папку ShareX); интернет для загрузки на хостинг",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "512 MB",
+  "diskEn": "100 MB free space",
+  "extraEn": ".NET Framework 4.8 (bundled by the installer); FFmpeg for video recording (place in ShareX folder); internet for hosting uploads"
+ },
+ "shot": {"action": "keep"}
+},
+"95": {
+ "s": "Бесплатная запись экрана, стриминг и сцены для трансляций и видеоуроков",
+ "f": [
+  "OBS Studio 31.0 — профессиональная бесплатная программа с открытым кодом для записи видео с экрана и прямых трансляций. Она поддерживает бесконечное число сцен и источников (окно, монитор, игра, захват карты, видеофайл, изображение), микширование звука, фильтры и плагины.",
+  "В OBS можно настраивать сцены и переходы, выводить веб-камеру с хромакеем, записывать в MP4/MKV/FLV, стримить на YouTube/Twitch/RTMP-сервер, а также использовать виртуальную камеру для Zoom/Discord. Есть студийный режим с предпросмотром и многоплатформенная трансляция через плагин.",
+  "Программа работает на Windows 10/11 x64 и на Linux/macOS, умеет использовать аппаратное кодирование NVENC/QuickSync/AMF для разгрузки процессора. Полезна для видеоинструкций по программам, вебинаров и диагностических записей."
+ ],
+ "g": [
+  "Скачайте установщик OBS Studio 31.0 с официального сайта и установите программу.",
+  "При первом запуске запустите «Мастер настройки» — он поможет выбрать запись или трансляцию и разрешение.",
+  "В нижней панели «Источники» нажмите «+» и добавьте «Захват экрана» или «Захват окна».",
+  "В «Микшере звука» включите «Звук рабочего стола» и «Микрофон», проверьте уровни.",
+  "В «Настройки → Вывод» выберите формат записи MKV/MP4 и кодировщик (NVENC, если есть NVIDIA).",
+  "В «Настройки → Видео» установите разрешение 1920x1080 и FPS 30/60.",
+  "Нажмите «Начать запись» (или «Начать трансляцию» после ввода ключа RTMP в «Настройки → Вещание»)."
+ ],
+ "es": "Free screen recording, streaming and scenes for broadcasts and tutorials",
+ "ef": [
+  "OBS Studio 31.0 is a professional free open-source tool for screen recording and live streaming. It supports unlimited scenes and sources (window, display, game, capture card, video file, image), audio mixing, filters and plugins.",
+  "OBS configures scenes and transitions, shows a webcam with chroma key, records to MP4/MKV/FLV, streams to YouTube/Twitch/RTMP and offers a virtual camera for Zoom/Discord. A studio mode with preview and multi-platform streaming via plugin are included.",
+  "The program runs on Windows 10/11 x64 plus Linux/macOS and uses hardware encoding NVENC/QuickSync/AMF to offload the CPU. It is handy for software tutorials, webinars and diagnostic recordings."
+ ],
+ "eg": [
+  "Download the OBS Studio 31.0 installer from the official site and install it.",
+  "On first launch run the Auto-Configuration Wizard to choose recording or streaming and resolution.",
+  "In the Sources panel press + and add Display Capture or Window Capture.",
+  "In the Audio Mixer enable Desktop Audio and Mic/Aux and check levels.",
+  "In Settings → Output choose MKV/MP4 format and the encoder (NVENC for NVIDIA).",
+  "In Settings → Video set 1920x1080 and FPS 30/60.",
+  "Press Start Recording (or Start Streaming after entering the RTMP key in Settings → Stream)."
+ ],
+ "spec": {
+  "os": "Windows 10 (1809+) / 11",
+  "bit": "x64",
+  "cpu": "4-ядерный 2,5 ГГц и выше (для 1080p30)",
+  "ram": "4 ГБ (рекомендуется 8 ГБ)",
+  "disk": "500 МБ для программы + место под записи",
+  "extra": "DirectX 10-совместимая видеокарта (желательно NVENC/QuickSync/AMF); Visual C++ 2015-2022; интернет для трансляции",
+  "cpuEn": "Quad-core 2.5 GHz or faster (for 1080p30)",
+  "ramEn": "4 GB (8 GB recommended)",
+  "diskEn": "500 MB for the app + space for recordings",
+  "extraEn": "DirectX 10 GPU (NVENC/QuickSync/AMF preferred); Visual C++ 2015-2022; internet for streaming"
+ },
+ "shot": {"action": "keep"}
+},
+"96": {
+ "s": "Наглядный анализ места на дисках в виде дерева папок и цветовой карты",
+ "f": [
+  "WinDirStat 2.2.1 — бесплатная утилита для анализа дискового пространства. Она сканирует выбранный диск и показывает результаты в трёх панелях: дерево папок с размерами, список расширений по объёму и цветовую карту (treemap), где каждый прямоугольник — файл.",
+  "Это позволяет за секунды увидеть, что занимает место: большие папки, дубликаты, огромные логи, кэши браузеров, старые бэкапы. Из программы можно открыть файл, удалить его (с подтверждением), сравнить два сканирования или сохранить список в файл.",
+  "Portable-версия не требует установки и работает на Windows 7–11 x86/x64. Программа полезна при чистке диска, поиске забытых образов ISO и виртуальных машин, а также для контроля свободного места на диагностических ноутбуках."
+ ],
+ "g": [
+  "Скачайте WinDirStat (установщик или portable) и запустите от имени администратора для доступа ко всем папкам.",
+  "В диалоге выберите диски для сканирования (например, C:) и нажмите OK; сканирование занимает 10–60 секунд.",
+  "Изучите дерево слева — папки отсортированы по размеру; крупнейшие расширения выделены цветами справа.",
+  "Нажмите на большой прямоугольник на цветовой карте — соответствующий файл подсветится в дереве.",
+  "Для удаления ненужного файла щёлкните по нему правой кнопкой → «Удалить» или «Переместить в корзину».",
+  "Просмотрите список расширений справа и найдите аномально большие типы файлов (например .iso, .vhd, .log).",
+  "Повторите сканирование после чистки, чтобы увидеть освобождённое место."
+ ],
+ "es": "Visual disk space analysis with a folder tree and coloured treemap",
+ "ef": [
+  "WinDirStat 2.2.1 is a free disk space analyser. It scans the selected drive and shows three panes: a folder tree with sizes, an extension list by size and a treemap where each rectangle is a file.",
+  "It lets you see in seconds what eats space: big folders, duplicates, huge logs, browser caches, old backups. From the program you can open or delete files (with confirmation), compare two scans or save the list to a file.",
+  "The portable build needs no installation and runs on Windows 7–11 x86/x64. Useful for disk cleanup, hunting forgotten ISO and VM images and monitoring free space on diagnostic laptops."
+ ],
+ "eg": [
+  "Download WinDirStat (installer or portable) and run it as administrator for full folder access.",
+  "In the dialog select drives to scan (e.g. C:) and press OK; scanning takes 10–60 seconds.",
+  "Study the tree on the left sorted by size; the largest extensions are colour-coded on the right.",
+  "Click a big rectangle on the treemap — the matching file is highlighted in the tree.",
+  "To remove a file right-click it → Delete or Move to Recycle Bin.",
+  "Review the extension list on the right for abnormally large file types (.iso, .vhd, .log).",
+  "Rescan after cleanup to see the reclaimed space."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (рекомендуется 512 МБ для больших дисков)",
+  "disk": "15 МБ свободного места",
+  "extra": "Права администратора для сканирования системных папок; дополнительных компонентов не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (512 MB recommended for large drives)",
+  "diskEn": "15 MB free space",
+  "extraEn": "Administrator rights for scanning system folders; no extra components"
+ },
+ "shot": {"action": "keep"}
+},
+"97": {
+ "s": "Подробная информация о процессоре, материнской плате, памяти и видеокарте",
+ "f": [
+  "CPU-Z 2.13 — бесплатная портативная утилита для диагностики основных комплектующих компьютера. Она показывает процессор (ядро, частоту, кэш, техпроцесс, набор инструкций), материнскую плату (чипсет, BIOS), память (тип, тайминги, SPD модулей, частоту), видеокарту и результаты тестов.",
+  "Помимо сведений, CPU-Z умеет проводить бенчмарки CPU (одно- и многопоточный), сохранять отчёты в TXT/HTML, проверять подлинность процессора по базе и показывать напряжение. Вкладка SPD полезна при апгрейде памяти: показывает производителя, серийный номер и тайминги каждого модуля.",
+  "Программа весит менее 3 МБ, не требует установки, работает на Windows 7–11 x86/x64 и поддерживает последние процессоры Intel/AMD. Пригодится для оценки возможности апгрейда, проверки после сборки ПК и сравнения производительности."
+ ],
+ "g": [
+  "Скачайте архив CPU-Z 2.13 (zip) и распакуйте его (или установите Setup-версию).",
+  "Запустите cpuz_x64.exe от имени администратора.",
+  "Вкладка CPU — сведения о процессоре, частоте и напряжении; при нагрузке частота обновляется в реальном времени.",
+  "Вкладка Mainboard — модель платы, чипсет и версия BIOS.",
+  "Вкладка Memory — тип, объём и тайминги ОЗУ; вкладка SPD — данные каждого слота.",
+  "Вкладка Graphics — видеокарта и версия драйвера; вкладка Bench — тест производительности CPU.",
+  "Для отчёта нажмите «About → Save Report» и выберите TXT/HTML."
+ ],
+ "es": "Detailed information about CPU, motherboard, memory and graphics card",
+ "ef": [
+  "CPU-Z 2.13 is a free portable hardware diagnostic utility. It shows the CPU (core, clock, cache, process, instruction sets), motherboard (chipset, BIOS), memory (type, timings, SPD modules, clock), graphics card and benchmark results.",
+  "Beyond info, CPU-Z runs CPU benchmarks (single/multi-thread), saves TXT/HTML reports, validates the CPU against its database and shows voltage. The SPD tab helps with memory upgrades: it shows each module's vendor, serial and timings.",
+  "The program is under 3 MB, needs no install, runs on Windows 7–11 x86/x64 and supports the latest Intel/AMD CPUs. Handy for upgrade planning, post-build checks and performance comparison."
+ ],
+ "eg": [
+  "Download the CPU-Z 2.13 zip and unpack it (or use the setup version).",
+  "Run cpuz_x64.exe as administrator.",
+  "CPU tab — processor details, clock and voltage; the clock updates live under load.",
+  "Mainboard tab — board model, chipset and BIOS version.",
+  "Memory tab — RAM type, size and timings; SPD tab — per-slot data.",
+  "Graphics tab — GPU and driver version; Bench tab — CPU performance test.",
+  "For a report press About → Save Report and choose TXT/HTML."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ",
+  "disk": "10 МБ свободного места",
+  "extra": "Права администратора для чтения части датчиков; дополнительных компонентов не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB",
+  "diskEn": "10 MB free space",
+  "extraEn": "Administrator rights for some sensors; no extra components"
+ },
+ "shot": {"action": "keep"}
+},
+"98": {
+ "s": "Менеджер паролей и ключей с шифрованием, генератором и браузерным расширением",
+ "f": [
+  "KeePassXC 2.7.9 — бесплатный кроссплатформенный менеджер паролей с открытым кодом. Он хранит логины, пароли, ключи, заметки в одном зашифрованном файле .kdbx с использованием AES-256/ChaCha20 и Argon2id, который можно держать локально, на флешке или в облаке.",
+  "В программе есть встроенный генератор паролей и passphrase, проверка утечек (Have I Been Pwned), автозаполнение в браузере (расширение KeePassXC-Browser), интеграция с SSH-агентом, хранилище TOTP-кодов, поиск по базе, группы и теги, а также экспорт в CSV/KeePassDX.",
+  "KeePassXC не хранит данные в облаке сам по себе — вы полностью контролируете файл. Portable-версия работает с флешки, блокируется по таймауту и поддерживает Windows Hello/биометрию в связке с системой. Работает на Windows 7–11 x86/x64."
+ ],
+ "g": [
+  "Установите KeePassXC 2.7.9 (или запустите portable) и примите язык интерфейса.",
+  "Создайте базу: «База данных → Новый файл», укажите путь и задайте мастер-пароль (надёжный).",
+  "Сохраните файл .kdbx; для резервной копии скопируйте его на флешку/в облако (вручную).",
+  "Добавьте запись: «Записи → Новая запись», введите название, логин, пароль и URL; пароль можно сгенерировать.",
+  "Установите расширение KeePassXC-Browser для Chrome/Firefox и подключите его через «Настройки → Браузерная интеграция».",
+  "Включите автозаполнение и «Очистить буфер обмена» по таймауту в настройках безопасности.",
+  "Для резервного копирования используйте «База данных → Резервная копия» или автоматические копии в настройках."
+ ],
+ "es": "Password and key manager with encryption, generator and browser extension",
+ "ef": [
+  "KeePassXC 2.7.9 is a free open-source cross-platform password manager. It stores logins, passwords, keys and notes in a single encrypted .kdbx file using AES-256/ChaCha20 and Argon2id, kept locally, on a USB stick or in the cloud.",
+  "It has a built-in password and passphrase generator, breach checking (Have I Been Pwned), browser autofill via the KeePassXC-Browser extension, SSH agent integration, TOTP storage, database search, groups and tags, and export to CSV/KeePassDX.",
+  "KeePassXC does not store data in the cloud itself — you fully control the file. The portable build runs from USB, locks by timeout and supports Windows Hello/biometrics. Works on Windows 7–11 x86/x64."
+ ],
+ "eg": [
+  "Install KeePassXC 2.7.9 (or run the portable build) and accept the UI language.",
+  "Create a database: Database → New Database, pick a path and set a strong master password.",
+  "Save the .kdbx file; keep a backup copy on a USB stick/cloud manually.",
+  "Add an entry: Entries → New Entry, fill title, login, password and URL; generate the password if needed.",
+  "Install the KeePassXC-Browser extension for Chrome/Firefox and connect it via Settings → Browser Integration.",
+  "Enable autofill and clipboard clear timeout in security settings.",
+  "For backups use Database → Save Backup or automatic backups in settings."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ",
+  "disk": "100 МБ свободного места",
+  "extra": "Visual C++ 2015-2022 Redistributable; браузер (Chrome/Firefox) для автозаполнения; Windows Hello для биометрии (опционально)",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB",
+  "diskEn": "100 MB free space",
+  "extraEn": "Visual C++ 2015-2022 Redistributable; a browser (Chrome/Firefox) for autofill; Windows Hello for biometrics (optional)"
+ },
+ "shot": {"action": "keep"}
+},
+"99": {
+ "s": "Компактная запись ISO-образов и данных на CD/DVD/Blu-ray с поддержкой множества форматов",
+ "f": [
+  "ImgBurn 2.5.8.0 — лёгкая бесплатная программа для записи дисков и работы с образами. Она записывает ISO, BIN, IMG, NRG, MDS, DI, GI и DVD-видео на болванки, создаёт образы с дисков и папок, умеет проверять записанные данные и стирать перезаписываемые диски.",
+  "ImgBurn поддерживает множество приводов и форматов, настраиваемые режимы записи (Build, Write, Verify, Copy), командную строку и создание загрузочных дисков. Утилита проверяет контрольные суммы, показывает скорость и качество записи, а также конвертирует образы в ISO.",
+  "Программа весит около 4 МБ, не содержит рекламы и работает на Windows 7–11 x86/x64 (требуются права администратора и оптический привод для записи). Полезна для записи установочных дисков Windows, диагностических сборок и архивов."
+ ],
+ "g": [
+  "Скачайте установщик ImgBurn 2.5.8.0 и установите программу (можно отключить панель поиска Bing в мастере).",
+  "Для записи образа нажмите «Write image file to disc», в поле Source выберите ISO и нажмите «Choose a file».",
+  "Укажите привод, скорость и нажмите кнопку записи; при желании включите Verify (проверка после записи).",
+  "Для создания образа из папки используйте «Create image file from files/folders», добавьте файлы и сохраните ISO.",
+  "Чтобы записать DVD-видео: «Write files/folders to disc» → добавьте папки VIDEO_TS и AUDIO_TS, включите DVD Video.",
+  "Для стирания RW-диска нажмите «Discover » → Erase Disc.",
+  "Проверьте результат — при ошибке записи попробуйте другую скорость или привод."
+ ],
+ "es": "Compact burning of ISO images and data to CD/DVD/Blu-ray with many formats",
+ "ef": [
+  "ImgBurn 2.5.8.0 is a lightweight free tool for burning discs and handling images. It writes ISO, BIN, IMG, NRG, MDS, DI, GI and DVD-Video to discs, creates images from discs and folders, verifies written data and erases rewritable discs.",
+  "ImgBurn supports many drives and formats, configurable modes (Build, Write, Verify, Copy), a command line and bootable disc creation. It checks checksums, shows speed and burn quality and converts images to ISO.",
+  "The program is about 4 MB, ad-free and runs on Windows 7–11 x86/x64 (needs admin rights and an optical drive to burn). Useful for Windows install discs, diagnostic builds and archives."
+ ],
+ "eg": [
+  "Download the ImgBurn 2.5.8.0 installer and install it (you may untick the Bing search bar in the wizard).",
+  "To burn an image press Write image file to disc, choose the ISO under Source and press the burn button.",
+  "Select the drive and speed and press burn; enable Verify to check the written data.",
+  "To create an image from folders use Create image file from files/folders, add files and save the ISO.",
+  "For DVD-Video use Write files/folders to disc → add VIDEO_TS and AUDIO_TS, enable DVD Video.",
+  "To erase a RW disc use Mode → Erase Disc.",
+  "Verify the result — on a write error try another speed or drive."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x86/x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ",
+  "disk": "50 МБ свободного места",
+  "extra": "Права администратора; пишущий оптический привод CD/DVD/BD и чистые диски (для записи на диск)",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB",
+  "diskEn": "50 MB free space",
+  "extraEn": "Administrator rights; a CD/DVD/BD burner and blank discs (for disc burning)"
+ },
+ "shot": {"action": "keep"}
+},
+"100": {
+ "s": "Сверхбыстрый анализ и очистка диска по таблице MFT, поиск дубликатов",
+ "f": [
+  "WizTree 4.23 — высокоскоростной анализатор дискового пространства, который читает таблицу MFT напрямую и строит карту диска за считанные секунды (в разы быстрее WinDirStat). Он показывает дерево папок с размерами, цветовую карту, статистику по расширениям и крупнейшие файлы.",
+  "Утилита умеет находить дубликаты файлов по содержимому, фильтровать по расширению/дате/размеру, удалять выбранные файлы в корзину или навсегда, а также экспортировать списки в CSV. Есть портативная версия и режим командной строки.",
+  "WizTree бесплатна для личного и коммерческого использования, поддерживает NTFS и частично FAT/сетевые диски, работает на Windows 7–11 x86/x64. Идеальна для быстрой оценки, что «съело» диск, и очистки от больших временных файлов."
+ ],
+ "g": [
+  "Скачайте WizTree (portable или установщик) и запустите от имени администратора.",
+  "В верхнем списке выберите диск (C:, D:) и нажмите Scan; карта появится через 2–10 секунд.",
+  "Изучите дерево папок и прямоугольники: крупнейшие файлы занимают самые большие блоки.",
+  "Отсортируйте список «File View» по размеру и найдите большие файлы, которые можно удалить.",
+  "Нажмите правой кнопкой по файлу → «Удалить» (или Shift+Delete для постоянного удаления).",
+  "Для поиска дубликатов откройте вкладку «Duplicates» и отметьте копии.",
+  "Экспортируйте отчёт: меню «File → Export to CSV»; при желании используйте команду wiztree64.exe /export для автоматизации."
+ ],
+ "es": "Ultra-fast disk analysis and cleanup via the MFT, plus duplicate search",
+ "ef": [
+  "WizTree 4.23 is a high-speed disk analyser that reads the MFT directly and builds a disk map in seconds (much faster than WinDirStat). It shows a folder tree with sizes, a treemap, extension statistics and the largest files.",
+  "It finds duplicate files by content, filters by extension/date/size, deletes files to the Recycle Bin or permanently and exports lists to CSV. A portable build and a command-line mode are included.",
+  "WizTree is free for personal and commercial use, supports NTFS and partly FAT/network drives and runs on Windows 7–11 x86/x64. Ideal for quickly seeing what eats the disk and clearing large temp files."
+ ],
+ "eg": [
+  "Download WizTree (portable or installer) and run it as administrator.",
+  "Pick the drive (C:, D:) in the dropdown and press Scan; the map appears in 2–10 seconds.",
+  "Study the folder tree and rectangles: the biggest files take the largest blocks.",
+  "Sort the File View by size to spot large removable files.",
+  "Right-click a file → Delete (or Shift+Delete for permanent removal).",
+  "For duplicates open the Duplicates tab and tick the copies.",
+  "Export a report: File → Export to CSV; for automation use wiztree64.exe /export."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "512 МБ (рекомендуется 1 ГБ)",
+  "disk": "30 МБ свободного места",
+  "extra": "Права администратора для доступа к MFT и системным папкам; файловая система NTFS для максимальной скорости",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "512 MB (1 GB recommended)",
+  "diskEn": "30 MB free space",
+  "extraEn": "Administrator rights for MFT/system folder access; NTFS for maximum speed"
+ },
+ "shot": {"action": "keep"}
+},
+"103": {
+ "s": "Загрузчик прошивок для японских, корейских и европейских ЭБУ через J2534",
+ "f": [
+  "Alex Flasher (ECU Flasher) 2023 — загрузчик прошивок для японских, корейских и европейских автомобилей: Toyota, Lexus, Honda, Nissan, Mazda, Mitsubishi, Hyundai/Kia, Subaru, Ford и др. Работает через адаптеры J2534 (OpenPort, Scanmatik, Chipsoft) в режимах OBD и Bench.",
+  "Программа читает, записывает и восстанавливает Flash/EEPROM блоков управления двигателем и АКПП, проверяет контрольные суммы, определяет ЭБУ по идентификатору и позволяет сохранить полный сток. Есть модули для популярных блоков Denso, Bosch, Continental, Kefico, Mitsubishi.",
+  "Alex Flasher ценится за простоту и надёжность: понятный интерфейс, пошаговые подсказки и подробные логи. Требует лицензии/подписки на модули и стабильного питания 13,8–14,4 В; перед записью обязательно копируйте оригинал."
+ ],
+ "g": [
+  "Установите Alex Flasher 2023, драйвер J2534-адаптера и запустите программу от имени администратора.",
+  "В настройках выберите драйвер J2534 (OpenPort/Scanmatik/Chipsoft) и проверьте адаптер.",
+  "Подключите адаптер к автомобилю (OBD2) или ЭБУ на столе; включите зажигание (для Bench — по схеме).",
+  "Нажмите «Identify» — программа определит тип ЭБУ и идентификатор прошивки.",
+  "Считайте Flash/EEPROM и сохраните дамп через «Read/Save» (обязательно сделайте резервную копию).",
+  "Откройте подготовленный тюнинг-файл, нажмите «Write» и дождитесь завершения операции.",
+  "После записи выключите и включите зажигание, проверьте коды ошибок и работу двигателя."
+ ],
+ "es": "Firmware bootloader for Japanese, Korean and European ECUs via J2534",
+ "ef": [
+  "Alex Flasher (ECU Flasher) 2023 is a firmware bootloader for Japanese, Korean and European cars: Toyota, Lexus, Honda, Nissan, Mazda, Mitsubishi, Hyundai/Kia, Subaru, Ford and others. It works through J2534 adapters (OpenPort, Scanmatik, Chipsoft) in OBD and Bench modes.",
+  "The program reads, writes and recovers engine and transmission ECU Flash/EEPROM, verifies checksums, identifies ECUs by identifier and saves the full stock file. It includes modules for popular Denso, Bosch, Continental, Kefico and Mitsubishi modules.",
+  "Alex Flasher is valued for simplicity and reliability: clear UI, step prompts and detailed logs. It requires a licence/subscription for modules and stable 13.8–14.4 V power; always back up the original before writing."
+ ],
+ "eg": [
+  "Install Alex Flasher 2023 plus the J2534 adapter driver and run the program as administrator.",
+  "In settings select the J2534 driver (OpenPort/Scanmatik/Chipsoft) and test the adapter.",
+  "Connect the adapter to the car (OBD2) or ECU on the bench; switch on the ignition (per diagram for bench).",
+  "Press Identify: the program detects the ECU type and firmware ID.",
+  "Read Flash/EEPROM and save the dump via Read/Save (always keep a backup).",
+  "Open the tuned file, press Write and wait for completion.",
+  "Cycle the ignition, check fault codes and engine operation."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x86/x64",
+  "cpu": "1-ядерный 1,5 ГГц и выше",
+  "ram": "2 ГБ",
+  "disk": "500 МБ свободного места",
+  "extra": "J2534-адаптер (OpenPort 2.0, Scanmatik 2 PRO, Chipsoft) с драйвером; стабилизированный блок питания 13,8–14,4 В; .NET Framework 4.x",
+  "cpuEn": "1-core 1.5 GHz or faster",
+  "ramEn": "2 GB",
+  "diskEn": "500 MB free space",
+  "extraEn": "J2534 adapter (OpenPort 2.0, Scanmatik 2 PRO, Chipsoft) with driver; stabilized 13.8–14.4 V power supply; .NET Framework 4.x"
+ },
+ "shot": {"action": "keep"}
+},
+"104": {
+ "s": "Официальное ПО Alientech Suite для программатора KESS3: чтение, запись и виртуальные данные",
+ "f": [
+  "KESS3 / Alientech Suite 2.15 — официальная программная платформа для оригинального программатора Alientech KESS3. Она поддерживает работу с ЭБУ и TCU в режимах OBD, Bench, Boot и BDM/OTA, обновляет прошивку самого программатора и управляет лицензиями, картами (Tune) и виртуальными файлами Virtual Read.",
+  "В Suite интегрированы мастер чтения/записи, автоопределение блока, проверка напряжения, подсказки по подключению (pinout), расчёт контрольных сумм через партнёрские сервисы (EcuTek и др.) и база данных протоколов Alientech. Пользователь может сохранять полные бэкапы и архивы проектов.",
+  "Программа работает только с фирменным оборудованием KESS3 и лицензионными пакетами Alientech (OBD / Bench / Boot). Работает на Windows 10/11 x64, требует USB 3.0, стабильного интернета для обновления и питания 12–14 В на авто или стенде."
+ ],
+ "g": [
+  "Установите Alientech Suite 2.15 с официального сайта/диска, подключите KESS3 по USB 3.0.",
+  "Войдите в учётную запись Alientech и активируйте лицензии (Master/Slave, OBD/Bench/Boot).",
+  "Обновите прошивку KESS3 через мастер обновлений (программа сама проверит версию).",
+  "Выберите «New Project / Read ECU», укажите марку, модель, ЭБУ/TCU или автоопределение по OBD.",
+  "Подключите KESS3 к автомобилю по OBD2 или к блоку на стенде согласно pinout в программе.",
+  "Считайте прошивку и сохраните оригинал; подготовленный файл запишите через «Write» с контролем напряжения.",
+  "После записи проверьте ошибки и при необходимости восстановите сток из сохранённого проекта."
+ ],
+ "es": "Official Alientech Suite software for the KESS3 programmer: reading, writing and virtual reads",
+ "ef": [
+  "KESS3 / Alientech Suite 2.15 is the official software platform for the genuine Alientech KESS3 programmer. It supports ECU and TCU work in OBD, Bench, Boot and BDM/OTA modes, updates the programmer firmware and manages licences, Tune files and Virtual Read files.",
+  "The Suite integrates read/write wizards, automatic module detection, voltage monitoring, pinout hints, checksum services via partners (EcuTek etc.) and the Alientech protocol database. You can save full backups and project archives.",
+  "The program works only with genuine KESS3 hardware and licensed Alientech packs (OBD / Bench / Boot). It runs on Windows 10/11 x64, needs USB 3.0, internet for updates and 12–14 V power on the car or bench."
+ ],
+ "eg": [
+  "Install Alientech Suite 2.15 from the official site/disc and connect KESS3 via USB 3.0.",
+  "Sign in to your Alientech account and activate licences (Master/Slave, OBD/Bench/Boot).",
+  "Update KESS3 firmware via the update wizard (the program checks the version).",
+  "Choose New Project / Read ECU, set make, model, ECU/TCU or use OBD auto-detect.",
+  "Connect KESS3 to the car via OBD2 or to the module on the bench per the pinout shown.",
+  "Read the firmware and save the original; write the tuned file via Write with voltage monitoring.",
+  "After writing check faults and restore stock from the saved project if needed."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11",
+  "bit": "x64",
+  "cpu": "2-ядерный 2 ГГц и выше",
+  "ram": "4 ГБ (рекомендуется 8 ГБ)",
+  "disk": "2 ГБ свободного места",
+  "extra": "Оригинальный программатор Alientech KESS3 (USB 3.0), лицензии Alientech; стабилизированный блок питания 12–14 В; интернет для обновлений",
+  "cpuEn": "Dual-core 2 GHz or faster",
+  "ramEn": "4 GB (8 GB recommended)",
+  "diskEn": "2 GB free space",
+  "extraEn": "Genuine Alientech KESS3 programmer (USB 3.0), Alientech licences; stabilized 12–14 V power supply; internet for updates"
+ },
+ "shot": {"action": "keep"}
+},
+"105": {
+ "s": "ПО для программаторов Flex: чтение и запись ЭБУ и TCU в OBD, Bench и Boot",
+ "f": [
+  "Flex MagicMotorsport Software 7.12 — программный комплекс для оригинального программатора Flex (Magicmotorsport). Он поддерживает режимы OBD, Bench и Boot для ЭБУ и TCU легковых и коммерческих автомобилей, включая Bosch, Continental, Delphi, Denso, Marelli, Siemens, Valeo.",
+  "ПО выполняет чтение/запись Flash, EEPROM и внешней памяти, автоопределение блока, проверку питания, расчёт контрольных сумм, а также работу с Virtual Read (расчёт тюнинга без чтения блока, через облако). Есть мастер обновления прошивок Flex, управление лицензиями и проектами.",
+  "Flex Suite требует оригинального оборудования Magicmotorsport и активной подписки/лицензии на протоколы. Работает на Windows 10/11 x64 через USB, требует стабильного питания 12–14 В и интернет-соединения для активации и обновления баз."
+ ],
+ "g": [
+  "Установите MagicMotorsport Flex Software 7.12 и подключите программатор Flex к USB.",
+  "Войдите в учётную запись Magicmotorsport и активируйте лицензии/обновления в «Account/Licences».",
+  "Обновите прошивку устройства через «Update Flex» и дождитесь завершения.",
+  "Выберите «Vehicle → Brand → Model → ECU» или автоопределение по OBD2.",
+  "Подключите Flex к автомобилю или блоку на стенде по выбранному протоколу и схеме подключения.",
+  "Считайте и сохраните оригинал (Read → Save), затем запишите модифицированный файл (Write).",
+  "Для Virtual Read загрузите считанный ID/файл в облако и получите готовый тюнинг-файл."
+ ],
+ "es": "Flex programmer software: reading and writing ECU and TCU in OBD, Bench and Boot",
+ "ef": [
+  "Flex MagicMotorsport Software 7.12 is the software suite for the genuine Flex programmer (Magicmotorsport). It supports OBD, Bench and Boot modes for engine and transmission ECUs of passenger and commercial vehicles, including Bosch, Continental, Delphi, Denso, Marelli, Siemens and Valeo.",
+  "The software reads and writes Flash, EEPROM and external memory, auto-detects modules, monitors power, verifies checksums and supports Virtual Read (cloud-based tuning without reading the module). It includes Flex firmware update, licence and project management.",
+  "Flex Suite requires genuine Magicmotorsport hardware and an active protocol licence/subscription. It runs on Windows 10/11 x64 over USB, needs stable 12–14 V power and internet for activation and database updates."
+ ],
+ "eg": [
+  "Install MagicMotorsport Flex Software 7.12 and plug the Flex programmer into USB.",
+  "Sign in to your Magicmotorsport account and activate licences/updates in Account/Licences.",
+  "Update the device firmware via Update Flex and wait for completion.",
+  "Choose Vehicle → Brand → Model → ECU or use OBD2 auto-detection.",
+  "Connect Flex to the car or the module on the bench using the chosen protocol and wiring.",
+  "Read and save the original (Read → Save), then write the modified file (Write).",
+  "For Virtual Read upload the read ID/file to the cloud and receive the tuned file."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11",
+  "bit": "x64",
+  "cpu": "2-ядерный 2 ГГц и выше",
+  "ram": "4 ГБ (рекомендуется 8 ГБ)",
+  "disk": "1,5 ГБ свободного места",
+  "extra": "Оригинальный программатор Magicmotorsport Flex, активная подписка/лицензии; стабилизированный блок питания 12–14 В; интернет",
+  "cpuEn": "Dual-core 2 GHz or faster",
+  "ramEn": "4 GB (8 GB recommended)",
+  "diskEn": "1.5 GB free space",
+  "extraEn": "Genuine Magicmotorsport Flex programmer, active subscription/licences; stabilized 12–14 V power supply; internet"
+ },
+ "shot": {"action": "keep"}
+},
+"106": {
+ "s": "ПО Autotuner: чтение и запись ЭБУ без вскрытия в режимах Bench и OBD",
+ "f": [
+  "Autotuner Tool Software 4.2 — официальное ПО для одноимённого программатора Autotuner. Оно позволяет читать и записывать прошивки ЭБУ и TCU без вскрытия блока в режимах OBD и Bench (подключение через разъём блока или CAN/Boot), а также работать с виртуальными чтениями и облачными тюнинг-файлами.",
+  "Программа поддерживает обширную базу автомобилей и блоков (Bosch, Siemens/Continental, Delphi, Denso, Marelli, Valeo), автоматически определяет тип ЭБУ, проверяет питание и соединение, рассчитывает контрольные суммы и ведёт журнал операций. Есть мастер обновления устройства.",
+  "Autotuner популярен у чип-тюнеров за скорость и безопасность режима Bench без пайки. Требует оригинального оборудования Autotuner с активной лицензией/подпиской, Windows 10/11 x64, USB-порта и стабильного питания 12–14 В, а для обновлений и виртуальных чтений — интернета."
+ ],
+ "g": [
+  "Установите Autotuner Tool Software 4.2, подключите программатор Autotuner к USB и запустите ПО.",
+  "Войдите в аккаунт Autotuner и проверьте активность лицензий и подписки.",
+  "Обновите firmware программатора через мастер обновления при появлении новой версии.",
+  "Выберите «Chassis / Make / Model / ECU» или воспользуйтесь автоопределением по OBD.",
+  "Подключите программатор к ЭБУ по схеме Bench (разъём блока) или к OBD2 автомобиля.",
+  "Считайте прошивку и сохраните бэкап, затем запишите подготовленный файл через «Write».",
+  "После записи убедитесь в отсутствии ошибок и корректной работе двигателя."
+ ],
+ "es": "Autotuner software: reading and writing ECUs without opening in Bench and OBD modes",
+ "ef": [
+  "Autotuner Tool Software 4.2 is the official software for the Autotuner programmer. It reads and writes ECU and TCU firmware without opening the module in OBD and Bench modes (module connector, CAN/Boot), and supports virtual reads and cloud tuning files.",
+  "The program covers a wide vehicle/module database (Bosch, Siemens/Continental, Delphi, Denso, Marelli, Valeo), auto-detects the ECU type, checks power and connection, verifies checksums and keeps an operation log. A device update wizard is included.",
+  "Autotuner is popular among chip tuners for speed and solder-free Bench safety. It requires genuine Autotuner hardware with an active licence/subscription, Windows 10/11 x64, a USB port and stable 12–14 V power; updates and virtual reads need internet."
+ ],
+ "eg": [
+  "Install Autotuner Tool Software 4.2, connect the Autotuner programmer to USB and launch it.",
+  "Sign in to your Autotuner account and check licences and subscription status.",
+  "Update the programmer firmware via the update wizard when a new version is offered.",
+  "Choose Chassis / Make / Model / ECU or use OBD auto-detection.",
+  "Connect the programmer to the ECU using the Bench diagram (module connector) or to the car OBD2.",
+  "Read the firmware and save a backup, then write the prepared file via Write.",
+  "After writing confirm no faults and correct engine operation."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11",
+  "bit": "x64",
+  "cpu": "2-ядерный 2 ГГц и выше",
+  "ram": "4 ГБ (рекомендуется 8 ГБ)",
+  "disk": "1 ГБ свободного места",
+  "extra": "Оригинальный программатор Autotuner, активная лицензия/подписка; стабилизированный блок питания 12–14 В; интернет",
+  "cpuEn": "Dual-core 2 GHz or faster",
+  "ramEn": "4 GB (8 GB recommended)",
+  "diskEn": "1 GB free space",
+  "extraEn": "Genuine Autotuner programmer, active licence/subscription; stabilized 12–14 V power supply; internet"
+ },
+ "shot": {"action": "keep"}
+},
+"110": {
+ "s": "Дилерская диагностика Mazda через VCM II и J2534: тесты, кодирование, прошивки",
+ "f": [
+  "Mazda IDS (Integrated Diagnostic Software) 131 — дилерский диагностический комплекс для автомобилей Mazda. Он выполняет считывание и сброс ошибок, просмотр живых данных, активные тесты, инициализации, программирование модулей (PCM, TCM, ABS, SRS, BSM), привязку ключей и сброс сервисных интервалов.",
+  "Программа работает через оригинальный VCM II (Bosch) или совместимые J2534-адаптеры (OpenPort 2.0, Scanmatik 2, VXDIAG), а также через VCM IDS. В комплекте — база данных по моделям с 2000-х годов, тест-планы, электросхемы и описания кодов неисправностей.",
+  "Mazda IDS устанавливается на Windows 7/10/11 (обычно в виртуальной машине VMware из-за требований к версии ОС) и требует J2534-драйвера. Для программирования модулей нужен стабильный интернет/локальная база калибровок и питание от блока 13,8 В."
+ ],
+ "g": [
+  "Установите VMware или используйте отдельный ПК с Windows 7 (рекомендуется для IDS 131), установите Mazda IDS из образа.",
+  "Установите драйвер VCM II или J2534-адаптера (OpenPort/Scanmatik/VXDIAG).",
+  "Запустите Mazda IDS, подключите VCM II к OBD2 и USB; включите зажигание.",
+  "Программа определит VIN и выполнит «Vehicle Identification»; при необходимости введите VIN вручную.",
+  "Откройте «Self Test» для чтения ошибок, «Data Logger» для живых данных, «Active Commands» для тестов.",
+  "Для программирования выберите «Module Programming → Programmable Module Installation» и следуйте подсказкам.",
+  "После работ удалите ошибки (Clear DTC) и проверьте работу систем на заведённом двигателе."
+ ],
+ "es": "Mazda dealer diagnostics via VCM II and J2534: tests, coding and firmware",
+ "ef": [
+  "Mazda IDS (Integrated Diagnostic Software) 131 is the Mazda dealer diagnostic suite. It reads and clears faults, shows live data, runs active tests, initialisations, module programming (PCM, TCM, ABS, SRS, BSM), key matching and service resets.",
+  "The software works with the genuine VCM II (Bosch), compatible J2534 adapters (OpenPort 2.0, Scanmatik 2, VXDIAG) and VCM IDS. It includes a model database from the 2000s, test plans, wiring diagrams and DTC descriptions.",
+  "Mazda IDS is installed on Windows 7/10/11 (often in a VMware VM because of OS version requirements) and needs a J2534 driver. Module programming requires internet/local calibration data and 13.8 V power from a PSU."
+ ],
+ "eg": [
+  "Install VMware or use a dedicated Windows 7 PC (recommended for IDS 131) and install Mazda IDS from the image.",
+  "Install the VCM II or J2534 adapter driver (OpenPort/Scanmatik/VXDIAG).",
+  "Start Mazda IDS, connect VCM II to OBD2 and USB and switch on the ignition.",
+  "The software identifies the VIN in Vehicle Identification; enter it manually if needed.",
+  "Open Self Test for faults, Data Logger for live data and Active Commands for tests.",
+  "For programming choose Module Programming → Programmable Module Installation and follow the prompts.",
+  "Clear DTCs afterwards and check systems on a running engine."
+ ],
+ "spec": {
+  "os": "Windows 7 / 10 / 11",
+  "bit": "x86/x64",
+  "cpu": "2-ядерный 2 ГГц и выше",
+  "ram": "4 ГБ (рекомендуется 8 ГБ)",
+  "disk": "20 ГБ свободного места",
+  "extra": "Адаптер VCM II или J2534 (OpenPort 2.0, Scanmatik 2, VXDIAG) с драйвером; Internet Explorer 8-11/по требованиям IDS; стабилизированный блок питания 13,8 В; для программирования — интернет",
+  "cpuEn": "Dual-core 2 GHz or faster",
+  "ramEn": "4 GB (8 GB recommended)",
+  "diskEn": "20 GB free space",
+  "extraEn": "VCM II or J2534 adapter (OpenPort 2.0, Scanmatik 2, VXDIAG) with driver; Internet Explorer per IDS requirements; stabilized 13.8 V PSU; internet for programming"
+ },
+ "shot": {"action": "keep"}
+},
+"111": {
+ "s": "Дилерская диагностика Ford: тесты, конфигурация модулей, прошивка через J2534",
+ "f": [
+  "Ford IDS + FJDS 130 — дилерская диагностика и программирование модулей Ford и Lincoln. IDS обеспечивает полный доступ к заводским функциям (самотестирование, живые данные, активные команды, конфигурация модулей, программирование PCM/TCM/BCM), а FJDS — отдельное ПО для программирования и работы с новыми моделями по J2534.",
+  "Программа поддерживает адаптеры VCM II, VCM, а также J2534 PassThru (OpenPort 2.0, Scanmatik, MongoosePro, VXDIAG). В комплекте — база данных по моделям с 1990-х, PATS (привязка ключей и иммобилайзер), программирование калибровок и просмотр модулей.",
+  "Ford IDS требователен к версии Windows (часто нужна Win7/10 в виртуальной машине) и требует J2534-драйвера. Для программирования и PATS необходим стабильный интернет/локальная база и питание от блока 13,8 В; перед изменениями сохраняйте конфигурацию модулей."
+ ],
+ "g": [
+  "Подготовьте виртуальную машину VMware с Windows 7/10 или отдельный ПК; установите IDS/FJDS из образа.",
+  "Установите драйвер VCM II или J2534-адаптера и подключите его к USB.",
+  "Запустите IDS, подключите адаптер к OBD2, включите зажигание и дождитесь определения VIN.",
+  "Выберите «Toolbox → Self Test» для чтения ошибок и «DataLogger» для живых данных.",
+  "Для конфигурации модуля откройте «Module Programming → Programmable Module Installation» или «Configuration».",
+  "Для PATS/ключей — «Security → PATS Functions», следуйте пошаговым подсказкам.",
+  "После операций удалите DTC и проверьте работу систем на заведённом двигателе."
+ ],
+ "es": "Ford dealer diagnostics: tests, module configuration and firmware via J2534",
+ "ef": [
+  "Ford IDS + FJDS 130 is dealer-level diagnostics and module programming for Ford and Lincoln. IDS gives full factory access (self-test, live data, active commands, module configuration, PCM/TCM/BCM programming), while FJDS is separate software for programming and newer models over J2534.",
+  "The software supports VCM II, VCM and J2534 PassThru adapters (OpenPort 2.0, Scanmatik, MongoosePro, VXDIAG). It includes a model database from the 1990s, PATS (key/immobilizer matching), calibration programming and module info.",
+  "Ford IDS is picky about Windows versions (often needs Win7/10 in a VM) and requires a J2534 driver. Programming and PATS need internet/local data and 13.8 V power; save module configurations before changes."
+ ],
+ "eg": [
+  "Prepare a VMware VM with Windows 7/10 or a dedicated PC and install IDS/FJDS from the image.",
+  "Install the VCM II or J2534 adapter driver and plug it into USB.",
+  "Start IDS, connect the adapter to OBD2, switch on the ignition and wait for VIN detection.",
+  "Choose Toolbox → Self Test for faults and DataLogger for live data.",
+  "For module configuration open Module Programming → Programmable Module Installation or Configuration.",
+  "For PATS/keys use Security → PATS Functions and follow the prompts.",
+  "Clear DTCs afterwards and check systems on a running engine."
+ ],
+ "spec": {
+  "os": "Windows 7 / 10 / 11",
+  "bit": "x86/x64",
+  "cpu": "2-ядерный 2 ГГц и выше",
+  "ram": "4 ГБ (рекомендуется 8 ГБ)",
+  "disk": "25 ГБ свободного места",
+  "extra": "Адаптер VCM II или J2534 (OpenPort 2.0, Scanmatik, MongoosePro, VXDIAG) с драйвером; стабилизированный блок питания 13,8 В; интернет для программирования и PATS",
+  "cpuEn": "Dual-core 2 GHz or faster",
+  "ramEn": "4 GB (8 GB recommended)",
+  "diskEn": "25 GB free space",
+  "extraEn": "VCM II or J2534 adapter (OpenPort 2.0, Scanmatik, MongoosePro, VXDIAG) with driver; stabilized 13.8 V PSU; internet for programming and PATS"
+ },
+ "shot": {"action": "keep"}
+},
+"115": {
+ "s": "Справочник FDL-параметров BMW F/G серий для кодирования скрытых функций в E-Sys",
+ "f": [
+  "BMW Coding Database (2024) — удобный справочник FDL-параметров и функций для кодирования скрытых опций BMW F- и G-серий через E-Sys и EsysX/BimmerCode. В базе собраны описания функций, пути к модулям (CAFD), значения (aktiv/nicht_aktiv, werte) и пошаговые рецепты: видео в движении, отключение старт-стоп, подсветка, комфортный доступ, CarPlay.",
+  "Справочник представлен в виде структурированных таблиц/HTML-страниц (Excel/PDF/CHM) с поиском по названию функции, модулю и коду. Это экономит время: не нужно перебирать тысячи параметров в E-Sys, достаточно найти рецепт и применить его в Expert Mode.",
+  "База не является программой и не подключается к автомобилю — это набор знаний для кодирования. Подходит владельцам F10/F30/F20 и G20/G30, а также специалистам; для работы с E-Sys нужны ENET-кабель, PSdZData и базовые навыки кодирования."
+ ],
+ "g": [
+  "Распакуйте архив BMW Coding Database (2024) и откройте главный файл (index.html / PDF / XLSX) в браузере или Excel.",
+  "Найдите нужную функцию через поиск (Ctrl+F): например «video in motion», «start stop», «ambient light».",
+  "Изучите рецепт: список модулей (FEM_BODY, HU_NBT, CAS), параметры и их значения.",
+  "Запустите E-Sys с PSdZData, подключите ENET-кабель к OBD2 и включите зажигание.",
+  "В Expert Mode → Coding → FDL Editor откройте указанный модуль (CAFD) и найдите параметр.",
+  "Измените значение на рекомендованное (aktiv/nicht_aktiv) и нажмите «Save» → «Code FDL».",
+  "После кодирования перезапустите зажигание и проверьте работу функции; при ошибке верните исходное значение."
+ ],
+ "es": "Reference of FDL parameters for BMW F/G series to code hidden features in E-Sys",
+ "ef": [
+  "BMW Coding Database (2024) is a convenient reference of FDL parameters and functions for coding hidden options on BMW F and G series via E-Sys, EsysX or BimmerCode. It lists module paths (CAFD), values (aktiv/nicht_aktiv, werte) and step-by-step recipes: video in motion, start-stop disable, lighting, comfort access, CarPlay.",
+  "The database is presented as structured tables/HTML pages (Excel/PDF/CHM) searchable by function name, module and code. It saves time: instead of browsing thousands of E-Sys parameters you find a recipe and apply it in Expert Mode.",
+  "The database is not a program and does not connect to the car — it is knowledge for coding. It suits F10/F30/F20 and G20/G30 owners and specialists; working with E-Sys needs an ENET cable, PSdZData and basic coding skills."
+ ],
+ "eg": [
+  "Unpack the BMW Coding Database (2024) archive and open the main file (index.html / PDF / XLSX) in a browser or Excel.",
+  "Search for the function (Ctrl+F), e.g. video in motion, start stop, ambient light.",
+  "Study the recipe: modules (FEM_BODY, HU_NBT, CAS), parameters and their values.",
+  "Launch E-Sys with PSdZData, connect the ENET cable to OBD2 and switch on the ignition.",
+  "In Expert Mode → Coding → FDL Editor open the listed module (CAFD) and find the parameter.",
+  "Set the recommended value (aktiv/nicht_aktiv) and press Save → Code FDL.",
+  "Cycle the ignition and test the function; revert the original value on error."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "2 ГБ (рекомендуется 4 ГБ)",
+  "disk": "100 МБ свободного места",
+  "extra": "Браузер/Excel/PDF-просмотрщик для чтения базы; для применения — E-Sys + PSdZData и ENET-кабель (продаются отдельно)",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "2 GB (4 GB recommended)",
+  "diskEn": "100 MB free space",
+  "extraEn": "Browser/Excel/PDF viewer to read the database; for applying — E-Sys + PSdZData and ENET cable (sold separately)"
+ },
+ "shot": {"action": "keep"}
+},
+"119": {
+ "s": "Официальные драйверы для адаптеров MongoosePro: Toyota, Jaguar Land Rover, GM",
+ "f": [
+  "MongoosePro Drivers 1.4.8 — официальный пакет драйверов для диагностических USB-адаптеров Drew Technologies MongoosePro: Toyota, Jaguar Land Rover, GM, Honda, Nissan. Драйвер устанавливает USB-интерфейс, J2534 DLL (MongoosePro J2534 / MongoosePro ISO/CAN) и утилиту проверки адаптера.",
+  "После установки адаптер работает как PassThru-интерфейс в дилерских приложениях: Techstream (Toyota), JLR SDD/Pathfinder, GDS 2 (GM), Honda HDS, а также в универсальных диагностических программах. В комплекте — драйверы Windows 7–11 x86/x64 и инструкция по выбору интерфейса.",
+  "Утилита MongoosePro Vehicle Interface / J2534 Tool показывает статус адаптера, версию прошивки, напряжение АКБ и позволяет выполнить самотест. Драйвер ставится от имени администратора; для Techstream/JLR SDD нужно указать DLL в настройках программы (VIM Select→MongoosePro)."
+ ],
+ "g": [
+  "Подключите адаптер MongoosePro к USB-порту и запустите установщик драйверов от имени администратора.",
+  "Выберите тип адаптера (Toyota, JLR, GM) и установите J2534-драйвер и утилиту проверки.",
+  "Завершите установку и при запросе подтвердите установку драйвера USB.",
+  "Откройте утилиту MongoosePro J2534 Tool и убедитесь, что адаптер найден и напряжение АКБ в норме.",
+  "В Techstream/SDD/GDS выберите VIM или J2534-интерфейс MongoosePro в настройках.",
+  "Подключите адаптер к OBD2 автомобиля, включите зажигание и проверьте связь.",
+  "При смене адаптера или ошибке переустановите драйвер и перезагрузите ПК."
+ ],
+ "es": "Official drivers for MongoosePro adapters: Toyota, Jaguar Land Rover, GM",
+ "ef": [
+  "MongoosePro Drivers 1.4.8 is the official driver package for Drew Technologies MongoosePro USB diagnostic adapters: Toyota, Jaguar Land Rover, GM, Honda, Nissan. It installs the USB interface, J2534 DLL (MongoosePro J2534 / ISO/CAN) and an adapter check utility.",
+  "After installation the adapter works as a PassThru interface in dealer software: Techstream (Toyota), JLR SDD/Pathfinder, GDS 2 (GM), Honda HDS and generic diagnostic tools. Windows 7–11 x86/x64 drivers and interface selection notes are included.",
+  "The MongoosePro Vehicle Interface / J2534 Tool shows adapter status, firmware version, battery voltage and runs a self-test. Install the driver as administrator; in Techstream/JLR SDD point to the DLL (VIM Select → MongoosePro)."
+ ],
+ "eg": [
+  "Plug the MongoosePro adapter into USB and run the driver installer as administrator.",
+  "Choose the adapter type (Toyota, JLR, GM) and install the J2534 driver and check utility.",
+  "Finish setup and confirm the USB driver prompt if shown.",
+  "Open the MongoosePro J2534 Tool and confirm the adapter is found and battery voltage looks normal.",
+  "In Techstream/SDD/GDS select the MongoosePro VIM or J2534 interface in settings.",
+  "Connect the adapter to OBD2, switch on the ignition and test communication.",
+  "When changing adapters or on errors reinstall the driver and reboot."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x86/x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "512 МБ",
+  "disk": "100 МБ свободного места",
+  "extra": "Адаптер Drew Technologies MongoosePro (Toyota/JLR/GM) с USB-кабелем; права администратора",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "512 MB",
+  "diskEn": "100 MB free space",
+  "extraEn": "Drew Technologies MongoosePro adapter (Toyota/JLR/GM) with USB cable; administrator rights"
+ },
+ "shot": {"action": "keep"}
+},
+"120": {
+ "s": "Базовый коммуникационный пакет BMW: EDIABAS и D-PDU API для ENET, ICOM и J2534",
+ "f": [
+  "D-PDU API / EDIABAS 7.3.0 / 7.6.0 — базовый коммуникационный пакет BMW для связи диагностического софта с автомобилем. EDIABAS — прослойка, через которую работают INPA, NCS Expert, WinKFP, Tool32, E-Sys (через PSdZ), а D-PDU API (Softing) обеспечивает работу с диагностическими головками по ISO 22900 (MVCI).",
+  "В пакет входят драйверы и конфигурационные файлы ediabas.ini, obd.ini, D-PDU API, утилиты ICOM/ENET, а также Virtual COM порт для работы через ENET-кабель/ICOM A2/A3 и J2534-адаптеры. Версии 7.3.0 и 7.6.0 совместимы с разными поколениями программ BMW.",
+  "Пакет нужен для настройки «стандартных инструментов» BMW на Windows 7–11 x86/x64: без него не запустятся INPA, NCS Expert, Иста и другие программы. Установка требует прав администратора и настройки ediabas.ini под выбранный интерфейс (ENET, STD:OBD, ICOM)."
+ ],
+ "g": [
+  "Установите пакет D-PDU API / EDIABAS (версию 7.6.0 для E-Sys и 7.3.0 при совместимости с INPA) в папку, например C:\\EDIABAS.",
+  "При установке выберите интерфейсы: OBD (ENET/K+D-CAN), ICOM, D-PDU API.",
+  "Откройте C:\\EDIABAS\\BIN\\ediabas.ini и при необходимости укажите Interface = ENET или STD:OBD и RemoteHost = 127.0.0.1.",
+  "Установите D-PDU API (Softing) и при наличии ICOM — драйверы ICOM / ICOM API.",
+  "Проверьте связь утилитой «EDIABAS Tool32»: загрузите SGBD (например, MSV70), выполните «Identify».",
+  "Подключите ENET-кабель к OBD2, зажигание включите; проверьте, что адаптер получил IP (169.254.x.x или 192.168.0.x).",
+  "Запустите INPA/NCS Expert/E-Sys и проверьте связь с автомобилем."
+ ],
+ "es": "BMW communication base package: EDIABAS and D-PDU API for ENET, ICOM and J2534",
+ "ef": [
+  "D-PDU API / EDIABAS 7.3.0 / 7.6.0 is the BMW communication base package linking diagnostic software to the car. EDIABAS is the layer used by INPA, NCS Expert, WinKFP, Tool32 and E-Sys, while D-PDU API (Softing) supports diagnostic heads per ISO 22900 (MVCI).",
+  "The package includes drivers and config files ediabas.ini, obd.ini, D-PDU API, ICOM/ENET utilities and a virtual COM port for ENET cables, ICOM A2/A3 and J2534 adapters. Versions 7.3.0 and 7.6.0 match different BMW software generations.",
+  "It is required to set up BMW standard tools on Windows 7–11 x86/x64: without it INPA, NCS Expert, ISTA and others will not run. Installation needs administrator rights and ediabas.ini tuned to the chosen interface (ENET, STD:OBD, ICOM)."
+ ],
+ "eg": [
+  "Install D-PDU API / EDIABAS (7.6.0 for E-Sys, 7.3.0 for INPA compatibility) to a folder such as C:\\EDIABAS.",
+  "During setup select the interfaces: OBD (ENET/K+D-CAN), ICOM, D-PDU API.",
+  "Open C:\\EDIABAS\\BIN\\ediabas.ini and if needed set Interface = ENET or STD:OBD and RemoteHost = 127.0.0.1.",
+  "Install D-PDU API (Softing) and, with an ICOM, the ICOM / ICOM API drivers.",
+  "Test the link with EDIABAS Tool32: load an SGBD (e.g. MSV70) and run Identify.",
+  "Connect the ENET cable to OBD2, switch on the ignition and check the adapter got an IP (169.254.x.x or 192.168.0.x).",
+  "Launch INPA/NCS Expert/E-Sys and verify vehicle communication."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x86/x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "1 ГБ",
+  "disk": "300 МБ свободного места",
+  "extra": "Права администратора; ENET-кабель или ICOM/J2534-адаптер; для ICOM — драйверы ICOM; отключение подписей драйверов при необходимости",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "1 GB",
+  "diskEn": "300 MB free space",
+  "extraEn": "Administrator rights; ENET cable or ICOM/J2534 adapter; ICOM drivers for ICOM; driver signature enforcement may need disabling"
+ },
+ "shot": {"action": "keep"}
+},
+"121": {
+ "s": "Запуск виртуальных машин с Windows, Linux и дилерским автософтом внутри вашей ОС",
+ "f": [
+  "Oracle VirtualBox 7.1.4 — бесплатная система виртуализации для запуска дополнительных операционных систем в окне: Windows XP/7/10/11, Linux, а также гостевых систем с диагностическим софтом (ODIS, Techstream, Ford IDS, Mazda IDS, Xentry).",
+  "VirtualBox поддерживает снимки состояния (Snapshots), общие папки, буфер обмена и USB-проброс адаптеров (OpenPort, VCM II, J2534), виртуальные диски VDI/VMDK и импорт OVA/OVF. В версии 7.1 — новый интерфейс, поддержка Secure Boot и TPM (для Windows 11), шифрование дисков.",
+  "Программа полезна диагностам, когда нужный софт требует старой Windows или конфликтует с драйверами. Требует включённой аппаратной виртуализации (VT-x/AMD-V) в BIOS, 8+ ГБ ОЗУ и места под образы; расширения VirtualBox Extension Pack добавляют поддержку USB 2.0/3.0."
+ ],
+ "g": [
+  "Скачайте установщик VirtualBox 7.1.4 и Extension Pack с официального сайта; установите VirtualBox от имени администратора.",
+  "После установки откройте «Файл → Настройки → Расширения» и добавьте скачанный Extension Pack (для USB 2.0/3.0).",
+  "В BIOS включите Intel VT-x/AMD-V (SVM), если ещё не включено.",
+  "Нажмите «Создать»: задайте имя ВМ, ISO-образ ОС, объём памяти (4–8 ГБ), размер диска (40+ ГБ), тип (VDI, динамический).",
+  "Кнопка «Носители» — проверьте, что ISO подключён как привод, и запустите ВМ кнопкой «Запустить».",
+  "После установки гостевой ОС поставьте «Дополнения гостевой ОС» (Devices → Insert Guest Additions CD) для общих папок и буфера.",
+  "Для USB-адаптера: Devices → USB → выберите устройство; для снимков используйте «Машина → Сделать снимок состояния»."
+ ],
+ "es": "Running virtual machines with Windows, Linux and dealer automotive software inside your OS",
+ "ef": [
+  "Oracle VirtualBox 7.1.4 is a free virtualisation system for running extra operating systems in a window: Windows XP/7/10/11, Linux and guests with dealer software (ODIS, Techstream, Ford IDS, Mazda IDS, Xentry).",
+  "VirtualBox supports snapshots, shared folders, clipboard, USB passthrough of adapters (OpenPort, VCM II, J2534), virtual disks VDI/VMDK and OVA/OVF import. Version 7.1 brings a new UI, Secure Boot and TPM (for Windows 11) and disk encryption.",
+  "It helps diagnosticians when software needs an old Windows or conflicts with drivers. It requires hardware virtualisation (VT-x/AMD-V) in BIOS, 8+ GB RAM and disk space for images; the Extension Pack adds USB 2.0/3.0."
+ ],
+ "eg": [
+  "Download the VirtualBox 7.1.4 installer and Extension Pack from the official site and install VirtualBox as administrator.",
+  "Open File → Preferences → Extensions and add the Extension Pack (for USB 2.0/3.0).",
+  "Enable Intel VT-x/AMD-V (SVM) in BIOS if not already on.",
+  "Press New: set the VM name, OS ISO, RAM (4–8 GB), disk size (40+ GB) and type (VDI, dynamic).",
+  "Check Storage that the ISO is attached, then press Start.",
+  "After installing the guest OS insert Guest Additions (Devices → Insert Guest Additions CD) for shared folders and clipboard.",
+  "For USB adapters use Devices → USB → choose the device; for snapshots use Machine → Take Snapshot."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также Linux, macOS)",
+  "bit": "x64",
+  "cpu": "64-битный с поддержкой VT-x/AMD-V (включено в BIOS)",
+  "ram": "8 ГБ (рекомендуется 16 ГБ для двух ВМ)",
+  "disk": "300 МБ для программы + 40+ ГБ на ВМ",
+  "extra": "VirtualBox Extension Pack (для USB 2.0/3.0); Visual C++ 2019+; права администратора",
+  "cpuEn": "64-bit with VT-x/AMD-V (enabled in BIOS)",
+  "ramEn": "8 GB (16 GB recommended for two VMs)",
+  "diskEn": "300 MB for the app + 40+ GB per VM",
+  "extraEn": "VirtualBox Extension Pack (for USB 2.0/3.0); Visual C++ 2019+; administrator rights"
+ },
+ "shot": {"action": "keep"}
+}
+}

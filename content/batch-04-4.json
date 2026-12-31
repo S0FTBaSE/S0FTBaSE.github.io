@@ -1,0 +1,1127 @@
+{
+"446": {
+ "s": "geckodriver: официальный WebDriver для Firefox (автоматизация браузера в Selenium, Playwright и др.)",
+ "f": [
+  "geckodriver (mozilla/geckodriver) — бесплатный официальный инструмент Mozilla с открытым кодом (Rust), реализующий W3C WebDriver для браузера Firefox. Он запускает Firefox и принимает команды по протоколу WebDriver (открыть страницу, найти элемент, кликнуть, ввести текст, снять скриншот), что позволяет автоматизировать браузер из Selenium, pytest-selenium, Playwright, Robot Framework и других тестовых фреймворков.",
+  "geckodriver — отдельный исполняемый файл (без установки): тестовый код/драйвер запускает его и общается через HTTP/JSON. Работает с любой установленной версией Firefox (обычно рекомендуется последняя, а также ESR); поддерживает headless-режим (Firefox -headless), профили, прокси, загрузки и желаемые возможности (capabilities). Для Python-среды ставят пакет selenium и указывают geckodriver в PATH или Selenium Manager подберёт его сам.",
+  "geckodriver бесплатен (MPL-2.0), работает на Windows 7–11 x64 (geckodriver-v0.37.1-win64.zip; есть win32), Linux, macOS. Полезен QA-инженерам и разработчикам для автотестов веб-приложений, сбора данных с разрешённых сайтов и регрессионных сценариев. Требует установленного Firefox и интернета для скачивания; уважайте правила сайтов и не используйте для нелегального парсинга/обхода защит."
+ ],
+ "g": [
+  "Установите Firefox (mozilla.org/firefox) — желательно последнюю версию.",
+  "Скачайте geckodriver-v0.37.1-win64.zip со страницы релизов GitHub (mozilla/geckodriver) и распакуйте geckodriver.exe в папку из PATH (например, C:\\Tools\\geckodriver).",
+  "Проверьте в терминале: geckodriver --version (и geckodriver --help для опций).",
+  "Установите клиент WebDriver: pip install selenium (Python) или нужный для вашего языка (Node.js — selenium-webdriver, Java — Selenium Java).",
+  "Пример (Python): from selenium import webdriver; from selenium.webdriver.firefox.options import Options; opts=Options(); opts.add_argument('-headless'); driver=webdriver.Firefox(options=opts) — Selenium сам найдёт geckodriver в PATH.",
+  "Откройте страницу: driver.get('https://example.com'); print(driver.title); выполните поиск элемента: driver.find_element('name','q') и т.д.; закройте: driver.quit().",
+  "При ошибках проверяйте совместимость версий geckodriver/Firefox/Selenium, порт (по умолчанию 4444 запускается автоматически), логи geckodriver; для CI используйте Linux-версию в контейнере."
+ ],
+ "es": "geckodriver: official WebDriver for Firefox (browser automation with Selenium, Playwright etc.)",
+ "ef": [
+  "geckodriver (mozilla/geckodriver) is a free official open-source Mozilla tool (Rust) implementing W3C WebDriver for Firefox. It starts Firefox and accepts WebDriver commands (open URL, find element, click, type, screenshot), enabling browser automation from Selenium, pytest-selenium, Playwright, Robot Framework and other test frameworks.",
+  "geckodriver is a standalone executable (no install): test code launches it and talks over HTTP/JSON. Works with any installed Firefox (latest or ESR recommended); supports headless mode, profiles, proxy, downloads and capabilities. In Python install selenium and put geckodriver in PATH or let Selenium Manager fetch it.",
+  "geckodriver is free (MPL-2.0), runs on Windows 7–11 x64 (geckodriver-v0.37.1-win64.zip; win32 too), Linux, macOS. Useful for QA engineers and developers for web UI tests, allowed-site scraping and regression scenarios. Needs Firefox and internet to download; respect site rules."
+ ],
+ "eg": [
+  "Install Firefox (latest recommended).",
+  "Download geckodriver-v0.37.1-win64.zip from GitHub releases (mozilla/geckodriver) and unpack geckodriver.exe to a PATH folder (e.g. C:\\Tools\\geckodriver).",
+  "Check: geckodriver --version (and --help for options).",
+  "Install a WebDriver client: pip install selenium (Python) or the one for your language (Node.js — selenium-webdriver, Java — Selenium Java).",
+  "Python example: from selenium import webdriver; from selenium.webdriver.firefox.options import Options; opts=Options(); opts.add_argument('-headless'); driver=webdriver.Firefox(options=opts) — Selenium finds geckodriver in PATH.",
+  "driver.get('https://example.com'); print(driver.title); find elements with driver.find_element('name','q'); close with driver.quit().",
+  "On errors check geckodriver/Firefox/Selenium version compatibility, the port (4444 by default) and geckodriver logs; in CI use the Linux build in a container."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11 (также Linux/macOS)",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "32 МБ (сам драйвер) + Firefox",
+  "disk": "15 МБ свободного места",
+  "extra": "Установленный Firefox (желательно последняя версия); локальный порт 4444/случайный порт; портативный exe (без установки); интернет для скачивания; права администратора не требуются",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "32 MB (the driver) + Firefox",
+  "diskEn": "15 MB free space",
+  "extraEn": "Installed Firefox (latest preferred); local port 4444/random port; portable exe (no install); internet to download; no admin rights"
+ },
+ "shot": {"action": "keep"}
+},
+"447": {
+ "s": "Movie Data Capture (MDC): сбор метаданных фильмов и сериалов (TMDB, NFO, постеры) для медиатек",
+ "f": [
+  "Movie Data Capture (mvdctop/Movie_Data_Capture, MDC) — бесплатный инструмент с открытым кодом (Go) для медиатек: он приводит в порядок «грязные» имена файлов фильмов/сериалов, получает метаданные с TMDB (название, описание, год, жанр, рейтинг, актёры), скачивает постеры/фандарт/актёров и записывает рядом с видео файлы .nfo + артворк для Plex, Emby, Jellyfin и Kodi.",
+  "Возможности: сканирование папок и распознавание названий (в т.ч. с тегами релизов), работа по номеру/ссылке TMDB, переименование файлов по шаблону (Naming), запись NFO, загрузка изображений (poster/fanart/thumb), пакетная обработка, конфигурация через config.ini/YAML, поддержка прокси и разных языков метаданных, а также режимы только-метаданные/полный.",
+  "MDC бесплатен (GPL-3.0), Windows-сборка MDC-8.3.8-Windows-x86_64.exe (Windows 10/11 x64; портативно; Linux/Docker тоже). Полезен владельцам домашних медиатек: вместо ручного оформления — автоматическое описание/постеры/NFO для сотен файлов, которые затем читают Plex/Emby/Jellyfin/Kodi. Требует API-ключ TMDB (бесплатно регистрируется) и интернет; работает с вашими локальными файлами — не используйте для скачивания пиратского контента."
+ ],
+ "g": [
+  "Зарегистрируйтесь на themoviedb.org и получите бесплатный API Key (Настройки → API).",
+  "Скачайте MDC-8.3.8-Windows-x86_64.exe со страницы релизов GitHub (mvdctop/Movie_Data_Capture) и запустите/распакуйте в папку (например, C:\\Tools\\MDC).",
+  "Отредактируйте config.ini: укажите tmdb_api_key, язык метаданных (language: ru-RU или zh-CN), папки с видео/назначение, шаблоны именования (naming) и прокси при необходимости.",
+  "Запустите MDC: укажите папку с фильмами (перетащите/в параметрах) — инструмент просканирует файлы и сопоставит их с TMDB.",
+  "Проверьте результаты сопоставления (консоль/отчёт): при неверном совпадении задайте ID TMDB вручную в имени файла (например, «film [tmdbid=12345].mkv») или поправьте конфиг.",
+  "Нажмите запуск обработки — файлы будут переименованы/оформлены: рядом появятся .nfo и постеры (poster.jpg/fanart.jpg и т.д.).",
+  "Обновите библиотеку в Plex/Emby/Jellyfin/Kodi (Scan Library) — фильмы должны отобразиться с постерами и описаниями; проверяйте результат перед массовой обработкой (сделайте копию папки)."
+ ],
+ "es": "Movie Data Capture (MDC): movie & TV metadata scraper (TMDB, NFO, artwork) for media libraries",
+ "ef": [
+  "Movie Data Capture (mvdctop/Movie_Data_Capture, MDC) is a free open-source Go tool for media libraries: it fixes messy movie/TV file names, pulls TMDB metadata (title, overview, year, genres, rating, cast), downloads posters/fanart/actors and writes .nfo + artwork beside your videos for Plex, Emby, Jellyfin and Kodi.",
+  "Features: folder scanning and title recognition (including release tags), lookup by TMDB ID/link, renaming by template (Naming), NFO writing, image downloads (poster/fanart/thumb), batch processing, config via config.ini/YAML, proxy support and metadata languages.",
+  "MDC is free (GPL-3.0), Windows build MDC-8.3.8-Windows-x86_64.exe (Windows 10/11 x64; portable; Linux/Docker too). Useful for home libraries: automatic descriptions/posters/NFO for hundreds of files. Needs a free TMDB API key and internet; works on your local files — do not use it to download pirated content."
+ ],
+ "eg": [
+  "Register at themoviedb.org and get a free API Key (Settings → API).",
+  "Download MDC-8.3.8-Windows-x86_64.exe from GitHub releases (mvdctop/Movie_Data_Capture) and run/unpack it (e.g. C:\\Tools\\MDC).",
+  "Edit config.ini: tmdb_api_key, metadata language (ru-RU or zh-CN), source/destination folders, naming templates and proxy if needed.",
+  "Run MDC, point at the movies folder — files are scanned and matched to TMDB.",
+  "Review the matches (console/report): on a wrong match put the TMDB ID in the file name (e.g. «film [tmdbid=12345].mkv») or fix the config.",
+  "Run processing — files are renamed/organised: .nfo and artwork (poster.jpg/fanart.jpg) appear next to them.",
+  "Rescan the Plex/Emby/Jellyfin/Kodi library; check results before mass processing (backup the folder first)."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также Linux/Docker)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "128 МБ",
+  "disk": "50 МБ + место под постеры/артворк",
+  "extra": "API-ключ TMDB (бесплатно); интернет; права доступа к папкам с медиа (желательно администратор); права администратора не требуются для портативного запуска",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "128 MB",
+  "diskEn": "50 MB + space for posters/artwork",
+  "extraEn": "TMDB API key (free); internet; access to media folders (admin recommended); no admin rights for portable run"
+ },
+ "shot": {"action": "keep"}
+},
+"448": {
+ "s": "DbGate: универсальный SQL/NoSQL-клиент (MySQL, PostgreSQL, SQLite, MongoDB, MSSQL, Oracle)",
+ "f": [
+  "DbGate (dbgate/dbgate) — бесплатный (Community-редакция с открытым кодом) кроссплатформенный клиент баз данных для Windows, macOS, Linux и веба: один интерфейс для MySQL/MariaDB, PostgreSQL, SQLite, Microsoft SQL Server, Oracle, MongoDB, Redis и др. (через драйверы). Он совмещает редактор SQL и таблиц, просмотр/правку данных и администрирование.",
+  "Возможности: редактор запросов с подсветкой/автодополнением, выполнение скриптов, табличный редактор (изменение ячеек, вставка/удаление строк), дизайнер/просмотр структуры таблиц, ER-диаграммы, импорт/экспорт (CSV/JSON/Excel/SQL), сравнение схем/данных, туннели SSH, архивы (бэкап-файлы), тёмная/светлая тема и несколько подключений/вкладок.",
+  "DbGate бесплатен (Community edition — MIT; есть платная Premium с доп. функциями), Windows-сборка dbgate-premium-7.4.0-win_x64.exe (установщик работает и как Community без лицензии; Windows 10/11 x64). Полезен разработчикам/аналитикам/администраторам: вместо набора разных клиентов — один быстрый инструмент для разных СУБД, включая NoSQL. Требует сетевого доступа к серверам БД и учётных данных; для production-баз будьте осторожны с изменением данных (делайте бэкапы)."
+ ],
+ "g": [
+  "Скачайте dbgate-premium-7.4.0-win_x64.exe (или бесплатную Community-сборку) со страницы релизов GitHub (dbgate/dbgate) и установите.",
+  "Запустите DbGate; нажмите «New connection» (+) и выберите тип СУБД (MySQL/PostgreSQL/SQLite/MongoDB/MSSQL/Oracle...).",
+  "Заполните параметры подключения: Host, Port (3306/5432/1433/27017...), Database, User, Password; для SQLite — путь к файлу; для удалённых — вкладка SSH tunnel.",
+  "Нажмите «Test connection» → «Save»; подключение появится в левой панели — раскройте его (таблицы/коллекции).",
+  "Откройте таблицу двойным кликом — увидите данные в табличном виде (Data); для изменения включите режим редактирования (Edit), после правок — «Save changes».",
+  "Для SQL: «Query» → создайте вкладку запроса, напишите SELECT/UPDATE..., выполните (F5/кнопка) — результаты в таблице; сохраните скрипт.",
+  "Экспорт/импорт: правый клик по таблице/БД → «Export» (CSV/JSON/Excel/SQL) или «Import»; сравнение схем — «Tools → Compare»; для Mongo используйте коллекции/документы (JSON-редактор)."
+ ],
+ "es": "DbGate: universal SQL/NoSQL client (MySQL, PostgreSQL, SQLite, MongoDB, MSSQL, Oracle)",
+ "ef": [
+  "DbGate (dbgate/dbgate) is a free (Community edition, open source) cross-platform database client for Windows, macOS, Linux and the web: one UI for MySQL/MariaDB, PostgreSQL, SQLite, Microsoft SQL Server, Oracle, MongoDB, Redis etc. It combines a SQL and table editor, data browsing/editing and administration.",
+  "Features: query editor with highlighting/autocomplete, script execution, spreadsheet-style data editor (edit cells, insert/delete rows), table structure designer, ER diagrams, import/export (CSV/JSON/Excel/SQL), schema/data comparison, SSH tunnels, archive backup files, dark/light themes and multiple connections/tabs.",
+  "DbGate is free (Community — MIT; paid Premium adds features), Windows build dbgate-premium-7.4.0-win_x64.exe (works as Community without a licence; Windows 10/11 x64). Useful for developers/analysts/admins: one fast tool for many DBMS including NoSQL. Needs DB network access and credentials; be careful editing production data (back up first)."
+ ],
+ "eg": [
+  "Download dbgate-premium-7.4.0-win_x64.exe (or a free Community build) from GitHub releases (dbgate/dbgate) and install it.",
+  "Launch DbGate; press New connection (+) and pick the DBMS (MySQL/PostgreSQL/SQLite/MongoDB/MSSQL/Oracle...).",
+  "Fill in Host, Port (3306/5432/1433/27017...), Database, User, Password; SQLite — file path; remote — SSH tunnel tab.",
+  "Press Test connection → Save; the connection appears on the left — expand it (tables/collections).",
+  "Double-click a table to view data (Data); enable Edit mode for cell changes, then Save changes.",
+  "For SQL: Query → new query tab, write SELECT/UPDATE..., execute (F5/button) — results in the grid; save the script.",
+  "Export/import: right-click a table/DB → Export (CSV/JSON/Excel/SQL) or Import; schema compare — Tools → Compare; Mongo — collections/documents in the JSON editor."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также macOS/Linux/веб)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (рекомендуется 512 МБ)",
+  "disk": "200 МБ свободного места",
+  "extra": "Electron встроен; сетевой доступ к серверам БД и учётные данные; SSH-клиент/ключи для туннелей; права администратора для установки; интернет не требуется (кроме облачных БД)",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (512 MB recommended)",
+  "diskEn": "200 MB free space",
+  "extraEn": "Electron bundled; DB network access and credentials; SSH client/keys for tunnels; admin rights for setup; no internet needed (except cloud DBs)"
+ },
+ "shot": {"action": "keep"}
+},
+"449": {
+ "s": "gopass: консольный менеджер паролей для команд (GPG + Git, совместим с pass)",
+ "f": [
+  "gopass (gopasspw/gopass) — бесплатный менеджер паролей с открытым кодом (Go) для командной строки, совместимый с форматом pass (Unix Password Store): пароли хранятся в виде зашифрованных GPG-файлов в Git-репозитории, что даёт историю изменений, синхронизацию между ПК и командную работу.",
+  "Возможности: gopass insert/show/generate/copy (генерация паролей, копирование в буфер), организация в иерархические «хранилища» и папки, TOTP-коды (gopass otp), поиск (gopass find/grep), встроенный редактор, git-автокоммит и синхронизация (git push/pull), несколько «mounts» (личное/рабочее хранилища), интеграция с браузером (gopass-jsonapi), а также совместимость с KeePass/age. GPG-ключ (или age) используется как ключ шифрования.",
+  "gopass бесплатен (MIT), Windows-сборка gopass-x64-windows-1.18.3.msi (Windows 10/11 x64; также Linux/macOS). Полезен администраторам/разработчикам/DevOps, которые работают в терминале: пароли/токены/ключи под рукой (gopass show -o), можно делиться секретами команды через общий Git-репозиторий с разными GPG-ключами. Требует настроенного GPG-ключа (gpg --gen-key) и, при синхронизации, Git-репозитория; надёжно храните приватный GPG-ключ и парольную фразу."
+ ],
+ "g": [
+  "Установите GnuPG (gpg4win.org) и сгенерируйте ключ: gpg --full-generate-key (RSA 4096) — запишите ID ключа.",
+  "Скачайте gopass-x64-windows-1.18.3.msi со страницы релизов GitHub (gopasspw/gopass) и установите; проверьте: gopass --version.",
+  "Инициализируйте хранилище: gopass setup (или gopass init --crypto gpgcli --storage gitfs <GPG_ID>) — укажите ваш GPG-ключ.",
+  "Сохраните пароль: gopass insert -a email/github (вставьте из буфера) или gopass generate -p 24 email/github; посмотрите: gopass show email/github.",
+  "Скопируйте пароль в буфер: gopass show -o email/github (или gopass copy email/github); добавьте TOTP: gopass otp email/github (секрет в поле otp).",
+  "Поиск: gopass find github / gopass grep -i пароль; редактирование: gopass edit email/github.",
+  "Синхронизация: хранилище — Git-репозиторий (по умолчанию ~/.local/share/gopass/stores/root); настройте remote: gopass git push/pull (или gopass sync при подключённых ремоутах); для команды добавьте их GPG-ключи: gopass recipients add <KEY_ID>."
+ ],
+ "es": "gopass: team-ready CLI password manager (GPG + Git, pass-compatible)",
+ "ef": [
+  "gopass (gopasspw/gopass) is a free open-source Go password manager for the command line, compatible with the pass format (Unix Password Store): passwords are stored as GPG-encrypted files in a Git repository, giving history, sync between PCs and team sharing.",
+  "Features: gopass insert/show/generate/copy (password generation, clipboard), hierarchical stores/folders, TOTP codes (gopass otp), search (find/grep), editor, git auto-commit and sync (push/pull), multiple mounts (personal/work), browser integration (gopass-jsonapi) and KeePass/age compatibility. A GPG key (or age) is the encryption key.",
+  "gopass is free (MIT), Windows build gopass-x64-windows-1.18.3.msi (Windows 10/11 x64; Linux/macOS). Useful for admins/developers/DevOps in the terminal: passwords/tokens/keys at hand, team secrets via a shared Git repo with different GPG keys. Needs a GPG key (gpg --gen-key) and a Git repo for sync; keep the private key and passphrase safe."
+ ],
+ "eg": [
+  "Install GnuPG (gpg4win.org) and create a key: gpg --full-generate-key (RSA 4096) — note the key ID.",
+  "Download gopass-x64-windows-1.18.3.msi from GitHub releases (gopasspw/gopass) and install it; check gopass --version.",
+  "Initialise a store: gopass setup (or gopass init --crypto gpgcli --storage gitfs <GPG_ID>).",
+  "Store a password: gopass insert -a email/github (paste from clipboard) or gopass generate -p 24 email/github; view: gopass show email/github.",
+  "Copy to clipboard: gopass show -o email/github (or gopass copy); TOTP: gopass otp email/github (secret in the otp field).",
+  "Search: gopass find github / gopass grep -i ...; edit: gopass edit email/github.",
+  "Sync: the store is a Git repo; configure a remote and run gopass git push/pull; add teammates' GPG keys: gopass recipients add <KEY_ID>."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также Linux/macOS)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "32 МБ",
+  "disk": "30 МБ свободного места + хранилище",
+  "extra": "GnuPG (gpg4win) и собственный GPG-ключ; Git (для синхронизации); терминал PowerShell/cmd; права администратора для установки MSI; интернет для синхронизации с remote",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "32 MB",
+  "diskEn": "30 MB free space + store",
+  "extraEn": "GnuPG (gpg4win) and your own GPG key; Git (for sync); PowerShell/cmd terminal; admin rights for MSI setup; internet for remote sync"
+ },
+ "shot": {"action": "keep"}
+},
+"450": {
+ "s": "Blocky: DNS-прокси с блокировкой рекламы/трекеров и кэшированием (для сети/роутера)",
+ "f": [
+  "Blocky (0xERR0R/blocky) — бесплатный DNS-прокси/блокировщик с открытым кодом (Go), который работает как «Pi-hole на стероидах»: принимает DNS-запросы вашей сети (53 порт), фильтрует домены по спискам блокировки (реклама, трекеры, вредоносные сайты), кэширует ответы и перенаправляет запросы на вышестоящие DNS-серверы (в т.ч. DoH/DoT).",
+  "Возможности: списки блокировки (adlists — hosts/domain-листы, автообновление по расписанию), свои правила (blacklist/whitelist, regex/wildcard), группировка клиентов (по IP/подсетям — разные правила для детей/гостей), кэширование с предзагрузкой популярных доменов, переопределение DNS (custom DNS/conditional), пересылка по доменам, DoH/DoT-апстримы, а также веб-API/статистика запросов и метрики Prometheus. Конфигурация — YAML (config.yml).",
+  "Blocky бесплатен (Apache-2.0), Windows-сборка blocky_v0.39.0_Windows_x86_64.zip (Windows 10/11 x64; Linux/ARM/Docker/роутеры). Полезен для дома/офиса: блокировка рекламы на уровне всей сети (телевизоры, телефоны, ПК) без установки ПО на каждое устройство. Требует запуска на ПК/сервере/роутере с постоянным IP и настройки DNS-сервера в DHCP на адрес Blocky; аккуратно с whitelist (иначе могут отвалиться нужные сервисы)."
+ ],
+ "g": [
+  "Скачайте blocky_v0.39.0_Windows_x86_64.zip со страницы релизов GitHub (0xERR0R/blocky) и распакуйте blocky.exe в папку (например, C:\\Blocky).",
+  "Создайте config.yml (пример в репозитории): upstream.default = [https://cloudflare-dns.com/dns-query, 9.9.9.9]; ports.dns = 53 (или 5353 для теста); blocking.blackLists можно взять из готового примера (adlists).",
+  "Добавьте списки блокировки: в blocking.blackLists.groups — sources с URL списков (например, https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts) и refreshPeriod.",
+  "Запустите от имени администратора (порт 53 требует прав): blocky.exe --config config.yml; в логе появится запуск и загрузка списков.",
+  "Проверьте локально: nslookup doubleclick.net 127.0.0.1 — должен вернуть 0.0.0.0; nslookup example.com 127.0.0.1 — нормальный ответ.",
+  "Пропишите DNS: в роутере (DHCP DNS) или в настройках сетевого адаптера ПК укажите IP машины с Blocky (если он заменяет основной DNS, не указывайте его на самом себе через роутер, чтобы не получить петлю).",
+  "Веб-интерфейс/API: http://IP:4000/api/ (по умолчанию порт 4000 — настройки в config.yml) — статистика запросов; для автозапуска оформите службу (NSSM/Task Scheduler) и следите за логами."
+ ],
+ "es": "Blocky: DNS proxy with ad/tracker blocking and caching (for a home/office network)",
+ "ef": [
+  "Blocky (0xERR0R/blocky) is a free open-source DNS proxy/blocker (Go), a «Pi-hole on steroids»: it accepts DNS queries from your network (port 53), filters domains via blocklists (ads, trackers, malware), caches responses and forwards to upstream DNS servers (DoH/DoT included).",
+  "Features: adlists (hosts/domain lists, scheduled refresh), custom blacklist/whitelist and regex/wildcard rules, client groups (by IP/subnet — different rules for kids/guests), caching with prefetch, custom DNS/conditional, domain-specific forwarding, DoH/DoT upstreams, web API/stats and Prometheus metrics. Config is YAML (config.yml).",
+  "Blocky is free (Apache-2.0), Windows build blocky_v0.39.0_Windows_x86_64.zip (Windows 10/11 x64; Linux/ARM/Docker/routers). Useful at home/office: network-wide ad blocking without software on every device. Run it on a PC/server/router with a static IP and point DHCP DNS to it; mind the whitelist (otherwise some services break)."
+ ],
+ "eg": [
+  "Download blocky_v0.39.0_Windows_x86_64.zip from GitHub releases (0xERR0R/blocky) and unpack blocky.exe (e.g. C:\\Blocky).",
+  "Create config.yml (sample in the repo): upstream.default = [https://cloudflare-dns.com/dns-query, 9.9.9.9]; ports.dns = 53 (or 5353 for testing); blocking.blackLists with adlist sources.",
+  "Add blocklists: blocking.blackLists.groups sources with URLs (e.g. https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts) and refreshPeriod.",
+  "Run as administrator (port 53 needs rights): blocky.exe --config config.yml; the log shows startup and list loading.",
+  "Test locally: nslookup doubleclick.net 127.0.0.1 — expect 0.0.0.0; nslookup example.com 127.0.0.1 — normal answer.",
+  "Set DNS: in the router (DHCP DNS) or adapter settings to the Blocky host IP (avoid a DNS loop on the same machine).",
+  "API/UI: http://IP:4000/api/ (default port 4000 per config.yml) — query stats; run as a service (NSSM/Task Scheduler) and watch logs."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также Linux/ARM/Docker/роутеры)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ (рекомендуется 128 МБ)",
+  "disk": "20 МБ + кэш списков блокировки",
+  "extra": "Постоянный IP ПК/сервера; порт 53 (права администратора) и порт API 4000; интернет для загрузки списков и DoH; настройка DNS в DHCP/роутере; права администратора для установки",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB (128 MB recommended)",
+  "diskEn": "20 MB + blocklist cache",
+  "extraEn": "Static IP of the PC/server; port 53 (admin rights) and API port 4000; internet for lists and DoH; DNS set in DHCP/router; admin rights for setup"
+ },
+ "shot": {"action": "keep"}
+},
+"451": {
+ "s": "ONLYOFFICE DocumentServer: серверный онлайн-редактор документов (Docs/Sheets/Slides, совместим с MS Office)",
+ "f": [
+  "ONLYOFFICE DocumentServer (ONLYOFFICE/DocumentServer) — свободная серверная платформа с открытым кодом (AGPLv3) для совместного онлайн-редактирования документов: она разворачивает веб-редакторы ONLYOFFICE Docs (текст, таблицы, презентации, PDF-формы) и предоставляет API для интеграции в свои системы (Nextcloud, ownCloud, SharePoint, Confluence, самописные порталы, CRM, почта).",
+  "Возможности: редакторы с полной совместимостью с форматами DOCX/XLSX/PPTX (и ODT/ODS/ODP), совместное редактирование в реальном времени с пользователями/курсорами/комментариями и отслеживанием изменений, конвертация/просмотр PDF, защита паролем, а также плагины, встроенный редактор формул и диаграмм. Сервер поставляется как Windows-инсталлятор или Docker-контейнер; встроенная документация по API (wopi/onlyoffice).",
+  "ONLYOFFICE DocumentServer бесплатен (AGPLv3; Community Edition с ограничением по числу одновременных подключений — см. лицензию/сайт), Windows-сборка onlyoffice-documentserver.exe 10.0.0 (Windows Server 2016+/10 x64; учтите, что на Windows это ограниченная/демо-версия — основной путь развёртывания Docker/Linux). Полезен для организаций, которым нужно «своё Google Docs»: документы редактируются в браузере и хранятся на ваших серверах. Требует сервера (4+ ГБ RAM, 2+ ядра, 40 ГБ диска), PostgreSQL/Erlang/nginx (Docker-образ содержит всё), настройки HTTPS и домена; для офисного использования доступны коммерческие лицензии и мобильные приложения."
+ ],
+ "g": [
+  "Подготовьте сервер/ВМ: Ubuntu 22.04+ (рекомендуется) или Windows Server 2019+; 4+ ядра/4+ ГБ RAM/40+ ГБ диска; Docker (для Linux) или Hyper-V/VM на Windows.",
+  "Docker-путь (рекомендуемый): docker run -i -t -d -p 80:80 --restart=always -e JWT_ENABLED=true -e JWT_SECRET=ваш_секрет onlyoffice/documentserver — контейнер поднимет Docs на порту 80.",
+  "Либо скачайте onlyoffice-documentserver.exe 10.0.0 со страницы релизов GitHub (ONLYOFFICE/DocumentServer) и установите на Windows Server (установщик настроит IIS/службы; потребуется PostgreSQL и перезагрузка).",
+  "Проверьте в браузере: http://IP/ (Welcome page) и http://IP/healthcheck — должно вернуть true; API доступно на http://IP/web-apps/apps/...",
+  "Настройте HTTPS/домен: поставьте reverse proxy (Nginx/Caddy) с сертификатом Let's Encrypt на порт контейнера и откройте порт 443.",
+  "Интегрируйте с вашим порталом: в настройках приложения (Nextcloud/SharePoint/CRM) укажите Document Server URL и JWT-секрет (same JWT_SECRET); проверьте открытие документа в редакторе.",
+  "Для Windows-версии: службы OnlyOffice запускаются автоматически; при ошибках смотрите логи в C:\\Program Files\\ONLYOFFICE\\DocumentServer\\Logs и настройте .NET/Erlang-зависимости по документации; для продакшн-среды предпочтителен Docker/Linux."
+ ],
+ "es": "ONLYOFFICE DocumentServer: server-side online document editor (Docs/Sheets/Slides, MS Office compatible)",
+ "ef": [
+  "ONLYOFFICE DocumentServer (ONLYOFFICE/DocumentServer) is a free open-source (AGPLv3) server platform for collaborative online document editing: it deploys ONLYOFFICE Docs web editors (text, spreadsheets, presentations, PDF forms) and provides an API to integrate into your own systems (Nextcloud, ownCloud, SharePoint, Confluence, custom portals, CRM, mail).",
+  "Features: editors with full DOCX/XLSX/PPTX compatibility (plus ODT/ODS/ODP), real-time co-editing with users/cursors/comments and track changes, PDF viewing, password protection, plugins and formula/diagram editors. It ships as a Windows installer or Docker container; API docs included.",
+  "ONLYOFFICE DocumentServer is free (AGPLv3; Community Edition limits concurrent connections — see licence/site), Windows build onlyoffice-documentserver.exe 10.0.0 (Windows Server 2016+/10 x64; on Windows it is a limited/demo build — main deployment is Docker/Linux). For organisations wanting «own Google Docs»: documents edited in a browser, stored on your servers. Needs a server (4+ GB RAM, 2+ cores, 40 GB disk), PostgreSQL/Erlang/nginx (the Docker image bundles them), HTTPS and a domain."
+ ],
+ "eg": [
+  "Prepare a server/VM: Ubuntu 22.04+ (recommended) or Windows Server 2019+; 4+ cores/4+ GB RAM/40+ GB disk; Docker (Linux) or Hyper-V/VM on Windows.",
+  "Docker path (recommended): docker run -i -t -d -p 80:80 --restart=always -e JWT_ENABLED=true -e JWT_SECRET=your_secret onlyoffice/documentserver.",
+  "Or download onlyoffice-documentserver.exe 10.0.0 from GitHub releases (ONLYOFFICE/DocumentServer) and install it on Windows Server (IIS/services; PostgreSQL required; reboot).",
+  "Check in a browser: http://IP/ (welcome page) and http://IP/healthcheck — should return true.",
+  "Configure HTTPS/domain: put a reverse proxy (Nginx/Caddy + Let's Encrypt) before the container and open port 443.",
+  "Integrate: in your portal settings (Nextcloud/SharePoint/CRM) set the Document Server URL and JWT secret (same JWT_SECRET); open a document in the editor.",
+  "For the Windows build: OnlyOffice services start automatically; check logs in C:\\Program Files\\ONLYOFFICE\\DocumentServer\\Logs; for production prefer Docker/Linux."
+ ],
+ "spec": {
+  "os": "Windows Server 2016/2019/2022, Windows 10/11 x64 (ограниченная сборка); рекомендуется Linux/Ubuntu + Docker",
+  "bit": "x64",
+  "cpu": "4-ядерный 2 ГГц+ (рекомендуется 4+ ядра на сервер)",
+  "ram": "4 ГБ (рекомендуется 8 ГБ)",
+  "disk": "40 ГБ свободного места",
+  "extra": "PostgreSQL, Erlang/OTP, nginx/IIS, RabbitMQ, Redis (в Docker-образе всё в комплекте); порты 80/443; домен/HTTPS для продуктивного использования; права администратора",
+  "cpuEn": "Quad-core 2 GHz+ (4+ cores recommended per server)",
+  "ramEn": "4 GB (8 GB recommended)",
+  "diskEn": "40 GB free space",
+  "extraEn": "PostgreSQL, Erlang/OTP, nginx/IIS, RabbitMQ, Redis (all in the Docker image); ports 80/443; domain/HTTPS for production; admin rights"
+ },
+ "shot": {"action": "keep"}
+},
+"452": {
+ "s": "Sigma File Manager: современный файловый менеджер с вкладками и предпросмотром (Windows)",
+ "f": [
+  "Sigma File Manager (aleksey-hoffman/sigma-file-manager) — бесплатный файловый менеджер с открытым кодом (Electron/TypeScript) с современным дизайном: он предлагает вкладки, закладки, историю, дерево папок, предпросмотр файлов (изображения/видео/PDF/текст/код), корзину, а также быстрый поиск и операции с файлами (копирование/перемещение/переименование/архивы).",
+  "Возможности: две панели (dual-pane), перетаскивание файлов, избранные и недавние папки, фильтры и сортировка, тёмная/светлая тема и акцентные цвета, встроенный просмотрщик медиа и редактор для текста, открытие в терминале/системном приложении, сведения о диске/папках, а также «home page» с дисками и быстрым доступом. Интерфейс настраивается и поставляется на нескольких языках.",
+  "Sigma File Manager бесплатен (MIT), Windows-сборка Sigma-File-Manager-2.3.0-windows-setup.exe (Windows 10/11 x64; также Linux/macOS). Полезен пользователям, которым не хватает возможностей Проводника Windows: вкладки, быстрый предпросмотр, две панели и удобная навигация по большим папкам (дистрибутивы, прошивки, проекты). Требует Electron (в комплекте) и прав администратора при установке; для больших каталогов может быть медленнее нативного Проводника."
+ ],
+ "g": [
+  "Скачайте Sigma-File-Manager-2.3.0-windows-setup.exe со страницы релизов GitHub (aleksey-hoffman/sigma-file-manager) и установите.",
+  "Запустите Sigma File Manager; на стартовой странице выберите диск/папку или избранное.",
+  "Включите две панели (Dual-pane/жест или кнопка в настройках), если нужно работать с двумя папками одновременно.",
+  "Настройте вкладки: Ctrl+T — новая вкладка; переключайтесь Ctrl+Tab; закрепляйте частые папки в «Закладки/Pinned».",
+  "Для предпросмотра выберите файл — справа откроется просмотр (изображение/видео/PDF/текст); для видео/аудио воспроизведение прямо в окне.",
+  "Выполняйте операции: перетаскивание между панелями, правый клик → «Copy/Move/Rename/Remove/Compress»; проверьте горячие клавиши в настройках.",
+  "Настройте внешний вид/язык: «Settings → Appearance/Language» (тёмная тема, акцент, шрифт); включите «Show hidden files» при необходимости; при проблемах с правами запускайте от имени администратора."
+ ],
+ "es": "Sigma File Manager: modern file manager with tabs and preview (Windows)",
+ "ef": [
+  "Sigma File Manager (aleksey-hoffman/sigma-file-manager) is a free open-source file manager (Electron/TypeScript) with a modern design: tabs, bookmarks, history, folder tree, file preview (images/video/PDF/text/code), Recycle Bin, fast search and file operations (copy/move/rename/archives).",
+  "Features: dual-pane mode, drag-and-drop, favourites and recent folders, filters and sorting, dark/light themes and accent colours, built-in media viewer and text editor, open in terminal/system app, disk/folder info and a home page with drives/quick access. Multi-language UI.",
+  "Sigma File Manager is free (MIT), Windows build Sigma-File-Manager-2.3.0-windows-setup.exe (Windows 10/11 x64; Linux/macOS too). Useful for users missing Windows Explorer features: tabs, quick preview, dual panes and convenient navigation in large folders (installers, firmware, projects). Needs Electron (bundled) and admin rights for setup; may be slower than native Explorer on huge directories."
+ ],
+ "eg": [
+  "Download Sigma-File-Manager-2.3.0-windows-setup.exe from GitHub releases (aleksey-hoffman/sigma-file-manager) and install it.",
+  "Launch Sigma File Manager; pick a drive/folder or a favourite on the home page.",
+  "Enable Dual-pane mode if you need two folders side by side.",
+  "Tabs: Ctrl+T — new tab; Ctrl+Tab to switch; pin frequent folders to Bookmarks/Pinned.",
+  "Preview: select a file — the preview pane shows image/video/PDF/text; media plays right in the window.",
+  "Operations: drag between panes, right-click → Copy/Move/Rename/Remove/Compress; check hotkeys in settings.",
+  "Tune: Settings → Appearance/Language (dark theme, accent, font); enable Show hidden files if needed; run as admin on permission issues."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также Linux/macOS)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (рекомендуется 512 МБ)",
+  "disk": "200 МБ свободного места",
+  "extra": "Electron встроен; права администратора для установки; доступ к нужным дискам/папкам; интернет не требуется; GPU/DirectX для предпросмотра видео",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (512 MB recommended)",
+  "diskEn": "200 MB free space",
+  "extraEn": "Electron bundled; admin rights for setup; access to needed drives/folders; no internet needed; GPU/DirectX for video preview"
+ },
+ "shot": {"action": "keep"}
+},
+"453": {
+ "s": "LiteMonitor: лёгкий монитор железа для рабочего стола и панели задач (CPU/GPU/RAM/сеть/FPS)",
+ "f": [
+  "LiteMonitor (Diorser/LiteMonitor) — бесплатный «лёгкий и настраиваемый монитор железа для рабочего стола и панели задач Windows»: он отображает загрузку CPU/GPU/RAM, температуру, использование сети/диска, а также FPS-счётчик, поддерживает плагины и оптимизацию памяти.",
+  "Возможности: компактные виджеты/клинг-текст на панели задач или рабочем столе (настраиваемый вид и прозрачность), выбор датчиков (CPU %, RAM, GPU %, температура/частота, сеть ↓↑, диск), FPS-оверлей в играх, плагины (доп. источники данных), «memory optimization» (очистка кэша/рабочего набора по расписанию), несколько профилей/раскладок и автозапуск. Интерфейс минималистичный, потребление ресурсов невысокое.",
+  "LiteMonitor бесплатен (открытый код), Windows-сборка LiteMonitor_v1.3.6-win-x64.zip (Windows 10/11 x64, портативно). Полезен для постоянного контроля температуры/загрузки во время работы или игр: видно, когда GPU/RAM перегружены, без тяжёлого MSI Afterburner/доп. настроек. Для части датчиков (температура, FPS) требуются права администратора и/или поддержка драйвера; при проблемах с доступом к сенсорам запускайте от имени администратора."
+ ],
+ "g": [
+  "Скачайте LiteMonitor_v1.3.6-win-x64.zip со страницы релизов GitHub (Diorser/LiteMonitor) и распакуйте в папку (например, C:\\Tools\\LiteMonitor).",
+  "Запустите LiteMonitor.exe от имени администратора (для доступа к температурным/GPU-датчикам).",
+  "Откройте настройки (правый клик по виджету → Settings): выберите датчики для отображения — CPU/GPU/RAM/сеть/диск; задайте единицы (°C, %, МБ/с).",
+  "Настройте расположение: «панель задач» (встроенный виджет) или «рабочий стол» (свободное окно), размер/шрифт/прозрачность/цвет.",
+  "Включите FPS-счётчик (оверлей) и при необходимости «Memory optimization» — периодическая очистка памяти (интервал настраивается).",
+  "Подключите плагины (папка plugins в настройках) для доп. данных; сохраните профиль и включите автозапуск с Windows.",
+  "Проверьте показания: запустите нагрузочную задачу/игру и сверьте с Диспетчером задач; при неверных датчиках смените источник/обновите драйверы (GPU) или запустите от администратора."
+ ],
+ "es": "LiteMonitor: lightweight hardware monitor for the desktop and taskbar (CPU/GPU/RAM/network/FPS)",
+ "ef": [
+  "LiteMonitor (Diorser/LiteMonitor) is a free «lightweight, customizable hardware monitor for the Windows desktop and taskbar»: it shows CPU/GPU/RAM load, temperature, network/disk usage and an FPS counter, supports plugins and memory optimisation.",
+  "Features: compact widgets/clean text on the taskbar or desktop (custom look and opacity), selectable sensors (CPU %, RAM, GPU %, temp/clock, network ↓↑, disk), an in-game FPS overlay, plugins (extra data sources), memory optimisation (cache/working set cleanup on schedule), multiple profiles/layouts and autostart. Minimal UI, low resource use.",
+  "LiteMonitor is free (open source), Windows build LiteMonitor_v1.3.6-win-x64.zip (Windows 10/11 x64, portable). Useful for constant temperature/load monitoring during work or games without heavy MSI Afterburner. Some sensors (temperature, FPS) need admin rights/driver support; run as administrator if sensors fail."
+ ],
+ "eg": [
+  "Download LiteMonitor_v1.3.6-win-x64.zip from GitHub releases (Diorser/LiteMonitor) and unpack it (e.g. C:\\Tools\\LiteMonitor).",
+  "Run LiteMonitor.exe as administrator (for temperature/GPU sensors).",
+  "Open settings (right-click the widget → Settings): pick sensors — CPU/GPU/RAM/network/disk; set units (°C, %, MB/s).",
+  "Choose placement: taskbar widget or desktop window; adjust size/font/opacity/colour.",
+  "Enable the FPS counter (overlay) and optionally Memory optimization (interval configurable).",
+  "Add plugins (plugins folder in settings) for extra data; save a profile and enable autostart.",
+  "Verify readings: run a load/game and compare with Task Manager; on wrong sensors change the source/update GPU drivers or run as admin."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "50 МБ",
+  "disk": "20 МБ свободного места",
+  "extra": "Портативная сборка; права администратора для датчиков температуры/GPU и FPS-оверлея; актуальные драйверы GPU; интернет не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "50 MB",
+  "diskEn": "20 MB free space",
+  "extraEn": "Portable build; admin rights for temperature/GPU sensors and FPS overlay; current GPU drivers; no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"454": {
+ "s": "Prism Download Manager: бесплатная альтернатива IDM (до 32 соединений, торренты, видео/MP3)",
+ "f": [
+  "Prism Download Manager (FortoGraphy/prism-download-manager) — бесплатный менеджер загрузок с открытым кодом (Rust), «открытая альтернатива IDM для Windows, macOS и Linux»: до 32 соединений на файл, интеграция с браузерами, загрузка видео и MP3, торренты, докачка после обрыва/перезапуска (crash-safe resume).",
+  "Возможности: многопоточная сегментная загрузка (HTTP/HTTPS/FTP), очередь и категории, планировщик/лимит скорости, перехват ссылок из браузеров (Chrome/Firefox/Edge — расширение/интеграция), загрузка видео с популярных сайтов и конвертация в MP3, торрент-загрузки (magnet/.torrent), докачка после сбоя, а также чистый интерфейс и лёгкость (Rust/нативный).",
+  "Prism Download Manager бесплатен (открытый код), Windows-сборка Prism_1.4.4_x64-setup.exe (Windows 10/11 x64; также macOS/Linux). Полезен для скачивания больших файлов (дистрибутивы, ISO, архивы, прошивки) с ускорением в несколько потоков и надёжной докачкой, а также для видео/музыки и торрентов в одном приложении. Требует интернета; скачивайте только легальный контент и соблюдайте авторские права/условия сайтов."
+ ],
+ "g": [
+  "Скачайте Prism_1.4.4_x64-setup.exe со страницы релизов GitHub (FortoGraphy/prism-download-manager) и установите.",
+  "Запустите Prism; настройте папку загрузок по умолчанию и число соединений (Connections, до 32) в Settings.",
+  "Добавьте загрузку: «+» → вставьте ссылку (или перетащите ссылку/файл); для magnet — вставьте magnet-ссылку.",
+  "Для интеграции с браузером установите расширение Prism (Settings → Browser integration) и разрешите перехват ссылок/видео.",
+  "Выберите тип: обычный файл / видео (качество) / MP3 (конвертация) / торрент — по ссылке приложение предложит варианты.",
+  "Нажмите «Download/Start»; следите за прогрессом/скоростью на вкладке загрузок; при обрыве — «Resume» (докачка crash-safe).",
+  "Настройте лимит скорости/расписание (Settings → Speed limit/Scheduler); готовые файлы откройте кнопкой «Open folder»; соблюдайте авторские права."
+ ],
+ "es": "Prism Download Manager: free IDM alternative (up to 32 connections, torrents, video/MP3)",
+ "ef": [
+  "Prism Download Manager (FortoGraphy/prism-download-manager) is a free open-source download manager (Rust), a «free open-source IDM alternative for Windows, macOS and Linux»: up to 32 connections per file, browser integration, video & MP3 downloads, torrents and crash-safe resume.",
+  "Features: multi-threaded segmented download (HTTP/HTTPS/FTP), queue and categories, scheduler/speed limit, browser link capture (Chrome/Firefox/Edge extension), video downloads from popular sites with MP3 conversion, torrent downloads (magnet/.torrent), crash-safe resume and a clean lightweight UI (Rust/native).",
+  "Prism is free (open source), Windows build Prism_1.4.4_x64-setup.exe (Windows 10/11 x64; macOS/Linux). Useful for large files (distros, ISO, archives, firmware) with multi-thread acceleration and reliable resume, plus video/music and torrents in one app. Needs internet; download only legal content and respect copyright/site terms."
+ ],
+ "eg": [
+  "Download Prism_1.4.4_x64-setup.exe from GitHub releases (FortoGraphy/prism-download-manager) and install it.",
+  "Launch Prism; set the default download folder and connections (up to 32) in Settings.",
+  "Add a download: + → paste the URL (or drag a link/file); for torrents paste a magnet link.",
+  "For browser integration install the Prism extension (Settings → Browser integration) and allow link/video capture.",
+  "Choose the type: regular file / video (quality) / MP3 (convert) / torrent — the app offers options.",
+  "Press Download/Start; watch progress/speed in the downloads tab; on interruption press Resume (crash-safe).",
+  "Set speed limit/schedule (Settings); open files with Open folder; respect copyright."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также macOS/Linux)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "128 МБ",
+  "disk": "100 МБ + место под загрузки",
+  "extra": "Интернет; расширение для браузера (по желанию); FFmpeg-компонент в комплекте для конвертации видео/MP3; права администратора для установки; порты в брандмауэре для торрентов (по желанию)",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "128 MB",
+  "diskEn": "100 MB + download space",
+  "extraEn": "Internet; browser extension (optional); bundled FFmpeg component for video/MP3; admin rights for setup; firewall ports for torrents (optional)"
+ },
+ "shot": {"action": "keep"}
+},
+"455": {
+ "s": "TubaTools: китайская «аптечка» для диагностики и тестирования ПК в стиле WinUI 3",
+ "f": [
+  "TubaTools (luolangaga/tubatools) — бесплатная переработка известной китайской «Туба-аптечки» (Tuba PC hardware toolbox) в современном стиле WinUI 3: это набор утилит для диагностики и тестирования компьютера в одном окне — от просмотра характеристик железа и стресс-тестов до проверки дисков и мониторинга температур.",
+  "Возможности (по классическому набору Tuba): сведения о CPU/материнской плате/памяти/GPU/дисках, мониторинг температур/частот (CPU-Z/HWiNFO-подобные вкладки), стресс-тесты (CPU/GPU/память), проверка SSD/HDD (SMART, скорость), тест стабильности, утилиты для разгона/настроек, очистка/бенчмарки. В новой WinUI 3-версии интерфейс переработан под стиль Windows 11 с категориями и плитками.",
+  "TubaTools бесплатен (открытый код), Windows-сборка TubaWinUi3_Setup_2.0.1_x64.exe (Windows 10/11 x64). Полезен сборщикам/ремонтникам/энтузиастам для экспресс-диагностики ПК и проверки «после разгона». Интерфейс преимущественно на китайском; часть встроенных утилит может требовать прав администратора/драйверов, а некоторые инструменты — только для опытных пользователей (не запускайте стресс-тесты на рабочих/неисправных машинах без подготовки; скачивайте только из официального репозитория)."
+ ],
+ "g": [
+  "Скачайте TubaWinUi3_Setup_2.0.1_x64.exe со страницы релизов GitHub (luolangaga/tubatools) и установите.",
+  "Запустите TubaTools от имени администратора (для доступа к датчикам/драйверам).",
+  "На главной странице выберите категорию: «Информация о железе», «CPU/GPU тест», «Диски/SSD», «Мониторинг», «Разгон/настройки».",
+  "Для быстрой сводки откройте раздел «Информация»: посмотрите модель CPU/ОЗУ/видеокарты/дисков и текущие температуры/частоты.",
+  "Проверьте диск: раздел «SSD/HDD» — SMART-атрибуты, скорость чтения/записи (бенчмарк); при необходимости протестируйте память (MemTest-вкладка).",
+  "Стресс-тест: запустите CPU/GPU-тест из соответствующего раздела только при готовности к высокой нагрузке; следите за температурами/троттлингом, остановите при перегреве.",
+  "Используйте только нужные утилиты, обновляйте набор через релизы; не применяйте разгон/агрессивные настройки без опыта — это может привести к нестабильности."
+ ],
+ "es": "TubaTools: Chinese PC diagnostics & testing toolbox in WinUI 3 style",
+ "ef": [
+  "TubaTools (luolangaga/tubatools) is a free rework of the well-known Chinese «Tuba toolbox» in modern WinUI 3 style: a set of PC diagnostics and testing utilities in one window — hardware info, stress tests, disk checks and temperature monitoring.",
+  "Features (classic Tuba set): CPU/motherboard/RAM/GPU/disks info, temperature/clock monitoring, CPU/GPU/RAM stress tests, SSD/HDD checks (SMART, speed), stability tests, overclocking/settings tools, cleanup/benchmarks. The new WinUI 3 version has a redesigned Windows 11-style UI with categories and tiles.",
+  "TubaTools is free (open source), Windows build TubaWinUi3_Setup_2.0.1_x64.exe (Windows 10/11 x64). Useful for builders/repair technicians/enthusiasts for quick PC diagnostics. The UI is mostly Chinese; some tools need admin rights/drivers, and stress tests are for experienced users only — do not run them on work/faulty machines unprepared; download only from the official repo."
+ ],
+ "eg": [
+  "Download TubaWinUi3_Setup_2.0.1_x64.exe from GitHub releases (luolangaga/tubatools) and install it.",
+  "Run TubaTools as administrator (sensors/drivers access).",
+  "On the home page pick a category: hardware info, CPU/GPU test, disks/SSD, monitoring, overclocking/settings.",
+  "For a quick summary open the Info section: CPU/RAM/GPU/disks models and current temps/clocks.",
+  "Check disks: SSD/HDD section — SMART attributes, read/write speed benchmark; test RAM if needed.",
+  "Stress test: start CPU/GPU tests only when ready for heavy load; watch temperatures/throttling and stop on overheating.",
+  "Use only what you need, update via releases; do not apply overclocking/aggressive settings without experience."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (WinUI 3)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (стресс-тесты/бенчмарки — по нагрузке)",
+  "disk": "200 МБ свободного места",
+  "extra": "Windows App Runtime/WinUI 3 (в установщике); права администратора для датчиков/утилит; драйверы GPU/чипсета; интерфейс преимущественно на китайском; интернет только для скачивания",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (stress tests/benchmarks per load)",
+  "diskEn": "200 MB free space",
+  "extraEn": "Windows App Runtime/WinUI 3 (bundled); admin rights for sensors/tools; GPU/chipset drivers; mostly Chinese UI; internet only to download"
+ },
+ "shot": {"action": "keep"}
+},
+"456": {
+ "s": "massCode: менеджер фрагментов кода с папками, тегами, поиском и редактором (бесплатный)",
+ "f": [
+  "massCode (massCodeIO/massCode) — бесплатный менеджер фрагментов кода (code snippets) с открытым кодом (Electron/TypeScript) для Windows, macOS и Linux: он хранит ваши сниппеты (SQL-запросы, регулярки, команды, конфиги, шаблоны) в структуре папок/подпапок/фрагментов с тегами, подсветкой синтаксиса, поиском и редактором кода (Monaco/CodeMirror).",
+  "Возможности: многоязычная подсветка синтаксиса и форматирование, тёмная/светлая тема, вложенные папки и теги, поиск по всей базе (быстрый полнотекстовый), «шпаргалки»/заметки, вставка переменных/плейсхолдеров в шаблоны фрагментов, экспорт/импорт (в т.ч. из massCode v1 и JSON), а также локальное хранение данных (SQLite/файлы) и синхронизация через облачную папку (Dropbox/OneDrive/Google Drive).",
+  "massCode бесплатен (AGPL-3.0), Windows-сборка massCode-6.5.1-x64-portable.exe (Windows 10/11 x64, портативно; также установщик). Полезен разработчикам и администраторам: все повторяющиеся куски кода/команд (наладить базу, инициализировать сервер, конфиги роутера, запросы к логам) под рукой с мгновенным поиском. Данные хранятся локально (папка massCode в Документах/указанная) — делайте резервные копии/синхронизацию."
+ ],
+ "g": [
+  "Скачайте massCode-6.5.1-x64-portable.exe (или установщик) со страницы релизов GitHub (massCodeIO/massCode) и запустите/установите.",
+  "При первом старте укажите папку для хранения базы (Storage) — по умолчанию в Документах; для синхронизации укажите папку в облаке (OneDrive/Dropbox).",
+  "Создайте папку: «New folder» (например, SQL/Восстановление); внутри — «New snippet»: выберите язык (SQL, Bash, PowerShell, JS...) и вставьте код.",
+  "Добавьте теги фрагменту (#mysql, #бэкап) — они помогут искать; при необходимости используйте шаблоны с переменными ({{db}} — см. настройки).",
+  "Проверьте поиск: Ctrl+K/строка поиска — введите часть текста или тег; найдите фрагмент и скопируйте код (кнопка Copy).",
+  "Настройте редактор/тему и шрифт в Settings; импортируйте существующие сниппеты (Import из JSON) и сделайте экспорт для бэкапа (Export).",
+  "Если обновляетесь с v1 — используйте встроенный конвертер/инструкцию в README; резервную копию папки базы храните отдельно."
+ ],
+ "es": "massCode: code snippets manager with folders, tags, search and an editor (free)",
+ "ef": [
+  "massCode (massCodeIO/massCode) is a free open-source code snippets manager (Electron/TypeScript) for Windows, macOS and Linux: it keeps snippets (SQL queries, regexes, commands, configs, templates) in a folder/subfolder/snippet tree with tags, syntax highlighting, search and a code editor (Monaco/CodeMirror).",
+  "Features: multi-language syntax highlighting and formatting, dark/light themes, nested folders and tags, fast full-text search, cheat sheets/notes, snippet templates with placeholders, export/import (including massCode v1 and JSON), local storage (SQLite/files) and sync via a cloud folder (Dropbox/OneDrive/Google Drive).",
+  "massCode is free (AGPL-3.0), Windows build massCode-6.5.1-x64-portable.exe (Windows 10/11 x64, portable; installer too). Useful for developers and admins: all recurring code/commands (DB setup, server init, router configs, log queries) at hand with instant search. Data is local (Documents/massCode or chosen folder) — back up/sync it."
+ ],
+ "eg": [
+  "Download massCode-6.5.1-x64-portable.exe (or the installer) from GitHub releases (massCodeIO/massCode) and run/install it.",
+  "On first start choose the storage folder (default in Documents); for sync pick a cloud folder (OneDrive/Dropbox).",
+  "Create a folder (New folder, e.g. SQL/Recovery) and inside it New snippet: pick the language (SQL, Bash, PowerShell, JS...) and paste code.",
+  "Add tags (#mysql, #backup) to help searching; use templates with variables if needed ({{db}} — see settings).",
+  "Test search: Ctrl+K/search bar — type text or a tag; copy the snippet with Copy.",
+  "Set editor/theme and font in Settings; import existing snippets (Import from JSON) and export for backup.",
+  "When migrating from v1 use the built-in converter/README; keep a separate backup of the database folder."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также macOS/Linux)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (рекомендуется 512 МБ)",
+  "disk": "200 МБ свободного места + база фрагментов",
+  "extra": "Electron встроен; портативная сборка или установщик (права администратора); облачная папка для синхронизации (по желанию); интернет не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (512 MB recommended)",
+  "diskEn": "200 MB free space + snippets DB",
+  "extraEn": "Electron bundled; portable build or installer (admin rights); cloud folder for sync (optional); no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"457": {
+ "s": "VueTorrent: современный альтернативный веб-интерфейс для qBittorrent (для ПК и телефонов)",
+ "f": [
+  "VueTorrent (VueTorrent/VueTorrent) — бесплатный альтернативный веб-интерфейс (WebUI) с открытым кодом для qBittorrent: он заменяет стандартный скучный WebUI на современный адаптивный интерфейс (Vue.js), удобный на десктопе, планшете и телефоне — с тёмной/светлой темой, карточками торрентов, графиками и быстрыми действиями.",
+  "Возможности: список/детали торрентов (прогресс, скорость, пиры, трекеры, файлы), массовые операции (пауза/удаление/категории/теги), добавление magnet/.torrent, поиск/фильтры, статистика и графики, настройки qBittorrent (лимиты, порты, категории), представление «книги/таблица/постеры» (для медиа), несколько языков интерфейса (включая русский) и PWA-режим.",
+  "VueTorrent бесплатен (GPL-3.0), поставляется как vuetorrent.zip 2.41.0 (распаковать в папку WebUI qBittorrent) и/или отдельная сборка. Работает в любом браузере и на телефоне; Compatible с qBittorrent 4.5+ (проверьте версию в README). Полезен тем, кто управляет загрузками qBittorrent удалённо (через веб-интерфейс/Reverse Proxy) и хочет удобный UI на телефоне. Не является самостоятельным торрент-клиентом — нужен установленный qBittorrent (и доступ к его WebUI)."
+ ],
+ "g": [
+  "Установите и настройте qBittorrent: «Инструменты → Настройки → Веб-интерфейс» — включите «Веб-интерфейс», задайте порт (например, 8080) и логин/пароль.",
+  "Скачайте vuetorrent.zip со страницы релизов GitHub (VueTorrent/VueTorrent) и распакуйте во временную папку.",
+  "В qBittorrent: «Настройки → Веб-интерфейс → Использовать альтернативный WebUI» → выберите папку с распакованными файлами VueTorrent (или скопируйте содержимое в %LOCALAPPDATA%\\qBittorrent\\WebUI).",
+  "Перезапустите qBittorrent (или перезагрузите страницу WebUI): откройте http://localhost:8080 и войдите.",
+  "Проверьте интерфейс: список торрентов, детали, добавление magnet; настройте тему (тёмная/светлая) и язык в настройках VueTorrent.",
+  "Для доступа с телефона укажите адрес http://IP_ПК:8080 в браузере (включите доступ к WebUI в локальной сети и порт в брандмауэре) или используйте PWA «Установить приложение».",
+  "При обновлении qBittorrent проверьте совместимость версии VueTorrent (README); после обновления qBittorrent нужно снова выбрать альтернативный WebUI (если настройка сбросилась)."
+ ],
+ "es": "VueTorrent: modern alternative WebUI for qBittorrent (desktop and mobile)",
+ "ef": [
+  "VueTorrent (VueTorrent/VueTorrent) is a free open-source alternative WebUI for qBittorrent: it replaces the default UI with a modern responsive interface (Vue.js) that works on desktop, tablet and phone — dark/light themes, torrent cards, charts and quick actions.",
+  "Features: torrent list/details (progress, speed, peers, trackers, files), bulk actions (pause/delete/categories/tags), add magnet/.torrent, search/filters, stats and charts, qBittorrent settings (limits, ports, categories), table/book/poster views (for media), multiple UI languages (including Russian) and PWA mode.",
+  "VueTorrent is free (GPL-3.0), ships as vuetorrent.zip 2.41.0 (unpack into the qBittorrent WebUI folder). Works in any browser and on a phone; compatible with qBittorrent 4.5+ (check README). Useful for remote qBittorrent management with a convenient mobile UI. It is not a standalone torrent client — you need qBittorrent installed and its WebUI enabled."
+ ],
+ "eg": [
+  "Install and configure qBittorrent: Tools → Options → Web UI — enable Web UI, set port (e.g. 8080) and login/password.",
+  "Download vuetorrent.zip from GitHub releases (VueTorrent/VueTorrent) and unpack to a temp folder.",
+  "In qBittorrent: Options → Web UI → Use alternative WebUI → pick the unpacked folder (or copy into %LOCALAPPDATA%\\qBittorrent\\WebUI).",
+  "Restart qBittorrent (or reload the WebUI page): open http://localhost:8080 and sign in.",
+  "Check the UI: torrents, details, add magnet; set theme (dark/light) and language in VueTorrent settings.",
+  "For phone access open http://PC_IP:8080 in a browser (allow LAN WebUI access and firewall port) or install as PWA.",
+  "After qBittorrent updates check VueTorrent compatibility (README) and re-select the alternative WebUI if reset."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (WebUI — в любом браузере; сам qBittorrent кроссплатформенный)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "32 МБ (вкладка браузера)",
+  "disk": "30 МБ свободного места",
+  "extra": "Установленный qBittorrent 4.5+ с включённым Web UI (порт/логин); локальный порт 8080 (или ваш); права администратора не требуются; интернет для удалённого доступа/обновлений",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "32 MB (browser tab)",
+  "diskEn": "30 MB free space",
+  "extraEn": "qBittorrent 4.5+ installed with Web UI enabled (port/login); local port 8080 (or yours); no admin rights; internet for remote access/updates"
+ },
+ "shot": {"action": "keep"}
+},
+"458": {
+ "s": "GeZi Downloader: загрузчик файлов из китайских облачных дисков (Quark, UC, Aliyun, Xunlei) с докачкой",
+ "f": [
+  "GeZi Downloader (huaotem-bot/GeZi-downloader) — бесплатный загрузчик с открытым кодом (Go/Desktop) для Windows, который скачивает файлы из китайских облачных хранилищ — Quark, UC, Aliyun Drive, Xunlei и др.: вставьте ссылку на файл/шару — и приложение скачает его на ПК.",
+  "Возможности: многопоточная загрузка и докачка (resume), поддержка больших файлов, пакетная загрузка папок/шары, выбор папки сохранения, отображение скорости/прогресса, а также обход ограничений браузера по размеру/скорости загрузки из облака. Требует cookie/аккаунт облачного сервиса (для приватных файлов) — вводится в настройках приложения (см. README).",
+  "GeZi Downloader бесплатен (открытый код), Windows-сборка GeZi-v2.4.5-win-x64.zip (портативно, Windows 10/11 x64). Полезен пользователям китайских облаков (они часто отдают файлы через браузер медленно и с ограничениями): быстрое скачивание на ПК с докачкой. Требует аккаунта/ссылки облака, интернета и понимания, что контент должен быть легальным; не используйте для обхода платного доступа/авторских прав; интерфейс преимущественно на китайском."
+ ],
+ "g": [
+  "Скачайте GeZi-v2.4.5-win-x64.zip со страницы релизов GitHub (huaotem-bot/GeZi-downloader) и распакуйте в папку (например, C:\\Tools\\GeZi).",
+  "Запустите GeZi.exe; откройте настройки (Settings) и при необходимости укажите cookie/аккаунт облачного сервиса (Quark/UC/Aliyun/Xunlei — см. README по получению cookie из браузера).",
+  "Скопируйте ссылку на файл/шару из облака (в браузере или приложении сервиса) и вставьте её в поле «Ссылка/URL» в GeZi.",
+  "Выберите папку сохранения и число потоков (если настраивается); нажмите «Скачать/Start».",
+  "Следите за прогрессом/скоростью в списке загрузок; при обрыве используйте «Продолжить/Resume» (докачка поддерживается).",
+  "Для папки/нескольких файлов вставьте ссылку на шару — приложение покажет список для выбора.",
+  "При ошибке 403/401 обновите cookie/перевойдите; обновляйте версию (API облаков меняются); скачивайте только легальный контент."
+ ],
+ "es": "GeZi Downloader: downloader for Chinese cloud drives (Quark, UC, Aliyun, Xunlei) with resume",
+ "ef": [
+  "GeZi Downloader (huaotem-bot/GeZi-downloader) is a free open-source (Go/Desktop) downloader for Windows that downloads files from Chinese cloud drives — Quark, UC, Aliyun Drive, Xunlei and others: paste a file/share link and the app downloads it to your PC.",
+  "Features: multi-threaded downloads and resume, large files, batch folders/shares, output folder choice, speed/progress display and bypassing browser limits on cloud download size/speed. Needs a cookie/account of the cloud service (for private files), entered in settings (see README).",
+  "GeZi Downloader is free (open source), Windows build GeZi-v2.4.5-win-x64.zip (portable, Windows 10/11 x64). Useful for Chinese cloud users (browsers are slow/limited): fast PC downloads with resume. Needs a cloud account/link, internet and legal content; the UI is mostly Chinese."
+ ],
+ "eg": [
+  "Download GeZi-v2.4.5-win-x64.zip from GitHub releases (huaotem-bot/GeZi-downloader) and unpack it (e.g. C:\\Tools\\GeZi).",
+  "Run GeZi.exe; open Settings and if needed enter the cloud cookie/account (Quark/UC/Aliyun/Xunlei — see README for getting cookies from the browser).",
+  "Copy a file/share link from the cloud (browser or service app) and paste it into the URL field in GeZi.",
+  "Pick the output folder and thread count (if configurable); press Start/Download.",
+  "Watch progress/speed in the download list; on interruption press Resume (supported).",
+  "For a folder/multiple files paste the share link — the app lists items to select.",
+  "On 403/401 refresh the cookie/re-login; update the version (cloud APIs change); download only legal content."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "128 МБ (рекомендуется 256 МБ)",
+  "disk": "100 МБ + место под загрузки",
+  "extra": "Портативная сборка; аккаунт/cookie облачного сервиса (для приватных файлов); интернет; права администратора не требуются; интерфейс преимущественно китайский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "128 MB (256 MB recommended)",
+  "diskEn": "100 MB + download space",
+  "extraEn": "Portable build; cloud service account/cookie (for private files); internet; no admin rights; mostly Chinese UI"
+ },
+ "shot": {"action": "keep"}
+},
+"459": {
+ "s": "agentgateway: прокси нового поколения для ИИ-агентов и MCP-серверов (маршрутизация, безопасность)",
+ "f": [
+  "agentgateway (agentgateway/agentgateway) — бесплатный open-source «агентный прокси» (Rust, на базе Envoy/LLM-gateway-подхода), позиционируемый как «Next Generation Agentic Proxy for AI Agents and MCP servers»: он стоит между вашими ИИ-агентами/IDE и моделями (OpenAI, Anthropic, Gemini, локальные LLM) и MCP-серверами и управляет трафиком — маршрутизацией, аутентификацией, лимитами и безопасностью.",
+  "Возможности: единая точка доступа к разным LLM-провайдерам (совместимый API), управление MCP-серверами (агрегация инструментов, доступ по политикам), аутентификация/авторизация (API-ключи, OIDC/JWT), rate limiting и квоты, логирование/трассировка запросов (OpenTelemetry), кэширование, guardrails/фильтрация и наблюдаемость; конфигурация декларативная (YAML).",
+  "agentgateway бесплатен (открытый код, лицензия в репозитории), Windows-сборка agentgateway-windows-amd64.exe 1.8.1 (Windows 10/11 x64; также Linux/Docker/Kubernetes). Полезен командам, внедряющим ИИ-агентов и MCP: централизованный контроль, кто и какие инструменты/модели вызывает, квоты и аудит. Требует понимания прокси/API-ключей/конфигов YAML и запуска как службы/в контейнере; для production — HTTPS и корректные политики."
+ ],
+ "g": [
+  "Скачайте agentgateway-windows-amd64.exe со страницы релизов GitHub (agentgateway/agentgateway) и переименуйте в agentgateway.exe (папка например C:\\Tools\\agentgateway).",
+  "Подготовьте конфиг config.yaml (примеры в репозитории/документации): укажите listeners (порт, например 3000), провайдеров моделей (OpenAI/Anthropic/локальные с API-ключами через переменные окружения) и MCP-серверы/маршруты.",
+  "Задайте ключи доступа для клиентов (API keys/OIDC) и политики: какие маршруты/инструменты MCP разрешены, лимиты запросов.",
+  "Запустите: agentgateway.exe -f config.yaml (или с переменными окружения OPENAI_API_KEY и т.п.); в логе появится «listening on :3000».",
+  "Проверьте: curl.exe http://127.0.0.1:3000/v1/models -H \"Authorization: Bearer ВашКлюч\" — список моделей (или эндпоинт из документации).",
+  "Направьте агента/IDE/Cursor на прокси: Base URL http://127.0.0.1:3000 (OpenAI-совместимый) и укажите ключ прокси; для MCP — URL прокси-эндпоинта MCP из документации.",
+  "Проверьте логи/трассировку (OpenTelemetry) и метрики; для продакшн-запуска настройте HTTPS-фронт (Caddy/Nginx), запуск как службы и обновляйтесь через релизы."
+ ],
+ "es": "agentgateway: next-generation agentic proxy for AI agents and MCP servers (routing, security)",
+ "ef": [
+  "agentgateway (agentgateway/agentgateway) is a free open-source «agentic proxy» (Rust), positioned as «Next Generation Agentic Proxy for AI Agents and MCP servers»: it sits between your AI agents/IDE and models (OpenAI, Anthropic, Gemini, local LLMs) and MCP servers, managing traffic — routing, authentication, limits and security.",
+  "Features: one endpoint for multiple LLM providers (compatible API), MCP server management (tool aggregation, policy access), authentication/authorisation (API keys, OIDC/JWT), rate limiting and quotas, request logging/tracing (OpenTelemetry), caching, guardrails/filtering and observability; declarative YAML config.",
+  "agentgateway is free (open source), Windows build agentgateway-windows-amd64.exe 1.8.1 (Windows 10/11 x64; Linux/Docker/Kubernetes too). Useful for teams deploying AI agents and MCP: central control over who calls which tools/models, quotas and audit. Needs proxy/API-key/YAML knowledge and service/container deployment; use HTTPS and proper policies in production."
+ ],
+ "eg": [
+  "Download agentgateway-windows-amd64.exe from GitHub releases (agentgateway/agentgateway), rename to agentgateway.exe (e.g. C:\\Tools\\agentgateway).",
+  "Prepare config.yaml (examples in the repo/docs): listeners (port, e.g. 3000), model providers (OpenAI/Anthropic/local with API keys via env vars) and MCP servers/routes.",
+  "Set client access keys (API keys/OIDC) and policies: allowed routes/MCP tools, rate limits.",
+  "Run: agentgateway.exe -f config.yaml (with env vars like OPENAI_API_KEY); the log shows listening on :3000.",
+  "Test: curl.exe http://127.0.0.1:3000/v1/models -H \"Authorization: Bearer YourKey\" — the model list (or the documented endpoint).",
+  "Point your agent/IDE/Cursor at the proxy: Base URL http://127.0.0.1:3000 (OpenAI-compatible) with the proxy key; for MCP use the proxy MCP endpoint URL from the docs.",
+  "Check logs/traces (OpenTelemetry) and metrics; for production add an HTTPS front (Caddy/Nginx), run as a service and update via releases."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также Linux/Docker/Kubernetes)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ",
+  "disk": "30 МБ свободного места",
+  "extra": "Портативный exe; API-ключи LLM-провайдеров и/или MCP-серверы; конфиг YAML; локальный порт (например, 3000); интернет к провайдерам; права администратора не требуются",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB",
+  "diskEn": "30 MB free space",
+  "extraEn": "Portable exe; LLM provider API keys and/or MCP servers; YAML config; local port (e.g. 3000); internet to providers; no admin rights needed"
+ },
+ "shot": {"action": "keep"}
+},
+"460": {
+ "s": "SharpKeys: переназначение клавиш клавиатуры через реестр Windows (без драйверов)",
+ "f": [
+  "SharpKeys (randyrants/sharpkeys) — бесплатная утилита для Windows, которая переназначает клавиши клавиатуры и мыши на уровне реестра (Scancode Map в HKLM\\SYSTEM\\CurrentControlSet\\Control\\Keyboard Layout): например, поменять местами Caps Lock и Ctrl, сделать Alt вместо Caps Lock, отключить клавишу Windows или переназначить любую клавишу.",
+  "Программа показывает список текущих переназначений, позволяет добавить новое («Add» → нажмите исходную клавишу → выберите целевую, в т.ч. «Turn Key Off»), записать изменения в реестр («Write to Registry») и применить после перезагрузки/выхода из системы. Изменения системные (действуют для всех пользователей и во всех приложениях) и сохраняются до отмены.",
+  "SharpKeys бесплатен (открытая лицензия, open source), Windows-сборка sharpkeys394.msi 3.9.4 (Windows 7–11 x64/x86). Полезен владельцам «неудобных» клавиатур (LT/блокноты, Mac-раскладки), геймерам и тем, кто хочет Ctrl вместо Caps Lock или отключить случайные нажатия. Требует прав администратора для записи в реестр и перезагрузки; для отмены удалите переназначение и снова «Write to Registry» (или восстановите точку); физическую раскладку/язык клавиатуры утилита не меняет."
+ ],
+ "g": [
+  "Скачайте sharpkeys394.msi со страницы релизов GitHub (randyrants/sharpkeys) и установите; создайте точку восстановления на всякий случай.",
+  "Запустите SharpKeys от имени администратора.",
+  "Нажмите «Add»: в окне «Press a key» нажмите исходную клавишу (например, Caps Lock) или выберите из списка справа.",
+  "В списке «Map this key to» выберите целевую клавишу (например, Left Ctrl) или «Turn Key Off» (отключить); нажмите «OK».",
+  "Убедитесь, что строка появилась в списке; повторите для других клавиш (например, Alt ↔ Win).",
+  "Нажмите «Write to Registry» и подтвердите; затем выйдите из системы/перезагрузитесь, чтобы Windows применила изменения.",
+  "Проверьте: нажмите переназначенную клавишу в Блокноте/Браузере; для отмены удалите строку (Delete) → «Write to Registry» → перезагрузка."
+ ],
+ "es": "SharpKeys: keyboard key remapping via the Windows registry (no drivers)",
+ "ef": [
+  "SharpKeys (randyrants/sharpkeys) is a free Windows utility that remaps keyboard and mouse keys at the registry level (Scancode Map in HKLM\\SYSTEM\\CurrentControlSet\\Control\\Keyboard Layout): e.g. swap Caps Lock and Ctrl, make Alt instead of Caps Lock, disable the Windows key or remap any key.",
+  "It lists current mappings, lets you add a new one (Add → press the source key → pick the target, including Turn Key Off), write changes to the registry (Write to Registry) and apply after a reboot/sign-out. Changes are system-wide (all users/apps) until reverted.",
+  "SharpKeys is free (open source), Windows build sharpkeys394.msi 3.9.4 (Windows 7–11 x64/x86). Useful for awkward keyboard layouts, Mac-style keyboards, gamers and anyone wanting Ctrl instead of Caps Lock. Needs admin rights to write the registry and a reboot; to revert delete the mapping and Write to Registry again. It does not change the keyboard layout/language."
+ ],
+ "eg": [
+  "Download sharpkeys394.msi from GitHub releases (randyrants/sharpkeys) and install it; create a restore point just in case.",
+  "Launch SharpKeys as administrator.",
+  "Press Add: in the Press a key dialog press the source key (e.g. Caps Lock) or select it from the list on the right.",
+  "In Map this key to choose the target key (e.g. Left Ctrl) or Turn Key Off; press OK.",
+  "Make sure the row appears in the list; repeat for other keys (e.g. Alt ↔ Win).",
+  "Press Write to Registry and confirm; then sign out/reboot so Windows applies the changes.",
+  "Test the remapped key in Notepad/a browser; to revert delete the row (Delete) → Write to Registry → reboot."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "32 МБ",
+  "disk": "10 МБ свободного места",
+  "extra": "Права администратора для записи в реестр; перезагрузка/выход из системы для применения; точка восстановления (желательно); интернет не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "32 MB",
+  "diskEn": "10 MB free space",
+  "extraEn": "Admin rights to write the registry; reboot/sign-out to apply; restore point (recommended); no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"461": {
+ "s": "OpenShot: бесплатный видеоредактор с открытым кодом (многодорожечный таймлайн, ключевые кадры, эффекты)",
+ "f": [
+  "OpenShot (OpenShot/openshot-qt) — бесплатный видеоредактор с открытым кодом (Python/Qt + MLT/FFmpeg) для Windows, macOS и Linux: многодорожечный таймлайн с перетаскиванием клипов, обрезка/разрезание, переходы, эффекты и ключевые кадры анимации, титры, а также поддержка огромного числа форматов через FFmpeg.",
+  "Возможности: неограниченное число дорожек, изменение размера/скорости/направления клипов, наложение видео/аудио, встроенные эффекты (цветокоррекция, хромакей, размытие, лучи и др.), 3D-титры/анимация заголовков, ключевые кадры (анимация положения/масштаба/прозрачности), экспорт в MP4/WebM/MOV и пресеты для YouTube/устройств, а также «Title Editor» и аудиомикшер.",
+  "OpenShot бесплатен (GPL-3.0), Windows-сборка OpenShot-v4.3.0-x86_64.exe (Windows 10/11 x64; есть x86-версия), Linux/macOS. Полезен начинающим и средним пользователям для монтажа роликов, презентаций, обучающих видео, нарезки/склейки без платных редакторов. Требует ресурсов (CPU/GPU/RAM) для рендеринга; на слабых ПК работа может быть медленной, а сложные проекты — требовательными; FFmpeg (рендеринг) в комплекте."
+ ],
+ "g": [
+  "Скачайте OpenShot-v4.3.0-x86_64.exe со страницы релизов GitHub (OpenShot/openshot-qt) и установите.",
+  "Запустите OpenShot; при первом старте настройте профиль проекта (разрешение/частота кадров — «Environment/Profiles», например 1920x1080 30fps).",
+  "Импортируйте видео: «File → Import Files» (или перетащите файлы) — клипы появятся в панели «Project Files».",
+  "Перетащите клип на таймлайн; обрежьте (перетаскивание краёв/«Razor»), разделите (нож/разрез в позиции курсора), выстройте клипы по порядку на дорожках.",
+  "Добавьте переходы: перетащите «Transitions» (Fade/Cross-fade) между клипами; эффекты — вкладка «Effects» (например, «Blur», «Chroma Key», «Color Adjustment»).",
+  "Титры: «Title → New Title» (выберите шаблон/текст) — перетащите на верхнюю дорожку; анимация — ключевые кадры (правый клик по клипу → «Properties», иконка ключа).",
+  "Экспорт: «File → Export Video» → формат MP4 (H.264), профиль (YouTube 1080p), папка; нажмите «Export» и дождитесь окончания (прогресс в окне); проверьте готовый файл."
+ ],
+ "es": "OpenShot: free open-source video editor (multi-track timeline, keyframes, effects)",
+ "ef": [
+  "OpenShot (OpenShot/openshot-qt) is a free open-source video editor (Python/Qt + MLT/FFmpeg) for Windows, macOS and Linux: drag-and-drop multi-track timeline, trimming/splitting, transitions, effects and keyframes, titles and huge format support via FFmpeg.",
+  "Features: unlimited tracks, resizing/speed/direction of clips, video/audio layering, built-in effects (colour correction, chroma key, blur, rays etc.), 3D titles/animated headers, keyframes (position/scale/opacity), export to MP4/WebM/MOV with YouTube/device presets, Title Editor and audio mixer.",
+  "OpenShot is free (GPL-3.0), Windows build OpenShot-v4.3.0-x86_64.exe (Windows 10/11 x64; x86 build too), Linux/macOS. Useful for beginner/intermediate editing: videos, presentations, tutorials, cutting/joining without paid editors. Needs CPU/GPU/RAM for rendering; complex projects can be heavy; FFmpeg bundled."
+ ],
+ "eg": [
+  "Download OpenShot-v4.3.0-x86_64.exe from GitHub releases (OpenShot/openshot-qt) and install it.",
+  "Launch OpenShot; set the project profile (resolution/fps — Environment/Profiles, e.g. 1920x1080 30fps).",
+  "Import video: File → Import Files (or drag files) — clips appear in Project Files.",
+  "Drag a clip to the timeline; trim (drag edges/Razor), split (cut at playhead) and arrange clips across tracks.",
+  "Add transitions (drag Fade/Cross-fade between clips); effects via the Effects tab (Blur, Chroma Key, Color Adjustment).",
+  "Titles: Title → New Title (template/text) — drag onto the top track; animate with keyframes (right-click clip → Properties → key icon).",
+  "Export: File → Export Video → MP4 (H.264), profile (YouTube 1080p), folder; press Export and wait; check the output file."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также Linux/macOS)",
+  "bit": "x64/x86",
+  "cpu": "4-ядерный 2 ГГц+ (рендеринг H.264 нагружает CPU)",
+  "ram": "4 ГБ (рекомендуется 8 ГБ для 1080p/4K)",
+  "disk": "1 ГБ свободного места + место под проекты/экспорт",
+  "extra": "FFmpeg/MLT и Python в комплекте; GPU с OpenGL 2.1+ (аппаратное ускорение); права администратора для установки; интернет не требуется",
+  "cpuEn": "Quad-core 2 GHz+ (H.264 rendering loads CPU)",
+  "ramEn": "4 GB (8 GB recommended for 1080p/4K)",
+  "diskEn": "1 GB free space + project/export space",
+  "extraEn": "FFmpeg/MLT and Python bundled; GPU with OpenGL 2.1+ (HW acceleration); admin rights for setup; no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"462": {
+ "s": "Lorien: бесконечный холст для рисования и заметок (бесконечное полотно, Windows/Linux/macOS)",
+ "f": [
+  "Lorien (mbrlabs/Lorien) — бесплатное приложение с открытым кодом (Godot Engine) для рисования и ведения заметок на бесконечном холсте (infinite canvas): можно рисовать/писать как на неограниченном листе, свободно перемещаться и масштабироваться, без привязки к формату страницы.",
+  "Возможности: бесконечное полотно с панорамированием/зумом, перья разной толщины/цвета, ластик, инструмент выделения/перемещения штрихов, отмена/повтор, сетка/фон, сохранение/загрузка проектов, экспорт в PNG и минималистичный интерфейс (для графических планшетов/стилусов и мыши). Подходит для скетчей, схем, заметок, планирования.",
+  "Lorien бесплатен (MIT), Windows-сборка Lorien_v0.6.0_Windows.zip (портативно, Windows 10/11 x64; также Linux/macOS). Полезен для быстрых зарисовок/схем (например, нарисовать схему проводки/разъёмов, ход ремонта) без сложных инструментов: холст не заканчивается, всё сохраняется в проект. Требует Godot Runtime (в комплекте/исполняемый файл); для рисования удобен планшет, но работает и мышь; проект развивается — проверяйте актуальную версию."
+ ],
+ "g": [
+  "Скачайте Lorien_v0.6.0_Windows.zip со страницы релизов GitHub (mbrlabs/Lorien) и распакуйте в папку (например, C:\\Tools\\Lorien).",
+  "Запустите Lorien.exe; откроется пустой бесконечный холст.",
+  "Выберите перо (Pen) и цвет/толщину в панели инструментов; рисуйте мышью или стилусом (планшет настраивается в системе).",
+  "Перемещайтесь по холсту: Space+перетаскивание или средняя кнопка мыши/инструмент Pan; масштаб — колесо мыши/Ctrl+колесо.",
+  "Ластик (Eraser) — стирайте штрихи; выделение (Select) — перемещайте/удаляйте группы; Ctrl+Z/Ctrl+Y — отмена/повтор.",
+  "Сохраните проект: «File → Save» (.lorien); экспорт: «File → Export → PNG» для картинки/вставки в документ.",
+  "Настройте сетку/фон (Settings/View) и горячие клавиши; для больших рисунков сохраните несколько снимков/экспорт."
+ ],
+ "es": "Lorien: infinite canvas for drawing and notes (Windows/Linux/macOS)",
+ "ef": [
+  "Lorien (mbrlabs/Lorien) is a free open-source app (Godot Engine) for drawing and taking notes on an infinite canvas: draw/write as on an endless sheet, freely pan and zoom without page bounds.",
+  "Features: infinite canvas with pan/zoom, pens of different width/colour, eraser, selection/move strokes, undo/redo, grid/background, project save/load, PNG export and a minimalist UI (for graphic tablets/stylus and mouse). Good for sketches, diagrams, notes, planning.",
+  "Lorien is free (MIT), Windows build Lorien_v0.6.0_Windows.zip (portable, Windows 10/11 x64; Linux/macOS too). Useful for quick sketches/diagrams (e.g. wiring/connector schemes) without complex tools: the canvas never ends, everything is saved in a project. Godot runtime is included; a tablet helps, but a mouse works too; check the current version."
+ ],
+ "eg": [
+  "Download Lorien_v0.6.0_Windows.zip from GitHub releases (mbrlabs/Lorien) and unpack it (e.g. C:\\Tools\\Lorien).",
+  "Run Lorien.exe; an empty infinite canvas opens.",
+  "Pick the Pen and colour/width in the toolbar; draw with the mouse or stylus.",
+  "Pan: Space+drag or middle mouse button/Pan tool; zoom with the mouse wheel/Ctrl+wheel.",
+  "Eraser — remove strokes; Select — move/delete groups; Ctrl+Z/Ctrl+Y — undo/redo.",
+  "Save the project: File → Save (.lorien); export: File → Export → PNG.",
+  "Set grid/background (Settings/View) and hotkeys; save snapshots/exports for big drawings."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также Linux/macOS)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (рекомендуется 512 МБ)",
+  "disk": "100 МБ свободного места",
+  "extra": "Портативная сборка (Godot runtime в комплекте); GPU с OpenGL 3.3/Vulkan; графический планшет (опционально); права администратора не требуются; интернет не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (512 MB recommended)",
+  "diskEn": "100 MB free space",
+  "extraEn": "Portable build (Godot runtime bundled); GPU with OpenGL 3.3/Vulkan; graphics tablet (optional); no admin rights; no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"463": {
+ "s": "noMeiryoUI: смена системного шрифта Windows (меню, заголовки, подписи, значки)",
+ "f": [
+  "noMeiryoUI (Tatsu-syo/noMeiryoUI) — бесплатная утилита для Windows, которая меняет системные шрифты интерфейса без правки реестра вручную: шрифт заголовков окон, меню, подписей/сообщений, значков рабочего стола, панели задач и других элементов. Особенно полезна в японской Windows, где по умолчанию стоит Meiryo, но работает на любой локализации, включая русскую.",
+  "Программа показывает список элементов интерфейса с текущими шрифтами и позволяет выбрать для каждого семейство/начертание/размер (например, Segoe UI, Tahoma, Verdana), а затем применить («Set all fonts»/«Apply») — изменения вступают в силу после перезапуска Проводника/выхода из системы. Есть «Select all», «Save/Load settings» (профили шрифтов), сброс к значениям по умолчанию и настройки для разных элементов (Title bar, Menu, Message box, Tooltip, Icon, Status...).",
+  "noMeiryoUI бесплатен (лицензия открытая — см. репозиторий), Windows-сборка noMeiryoUI3.5.2setup.exe (Windows 7–11 x64/x86). Полезен тем, кому не нравится стандартный системный шрифт (например, хочется крупнее/контрастнее или заменить Meiryo на другой): быстро и безопасно сменить шрифты в Windows 10/11 (часть элементов Windows 11 ограничена новым UI). Требует прав администратора и перезапуска Проводника; перед изменениями создайте точку восстановления, а для отката используйте «Reset»/«Все по умолчанию»."
+ ],
+ "g": [
+  "Создайте точку восстановления системы (на всякий случай).",
+  "Скачайте noMeiryoUI3.5.2setup.exe со страницы релизов GitHub (Tatsu-syo/noMeiryoUI) и установите/запустите от имени администратора.",
+  "В главном окне посмотрите список элементов (Title bar, Menu, Message box, Tooltip, Icon/Status...) с текущими шрифтами.",
+  "Выберите элемент (или «Select all»), нажмите кнопку выбора шрифта — укажите семейство (Segoe UI/Tahoma/Verdana...), начертание и размер (например, 9–11 pt).",
+  "Примените: «Set all fonts» или кнопка «Set» для выбранного; подтвердите.",
+  "Выйдите из системы/перезагрузитесь (или перезапустите explorer.exe), чтобы изменения применились — проверьте окна/меню/значки.",
+  "Сохраните настройки в файл («Save settings») для переноса; для отката нажмите «Reset/Все по умолчанию» и снова перезапустите Проводник."
+ ],
+ "es": "noMeiryoUI: change Windows system fonts (menus, title bars, captions, icons)",
+ "ef": [
+  "noMeiryoUI (Tatsu-syo/noMeiryoUI) is a free Windows utility that changes system UI fonts without manual registry editing: window title font, menus, message/caption text, desktop icons, taskbar and other elements. Especially useful on Japanese Windows (Meiryo default) but works on any locale, including Russian.",
+  "It lists UI elements with current fonts and lets you pick family/style/size for each (e.g. Segoe UI, Tahoma, Verdana), then apply (Set all fonts/Apply) — changes apply after Explorer restart/sign-out. There are Select all, Save/Load settings (font profiles), reset to defaults and per-element options (Title bar, Menu, Message box, Tooltip, Icon, Status...).",
+  "noMeiryoUI is free (open-source licence — see repo), Windows build noMeiryoUI3.5.2setup.exe (Windows 7–11 x64/x86). Useful for anyone who dislikes the default system font (or wants bigger/clearer text): quickly and safely change fonts in Windows 10/11 (some Windows 11 elements are limited by the new UI). Needs admin rights and Explorer restart; make a restore point; use Reset to revert."
+ ],
+ "eg": [
+  "Create a System Restore Point just in case.",
+  "Download noMeiryoUI3.5.2setup.exe from GitHub releases (Tatsu-syo/noMeiryoUI) and install/run it as administrator.",
+  "In the main window review the element list (Title bar, Menu, Message box, Tooltip, Icon/Status...) with current fonts.",
+  "Select an element (or Select all), press the font button — choose family (Segoe UI/Tahoma/Verdana...), style and size (e.g. 9–11 pt).",
+  "Apply: Set all fonts or Set for the selection; confirm.",
+  "Sign out/reboot (or restart explorer.exe) to apply — check windows/menus/icons.",
+  "Save settings to a file (Save settings) for transfer; to revert press Reset/defaults and restart Explorer."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "32 МБ",
+  "disk": "10 МБ свободного места",
+  "extra": "Права администратора; перезапуск Проводника/выход из системы для применения; точка восстановления (желательно); интернет не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "32 MB",
+  "diskEn": "10 MB free space",
+  "extraEn": "Admin rights; Explorer restart/sign-out to apply; restore point (recommended); no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"464": {
+ "s": "FunClip: ИИ-нарезка видео по тексту с распознаванием речи (FunASR) и субтитрами",
+ "f": [
+  "FunClip (modelscope/FunClip) — бесплатный инструмент с открытым кодом (Python, ModelScope) для интеллектуальной нарезки видео: он распознаёт речь (ASR на базе FunASR — Paraformer и др.), формирует текст с таймкодами, затем автоматически или вручную выделяет фрагменты по словам/предложениям и вырезает клипы (с опциональными субтитрами).",
+  "Возможности: транскрибация видео/аудио (китайский/английский и др. языки через модели FunASR), редактор сегментов по тексту (выбор фраз → резка), «LLM-нарезка» (подключение локальной/облачной LLM для автоматического выбора интересных фрагментов по промпту), вжигание субтитров, пакетная резка, а также веб-интерфейс Gradio (FunClip GUI) и CLI/Python API. Работает офлайн после загрузки моделей.",
+  "FunClip бесплатен (открытый код), распространяется как FunClip-2.3.1.zip (2.3.1) — Python-проект: запускается через pip/uv после установки зависимостей (Python 3.10+, PyTorch, FFmpeg, модели FunASR; есть Docker). Требует мощного железа для ASR: GPU NVIDIA с CUDA (8 ГБ+ VRAM) желателен, на CPU медленно; загрузка моделей с ModelScope/HuggingFace (несколько ГБ). Полезен контент-мейкерам/монтажёрам для быстрой нарезки подкастов/лекций/интервью: выделили фразы в тексте — получили клипы. Требует технической подготовки (Python/терминал)."
+ ],
+ "g": [
+  "Установите Python 3.10–3.11, Git и FFmpeg (добавьте FFmpeg в PATH); для GPU — CUDA-совместимые драйверы и PyTorch с CUDA.",
+  "Скачайте FunClip-2.3.1.zip со страницы релизов GitHub (modelscope/FunClip) и распакуйте в папку (например, C:\\FunClip).",
+  "В терминале: cd C:\\FunClip; создайте окружение: python -m venv .venv && .venv\\Scripts\\activate; установите зависимости: pip install -r requirements.txt (при необходимости — torch с CUDA по инструкции README).",
+  "Запустите веб-интерфейс: python funclip/launch.py (или funclip_app.py по README) — в терминале появится локальный адрес (обычно http://127.0.0.1:7860).",
+  "Откройте адрес в браузере; вставьте URL видео или загрузите файл; выберите модель ASR (например, paraformer) и язык; нажмите «ASR/Распознать» — появится текст с таймкодами.",
+  "Выделите нужные фразы в тексте (или введите фразы/ключевые слова), при желании включите LLM-режим (укажите endpoint/ключ); нажмите «Нарезать/Clip» — клипы сохранятся в папку output.",
+  "Проверьте клипы/субтитры в папке output (путь указан в логе); при ошибках моделей проверьте сеть до ModelScope/HuggingFace, версии Torch/CUDA и свободное место (10+ ГБ)."
+ ],
+ "es": "FunClip: AI video clipping by text with speech recognition (FunASR) and subtitles",
+ "ef": [
+  "FunClip (modelscope/FunClip) is a free open-source (Python, ModelScope) tool for intelligent video clipping: it recognises speech (ASR via FunASR — Paraformer etc.), builds a timestamped transcript and then auto/manually selects fragments by words/sentences and cuts clips (optionally with subtitles).",
+  "Features: transcription of video/audio (Chinese/English etc. via FunASR models), a text-segment editor (select phrases → cut), LLM clipping (local/cloud LLM to pick interesting fragments by prompt), subtitle burn-in, batch cutting, a Gradio web UI and CLI/Python API. Runs offline after model downloads.",
+  "FunClip is free (open source), distributed as FunClip-2.3.1.zip (2.3.1) — a Python project run via pip/uv (Python 3.10+, PyTorch, FFmpeg, FunASR models; Docker available). Needs strong hardware for ASR: NVIDIA CUDA GPU (8+ GB VRAM) preferred, CPU is slow; 10+ GB disk for models. Useful for content makers to clip podcasts/lectures/interviews from text. Requires technical setup (Python/terminal)."
+ ],
+ "eg": [
+  "Install Python 3.10–3.11, Git and FFmpeg (add FFmpeg to PATH); for GPU — CUDA drivers and PyTorch with CUDA.",
+  "Download FunClip-2.3.1.zip from GitHub releases (modelscope/FunClip) and unpack it (e.g. C:\\FunClip).",
+  "In a terminal: cd C:\\FunClip; python -m venv .venv && .venv\\Scripts\\activate; pip install -r requirements.txt (install CUDA torch per README if needed).",
+  "Start the web UI: python funclip/launch.py (or funclip_app.py per README) — the local address appears (usually http://127.0.0.1:7860).",
+  "Open the address; paste a video URL or upload a file; choose the ASR model (e.g. paraformer) and language; press ASR — the timestamped text appears.",
+  "Select the needed phrases (or enter phrases/keywords), optionally enable LLM mode (endpoint/key); press Clip — clips are saved to output.",
+  "Check clips/subtitles in the output folder (path in the log); on model errors check ModelScope/HuggingFace access, Torch/CUDA versions and disk (10+ GB)."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также Linux; есть Docker)",
+  "bit": "x64",
+  "cpu": "4-ядерный 2,5 ГГц+ (CPU-режим ASR медленный; рекомендуется NVIDIA GPU + CUDA)",
+  "ram": "8 ГБ (рекомендуется 16 ГБ)",
+  "disk": "10+ ГБ свободного места (Python-окружение, PyTorch, модели FunASR)",
+  "extra": "Python 3.10+ и pip; Git; FFmpeg в PATH; NVIDIA GPU с CUDA 8+ ГБ VRAM (желательно); интернет для установки зависимостей и моделей; права администратора не обязательны (но нужны для установки Python/FFmpeg)",
+  "cpuEn": "Quad-core 2.5 GHz+ (CPU ASR is slow; NVIDIA GPU + CUDA recommended)",
+  "ramEn": "8 GB (16 GB recommended)",
+  "diskEn": "10+ GB free space (Python env, PyTorch, FunASR models)",
+  "extraEn": "Python 3.10+ and pip; Git; FFmpeg in PATH; NVIDIA CUDA GPU with 8+ GB VRAM (preferred); internet for deps/models; admin rights not mandatory (needed to install Python/FFmpeg)"
+ },
+ "shot": {"action": "keep"}
+},
+"465": {
+ "s": "Aeri (ytm-rs): лёгкий клиент YouTube Music на Rust (без Electron, с медиатекой и треями)",
+ "f": [
+  "Aeri / ytm-rs (grapedjuice/aeri) — бесплатный клиент YouTube Music с открытым кодом (Rust/Tauri), лёгкий и быстрый: он позволяет слушать YouTube Music (поиск, плейлисты, альбомы, медиатеку вашего аккаунта Google) в нативном окне без тяжёлого браузера/Electron, с медиа-клавишами, уведомлениями и интеграцией в трей.",
+  "Возможности: вход в аккаунт Google/YouTube Music (для синхронизации плейлистов/подписок), поиск треков/исполнителей, воспроизведение с качеством YouTube Music, управление из системного трея/медиа-клавиш, уведомления о треках, тёмная тема, мини-плеер, а также низкое потребление памяти (Tauri/WebView2).",
+  "Aeri бесплатен (открытый код), Windows-сборка ytm-rs-setup-0.5.0.exe (Windows 10/11 x64; также Linux/macOS). Полезен тем, кто слушает YouTube Music и хочет лёгкий клиент без Chrome: быстрый запуск, малый расход RAM, поддержка медиа-клавиш. Требует аккаунт Google (для своей медиатеки) и интернет; проект молодой — возможны ограничения (реклама/офлайн/функции считаются по README), а неофициальный клиент должен соблюдать условия YouTube/Google."
+ ],
+ "g": [
+  "Скачайте ytm-rs-setup-0.5.0.exe со страницы релизов GitHub (grapedjuice/aeri) и установите.",
+  "Запустите Aeri; при первом старте нажмите «Sign in/Войти в Google» — откроется окно авторизации; выберите аккаунт и разрешите доступ (для вашей медиатеки).",
+  "После входа откроется медиатека: плейлисты, альбомы, исполнители; для поиска используйте строку поиска вверху.",
+  "Нажмите на трек/альбом для воспроизведения; управление — внизу окна (play/pause/next) или медиа-клавишами клавиатуры.",
+  "Включите «Close to tray/Трей» в настройках, чтобы окно сворачивалось в трей и управлялось значком; проверьте уведомления о треках.",
+  "Настройте тему/качество звука в Settings; при желании — мини-плеер и горячие клавиши.",
+  "При проблемах со входом/воспроизведением обновитесь до нового релиза (WebView2 должен быть установлен) и проверьте доступ к YouTube Music в вашем регионе."
+ ],
+ "es": "Aeri (ytm-rs): lightweight YouTube Music client in Rust (no Electron, library and tray)",
+ "ef": [
+  "Aeri / ytm-rs (grapedjuice/aeri) is a free open-source YouTube Music client (Rust/Tauri), light and fast: listen to YouTube Music (search, playlists, albums, your Google account library) in a native window without a heavy browser/Electron, with media keys, notifications and tray integration.",
+  "Features: Google/YouTube Music sign-in (playlists/subscriptions sync), search of tracks/artists, YouTube Music quality playback, tray/media-key control, track notifications, dark theme, mini player and low memory use (Tauri/WebView2).",
+  "Aeri is free (open source), Windows build ytm-rs-setup-0.5.0.exe (Windows 10/11 x64; Linux/macOS too). Useful for YouTube Music listeners wanting a light client without Chrome: fast start, small RAM, media keys. Needs a Google account and internet; a young project — check README for limits; an unofficial client must respect YouTube/Google terms."
+ ],
+ "eg": [
+  "Download ytm-rs-setup-0.5.0.exe from GitHub releases (grapedjuice/aeri) and install it.",
+  "Launch Aeri; press Sign in — a Google auth window opens; pick the account and grant access.",
+  "Your library opens: playlists, albums, artists; use the search bar at the top for search.",
+  "Click a track/album to play; controls are at the bottom or via keyboard media keys.",
+  "Enable Close to tray in settings so the window minimises to the tray; check track notifications.",
+  "Set theme/audio quality in Settings; optionally the mini player and hotkeys.",
+  "On sign-in/playback issues update to a new release (WebView2 required) and check YouTube Music availability in your region."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также Linux/macOS)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "100 МБ (рекомендуется 256 МБ)",
+  "disk": "50 МБ свободного места",
+  "extra": "WebView2 Runtime (в Windows 11/установщике); аккаунт Google/YouTube Music; интернет; права администратора для установки; аудиоустройство Windows",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "100 MB (256 MB recommended)",
+  "diskEn": "50 MB free space",
+  "extraEn": "WebView2 Runtime (Win11/installer); Google/YouTube Music account; internet; admin rights for setup; Windows audio device"
+ },
+ "shot": {"action": "keep"}
+},
+"466": {
+ "s": "MyDouyin: нативный клиент Douyin и коротких сериалов для Windows (Go, без Electron)",
+ "f": [
+  "MyDouyin (margbug01/MyDouyin) — бесплатный нативный клиент с открытым кодом (Go) для просмотра Douyin (китайская версия TikTok) и коротких сериалов (хунго/дуаньцзюй) на Windows: приложение запускает ленту/поиск видео и сериалов в отдельном окне, используя системный WebView/нативные компоненты без тяжёлого Electron.",
+  "Возможности: просмотр ленты Douyin/роликов, поиск по видео/пользователям/сериалам, вертикальное видео (как в приложении), вход в аккаунт (через встроенный браузер/QR), а также раздел коротких сериалов с эпизодами и историей просмотра. Интерфейс минималистичный и рассчитан на большой экран ПК.",
+  "MyDouyin бесплатен (открытый код), Windows-сборка mydouyin-setup-0.3.40-amd64.exe (Windows 10/11 x64). Полезен тем, кто смотрит Douyin/короткие сериалы на ПК: лёгкий клиент вместо эмулятора Android. Требует интернет и аккаунт Douyin (для ленты/подписок — по региону), интерфейс на китайском; часть контента может быть недоступна по геолокации; соблюдайте условия сервиса и авторские права."
+ ],
+ "g": [
+  "Скачайте mydouyin-setup-0.3.40-amd64.exe со страницы релизов GitHub (margbug01/MyDouyin) и установите.",
+  "Запустите MyDouyin; при первом старте при необходимости войдите в аккаунт Douyin (QR-код в окне входа/встроенный браузер).",
+  "На главной странице откройте ленту/рекомендации роликов — видео начнут воспроизводиться.",
+  "Для поиска введите запрос (название/пользователь/сериал) в строку поиска; откройте результат.",
+  "Откройте раздел коротких сериалов, выберите сериал и эпизод для просмотра; история сохраняется.",
+  "Настройте качество/окно (на весь экран) и автозапуск в настройках; используйте колесо/клавиши для управления.",
+  "Если контент не загружается — проверьте сеть/регион (часть Douyin недоступна из-за пределов Китая) и обновитесь до последней версии; соблюдайте правила сервиса."
+ ],
+ "es": "MyDouyin: native Douyin and short-drama client for Windows (Go, no Electron)",
+ "ef": [
+  "MyDouyin (margbug01/MyDouyin) is a free open-source native Go client for watching Douyin (the Chinese TikTok) and short dramas (hongguo/duanju) on Windows: it opens the video/series feed in a separate window using the system WebView/native components, without heavy Electron.",
+  "Features: Douyin feed/short videos, search for videos/users/series, vertical video like the mobile app, account login (embedded browser/QR) and a short-drama section with episodes and watch history. The minimalist UI is designed for a big screen.",
+  "MyDouyin is free (open source), Windows build mydouyin-setup-0.3.40-amd64.exe (Windows 10/11 x64). Useful for watching Douyin/short dramas on a PC: a light client instead of an Android emulator. Needs internet and a Douyin account (by region); the UI is Chinese; some content is geo-restricted; follow service terms and copyright."
+ ],
+ "eg": [
+  "Download mydouyin-setup-0.3.40-amd64.exe from GitHub releases (margbug01/MyDouyin) and install it.",
+  "Launch MyDouyin; if needed sign in to Douyin (QR code in the login window/embedded browser).",
+  "On the home page open the feed/recommendations — videos start playing.",
+  "For search type a query (title/user/series) into the search bar; open a result.",
+  "Open the short-drama section, pick a series and an episode; history is kept.",
+  "Set quality/window (full screen) and autostart in settings.",
+  "If content fails to load, check network/region (some Douyin content is unavailable outside China) and update to the latest version; follow service rules."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый (GPU-декодирование рекомендуется)",
+  "ram": "256 МБ (рекомендуется 512 МБ)",
+  "disk": "150 МБ свободного места",
+  "extra": "WebView2 Runtime (в Windows 11/установщике); аккаунт Douyin (по желанию); интернет; GPU/DirectX для видео; права администратора для установки",
+  "cpuEn": "Any x86-compatible (GPU decoding recommended)",
+  "ramEn": "256 MB (512 MB recommended)",
+  "diskEn": "150 MB free space",
+  "extraEn": "WebView2 Runtime (Win11/installer); Douyin account (optional); internet; GPU/DirectX for video; admin rights for setup"
+ },
+ "shot": {"action": "keep"}
+},
+"467": {
+ "s": "Gow (Gnu On Windows): набор Unix-утилит (bash, ls, grep, sed, awk и ~130 других) для Windows",
+ "f": [
+  "Gow (bmatzelle/gow) — бесплатный набор около 130 популярных Unix-команд для Windows, скомпилированных нативно (без Cygwin/MSYS): bash, ls, cat, grep, sed, awk, find, xargs, tar, gzip, curl, wget, ssh, vim, nano, make, patch, ps, kill и др. Устанавливается как обычный exe и добавляет инструменты в PATH.",
+  "Главное преимущество — лёгкость и нативность: утилиты работают напрямую из cmd/PowerShell без эмуляционного слоя, запускаются мгновенно, а Gow-команды можно использовать в bat-скриптах и в Проводнике (контекстное меню «Open Gow Here»/интеграция). В комплекте bash-шелл, GNU-утилиты (coreutils), grep/sed/awk, архиваторы, ssh/scp, редакторы, а также инструменты разработчика (make/patch).",
+  "Gow бесплатен (GPL/BSD и др. открытые лицензии), Windows-сборка Gow-0.8.0.exe (Windows 7–11 x64/x86). Полезен администраторам и разработчикам, которым нужны привычные Unix-команды (grep/awk/sed/find/curl/ssh/tar) в cmd/PowerShell без установки Git Bash/Cygwin/WSL: особенно удобно для скриптов и быстрого поиска по файлам. Последняя версия 0.8.0 давняя — часть утилит старовата (например, старый curl/ssh); для современных инструментов можно сочетать с Git for Windows/WSL."
+ ],
+ "g": [
+  "Скачайте Gow-0.8.0.exe со страницы релизов GitHub (bmatzelle/gow) и установите (он добавит C:\\Program Files (x86)\\Gow\\bin в PATH).",
+  "Откройте новый терминал cmd/PowerShell и проверьте: gow --version или ls --version (в PowerShell команды доступны как ls/grep/sed/awk/curl).",
+  "Проверьте набор: ls -la, grep -i текст файл, sed -e 's/a/b/g', awk '{print $1}', tar -czf archive.tar.gz папка, curl -I https://example.com.",
+  "Для bash-скриптов: запустите bash в окне cmd/PowerShell (Gow bash) — доступны sh-синтаксис и Unix-утилиты.",
+  "В Проводнике правый клик по папке → «Gow»/«Open Gow Here» (если интеграция установлена) — откроется терминал с Gow в текущей папке.",
+  "Используйте команды в .bat/.cmd: например, \"%ProgramFiles(x86)%\\Gow\\bin\\grep.exe\" -r \"ошибка\" C:\\Logs > errors.txt.",
+  "Если команда конфликтует со встроенной (например, PowerShell alias ls): вызывайте с полным путём или gow-версию; для новых версий curl/ssh установите Git for Windows/WSL и используйте их при необходимости."
+ ],
+ "es": "Gow (Gnu On Windows): a bundle of Unix utilities (~130: bash, ls, grep, sed, awk and more) for Windows",
+ "ef": [
+  "Gow (bmatzelle/gow) is a free bundle of ~130 popular Unix commands for Windows compiled natively (no Cygwin/MSYS): bash, ls, cat, grep, sed, awk, find, xargs, tar, gzip, curl, wget, ssh, vim, nano, make, patch, ps, kill and more. Installs as a regular exe and adds the tools to PATH.",
+  "The main advantage is lightness and nativeness: utilities run directly from cmd/PowerShell without an emulation layer, start instantly and work in .bat scripts and Explorer (Open Gow Here integration). Includes a bash shell, GNU coreutils, grep/sed/awk, archivers, ssh/scp, editors and dev tools (make/patch).",
+  "Gow is free (GPL/BSD and other open licences), Windows build Gow-0.8.0.exe (Windows 7–11 x64/x86). Useful for admins and developers needing Unix commands (grep/awk/sed/find/curl/ssh/tar) in cmd/PowerShell without Git Bash/Cygwin/WSL. Version 0.8.0 is old — some tools are dated (curl/ssh); combine with Git for Windows/WSL for modern ones."
+ ],
+ "eg": [
+  "Download Gow-0.8.0.exe from GitHub releases (bmatzelle/gow) and install it (adds C:\\Program Files (x86)\\Gow\\bin to PATH).",
+  "Open a new cmd/PowerShell and check: gow --version or ls --version (in PowerShell the commands are available as ls/grep/sed/awk/curl).",
+  "Try the set: ls -la, grep -i text file, sed -e 's/a/b/g', awk '{print $1}', tar -czf archive.tar.gz folder, curl -I https://example.com.",
+  "For bash scripts: run bash in cmd/PowerShell (Gow bash) — sh syntax and Unix utilities are available.",
+  "In Explorer right-click a folder → Gow/Open Gow Here (if integration was installed) — a terminal opens in that folder.",
+  "Use commands in .bat/.cmd: e.g. \"%ProgramFiles(x86)%\\Gow\\bin\\grep.exe\" -r \"error\" C:\\Logs > errors.txt.",
+  "If a command clashes with a built-in (PowerShell alias ls) call it by full path or the gow version; for modern curl/ssh use Git for Windows/WSL."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "32 МБ",
+  "disk": "30 МБ свободного места",
+  "extra": "Права администратора для установки (добавление в PATH); терминал cmd/PowerShell; интернет не требуется; версия 0.8.0 (часть утилит устарела)",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "32 MB",
+  "diskEn": "30 MB free space",
+  "extraEn": "Admin rights for setup (PATH); cmd/PowerShell terminal; no internet needed; version 0.8.0 (some tools dated)"
+ },
+ "shot": {"action": "keep"}
+},
+"468": {
+ "s": "IPFS Desktop: полный узел IPFS в одном приложении (обмен файлами, IPFS-ссылки, менеджер)",
+ "f": [
+  "IPFS Desktop (ipfs/ipfs-desktop) — бесплатное официальное приложение с открытым кодом (Electron), которое разворачивает и обслуживает полный узел IPFS (Kubo) в фоне и даёт удобный интерфейс для работы с децентрализованной файловой системой: добавление файлов, публикация в IPFS (CID-ссылки), просмотр и закрепление (Pinning), работа с IPNS, MFS-файлами, а также обзор узла/пиров/статистики.",
+  "Возможности: перетаскивание файлов/папок для загрузки в IPFS, получение ссылки ipfs://CID, копирование/открытие через шлюз (ipfs.io/dweb.link), менеджер пинов и распределённых данных, IPFS-браузер (открытие ipfs:// ссылок), настройки узла (порты, шлюз, трафик, автозапуск), CLI-доступ (ipfs-команды) и обновление Kubo. Включает интеграцию с локальными узлами/Kubo и проверку статуса демона.",
+  "IPFS Desktop бесплатен (MIT), Windows-сборка ipfs-desktop-setup-0.50.1-win-x64.exe (Windows 10/11 x64; также macOS/Linux). Полезен для обмена большими файлами/архивами без единого сервера, публикации веб-сайтов/датасетов и понимания работы IPFS. Требует интернета и расхода ресурсов/диска (кэш блоков, пины), портов для узла; данные, добавленные в IPFS (без шифрования), могут быть доступны другим — не публикуйте конфиденциальное; контент должен быть легальным."
+ ],
+ "g": [
+  "Скачайте ipfs-desktop-setup-0.50.1-win-x64.exe со страницы релизов GitHub (ipfs/ipfs-desktop) и установите.",
+  "Запустите IPFS Desktop — в трее появится иконка; при первом старте приложение развернёт узел Kubo (загрузка/инициализация) и откроет окно обзора (Status: Online, число пиров).",
+  "Вкладка «Files»: перетащите файл/папку в окно или нажмите «Import» — файл добавится в IPFS, появится CID и ссылка ipfs://<CID>.",
+  "Нажмите «Share/Copy link» — скопируйте ссылку (ipfs:// или https-шлюз); её можно отправить получателю.",
+  "Откройте полученную ссылку: вкладка «Explore/Browser» или вставьте ipfs://CID в поле — файл загрузится через ваш узел/шлюз.",
+  "Настройки (Settings): автозапуск, порты API/шлюза (8080/4001/5001), лимиты диска/трафика, включение/отключение «кита/пиннинга»; Pinning — вкладка «Pins» (закрепите важное, чтобы не потерялось).",
+  "CLI (по желанию): в терминале ipfs config/ipfs add/ipfs cat <CID> — использует тот же узел; следите за размером кэша (Settings → Storage) и очищайте ненужные пины/блоки."
+ ],
+ "es": "IPFS Desktop: a full IPFS node in one app (file sharing, IPFS links, manager)",
+ "ef": [
+  "IPFS Desktop (ipfs/ipfs-desktop) is the free official open-source app (Electron) that runs and manages a full IPFS (Kubo) node in the background and gives a convenient UI for the distributed file system: add files, publish CID links, view/pin content, IPNS, MFS files and node/peers/stats overview.",
+  "Features: drag-and-drop file/folder upload, ipfs://CID links, copy/open via gateway (ipfs.io/dweb.link), pins and distributed data manager, IPFS browser (opens ipfs:// links), node settings (ports, gateway, traffic, autostart), CLI access (ipfs commands) and Kubo updates.",
+  "IPFS Desktop is free (MIT), Windows build ipfs-desktop-setup-0.50.1-win-x64.exe (Windows 10/11 x64; macOS/Linux too). Useful for sharing big files/archives without a single server and publishing sites/datasets. Needs internet and disk/RAM (block cache, pins); data added to IPFS unencrypted may be retrievable by others — do not publish confidential content; content must be legal."
+ ],
+ "eg": [
+  "Download ipfs-desktop-setup-0.50.1-win-x64.exe from GitHub releases (ipfs/ipfs-desktop) and install it.",
+  "Launch IPFS Desktop — a tray icon appears; on first run it deploys the Kubo node (init) and opens the overview (Status: Online, peer count).",
+  "Files tab: drag a file/folder into the window or press Import — it is added to IPFS, a CID and ipfs://<CID> link appear.",
+  "Press Share/Copy link and send it to the recipient.",
+  "Open a received link: Explore/Browser tab or paste ipfs://CID — the file loads through your node/gateway.",
+  "Settings: autostart, API/gateway ports (8080/4001/5001), disk/traffic limits; Pins tab (pin important data so it is kept).",
+  "CLI (optional): ipfs add/ipfs cat <CID> uses the same node; watch the cache size (Settings → Storage) and clear unneeded pins/blocks."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также macOS/Linux)",
+  "bit": "x64",
+  "cpu": "2-ядерный (большие пины/трафик нагружают)",
+  "ram": "512 МБ (рекомендуется 1 ГБ+)",
+  "disk": "500 МБ + кэш блоков (растёт с данными; настраиваемый лимит)",
+  "extra": "Интернет; порты API 5001, gateway 8080, P2P 4001 (свободные/проброс для входящих пиров); права администратора для установки; контент — легальный, без конфиденциальных данных в открытом виде",
+  "cpuEn": "Dual-core (big pins/traffic load it)",
+  "ramEn": "512 MB (1 GB+ recommended)",
+  "diskEn": "500 MB + block cache (grows with data; configurable limit)",
+  "extraEn": "Internet; ports API 5001, gateway 8080, P2P 4001 (free/forwarded for inbound peers); admin rights for setup; legal content only, no confidential data in clear"
+ },
+ "shot": {"action": "keep"}
+},
+"469": {
+ "s": "VipVideo: агрегатор бесплатных онлайн-кинотеатров и ТВ-каналов (с оговоркой об авторских правах)",
+ "f": [
+  "VipVideo (iodefog/VipVideo) — бесплатное приложение с открытым кодом (Windows/Android) для просмотра видео из сети: оно агрегирует ссылки на бесплатные онлайн-кинотеатры/видео-порталы и ТВ-каналы и показывает их в одном интерфейсе с поиском, категориями (фильмы/сериалы/ТВ/мультфильмы) и встроенным плеером.",
+  "Возможности: поиск по названию, разделы «Фильмы/Сериалы/ТВ/Аниме/Мультфильмы», список источников (разные бесплатные сайты с прямыми потоками), выбор серии/качества, встроенный видеоплеер (на базе системных кодеков/FFmpeg), история/избранное, а также поддержка списков каналов (m3u/TXT) и отображение ТВ-эфира. Приложение не хранит видео у себя — только ссылки на сторонние источники.",
+  "VipVideo бесплатен (открытый код), Windows-сборка VipVideo-2.0.0-win-x64/x86.zip (Windows 7–11 x64/x86, портативно). Полезен для просмотра бесплатных ТВ-каналов и легального бесплатного контента на ПК. ВАЖНО: источники — сторонние сайты, среди них часто встречаются пиратские копии фильмов/сериалов; использование таких источников нарушает авторские права в большинстве стран. Автор проекта не несёт ответственности за контент — просматривайте только легально доступные материалы, а ссылки на пиратские сайты не используйте."
+ ],
+ "g": [
+  "Скачайте VipVideo-2.0.0-win-x64.zip (или x86) со страницы релизов GitHub (iodefog/VipVideo) и распакуйте в папку (например, C:\\Tools\\VipVideo).",
+  "Запустите VipVideo.exe; при первом старте программа загрузит список источников/разделов (нужен интернет).",
+  "Выберите раздел (ТВ/Фильмы/Сериалы/Мультфильмы/Аниме) на главной странице; для ТВ откроется список каналов.",
+  "Нажмите на канал/фильм — начнётся воспроизведение во встроенном плеере; для видео выберите серию/источник из списка.",
+  "Используйте поиск для нахождения названия; при необходимости смените источник (кнопка «Источник/Source» в плеере), если поток не работает.",
+  "Настройте плеер (качество/субтитры/полный экран) и избранное/историю; можно загрузить свой m3u-плейлист (раздел «Списки/IPTV»).",
+  "Соблюдайте авторские права: используйте только легальные/официальные бесплатные источники; при проблемах обновляйте приложение (источники меняются) или откажитесь от него в пользу официальных сервисов."
+ ],
+ "es": "VipVideo: aggregator of free online cinemas and TV channels (with a copyright caveat)",
+ "ef": [
+  "VipVideo (iodefog/VipVideo) is a free open-source application (Windows/Android) for watching online video: it aggregates links to free online cinemas/video portals and TV channels and shows them in one UI with search, categories (movies/series/TV/cartoons) and a built-in player.",
+  "Features: search by title, sections (Movies/Series/TV/Anime/Cartoons), a list of sources (different free sites with direct streams), episode/quality selection, built-in player (system codecs/FFmpeg), history/favourites, and channel lists (m3u/TXT) for IPTV. The app stores no video — only links to third-party sources.",
+  "VipVideo is free (open source), Windows build VipVideo-2.0.0-win-x64/x86.zip (Windows 7–11 x64/x86, portable). Useful for free TV channels and legal free content on a PC. IMPORTANT: sources are third-party sites; many host pirated movies/series, and using them violates copyright in most countries. View only legally available materials; do not use pirate links."
+ ],
+ "eg": [
+  "Download VipVideo-2.0.0-win-x64.zip (or x86) from GitHub releases (iodefog/VipVideo) and unpack it (e.g. C:\\Tools\\VipVideo).",
+  "Run VipVideo.exe; on first start it loads the source/section list (internet needed).",
+  "Pick a section (TV/Movies/Series/Cartoons/Anime) on the home page; TV opens the channel list.",
+  "Click a channel/movie to play in the built-in player; for video pick an episode/source.",
+  "Use search for a title; if a stream fails switch the source (Source button in the player).",
+  "Configure the player (quality/subtitles/full screen) and favourites/history; you can load your own m3u playlist (IPTV section).",
+  "Respect copyright: use only legal/official free sources; on issues update the app (sources change) or switch to official services."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11 (также Android)",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый (GPU-декодирование рекомендуется)",
+  "ram": "256 МБ (рекомендуется 512 МБ)",
+  "disk": "100 МБ свободного места",
+  "extra": "Портативная сборка; интернет; GPU/DirectX для видео; права администратора не требуются; контент — только легальный (сторонние источники)",
+  "cpuEn": "Any x86-compatible (GPU decoding recommended)",
+  "ramEn": "256 MB (512 MB recommended)",
+  "diskEn": "100 MB free space",
+  "extraEn": "Portable build; internet; GPU/DirectX for video; no admin rights; legal content only (third-party sources)"
+ },
+ "shot": {"action": "keep"}
+},
+"470": {
+ "s": "pywinauto: библиотека Python для автоматизации GUI-приложений Windows (клики, ввод, чтение окон)",
+ "f": [
+  "pywinauto (pywinauto/pywinauto) — бесплатная библиотека с открытым кодом для Python, которая автоматизирует графические приложения Windows: она находит окна, элементы управления (кнопки, поля, меню, таблицы), кликает, вводит текст, читает значения и проверяет состояние интерфейса через win32 API (SendMessage/UI Automation).",
+  "Возможности: два бэкенда — «win32» (классические Win32/MFC-приложения, быстрее) и «uia» (UI Automation — WPF/WinForms/UWP/современные приложения, включая Chromium/Electron с включённой доступностью); поиск окон/контролов (by title/class/auto_id), методы click/type_keys/set_edit_text/select, работа с диалогами, меню и таблицами, а также запись/генерация кода (pywinauto.recorder) и интеграция с pytest/unittest.",
+  "pywinauto бесплатен (BSD-3-Clause), поставляется как pywinauto-0.6.9.zip (Python-пакет; устанавливается pip install pywinauto). Работает на Windows 7–11 x64/x86 с Python 3.x (есть Comtypes/pywin32 зависимости). Полезен QA-инженерам и разработчикам для автотестов десктопных программ и RPA-сценариев (массовые операции в админ-панелях/1С/утилитах), а также для диагностики интерфейса. Требует установленного Python и прав (для приложений, запущенных от администратора, нужны те же права); элементы UWP/Electron требуют включённой доступности."
+ ],
+ "g": [
+  "Установите Python 3.8+ с python.org (отметьте «Add Python to PATH»).",
+  "Откройте cmd/PowerShell: pip install pywinauto (или скачайте pywinauto-0.6.9.zip со страницы релизов GitHub pywinauto/pywinauto и pip install .).",
+  "Проверьте: python -c \"import pywinauto; print(pywinauto.__version__)\".",
+  "Запустите приложение, которое будете автоматизировать; определите тип приложения (Win32 или UIA).",
+  "В коде: from pywinauto.application import Application; app = Application(backend=\"win32\").start(r\"C:\\Windows\\System32\\notepad.exe\") (или connect(title=\"...\") к уже запущенному).",
+  "Найдите окно и элемент: dlg = app.window(title=\"Безымянный - Блокнот\"); dlg.Edit.type_keys(\"Привет{ENTER}\", with_spaces=True) — управляйте через print_control_identifiers() для просмотра дерева элементов.",
+  "Для UWP/WPF/Electron используйте Application(backend=\"uia\") и dlg.child_window(auto_id=..., control_type=...); запишите сценарий автоматически: python -m pywinauto.recorder; стабильные тесты оформляйте в pytest."
+ ],
+ "es": "pywinauto: Python library for automating Windows GUI applications (clicks, input, reading windows)",
+ "ef": [
+  "pywinauto (pywinauto/pywinauto) is a free open-source Python library for automating Windows GUI applications: it finds windows and controls (buttons, edits, menus, tables), clicks, types text, reads values and checks UI state via win32 API (SendMessage/UI Automation).",
+  "Features: two backends — «win32» (classic Win32/MFC apps, faster) and «uia» (UI Automation — WPF/WinForms/UWP/modern apps including Chromium/Electron with accessibility enabled); window/control lookup (title/class/auto_id), click/type_keys/set_edit_text/select, dialogs, menus and tables, a code recorder (pywinauto.recorder) and pytest/unittest integration.",
+  "pywinauto is free (BSD-3-Clause), ships as pywinauto-0.6.9.zip (pip install pywinauto). Runs on Windows 7–11 x64/x86 with Python 3.x (needs comtypes/pywin32). Useful for QA engineers and developers: desktop app tests and RPA scenarios (mass operations in admin panels/utilities) and UI diagnostics. Needs Python and matching rights (admin apps need an admin script); UWP/Electron need accessibility enabled."
+ ],
+ "eg": [
+  "Install Python 3.8+ from python.org (tick Add Python to PATH).",
+  "In cmd/PowerShell: pip install pywinauto (or download pywinauto-0.6.9.zip from GitHub releases pywinauto/pywinauto and pip install .).",
+  "Check: python -c \"import pywinauto; print(pywinauto.__version__)\".",
+  "Start the target application; determine its type (Win32 or UIA).",
+  "In code: from pywinauto.application import Application; app = Application(backend=\"win32\").start(r\"C:\\Windows\\System32\\notepad.exe\") (or connect(title=...) to a running app).",
+  "Find window/control: dlg = app.window(title=\"Безымянный - Блокнот\"); dlg.Edit.type_keys(\"Hello{ENTER}\", with_spaces=True); use print_control_identifiers() to explore.",
+  "For UWP/WPF/Electron use Application(backend=\"uia\") and dlg.child_window(auto_id=..., control_type=...); record with python -m pywinauto.recorder; wrap stable tests in pytest."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ (Python + зависимости)",
+  "disk": "50 МБ свободного места",
+  "extra": "Python 3.8+ (python.org) с pip; зависимости comtypes/pywin32 (устанавливаются pip); интернет для pip; права администратора нужны только для автоматизации приложений, запущенных от администратора",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB (Python + deps)",
+  "diskEn": "50 MB free space",
+  "extraEn": "Python 3.8+ (python.org) with pip; comtypes/pywin32 deps (via pip); internet for pip; admin rights only to automate admin-elevated apps"
+ },
+ "shot": {"action": "keep"}
+}
+}

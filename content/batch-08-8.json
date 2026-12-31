@@ -1,0 +1,346 @@
+{
+"827": {
+ "s": "App Sandbox: локальные GPU-ускоряемые виртуальные машины для Windows 11 Home/Pro и Apple silicon — Windows 11 Home/Ubuntu, USB-устройства, общий микрофон, DirectX 12/DLSS, Codex CLI/Claude Code по MCP; MIT",
+ "f": [
+  "App Sandbox (jamesstringer90/appsandbox) — бесплатное приложение с открытым кодом (MIT): «Local GPU-accelerated VMs for Windows 11 Home or Pro and Apple silicon Macs» — локальные виртуальные машины с аппаратным ускорением графики.",
+  "Возможности (по README): скачать Windows 11 Home или Ubuntu; ВМ сохраняет приложения и файлы между сессиями; проброс USB-устройств (YubiKey, геймпады, внешние диски); общий микрофон с одной ВМ Windows/Ubuntu/macOS; игры на Windows 11 Home с одной GPU, DirectX 12 с DLSS на совместимых NVIDIA RTX; Codex CLI или Claude Code по MCP с виртуальным геймпадом; Swarm Manager; Windows on Arm; документация, быстрые советы, ИИ-тестирование.",
+  "AppSandbox-0.1.19-win-x64.zip (0.1.19, 9,08 МБ, Windows 11 x64; также Apple silicon). Компоненты виртуализации Windows могут потребовать прав администратора и перезагрузки; образ Windows 11 Home загружается по мастеру; права администратора для установки не нужны; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте AppSandbox-0.1.19-win-x64.zip со страницы релизов GitHub (jamesstringer90/appsandbox) и распакуйте.",
+  "Запустите приложение; при запросе установите и включите компоненты виртуализации (может понадобиться перезагрузка).",
+  "Создайте ВМ: выберите Windows 11 Home или Ubuntu и следуйте мастеру загрузки образа.",
+  "Настройте ресурсы (память, ядра, GPU-ускорение) и, при необходимости, проброс USB-устройств и микрофона.",
+  "Запустите ВМ и установите нужные приложения — они сохранятся между сессиями.",
+  "Для ИИ-агентов (Codex CLI/Claude Code по MCP) и Swarm Manager следуйте разделам документации и быстрым советам в репозитории."
+ ],
+ "es": "App Sandbox: local GPU-accelerated VMs for Windows 11 Home/Pro and Apple silicon — Windows 11 Home/Ubuntu, USB devices, shared microphone, DirectX 12/DLSS, Codex CLI/Claude Code over MCP; MIT",
+ "ef": [
+  "App Sandbox (jamesstringer90/appsandbox) is a free open-source (MIT) app: Local GPU-accelerated VMs for Windows 11 Home or Pro and Apple silicon Macs — local virtual machines with hardware-accelerated graphics.",
+  "Features (per README): download Windows 11 Home or Ubuntu; the VM keeps apps and files between sessions; USB device passthrough (YubiKey, controllers, external drives); share the microphone with one Windows/Ubuntu/macOS VM at a time; gaming on Windows 11 Home with one GPU, DirectX 12 with DLSS on compatible NVIDIA RTX; Codex CLI or Claude Code over MCP with a virtual controller; Swarm Manager; Windows on Arm; docs, quick tips and AI testing.",
+  "AppSandbox-0.1.19-win-x64.zip (0.1.19, 9.08 MB, Windows 11 x64; Apple silicon too). Windows virtualization components may need admin rights and a reboot; the Windows 11 Home image is downloaded by the wizard; no admin rights for the app itself; English UI."
+ ],
+ "eg": [
+  "Download AppSandbox-0.1.19-win-x64.zip from the GitHub releases page (jamesstringer90/appsandbox) and unpack it.",
+  "Launch the app; when prompted install and enable virtualization components (a reboot may be required).",
+  "Create a VM: pick Windows 11 Home or Ubuntu and follow the image download wizard.",
+  "Configure resources (memory, cores, GPU acceleration) and, if needed, USB passthrough and microphone.",
+  "Start the VM and install your apps: they persist between sessions.",
+  "For AI agents (Codex CLI/Claude Code over MCP) and Swarm Manager follow the docs and quick tips in the repository."
+ ],
+ "spec": {
+  "os": "Windows 11 (x64; также Apple silicon macOS)",
+  "bit": "x64",
+  "cpu": "4+ ядра с аппаратной виртуализацией",
+  "ram": "8 ГБ (рекомендуется 16 ГБ)",
+  "disk": "40 ГБ + место под образы ВМ",
+  "extra": "Компоненты виртуализации Windows (могут потребовать администратора и перезагрузки); совместимая GPU для DirectX 12/DLSS (NVIDIA RTX); интернет для загрузки образов; интерфейс английский",
+  "cpuEn": "4+ cores with hardware virtualization",
+  "ramEn": "8 GB (16 GB recommended)",
+  "diskEn": "40 GB + room for VM images",
+  "extraEn": "Windows virtualization components (may need admin rights and a reboot); a compatible GPU for DirectX 12/DLSS (NVIDIA RTX); internet to download images; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"828": {
+ "s": "BandcampDownloader: загрузка доступных вам альбомов с bandcamp.com — страницы альбомов, треков и исполнителей, теги ID3, обложки, плейлисты m3u/pls/wpl/zpl; поток 128 kbps MP3",
+ "f": [
+  "BandcampDownloader (Otiel/BandcampDownloader) — бесплатное приложение с открытым кодом (лицензия в репозитории): «Download albums from bandcamp.com» — загрузка альбомов с Bandcamp через 128 kbps MP3-поток, который сайт отдаёт в браузере.",
+  "Возможности (по README): поддержка страниц альбомов, треков и исполнителей; запись ID3-тегов (Album, Artist, Album Artist, Title, Track number, Year, Lyrics); сохранение обложек в теги и в папку; создание плейлистов m3u/pls/wpl/zpl; настройки персонализации; инструмент неофициальный.",
+  "BandcampDownloader.zip (1.5.2, 58,2 МБ, Windows 10/11 x64 — распаковать и запустить; .NET-приложение). ВАЖНО: качество ограничено потоком 128 kbps; скачивайте только доступный вам контент и уважайте авторские права; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте BandcampDownloader.zip со страницы релизов GitHub (Otiel/BandcampDownloader) и распакуйте.",
+  "Запустите BandcampDownloader.exe и укажите папку загрузки и шаблон имён и тегов в настройках.",
+  "Вставьте ссылку на альбом, трек или страницу исполнителя bandcamp.com.",
+  "Отметьте нужные релизы и запустите загрузку.",
+  "Дождитесь окончания; проверьте теги ID3, обложки в тегах и папке, плейлисты (m3u/pls/wpl/zpl).",
+  "Скачивайте только доступный вам контент и поддерживайте авторов покупкой или прослушиванием."
+ ],
+ "es": "BandcampDownloader: downloads albums you have access to from bandcamp.com — album, track and artist pages, ID3 tags, covers, m3u/pls/wpl/zpl playlists; 128 kbps MP3 stream",
+ "ef": [
+  "BandcampDownloader (Otiel/BandcampDownloader) is a free open-source (licence in repo) app: Download albums from bandcamp.com — it downloads albums via the 128 kbps MP3 stream the site serves in the browser.",
+  "Features (per README): album, track and artist pages; ID3 tag writing (Album, Artist, Album Artist, Title, Track number, Year, Lyrics); cover art saved into tags and the folder; m3u/pls/wpl/zpl playlist generation; personalisation settings; an unofficial tool.",
+  "BandcampDownloader.zip (1.5.2, 58.2 MB, Windows 10/11 x64, unpack and run; a .NET app). NOTE: quality is limited to the 128 kbps stream; download only content you have access to and respect copyright; English UI."
+ ],
+ "eg": [
+  "Download BandcampDownloader.zip from the GitHub releases page (Otiel/BandcampDownloader) and unpack it.",
+  "Run BandcampDownloader.exe and set the download folder and the name and tag template in the settings.",
+  "Paste a link to an album, track or artist page on bandcamp.com.",
+  "Tick the releases you need and start the download.",
+  "Wait for completion; check ID3 tags, covers in tags and the folder, and playlists (m3u/pls/wpl/zpl).",
+  "Download only content you have access to and support the artists by buying or listening."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "512 МБ (рекомендуется 1 ГБ)",
+  "disk": "200 МБ + место под музыку",
+  "extra": ".NET (включён в сборку); интернет; права администратора не нужны; только доступный вам контент; интерфейс английский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "512 MB (1 GB recommended)",
+  "diskEn": "200 MB + room for music",
+  "extraEn": ".NET (bundled); internet; no admin rights; content you have access to only; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"829": {
+ "s": "Gearboy: точный эмулятор Game Boy, Game Boy Color и Super Game Boy на C++ — встроенный MCP-сервер для ИИ-отладки, читы, link-кабель; карточка — libretro-ядро для RetroArch, десктоп-сборка в том же релизе",
+ "f": [
+  "Gearboy (drhelius/Gearboy) — бесплатный эмулятор с открытым кодом (лицензия в репозитории): «Accurate Game Boy / Game Boy Color / Super Game Boy emulator written in C++» — Windows, macOS, Linux, BSD и RetroArch.",
+  "Возможности (по README): встроенный MCP-сервер для ИИ-отладки; читы Game Genie/GameShark с импортом .cht из RetroArch; локальный link-кабель между двумя экземплярами на десктопе и в libretro-ядре; libretro-ядро для многих платформ (Windows, Android, iOS, консоли); в релизе также десктопные сборки Gearboy-3.8.24-desktop-windows-x64.zip (+arm64).",
+  "Gearboy-3.8.24-libretro-windows-x64.zip (3.8.24, 491 КБ, Windows x64 — ядро libretro для RetroArch, не самостоятельная программа; для запуска положите ядро в папку cores RetroArch или используйте десктопную сборку из того же релиза). ROM-файлы не поставляются — нужны собственные законные копии; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте Gearboy-3.8.24-libretro-windows-x64.zip со страницы релизов GitHub (drhelius/Gearboy) и распакуйте (или возьмите десктопную сборку *-desktop-windows-x64.zip из того же релиза).",
+  "Для RetroArch: скопируйте файл ядра в папку cores и выберите его для ROM-файла Game Boy или GBC.",
+  "Для настольной версии запустите Gearboy.exe и откройте свой ROM-файл (File → Open).",
+  "Настройте управление, видео и звук; при желании включите читы Game Genie/GameShark (импорт .cht из RetroArch).",
+  "Для link-кабеля запустите два экземпляра (десктоп или libretro) и соедините их по локальному link-кабелю.",
+  "Для ИИ-отладки включите встроенный MCP-сервер (по README); используйте только собственные законные копии ROM."
+ ],
+ "es": "Gearboy: an accurate Game Boy, Game Boy Color and Super Game Boy emulator in C++ — embedded MCP server for AI debugging, cheats, link cable; this card is the libretro core for RetroArch, desktop build in the same release",
+ "ef": [
+  "Gearboy (drhelius/Gearboy) is a free open-source (licence in repo) emulator: Accurate Game Boy / Game Boy Color / Super Game Boy emulator written in C++ — Windows, macOS, Linux, BSD and RetroArch.",
+  "Features (per README): an embedded MCP server for AI debugging; Game Genie/GameShark cheats with RetroArch .cht import; a local link cable between two instances on desktop and in the libretro core; a libretro core for many platforms (Windows, Android, iOS, consoles); the release also contains desktop builds Gearboy-3.8.24-desktop-windows-x64.zip (+arm64).",
+  "Gearboy-3.8.24-libretro-windows-x64.zip (3.8.24, 491 KB, Windows x64 — a libretro core for RetroArch, not a standalone app; copy it to the RetroArch cores folder or use the desktop build from the same release). ROM files are not included — bring your own legal copies; English UI."
+ ],
+ "eg": [
+  "Download Gearboy-3.8.24-libretro-windows-x64.zip from the GitHub releases page (drhelius/Gearboy) and unpack it (or take the *-desktop-windows-x64.zip desktop build from the same release).",
+  "For RetroArch: copy the core file into the cores folder and pick it for a Game Boy or GBC ROM.",
+  "For the desktop build run Gearboy.exe and open your ROM file (File, Open).",
+  "Set up controls, video and audio; optionally enable Game Genie/GameShark cheats (.cht import from RetroArch).",
+  "For the link cable start two instances (desktop or libretro) and connect them through the local link cable.",
+  "For AI debugging enable the embedded MCP server (per README); use only your own legal ROM copies."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; libretro-ядро или десктопная сборка)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый (2+ ядра)",
+  "ram": "256 МБ (рекомендуется 512 МБ)",
+  "disk": "20 МБ + место под ROM",
+  "extra": "RetroArch для libretro-ядра или десктопная сборка из релиза; собственные законные ROM-файлы; интерфейс английский",
+  "cpuEn": "Any x86-compatible (2+ cores)",
+  "ramEn": "256 MB (512 MB recommended)",
+  "diskEn": "20 MB + room for ROMs",
+  "extraEn": "RetroArch for the libretro core or the desktop build from the release; your own legal ROM files; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"830": {
+ "s": "Docker Pull Tar (Docker Image Puller): загрузка образов из реестров Docker без Docker и Python — один exe, докачка после обрыва, до 10 повторов, проверка SHA256, выбор архитектуры amd64/arm64, tar для docker load; MIT",
+ "f": [
+  "Docker Pull Tar (topcss/docker-pull-tar) — бесплатная утилита с открытым кодом (MIT): «Pull Docker images without Docker or Python» — загрузка образов из реестров (Docker Hub, Quay.io и др.) в tar-архив для последующего docker load.",
+  "Возможности (по README): один исполняемый файл DockerPull.exe или Python-скрипт; докачка после обрыва; до 10 повторов; проверка SHA256; мультиархитектурность amd64/arm64 с автоопределением и выбором; совместимость с актуальным Docker Registry API (Docker Hub, Quay.io); интерактивный ввод; статистика средней скорости и общего времени; выходной tar для docker load.",
+  "DockerPull.exe (1.2.0, 9,74 МБ, Windows 10/11 x64 — один exe без установки). Нужен интернет и доступ к реестру (для приватных образов — авторизация по инструкции); интерфейс китайский; права администратора не нужны."
+ ],
+ "g": [
+  "Скачайте DockerPull.exe со страницы релизов GitHub (topcss/docker-pull-tar) в отдельную папку.",
+  "Запустите DockerPull.exe в терминале и следуйте подсказкам: реестр, имя образа с тегом (например library/nginx:latest), архитектура.",
+  "При необходимости укажите авторизацию для приватного реестра.",
+  "Дождитесь загрузки — при обрыве утилита докачает файл (до 10 повторов), в конце проверит SHA256.",
+  "На целевой машине с Docker выполните: docker load -i полученный_файл.tar.",
+  "Проверьте образ командой docker images; статистика скорости и времени показывается по завершении."
+ ],
+ "es": "Docker Pull Tar (Docker Image Puller): pull images from Docker registries without Docker or Python — single exe, resume after interruption, up to 10 retries, SHA256 verification, amd64/arm64 choice, tar for docker load; MIT",
+ "ef": [
+  "Docker Pull Tar (topcss/docker-pull-tar) is a free open-source (MIT) tool: Pull Docker images without Docker or Python — it downloads images from registries (Docker Hub, Quay.io etc.) into a tar archive for a later docker load.",
+  "Features (per README): a single DockerPull.exe or a Python script; resume after interruption; up to 10 retries; SHA256 verification; multi-arch amd64/arm64 with auto-detection and choice; compatibility with the current Docker Registry API (Docker Hub, Quay.io); interactive input; average speed and total time stats; an output tar for docker load.",
+  "DockerPull.exe (1.2.0, 9.74 MB, Windows 10/11 x64, single exe, no install). Internet and registry access are needed (authorisation for private registries per docs); Chinese UI; no admin rights."
+ ],
+ "eg": [
+  "Download DockerPull.exe from the GitHub releases page (topcss/docker-pull-tar) into a separate folder.",
+  "Run DockerPull.exe in a terminal and follow the prompts: registry, image name with tag (for example library/nginx:latest), architecture.",
+  "If needed enter credentials for a private registry.",
+  "Wait for the download: after a drop the tool resumes the file (up to 10 retries) and verifies SHA256 at the end.",
+  "On the target machine with Docker run: docker load -i downloaded_file.tar.",
+  "Check the image with docker images; speed and time stats are shown on completion."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (рекомендуется 512 МБ)",
+  "disk": "200 МБ + место под образы",
+  "extra": "Интернет и доступ к реестру Docker; Docker — только на целевой машине для docker load; права администратора не нужны; интерфейс китайский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (512 MB recommended)",
+  "diskEn": "200 MB + room for images",
+  "extraEn": "Internet and Docker registry access; Docker only on the target machine for docker load; no admin rights; Chinese UI"
+ },
+ "shot": {"action": "keep"}
+},
+"831": {
+ "s": "sqlite-gui: лёгкий редактор SQLite для Windows (C++, WinAPI) — подсветка и автодополнение, правка нескольких таблиц, цветная сетка, история и скрипты, ИИ-помощник, импорт и экспорт, сравнение БД, поиск по всей базе",
+ "f": [
+  "sqlite-gui (little-brother/sqlite-gui) — бесплатный редактор баз SQLite для Windows с открытым кодом (лицензия в репозитории), написанный на C++ (MinGW, WinAPI): «Lightweight SQLite editor for Windows».",
+  "Возможности (по README и вики): подсветка синтаксиса и автодополнение кода; редактирование нескольких таблиц одновременно; цветная сетка данных; история выполнения и пользовательские скрипты; ИИ-помощник (по вики); экспорт и импорт данных; сравнение баз данных; поиск текста по всей базе; портативность.",
+  "sqlite-gui-1.10.0-x64-no-ciphers.zip (1.10.0, 1,43 МБ, Windows 10/11 x64 — портативная сборка без шифров SQLCipher; в релизе есть и другие варианты). Права администратора не нужны; интернет не нужен (кроме ИИ-функций); интерфейс английский."
+ ],
+ "g": [
+  "Скачайте sqlite-gui-1.10.0-x64-no-ciphers.zip со страницы релизов GitHub (little-brother/sqlite-gui) и распакуйте.",
+  "Запустите sqlite-gui.exe и откройте базу (.db/.sqlite) или создайте новую.",
+  "Пишите SQL-запросы с подсветкой и автодополнением; результаты смотрите в цветной сетке и правьте несколько таблиц сразу.",
+  "Используйте историю запросов и пользовательские скрипты для повторяющихся операций.",
+  "Импортируйте и экспортируйте данные, сравнивайте базы, ищите текст по всей базе (по разделам меню).",
+  "Для ИИ-помощника настройте его по вики; помните, что сборка no-ciphers не открывает базы, зашифрованные SQLCipher."
+ ],
+ "es": "sqlite-gui: a lightweight SQLite editor for Windows (C++, WinAPI) — highlighting and completion, editing several tables at once, colourised grid, history and scripts, AI assistant, import/export, database comparison, full-database text search",
+ "ef": [
+  "sqlite-gui (little-brother/sqlite-gui) is a free open-source (licence in repo) SQLite editor for Windows written in C++ (MinGW, WinAPI): Lightweight SQLite editor for Windows.",
+  "Features (per README and wiki): syntax highlighting and code completion; editing several tables at once; a colourised data grid; execution history and user scripts; AI assistance (per wiki); data export and import; database comparison; full-database text search; portability.",
+  "sqlite-gui-1.10.0-x64-no-ciphers.zip (1.10.0, 1.43 MB, Windows 10/11 x64, a portable build without SQLCipher ciphers; other variants exist in the release). No admin rights; no internet (except AI features); English UI."
+ ],
+ "eg": [
+  "Download sqlite-gui-1.10.0-x64-no-ciphers.zip from the GitHub releases page (little-brother/sqlite-gui) and unpack it.",
+  "Run sqlite-gui.exe and open a database (.db/.sqlite) or create a new one.",
+  "Write SQL queries with highlighting and completion; view results in the colourised grid and edit several tables at once.",
+  "Use query history and user scripts for repetitive operations.",
+  "Import and export data, compare databases and search text across the whole database (see the menu sections).",
+  "Configure the AI assistant per the wiki; note that the no-ciphers build cannot open SQLCipher-encrypted databases."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "100 МБ (рекомендуется 256 МБ)",
+  "disk": "50 МБ + место под базы",
+  "extra": "Портативно; права администратора не нужны; интернет не нужен (кроме ИИ-помощника); сборка no-ciphers не открывает SQLCipher-базы; интерфейс английский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "100 MB (256 MB recommended)",
+  "diskEn": "50 MB + room for databases",
+  "extraEn": "Portable; no admin rights; no internet (except the AI assistant); the no-ciphers build cannot open SQLCipher databases; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"832": {
+ "s": "cppreference2mshelp: офлайн-справка C/C++ в формате CHM (китайская редакция) — конвертер архива cppreference.com в Microsoft Help (.chm) и Visual Studio; готовый CHM за май 2026",
+ "f": [
+  "cppreference2mshelp (myfreeer/cppreference2mshelp) — бесплатный проект с открытым кодом (лицензия в репозитории): «A tool to convert cppreference.com offline archive to Microsoft Help (.chm)» — конвертер HTML-архива cppreference.com в справку Microsoft Help для Visual Studio 2012+ и CHM.",
+  "Что в репозитории (по README): для сборки требуются Windows x64, PHP 5.6.1+, офлайн-архив cppreference, HTML Help Workshop, Tidy, signtool, makecab, сертификат для cab; в релизах — готовые CHM-файлы (в том числе китайская редакция, кодировка GBK) за май 2026 года.",
+  "cppreference-zh-20260502-chm-project-gbk.7z (2026.05, 5 МБ, Windows 10/11 x64; для распаковки нужен 7-Zip — это готовая офлайн-справка CHM на китайском языке, китайская редакция cppreference). Если Windows блокирует CHM из интернета — в свойствах файла нажмите «Разблокировать»; для просмотра нужна стандартная Windows; интерфейс CHM китайский."
+ ],
+ "g": [
+  "Скачайте cppreference-zh-20260502-chm-project-gbk.7z со страницы релизов GitHub (myfreeer/cppreference2mshelp) и распакуйте 7-Zip.",
+  "Откройте свойства файла .chm и нажмите «Разблокировать», если он скачан из интернета.",
+  "Откройте CHM двойным кликом — появится офлайн-справка по C/C++ (китайская редакция).",
+  "Пользуйтесь поиском и оглавлением внутри CHM; закрепите окно рядом с IDE.",
+  "При желании откройте CHM через Help Viewer Visual Studio или отдельным окном рядом с редактором кода.",
+  "Для собственной сборки (свой язык или версия) пройдите README: PHP 5.6.1+, HTML Help Workshop, Tidy, makecab, signtool и офлайн-архив cppreference."
+ ],
+ "es": "cppreference2mshelp: offline C/C++ reference as CHM (Chinese edition) — converts the cppreference.com archive to Microsoft Help (.chm) and Visual Studio; ready CHM from May 2026",
+ "ef": [
+  "cppreference2mshelp (myfreeer/cppreference2mshelp) is a free open-source (licence in repo) project: A tool to convert cppreference.com offline archive to Microsoft Help (.chm) — it converts the cppreference.com HTML archive into Microsoft Help for Visual Studio 2012+ and CHM.",
+  "Repository contents (per README): building needs Windows x64, PHP 5.6.1+, the cppreference offline archive, HTML Help Workshop, Tidy, signtool, makecab and a certificate for the cab; the releases provide ready CHM files (including the Chinese edition, GBK encoding) from May 2026.",
+  "cppreference-zh-20260502-chm-project-gbk.7z (2026.05, 5 MB, Windows 10/11 x64; 7-Zip is needed to unpack — this is a ready offline CHM reference in Chinese, the Chinese edition of cppreference). If Windows blocks a CHM downloaded from the internet, click Unblock in the file properties; the standard Windows viewer is all you need; the CHM UI is Chinese."
+ ],
+ "eg": [
+  "Download cppreference-zh-20260502-chm-project-gbk.7z from the GitHub releases page (myfreeer/cppreference2mshelp) and unpack it with 7-Zip.",
+  "Open the .chm file properties and click Unblock if the file was downloaded from the internet.",
+  "Double-click the CHM to open the offline C/C++ reference (Chinese edition).",
+  "Use search and the table of contents inside the CHM; keep the window pinned next to your IDE.",
+  "Optionally open the CHM in the Visual Studio Help Viewer or as a separate window next to your code editor.",
+  "To build your own (your language or version) follow the README: PHP 5.6.1+, HTML Help Workshop, Tidy, makecab, signtool and the cppreference offline archive."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ (рекомендуется 128 МБ)",
+  "disk": "100 МБ свободного места",
+  "extra": "7-Zip для распаковки; стандартный CHM-просмотрщик Windows; права администратора не нужны; интерфейс китайский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB (128 MB recommended)",
+  "diskEn": "100 MB free space",
+  "extraEn": "7-Zip to unpack; the standard Windows CHM viewer; no admin rights; Chinese UI"
+ },
+ "shot": {"action": "keep"}
+},
+"833": {
+ "s": "XPEViewer: просмотр и редактирование PE-файлов (exe/dll) — заголовки, секции, импорт и экспорт, ресурсы, отладка, дизассемблер и hex; автора XELFViewer; портативно, win64",
+ "f": [
+  "XPEViewer (horsicq/XPEViewer) — бесплатный просмотрщик и редактор PE-файлов с открытым кодом (лицензия в репозитории) для Windows, Linux и macOS от автора XELFViewer: «PE file viewer/editor».",
+  "Возможности (по README): заголовки, секции, импорт и экспорт, ресурсы, отладочная информация, дизассемблер и hex-просмотр, редактирование полей; плагины и переводы сообщества (gitlocalize/XTranslation); портативность.",
+  "xpeviewer_win64_portable_0.05_x64.zip (0.05, 17,7 МБ, Windows 10/11 x64 — распаковать и запустить; в том же релизе есть сборка для winxp x86). Версия 0.05 давняя; используйте для своих или разрешённых файлов и работайте с копиями; права администратора не нужны; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте xpeviewer_win64_portable_0.05_x64.zip со страницы релизов GitHub (horsicq/XPEViewer) и распакуйте.",
+  "Запустите XPEViewer.exe и откройте PE-файл (exe/dll); для экспериментов используйте копию файла.",
+  "Изучите заголовки, секции, таблицы импорта и экспорта, ресурсы и отладочные данные в дереве.",
+  "Переключитесь на дизассемблер или hex-просмотр для анализа кода и данных.",
+  "При необходимости отредактируйте поля (только для своих или разрешённых файлов) и сохраните изменения в копию.",
+  "Установите плагины или языковой пакет из репозитория, если нужны дополнительные функции."
+ ],
+ "es": "XPEViewer: view and edit PE files (exe/dll) — headers, sections, imports and exports, resources, debug, disassembler and hex; by the XELFViewer author; portable, win64",
+ "ef": [
+  "XPEViewer (horsicq/XPEViewer) is a free open-source (licence in repo) PE file viewer and editor for Windows, Linux and macOS by the author of XELFViewer: PE file viewer/editor.",
+  "Features (per README): headers, sections, imports and exports, resources, debug information, disassembler and hex view, field editing; community plugins and translations (gitlocalize/XTranslation); portable.",
+  "xpeviewer_win64_portable_0.05_x64.zip (0.05, 17.7 MB, Windows 10/11 x64, unpack and run; the same release has a winxp x86 build). Version 0.05 is old; use it on your own or authorised files and work on copies; no admin rights; English UI."
+ ],
+ "eg": [
+  "Download xpeviewer_win64_portable_0.05_x64.zip from the GitHub releases page (horsicq/XPEViewer) and unpack it.",
+  "Run XPEViewer.exe and open a PE file (exe/dll); use a copy of the file for experiments.",
+  "Inspect headers, sections, import and export tables, resources and debug data in the tree.",
+  "Switch to the disassembler or hex view to analyse code and data.",
+  "If needed edit fields (your own or authorised files only) and save the changes to the copy.",
+  "Install plugins or a language pack from the repository if you need extra features."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также winxp x86 в релизе)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "128 МБ (рекомендуется 256 МБ)",
+  "disk": "50 МБ свободного места",
+  "extra": "Портативно; права администратора не нужны; только свои или разрешённые файлы; интерфейс английский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "128 MB (256 MB recommended)",
+  "diskEn": "50 MB free space",
+  "extraEn": "Portable; no admin rights; your own or authorised files only; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"834": {
+ "s": "torrra: поиск и загрузка торрентов из терминала (Textual TUI) — работает через Jackett или Prowlarr и Libtorrent, пауза и продолжение; Windows exe, macOS/Linux",
+ "f": [
+  "torrra (stabldev/torrra) — бесплатный инструмент на Python с открытым кодом (лицензия в репозитории): «Search and download torrents from your terminal» — TUI-клиент на Textual для поиска и загрузки торрентов.",
+  "Возможности (по README): поиск и скачивание из командной строки в интерфейсе Textual; работает через Jackett или Prowlarr и Libtorrent; пауза и продолжение загрузок; документация на torrra.readthedocs.io; установка через pip/pipx/UV или готовым исполняемым файлом.",
+  "torrra_v2.6.1_windows_x86_64.exe (2.6.1, 23,2 МБ, Windows 10/11 x64 — один exe; также macOS и Linux). Нужен настроенный Jackett или Prowlarr с доступом к трекерам; интерфейс английский; соблюдайте законодательство о торрент-трафике в вашей стране."
+ ],
+ "g": [
+  "Установите и настройте Jackett или Prowlarr (добавьте нужные трекеры) и запомните адрес API и ключ.",
+  "Скачайте torrra_v2.6.1_windows_x86_64.exe со страницы релизов GitHub (stabldev/torrra) или установите через pipx/UV (по README).",
+  "При первом запуске укажите в настройках torrra адрес и API-ключ Jackett/Prowlarr (конфигурационный файл создаётся автоматически).",
+  "Запустите torrra, введите поисковый запрос и выберите результат в TUI.",
+  "Запустите загрузку; во время неё можно ставить загрузку на паузу и продолжать.",
+  "Готовые файлы появятся в папке загрузок по умолчанию; используйте инструмент в рамках законодательства вашей страны."
+ ],
+ "es": "torrra: search and download torrents from the terminal (Textual TUI) — works via Jackett or Prowlarr and Libtorrent, pause and resume; Windows exe, macOS/Linux",
+ "ef": [
+  "torrra (stabldev/torrra) is a free open-source (licence in repo) Python tool: Search and download torrents from your terminal — a Textual TUI client for searching and downloading torrents.",
+  "Features (per README): search and download from the command line in a Textual interface; works through Jackett or Prowlarr and Libtorrent; pause and resume downloads; docs at torrra.readthedocs.io; install via pip/pipx/UV or a ready executable.",
+  "torrra_v2.6.1_windows_x86_64.exe (2.6.1, 23.2 MB, Windows 10/11 x64, single exe; macOS and Linux too). A configured Jackett or Prowlarr with tracker access is required; English UI; comply with the torrent laws of your country."
+ ],
+ "eg": [
+  "Install and configure Jackett or Prowlarr (add the trackers you need) and note the API address and key.",
+  "Download torrra_v2.6.1_windows_x86_64.exe from the GitHub releases page (stabldev/torrra) or install via pipx/UV (per README).",
+  "On first run enter the Jackett/Prowlarr address and API key in torrra settings (the config file is created automatically).",
+  "Launch torrra, type a search query and pick a result in the TUI.",
+  "Start the download; you can pause and resume it along the way.",
+  "Finished files land in the default download folder; use the tool within the laws of your country."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также macOS, Linux)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (рекомендуется 512 МБ)",
+  "disk": "100 МБ + место под загрузки",
+  "extra": "Настроенный Jackett или Prowlarr; интернет; права администратора не нужны; соблюдение законодательства о торрентах; интерфейс английский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (512 MB recommended)",
+  "diskEn": "100 MB + room for downloads",
+  "extraEn": "A configured Jackett or Prowlarr; internet; no admin rights; comply with torrent laws; English UI"
+ },
+ "shot": {"action": "keep"}
+}
+}

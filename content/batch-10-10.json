@@ -1,0 +1,362 @@
+{
+"1051": {
+ "s": "KMPlayer 4.2.3.38: мощный медиаплеер со встроенными кодеками — воспроизводит почти все форматы видео и аудио, поддерживает 3D, 4K и VR-видео, субтитры, скины, эквалайзер и потоковое воспроизведение; бесплатно, в мастере установки предлагаются дополнения; 56,9 МБ",
+ "f": [
+  "KMPlayer — один из самых популярных медиаплееров родом из Кореи: в нём есть собственный набор кодеков, поэтому он открывает AVI, MKV, MP4, FLV, WMV, MOV, TS, а также аудио почти без установки сторонних компонентов. Умеет воспроизводить 4K, 3D и панорамное VR-видео.",
+  "Возможности: гибкие настройки изображения и звука (эквалайзер, нормализация, сведение каналов), загрузка внешних субтитров и поиск их онлайн, скины, настраиваемая панель управления, скриншоты, захват кадров, синхронизация субтитров и звука, воспроизведение потоков URL, плейлисты, режим «всегда поверх окон», горячие клавиши и управление с пульта.",
+  "Лицензия и нюансы: плеер бесплатный, но установщик с SoftPortal/зеркал нередко предлагает дополнительные программы (антивирус, браузер и подобное) — снимайте галочки; сборки 4.x называют «KMPlayer Classic». Версия в каталоге — 4.2.3.38; поддерживаются Windows 7–11 (x86 и x64), интерфейс на русском."
+ ],
+ "g": [
+  "Запустите скачанный KMPlayer_4.2.3.38.exe и на всех экранах мастера снимите галочки с дополнительных программ.",
+  "Завершите установку с желаемыми ассоциациями видеофайлов.",
+  "Откройте видео двойным щелчком или через «Открыть файл»; для потока нажмите «Открыть URL».",
+  "Правой кнопкой по окну регулируйте звук, изображение, субтитры и скорость воспроизведения.",
+  "Для загрузки субтитров к видео используйте меню «Субтитры → Поиск субтитров».",
+  "В настройках (F2) настройте панель управления, скины и аппаратное ускорение.",
+  "Для скриншота нажмите Ctrl+E (или используйте меню «Захват»), для смены аудиодорожки — Alt+L."
+ ],
+ "es": "KMPlayer 4.2.3.38: a powerful media player with built-in codecs — plays almost any video and audio format, supports 3D, 4K and VR video, subtitles, skins, equalizer and streaming; free, setup offers extras; 56.9 MB",
+ "ef": [
+  "KMPlayer is one of the most popular media players, originally from Korea: it bundles its own codec set, so it opens AVI, MKV, MP4, FLV, WMV, MOV, TS and audio files almost without third-party components. It plays 4K, 3D and panoramic VR video.",
+  "Features: flexible video and audio tuning (equalizer, normalization, channel mixing), external subtitle loading and online subtitle search, skins, a customisable control bar, screenshots, frame capture, subtitle and audio sync, URL stream playback, playlists, always-on-top mode, hotkeys and remote control.",
+  "Licence and caveats: the player is free, but installers from mirrors often offer extra software (antivirus, a browser and such) — untick the boxes; 4.x builds are also called “KMPlayer Classic”. The catalog version is 4.2.3.38; Windows 7–11 are supported (x86 and x64), with a Russian interface."
+ ],
+ "eg": [
+  "Run the downloaded KMPlayer_4.2.3.38.exe and untick extra programs on every wizard screen.",
+  "Finish installation with the file associations you want.",
+  "Open a video by double-clicking it or via File → Open; for a stream use Open URL.",
+  "Right-click the window to adjust sound, picture, subtitles and playback speed.",
+  "To fetch subtitles use the Subtitles → Search subtitles menu.",
+  "In settings (F2) configure the control bar, skins and hardware acceleration.",
+  "For a screenshot press Ctrl+E (or use the Capture menu); to switch audio tracks press Alt+L."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x86 и x64",
+  "cpu": "Любой x86-совместимый процессор (для 4K — четырёхъядерный)",
+  "ram": "От 512 МБ (для 4K — от 2 ГБ)",
+  "disk": "Около 200 МБ",
+  "extra": "Права администратора для установки кодека; при установке снимите галочки дополнительного ПО",
+  "cpuEn": "Any x86-compatible CPU (a quad-core for 4K)",
+  "ramEn": "512 MB or more (2 GB or more for 4K)",
+  "diskEn": "About 200 MB",
+  "extraEn": "Administrator rights to register codecs; untick extra software during setup"
+ },
+ "shot": {"action": "keep"}
+},
+"1052": {
+ "s": "GOM Player 2.3.123: удобный медиаплеер с собственным набором кодеков, воспроизведением 360° и 4K-видео, автоматическим поиском субтитров, поиском недостающих кодеков и скинами; бесплатно, реклама в интерфейсе; 213,8 МБ",
+ "f": [
+  "GOM Player от корейской GOM & Company — медиаплеер с собственным набором кодеков: открывает большинство видеоформатов (AVI, MKV, MP4, MOV, WMV, FLV и другие) без установки отдельных кодеков, поддерживает 360°-видео и 4K.",
+  "Возможности: автоматический поиск субтитров онлайн (по названию файла) и ручная загрузка, поиск недостающих кодеков через GOM Codec Finder, управление горячими клавишами, скины, 3D-режим, воспроизведение недокачанных файлов, скриншоты, эквалайзер и режим «наложение видео».",
+  "Лицензия и нюансы: бесплатная версия показывает рекламу и предлагает подписку GOM Player Plus; установщик может предлагать сторонний софт — снимайте галочки. Версия в каталоге — 2.3.123 (ссылка на зеркало SoftPortal, глобальный установщик GOMPLAYERGLOBALSETUP_NEW.EXE); поддерживаются Windows 7–11, интерфейс на русском."
+ ],
+ "g": [
+  "Запустите скачанный GOMPLAYERGLOBALSETUP_NEW.EXE и пройдите установку, снимая галочки с дополнительных программ.",
+  "При первом запуске выберите язык, тему скина и типы файлов, которые GOM Player должен открывать.",
+  "Откройте видео и просмотрите его; для файла с незнакомым кодеком нажмите «Поиск кодека».",
+  "Для субтитров выберите «Правый клик → Субтитры → Поиск субтитров» и укажите язык или файл вручную.",
+  "Настройте качество изображения и звук через правую кнопку мыши или F5 (Настройки).",
+  "Для 360°- или VR-видео перетащите кадр мышью, чтобы изменить угол обзора.",
+  "Сделайте скриншот через «Меню → Захват экрана» или горячей клавишей."
+ ],
+ "es": "GOM Player 2.3.123: a convenient media player with its own codec set, 360° and 4K video playback, automatic subtitle search, missing codec finder and skins; free with in-app ads; 213.8 MB",
+ "ef": [
+  "GOM Player by Korean GOM & Company is a media player with its own codec set: it opens most video formats (AVI, MKV, MP4, MOV, WMV, FLV and others) without separate codecs and supports 360° video and 4K.",
+  "Features: automatic online subtitle search by file name and manual subtitle loading, missing codec lookup via GOM Codec Finder, hotkey control, skins, 3D mode, playback of partially downloaded files, screenshots, equalizer and a video overlay mode.",
+  "Licence and caveats: the free version shows ads and offers the GOM Player Plus subscription; the installer may suggest third-party software — untick it. The catalog version is 2.3.123 (link to a SoftPortal mirror, global installer GOMPLAYERGLOBALSETUP_NEW.EXE); Windows 7–11 are supported, the UI is in Russian."
+ ],
+ "eg": [
+  "Run the downloaded GOMPLAYERGLOBALSETUP_NEW.EXE and complete setup, unticking extra software.",
+  "On first launch pick the language, a skin theme and the file types GOM Player should open.",
+  "Open a video and watch it; if a codec is missing click “Codec Finder”.",
+  "For subtitles use right-click → Subtitles → Subtitle search and pick a language or load a file manually.",
+  "Tune picture and sound via the right-click menu or F5 (Preferences).",
+  "For 360° or VR video drag the picture with the mouse to change the viewing angle.",
+  "Take a screenshot via Menu → Screen capture or a hotkey."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x86 и x64",
+  "cpu": "Любой x86-совместимый процессор (для 4K — четырёхъядерный)",
+  "ram": "От 512 МБ (для 4K — от 2 ГБ)",
+  "disk": "Около 300 МБ",
+  "extra": "Доступ в интернет для поиска субтитров и рекламы; права администратора; при установке снимайте галочки дополнительного ПО",
+  "cpuEn": "Any x86-compatible CPU (a quad-core for 4K)",
+  "ramEn": "512 MB or more (2 GB or more for 4K)",
+  "diskEn": "About 300 MB",
+  "extraEn": "Internet access for subtitles and ads; administrator rights; untick extra software during setup"
+ },
+ "shot": {"action": "keep"}
+},
+"1053": {
+ "s": "Winamp 5.9.2: легендарный аудиоплеер — поддержка десятков форматов (MP3, FLAC, AAC, OGG, WAV), визуализации MilkDrop, плейлисты, эквалайзер, скины и интернет-радио SHOUTcast; бесплатно; 12,4 МБ",
+ "f": [
+  "Winamp — один из самых узнаваемых аудиоплееров в истории: быстрый, компактный, с фирменной визуализацией MilkDrop и тысячами скинов. Версия 5.9.2 — современное продолжение классической линейки: проигрывает MP3, FLAC, AAC, OGG, WAV, WMA и другие форматы, поддерживает плейлисты, эквалайзер и медиатеку.",
+  "Возможности: интернет-радио SHOUTcast, потоковые станции, поддержка CD и аппаратное воспроизведение, плагины DSP, визуализации, настраиваемый интерфейс (скины, «современный» и классический вид), горячие клавиши, режим компактной панели, нормализация громкости.",
+  "Лицензия и нюансы: плеер бесплатный, принадлежит компании Llama Group (бренд Winamp); установщик может предлагать дополнительные компоненты — выбирайте «Custom install» и снимайте галочки. Версия в каталоге — 5.9.2 (официальная ссылка download.winamp.com); поддерживаются Windows 7–11, интерфейс на русском."
+ ],
+ "g": [
+  "Запустите скачанный winamp_latest_full.exe и примите соглашение.",
+  "На экране выбора компонентов отметьте только нужное (классический скин, файловые ассоциации) и снимите лишние галочки.",
+  "После установки нажмите «Play» и выберите файлы или перетащите их в окно плейлиста.",
+  "Для настроек звука откройте кнопку «EQ» и подберите эквалайзер под наушники или колонки.",
+  "Добавьте интернет-радио через панель SHOUTcast или вставьте URL потока в плейлист.",
+  "В меню «Опции → Визуализация → Запустить» включите MilkDrop для эффектов под музыку.",
+  "В «Опции → Настройки → Скины» выберите оформление, в «Опции → Язык» — русский интерфейс."
+ ],
+ "es": "Winamp 5.9.2: the legendary audio player — dozens of formats (MP3, FLAC, AAC, OGG, WAV), MilkDrop visualisations, playlists, equalizer, skins and SHOUTcast internet radio; free; 12.4 MB",
+ "ef": [
+  "Winamp is one of the most recognisable audio players in history: fast, compact, with the signature MilkDrop visualiser and thousands of skins. Version 5.9.2 is the modern continuation of the classic line: it plays MP3, FLAC, AAC, OGG, WAV, WMA and more, supports playlists, an equalizer and a media library.",
+  "Features: SHOUTcast internet radio, streaming stations, CD playback and hardware decoding, DSP plug-ins, visualisations, a customisable interface (skins, modern and classic views), hotkeys, a compact window mode and loudness normalisation.",
+  "Licence and caveats: the player is free and owned by Llama Group (the Winamp brand); the installer may offer extra components — pick Custom install and untick them. The catalog version is 5.9.2 (official download.winamp.com link); Windows 7–11 are supported, the UI is in Russian."
+ ],
+ "eg": [
+  "Run the downloaded winamp_latest_full.exe and accept the agreement.",
+  "On the components screen tick only what you need (classic skin, file associations) and clear extra boxes.",
+  "After setup press Play and pick files or drag them into the playlist window.",
+  "For sound tuning open the EQ button and shape the equaliser for your headphones or speakers.",
+  "Add internet radio via the SHOUTcast panel or paste a stream URL into the playlist.",
+  "Under Options → Visualisation → Start enable MilkDrop for effects to the music.",
+  "In Options → Preferences → Skins pick a look, in Options → Language switch to Russian."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x86 и x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 256 МБ",
+  "disk": "Около 50 МБ",
+  "extra": "Звуковая карта; доступ в интернет для интернет-радио; права администратора для установки",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "256 MB or more",
+  "diskEn": "About 50 MB",
+  "extraEn": "A sound card; internet access for internet radio; administrator rights for installation"
+ },
+ "shot": {"action": "keep"}
+},
+"1054": {
+ "s": "foobar2000 2.26.5: минималистичный аудиоплеер для требовательных слушателей — без лишнего интерфейса, поддержка FLAC, DSD, ReplayGain, WASAPI/ASIO, DSP-плагины, медиатека и гибкая настройка; бесплатно (freeware); 8,0 МБ",
+ "f": [
+  "foobar2000 — аудиоплеер от Петера Павловского (одного из создателей Winamp), который ценят за минимализм и качество звука: нет тяжёлого интерфейса и рекламы, зато поддерживаются FLAC, ALAC, DSD, Opus, WAV, MP3 и десятки других форматов, ReplayGain, точная работа с WASAPI и ASIO.",
+  "Возможности: продвинутая медиатека с запросами и тегами, гибкие плейлисты, панель свойств и тегирования, конвертер с поддержкой кодеков, DSP-цепочки (ресемплинг, эквалайзер, кроссфейд), темы оформления (по умолчанию простая, но есть «колонны» и альбомные обложки), плагины и компоненты, потоковое воспроизведение, удалённое управление.",
+  "Лицензия и нюансы: программа бесплатная (freeware, не open-source) от автора, обновляется до сих пор; есть отдельная версия x64 (в каталоге foobar2000-x64_v2.26.5.exe) и облегчённая portable. Интерфейс на английском, русификатор и темы ставятся отдельными компонентами. Поддерживаются Windows 7–11."
+ ],
+ "g": [
+  "Запустите скачанный foobar2000-x64_v2.26.5.exe и выберите тип установки: Standard или Portable (на флешку).",
+  "Отметьте файловые ассоциации для аудиоформатов и папку установки. По завершении откроется окно плеера.",
+  "Перетащите папку с музыкой в окно — она попадёт в плейлист и медиатеку.",
+  "В «File → Preferences → Media Library» добавьте папки с музыкой и нажмите Rescan, чтобы создать медиатеку.",
+  "Правой кнопкой по файлу → Properties можно отредактировать теги; Convert — перекодировать формат.",
+  "Для вывода звука без микшера в «Preferences → Playback → Output» выберите WASAPI или ASIO.",
+  "Дополнительные панели и колонны ставятся через компоненты (preferences → Components), например Columns UI."
+ ],
+ "es": "foobar2000 2.26.5: a minimalist audio player for demanding listeners — no clutter, support for FLAC, DSD, ReplayGain, WASAPI/ASIO, DSP plug-ins, a media library and deep customisation; free (freeware); 8.0 MB",
+ "ef": [
+  "foobar2000 is an audio player by Peter Pawlowski (one of Winamp's creators), valued for minimalism and sound quality: no heavy UI or ads, yet it supports FLAC, ALAC, DSD, Opus, WAV, MP3 and dozens of other formats, ReplayGain, bit-perfect WASAPI and ASIO output.",
+  "Features: an advanced media library with queries and tags, flexible playlists, a properties and tagging panel, a converter with codec support, DSP chains (resampling, equalizer, crossfade), UI themes (plain by default, plus Columns and album art views), plug-ins and components, streaming playback and remote control.",
+  "Licence and caveats: the program is free (freeware, not open source) and still maintained; there is a separate x64 build (foobar2000-x64_v2.26.5.exe in the catalog) and a light portable edition. The UI is in English; Russian language packs and themes are separate components. Windows 7–11 are supported."
+ ],
+ "eg": [
+  "Run the downloaded foobar2000-x64_v2.26.5.exe and choose the install type: Standard or Portable (to a USB drive).",
+  "Tick file associations for audio formats and pick the install folder; the player opens when done.",
+  "Drag a music folder into the window — it lands in the playlist and library.",
+  "Under File → Preferences → Media Library add music folders and click Rescan to build the library.",
+  "Right-click a file → Properties to edit tags; Convert re-encodes the track.",
+  "For bit-perfect output pick WASAPI or ASIO in Preferences → Playback → Output.",
+  "Extra panels and columns arrive via components (Preferences → Components), for example Columns UI."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x64 (есть и x86-сборка)",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 128 МБ",
+  "disk": "Около 30 МБ",
+  "extra": "Звуковая карта; права администратора для установки в Program Files; бесплатно (freeware)",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "128 MB or more",
+  "diskEn": "About 30 MB",
+  "extraEn": "A sound card; administrator rights to install to Program Files; free (freeware)"
+ },
+ "shot": {"action": "keep"}
+},
+"1055": {
+ "s": "Format Factory 5.22.0: многофункциональный конвертер медиафайлов — видео в MP4, AVI, MKV, аудио в MP3, FLAC, рип DVD, обрезка, склейка, замена звука и извлечение дорожек, пакетная обработка; бесплатно, установщик предлагает дополнения; 162,7 МБ",
+ "f": [
+  "Format Factory (PA Studio, Китай) — универсальный конвертер: перекодирует видео (MP4, AVI, MKV, WMV, MOV, FLV, WebM и другие), звук (MP3, FLAC, WAV, AAC, OGG и другие), картинки и DVD-диски, поддерживает пакетную обработку и готовые профили под устройства (iPhone, Android, PlayStation, телевизоры).",
+  "Возможности: обрезка и склейка видео, замена и извлечение аудиодорожек, кадрирование и поворот, водяные знаки, субтитры, извлечение DVD, конвертация в GIF, сжатие видео с выбором битрейта, размера и кодека (H.264, H.265, VP9), ускорение аппаратными кодеками, менеджер задач с очередью.",
+  "Лицензия и нюансы: программа бесплатная, но установщик с зеркал часто навязывает дополнительный софт и меняет стартовую страницу браузера — снимайте галочки и выбирайте «Настраиваемую установку». Интерфейс переведён на русский. Версия в каталоге — 5.22.0 (файл FFSetup5.22.0.0.exe); поддерживаются Windows 7–11."
+ ],
+ "g": [
+  "Запустите скачанный FFSetup5.22.0.0.exe и на экране предложений снимите все галочки дополнительного ПО, выбрав настраиваемую установку.",
+  "После запуска выберите слева категорию «Видео», «Аудио» или «Изображение», затем нужный выходной формат.",
+  "Нажмите «Добавить файлы» и укажите исходники; для DVD используйте меню «DVD → DVD в видеофайл».",
+  "В настройках профиля задайте качество, кодек, размер и битрейт, при необходимости — обрезку и водяной знак.",
+  "Укажите папку назначения внизу окна и нажмите «Старт».",
+  "Следите за очередью на вкладке «Задание»; после завершения нажмите «Открыть папку вывода».",
+  "Для склейки нескольких файлов выберите «Объединить файлы» в правом меню и добавьте их в нужном порядке."
+ ],
+ "es": "Format Factory 5.22.0: a multi-purpose media converter — video to MP4, AVI, MKV, audio to MP3, FLAC, DVD ripping, trimming, merging, audio replacement and track extraction, batch processing; free, setup offers extras; 162.7 MB",
+ "ef": [
+  "Format Factory (PA Studio, China) is a universal converter: it transcodes video (MP4, AVI, MKV, WMV, MOV, FLV, WebM and more), audio (MP3, FLAC, WAV, AAC, OGG and more), images and DVD discs, with batch processing and ready profiles for devices (iPhone, Android, PlayStation, TVs).",
+  "Features: video trimming and merging, audio track replacement and extraction, cropping and rotation, watermarks, subtitles, DVD ripping, GIF conversion, video compression with bitrate, size and codec choice (H.264, H.265, VP9) and hardware-accelerated encoding, a task manager with a queue.",
+  "Licence and caveats: the program is free, but installers from mirrors often push extra software and change the browser homepage — untick the boxes and pick Custom install. The UI is available in Russian. The catalog version is 5.22.0 (file FFSetup5.22.0.0.exe); Windows 7–11 are supported."
+ ],
+ "eg": [
+  "Run the downloaded FFSetup5.22.0.0.exe, untick every extra software offer and choose custom installation.",
+  "In the app pick the Video, Audio or Image category on the left, then the output format.",
+  "Click “Add files” and select the sources; for DVDs use the DVD → DVD to video file menu.",
+  "In profile settings set quality, codec, size and bitrate, plus trimming or a watermark if needed.",
+  "Choose the destination folder at the bottom and click Start.",
+  "Follow the queue in the Task tab; when done click “Open output folder”.",
+  "To join files pick “Merge files” in the right-hand menu and add them in the right order."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x86 и x64",
+  "cpu": "Двухъядерный процессор или лучше",
+  "ram": "Минимум 2 ГБ",
+  "disk": "Около 500 МБ плюс место под выходные файлы",
+  "extra": "Права администратора; кодеки встроены; при установке снимайте галочки дополнительного ПО",
+  "cpuEn": "Dual-core CPU or better",
+  "ramEn": "2 GB minimum",
+  "diskEn": "About 500 MB plus space for output files",
+  "extraEn": "Administrator rights; codecs are bundled; untick extra software during setup"
+ },
+ "shot": {"action": "keep"}
+},
+"1056": {
+ "s": "CapCut 9.7.1 (ByteDance): современный видеоредактор для монтажа роликов и коротких видео — автосубтитры, шаблоны, эффекты, хромакей, удаление фона, переходы и экспорт до 4K; бесплатно, часть функций по подписке Pro; 565,6 МБ",
+ "f": [
+  "CapCut — видеоредактор от ByteDance (разработчика TikTok): ориентирован на быстрый монтаж коротких видео и роликов для соцсетей, но подходит и для обычных проектов. В бесплатной версии есть многодорожечный таймлайн, обрезка, переходы, эффекты, стикеры, текст, фильтры и экспорт в разных форматах и разрешениях.",
+  "Сильные стороны: автоматические субтитры (распознавание речи, в том числе на русском), шаблоны, хромакей и умное удаление фона без зелёного экрана, стабилизация видео, автоулучшение качества, спид-рампы, кейфреймы, ключевые слова и озвучка, большая библиотека музыки и звуковых эффектов, синхронизация проектов с мобильной версией.",
+  "Лицензия и нюансы: приложение бесплатное, но часть эффектов, шаблонов и экспортных функций открывается по подписке Pro; для работы и входа нужен аккаунт (почта, Google, TikTok и другие), а приложение собирает телеметрию. Версия в каталоге — 9.7.1 (ссылка на зеркало SoftPortal); поддерживаются Windows 10 и 11 (x64)."
+ ],
+ "g": [
+  "Запустите скачанный capcut_capcutpc_installer.exe и установите приложение.",
+  "Войдите в аккаунт CapCut (или зарегистрируйтесь по почте).",
+  "На стартовом экране нажмите «Создать проект» и импортируйте видео, фото и музыку кнопкой «Импорт».",
+  "Перетащите клипы на таймлайн и обрежьте лишнее инструментом «Разделить» (Ctrl+B).",
+  "Добавьте субтитры: «Текст → Автосубтитры» и выберите язык распознавания.",
+  "Примените переходы, эффекты и цветокоррекцию из панели справа; для фона без зелёного экрана — «Удаление фона».",
+  "Нажмите «Экспорт», выберите разрешение (до 4K), частоту кадров и формат, затем «Экспортировать»."
+ ],
+ "es": "CapCut 9.7.1 (ByteDance): a modern video editor for clips and short videos — auto captions, templates, effects, chroma key, background removal, transitions and export up to 4K; free, some features are behind the Pro subscription; 565.6 MB",
+ "ef": [
+  "CapCut is a video editor from ByteDance (the maker of TikTok): it targets fast editing of short videos and social posts, yet fits regular projects too. The free version offers a multi-track timeline, trimming, transitions, effects, stickers, text, filters and export in various formats and resolutions.",
+  "Strong points: automatic captions (speech recognition, including Russian), templates, chroma key and smart background removal without a green screen, video stabilisation, auto enhancement, speed ramps, keyframes, keywords and voice-over, a large music and sound effects library and project sync with the mobile app.",
+  "Licence and caveats: the app is free, but some effects, templates and export options require a Pro subscription; an account is needed to work (email, Google, TikTok and others) and the app collects telemetry. The catalog version is 9.7.1 (link to a SoftPortal mirror); Windows 10 and 11 are supported (x64)."
+ ],
+ "eg": [
+  "Run the downloaded capcut_capcutpc_installer.exe and install the app.",
+  "Sign in to a CapCut account (or register with email).",
+  "On the home screen click “Create project” and import video, photos and music with the Import button.",
+  "Drag clips onto the timeline and trim with the Split tool (Ctrl+B).",
+  "Add subtitles: Text → Auto captions and choose the recognition language.",
+  "Apply transitions, effects and colour grading from the right panel; for background replacement use Background removal.",
+  "Click Export, choose resolution (up to 4K), frame rate and format, then Export."
+ ],
+ "spec": {
+  "os": "Windows 10 и Windows 11",
+  "bit": "x64",
+  "cpu": "Четырёхъядерный процессор с поддержкой AVX",
+  "ram": "Минимум 8 ГБ",
+  "disk": "Около 2 ГБ плюс место под проекты и кэш",
+  "extra": "Доступ в интернет и аккаунт CapCut; видеокарта с поддержкой аппаратного декодирования; часть функций — по подписке Pro",
+  "cpuEn": "Quad-core CPU with AVX support",
+  "ramEn": "8 GB minimum",
+  "diskEn": "About 2 GB plus space for projects and cache",
+  "extraEn": "Internet access and a CapCut account; a GPU with hardware decoding; some features need a Pro subscription"
+ },
+ "shot": {"action": "keep"}
+},
+"1057": {
+ "s": "XviD4PSP 9.0.3: видеоконвертер с тонкими настройками кодирования — пресеты для PSP, PS3, iPhone, Android, Xbox и ПК, пакетная обработка, фильтры, аппаратное ускорение и поддержка AviSynth/VapourSynth; бесплатно, открытый исходный код; 84,3 МБ",
+ "f": [
+  "XviD4PSP — видеоконвертер с уклоном в тонкую настройку кодирования: позволяет выбрать контейнер, видеокодек (x264, x265, VP9, AV1 и другие), аудиокодек, битрейт, разрешение, частоту кадров и фильтры, а для новичков предусмотрены готовые пресеты под устройства — PSP, PS3, iPhone, iPad, Android, Xbox и ПК.",
+  "Возможности: пакетная обработка, очередь задач, аппаратное кодирование NVIDIA NVENC, AMD AMF и Intel Quick Sync, фильтры обработки (деинтерлейсинг, шумоподавление, изменение размера, кроп, субтитры), работа с AviSynth и VapourSynth, извлечение дорожек и глав из DVD/Blu-ray, конвертация аудио.",
+  "Лицензия и нюансы: программа бесплатная и распространяется с открытым исходным кодом (проект на GitHub), в каталоге — архив XviD4PSP-win64.zip, который распаковывается без установки. Интерфейс на русском и английском; поддерживаются Windows 7–11 (x64)."
+ ],
+ "g": [
+  "Распакуйте скачанный архив XviD4PSP-win64.zip в папку и запустите XviD4PSP.exe.",
+  "Перетащите видеофайлы в окно программы или нажмите «Открыть».",
+  "Выберите пресет устройства или вручную задайте контейнер и кодеки (например, MKV + x265 + AAC).",
+  "В разделе «Видео» настройте разрешение, битрейт, частоту кадров и качество; при необходимости включите аппаратное кодирование.",
+  "Во вкладке «Фильтры» добавьте деинтерлейсинг, шумоподавление или изменение размера.",
+  "Укажите папку вывода и нажмите «Старт»; следите за прогрессом в очереди.",
+  "Сохранённые шаблоны настроек используйте для повторяющихся задач."
+ ],
+ "es": "XviD4PSP 9.0.3: a video converter with fine encoding settings — presets for PSP, PS3, iPhone, Android, Xbox and PC, batch processing, filters, hardware acceleration and AviSynth/VapourSynth support; free and open source; 84.3 MB",
+ "ef": [
+  "XviD4PSP is a video converter focused on fine encoding control: pick the container, video codec (x264, x265, VP9, AV1 and others), audio codec, bitrate, resolution, frame rate and filters, while ready presets cover PSP, PS3, iPhone, iPad, Android, Xbox and PC for beginners.",
+  "Features: batch processing, a job queue, hardware encoding via NVIDIA NVENC, AMD AMF and Intel Quick Sync, filters (deinterlacing, denoise, resizing, cropping, subtitles), AviSynth and VapourSynth support, extracting tracks and chapters from DVD/Blu-ray, and audio conversion.",
+  "Licence and caveats: the program is free and open source (project on GitHub); the catalog ships XviD4PSP-win64.zip, which unpacks without installation. The UI is in Russian and English; Windows 7–11 are supported (x64)."
+ ],
+ "eg": [
+  "Unpack the downloaded XviD4PSP-win64.zip into a folder and run XviD4PSP.exe.",
+  "Drag video files into the window or click Open.",
+  "Pick a device preset or set the container and codecs manually (for example MKV + x265 + AAC).",
+  "Under Video set resolution, bitrate, frame rate and quality; enable hardware encoding if available.",
+  "On the Filters tab add deinterlacing, denoise or resizing.",
+  "Choose the output folder and press Start; watch progress in the queue.",
+  "Save setting templates for recurring tasks."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x64",
+  "cpu": "Двухъядерный процессор или лучше",
+  "ram": "Минимум 2 ГБ",
+  "disk": "Около 500 МБ плюс место под выходные файлы",
+  "extra": "Права администратора не нужны (портативный архив); для аппаратного кодирования — видеокарта NVIDIA, AMD или Intel с поддержкой; бесплатно",
+  "cpuEn": "Dual-core CPU or better",
+  "ramEn": "2 GB minimum",
+  "diskEn": "About 500 MB plus space for output files",
+  "extraEn": "No admin rights needed (portable archive); an NVIDIA, AMD or Intel GPU for hardware encoding; free"
+ },
+ "shot": {"action": "keep"}
+},
+"1058": {
+ "s": "Avidemux 2.7.6: лёгкий линейный видеоредактор для быстрой обрезки, фильтрации и перекодирования роликов — прост в освоении, работает с AVI, MP4, MKV, поддерживает встроенные кодеки x264, Xvid, MP3, AAC и фильтры; бесплатно, открытый исходный код; 38,1 МБ",
+ "f": [
+  "Avidemux — компактный линейный видеоредактор с открытым исходным кодом (GPL): позволяет быстро вырезать лишние куски, вырезать рекламу, склеивать фрагменты, перекодировать видео и менять контейнер без сложного таймлайна. Отлично подходит для простых задач вроде «обрезать начало и конец» или «уменьшить размер».",
+  "Возможности: работа с AVI, MP4, MKV, MPEG-TS, FLV, WebM; встроенные кодеки x264, x265, Xvid, VP9, MP3, AAC, AC3, Opus; режим «копирования» потока без перекодирования; фильтры — кадрирование, изменение размера, деинтерлейсинг, резкость, шумоподавление, субтитры; маркеры, автоматическая вставка глав, пакетная обработка через скрипты и очередь заданий.",
+  "Лицензия и нюансы: программа бесплатна, исходники на GitHub и SourceForge; в каталоге 32-битный установщик avidemux_2.7.6_win32.exe с зеркала SoftPortal; есть и 64-битные сборки. Интерфейс на русском; поддерживаются Windows 7–11 и Linux/macOS."
+ ],
+ "g": [
+  "Запустите скачанный avidemux_2.7.6_win32.exe и установите программу.",
+  "Откройте видео через «Файл → Открыть» (или перетащите файл в окно).",
+  "Найдите на полосе прокрутки нужный кадр и поставьте маркер «A» кнопками-квадратиками под таймлайном, затем «B» для второго края.",
+  "Чтобы оставить только выделенное, нажмите «Правка → Удалить» или «Копировать» фрагмент.",
+  "Внизу выберите видеокодек и аудиокодек: для быстрой обрезки без потерь поставьте «Копировать» (Copy).",
+  "Для перекодирования выберите x264/MP4 или x265/MKV и настройте качество.",
+  "Нажмите «Файл → Сохранить» (или Ctrl+S) и укажите имя выходного файла."
+ ],
+ "es": "Avidemux 2.7.6: a lightweight linear video editor for quick cutting, filtering and re-encoding — easy to learn, works with AVI, MP4, MKV, includes x264, Xvid, MP3, AAC codecs and filters; free and open source; 38.1 MB",
+ "ef": [
+  "Avidemux is a compact open-source (GPL) linear video editor: quickly cut unwanted parts, remove ads, join segments, re-encode video and change containers without a complex timeline. It fits simple jobs like trimming the start and end or shrinking the file.",
+  "Features: AVI, MP4, MKV, MPEG-TS, FLV, WebM support; built-in x264, x265, Xvid, VP9, MP3, AAC, AC3 and Opus codecs; stream-copy mode with no re-encoding; filters — cropping, resizing, deinterlacing, sharpening, denoise, subtitles; markers, automatic chapters, batch scripting and a job queue.",
+  "Licence and caveats: the program is free, sources on GitHub and SourceForge; the catalog ships the 32-bit installer avidemux_2.7.6_win32.exe from a SoftPortal mirror, and 64-bit builds also exist. The UI is in Russian; Windows 7–11, Linux and macOS are supported."
+ ],
+ "eg": [
+  "Run the downloaded avidemux_2.7.6_win32.exe and install.",
+  "Open a video via File → Open (or drag it into the window).",
+  "Navigate to the frame on the timeline and set marker A with the small buttons below, then B for the second edge.",
+  "To keep only the selection use Edit → Delete or Copy the segment.",
+  "At the bottom choose video and audio codecs: for lossless trimming pick Copy.",
+  "For re-encoding select x264/MP4 or x265/MKV and set the quality.",
+  "Click File → Save (or Ctrl+S) and enter the output file name."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x86 (в каталоге; есть 64-битные сборки)",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 512 МБ",
+  "disk": "Около 100 МБ плюс место под выходной файл",
+  "extra": "Права администратора для установки; для кодирования H.265 желателен 64-битный процессор; бесплатно (GPL)",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "512 MB or more",
+  "diskEn": "About 100 MB plus space for the output file",
+  "extraEn": "Administrator rights for installation; a 64-bit CPU is desirable for H.265 encoding; free (GPL)"
+ },
+ "shot": {"action": "keep"}
+}
+}

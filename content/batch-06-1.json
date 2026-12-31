@@ -1,0 +1,1127 @@
+{
+"571": {
+ "s": "Ytdlp Interface: удобная графическая оболочка для yt-dlp — скачивание видео YouTube и тысяч сайтов в выбранном качестве",
+ "f": [
+  "Ytdlp Interface (ErrorFlynn/ytdlp-interface) — бесплатная программа с открытым кодом для Windows: «Windows graphical interface for yt-dlp, designed as a simple YouTube downloader» — графическая оболочка для мощнейшего консольного загрузчика yt-dlp, который умеет скачивать видео и аудио с YouTube и тысяч других сайтов, поддерживаемых yt-dlp.",
+  "Возможности: вставка ссылки и выбор формата/качества (разрешение, кодек, аудио/видео), скачивание плейлистов и списков ссылок, выбор папки сохранения и шаблона имени, извлечение аудиодорожки, встраивание субтитров/обложки/метаданных (при наличии ffmpeg), очередь/прогресс, история, а также поле для собственных аргументов yt-dlp (для продвинутых функций: куки, плейлисты, фрагменты) и тёмная/светлая тема.",
+  "Ytdlp Interface бесплатна (открытый код, лицензия в репозитории), Windows-сборка ytdlp-interface_x86_7z (2.21.1; в архиве также ytdlp-interface_x86.7z; 7-Zip, работает и на x64). Требует .NET Framework 4.x (есть в Windows 10/11) и yt-dlp.exe — интерфейс должен лежать рядом с yt-dlp.exe (или укажите путь/скачайте его через программу); для склейки видео+аудио и встраивания субтитров положите рядом ffmpeg.exe. Полезен тем, кто хочет скачать ролик в нужном качестве без командной строки и лишних настроек. Уважайте авторские права и условия сервисов — скачивайте только контент, который вам разрешён (свои материалы, свободные лицензии, разрешение автора)."
+ ],
+ "g": [
+  "Скачайте архив ytdlp-interface_x86_7z (2.21.1) со страницы релизов GitHub (ErrorFlynn/ytdlp-interface), распакуйте 7-Zip в папку (например, C:\\ytdlp-interface).",
+  "Скачайте yt-dlp.exe со страницы релизов yt-dlp/yt-dlp и положите в ту же папку (или укажите путь к нему в настройках интерфейса); при желании положите рядом ffmpeg.exe (для склейки форматов, субтитров, аудио).",
+  "Запустите ytdlp-interface.exe; вставьте ссылку на видео в поле ввода (Program → Paste/или Ctrl+V) и нажмите «Analyze/Fetch».",
+  "Выберите формат/качество в списке (например, 1080p mp4 или «audio only» для аудио) и папку сохранения (Settings → Output folder / шаблон имени).",
+  "Нажмите «Download»; следите за прогрессом в очереди/логе; при ошибке обновите yt-dlp.exe (сайты меняют API).",
+  "Для плейлиста/нескольких ссылок используйте очередь/список (Add to queue) и при необходимости поле дополнительных аргументов yt-dlp (например, cookies-from-browser chrome для приватных видео).",
+  "Проверьте файл в папке назначения; настройте тему/язык интерфейса в Settings; обновляйте интерфейс через релизы."
+ ],
+ "es": "Ytdlp Interface: a convenient GUI for yt-dlp — download YouTube and thousands of sites' videos in the chosen quality",
+ "ef": [
+  "Ytdlp Interface (ErrorFlynn/ytdlp-interface) is a free open-source program for Windows: a Windows graphical interface for yt-dlp, designed as a simple YouTube downloader — a GUI for the powerful yt-dlp console downloader that supports YouTube and thousands of other sites.",
+  "Features: paste a link and choose format/quality (resolution, codec, audio/video), download playlists and link lists, output folder and filename template, audio extraction, embedding subtitles/thumbnail/metadata (with ffmpeg), queue/progress, history, a field for custom yt-dlp arguments (cookies, playlists, fragments) and a dark/light theme.",
+  "Ytdlp Interface is free (open source, licence in repo), Windows build ytdlp-interface_x86_7z (2.21.1; also x86.7z; 7-Zip, runs on x64 too). Needs .NET Framework 4.x (in Windows 10/11) and yt-dlp.exe next to it (or set the path/download via the app); put ffmpeg.exe nearby to merge video+audio and embed subtitles. Useful for grabbing a clip in the right quality without command-line. Respect copyright and site terms — download only content you are allowed to."
+ ],
+ "eg": [
+  "Download ytdlp-interface_x86_7z (2.21.1) from GitHub releases (ErrorFlynn/ytdlp-interface) and unpack with 7-Zip (e.g. C:\\ytdlp-interface).",
+  "Download yt-dlp.exe from yt-dlp/yt-dlp releases and put it in the same folder (or set the path in settings); optionally place ffmpeg.exe nearby (merging, subtitles, audio).",
+  "Run ytdlp-interface.exe; paste a video link (Program → Paste / Ctrl+V) and press Analyze/Fetch.",
+  "Pick the format/quality (e.g. 1080p mp4 or audio only) and the output folder (Settings → Output folder / filename template).",
+  "Press Download; watch the queue/log; on errors update yt-dlp.exe (sites change their APIs).",
+  "For playlists/several links use the queue/list and the extra yt-dlp arguments field (e.g. cookies-from-browser chrome for private videos).",
+  "Check the file in the output folder; tune theme/language in Settings; update the interface via releases."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (сборка x86 совместима с Win7)",
+  "bit": "x86 (работает на x64)",
+  "cpu": "Любой x86-совместимый",
+  "ram": "128 МБ (рекомендуется 256 МБ)",
+  "disk": "50 МБ + место под видео",
+  "extra": ".NET Framework 4.x (встроен в Windows 10/11); yt-dlp.exe рядом с интерфейсом; ffmpeg.exe для склейки/субтитров (по желанию); 7-Zip; интернет; права администратора не требуются",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "128 MB (256 MB recommended)",
+  "diskEn": "50 MB + video space",
+  "extraEn": ".NET Framework 4.x (built into Windows 10/11); yt-dlp.exe next to the GUI; ffmpeg.exe for merging/subtitles (optional); 7-Zip; internet; no admin rights"
+ },
+ "shot": {"action": "keep"}
+},
+"572": {
+ "s": "Mellow: прозрачный прокси-клиент с правилами маршрутизации (аналог Proxifier) — трафик приложений через SOCKS/HTTP-прокси или VPN",
+ "f": [
+  "Mellow (mellow-io/mellow) — бесплатный прокси-клиент с открытым кодом для Windows/macOS/Linux: «rule-based global transparent proxy client… also a Proxifier alternative» — он перехватывает сетевые соединения приложений на уровне системы и направляет их по правилам через указанные вами прокси-серверы (SOCKS5/HTTP/Shadowsocks-совместимые/VPN) или напрямую.",
+  "Как работает: вы описываете в конфигурационном файле (JSON/JSON5) список «outbound» (прокси и прямые соединения) и правила маршрутизации (по домену, IP/CIDR, порту, процессу), а Mellow перенаправляет трафик системы/приложений согласно правилам — для программ, не умеющих работать с прокси, или для раздельного туннелирования (часть сайтов — через прокси, часть — напрямую). Включается системный прокси/перехват, есть трей-иконка, логи соединений и режимы запуска.",
+  "Mellow бесплатен (открытый код, лицензия в репозитории), Windows-сборка Mellow.Setup.0.1.22.exe (0.1.22, Windows 10/11 x64). Полезен пользователям, у которых есть свои прокси-серверы и нужна гибкая маршрутизация по приложениям/доменам. Требует собственный прокси/VPN-сервер (Mellow не предоставляет серверы) и ручного написания/правки конфигурации; нужны права администратора для установки перехвата (системный прокси/сервис); проект давно не обновляется (0.1.22) — проверяйте совместимость с современными Windows; соблюдайте законы и условия провайдера при использовании прокси."
+ ],
+ "g": [
+  "Подготовьте прокси-серверы (SOCKS5/HTTP и т.п.) с адресами, портами и паролями — Mellow работает только как клиент к вашим серверам.",
+  "Скачайте Mellow.Setup.0.1.22.exe со страницы релизов GitHub (mellow-io/mellow) и установите; запустите приложение (требуются права администратора для установки).",
+  "Откройте папку конфигурации (обычно %APPDATA%\\Mellow или указанную в настройках) и отредактируйте файл mellow.json5: секции outbounds (прокси и direct) и routing.rules (например, «domain:example.com → proxy», «ip:10.0.0.0/8 → direct»).",
+  "В трее нажмите «Enable/Start» — Mellow включит системный прокси/перехват; проверьте статус и логи (вкладка/меню Log).",
+  "Проверьте маршрутизацию: откройте сайт из правила proxy и сайт из direct — в логах должно быть видно, какое соединение куда ушло.",
+  "Для отдельных приложений используйте правила по процессу/имени exe; при необходимости отключайте перехват (Disable) и возвращайте системный прокси.",
+  "Проект не обновляется (0.1.22): если на вашей версии Windows перехват не работает, рассмотрите актуальные аналоги (sing-box, Mihomo/Clash, Proxifier-подобные) с вашими конфигурациями."
+ ],
+ "es": "Mellow: a transparent proxy client with routing rules (a Proxifier alternative) — route app traffic via SOCKS/HTTP proxies",
+ "ef": [
+  "Mellow (mellow-io/mellow) is a free open-source proxy client for Windows/macOS/Linux: a rule-based global transparent proxy client… also a Proxifier alternative — it intercepts application network connections at system level and routes them by rules through the proxies you specify (SOCKS5/HTTP/Shadowsocks-compatible/VPN) or directly.",
+  "How it works: you describe outbounds (proxies and direct connections) and routing rules (by domain, IP/CIDR, port, process) in a JSON/JSON5 config, and Mellow redirects system/app traffic accordingly — for apps that cannot use a proxy or for split tunnelling (some sites via proxy, some direct). It enables system proxy/interception, has a tray icon, connection logs and launch modes.",
+  "Mellow is free (open source, licence in repo), Windows build Mellow.Setup.0.1.22.exe (0.1.22, Windows 10/11 x64). Useful when you have your own proxy servers and need flexible per-app/domain routing. Needs your own proxy/VPN server (Mellow provides none) and manual config; admin rights for setup (system proxy/service); the project is old (0.1.22) — check compatibility with current Windows; obey laws and ISP terms."
+ ],
+ "eg": [
+  "Prepare your proxy servers (SOCKS5/HTTP etc.) with addresses, ports and passwords — Mellow is only a client to your servers.",
+  "Download Mellow.Setup.0.1.22.exe from GitHub releases (mellow-io/mellow), install and launch (admin rights for setup).",
+  "Open the config folder (usually %APPDATA%\\Mellow or as set) and edit mellow.json5: outbounds (proxies and direct) and routing.rules (e.g. domain:example.com → proxy, ip:10.0.0.0/8 → direct).",
+  "In the tray press Enable/Start — Mellow turns on system proxy/interception; check status and logs.",
+  "Verify routing: open a proxy-rule site and a direct-rule site — logs show which connection went where.",
+  "Use per-process rules (exe name) where needed; disable interception (Disable) to restore the system proxy.",
+  "The project is unmaintained (0.1.22): if interception fails on your Windows, consider current alternatives (sing-box, Mihomo/Clash, Proxifier-like) with your configs."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "100 МБ (рекомендуется 256 МБ)",
+  "disk": "60 МБ свободного места",
+  "extra": "Собственные прокси-серверы (SOCKS5/HTTP/VPN) с учётными данными; права администратора для установки; интернет; проект давно не обновляется (0.1.22)",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "100 MB (256 MB recommended)",
+  "diskEn": "60 MB free space",
+  "extraEn": "Your own proxy servers (SOCKS5/HTTP/VPN) with credentials; admin rights for setup; internet; the project is old (0.1.22)"
+ },
+ "shot": {"action": "keep"}
+},
+"573": {
+ "s": "Any Auto Register: автоматическая регистрация и управление аккаунтами ИИ-платформ (ChatGPT, Cursor, Windsurf и др.) — браузерный и протокольный режимы",
+ "f": [
+  "Any Auto Register (lxf746/any-auto-register) — бесплатное приложение с открытым кодом для Windows и macOS: «Auto-register & manage accounts for ChatGPT, Cursor, Kiro, Grok, Windsurf, Trae & 13+ AI platforms · Protocol/browser dual-mode · Plugin-based» — десктопная программа для автоматизации регистрации и учёта аккаунтов на платформах ИИ-сервисов (более 13 платформ по возможностям плагинов).",
+  "Как работает: плагины под конкретные сервисы, два режима выполнения — «протокольный» (HTTP-запросы к API/формам регистрации) и «браузерный» (автоматизация браузера), панель управления аккаунтами (список созданных, статусы, логины/токены/почта — хранение данных локально в базе приложения), а также задачи по обслуживанию аккаунтов (проверка/обновление статусов, ротация). Интерфейс на китайском/английском (по версии).",
+  "Any Auto Register бесплатен (открытый код, лицензия в репозитории), Windows-сборка Any.Auto.Register.Setup.1.0.23.exe (1.0.23, Windows 10/11 x64). ПРЕДУПРЕЖДЕНИЕ: автоматическая массовая регистрация аккаунтов на чужих платформах, как правило, прямо нарушает их правила (Terms of Service), может противоречить законам (в т.ч. о противодействии злоупотреблениям/мошенничеству и о защите сервисов), и приводит к блокировкам аккаунтов и IP; такой инструмент не следует использовать для накрутки/обхода ограничений/коммерческого злоупотребления. В каталоге описание дано для информирования: применяйте только для собственных тестовых целей с разрешения владельца сервиса или для работы с легальными почтовыми/тестовыми аккаунтами, соблюдая правила платформ и законы. Требует интернет, почтовых/тестовых ящиков и прокси (по настройке); права администратора для установки; за результаты использования ответственность несёт пользователь."
+ ],
+ "g": [
+  "Оцените законность и риски: использование для массовой регистрации на сторонних ИИ-платформах обычно нарушает их правила; применяйте только в легальных/тестовых сценариях с разрешения владельца сервиса.",
+  "Скачайте Any.Auto.Register.Setup.1.0.23.exe со страницы релизов GitHub (lxf746/any-auto-register) и установите; запустите приложение.",
+  "В настройках укажите хранилище данных (база приложения создаётся локально), язык интерфейса (китайский/английский) и прокси, если требуется.",
+  "Откройте раздел плагинов/платформ и включите нужную (список платформ в интерфейсе); проверьте настройки режима: протокольный или браузерный (потребуются Chromium/Playwright-зависимости).",
+  "Подготовьте почтовые адреса/ящики и данные, которые будут использоваться (согласно правилам, для легального сценария); в браузерном режиме при необходимости установите браузер/драйвера по подсказке.",
+  "Запустите задачу регистрации для выбранной платформы и следите за логами/статусами; созданные аккаунты сохраняются в панели — экспортируйте/учтите сохранность логинов/паролей и не передавайте их третьим лицам.",
+  "Обновляйтесь через релизы (плагины ломаются при изменениях платформ); при блокировках/ошибках остановите задачу; помните об ответственности и правилах сервисов."
+ ],
+ "es": "Any Auto Register: automated registration and management of AI platform accounts (ChatGPT, Cursor, Windsurf etc.) — browser and protocol modes",
+ "ef": [
+  "Any Auto Register (lxf746/any-auto-register) is a free open-source app for Windows and macOS: Auto-register & manage accounts for ChatGPT, Cursor, Kiro, Grok, Windsurf, Trae & 13+ AI platforms · Protocol/browser dual-mode · Plugin-based — a desktop program automating registration and bookkeeping of accounts on AI service platforms (13+ platforms via plugins).",
+  "How it works: per-service plugins, two execution modes — protocol (HTTP requests to registration APIs/forms) and browser (browser automation), an account management panel (created accounts list, statuses, logins/tokens/mail — stored locally in the app database) and account maintenance tasks (status checks/rotation). Chinese/English UI per version.",
+  "Any Auto Register is free (open source, licence in repo), Windows build Any.Auto.Register.Setup.1.0.23.exe (1.0.23, Windows 10/11 x64). WARNING: mass automated account registration on third-party platforms generally violates their Terms of Service, may be unlawful and leads to account/IP bans — do not use it for abuse or circumvention. The catalogue entry is informational: use only for your own test purposes with the service owner's permission and in compliance with platform rules and laws. Needs internet, mail/test inboxes, proxies (per setup); admin rights for setup; the user is responsible for the results."
+ ],
+ "eg": [
+  "Assess legality and risks: mass registration on third-party AI platforms usually violates their rules; use only in legal/test scenarios with the service owner's permission.",
+  "Download Any.Auto.Register.Setup.1.0.23.exe from GitHub releases (lxf746/any-auto-register), install and launch.",
+  "In settings set the local data store (created inside the app), the UI language (Chinese/English) and a proxy if needed.",
+  "Open the plugins/platforms section and enable the needed one; check the mode: protocol or browser (needs Chromium/Playwright dependencies).",
+  "Prepare the mail addresses/inboxes for a legal scenario; in browser mode install the browser/drivers as prompted.",
+  "Start the registration task for the chosen platform and watch logs/statuses; created accounts appear in the panel — keep credentials safe, never share them.",
+  "Update via releases (plugins break when platforms change); stop on bans/errors; remember responsibility and service rules."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также macOS)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "512 МБ (браузерный режим — 1 ГБ+)",
+  "disk": "500 МБ свободного места (браузерные зависимости)",
+  "extra": "Интернет; почтовые/тестовые ящики; прокси (по настройке); права администратора для установки; применяйте только в рамках правил платформ и закона",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "512 MB (browser mode — 1 GB+)",
+  "diskEn": "500 MB free space (browser dependencies)",
+  "extraEn": "Internet; mail/test inboxes; proxies as configured; admin rights for setup; use only within platform rules and the law"
+ },
+ "shot": {"action": "keep"}
+},
+"574": {
+ "s": "GQL (GitQL): SQL-подобные запросы к Git-репозиториям — SELECT по коммитам, авторам, веткам и датам",
+ "f": [
+  "GQL (AmrDeveloper/GQL) — бесплатная консольная утилита с открытым кодом: «GitQL is an extensible SQL-like query language and SDK to perform queries on various data sources such as .git files with support of most of SQL features such as grouping, ordering and aggregation and window functions» — она позволяет «спрашивать» Git-репозиторий SQL-запросами вместо ручного разбора логов git.",
+  "Возможности: таблица commits (поля: hash, author_name, author_email, datetime, message, repo и др.), агрегаты (COUNT, SUM, AVG, MIN/MAX), GROUP BY, ORDER BY, LIMIT/OFFSET, оконные функции, подзапросы/HAVING, а также скалярные и строковые функции (даты, строки, преобразования) — например, «SELECT author_name, COUNT(*) AS c FROM commits GROUP BY author_name ORDER BY c DESC LIMIT 10» даёт топ авторов коммитов, а фильтр по datetime — активность за период. Есть интерактивный REPL и выполнение запроса из аргумента командной строки.",
+  "GQL бесплатен (MIT/открытый код — см. репозиторий), Windows-сборка gql-x86_64-windows.exe (0.43.0, один exe; есть gql-x86-windows.exe; Windows 10/11). Полезен разработчикам и аналитикам команды: быстрая статистика по истории (кто/когда/сколько коммитов, поиск по сообщениям, активность по месяцам) без Python/git log-скриптов. Требует терминал (PowerShell/cmd/Windows Terminal) и понимания SQL; работает с локальными .git-папками (путь к репозиторию указывается при запуске/подключении); права администратора не требуются; интернет не нужен."
+ ],
+ "g": [
+  "Скачайте gql-x86_64-windows.exe со страницы релизов GitHub (AmrDeveloper/GQL) и положите в удобную папку (добавьте в PATH); проверьте: gql --version.",
+  "Откройте терминал в папке Git-репозитория (или укажите путь) и запустите gql для интерактивного режима; подключитесь к репозиторию (.git).",
+  "Посмотрите структуру таблиц/полей: выполните SHOW TABLES; DESCRIBE commits; — запомните имена колонок (hash, author_name, datetime, message и т.д.).",
+  "Попробуйте простой запрос: SELECT hash, author_name, datetime, message FROM commits ORDER BY datetime DESC LIMIT 10;",
+  "Постройте аналитику: SELECT author_name, COUNT(*) AS c FROM commits GROUP BY author_name ORDER BY c DESC; отфильтруйте период: WHERE datetime >= '2026-01-01'.",
+  "Выполняйте одноразовые запросы из командной строки (gql -q \"...\" или аргумент запроса — см. gql --help) и сохраняйте результаты в файл для отчёта.",
+  "При ошибке проверьте кавычки и имена полей (DESCRIBE), формат дат и то, что вы в нужном репозитории; примеры запросов — в README репозитория AmrDeveloper/GQL."
+ ],
+ "es": "GQL (GitQL): SQL-like queries over Git repositories — SELECT on commits, authors, branches and dates",
+ "ef": [
+  "GQL (AmrDeveloper/GQL) is a free open-source console utility: GitQL is an extensible SQL-like query language and SDK to perform queries on data sources such as .git files with most SQL features — grouping, ordering, aggregation and window functions — it lets you «ask» a Git repo SQL questions instead of parsing git logs.",
+  "Features: a commits table (hash, author_name, author_email, datetime, message, repo etc.), aggregates (COUNT, SUM, AVG, MIN/MAX), GROUP BY, ORDER BY, LIMIT/OFFSET, window functions, subqueries/HAVING, plus scalar/string/date functions — e.g. SELECT author_name, COUNT(*) AS c FROM commits GROUP BY author_name ORDER BY c DESC LIMIT 10 gives top committers, and a datetime filter shows activity over a period. Interactive REPL and one-shot CLI queries included.",
+  "GQL is free (open source, licence in repo), Windows build gql-x86_64-windows.exe (0.43.0, single exe; gql-x86-windows.exe too; Windows 10/11). Useful for developers/analysts: quick history stats (who/when/how many commits, message search, monthly activity) without Python/git log scripts. Needs a terminal and basic SQL; works on local .git folders; no admin rights; no internet."
+ ],
+ "eg": [
+  "Download gql-x86_64-windows.exe from GitHub releases (AmrDeveloper/GQL), put it in a folder on PATH; check: gql --version.",
+  "Open a terminal in the Git repo folder (or pass the path) and start gql interactively; connect to the repository (.git).",
+  "Inspect tables/fields: SHOW TABLES; DESCRIBE commits; — note column names (hash, author_name, datetime, message etc.).",
+  "Try a simple query: SELECT hash, author_name, datetime, message FROM commits ORDER BY datetime DESC LIMIT 10;",
+  "Build analytics: SELECT author_name, COUNT(*) AS c FROM commits GROUP BY author_name ORDER BY c DESC; filter a period: WHERE datetime >= '2026-01-01'.",
+  "Run one-shot queries from the command line (see gql --help) and redirect results to a file for a report.",
+  "On errors check quoting and field names (DESCRIBE), date format and that you are in the right repo; query samples are in the AmrDeveloper/GQL README."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также Linux/macOS)",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "32 МБ (на больших репозиториях — больше)",
+  "disk": "15 МБ свободного места",
+  "extra": "Терминал (PowerShell/cmd/Windows Terminal); базовое знание SQL; локальная папка .git репозитория; права администратора не требуются; интернет не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "32 MB (more on big repos)",
+  "diskEn": "15 MB free space",
+  "extraEn": "Terminal (PowerShell/cmd/Windows Terminal); basic SQL; a local .git repo folder; no admin rights; no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"575": {
+ "s": "IronRDP: реализация протокола Microsoft RDP на Rust от Devolutions — библиотеки RDP-клиента/сервера, ActiveX-компонент для Windows-приложений",
+ "f": [
+  "IronRDP (Devolutions/IronRDP) — бесплатный проект с открытым кодом (Apache-2.0/MIT — см. репозиторий): «Rust implementation of the Microsoft Remote Desktop Protocol (RDP)» — это полноценная реализация протокола RDP (подключение к удалённому рабочему столу) на языке Rust, которую Devolutions развивает как безопасную и современную альтернативу для встраивания RDP-клиентов в свои продукты.",
+  "Что внутри: набор крейтов/библиотек (ironrdp-client — клиент, ironrdp-server — сервер, ironrdp-session, ironrdp-graphics, ironrdp-connector, ironrdp-pdu и др.), поддержка TLS/CredSSP/NLA, сжатия и графики RDP (включая удалённые приложения/фильтрацию), а также утилиты командной строки и примеры; отдельный компонент ironrdp-activex — ActiveX/COM-обёртка для использования RDP-клиента в Windows-приложениях (WinForms/WPF/браузерные сценарии), а также прокси-компонент для web-клиентов.",
+  "IronRDP бесплатен (открытый код, лицензия в репозитории), Windows-сборка ironrdp-activex-0.1.0-x64.zip (ironrdp-activex-v0.1.0, Windows 10/11 x64, распаковать/зарегистрировать COM-компонент по README). ВАЖНО: это прежде всего SDK/библиотеки для разработчиков, а не готовая замена mstsc.exe — демо-клиенты/примеры собираются через Rust (cargo) и используются для тестирования/интеграции; ActiveX-компонент предназначен для встраивания в ваши Windows-приложения (подпись/регистрация DLL — по инструкции). Требует Rust-тулчейн (rustup) для сборки примеров/библиотек, Windows 10/11; интернет не требуется (кроме загрузки зависимостей cargo); права администратора — если регистрируете ActiveX-компонент системно."
+ ],
+ "g": [
+  "Определитесь с задачей: IronRDP — библиотека/SDK; для готового клиента используйте mstsc или CLI-примеры из репозитория, для встраивания — ActiveX/крейты.",
+  "Для сборки/примеров установите Rust (rustup, стабильный тулчейн) и Visual Studio Build Tools (C++ линкер) по инструкции README.",
+  "Клонируйте репозиторий: git clone https://github.com/Devolutions/IronRDP и перейдите в него; соберите CLI-клиент/samples: cargo build --release -p ironrdp-client (или примеры из README).",
+  "Запустите собранный ironrdp-client с параметрами подключения (адрес RDP-сервера, домен, пользователь — см. --help): ironrdp-client --username USER --password PASS --domain DOMAIN 192.168.1.10:3389.",
+  "Для встраивания в Windows-приложение скачайте ironrdp-activex-0.1.0-x64.zip, распакуйте и зарегистрируйте компонент (regsvr32 от администратора — если это требует README/пример), затем подключите его в WinForms/WPF-проекте и задайте параметры сервера/учётных данных.",
+  "Проверьте подключение (TLS/NLA, графику, ввод); для web-сценариев смотрите примеры прокси/веб-клиента в репозитории (Devolutions/IronRDP).",
+  "Изучите документацию крейтов (docs.rs) и примеры в репозитории; обновляйте зависимости cargo update; соблюдайте лицензию при распространении."
+ ],
+ "es": "IronRDP: Devolutions' Rust implementation of Microsoft RDP — client/server libraries, ActiveX control for Windows apps",
+ "ef": [
+  "IronRDP (Devolutions/IronRDP) is a free open-source project (Apache-2.0/MIT per repo): Rust implementation of the Microsoft Remote Desktop Protocol (RDP) — a full RDP implementation in Rust that Devolutions develops as a secure modern way to embed RDP clients in their products.",
+  "Inside: crates/libraries (ironrdp-client — client, ironrdp-server — server, ironrdp-session, ironrdp-graphics, ironrdp-connector, ironrdp-pdu etc.), TLS/CredSSP/NLA support, RDP compression and graphics (including remote apps/filtering), CLI utilities and samples; a separate ironrdp-activex component is an ActiveX/COM wrapper for using the RDP client in Windows apps (WinForms/WPF/browser scenarios), plus a proxy for web clients.",
+  "IronRDP is free (open source, licence in repo), Windows build ironrdp-activex-0.1.0-x64.zip (ironrdp-activex-v0.1.0, Windows 10/11 x64, unpack/register the COM component per README). IMPORTANT: it is primarily an SDK/libraries for developers, not a ready mstsc.exe replacement — demo clients/samples are built with Rust (cargo); the ActiveX component is for embedding into your Windows apps (signing/registration per docs). Needs the Rust toolchain for building samples; Windows 10/11; no internet except cargo dependencies; admin rights only if registering ActiveX system-wide."
+ ],
+ "eg": [
+  "Clarify the goal: IronRDP is a library/SDK; for a ready client use mstsc or repo CLI samples, for embedding use the ActiveX/crates.",
+  "To build/sample install Rust (rustup, stable) and Visual Studio Build Tools (C++ linker) per README.",
+  "Clone the repo: git clone https://github.com/Devolutions/IronRDP and cd into it; build the CLI client/samples: cargo build --release -p ironrdp-client (or samples per README).",
+  "Run the built ironrdp-client with connection options (RDP server address, domain, user — see --help): ironrdp-client --username USER --password PASS --domain DOMAIN 192.168.1.10:3389.",
+  "For embedding in a Windows app download ironrdp-activex-0.1.0-x64.zip, unpack and register it (regsvr32 as administrator if the README/sample requires), then use it from your WinForms/WPF project with server/credentials.",
+  "Verify the session (TLS/NLA, graphics, input); for web scenarios see the proxy/web-client samples in the repo (Devolutions/IronRDP).",
+  "Read the crate docs (docs.rs) and repo samples; update with cargo update; follow the licence when distributing."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; библиотеки также Linux/macOS)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (рекомендуется 512 МБ)",
+  "disk": "200 МБ + Rust-тулчейн (1+ ГБ) для сборки",
+  "extra": "Для разработки: Rust (rustup) + Visual Studio Build Tools (C++ линкер); RDP-сервер и учётные данные для подключения; права администратора только для регистрации ActiveX; это SDK/библиотека",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (512 MB recommended)",
+  "diskEn": "200 MB + Rust toolchain (1+ GB) to build",
+  "extraEn": "For development: Rust (rustup) + Visual Studio Build Tools (C++ linker); an RDP server and credentials; admin rights only for ActiveX registration; an SDK/library"
+ },
+ "shot": {"action": "keep"}
+},
+"576": {
+ "s": "nomacs: бесплатный просмотрщик изображений с пакетной обработкой, RAW, сравнением и простым редактированием (PNG/JPEG/TIFF/PSD/RAW)",
+ "f": [
+  "nomacs (nomacs/nomacs) — бесплатный просмотрщик изображений с открытым кодом (GPL-3.0) для Windows, Linux и macOS: «nomacs is a free image viewer» — он открывает почти все популярные форматы изображений (PNG, JPEG, TIFF, BMP, GIF, WebP, PSD, а также RAW-файлы фотоаппаратов через libraw/по сборке), быстро листает папку, показывает метаданные/EXIF и умеет базово редактировать и пакетно обрабатывать снимки.",
+  "Возможности: просмотр с масштабированием/панорамированием и полноэкранным слайд-шоу, миниатюры/обзор папок, EXIF/IPTC/XMP-метаданные, гистограмма, сравнение двух-четырёх изображений (до/после), базовое редактирование (поворот, кадрирование, изменение размера, яркость/контраст/уровни, фильтры), пакетные операции (конвертация, переименование, изменение размера, watermark — по модулям), поддержка плагинов (форматы, фильтры, RAW) и настройки интерфейса/языка (включая русский).",
+  "nomacs бесплатен (GPL-3.0), Windows-сборка nomacs-setup-x64.msi (3.22.6, Windows 10/11 x64). Полезен фотографам и дизайнерам для быстрого просмотра/сортировки/сравнения снимков и базовой обработки без тяжёлых редакторов. Требует Windows 10/11 x64 и Visual C++ Redistributable (обычно в установщике/системе); права администратора для установки (или портативная распаковка MSI — по желанию); RAW-файлы открываются через libraw с ограничениями (нет «проявки» как в Lightroom); для 4K/больших TIFF — достаточно ОЗУ."
+ ],
+ "g": [
+  "Скачайте nomacs-setup-x64.msi со страницы релизов GitHub (nomacs/nomacs) и установите; запустите nomacs (при первом запуске выберите язык — русский доступен в настройках).",
+  "Откройте папку с фото (File → Open/Drag&Drop) — используйте стрелки/колесо мыши для листания и миниатюры слева (View → Thumbnails).",
+  "Включите полноэкранный режим/слайд-шоу (View → Fullscreen/Start Slideshow) и панель метаданных (View → Metadata) для EXIF (камера, выдержка, ISO).",
+  "Базовое редактирование: Image → Rotate/Crop/Resize, Adjust → Brightness/Contrast/Levels/Color; сохраните копию (File → Save As) — оригинал не перезаписывайте.",
+  "Сравните снимки: выделите 2–4 файла в миниатюрах → View → Compare (синхронное масштабирование/панорамирование).",
+  "Пакетная обработка: Tools → Batch Processing (или плагин) — добавьте файлы, выберите операции (resize, rotate, rename, convert) и папку вывода; запустите и проверьте результат.",
+  "Настройте поведение (Settings → General: ассоциации/кэш/тема) и плагины (форматы/фильтры/RAW); обновляйтесь через релизы."
+ ],
+ "es": "nomacs: a free image viewer with batch processing, RAW, comparison and simple editing (PNG/JPEG/TIFF/PSD/RAW)",
+ "ef": [
+  "nomacs (nomacs/nomacs) is a free open-source (GPL-3.0) image viewer for Windows, Linux and macOS: nomacs is a free image viewer — it opens most popular formats (PNG, JPEG, TIFF, BMP, GIF, WebP, PSD and camera RAW via libraw per build), flips through a folder quickly, shows EXIF metadata and does basic editing and batch processing.",
+  "Features: zoomed/panned viewing and fullscreen slideshows, thumbnails/folder overview, EXIF/IPTC/XMP metadata, histogram, comparing 2–4 images (before/after), basic editing (rotate, crop, resize, brightness/contrast/levels, filters), batch operations (convert, rename, resize, watermark per modules), plugin support (formats, filters, RAW) and UI language settings (Russian included).",
+  "nomacs is free (GPL-3.0), Windows build nomacs-setup-x64.msi (3.22.6, Windows 10/11 x64). Useful for photographers/designers to browse/sort/compare shots and do light edits without heavy editors. Needs Windows 10/11 x64 and VC++ Redistributable (usually in the installer/system); admin rights for setup; RAW opens via libraw with limits (no Lightroom-grade developing); 4K/large TIFFs need enough RAM."
+ ],
+ "eg": [
+  "Download nomacs-setup-x64.msi from GitHub releases (nomacs/nomacs), install and launch nomacs (pick the language, Russian included, in settings).",
+  "Open a photo folder (File → Open / drag&drop) — flip with arrows/mouse wheel and use thumbnails (View → Thumbnails).",
+  "Enable fullscreen/slideshow (View → Fullscreen / Start Slideshow) and the metadata panel (View → Metadata) for EXIF (camera, shutter, ISO).",
+  "Basic editing: Image → Rotate/Crop/Resize, Adjust → Brightness/Contrast/Levels/Color; save a copy (File → Save As) — do not overwrite originals.",
+  "Compare shots: select 2–4 files in thumbnails → View → Compare (synchronised zoom/pan).",
+  "Batch processing: Tools → Batch Processing (or plugin) — add files, pick operations (resize, rotate, rename, convert) and the output folder; run and check the result.",
+  "Tune behaviour (Settings → General: associations/cache/theme) and plugins (formats/filters/RAW); update via releases."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также Linux/macOS)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (рекомендуется 512 МБ; большие TIFF/RAW — больше)",
+  "disk": "150 МБ свободного места",
+  "extra": "Visual C++ Redistributable (обычно устанавливается/присутствует); права администратора для установки; интернет не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (512 MB recommended; more for big TIFF/RAW)",
+  "diskEn": "150 MB free space",
+  "extraEn": "Visual C++ Redistributable (usually installed/present); admin rights for setup; no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"577": {
+ "s": "Cairo Shell: альтернативная оболочка рабочего стола Windows — панель задач/док, меню Пуск, часы и виджеты в стиле Cairo",
+ "f": [
+  "Cairo Shell (cairoshell/cairoshell) — бесплатная оболочка рабочего стола с открытым кодом для Windows: «Cairo is a customizable, intuitive desktop environment for Windows» — она заменяет стандартную панель задач, меню «Пуск» и рабочий стол на настраиваемую оболочку: док-панель с иконками приложений, меню запуска, часы/календарь, системный трей и виджеты.",
+  "Возможности: док (панель с закреплёнными/запущенными приложениями, автопрятание, совместимость с классическим «Пуском»), меню приложений с поиском, область уведомлений (трей), часы/погода/календарь и виджеты (заметки, RSS — по модулям), темы/скины (оформление панели, иконки), несколько рабочих столов/профилей, а также полная настройка положения/размера/поведения панели. В комплекте — менеджер настроек и настройка приложений по умолчанию.",
+  "Cairo Shell бесплатен (GPL-3.0), Windows-сборка CairoSetup_64bit.exe (0.4.434, Windows 10/11 x64; есть CairoSetup_32bit.exe). Полезна тем, кому нужна гибкая персонализируемая оболочка/док вместо стандартной панели задач. ВАЖНО: проект давно не обновляется (0.4.434) — на Windows 10/11 возможны несовместимости с некоторыми функциями (трей, поиск, UWP-приложения), возможны конфликты со штатной оболочкой; требуется .NET Framework 4.x (есть в системе) и права администратора для установки; перед установкой сделайте точку восстановления и оставьте возможность вернуться к стандартной оболочке (в настройках/деинсталляции); кастомные темы загружайте только из доверенных источников."
+ ],
+ "g": [
+  "Создайте точку восстановления системы; скачайте CairoSetup_64bit.exe со страницы релизов GitHub (cairoshell/cairoshell) и установите (права администратора).",
+  "При первом запуске откроется мастер/настройки: выберите тему/скин (Cairo/классические), положение и размер дока, автопрятание.",
+  "Добавьте избранные приложения в док (правый клик по доку → Add/Закрепить, перетаскивание exe/ярлыков); настройте меню запуска (правый клик по доку → Open Start Menu).",
+  "Настройте часы/календарь/трей и виджеты (правый клик по виджету/локацию — по настройкам); проверьте, что область уведомлений показывает значки программ.",
+  "Откройте настройки оболочки (Cairo Settings / правый клик → Settings): поведение панели, горячие клавиши, тема, анимации.",
+  "Проверьте работу: сворачивание/разворачивание окон, переключение задач, UAC-диалоги; если штатная панель задач осталась — скройте её (Настройки оболочки/Параметры Windows) или отключите Cairo Shell при проблемах (Cairo не устанавливайте как оболочку по умолчанию без теста).",
+  "Для возврата к стандартному рабочему столу выйдите из Cairo Shell (tray → Exit) и при необходимости удалите программу; проект старый (0.4.434) — учитывайте возможные несовместимости."
+ ],
+ "es": "Cairo Shell: an alternative Windows desktop shell — taskbar/dock, Start menu, clock and widgets in Cairo style",
+ "ef": [
+  "Cairo Shell (cairoshell/cairoshell) is a free open-source desktop shell for Windows: Cairo is a customizable, intuitive desktop environment for Windows — it replaces the standard taskbar, Start menu and desktop with a configurable shell: an app dock, launch menu, clock/calendar, system tray and widgets.",
+  "Features: a dock (pinned/running apps, auto-hide, classic Start compatibility), an app menu with search, a notification area, clock/weather/calendar and widgets (notes, RSS per modules), themes/skins, multiple desktops/profiles and full panel position/size/behaviour tuning. Includes a settings manager and default apps setup.",
+  "Cairo Shell is free (GPL-3.0), Windows build CairoSetup_64bit.exe (0.4.434, Windows 10/11 x64; CairoSetup_32bit.exe too). Useful for those wanting a flexible personalised shell/dock instead of the stock taskbar. IMPORTANT: the project is old (0.4.434) — on Windows 10/11 some features (tray, search, UWP apps) may be incompatible and conflicts with the stock shell are possible; needs .NET Framework 4.x and admin rights for setup; make a restore point and keep a way back to the standard shell; download custom themes only from trusted sources."
+ ],
+ "eg": [
+  "Create a restore point; download CairoSetup_64bit.exe from GitHub releases (cairoshell/cairoshell) and install (admin rights).",
+  "On first run the wizard/settings opens: pick a theme/skin (Cairo/classic), dock position and size, auto-hide.",
+  "Pin favourite apps to the dock (right-click → Add/pin, drag exe/shortcuts); set up the launch menu (right-click the dock → Open Start Menu).",
+  "Configure clock/calendar/tray and widgets (right-click the widget/gear per settings); check the tray shows app icons.",
+  "Open shell settings (Cairo Settings / right-click → Settings): panel behaviour, hotkeys, theme, animations.",
+  "Verify: minimise/maximise windows, task switching, UAC dialogs; if the stock taskbar remains, hide it (shell/Windows settings) or exit Cairo Shell on problems.",
+  "To return to the standard desktop exit Cairo Shell (tray → Exit) and uninstall if needed; the project is old (0.4.434) — expect some incompatibilities."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64/x86; проект давно не обновляется — см. примечание о совместимости)",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (рекомендуется 512 МБ)",
+  "disk": "100 МБ свободного места",
+  "extra": ".NET Framework 4.x (встроен); права администратора для установки; точка восстановления; темы только из проверенных источников; интернет не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (512 MB recommended)",
+  "diskEn": "100 MB free space",
+  "extraEn": ".NET Framework 4.x (built in); admin rights for setup; restore point; trusted themes only; no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"578": {
+ "s": "FlyEnv: локальная среда веб-разработки — PHP/Node/Python/Java/Go, MySQL/PostgreSQL/Redis/MongoDB, Nginx/Apache, сайты с HTTPS",
+ "f": [
+  "FlyEnv (xpf0000/FlyEnv, ранее PhpWebStudy) — бесплатная среда локальной веб-разработки с открытым кодом для Windows, macOS и Linux: «Native local development environment… a modern alternative to XAMPP, MAMP, Laragon and Laravel Herd, with runtimes, databases, web servers, local sites, HTTPS, AI coding tools and MCP» — всё необходимое для запуска веб-проектов на своей машине в одном приложении.",
+  "Возможности: несколько версий рантаймов (PHP разных версий с расширениями, Node.js, Python, Java, Go, Rust, Ruby — по списку приложения), базы данных (MySQL/MariaDB, PostgreSQL, MongoDB, Redis, SQLite), веб-серверы (Nginx, Apache, Caddy), создание локальных сайтов (виртуальные хосты, привязка домена к папке, self-signed HTTPS/SSL-сертификаты), управление службами (старт/стоп/порты/логи), настройка php.ini/my.ini и версий по проекту, а также вспомогательные инструменты (Composer, npm/pnpm и др.) и интеграция с ИИ-инструментами/MCP.",
+  "FlyEnv бесплатна (открытый код, лицензия в репозитории), Windows-сборка FlyEnv-Setup-4.21.2.exe (4.21.2, Windows 10/11 x64). Полезна PHP/Laravel/Node-разработчикам: поднять полный стек локально без ручной сборки XAMPP/Laragon и конфликтов версий. Требует интернета для загрузки рантаймов/пакетов, прав администратора для установки (а для сайтов на порту 80/443 — запуск от администратора/проброс портов), свободного места на диске под версии (несколько ГБ); привязка доменов — через hosts-файл (программа может править его сама); не используйте на продакшене — локальная dev-среда."
+ ],
+ "g": [
+  "Скачайте FlyEnv-Setup-4.21.2.exe со страницы релизов GitHub (xpf0000/FlyEnv) и установите; запустите FlyEnv (для портов 80/443 — от имени администратора).",
+  "В разделе рантаймов (Runtime/Services) установите нужные версии: PHP (например, 8.3), Node.js, базы данных (MySQL/PostgreSQL/Redis) — нажмите Install, дождитесь загрузки.",
+  "Запустите службы (Start): база данных, Nginx/Apache; проверьте статус/порт и откройте логи при ошибке старта.",
+  "Создайте сайт: раздел Sites/Hosts → New — укажите имя домена (например, myapp.test), папку проекта (public), версию PHP, сервер, включите HTTPS (программа создаст сертификат и добавит запись в hosts).",
+  "Проверьте сайт в браузере: https://myapp.test; при необходимости откройте php.ini/my.ini (редактор конфигурации в FlyEnv) и поправьте расширения/лимиты.",
+  "Подключите проект к БД: создайте базу (phpMyAdmin/клиент/консоль по порту из FlyEnv) и пропишите доступы в .env; установите зависимости (Composer/npm) в папке проекта.",
+  "Управляйте версиями по проекту (переключение PHP/Node), используйте ИИ-инструменты/MCP по настройкам; обновляйте FlyEnv через релизы; для продакшена не используйте."
+ ],
+ "es": "FlyEnv: a local web development environment — PHP/Node/Python/Java/Go, MySQL/PostgreSQL/Redis/MongoDB, Nginx/Apache, HTTPS sites",
+ "ef": [
+  "FlyEnv (xpf0000/FlyEnv, formerly PhpWebStudy) is a free open-source local web development environment for Windows, macOS and Linux: a native local development environment… a modern alternative to XAMPP, MAMP, Laragon and Laravel Herd, with runtimes, databases, web servers, local sites, HTTPS, AI coding tools and MCP — everything to run web projects locally in one app.",
+  "Features: several runtime versions (PHP with extensions, Node.js, Python, Java, Go, Rust, Ruby per list), databases (MySQL/MariaDB, PostgreSQL, MongoDB, Redis, SQLite), web servers (Nginx, Apache, Caddy), local sites (virtual hosts, domain-to-folder mapping, self-signed HTTPS), service control (start/stop/ports/logs), per-project version switching and php.ini/my.ini editing, plus helper tools (Composer, npm/pnpm) and AI tools/MCP integration.",
+  "FlyEnv is free (open source, licence in repo), Windows build FlyEnv-Setup-4.21.2.exe (4.21.2, Windows 10/11 x64). Useful for PHP/Laravel/Node developers: a full stack locally without manual XAMPP/Laragon setup and version conflicts. Needs internet for runtimes/packages, admin rights for setup (and 80/443 sites — run elevated), several GB of disk; domains are bound via the hosts file (the app edits it); local dev only — not for production."
+ ],
+ "eg": [
+  "Download FlyEnv-Setup-4.21.2.exe from GitHub releases (xpf0000/FlyEnv), install and launch FlyEnv (as administrator for ports 80/443).",
+  "In Runtime/Services install the needed versions: PHP (e.g. 8.3), Node.js, databases (MySQL/PostgreSQL/Redis) — press Install and wait.",
+  "Start services: database, Nginx/Apache; check status/port and open logs on start errors.",
+  "Create a site: Sites/Hosts → New — domain (e.g. myapp.test), project folder (public), PHP version, server, enable HTTPS (the app creates a certificate and adds a hosts entry).",
+  "Check the site in a browser: https://myapp.test; edit php.ini/my.ini in FlyEnv if extensions/limits need changes.",
+  "Connect the project to the DB: create a database (client/console on the FlyEnv port) and set .env; install dependencies (Composer/npm) in the project folder.",
+  "Switch versions per project (PHP/Node), use AI tools/MCP per settings; update FlyEnv via releases; never use it in production."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также macOS/Linux)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый (2+ ядра рекомендуется)",
+  "ram": "1 ГБ (рекомендуется 2 ГБ+)",
+  "disk": "2+ ГБ свободного места под рантаймы и БД",
+  "extra": "Интернет для загрузки рантаймов; права администратора для установки и портов 80/443; файл hosts (правится программой); локальная dev-среда — не для продакшена",
+  "cpuEn": "Any x86-compatible (2+ cores recommended)",
+  "ramEn": "1 GB (2 GB+ recommended)",
+  "diskEn": "2+ GB free space for runtimes and DBs",
+  "extraEn": "Internet for runtimes; admin rights for setup and ports 80/443; hosts file (edited by the app); local dev only — not for production"
+ },
+ "shot": {"action": "keep"}
+},
+"579": {
+ "s": "YuE2 Studio: локальный ИИ-генератор песен с вокалом на вашем GPU — текст в готовый трек, партитура/ноты, каверы, точное повторение",
+ "f": [
+  "YuE2 Studio (timoncool/YuE2-Studio) — бесплатное нативное приложение с открытым кодом для Windows: «Local AI song generator with an editable score — YuE2 on your GPU: full songs with vocals, sheet music, covers, exact replay. Native Windows app, no Python, installer with auto-update» — оно превращает текст (например, стихи песни) в полноценный музыкальный трек с вокалом, используя открытую ИИ-модель YuE2 локально на вашем графическом процессоре (без облака и API).",
+  "Возможности: генерация песен по тексту/описанию стиля и жанра (полные треки с вокалом и инструментами), редактируемая «партитура»/структура (строка/секция: интро, куплет, припев), отображение нот/партитуры, создание каверов (другой голос/аранжировка), «точное повторение» (exact replay — воспроизвести тот же результат по сохранённым параметрам/сиду), проигрывание/экспорт аудио, выбор модели/памяти и очереди задач; интерфейс на русском/английском (по версии).",
+  "YuE2 Studio бесплатна (открытый код, лицензия в репозитории), Windows-сборка YuE2.Studio_6.1.0_x64-setup.exe (6.1.0, 635 МБ, Windows 10/11 x64; автообновление). Полезна музыкантам/энтузиастам для написания песен, демо и каверов без облачных подписок и Python. ТРЕБУЕТ мощный GPU NVIDIA с CUDA (RTX с 8–16+ ГБ VRAM — для комфортной работы; на CPU генерация крайне медленная), актуальные драйверы NVIDIA, 16+ ГБ ОЗУ и 15–30 ГБ на диске под модели; установка требует прав администратора; АВТОРСКОЕ ПРАВО/ЭТИКА: сгенерированная музыка может совпадать/имитировать существующие произведения и голоса — не выдавайте ИИ-треки за чужие и не клонируйте голоса артистов без согласия; модель YuE2 — открытая (лицензия модели — в репозитории); результат недетерминирован (если не использовать exact replay/сид)."
+ ],
+ "g": [
+  "Проверьте ПК: GPU NVIDIA (RTX) с актуальным драйвером CUDA, 16+ ГБ ОЗУ, 20+ ГБ свободного места на SSD (под модели и кэш).",
+  "Скачайте YuE2.Studio_6.1.0_x64-setup.exe со страницы релизов GitHub (timoncool/YuE2-Studio) и установите; запустите YuE2 Studio.",
+  "При первом запуске дождитесь загрузки моделей/компонентов (интерфейс скачает нужные веса; следите за диском) и выберите нужную модель/квантование в настройках (для 8 ГБ VRAM — облегчённый вариант).",
+  "Создайте проект/песню: введите текст (стихи) и описание стиля/жанра (теги), укажите язык вокала; при желании отредактируйте структуру/партитуру по строкам и секциям.",
+  "Нажмите «Generate/Сгенерировать» — дождитесь окончания (может занять минуты/десятки минут); прослушайте результат, при необходимости перегенерируйте с другими настройками.",
+  "Используйте «Cover/Кавер» для смены голоса/аранжировки и «Exact replay/Точное повторение» (сохранённые параметры/сид), чтобы воспроизвести понравившийся вариант; экспортируйте аудио в файл.",
+  "Следите за температурой/памятью GPU при длительных генерациях; обновляйтесь через автообновление; соблюдайте авторские права и не клонируйте голоса без согласия."
+ ],
+ "es": "YuE2 Studio: a local AI song generator with vocals on your GPU — text to a full track, sheet music, covers, exact replay",
+ "ef": [
+  "YuE2 Studio (timoncool/YuE2-Studio) is a free native open-source app for Windows: Local AI song generator with an editable score — YuE2 on your GPU: full songs with vocals, sheet music, covers, exact replay. Native Windows app, no Python, installer with auto-update — it turns lyrics into a full musical track with vocals using the open YuE2 model locally on your GPU (no cloud/API).",
+  "Features: song generation from text/style tags (full tracks with vocals and instruments), an editable «score»/structure (intro, verse, chorus), sheet music view, covers (different voice/arrangement), exact replay (reproduce the same result with saved parameters/seed), playback/export, model/memory selection and task queue; Russian/English UI per version.",
+  "YuE2 Studio is free (open source, licence in repo), Windows build YuE2.Studio_6.1.0_x64-setup.exe (6.1.0, 635 MB, Windows 10/11 x64; auto-update). Useful for musicians/enthusiasts writing songs, demos and covers without cloud subscriptions or Python. REQUIRES a powerful NVIDIA CUDA GPU (RTX with 8–16+ GB VRAM; CPU is extremely slow), current NVIDIA drivers, 16+ GB RAM and 15–30 GB disk for models; admin rights for setup; COPYRIGHT/ETHICS: generated music may imitate existing works/voices — do not pass AI tracks as others' or clone voices without consent; YuE2 is open (model licence in repo); output is non-deterministic unless exact replay/seed is used."
+ ],
+ "eg": [
+  "Check the PC: NVIDIA RTX GPU with current CUDA drivers, 16+ GB RAM, 20+ GB free SSD space (models/cache).",
+  "Download YuE2.Studio_6.1.0_x64-setup.exe from GitHub releases (timoncool/YuE2-Studio), install and launch YuE2 Studio.",
+  "On first run wait for models/components to download (watch disk) and pick the model/quantisation in settings (lighter for 8 GB VRAM).",
+  "Create a project/song: enter lyrics and style/genre tags, choose the vocal language; edit structure/score by lines and sections if desired.",
+  "Press Generate — wait for completion (minutes to tens of minutes); listen, regenerate with other settings if needed.",
+  "Use Cover for voice/arrangement changes and Exact replay (saved parameters/seed) to reproduce a liked take; export audio to a file.",
+  "Watch GPU temperature/memory on long runs; update via auto-update; respect copyright and do not clone voices without consent."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Современный 6–8-ядерный CPU (генерация идёт на GPU)",
+  "ram": "16 ГБ (рекомендуется 32 ГБ)",
+  "disk": "20–30 ГБ свободного места (модели и кэш)",
+  "extra": "GPU NVIDIA RTX с CUDA (8–16+ ГБ VRAM; на CPU крайне медленно), актуальный драйвер NVIDIA; права администратора для установки; интернет для загрузки моделей/обновлений; соблюдение авторских прав (голоса/имитация)",
+  "cpuEn": "Modern 6–8-core CPU (generation runs on GPU)",
+  "ramEn": "16 GB (32 GB recommended)",
+  "diskEn": "20–30 GB free space (models/cache)",
+  "extraEn": "NVIDIA RTX CUDA GPU (8–16+ GB VRAM; CPU is extremely slow), current NVIDIA driver; admin rights for setup; internet for models/updates; respect copyright (voices/imitation)"
+ },
+ "shot": {"action": "keep"}
+},
+"580": {
+ "s": "Explorer++: лёгкий и быстрый файловый менеджер для Windows — вкладки, двухпанельный режим, закладки, поиск, портативный exe",
+ "f": [
+  "Explorer++ (derceg/explorerplusplus) — бесплатный файловый менеджер с открытым кодом (GPL-3.0) для Windows: «Explorer++ is a lightweight and fast file manager for Windows» — компактная альтернатива Проводнику: один exe, без установки, с вкладками, двумя панелями, закладками и расширенными операциями с файлами.",
+  "Возможности: вкладки (несколько папок в одном окне), двухпанельный режим и древовидная панель папок, закладки и панель инструментов, поиск файлов (по маске/содержимому — базовый), массовое переименование, копирование/перемещение/удаление в фоне, слияние и разделение файлов, вычисление хешей MD5/SHA, изменение атрибутов и времени, вкладка свойств и предпросмотр, фильтры отображения и настраиваемые колонки, а также портативность (настройки в файле рядом или в реестре).",
+  "Explorer++ бесплатен (GPL-3.0), Windows-сборка explorerpp_x64.zip (1.4.0, Windows 10/11 x64; есть explorerpp_x86.zip — 32-бит; распаковать, запустить Explorer++.exe). Полезен тем, кто устал от медленного/перегруженного Проводника и хочет быстрый менеджер с вкладками и «двумя панелями» без установки. Требует Windows 10/11 (x64-сборка для 64-бит), прав администратора не требует (кроме запуска от админа для доступа к системным папкам); некоторые функции (замена Проводника/интеграция) ограничены — это отдельная программа, а не замена оболочки; интерфейс простой (классический стиль)."
+ ],
+ "g": [
+  "Скачайте explorerpp_x64.zip со страницы релизов GitHub (derceg/explorerplusplus), распакуйте в папку (например, C:\\Tools\\Explorer++) и запустите Explorer++.exe.",
+  "Откройте нужные папки во вкладках (Ctrl+T/кнопка вкладки); включите вторую панель (View → Dual Pane) и дерево папок (View → Folder Tree).",
+  "Добавьте часто используемые папки в закладки (Bookmarks → Add Bookmark) — они появятся в меню/панели.",
+  "Выполняйте операции: копирование/перемещение между панелями (F5/F6), удаление (Delete), массовое переименование (выделить → File → Rename...), изменение атрибутов/времени (File → Set Attributes).",
+  "Настройте колонки и фильтр отображения (View → Columns, фильтр по маске внизу/в панели), включите скрытые файлы (View → Show Hidden Files).",
+  "Проверьте хеш/свойства файла (правый клик → Properties/Hash), при необходимости используйте поиск (Edit → Search или панель поиска).",
+  "Распакуйте на флешку для портативного использования; обновляйтесь через релизы; закрепите на панели задач/в меню Пуск для быстрого запуска."
+ ],
+ "es": "Explorer++: a lightweight, fast file manager for Windows — tabs, dual pane, bookmarks, search, portable exe",
+ "ef": [
+  "Explorer++ (derceg/explorerplusplus) is a free open-source (GPL-3.0) file manager for Windows: Explorer++ is a lightweight and fast file manager for Windows — a compact Explorer alternative: one exe, no installation, with tabs, two panes, bookmarks and advanced file operations.",
+  "Features: tabs (several folders in one window), dual pane and a folder tree, bookmarks and a toolbar, file search (mask/content — basic), bulk rename, background copy/move/delete, file merge/split, hashes (MD5/SHA), attributes/timestamps editing, properties and preview, display filters and configurable columns, plus portability (settings next to the exe or in the registry).",
+  "Explorer++ is free (GPL-3.0), Windows build explorerpp_x64.zip (1.4.0, Windows 10/11 x64; explorerpp_x86.zip for 32-bit; unpack and run Explorer++.exe). Useful when the stock Explorer feels slow/heavy and you want a fast tabbed/dual-pane manager with zero install. Needs Windows 10/11 (x64 build for 64-bit); no admin rights (unless running elevated for system folders); some shell-integration features are limited — it is a separate app, not a shell replacement; classic UI."
+ ],
+ "eg": [
+  "Download explorerpp_x64.zip from GitHub releases (derceg/explorerplusplus), unpack (e.g. C:\\Tools\\Explorer++) and run Explorer++.exe.",
+  "Open folders in tabs (Ctrl+T/tab button); enable the second pane (View → Dual Pane) and the folder tree (View → Folder Tree).",
+  "Bookmark frequent folders (Bookmarks → Add Bookmark).",
+  "Work with files: copy/move between panes (F5/F6), delete (Delete), bulk rename (select → File → Rename...), attributes/timestamps (File → Set Attributes).",
+  "Tune columns and display filters (View → Columns, mask filter), show hidden files (View → Show Hidden Files).",
+  "Check a hash/properties (right-click → Properties/Hash); use search (Edit → Search or the search bar).",
+  "Copy to a USB stick for portable use; update via releases; pin to taskbar/Start for quick access."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ (рекомендуется 128 МБ)",
+  "disk": "15 МБ свободного места",
+  "extra": "7-Zip/встроенная распаковка ZIP; права администратора не требуются (кроме доступа к системным папкам); интернет не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB (128 MB recommended)",
+  "diskEn": "15 MB free space",
+  "extraEn": "7-Zip/built-in ZIP; no admin rights (except system folders); no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"581": {
+ "s": "OpenSpot Music App: кроссплатформенный музыкальный плеер и загрузчик — потоковое воспроизведение и скачивание треков на Windows/Android/iOS",
+ "f": [
+  "OpenSpot Music App (BlackHatDevX/openspot-music-app) — бесплатное приложение с открытым кодом для Windows, Android, iOS, macOS и Linux: «OpenSpot is a free, open-source music app that lets you stream and download high-quality tracks across all your devices. With a sleek, intuitive UI…» — музыкальный плеер с современным интерфейсом, позволяющий искать, слушать и сохранять треки для офлайн-прослушивания.",
+  "Возможности: поиск треков/исполнителей/альбомов, потоковое воспроизведение, скачивание в высоком качестве для офлайна, плейлисты/очередь, экран «сейчас играет» с обложками, фоновая загрузка и библиотека, синхронизация/история (по версии), а также настройки качества и темы. Приложение кроссплатформенное — один аккаунт/библиотека на разных устройствах (по возможностям платформ).",
+  "OpenSpot бесплатен (открытый код, лицензия в репозитории), Windows-сборка OpenSpot-3.1.5-release.msi (3.1.5, Windows 10/11 x64). Полезен тем, кто хочет слушать музыку офлайн и собирать свою библиотеку. Требует интернета для поиска/загрузки; права администратора для установки MSI; ВАЖНО: приложение получает контент из сторонних/публичных источников — соблюдайте авторские права и условия сервисов: скачивайте только то, что разрешено лицензией/правообладателем, не распространяйте музыку; часть треков может быть недоступна в вашем регионе; при изменениях источников обновляйтесь через релизы."
+ ],
+ "g": [
+  "Скачайте OpenSpot-3.1.5-release.msi со страницы релизов GitHub (BlackHatDevX/openspot-music-app) и установите; запустите OpenSpot.",
+  "Перейдите на вкладку поиска, введите название трека/исполнителя/альбома и нажмите поиск.",
+  "Нажмите на трек для потокового воспроизведения; проверьте звук и качество (настройки качества в разделе Settings).",
+  "Для офлайн-прослушивания нажмите Download рядом с треком — файл сохранится в библиотеку/папку загрузок (папка указывается в настройках).",
+  "Собирайте плейлисты/очередь: добавьте треки в плейлист (меню трека → Add to playlist) и слушайте из раздела Library/Playlists.",
+  "Проверьте раздел загрузок: скачанные треки доступны без интернета; при ошибках загрузки проверьте доступность источника и обновитесь до последней версии.",
+  "Настройте тему/экран «сейчас играет»; соблюдайте авторские права при скачивании и не распространяйте файлы."
+ ],
+ "es": "OpenSpot Music App: a cross-platform music player and downloader — streaming and downloading tracks on Windows/Android/iOS",
+ "ef": [
+  "OpenSpot Music App (BlackHatDevX/openspot-music-app) is a free open-source app for Windows, Android, iOS, macOS and Linux: OpenSpot is a free, open-source music app that lets you stream and download high-quality tracks across all your devices, with a sleek, intuitive UI — a music player that searches, plays and saves tracks for offline listening.",
+  "Features: search by track/artist/album, streaming playback, high-quality downloads for offline use, playlists/queue, a «now playing» screen with artwork, background downloads and a library, history/sync per version, quality and theme settings. Cross-platform — the same account/library across devices where supported.",
+  "OpenSpot is free (open source, licence in repo), Windows build OpenSpot-3.1.5-release.msi (3.1.5, Windows 10/11 x64). Useful for listening offline and building your own library. Needs internet for search/downloads; admin rights for the MSI; IMPORTANT: content comes from third-party/public sources — respect copyright and service terms: download only what is licensed/allowed, do not redistribute; some tracks may be region-blocked; update via releases when sources change."
+ ],
+ "eg": [
+  "Download OpenSpot-3.1.5-release.msi from GitHub releases (BlackHatDevX/openspot-music-app), install and launch OpenSpot.",
+  "Open the search tab, type a track/artist/album and search.",
+  "Click a track to stream; check sound and quality (Settings → quality).",
+  "For offline listening press Download next to the track — it is saved to the library/downloads folder (set in settings).",
+  "Build playlists/queue: add tracks via the track menu → Add to playlist and play from Library/Playlists.",
+  "Check the downloads section: saved tracks play offline; on download errors check source availability and update to the latest version.",
+  "Tune theme/now-playing screen; respect copyright when downloading and do not redistribute files."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также Android/iOS/macOS/Linux)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (рекомендуется 512 МБ)",
+  "disk": "200 МБ + место под музыку",
+  "extra": "Интернет; права администратора для установки MSI; соблюдение авторских прав/условий источников",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (512 MB recommended)",
+  "diskEn": "200 MB + music space",
+  "extraEn": "Internet; admin rights for the MSI; respect copyright/source terms"
+ },
+ "shot": {"action": "keep"}
+},
+"582": {
+ "s": "ugrep: сверхбыстрый grep с интерактивным TUI — поиск по коду, архивам, PDF, DOCX и сжатым файлам (zip/gz/bz2/xz/zstd)",
+ "f": [
+  "ugrep (Genivia/ugrep) — бесплатная консольная утилита поиска по тексту с открытым кодом (BSD-3-Clause) для Windows, Linux и macOS: «ugrep — ultra fast grep with interactive query UI» — быстрый и функциональный аналог grep/ripgrep, который умеет искать не только в обычных файлах, но и внутри архивов, сжатых файлов, PDF и офисных документов.",
+  "Возможности: привычный синтаксис регулярных выражений (POSIX ERE/BRE, Perl-совместимые опции), рекурсивный поиск по папкам с учётом .gitignore, поиск в архивах (zip/tar/gz/bz2/xz/lzma/zstd/lz4/brotli), в PDF и DOCX/XLSX/ODT (встроенные фильтры), нечёткий поиск (fuzzy matching с числом ошибок), интерактивный полноэкранный TUI (ugrep --query — ввод запроса, предпросмотр совпадений, переключение файлов), вывод с подсветкой/контекстом/номерами строк, а также JSON/XML/CSV-вывод и совместимость с опциями grep.",
+  "ugrep бесплатен (BSD-3-Clause), Windows-сборка ugrep-windows-x64.zip (7.8.5, Windows 10/11 x64, распаковать; один exe ugrep.exe). Полезен разработчикам, админам и аналитикам для быстрого поиска по исходникам, логам, архивам и документам из терминала. Требует работы в командной строке (PowerShell/cmd/Windows Terminal) и знания опций grep; на Windows Terminal для корректной цветной выдачи/Unicode используйте --color=auto и шрифт с поддержкой символов; права администратора не требуются; интернет не нужен."
+ ],
+ "g": [
+  "Скачайте ugrep-windows-x64.zip со страницы релизов GitHub (Genivia/ugrep), распакуйте и добавьте папку в PATH; проверьте: ugrep --version.",
+  "Базовый поиск: ugrep \"pattern\" папка/ — рекурсивно, с номерами строк и цветом; для поиска по всем файлам в текущей папке: ugrep -r \"TODO\" .",
+  "Используйте опции: -i (без регистра), -w (слово), -n (номера строк), -C 3 (контекст), -l (только имена файлов), --include=\"*.ts\" / --exclude-dir=node_modules — фильтры файлов.",
+  "Поиск в сжатом/архивах/DOCX/PDF: ugrep -z \"pattern\" file.zip (или -z -r папка); для PDF/DOCX — по поддерживаемым фильтрам/опциям из справки ugrep --help=filter.",
+  "Интерактивный режим: ugrep -Q (или --query) — введите запрос, навигируйте по результатам (TAB/стрелки — переключение файлов/совпадений), Enter — открыть/подтвердить (см. подсказки TUI), ESC — выход.",
+  "Нечёткий поиск: ugrep -Z2 \"patern\" (до 2 ошибок) — полезно для опечаток/переименований; настройте .ugrep конфиг (--config) для избранных опций по умолчанию.",
+  "Проверьте кодировку/кириллицу (--encoding=UTF-8) и вывод в JSON (--json) для обработки скриптами; обновляйтесь через релизы."
+ ],
+ "es": "ugrep: an ultra-fast grep with interactive TUI — search code, archives, PDF, DOCX and compressed files (zip/gz/bz2/xz/zstd)",
+ "ef": [
+  "ugrep (Genivia/ugrep) is a free open-source (BSD-3-Clause) text search utility for Windows, Linux and macOS: ugrep — ultra fast grep with interactive query UI — a fast, feature-rich grep/ripgrep alternative that searches not only plain files but also archives, compressed files, PDF and office documents.",
+  "Features: familiar regex syntax (POSIX ERE/BRE, Perl-compatible options), recursive search respecting .gitignore, archive/compressed search (zip/tar/gz/bz2/xz/lzma/zstd/lz4/brotli), PDF and DOCX/XLSX/ODT via built-in filters, fuzzy matching with an error count, an interactive fullscreen TUI (ugrep --query — type a query, preview matches, switch files), highlighted/context/line-number output, JSON/XML/CSV output and grep option compatibility.",
+  "ugrep is free (BSD-3-Clause), Windows build ugrep-windows-x64.zip (7.8.5, Windows 10/11 x64, unpack; one exe ugrep.exe). Useful for developers/admins/analysts searching code, logs, archives and documents from the terminal. Needs the command line and grep knowledge; use a Unicode-capable font in Windows Terminal; no admin rights; no internet."
+ ],
+ "eg": [
+  "Download ugrep-windows-x64.zip from GitHub releases (Genivia/ugrep), unpack, add the folder to PATH; check: ugrep --version.",
+  "Basic search: ugrep \"pattern\" folder/ — recursive with line numbers and colour; current folder: ugrep -r \"TODO\" .",
+  "Use options: -i (ignore case), -w (word), -n (line numbers), -C 3 (context), -l (files only), --include=\"*.ts\" / --exclude-dir=node_modules — filters.",
+  "Search archives/compressed/DOCX/PDF: ugrep -z \"pattern\" file.zip (or -z -r folder); for PDF/DOCX see ugrep --help=filter.",
+  "Interactive mode: ugrep -Q (or --query) — type a query, navigate results (TAB/arrows switch files/matches), Enter to open (see TUI hints), ESC to exit.",
+  "Fuzzy search: ugrep -Z2 \"patern\" (up to 2 errors) — handy for typos/renames; set a .ugrep config (--config) for default options.",
+  "Check encoding/Cyrillic (--encoding=UTF-8) and JSON output (--json) for scripts; update via releases."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также Linux/macOS)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "32 МБ (на больших архивах — больше)",
+  "disk": "20 МБ свободного места",
+  "extra": "Терминал (PowerShell/cmd/Windows Terminal); базовое знание опций grep; права администратора не требуются; интернет не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "32 MB (more for big archives)",
+  "diskEn": "20 MB free space",
+  "extraEn": "Terminal (PowerShell/cmd/Windows Terminal); basic grep options; no admin rights; no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"583": {
+ "s": "TorrServer: торрент-стрим-сервер — смотрите торренты онлайн в плеере/VLC через HTTP (веб-интерфейс на порту 8090)",
+ "f": [
+  "TorrServer (YouROK/TorrServer) — бесплатный торрент-стрим-сервер с открытым кодом (GPL-3.0) для Windows/Linux/Android/NAS: «Torrent stream server» — он принимает магнит-ссылку или торрент-файл, подключается к пирам и раздаёт выбранный файл по HTTP-ссылке, которую можно открыть в плеере (VLC, mpv, Kodi, Smart TV) и смотреть/слушать видео без полного скачивания.",
+  "Возможности: веб-интерфейс (по умолчанию http://localhost:8090) для добавления торрентов/магнет-ссылок, просмотра списка файлов и запуска воспроизведения, HTTP-стрим с перемоткой (Range-запросы), буферизация/предзагрузка, выбор файла для раздачи, настройки порта/кэша/скорости/трекера, список «торрентов» с прогрессом, а также API (JSON-RPC/HTTP) для интеграции с другими приложениями. Сборка «gst» содержит GStreamer-компоненты для транскодирования/поддержки форматов.",
+  "TorrServer бесплатен (GPL-3.0), Windows-сборка TorrServer-gst-windows-amd64.exe (MatriX.153, Windows 10/11 x64; есть версии для Android/Linux). Полезен для просмотра больших видео напрямую из торрентов без скачивания (особенно на ТВ-приставках/медиаплеерах). Требует интернета/доступа к трекерам и пирам, открытого локального порта 8090 (и порта для раздачи — настраивается), плеера с поддержкой сети (VLC/mpv/Kodi); права администратора для установки/открытия портов в брандмауэре (по желанию — портативный запуск); ВАЖНО: соблюдайте авторские права и законы — не используйте для распространения/просмотра пиратского контента без прав; не выставляйте веб-интерфейс в интернет без пароля/авторизации."
+ ],
+ "g": [
+  "Скачайте TorrServer-gst-windows-amd64.exe со страницы релизов GitHub (YouROK/TorrServer) и запустите (как приложение или установите как службу — по README; при необходимости добавьте исключение брандмауэра).",
+  "Откройте веб-интерфейс: http://localhost:8090 (или http://IP_ПК:8090 с медиаплеера/ТВ в вашей сети); убедитесь, что страница загрузилась.",
+  "Нажмите «+»/Add — вставьте магнит-ссылку или торрент-файл (или загрузите файл); дождитесь получения метаданных и списка файлов.",
+  "Выберите нужный видеофайл в списке торрента и нажмите Play (или скопируйте ссылку «Stream/Смотреть»).",
+  "Откройте ссылку в VLC/mpv/Kodi (или встроенном плеере веб-интерфейса): воспроизведение начнётся после небольшой буферизации; перемотка работает по мере загрузки.",
+  "В настройках (Settings) задайте кэш/предзагрузку, ограничение скорости, порт и брандмауэр; для доступа с телевизора используйте IP компьютера и добавьте врата/авторизацию при желании.",
+  "Проверьте, что порты открыты в брандмауэре Windows и ПК доступен в сети; обновляйтесь через релизы; не выставляйте порт 8090 в интернет без защиты и соблюдайте авторские права."
+ ],
+ "es": "TorrServer: a torrent stream server — watch torrents online in a player/VLC over HTTP (web UI on port 8090)",
+ "ef": [
+  "TorrServer (YouROK/TorrServer) is a free open-source (GPL-3.0) torrent stream server for Windows/Linux/Android/NAS: a torrent stream server — it accepts a magnet link or torrent file, connects to peers and serves the selected file over an HTTP link you can open in a player (VLC, mpv, Kodi, Smart TV) to watch/listen without downloading everything.",
+  "Features: a web UI (default http://localhost:8090) to add torrents/magnets, browse files and start playback, HTTP streaming with seeking (Range requests), buffering/preload, file selection, port/cache/speed/tracker settings, a torrent list with progress, plus an API (JSON-RPC/HTTP) for integrations. The «gst» build bundles GStreamer components for transcoding/format support.",
+  "TorrServer is free (GPL-3.0), Windows build TorrServer-gst-windows-amd64.exe (MatriX.153, Windows 10/11 x64; Android/Linux too). Useful for watching large videos straight from torrents without downloading (especially on TV boxes/media players). Needs internet/trackers/peers, local port 8090 (and a peering port), a network-capable player (VLC/mpv/Kodi); admin rights to install/open firewall ports (portable run optional); IMPORTANT: respect copyright and laws — do not use for unlicensed content; never expose the web UI to the internet without a password/auth."
+ ],
+ "eg": [
+  "Download TorrServer-gst-windows-amd64.exe from GitHub releases (YouROK/TorrServer) and run it (as an app or install as a service per README; add a firewall exception if needed).",
+  "Open the web UI: http://localhost:8090 (or http://PC_IP:8090 from a media player/TV on your network); make sure the page loads.",
+  "Press +/Add — paste a magnet link or upload a torrent file; wait for metadata and the file list.",
+  "Pick the video file in the torrent list and press Play (or copy the Stream link).",
+  "Open the link in VLC/mpv/Kodi (or the built-in web player): playback starts after a small buffer; seeking works as data arrives.",
+  "In Settings set cache/preload, speed limit, port and firewall; for TV access use the PC IP and add auth if desired.",
+  "Make sure Windows Firewall allows the ports and the PC is reachable on the LAN; update via releases; never expose port 8090 to the internet unprotected; respect copyright."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также Android/Linux/NAS)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый (транскодирование — по нагрузке)",
+  "ram": "256 МБ (рекомендуется 512 МБ)",
+  "disk": "100 МБ + кэш/буфер (по настройкам)",
+  "extra": "Интернет и доступ к трекерам/пирам; локальный порт 8090 (и порт раздачи) в брандмауэре; плеер с поддержкой сети (VLC/mpv/Kodi); права администратора для установки/брандмауэра (по желанию — портативно); соблюдение авторских прав",
+  "cpuEn": "Any x86-compatible (transcoding per load)",
+  "ramEn": "256 MB (512 MB recommended)",
+  "diskEn": "100 MB + cache/buffer (per settings)",
+  "extraEn": "Internet and trackers/peers; local port 8090 (and peering port) in the firewall; a network-capable player (VLC/mpv/Kodi); admin rights for setup/firewall (portable optional); respect copyright"
+ },
+ "shot": {"action": "keep"}
+},
+"584": {
+ "s": "Autobrr: автоматизация загрузок торрентов и usenet — мониторинг IRC-анонсов, фильтры и отправка в qBittorrent, Deluge, SABnzbd, *arr",
+ "f": [
+  "Autobrr (autobrr/autobrr) — бесплатное приложение с открытым кодом для Windows/Linux/Docker: «Modern, easy to use download automation for torrents and usenet» — оно автоматизирует «охоту» за релизами: следит за IRC-каналами анонсов (и RSS/другими источниками), применяет ваши фильтры (по названию, категории, качеству, размеру, группе, сезону/эпизоду) и мгновенно отправляет подходящие торренты на скачивание в ваш клиент.",
+  "Возможности: веб-интерфейс (по умолчанию http://localhost:7474) с управлением filter/списками, IRC-сеть (irc.announce-каналы трекеров с авторизацией по NickServ/SASL), фильтры с регулярными выражениями и инклюдами-эксклюзивами, действия (отправить в клиент, запустить скрипт/уведомление), поддержка клиентов qBittorrent, Deluge, ruTorrent/rtorrent, Transmission, SABnzbd, NZBGet, а также интеграция с *arr-стеком (Radarr/Sonarr/Lidarr/Readarr) и отправка уведомлений (Discord/Telegram/Notifiarr и др.), журнал событий/статистика.",
+  "Autobrr бесплатен (открытый код, лицензия в репозитории), Windows-сборка autobrr-desktop_1.94.0_windows_x86_64.msi (1.94.0, Windows 10/11 x64; есть CLI/серверная версия). Полезна пользователям медиасерверов (Plex/Jellyfin), которые хотят скачивать нужные релизы быстрее, чем RSS-опрос: анонсы в IRC приходят раньше всего. Требует интернета/доступа к IRC и трекерам, настроенного клиента-загрузчика (qBittorrent и др. с логином/паролем/API), открытого порта 7474; права администратора для установки MSI; соблюдайте правила трекеров и авторские права — autobrr лишь автоматизирует загрузку по вашим правилам; не выставляйте веб-интерфейс в интернет без пароля/HTTPS."
+ ],
+ "g": [
+  "Скачайте autobrr-desktop_1.94.0_windows_x86_64.msi со страницы релизов GitHub (autobrr/autobrr) и установите; запустите autobrr (значок в трее/браузере — откроется http://localhost:7474). При первом входе задайте логин/пароль администратора.",
+  "Settings → Download clients → Add: выберите qBittorrent/Deluge/Transmission/SABnzbd/NZBGet, укажите адрес (http://localhost:8080 для qBittorrent), логин/пароль и протестируйте подключение; для *arr — аналогично добавьте Sonarr/Radarr (по желанию).",
+  "Settings → IRC → Add network: добавьте IRC-сеть трекера (сервер, порт, TLS, NickServ/SASL пароль); затем Channels → Add — канал #announce с нужного трекера.",
+  "Создайте фильтр (Filters → Add): имя, категория/индексер, условия — include (например, «1080p», «WEB-DL»), exclude (например, «CAM»), разрешение/кодек, размер; задайте Actions: клиент-загрузчик (qBittorrent), папку/категорию, при желании — уведомление.",
+  "Включите фильтр (Enabled) и канал IRC; следите за разделом «Releases/Activity»: новые анонсы должны проходить фильтр и отправляться в клиент.",
+  "Проверьте клиент: задача появилась в qBittorrent в нужной категории/папке; при пропусках включите лог-уровень debug в Settings → Log и посмотрите, почему релиз отфильтрован.",
+  "Настройте уведомления (Discord/Telegram) и автозапуск; не публикуйте порт 7474 в интернет без пароля/HTTPS; обновляйтесь через релизы; соблюдайте правила трекеров и авторские права."
+ ],
+ "es": "Autobrr: download automation for torrents and usenet — IRC announce monitoring, filters and sending to qBittorrent, Deluge, SABnzbd, *arr",
+ "ef": [
+  "Autobrr (autobrr/autobrr) is a free open-source app for Windows/Linux/Docker: Modern, easy to use download automation for torrents and usenet — it automates release hunting: monitors IRC announce channels (and RSS/other sources), applies your filters (title, category, quality, size, group, season/episode) and instantly sends matching torrents to your download client.",
+  "Features: a web UI (default http://localhost:7474) to manage filters/lists, IRC networks (tracker announce channels with NickServ/SASL auth), filters with regex/includes-excludes, actions (send to client, run script/notify), support for qBittorrent, Deluge, ruTorrent/rtorrent, Transmission, SABnzbd, NZBGet, integration with the *arr stack (Radarr/Sonarr/Lidarr/Readarr), notifications (Discord/Telegram/Notifiarr etc.), activity log and stats.",
+  "Autobrr is free (open source, licence in repo), Windows build autobrr-desktop_1.94.0_windows_x86_64.msi (1.94.0, Windows 10/11 x64; CLI/server build too). Useful for media server users (Plex/Jellyfin) wanting releases faster than RSS polling: IRC announces arrive first. Needs internet/IRC/trackers, a configured download client, port 7474; admin rights for the MSI; follow tracker rules and copyright — autobrr only automates your rules; never expose the UI without a password/HTTPS."
+ ],
+ "eg": [
+  "Download autobrr-desktop_1.94.0_windows_x86_64.msi from GitHub releases (autobrr/autobrr), install and launch; it opens at http://localhost:7474. Set the admin login/password on first entry.",
+  "Settings → Download clients → Add: pick qBittorrent/Deluge/Transmission/SABnzbd/NZBGet, enter the address (http://localhost:8080 for qBittorrent), login/password and test; add Sonarr/Radarr (*arr) similarly if needed.",
+  "Settings → IRC → Add network: the tracker IRC network (server, port, TLS, NickServ/SASL); then Channels → Add — the #announce channel.",
+  "Create a filter (Filters → Add): name, category/indexer, includes (e.g. 1080p, WEB-DL), excludes (CAM), resolution/codec, size; set Actions: download client, folder/category, optional notification.",
+  "Enable the filter and IRC channel; watch Releases/Activity: new announces should pass the filter and go to the client.",
+  "Check the client: the task appears in qBittorrent in the right category/folder; on misses set the log level to debug in Settings → Log and see why a release was filtered out.",
+  "Set up notifications (Discord/Telegram) and autostart; never publish port 7474 without a password/HTTPS; update via releases; follow tracker rules and copyright."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также Linux/Docker)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "128 МБ (рекомендуется 256 МБ)",
+  "disk": "50 МБ свободного места",
+  "extra": "Интернет/IRC и доступ к трекерам; настроенный клиент-загрузчик (qBittorrent/Deluge/Transmission/SABnzbd/NZBGet); локальный порт 7474; права администратора для установки MSI; соблюдение правил трекеров и авторских прав",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "128 MB (256 MB recommended)",
+  "diskEn": "50 MB free space",
+  "extraEn": "Internet/IRC and tracker access; a configured download client (qBittorrent/Deluge/Transmission/SABnzbd/NZBGet); local port 7474; admin rights for the MSI; tracker rules and copyright apply"
+ },
+ "shot": {"action": "keep"}
+},
+"585": {
+ "s": "Obsidian Fast Note Sync: приватная синхронизация заметок Obsidian через собственный сервер — реальное время, Mac/Windows/Android/iOS",
+ "f": [
+  "Obsidian Fast Note Sync (haierkeys/obsidian-fast-note-sync) — бесплатное решение с открытым кодом для пользователей Obsidian: «Can be privately deployed, focusing on providing Obsidian users with a seamless, distraction-free note synchronization plugin with real-time sync across multiple platforms, supporting Mac, Windows, Android, iOS» — это плагин для Obsidian + самостоятельно разворачиваемый сервер синхронизации: ваши заметки синхронизируются между устройствами через ваш сервер в реальном времени, без стороннего облака и подписки.",
+  "Как работает: на сервере (VPS/домашний ПК/NAS, Docker или бинарник — релиз fast-note-sync-v2.5.1.zip) запускается сервис, который хранит данные в базе (SQLite/по настройке) и принимает подключения плагина; в Obsidian из сообщества плагинов устанавливается «Fast Note Sync», в его настройках указываются адрес сервера и токен/ключ; далее плагин отслеживает изменения заметок (создание/правка/удаление/вложения) и синхронизирует их в реальном времени, с разрешением конфликтов и выбором папок/исключений.",
+  "Fast Note Sync бесплатен (открытый код, лицензия в репозитории), Windows-файл fast-note-sync-v2.5.1.zip (2.5.1, 355 КБ — серверная часть; требуется установленный Obsidian и плагин в самом Obsidian). Полезен тем, кто ведёт личную базу знаний в Obsidian и не хочет платить за Obsidian Sync/хранить заметки в чужом облаке. Требует Docker/Windows-сервер (или VPS с Linux), открытого порта сервера (через HTTPS/обратный прокси для интернета), настройки плагина на каждом устройстве (адрес + ключ), прав на запуск сервиса (администратор/служба); для синхронизации через интернет — домен и TLS; делайте резервные копии хранилища; проверяйте права доступа (не открывайте сервер без ключа)."
+ ],
+ "g": [
+  "Разверните сервер: скачайте fast-note-sync-v2.5.1.zip со страницы релизов GitHub (haierkeys/obsidian-fast-note-sync) и запустите бинарник на ПК/сервере (или поднимите через Docker по README); задайте порт, папку данных и токен/ключ доступа.",
+  "Проверьте доступность сервера: http://IP:порт/ (в LAN) или настройте домен+HTTPS/обратный прокси (Nginx/Caddy) для интернета; откройте порт в брандмауэре.",
+  "В Obsidian на компьютере: Settings → Community plugins → Browse → установите «Fast Note Sync» и включите плагин.",
+  "В настройках плагина укажите адрес вашего сервера (Server URL/Endpoint), ключ/токен (из настроек сервера) и нажмите Connect/Test — должно появиться состояние «Connected».",
+  "Выберите хранилище (vault) и папки/исключения для синхронизации (если плагин поддерживает выбор); дождитесь первичной загрузки заметок и вложений.",
+  "Установите Obsidian и плагин на втором устройстве (Android/iOS/Mac/Windows), введите тот же адрес/ключ — заметки подтянутся; сделайте тестовую правку на одном устройстве и проверьте, что она появилась на другом за секунды.",
+  "Настройте резервные копии папки данных сервера и обновляйтесь через релизы (обновляйте и плагин, и сервер вместе); при конфликтах проверяйте логи плагина/сервера."
+ ],
+ "es": "Obsidian Fast Note Sync: private Obsidian note sync via your own server — real time, Mac/Windows/Android/iOS",
+ "ef": [
+  "Obsidian Fast Note Sync (haierkeys/obsidian-fast-note-sync) is a free open-source solution for Obsidian users: it can be privately deployed and focuses on seamless, distraction-free note synchronization with real-time sync across Mac, Windows, Android, iOS — an Obsidian plugin plus a self-hosted sync server: your notes sync between devices via your server in real time, without third-party cloud or subscriptions.",
+  "How it works: on a server (VPS/home PC/NAS, Docker or binary — release fast-note-sync-v2.5.1.zip) a service stores data in a database (SQLite per settings) and accepts plugin connections; in Obsidian you install the Fast Note Sync community plugin, set the server address and token/key; the plugin tracks vault changes (create/edit/delete/attachments) and syncs them in real time with conflict handling and folder/exclusion options.",
+  "Fast Note Sync is free (open source, licence in repo), Windows file fast-note-sync-v2.5.1.zip (2.5.1, 355 KB — the server part; Obsidian and the plugin are required on devices). Useful for Obsidian users who do not want Obsidian Sync or foreign clouds. Needs Docker/a Windows server (or Linux VPS), an open server port (HTTPS/reverse proxy for internet), plugin setup on each device (address + key), rights to run the service; domain and TLS for internet sync; back up server data; never expose the server without a key."
+ ],
+ "eg": [
+  "Deploy the server: download fast-note-sync-v2.5.1.zip from GitHub releases (haierkeys/obsidian-fast-note-sync) and run the binary on the PC/server (or use Docker per README); set port, data folder and access token/key.",
+  "Check reachability: http://IP:port/ (LAN) or set up a domain+HTTPS/reverse proxy (Nginx/Caddy) for internet; open the firewall port.",
+  "In Obsidian on the PC: Settings → Community plugins → Browse → install Fast Note Sync and enable it.",
+  "In plugin settings enter your server address (Server URL/Endpoint), the key/token from the server settings and press Connect/Test — status should show Connected.",
+  "Choose the vault and folders/exclusions if supported; wait for the initial upload of notes and attachments.",
+  "Install Obsidian and the plugin on a second device (Android/iOS/Mac/Windows), enter the same address/key — notes arrive; make a test edit on one device and check it appears on the other within seconds.",
+  "Back up the server data folder and update via releases (update plugin and server together); on conflicts check plugin/server logs."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (сервер); клиент — Obsidian на Windows/Mac/Android/iOS",
+  "bit": "x64 (сервер)",
+  "cpu": "Любой x86-совместимый (или ARM/Linux VPS)",
+  "ram": "128 МБ (рекомендуется 256 МБ; + Obsidian на клиенте)",
+  "disk": "50 МБ + размер хранилища заметок",
+  "extra": "Установленный Obsidian и плагин Fast Note Sync; открытый порт сервера; для интернета — домен+HTTPS; права на запуск сервиса; резервные копии данных",
+  "cpuEn": "Any x86-compatible (or ARM/Linux VPS)",
+  "ramEn": "128 MB (256 MB recommended; + Obsidian on the client)",
+  "diskEn": "50 MB + vault size",
+  "extraEn": "Installed Obsidian and the Fast Note Sync plugin; an open server port; domain+HTTPS for internet; rights to run the service; data backups"
+ },
+ "shot": {"action": "keep"}
+},
+"586": {
+ "s": "Lua for Windows: «всё включено» для Lua на Windows — интерпретатор Lua 5.1, LuaRocks, SciTE, библиотеки (wxLua, luasocket, lfs, LuaSQL и др.)",
+ "f": [
+  "Lua for Windows (rjpcomputing/luaforwindows) — бесплатный набор с открытым кодом для Windows: «Lua for Windows is a “batteries included environment” for the Lua scripting language on Windows» — готовый комплект для разработки на Lua: интерпретатор Lua 5.1, менеджер пакетов LuaRocks, редактор SciTE с подсветкой и запуском скриптов, справочная документация и целый набор популярных библиотек.",
+  "Что входит: Lua 5.1.x (lua.exe/luac.exe), LuaRocks, SciTE (редактор и IDE), а также сборки библиотек — wxLua (GUI), luasocket (сеть), luafilesystem (работа с ФС), LuaSQL/LuaDB (БД), Lua-COM/COM-объекты; состав зависит от версии — сюда также входят LuaDoc, Penlight, Lanes, Alien, LPeg, MD5, BitOp, luafilesystem, luasec, luasocket, luazip, lua-cjson и др. (по составу сборки 5.1.5-52). Удобно для быстрого старта без сборки библиотек.",
+  "Lua for Windows бесплатен (MIT/открытый код — см. репозиторий), Windows-сборка LuaForWindows_v5.1.5-52.exe (5.1.5-52, Windows 10/11 x64/x86; установщик с выбором компонентов). Полезен для изучения Lua, скриптов автоматизации, встраиваемой логики, тестирования и разработки небольших утилит/плагинов. ВНИМАНИЕ: проект давно не обновляется (Lua 5.1.5, последние сборки ~2018 г., «looking for maintainer») — для современных проектов (Lua 5.4/5.5) используйте официальные сборки Lua/Luarocks или альтернативы (LuaBinaries, MSYS2), а LfW выбирайте для ретро-задач/обучения Lua 5.1; требует прав администратора для установки; сочетание с новым LuaRocks может потребовать ручной настройки путей."
+ ],
+ "g": [
+  "Скачайте LuaForWindows_v5.1.5-52.exe со страницы релизов GitHub (rjpcomputing/luaforwindows) и запустите установщик (права администратора); в компонентах отметьте нужное (SciTE, LuaRocks, библиотеки).",
+  "Проверьте установку: откройте PowerShell и выполните lua -v (должно вывести Lua 5.1.5); luac -v — компилятор.",
+  "Запустите SciTE (Пуск → Lua → SciTE): создайте файл hello.lua (print(\"Привет, Lua!\")), сохраните и нажмите F5 (Go/Build) — скрипт выполнится в консоли SciTE.",
+  "Изучите примеры/документацию в меню Пуск (Lua for Windows → Examples/Docs): работа с таблицами, файлами (lfs), сетью (luasocket), GUI (wxLua).",
+  "Установка пакетов LuaRocks: в консоли выполните luarocks install <имя> (например, luarocks install luafilesystem) и проверьте require в скрипте.",
+  "Для запуска скриптов из командной строки: lua script.lua аргументы; используйте luac -o script.luac script.lua для компиляции байткода.",
+  "Учитывайте возраст сборки (Lua 5.1.5, 2018): для новых версий Lua используйте официальные бинарники; при ошибках require проверяйте пути LUA_PATH/LUA_CPATH и наличие DLL."
+ ],
+ "es": "Lua for Windows: a «batteries included» Lua environment — Lua 5.1 interpreter, LuaRocks, SciTE, libraries (wxLua, luasocket, lfs, LuaSQL etc.)",
+ "ef": [
+  "Lua for Windows (rjpcomputing/luaforwindows) is a free open-source bundle for Windows: Lua for Windows is a «batteries included environment» for the Lua scripting language on Windows — a ready kit: the Lua 5.1 interpreter, the LuaRocks package manager, the SciTE editor with syntax highlighting and script running, documentation and a set of popular libraries.",
+  "Included: Lua 5.1.x (lua.exe/luac.exe), LuaRocks, SciTE, and library builds — wxLua (GUI), luasocket (networking), luafilesystem, LuaSQL/LuaDB, Lua-COM, LuaDoc, Penlight, Lanes, Alien, LPeg, MD5, BitOp, luasec, luazip, lua-cjson and more (per the 5.1.5-52 build). Great for a quick start without building libraries.",
+  "Lua for Windows is free (open source, licence in repo), Windows build LuaForWindows_v5.1.5-52.exe (5.1.5-52, Windows 10/11 x64/x86; component selection). Useful for learning Lua, automation scripts, embedded logic, testing and small utilities/plugins. NOTE: the project is old (Lua 5.1.5, last builds around 2018, looking for maintainer) — for modern projects (Lua 5.4/5.5) use official Lua/Luarocks builds or alternatives (LuaBinaries, MSYS2); needs admin rights for setup."
+ ],
+ "eg": [
+  "Download LuaForWindows_v5.1.5-52.exe from GitHub releases (rjpcomputing/luaforwindows) and run the installer (admin rights); tick the components (SciTE, LuaRocks, libraries).",
+  "Verify: in PowerShell run lua -v (should print Lua 5.1.5); luac -v — the compiler.",
+  "Open SciTE (Start → Lua → SciTE): create hello.lua (print(\"Hello, Lua!\")), save and press F5 (Go/Build) — it runs in the SciTE console.",
+  "Explore samples/docs in the Start menu (Lua for Windows → Examples/Docs): tables, files (lfs), networking (luasocket), GUI (wxLua).",
+  "Install LuaRocks packages: luarocks install <name> (e.g. luarocks install luafilesystem) and require it in a script.",
+  "Run scripts from the command line: lua script.lua args; compile bytecode with luac -o script.luac script.lua.",
+  "Mind the age (Lua 5.1.5, 2018): for newer Lua use official binaries; on require errors check LUA_PATH/LUA_CPATH and DLL presence."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (сборка совместима с Win7/8)",
+  "bit": "x86/x64 (сборка x86)",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ (рекомендуется 128 МБ)",
+  "disk": "150 МБ свободного места",
+  "extra": "Права администратора для установки; интернет для LuaRocks (по желанию); проект давно не обновляется (Lua 5.1.5, 2018)",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB (128 MB recommended)",
+  "diskEn": "150 MB free space",
+  "extraEn": "Admin rights for setup; internet for LuaRocks (optional); the project is old (Lua 5.1.5, 2018)"
+ },
+ "shot": {"action": "keep"}
+},
+"587": {
+ "s": "Stream Tube Desktop: нативный YouTube-клиент для Windows/Linux/Android — без рекламы и трекинга, со SponsorBlock, DeArrow и Return YouTube Dislike",
+ "f": [
+  "Stream Tube Desktop (Avaneesh-Inamdar/Stream-Tube-Desktop) — бесплатный клиент YouTube с открытым кодом для Windows, Linux и Android: «Native YouTube client… with SponsorBlock, DeArrow and Return YouTube Dislike built in. No ads, no tracking» — нативное десктопное приложение для просмотра YouTube без рекламы, трекинга и привязки к аккаунту Google, с встроенными расширениями сообщества.",
+  "Возможности: поиск и просмотр видео, подписки/каналы (локально, без Google-аккаунта), SponsorBlock (автопропуск спонсорских вставок/интро), DeArrow (замена кликбейтных заголовков/обложек на нейтральные от сообщества), Return YouTube Dislike (показ дизлайков), выбор качества/скорости, полноэкранный режим, история/плейлисты (по версии), а также нативная производительность (не Electron) и тёмная тема.",
+  "Stream Tube Desktop бесплатен (открытый код, лицензия в репозитории), Windows-сборка StreamTube-1.2.0-setup.exe (1.2.0, Windows 10/11 x64; также Linux/Android). Полезен тем, кто хочет смотреть YouTube без рекламы/рекомендаций и слежки, с блокировкой спонсорских сегментов. Требует интернета и доступности YouTube (в некоторых регионах может требоваться VPN — ответственность пользователя); просмотр без входа (ограничения на контент для взрослых/приватные видео возможны); права администратора для установки; приложение неофициальное (не связано с YouTube/Google); при изменениях API YouTube обновляйтесь через релизы; соблюдайте авторские права/условия сервиса."
+ ],
+ "g": [
+  "Скачайте StreamTube-1.2.0-setup.exe со страницы релизов GitHub (Avaneesh-Inamdar/Stream-Tube-Desktop) и установите; запустите Stream Tube.",
+  "В настройках (Settings) проверьте встроенные расширения: SponsorBlock (вкл.), DeArrow (вкл.), Return YouTube Dislike (вкл.) — при желании настройте категории пропуска.",
+  "Введите запрос в поиске и откройте видео; выберите качество/скорость в плеере, включите полный экран (F/двойной клик).",
+  "Проверьте, что спонсорские сегменты пропускаются (индикатор SponsorBlock), а заголовки/обложки заменены DeArrow (по доступности данных).",
+  "Подпишитесь на каналы (кнопка Subscribe) и проверьте ленту подписок; история просмотров хранится локально.",
+  "Если видео не загружается: проверьте интернет/доступность YouTube, обновите приложение до последней версии (API меняется); смените качество/буфер в настройках.",
+  "Настройте тему/плеер по вкусу; не публикуйте свои данные; соблюдайте авторские права и условия сервиса."
+ ],
+ "es": "Stream Tube Desktop: a native YouTube client for Windows/Linux/Android — no ads or tracking, with SponsorBlock, DeArrow and Return YouTube Dislike",
+ "ef": [
+  "Stream Tube Desktop (Avaneesh-Inamdar/Stream-Tube-Desktop) is a free open-source YouTube client for Windows, Linux and Android: a native YouTube client with SponsorBlock, DeArrow and Return YouTube Dislike built in. No ads, no tracking — a native desktop app to watch YouTube without ads, tracking or a Google account, with community extensions built in.",
+  "Features: search and playback, local subscriptions/channels (no Google account), SponsorBlock (auto-skip sponsor segments/intros), DeArrow (community de-clickbait titles/thumbnails), Return YouTube Dislike, quality/speed selection, fullscreen, history/playlists per version, native performance (not Electron) and a dark theme.",
+  "Stream Tube Desktop is free (open source, licence in repo), Windows build StreamTube-1.2.0-setup.exe (1.2.0, Windows 10/11 x64; Linux/Android too). Useful for watching YouTube without ads/recommendation algorithms/tracking and skipping sponsor segments. Needs internet and YouTube access (a VPN may be required in some regions — user's responsibility); no sign-in (age-restricted/private videos may be unavailable); admin rights for setup; unofficial (not affiliated with YouTube/Google); update via releases when the API changes; respect copyright/service terms."
+ ],
+ "eg": [
+  "Download StreamTube-1.2.0-setup.exe from GitHub releases (Avaneesh-Inamdar/Stream-Tube-Desktop), install and launch Stream Tube.",
+  "In Settings check the built-in extensions: SponsorBlock (on), DeArrow (on), Return YouTube Dislike (on) — tune skip categories.",
+  "Search and open a video; pick quality/speed in the player, go fullscreen (F/double-click).",
+  "Verify sponsor segments are skipped (SponsorBlock indicator) and titles/thumbnails are de-clickbaited (DeArrow where data exists).",
+  "Subscribe to channels and check the subscriptions feed; history is stored locally.",
+  "If a video fails: check internet/YouTube access, update to the latest version (API changes), change quality/buffer in settings.",
+  "Tune theme/player as you like; do not publish your data; respect copyright and service terms."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также Linux/Android)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (рекомендуется 512 МБ)",
+  "disk": "150 МБ свободного места",
+  "extra": "Интернет и доступ к YouTube; права администратора для установки; неофициальный клиент — соблюдение авторских прав/условий YouTube",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (512 MB recommended)",
+  "diskEn": "150 MB free space",
+  "extraEn": "Internet and YouTube access; admin rights for setup; unofficial client — copyright/YouTube terms apply"
+ },
+ "shot": {"action": "keep"}
+},
+"588": {
+ "s": "Pavise Game: игровой менеджер ресурсов Windows — освобождение CPU-ядер и приоритетов для игр, подавление фоновых процессов, откат всех изменений",
+ "f": [
+  "Pavise Game (dulaiduwang003/Pavise-Game) — бесплатный менеджер игровых ресурсов с открытым кодом для Windows: «Open-source Windows game resource manager. Suppresses background processes, gives games exclusive CPU cores, steers device interrupts off game cores, applies per-game GPU driver, memory and power policies, and restores every change» — он оптимизирует систему под конкретную игру: выделяет ей процессорные ядра, уводит фоновые процессы и прерывания устройств, применяет профили GPU/памяти/питания и при выходе возвращает всё как было.",
+  "Возможности: профили по играм (exe/процесс игры), настройка привязки к ядрам CPU (исключительные ядра для игры, фоновые процессы — на другие ядра/пониженный приоритет), управление прерываниями устройств (affinity прерываний/таймеров — по возможностям Windows), профили драйвера GPU (NVIDIA/AMD — высокопроизводительный режим, кэш шейдеров — по поддержке), политики памяти/питания (высокая производительность, запрет сна), а также журнал изменений и автоматический откат (Restore) после завершения игры, чтобы система оставалась стабильной.",
+  "Pavise Game бесплатен (открытый код, лицензия в репозитории), Windows-сборка Pavise.exe (3.4.0.1, Windows 10/11 x64, портативно). Полезен геймерам на слабом/среднем ПК, у которых фон (браузер, мессенджеры, службы) мешает ровной кадровой частоте/фреймтайму. Требует прав администратора (изменение приоритетов/affinity/прерываний/питания) и осторожности: не отключайте системные прерывания/таймеры на ноутбуках и рабочих машинах, тестируйте профили; анти-чит/защищённые игры могут конфликтовать с изменением affinity; Windows Defender/антивирус может предупреждать об изменении настроек — скачивайте только из официального репозитория; проект молодой (3.4.x) — часть функций экспериментна, после сбоя перезагрузите ПК/восстановите профили (журнал изменений)."
+ ],
+ "g": [
+  "Создайте точку восстановления; скачайте Pavise.exe со страницы релизов GitHub (dulaiduwang003/Pavise-Game) и запустите от имени администратора.",
+  "Добавьте игру в список/профиль: укажите exe игры (например, путь в Steam/Epic) и сохраните профиль.",
+  "Настройте привязку к CPU: выберите игровые ядра (обычно физические ядра без HT/SMT или все, кроме 0–1), фоновым процессам — остальные ядра и пониженный приоритет; если нужно, включите «Steer interrupts off game cores» (уводить прерывания с игровых ядер).",
+  "Задайте политики: GPU-профиль (высокая производительность/драйвер — по доступным опциям), память/питание (high performance, запрет сна/троттлинга).",
+  "Запустите оптимизацию/Launch: сделайте скриншот до/после (журнал изменений) — приложение применит настройки и по завершении игры выполнит откат.",
+  "Проверьте игру: фреймтайм/1% low в статистике (MSI Afterburner/графики) должно улучшиться или остаться стабильным; при провалах/синих экранах упростите профиль (уберите прерывания/агрессивные политики).",
+  "После игры нажмите Restore (или проверьте автооткат); если что-то пошло не так — перезагрузка и/или точка восстановления; обновляйтесь через релизы (проект молодой)."
+ ],
+ "es": "Pavise Game: a Windows game resource manager — exclusive CPU cores and priorities for games, background suppression, full rollback",
+ "ef": [
+  "Pavise Game (dulaiduwang003/Pavise-Game) is a free open-source Windows game resource manager: it suppresses background processes, gives games exclusive CPU cores, steers device interrupts off game cores, applies per-game GPU driver, memory and power policies, and restores every change — it optimises the system for a specific game and reverts everything on exit.",
+  "Features: per-game profiles (game exe/process), CPU core affinity (exclusive cores for the game, background processes elsewhere/lower priority), device interrupt affinity/steering where supported, GPU driver profiles (NVIDIA/AMD high performance, shader cache per support), memory/power policies (high performance, no sleep), a change log and automatic restore after the game so the system stays stable.",
+  "Pavise Game is free (open source, licence in repo), Windows build Pavise.exe (3.4.0.1, Windows 10/11 x64, portable). Useful for gamers on modest PCs whose background (browser, messengers, services) hurts framerate/frametime. Needs admin rights (priorities/affinity/interrupts/power) and care: do not disable system interrupts/timers on laptops/work machines, test profiles; anti-cheats may conflict with affinity changes; antivirus may flag settings changes — official repo only; young project (3.4.x) — some features are experimental; on glitches reboot/restore (change log)."
+ ],
+ "eg": [
+  "Create a restore point; download Pavise.exe from GitHub releases (dulaiduwang003/Pavise-Game) and run as administrator.",
+  "Add the game to a profile: point to the game exe (Steam/Epic path) and save.",
+  "Configure CPU affinity: pick game cores (physical cores without HT/SMT, or all but 0–1), background processes to the rest with lower priority; optionally enable Steer interrupts off game cores.",
+  "Set policies: GPU profile (high performance/driver per available options), memory/power (high performance, no sleep/throttling).",
+  "Run optimisation/Launch: note the change log — settings apply and are rolled back when the game ends.",
+  "Test in game: frametime/1% low (MSI Afterburner/graphs) should improve or stay stable; on dips/BSODs simplify the profile (drop interrupts/aggressive policies).",
+  "After the game press Restore (or verify auto-rollback); on trouble reboot and/or use the restore point; update via releases (young project)."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Многоядерный x86 (4+ ядра; для affinity — физические ядра)",
+  "ram": "64 МБ (утилита); рекомендуется 8+ ГБ для игр",
+  "disk": "20 МБ свободного места",
+  "extra": "Права администратора (приоритеты/affinity/прерывания/питание); точка восстановления; драйверы GPU NVIDIA/AMD (по поддержке); учитывайте анти-читы; проект молодой (3.4.x); только официальный репозиторий",
+  "cpuEn": "Multi-core x86 (4+ cores; physical for affinity)",
+  "ramEn": "64 MB (tool); 8+ GB recommended for games",
+  "diskEn": "20 MB free space",
+  "extraEn": "Admin rights (priorities/affinity/interrupts/power); restore point; NVIDIA/AMD GPU drivers (per support); mind anti-cheats; young project (3.4.x); official repo only"
+ },
+ "shot": {"action": "keep"}
+},
+"589": {
+ "s": "termscp: терминальный файловый менеджер для передачи файлов — SCP, SFTP, FTP/FTPS, S3, WebDAV, Kube (TUI с двумя панелями)",
+ "f": [
+  "termscp (veeso/termscp) — бесплатный терминальный файловый менеджер и клиент передачи файлов с открытым кодом (MIT) для Windows/Linux/macOS: «A feature rich terminal file transfer» — он открывает две панели (локальная и удалённая) в текстовом интерфейсе и позволяет копировать/перемещать/удалять/править файлы по SCP, SFTP, FTP/FTPS, Amazon S3, WebDAV и Kube (по поддерживаемым протоколам версии).",
+  "Возможности: двухпанельный TUI (стрелки/Tab/Enter, мышь — по поддержке, настройки клавиш/шорткатов), сохранение закладок/подключений (хосты, порты, протоколы, ключи/пароли — с шифрованием/мастер-паролем), работа с локальной ФС и удалённой одновременно (скачать/загрузить/удалить/переименовать/создать папку/изменить права), встроенный редактор текстовых файлов, обновление/синхронизация папок (sync), а также настраиваемые темы/иконки и статус-бар с прогрессом передачи.",
+  "termscp бесплатен (MIT), Windows-сборка termscp-v1.2.3-x86_64-pc-windows-msvc.zip (1.2.3, Windows 10/11 x64, распаковать; один exe termscp.exe). Полезен админам/разработчикам, которые работают по SSH/SCP/SFTP из терминала и хотят удобную двухпанельную передачу файлов, как в Far/WinSCP, но в консоли (в т.ч. по SSH-сессии на удалённый сервер). Требует Windows Terminal с поддержкой Unicode/цветов (рекомендуется), SSH-ключи/пароли и доступ к серверам; права администратора не требуются; для S3 — ключи доступа/регион, для WebDAV — URL/логин; проверяйте синхронизацию (sync) на тестовых папках, чтобы не перезаписать файлы."
+ ],
+ "g": [
+  "Скачайте termscp-v1.2.3-x86_64-pc-windows-msvc.zip со страницы релизов GitHub (veeso/termscp), распакуйте и положите termscp.exe в удобную папку (добавьте в PATH).",
+  "Откройте Windows Terminal и запустите termscp; при первом запуске пройдите настройку темы/языка (русский — по доступности) и задайте master password (для шифрования сохранённых паролей).",
+  "Создайте подключение: «New connection/Auth» — выберите протокол (SFTP/SCP/FTP/FTPS/S3/WebDAV), введите адрес, порт, имя пользователя и пароль/ключ (SSH-ключ — путь к файлу); сохраните как закладку с именем.",
+  "Подключитесь — откроется двухпанельный экран: слева локальная папка, справа удалённая (Tab/стрелки — переход, Enter — войти в папку).",
+  "Передавайте файлы: выделите файл/папку → «Upload/Download» (или перетащите/клавиша — см. подсказки внизу) — в статус-баре виден прогресс; создавайте папки/удаляйте/переименовывайте.",
+  "Отредактируйте текстовый файл удалённо: выберите → Edit (откроется встроенный редактор) → сохраните — файл загрузится обратно (по возможностям протокола).",
+  "Для синхронизации папок используйте режим Sync (сравнение локальной/удалённой папки — внимательно проверьте, какие файлы будут перезаписаны); выходите из сессии и сохраняйте закладки; при ошибках ключей проверьте права/пароль."
+ ],
+ "es": "termscp: a terminal file manager for transfers — SCP, SFTP, FTP/FTPS, S3, WebDAV, Kube (two-pane TUI)",
+ "ef": [
+  "termscp (veeso/termscp) is a free open-source (MIT) terminal file manager and file transfer client for Windows/Linux/macOS: a feature rich terminal file transfer — it opens two panes (local and remote) in a text UI to copy/move/delete/edit files over SCP, SFTP, FTP/FTPS, Amazon S3, WebDAV and Kube per version.",
+  "Features: a two-pane TUI (arrows/Tab/Enter, mouse where supported, configurable keys), saved bookmarks/connections (hosts, ports, protocols, keys/passwords with encryption/master password), local and remote FS at once (download/upload/delete/rename/mkdir/chmod), a built-in text editor, folder sync, configurable themes/icons and a progress status bar.",
+  "termscp is free (MIT), Windows build termscp-v1.2.3-x86_64-pc-windows-msvc.zip (1.2.3, Windows 10/11 x64, unpack; one exe termscp.exe). Useful for admins/developers working over SSH/SCP/SFTP who want Far/WinSCP-like two-pane transfers in a console (even over an SSH session). Needs a Unicode/colour terminal (Windows Terminal recommended), SSH keys/passwords and server access; no admin rights; S3 needs access keys/region, WebDAV a URL/login; check sync on test folders to avoid overwrites."
+ ],
+ "eg": [
+  "Download termscp-v1.2.3-x86_64-pc-windows-msvc.zip from GitHub releases (veeso/termscp), unpack and put termscp.exe in a folder on PATH.",
+  "Open Windows Terminal and run termscp; on first run set theme/language and the master password (encrypts saved passwords).",
+  "Create a connection: New connection/Auth — choose the protocol (SFTP/SCP/FTP/FTPS/S3/WebDAV), enter host, port, username and password/key (SSH key file path); save as a named bookmark.",
+  "Connect — a two-pane screen opens: local folder on the left, remote on the right (Tab/arrows to move, Enter to open a folder).",
+  "Transfer: select a file/folder → Upload/Download (keys per the bottom hints) — progress shows in the status bar; create/delete/rename folders.",
+  "Edit a remote text file: select → Edit (built-in editor) → save — it uploads back where the protocol allows.",
+  "For folder sync use Sync mode (compare local/remote — check what will be overwritten); log out and keep bookmarks; on key errors check permissions/password."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также Linux/macOS)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "32 МБ",
+  "disk": "25 МБ свободного места",
+  "extra": "Windows Terminal с Unicode/цветами (рекомендуется); доступ к серверам и SSH-ключи/пароли (или ключи S3/WebDAV); права администратора не требуются; интернет/доступ к серверам",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "32 MB",
+  "diskEn": "25 MB free space",
+  "extraEn": "Unicode/colour terminal (Windows Terminal recommended); server access and SSH keys/passwords (or S3/WebDAV keys); no admin rights; internet/server access"
+ },
+ "shot": {"action": "keep"}
+},
+"590": {
+ "s": "WSLTTY: терминал mintty для WSL (Windows Subsystem for Linux) — ярлыки дистрибутивов, вкладки, шрифты/темы, быстрый запуск bash",
+ "f": [
+  "WSLTTY (mintty/wsltty) — бесплатный набор с открытым кодом (GPL-3.0): «Mintty as a terminal for Bash on Ubuntu on Windows / WSL» — он ставит терминал mintty (популярный терминал из Cygwin/MSYS2) и настраивает ярлыки для запуска оболочек WSL: вы получаете лёгкий быстрый терминал с вкладками, шрифтами, темами/цветами, прокруткой и нормальной работой с Unicode для дистрибутивов Linux внутри Windows.",
+  "Возможности: ярлыки/меню «WSLTTY» для установленных дистрибутивов WSL (Ubuntu, Debian и др.), терминал mintty с вкладками (отдельный процесс на вкладку), настраиваемые шрифты (в т.ч. с поддержкой кириллицы/лигатур), прозрачность/цветовые схемы, прокрутка/поиск по буферу, копирование/вставка (Ctrl+Shift+C/V, правый клик), работа с SSH/шрифтами/иконками и редактор настроек (~/.minttyrc).",
+  "WSLTTY бесплатен (GPL-3.0), Windows-сборка wsltty-3.8.0.3-x86_64-install-portable.exe (3.8.0.3, Windows 10/11 x64; также x86). Полезен пользователям WSL, которым нужен очень лёгкий терминал с ярлыками дистрибутивов и вкладками. Требует установленного WSL (1 или 2) и хотя бы одного дистрибутива Linux (wsl --install); права администратора для установки (портативно — в папку); ВАЖНО: проект давно не обновляется (2019 г.) — для новых версий WSL/Windows 11 функции могут работать ограниченно (использование wsl.exe для запуска), возможны проблемы с консольными приложениями/цветами; современная альтернатива — Windows Terminal; интернет не требуется."
+ ],
+ "g": [
+  "Убедитесь, что WSL установлен и есть дистрибутив: в PowerShell выполните wsl --list --verbose (если нет — wsl --install и перезагрузка).",
+  "Скачайте wsltty-3.8.0.3-x86_64-install-portable.exe со страницы релизов GitHub (mintty/wsltty) и установите (или распакуйте портативно).",
+  "В меню «Пуск» появится папка WSLTTY с ярлыками дистрибутивов — запустите ярлык вашего дистрибутива (например, «Ubuntu»); откроется mintty с bash внутри WSL.",
+  "Проверьте окружение: uname -a, ls /mnt/c — доступ к дискам Windows; при необходимости укажите запуск конкретного дистрибутива (wsl.exe -d <имя>) в свойствах ярлыка.",
+  "Настройте терминал: правый клик → Options (шрифт с поддержкой кириллицы, размер, цвета/тема, прозрачность, прокрутка, клавиши копирования).",
+  "Используйте вкладки: Shift+Ctrl+T (или через ярлыки/оболочку mintty) и разделение/переключение — по возможностям mintty; для SSH-подключений запускайте ssh прямо в WSL.",
+  "При проблемах с отображением/новизами WSL обновитесь или перейдите на Windows Terminal; проект 3.8.0.3 (2019) не развивается — этого достаточно для простых задач."
+ ],
+ "es": "WSLTTY: the mintty terminal for WSL (Windows Subsystem for Linux) — distro shortcuts, tabs, fonts/themes, quick bash",
+ "ef": [
+  "WSLTTY (mintty/wsltty) is a free open-source (GPL-3.0) bundle: Mintty as a terminal for Bash on Ubuntu on Windows / WSL — it installs the mintty terminal (from Cygwin/MSYS2) and creates shortcuts to run WSL distro shells: a light fast terminal with tabs, fonts, themes/colours, scrollback and proper Unicode support for Linux distros inside Windows.",
+  "Features: WSLTTY Start menu shortcuts for installed WSL distros (Ubuntu, Debian etc.), mintty with tabs (a process per tab), configurable fonts (Cyrillic/ligatures), transparency/colour schemes, scrollback/search, copy/paste (Ctrl+Shift+C/V, right-click), SSH/fonts/icons and the ~/.minttyrc settings editor.",
+  "WSLTTY is free (GPL-3.0), Windows build wsltty-3.8.0.3-x86_64-install-portable.exe (3.8.0.3, Windows 10/11 x64; x86 too). Useful for WSL users wanting a very light terminal with distro shortcuts and tabs. Needs WSL (1 or 2) and a Linux distro (wsl --install); admin rights for setup (portable optional); IMPORTANT: the project is old (2019) — on newer WSL/Windows 11 some features may be limited; modern alternative: Windows Terminal; no internet needed."
+ ],
+ "eg": [
+  "Make sure WSL is installed with a distro: in PowerShell run wsl --list --verbose (if not — wsl --install and reboot).",
+  "Download wsltty-3.8.0.3-x86_64-install-portable.exe from GitHub releases (mintty/wsltty) and install (or unpack portably).",
+  "The Start menu gets a WSLTTY folder with distro shortcuts — launch your distro shortcut (e.g. Ubuntu); mintty opens with bash inside WSL.",
+  "Check the environment: uname -a, ls /mnt/c — Windows drives; adjust the shortcut command (wsl.exe -d <name>) if needed.",
+  "Configure the terminal: right-click → Options (Unicode font, size, colours/theme, transparency, scrollback, copy keys).",
+  "Use tabs (Shift+Ctrl+T or via mintty shortcuts) and run ssh right inside WSL.",
+  "On rendering/WSL issues update or switch to Windows Terminal; 3.8.0.3 (2019) is unmaintained but fine for simple tasks."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64/x86)",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "32 МБ + WSL/дистрибутив",
+  "disk": "15 МБ + WSL-дистрибутив (1+ ГБ)",
+  "extra": "Установленный WSL (1/2) и дистрибутив Linux; права администратора для установки (или портативно); проект давно не обновляется (3.8.0.3, 2019); интернет не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "32 MB + WSL/distro",
+  "diskEn": "15 MB + WSL distro (1+ GB)",
+  "extraEn": "Installed WSL (1/2) and a Linux distro; admin rights for setup (or portable); old project (3.8.0.3, 2019); no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"591": {
+ "s": "WinScript: конструктор скриптов настройки Windows — дебloat/очистка, приватность, производительность и установка программ одним сценарием",
+ "f": [
+  "WinScript (flick9000/winscript) — бесплатный инструмент с открытым кодом для Windows 10/11: «Open-source tool to build your Windows script from scratch. It includes debloat, privacy, performance & app installing scripts» — графическое приложение, в котором вы отмечаете нужные действия (удалить встроенные приложения, отключить телеметрию/рекламу, применить твики производительности, установить набор программ) и получаете готовый PowerShell-скрипт, который можно просмотреть и запустить.",
+  "Возможности: категории действий с галочками — «Debloat» (удаление/отключение предустановленных приложений, Copilot, Xbox/Teams и др.), «Privacy» (телеметрия, рекламные ID, поиск Bing, история активности), «Performance» (визуальные эффекты, фоновые службы, питание), «Apps» (установка популярных программ через winget), «Custom» (свои команды/скрипты); предварительный просмотр сгенерированного кода, экспорт скрипта в файл и запуск от администратора, а также тёмная/светлая тема.",
+  "WinScript бесплатен (открытый код, лицензия в репозитории), Windows-сборка winscript-installer.exe (3.2.0, Windows 10/11 x64; также установка через winget). Полезен для быстрой типовой настройки новой Windows-системы без ручного набора твиков. Требует прав администратора для выполнения действий, понимания, что делает выбранный пункт (читайте описание и просматривайте сгенерированный скрипт), и точки восстановления; отключение телеметрии/обновлений/защиты может снизить безопасность или сломать функции (Store/поиск/печать) — выбирайте сознательно; для установки приложений через Apps нужен winget (App Installer) и интернет; скачивайте только из официального репозитория; после крупных обновлений Windows часть изменений может сброситься."
+ ],
+ "g": [
+  "Создайте точку восстановления; скачайте winscript-installer.exe со страницы релизов GitHub (flick9000/winscript) и установите (или winget install winscript); запустите WinScript от имени администратора.",
+  "Пройдите по категориям: Debloat (встроенные приложения), Privacy (телеметрия/реклама/поиск), Performance (эффекты/службы/питание), Apps (установка программ), Custom — читайте описания пунктов.",
+  "Отметьте только то, что понимаете и хотите; для сомнительных пунктов снимите галочку (особенно отключение обновлений/защиты/Store).",
+  "Откройте предварительный просмотр скрипта (Preview/Script) — проверьте, какие команды будут выполнены (реестр/PowerShell/winget).",
+  "Нажмите «Run/Execute» (или экспортируйте скрипт в .ps1 и запустите в PowerShell от администратора) — дождитесь завершения; некоторые действия требуют перезагрузки.",
+  "Проверьте систему: Store/поиск/печать/обновления/установленные приложения; при проблемах — откат к точке восстановления или ручное возвращение пункта.",
+  "Сохраните экспорт скрипта для повторного использования на новых ПК; обновляйтесь через релизы; не применяйте всё подряд на рабочих машинах."
+ ],
+ "es": "WinScript: a Windows setup script builder — debloat/cleanup, privacy, performance and app install in one script",
+ "ef": [
+  "WinScript (flick9000/winscript) is a free open-source tool for Windows 10/11: an open-source tool to build your Windows script from scratch. It includes debloat, privacy, performance & app installing scripts — a GUI where you tick the actions you need (remove built-in apps, disable telemetry/ads, apply performance tweaks, install a set of apps) and get a ready PowerShell script to review and run.",
+  "Features: checkbox categories — Debloat (remove/disable preinstalled apps, Copilot, Xbox/Teams etc.), Privacy (telemetry, advertising ID, Bing search, activity history), Performance (visual effects, background services, power), Apps (install popular apps via winget), Custom (your own commands); generated code preview, export to file and run as administrator, dark/light theme.",
+  "WinScript is free (open source, licence in repo), Windows build winscript-installer.exe (3.2.0, Windows 10/11 x64; also via winget). Useful for quickly setting up a fresh Windows machine without manual tweaking. Needs admin rights, understanding of each item (read descriptions and the generated script) and a restore point; disabling telemetry/updates/defences can lower security or break features (Store/search/printing) — choose consciously; Apps need winget and internet; official repo only; big Windows updates may reset changes."
+ ],
+ "eg": [
+  "Create a restore point; download winscript-installer.exe from GitHub releases (flick9000/winscript) and install (or winget install winscript); run WinScript as administrator.",
+  "Go through the categories: Debloat (built-in apps), Privacy (telemetry/ads/search), Performance (effects/services/power), Apps (install programs), Custom — read descriptions.",
+  "Tick only what you understand; untick doubtful items (especially disabling updates/defences/Store).",
+  "Open the script preview — check the commands (registry/PowerShell/winget).",
+  "Press Run/Execute (or export the .ps1 and run it in an elevated PowerShell) — wait for completion; some actions need a reboot.",
+  "Check the system: Store/search/printing/updates/installed apps; on problems roll back to the restore point or revert the item.",
+  "Keep the exported script for new PCs; update via releases; do not apply everything on work machines."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (рекомендуется 512 МБ)",
+  "disk": "100 МБ свободного места",
+  "extra": "Права администратора; точка восстановления; winget (App Installer) и интернет для раздела Apps; .NET Desktop Runtime (по требованию установщика); только официальный репозиторий",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (512 MB recommended)",
+  "diskEn": "100 MB free space",
+  "extraEn": "Admin rights; restore point; winget (App Installer) and internet for Apps; .NET Desktop Runtime if the installer asks; official repo only"
+ },
+ "shot": {"action": "keep"}
+},
+"592": {
+ "s": "WSL Terminal: терминал с вкладками для WSL — mintty/wsltty-подобная оболочка запуска дистрибутивов Linux в Windows",
+ "f": [
+  "WSL Terminal (mskyaxl/wsl-terminal) — бесплатный терминал с открытым кодом (MIT) для Windows: «Terminal emulator for Windows Subsystem for Linux (WSL)» — он предоставляет удобный терминал для оболочек WSL (Windows Subsystem for Linux): запуск дистрибутивов Linux в отдельном окне терминала с вкладками, настройкой шрифтов/цветов и возможностью быстро открывать консоль из Проводника.",
+  "Возможности: запуск оболочек WSL (bash/zsh и др.) и программ внутри них, вкладки и несколько окон, запуск из контекстного меню Проводника («Open WSL Terminal here»), поддержка шрифтов/тем/прозрачности и цветовых схем, прокрутка и копирование/вставка, настройки через файл конфигурации (fonts/colors), быстрый доступ к /mnt/c и обмен буфером с Windows.",
+  "WSL Terminal бесплатен (MIT), Windows-сборка wsl-terminal-tabbed-0.9.2.zip (0.9.2, Windows 10 x64 — распаковать, запустить open-wsl.exe/ярлык). Полезен пользователям WSL 1/2, которым нужен лёгкий терминал с вкладками и интеграцией в Проводник. Требует установленного WSL и дистрибутива (wsl --install); права администратора не требуются при распаковке в пользовательскую папку (для контекстного меню/системной установки — администратор); ВАЖНО: проект давно не обновляется (сборка 0.9.2, ~2018 г.) — на Windows 11/новых версиях WSL возможны несовместимости (кодировки/вывод консольных программ/цвета); для современной работы предпочтителен Windows Terminal; интерфейс простой (без лишних функций), интернет не требуется."
+ ],
+ "g": [
+  "Убедитесь, что WSL установлен и есть дистрибутив: в PowerShell wsl --list --verbose (если нет — wsl --install).",
+  "Скачайте wsl-terminal-tabbed-0.9.2.zip со страницы релизов GitHub (mskyaxl/wsl-terminal) и распакуйте в папку (например, C:\\Users\\вы\\.wsl-terminal или Program Files для всех пользователей).",
+  "Запустите open-wsl.exe (или ярлык из папки): откроется терминал с оболочкой входа вашего дистрибутива WSL; проверьте ls /mnt/c и доступ к дискам Windows.",
+  "Создайте вкладку (Ctrl+Shift+T/кнопка вкладки или второй запуск open-wsl — по настройкам) и откройте дополнительные оболочки.",
+  "Настройте внешний вид: измените sh/conf/fonts и sh/conf/colors (шрифт с кириллицей, размер, цветовая схема, прозрачность) в папке терминала; перезапустите open-wsl.",
+  "При желании добавьте пункт «Open WSL Terminal here» в контекстное меню Проводника (скрипт установки/reg-файл из папки — от администратора).",
+  "Проверьте отображение символов/цветов в консольных программах (htop, mc, vim); при артефактах на новых Windows/WSL переходите на Windows Terminal — проект 0.9.2 давно не обновляется."
+ ],
+ "es": "WSL Terminal: a tabbed terminal for WSL — a mintty/wsltty-like launcher for Linux distros in Windows",
+ "ef": [
+  "WSL Terminal (mskyaxl/wsl-terminal) is a free open-source (MIT) terminal for Windows: a terminal emulator for Windows Subsystem for Linux (WSL) — it provides a convenient terminal for WSL shells: launch Linux distros in a terminal window with tabs, font/colour settings and quick console opening from Explorer.",
+  "Features: launching WSL shells (bash/zsh etc.) and programs inside them, tabs and multiple windows, Explorer context-menu «Open WSL Terminal here», fonts/themes/transparency and colour schemes, scrollback and copy/paste, config-file settings (fonts/colors), quick access to /mnt/c and clipboard sharing with Windows.",
+  "WSL Terminal is free (MIT), Windows build wsl-terminal-tabbed-0.9.2.zip (0.9.2, Windows 10 x64 — unpack and run open-wsl.exe/shortcut). Useful for WSL 1/2 users wanting a light tabbed terminal with Explorer integration. Needs WSL and a distro installed; no admin rights when unpacked to a user folder (admin for context menu/system install); IMPORTANT: the project is old (0.9.2, ~2018) — on Windows 11/new WSL some incompatibilities are possible (encodings/console output/colours); Windows Terminal is the modern choice; no internet needed."
+ ],
+ "eg": [
+  "Make sure WSL is installed with a distro: in PowerShell wsl --list --verbose (else wsl --install).",
+  "Download wsl-terminal-tabbed-0.9.2.zip from GitHub releases (mskyaxl/wsl-terminal) and unpack (e.g. C:\\Users\\you\\.wsl-terminal or Program Files for all users).",
+  "Run open-wsl.exe (or the shortcut): a terminal opens with your WSL distro login shell; check ls /mnt/c.",
+  "Open another tab (Ctrl+Shift+T/tab button or a second open-wsl per settings).",
+  "Tune appearance: edit sh/conf/fonts and sh/conf/colors (Unicode font, size, colour scheme, transparency) in the terminal folder; restart open-wsl.",
+  "Optionally add «Open WSL Terminal here» to the Explorer context menu (install script/reg from the folder — as administrator).",
+  "Check symbol/colour rendering in console apps (htop, mc, vim); on glitches in new Windows/WSL switch to Windows Terminal — 0.9.2 is unmaintained."
+ ],
+ "spec": {
+  "os": "Windows 10 (x64; на Windows 11 — с оговорками, проект старый)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "32 МБ + WSL/дистрибутив",
+  "disk": "10 МБ + WSL-дистрибутив (1+ ГБ)",
+  "extra": "Установленный WSL и дистрибутив Linux; права администратора не требуются (кроме установки контекстного меню); проект 0.9.2 давно не обновляется; интернет не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "32 MB + WSL/distro",
+  "diskEn": "10 MB + WSL distro (1+ GB)",
+  "extraEn": "Installed WSL and a Linux distro; no admin rights (except context-menu install); 0.9.2 is an old project; no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"593": {
+ "s": "Supergateway: шлюз и мост для MCP-серверов — stdio в HTTP/SSE/WebSocket и обратно, «любая MCP-команда → URL»",
+ "f": [
+  "Supergateway (supercorp-ai/supergateway) — бесплатный инструмент с открытым кодом (MIT): «MCP gateway, proxy and bridge: run stdio MCP servers over Streamable HTTP, SSE or WebSockets, and use remote MCP servers from stdio clients like Claude Desktop. Turn any MCP command into a URL, or any MCP URL into a command» — он решает главную проблему протокола Model Context Protocol (MCP): разные клиенты и серверы поддерживают разные транспорты (stdio, HTTP/SSE, WebSocket), и Supergateway соединяет их между собой.",
+  "Возможности: запуск локальных stdio-MCP-серверов (npx-команды, node/python-скрипты) и публикация их по HTTP (Streamable HTTP), SSE или WebSocket на выбранном порту — для подключения удалённых/веб-клиентов; обратный режим — подключение к удалённому MCP по URL (HTTP/SSE/WebSocket) и отдача его как stdio-процесса (для Claude Desktop и других stdio-клиентов); опции CORS, заголовков, состояния сессий, логирования, health-check, несколько серверов на одном шлюзе (по версии) и работа как Node.js CLI (npx supergateway) или готового бинарника.",
+  "Supergateway бесплатен (MIT), Windows-сборка supergateway-win-x64.zip (4.5.0, Windows 10/11 x64, распаковать; один exe). Полезен разработчикам и пользователям MCP: подключить локальный MCP-инструмент к облачному клиенту или наоборот, отладить MCP-сервер по HTTP, дать нескольким клиентам общий доступ к инструментам. Требует терминала (PowerShell/cmd/Windows Terminal), установленных Node/npx или exe, а также понимания MCP (команд и транспортов); права администратора не требуются (кроме открытия портов в брандмауэре); интернет — для npx-серверов/удалённых URL; БЕЗОПАСНОСТЬ: не публикуйте MCP-шлюз в интернет без аутентификации/обратного прокси — MCP-инструменты могут давать доступ к файлам/командам/данным."
+ ],
+ "g": [
+  "Скачайте supergateway-win-x64.zip со страницы релизов GitHub (supercorp-ai/supergateway), распакуйте и добавьте в PATH (или используйте npx -y supergateway в Node.js).",
+  "Локальный MCP → HTTP: запустите supergateway --stdio \"npx -y @modelcontextprotocol/server-everything\" --port 8000 --outputTransport streamableHttp (или --sse) — сервер станет доступен по http://localhost:8000/mcp (или /sse).",
+  "Проверьте health/доступность: откройте http://localhost:8000/health или выполните curl к /mcp — шлюз должен отвечать; смотрите логи в консоли.",
+  "Подключите удалённый клиент/веб-клиент к вашему URL MCP (http://IP:8000/mcp) — при необходимости задайте CORS/заголовки опциями (--cors, --header).",
+  "Обратный режим (URL → stdio): supergateway --sse \"https://example.com/sse\" или --streamableHttp \"https://example.com/mcp\" — подключите полученную команду в Claude Desktop/stdio-клиент как MCP-сервер (command: supergateway, args: ...).",
+  "Для нескольких клиентов/сессий проверьте --stateful/--sessionTimeout (по версии) и лимиты; при отладке включите --logLevel debug.",
+  "НЕ открывайте порт 8000 в интернет без аутентификации/HTTPS (reverse proxy/туннель с токеном); при проблемах проверяйте, что MCP-сервер работает вручную (stdin/stdout JSON-RPC); обновляйтесь через релизы."
+ ],
+ "es": "Supergateway: an MCP gateway and bridge — stdio to HTTP/SSE/WebSocket and back, «any MCP command → URL»",
+ "ef": [
+  "Supergateway (supercorp-ai/supergateway) is a free open-source (MIT) tool: an MCP gateway, proxy and bridge: run stdio MCP servers over Streamable HTTP, SSE or WebSockets, and use remote MCP servers from stdio clients like Claude Desktop. Turn any MCP command into a URL, or any MCP URL into a command — it solves the key Model Context Protocol problem: clients and servers use different transports (stdio, HTTP/SSE, WebSocket) and Supergateway connects them.",
+  "Features: run local stdio MCP servers (npx commands, node/python scripts) and expose them over HTTP (Streamable HTTP), SSE or WebSocket on a port for remote/web clients; reverse mode — connect to a remote MCP URL (HTTP/SSE/WebSocket) and serve it as a stdio process (for Claude Desktop and other stdio clients); CORS, headers, session state, logging, health check options; Node.js CLI (npx supergateway) or a standalone binary.",
+  "Supergateway is free (MIT), Windows build supergateway-win-x64.zip (4.5.0, Windows 10/11 x64, unpack; one exe). Useful for MCP developers/users: connect a local MCP tool to a cloud client or vice versa, debug an MCP server over HTTP, share tools across clients. Needs a terminal, Node/npx or the exe, and MCP knowledge; no admin rights (except firewall ports); internet for npx servers/remote URLs; SECURITY: never expose the gateway to the internet without auth/reverse proxy — MCP tools may grant file/command/data access."
+ ],
+ "eg": [
+  "Download supergateway-win-x64.zip from GitHub releases (supercorp-ai/supergateway), unpack and add to PATH (or use npx -y supergateway with Node.js).",
+  "Local MCP → HTTP: supergateway --stdio \"npx -y @modelcontextprotocol/server-everything\" --port 8000 --outputTransport streamableHttp (or --sse) — the server is exposed at http://localhost:8000/mcp (or /sse).",
+  "Check health: open http://localhost:8000/health or curl /mcp — the gateway should reply; watch console logs.",
+  "Connect a remote/web client to your MCP URL (http://IP:8000/mcp) — set CORS/headers via options (--cors, --header) if needed.",
+  "Reverse mode (URL → stdio): supergateway --sse \"https://example.com/sse\" or --streamableHttp \"https://example.com/mcp\" — add the resulting command in Claude Desktop/stdio client (command: supergateway, args: ...).",
+  "For multiple clients/sessions check --stateful/--sessionTimeout per version; debug with --logLevel debug.",
+  "NEVER open port 8000 to the internet without auth/HTTPS (reverse proxy/tunnel with a token); on errors verify the MCP server runs manually (stdin/stdout JSON-RPC); update via releases."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также Linux/macOS)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ (рекомендуется 128 МБ)",
+  "disk": "30 МБ свободного места",
+  "extra": "Терминал (PowerShell/cmd/Windows Terminal); Node.js/npx (или готовый exe); MCP-сервер/URL; локальный порт 8000 (по умолчанию); права администратора не требуются; не публиковать в интернет без аутентификации",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB (128 MB recommended)",
+  "diskEn": "30 MB free space",
+  "extraEn": "Terminal (PowerShell/cmd/Windows Terminal); Node.js/npx (or the exe); an MCP server/URL; local port 8000; no admin rights; never expose without auth"
+ },
+ "shot": {"action": "keep"}
+},
+"594": {
+ "s": "ExplorerTabUtility: новые окна Проводника Windows 11 открываются вкладками в существующем окне — «всегда как вкладки», горячие клавиши",
+ "f": [
+  "ExplorerTabUtility (w4po/ExplorerTabUtility) — бесплатная утилита с открытым кодом (MIT) для Windows 11: «Force new File Explorer windows to open as tabs in Windows 11, making your workflow cleaner and more organized» — она перехватывает открытие новых окон Проводника (двойной клик по папке, ярлыки, «Открыть в новом окне») и превращает их во вкладки в уже открытом окне Проводника.",
+  "Возможности: перехват новых окон Проводника и открытие их вкладкой в активном окне (вкл./выкл./пауза из трея), несколько профилей/режимов (например, открывать вкладкой в текущем окне или в новом окне с вкладками), сохранение/восстановление вкладок между сессиями (по версии), горячие клавиши для управления, трей-иконка со статусом, автозапуск при входе, а также работа с вкладками Проводника Windows 11 (вкладки появились в Windows 11 22H2).",
+  "ExplorerTabUtility бесплатна (MIT), Windows-сборка ExplorerTabUtility_v2.5.0_Setup.exe (2.5.0, Windows 11 22H2 build 22621+ x64; есть portable-вариант — см. релизы). Полезна пользователям Windows 11, которые открывают много папок и хотят один Проводник с вкладками вместо десятка окон. Требует Windows 11 22H2+ с функцией вкладок Проводника и .NET 9 Desktop Runtime/.NET Framework 4.8.1 (установщик проверит/скачает), права администратора для установки; на Windows 10 вкладок Проводника нет — утилита не подходит (см. альтернативы: QTTabBar/Explorer++/Files); антивирус/Windows могут предупреждать о перехвате окон — скачивайте только из официального репозитория; после обновлений Windows 11 поведение Проводника может меняться — обновляйте утилиту."
+ ],
+ "g": [
+  "Убедитесь, что у вас Windows 11 22H2 (сборка 22621) или новее и в Проводнике есть вкладки (откройте две папки и проверьте кнопку «+» вкладки).",
+  "Скачайте ExplorerTabUtility_v2.5.0_Setup.exe со страницы релизов GitHub (w4po/ExplorerTabUtility) и установите (установщик поставит .NET 9 Desktop Runtime при необходимости); запустите утилиту.",
+  "Проверьте значок в трее (ExplorerTabUtility) — он должен быть активен (Intercepting/Enabled); правый клик открывает меню управления.",
+  "Проверьте поведение: откройте папку, затем откройте ещё одну (двойной клик на рабочем столе/в меню Пуск) — она должна открыться вкладкой в том же окне Проводника.",
+  "Настройте параметры в трее/окне настроек: режим (вкладкой в активном окне/пауза), горячие клавиши, «сохранять вкладки при перезапуске» (по версии), автозапуск при входе в систему.",
+  "Для управления используйте горячие клавиши (см. настройки) — переключение режима/пауза; при необходимости отключите перехват (Disable) и верните обычное поведение Проводника.",
+  "Если новая папка открывается отдельным окном: проверьте, что утилита запущена и не на паузе, обновитесь до последней версии (обновления Windows 11 меняют Проводник); исключите её из списка автозагрузки, если не нужна."
+ ],
+ "es": "ExplorerTabUtility: new Windows 11 File Explorer windows open as tabs in the existing window — «always tabs», hotkeys",
+ "ef": [
+  "ExplorerTabUtility (w4po/ExplorerTabUtility) is a free open-source (MIT) utility for Windows 11: force new File Explorer windows to open as tabs in Windows 11, making your workflow cleaner and more organized — it intercepts new Explorer windows (folder double-click, shortcuts, Open in new window) and opens them as tabs in the already open Explorer window.",
+  "Features: intercepting new Explorer windows into tabs of the active window (enable/pause via tray), several profiles/modes (open as a tab in the current window or a new tabbed window), saving/restoring tabs between sessions per version, hotkeys, a tray icon with status, run at login and Windows 11 Explorer tabs support (since 22H2).",
+  "ExplorerTabUtility is free (MIT), Windows build ExplorerTabUtility_v2.5.0_Setup.exe (2.5.0, Windows 11 22H2 build 22621+ x64; portable per releases). Useful for Windows 11 users opening many folders who want one tabbed Explorer instead of many windows. Needs Windows 11 22H2+ with Explorer tabs and .NET 9 Desktop Runtime/.NET Framework 4.8.1 (the installer checks/installs), admin rights for setup; not for Windows 10 (no Explorer tabs — see QTTabBar/Explorer++/Files); antivirus may warn about window interception — official repo only; update after Windows changes Explorer."
+ ],
+ "eg": [
+  "Make sure you have Windows 11 22H2 (build 22621) or newer with Explorer tabs (open two folders and check the + tab button).",
+  "Download ExplorerTabUtility_v2.5.0_Setup.exe from GitHub releases (w4po/ExplorerTabUtility) and install (the installer adds .NET 9 Desktop Runtime if needed); launch it.",
+  "Check the tray icon — it should be active (Intercepting/Enabled); right-click for the menu.",
+  "Test: open a folder, then another one (desktop/Start) — it should open as a tab in the same Explorer window.",
+  "Tune options in tray/settings: mode (tab in the active window/pause), hotkeys, keep tabs on restart (per version), run at login.",
+  "Use hotkeys (see settings) to switch mode/pause; disable interception to restore normal Explorer behaviour.",
+  "If a folder still opens in a new window: make sure the tool runs and is not paused, update to the latest version (Windows updates change Explorer); remove from startup if unneeded."
+ ],
+ "spec": {
+  "os": "Windows 11 22H2 (build 22621) или новее, x64 — только Windows 11 с вкладками Проводника",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "100 МБ (рекомендуется 256 МБ)",
+  "disk": "60 МБ + .NET 9 Desktop Runtime (~100 МБ) при необходимости",
+  "extra": "Вкладки Проводника Windows 11 (22H2+); .NET 9 Desktop Runtime / .NET Framework 4.8.1 (установщик проверит); права администратора для установки; только официальный репозиторий",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "100 MB (256 MB recommended)",
+  "diskEn": "60 MB + .NET 9 Desktop Runtime (~100 MB) if needed",
+  "extraEn": "Windows 11 Explorer tabs (22H2+); .NET 9 Desktop Runtime / .NET Framework 4.8.1 (installer checks); admin rights for setup; official repo only"
+ },
+ "shot": {"action": "keep"}
+},
+"595": {
+ "s": "StaxRip: профессиональный GUI для кодирования видео — x264/x265/AV1, AviSynth+/VapourSynth, ffmpeg, шаблоны и пакетная обработка",
+ "f": [
+  "StaxRip (staxrip/staxrip) — бесплатное мощное приложение с открытым кодом (MIT) для Windows: «StaxRip is a video encoding GUI for Windows» — графическая оболочка для конвертации/сжатия видео с десятками профессиональных инструментов «под капотом»: кодеки x264 (H.264), x265 (HEVC), AV1 (aomenc/SVT-AV1), VP9, Xvid/DivX, аппаратные кодировщики (NVENC/QSV/AMF), аудио (AAC/Opus/AC3/FLAC), контейнеры MP4/MKV/MOV/AVI/WebM и фильтры AviSynth+/VapourSynth.",
+  "Возможности: шаблоны/профили кодирования (выбор кодека, качества CRF/CQ, пресетов, разрешения/кадровой частоты, целевого размера/битрейта), мощные фильтры обработки (resize, denoise, sharpening, deinterlace, ivtc, crop, цветокоррекция, субтитры) через AviSynth+/VapourSynth и ffmpeg-фильтры, предпросмотр фрагмента до кодирования, анализ типа контента (interlaced/progressive), извлечение аудио/дорожек/глав, мультиплексирование в MKV/MP4, пакетная очередь и проекты, а также логи/файлы-отчёты и интеграция с внешними инструментами (MediaInfo, MKVToolNix, DGIndex и др.).",
+  "StaxRip бесплатен (MIT), Windows-сборка StaxRip-v2.52.6-x64.7z (2.52.6, 896 МБ, Windows 10/11 x64, распаковать 7-Zip — в архиве уже включены инструменты/зависимости; запустить StaxRip.exe; при запросе установите .NET Desktop Runtime 8.0). Полезен видеомонтажёрам/энтузиастам, которые хотят получить качественный сжатый файл или конвертировать большую библиотеку видео по шаблону. Требует понимания кодеков/фильтров (интерфейс экспертный — множество настроек), 7-Zip для распаковки, прав администратора не требует (кроме установки в Program Files); для x265/AV1-кодирования — мощный многоядерный CPU (кодирование может занять часы); интернет не требуется (обновление/скачивание инструментов — по желанию); соблюдайте авторские права при обработке видео."
+ ],
+ "g": [
+  "Скачайте StaxRip-v2.52.6-x64.7z со страницы релизов GitHub (staxrip/staxrip), распакуйте 7-Zip в папку (например, C:\\StaxRip) и запустите StaxRip.exe (если попросит .NET 8 Desktop Runtime — установите его).",
+  "Перетащите видеофайл в окно (или Source → Open): MediaInfo покажет параметры; при необходимости извлеките аудиодорожки/главы (Tools → Demux/Project).",
+  "Выберите кодировщик и профиль (Encoder: x265/x264/SVT-AV1/NVENC и др.; Preset: Medium/Slow; Quality: CRF/CQ) — например x265 CRF 20 Medium для HEVC.",
+  "Настройте фильтры при необходимости (Filters → Resize/Crop/Denoise/Subtitles): предпросмотр фрагмента (Preview) покажет результат до кодирования.",
+  "Укажите контейнер и аудио (Container: MKV/MP4; Audio: Copy/Opus/AAC) и папку/имя выходного файла (Options/Output).",
+  "Нажмите Start (F5) — следите за прогрессом/логами; после окончания проверьте файл в плеере (качество, синхронизация, звук, размер).",
+  "Для серии файлов используйте пакетный режим/очередь (Jobs/Batch) и шаблоны проектов; сохраняйте шаблон (Project → Save Template); обновляйте StaxRip через релизы."
+ ],
+ "es": "StaxRip: a professional video encoding GUI — x264/x265/AV1, AviSynth+/VapourSynth, ffmpeg, templates and batch",
+ "ef": [
+  "StaxRip (staxrip/staxrip) is a free powerful open-source (MIT) app for Windows: a video encoding GUI for Windows — a graphical front-end for converting/compressing video with dozens of professional tools inside: x264 (H.264), x265 (HEVC), AV1 (aomenc/SVT-AV1), VP9, Xvid/DivX, hardware encoders (NVENC/QSV/AMF), audio (AAC/Opus/AC3/FLAC), containers MP4/MKV/MOV/AVI/WebM and AviSynth+/VapourSynth filters.",
+  "Features: encoding templates/profiles (codec, CRF/CQ quality, presets, resolution/framerate, target size/bitrate), processing filters (resize, denoise, sharpening, deinterlace, ivtc, crop, colour, subtitles) via AviSynth+/VapourSynth and ffmpeg, clip preview before encoding, content analysis (interlaced/progressive), audio/track/chapter demuxing, muxing to MKV/MP4, batch queue and projects, logs/reports and external tools integration (MediaInfo, MKVToolNix, DGIndex etc.).",
+  "StaxRip is free (MIT), Windows build StaxRip-v2.52.6-x64.7z (2.52.6, 896 MB, Windows 10/11 x64, unpack with 7-Zip — tools/dependencies included; run StaxRip.exe; install .NET Desktop Runtime 8.0 if asked). Useful for editors/enthusiasts wanting a quality compressed file or batch conversion. Needs codec/filter knowledge (expert UI), 7-Zip; no admin rights (except Program Files); x265/AV1 encoding needs a strong multi-core CPU (hours of encoding); no internet needed; respect copyright."
+ ],
+ "eg": [
+  "Download StaxRip-v2.52.6-x64.7z from GitHub releases (staxrip/staxrip), unpack with 7-Zip (e.g. C:\\StaxRip) and run StaxRip.exe (install .NET 8 Desktop Runtime if asked).",
+  "Drag a video into the window (or Source → Open): MediaInfo shows parameters; demux audio/chapters if needed (Tools → Demux/Project).",
+  "Pick encoder and profile (Encoder: x265/x264/SVT-AV1/NVENC etc.; Preset: Medium/Slow; Quality: CRF/CQ) — e.g. x265 CRF 20 Medium for HEVC.",
+  "Adjust filters if needed (Filters → Resize/Crop/Denoise/Subtitles): Preview a clip before encoding.",
+  "Set container and audio (Container: MKV/MP4; Audio: Copy/Opus/AAC) and the output folder/name (Options/Output).",
+  "Press Start (F5) — watch progress/logs; after completion check the file in a player (quality, sync, audio, size).",
+  "For series use batch/queue (Jobs/Batch) and project templates (Project → Save Template); update StaxRip via releases."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "4-ядерный (x265/AV1 — 8+ ядер рекомендуется)",
+  "ram": "4 ГБ (рекомендуется 8 ГБ; 4K — 16 ГБ)",
+  "disk": "1,5+ ГБ (распакованная программа и инструменты) + место под видео",
+  "extra": "7-Zip; .NET Desktop Runtime 8.0 (при запросе); для аппаратного кодирования — драйверы GPU (NVENC/QSV/AMF); права администратора не требуются (кроме Program Files); интернет не требуется",
+  "cpuEn": "Quad-core (x265/AV1 — 8+ cores recommended)",
+  "ramEn": "4 GB (8 GB recommended; 4K — 16 GB)",
+  "diskEn": "1.5+ GB (unpacked app and tools) + video space",
+  "extraEn": "7-Zip; .NET Desktop Runtime 8.0 if asked; GPU drivers for hardware encoding (NVENC/QSV/AMF); no admin rights (except Program Files); no internet needed"
+ },
+ "shot": {"action": "keep"}
+}
+}

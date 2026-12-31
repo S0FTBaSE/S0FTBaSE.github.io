@@ -1,0 +1,35 @@
+<h2>Чем ODIS Engineering отличается от Service</h2>
+<p>ODIS Engineering (ODIS-E) — это инженерная оболочка: кодирование каналов адаптаций, прошивка блоков, работа с ODX-проектами напрямую. Ставится она рядом с ODIS Service, но в свою папку и со своим PostSetup. Требования те же: Windows 10/11 x64, Java 8 x64, 60 ГБ места, адаптер VAS5054A или J2534.</p>
+<div class="warn">Не ставьте ODIS-E поверх папки ODIS Service и не меняйте путь установки: инсталлятор ждёт <code>C:\Program Files (x86)\Offboard_Diagnostic_Information_System_Engineering</code>. Две программы живут рядом и не мешают друг другу, если пути не перепутаны.</div>
+<h2>Установка по шагам</h2>
+<div class="gsteps">
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">1</span><b>Установщик, лицензия и шрифт Arialuni</b></div>
+<p>Запустите <code>OffboardDiagSetup-Engineering_*.exe</code> из папки 01.Setup от администратора, путь оставьте по умолчанию, файл лицензии укажите из папки дистрибутива. Сразу после установки поставьте шрифт <code>Arialuni.ttf</code> из той же папки (правый клик → Установить): без него имена блоков и мерк-тексты отображаются квадратами.</p></div>
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">2</span><b>Замените launcher в папке Engineering</b></div>
+<p>Скопируйте с заменой <code>OffboardDiagLauncher.exe</code> из папки дистрибутива в <code>C:\Program Files (x86)\Offboard_Diagnostic_Information_System_Engineering</code> — иначе старт закончится ошибкой лицензии на заставке.</p></div>
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">3</span><b>PostSetup: укажите корень смонтированного образа</b></div>
+<p>Смонтируйте ISO PostSetup для Engineering и запустите ODIS-E с ярлыка. В окне “Configuration data input” нажмите “Select local directory…” и укажите корень смонтированного диска (в URL будет <code>file:///G:/</code>) — у инженерной версии папки update внутри может не быть. Языки отметьте те же четыре: DE, GB, US, RU.</p>
+<figure class="gfig"><img src="img/guides/odis-engineering-install/e-postsetup.jpg" alt="ODIS Engineering PostSetup: окно Configuration data input с URL file:///G:/ и кнопкой Select local directory"><figcaption><b>PostSetup ODIS-E:</b> в поле URL указан корень смонтированного образа. Текст подсказки честный: без brand- и language-компонентов установка не завершена.</figcaption></figure></div>
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">4</span><b>Смонтируйте Projects и включите русский язык</b></div>
+<p>После обновления смонтируйте образ Projects (база марок). В ODIS-E нажмите кнопку Admin справа вверху, на вкладке General → Language выберите «русский (RU)» и нажмите Save. Интерфейс и меню Конфигурация станут русскими.</p>
+<figure class="gfig"><img src="img/guides/odis-engineering-install/e-admin-lang.jpg" alt="ODIS Engineering 6.6.1: режим Admin, вкладка General, пункт Language, выбран русский (RU), кнопки Resetting, Discard, Save"><figcaption><b>Admin → General → Language:</b> выбран «русский (RU)», справа виден переключатель режимов Diagnosis/Admin. Не забудьте Save, иначе язык слетит после перезапуска.</figcaption></figure></div>
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">5</span><b>Пропишите индексные файлы ODX по маркам</b></div>
+<p>Там же в Admin откройте «Диагностические данные» (Diagnostic data). Переключатель «Проекты ODX» поставьте в положение Engineering и в поля «Индексный файл 1–5 обновления ODX» впишите пути до файлов на смонтированном диске Projects: <code>G:\AU\ODXUpdate.xml</code>, <code>G:\LB\ODXUpdate.xml</code>, <code>G:\SE\ODXUpdate.xml</code>, <code>G:\SK\ODXUpdate.xml</code>, <code>G:\VW\ODXUpdate.xml</code>. Нажмите «Сохранить».</p>
+<figure class="gfig"><img src="img/guides/odis-engineering-install/e-odx-index.jpg" alt="ODIS Engineering: раздел Диагностические данные, переключатель проектов ODX в положении Engineering и пять индексных файлов ODXUpdate.xml по маркам"><figcaption><b>Диагностические данные:</b> радио «Engineering» и пять индексных файлов ODXUpdate.xml (Audi, Lamborghini, Seat, Skoda, VW). Пустые поля = марки не обновятся.</figcaption></figure></div>
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">6</span><b>Запустите обновление ODX по всем маркам</b></div>
+<p>Справа в панели «Конфигурация» выберите пункт «Обновление ODX». В открывшемся окне разверните вкладки и отметьте ВСЕ марки вручную: по умолчанию проставлены только Audi. Нажмите «Запуск» и дождитесь импорта пакетов и перезапуска ODIS-E — это самая долгая часть, до часа на HDD.</p>
+<figure class="gfig"><img src="img/guides/odis-engineering-install/e-config-menu.jpg" alt="ODIS Engineering: правая панель Конфигурация с выделенным пунктом Обновление ODX рядом с теми же индексными файлами"><figcaption><b>Панель «Конфигурация»:</b> пункт «Обновление ODX» подсвечен — отсюда стартует импорт проектов марок с диска Projects.</figcaption></figure></div>
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">7</span><b>Отключите контроль ПО для прошивки</b></div>
+<p>Финальный штрих: Admin → «Конфигурирование функций» → «Прошивка» и снимите галочку «Активировать контроль ПО». С ней ODIS-E отказывается писать ПО в блоки вне дилерского контура. После перезапуска программа готова к кодированию и прошивке.</p></div>
+</div>
+<h2 id="trouble">Частые ошибки и что с ними делать</h2>
+<table>
+<tr><th>Симптом</th><th>Причина</th><th>Решение</th></tr>
+<tr><td>Квадраты вместо текста в именах блоков</td><td>не установлен шрифт Arialuni.ttf</td><td>установить шрифт из папки дистрибутива (шаг 1)</td></tr>
+<tr><td>Обновление ODX прошло, но только Audi</td><td>в окне обновления отмечена одна марка</td><td>развернуть вкладки и отметить все марки (шаг 6)</td></tr>
+<tr><td>Индексные файлы не принимаются</td><td>радио стоит в «Сервис» вместо Engineering</td><td>переключить проекты ODX в Engineering (шаг 5)</td></tr>
+<tr><td>В шапке «Аппаратное обеспечение недоступно»</td><td>адаптер не подключён или не выбран интерфейс</td><td>подключить VAS5054/J2534, проверить Admin → Connections</td></tr>
+<tr><td>Прошивка блокируется сообщением о контроле ПО</td><td>включён «Активировать контроль ПО»</td><td>снять галочку (шаг 7)</td></tr>
+<tr><td>Ошибка лицензии на заставке</td><td>не заменён OffboardDiagLauncher.exe</td><td>копия с заменой в папку Engineering (шаг 2)</td></tr>
+</table>
+<div class="note">Комплект ODIS Engineering с PostSetup и Projects берите в <a href="../prog/6-odis-engineering.html">каталоге SOFTBASE</a>, а практику прошивки смотрите в <a href="odis-coding-flashing.html">гайде по кодированию и прошивке VAG</a>. Вопросы — Telegram <a href="https://t.me/Igorjan29">@Igorjan29</a>.</div>

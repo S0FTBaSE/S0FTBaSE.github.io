@@ -1,0 +1,1127 @@
+{
+"621": {
+ "s": "Elio: быстрый нативный терминал, SSH-клиент и удалённый рабочий стол для Windows/macOS/Linux/iOS/Android — без Electron, с шифрованной синхронизацией",
+ "f": [
+  "Elio (localtonet/elio) — бесплатный нативный терминал и SSH-клиент с открытым кодом: «A fast, free and open-source terminal, SSH and remote desktop client for Windows, macOS, Linux, iOS and Android. Elio is one native app on every platform. There is no Electron and no web view inside it: the terminal is drawn straight to the GPU, starts in a fraction of a second…» — терминал рисуется силами GPU (движок libghostty-vt, Skia/HarfBuzz), запускается мгновенно и остаётся отзывчивым даже при огромном выводе команд.",
+  "Возможности: вкладки и разделение окна на несколько терминалов, список серверов с группами, локальные оболочки (PowerShell/cmd/WSL) и сниппеты команд; SSH-подключения (ключи/пароли — по версии), работа с файлами (SFTP/файловый менеджер — по README), удалённые рабочие столы, одновременная работа с множеством серверов, настраиваемые темы/шрифты и горячие клавиши; необязательный аккаунт Localtonet даёт зашифрованную синхронизацию между устройствами и подключения через NAT (синхронизация шифруется на устройстве, сервер видит только шифротекст, есть возможность поднять свой sync-сервер через Docker).",
+  "Elio бесплатен (открытый код, лицензия в репозитории), Windows-сборка elio-win-x64.zip (0.5.1, 26,2 МБ, Windows 10/11 x64, распаковать). Полезен разработчикам и сисадминам, которым нужен лёгкий и быстрый терминал/SSH-клиент без Electron и подписок. Требует Windows 10/11 x64, права администратора не требуются (портативно); интернет — для SSH/синхронизации/удалённых серверов; аккаунт и синхронизация необязательны (приложение работает и без них); проект молодой (0.5.1) — возможны недочёты, обновляйтесь через релизы; не отключайте проверку ключей хоста SSH; храните ключи/пароли ответственно."
+ ],
+ "g": [
+  "Скачайте elio-win-x64.zip со страницы релизов GitHub (localtonet/elio), распакуйте в удобную папку и запустите elio.exe. При желании закрепите на панели задач.",
+  "Откройте локальный терминал: вкладка «+»/New tab → локальная оболочка (PowerShell, cmd или WSL) — проверьте скорость запуска и отображение шрифтов.",
+  "Добавьте SSH-сервер: Servers/Connections → New → укажите имя, хост, порт, пользователя и ключ (или пароль); сохраните в группу.",
+  "Подключитесь к серверу двойным кликом; при первом подключении сверьте отпечаток ключа хоста и подтвердите.",
+  "Разделите окно на несколько терминалов (Split) и откройте несколько вкладок — удобно для параллельной работы на одном или разных серверах.",
+  "При желании войдите в аккаунт Localtonet для синхронизации настроек/подключений между устройствами (шифруется на устройстве) или поднимите собственный sync-сервер по README.",
+  "Настройте темы/шрифты/горячие клавиши (Settings); обновляйтесь через релизы (версия 0.5.x молодая); не храните пароли в открытом виде — используйте ключи SSH."
+ ],
+ "es": "Elio: a fast native terminal, SSH client and remote desktop for Windows/macOS/Linux/iOS/Android — no Electron, encrypted sync",
+ "ef": [
+  "Elio (localtonet/elio) is a free native terminal and SSH client with open source: a fast, free and open-source terminal, SSH and remote desktop client for Windows, macOS, Linux, iOS and Android. Elio is one native app on every platform. There is no Electron and no web view inside it: the terminal is drawn straight to the GPU (libghostty-vt engine, Skia/HarfBuzz), starts in a fraction of a second and stays responsive under huge command output.",
+  "Features: tabs and split panes for several terminals, a server list with groups, local shells (PowerShell/cmd/WSL) and snippets; SSH connections (keys/passwords per version), file access (SFTP/file manager per README), remote desktops, many servers at once, themes/fonts and hotkeys; an optional Localtonet account adds encrypted sync across devices and NAT-traversal connections (sync is encrypted on device, the server stores ciphertext only, self-hosted sync server via Docker).",
+  "Elio is free (open source, licence in repo), Windows build elio-win-x64.zip (0.5.1, 26.2 MB, Windows 10/11 x64, unpack). Useful for developers/sysadmins wanting a light fast terminal/SSH client without Electron or subscriptions. Needs Windows 10/11 x64, no admin rights (portable); internet for SSH/sync/remote servers; account and sync optional; young project (0.5.1) — update via releases; keep SSH host key checking; store keys/passwords responsibly."
+ ],
+ "eg": [
+  "Download elio-win-x64.zip from GitHub releases (localtonet/elio), unpack to a folder and run elio.exe; pin it to the taskbar if you like.",
+  "Open a local terminal: +/New tab → local shell (PowerShell, cmd or WSL) — check launch speed and font rendering.",
+  "Add an SSH server: Servers/Connections → New → name, host, port, user and key (or password); save into a group.",
+  "Connect by double-click; on first connection compare the host key fingerprint and confirm.",
+  "Split the window into several terminals and open multiple tabs for parallel work on one or many servers.",
+  "Optionally sign in to a Localtonet account to sync settings/connections across devices (encrypted on device) or run your own sync server per README.",
+  "Set themes/fonts/hotkeys (Settings); update via releases (0.5.x is young); prefer SSH keys over plain passwords."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также macOS/Linux/iOS/Android)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый (GPU-рендеринг терминала)",
+  "ram": "100 МБ (рекомендуется 256 МБ)",
+  "disk": "80 МБ свободного места",
+  "extra": "Интернет для SSH/синхронизации/удалённых серверов; аккаунт Localtonet необязателен; права администратора не требуются (портативно); версия 0.5.1 — молодая",
+  "cpuEn": "Any x86-compatible (GPU terminal rendering)",
+  "ramEn": "100 MB (256 MB recommended)",
+  "diskEn": "80 MB free space",
+  "extraEn": "Internet for SSH/sync/remote servers; Localtonet account optional; no admin rights (portable); 0.5.1 is young"
+ },
+ "shot": {"action": "keep"}
+},
+"622": {
+ "s": "FreedomGPT: локальный ИИ-чат на React/Electron — запускает модель FreedomGPT офлайн и приватно на вашем компьютере",
+ "f": [
+  "FreedomGPT (ohmplatform/FreedomGPT) — бесплатное приложение с открытым кодом для Windows/macOS: «React and Electron-based app that executes the FreedomGPT LLM locally (offline and private) on Mac and Windows using a chat-based interface» — оно устанавливает и запускает языковую модель FreedomGPT прямо на вашем компьютере и даёт привычный чат-интерфейс без обязательного подключения к облачным сервисам.",
+  "Возможности: чат с локальной моделью (установка/выбор модели — по возможностям сборки: быстрые и более крупные варианты под разное железо), офлайн-работа и приватность (сообщения не уходят в облако), история чатов/диалогов, настройки модели (длина ответа, креативность и т.п. — по версии), тёмная/светлая тема, а также варианты подключения внешних моделей по API-ключу (в зависимости от версии — см. настройки/README).",
+  "FreedomGPT бесплатен (открытый код, лицензия в репозитории), Windows-сборка FreedomGPT-3.0.4.Setup.exe (3.0.4, 314 МБ, Windows 10/11 x64). Полезен тем, кому нужен приватный ИИ-помощник для черновиков, идей, вопросов без передачи данных в облако и без платной подписки. Требует современный CPU x86-64 (желательно с AVX/AVX2), 8–16 ГБ ОЗУ (для крупных моделей больше), место под модели (несколько ГБ) и интернет при первой загрузке модели; права администратора для установки; качество ответов локальной модели ограничено её размером — важные факты проверяйте (модель может ошибаться); для слабых ПК выбирайте компактную модель или используйте облачный сервис."
+ ],
+ "g": [
+  "Скачайте FreedomGPT-3.0.4.Setup.exe со страницы релизов GitHub (ohmplatform/FreedomGPT) и установите; запустите FreedomGPT.",
+  "При первом запуске пройдите приветственный экран/выберите локальную модель FreedomGPT (при необходимости дождитесь загрузки модели — требуется интернет и свободное место на диске).",
+  "Начните диалог в чате: задайте вопрос или попросите написать текст — ответ генерируется локально на вашем ПК (после загрузки модели интернет не нужен).",
+  "Проверьте настройки модели в Settings/Preferences: размер/тип модели, длина ответа, температура; при нехватке памяти выберите более компактный вариант.",
+  "Проверьте, где хранятся модели и чаты, и освободите место при необходимости; историю диалогов можно очистить в интерфейсе.",
+  "Оценивайте ответы критически: локальные модели небольшого размера могут ошибаться и «выдумывать» факты — проверяйте важную информацию.",
+  "Следите за релизами (проект развивается, состав моделей/провайдеров меняется); для слабого железа попробуйте лёгкую модель или API-режим, если он доступен в вашей версии."
+ ],
+ "es": "FreedomGPT: a local AI chat on React/Electron — runs the FreedomGPT LLM offline and privately on your computer",
+ "ef": [
+  "FreedomGPT (ohmplatform/FreedomGPT) is a free open-source app for Windows/macOS: a React and Electron-based app that executes the FreedomGPT LLM locally (offline and private) on Mac and Windows using a chat-based interface — it installs and runs the FreedomGPT language model right on your computer with a familiar chat UI and no mandatory cloud dependency.",
+  "Features: chat with the local model (model selection/installation per build: faster and larger variants for different hardware), offline operation and privacy (messages never leave your PC), chat history, model settings (response length, creativity etc. per version), dark/light theme and optional external model providers via API key (depending on version — see settings/README).",
+  "FreedomGPT is free (open source, licence in repo), Windows build FreedomGPT-3.0.4.Setup.exe (3.0.4, 314 MB, Windows 10/11 x64). Useful for a private AI assistant for drafts, ideas and questions without cloud and subscriptions. Needs a modern x86-64 CPU (AVX/AVX2 preferred), 8–16 GB RAM (more for big models), disk for models (several GB) and internet for the first model download; admin rights for setup; small local models can be wrong — verify important facts."
+ ],
+ "eg": [
+  "Download FreedomGPT-3.0.4.Setup.exe from GitHub releases (ohmplatform/FreedomGPT), install and launch it.",
+  "On first run complete onboarding and pick the local FreedomGPT model (wait for the model download if needed — internet and free disk required).",
+  "Start chatting: ask a question or request text — the answer is generated locally on your PC (no internet after the model is downloaded).",
+  "Check Settings/Preferences: model, response length, temperature; pick a smaller model if RAM is tight.",
+  "Locate where models and chats are stored and free space if needed; clear chat history in the UI.",
+  "Evaluate answers critically: small local models can hallucinate — verify important facts.",
+  "Follow releases (models/providers change); on weak hardware pick a light model or an API mode if available in your version."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также macOS)",
+  "bit": "x64",
+  "cpu": "x86-64 с AVX/AVX2 (рекомендуется 4+ ядра)",
+  "ram": "8 ГБ (рекомендуется 16 ГБ для крупных моделей)",
+  "disk": "1 ГБ + 3–10 ГБ под модели",
+  "extra": "Интернет для первичной загрузки модели; права администратора для установки; локальная модель может ошибаться; для слабых ПК — компактная модель",
+  "cpuEn": "x86-64 with AVX/AVX2 (4+ cores recommended)",
+  "ramEn": "8 GB (16 GB recommended for larger models)",
+  "diskEn": "1 GB + 3–10 GB for models",
+  "extraEn": "Internet for the initial model download; admin rights for setup; local model can err; compact model for weak PCs"
+ },
+ "shot": {"action": "keep"}
+},
+"623": {
+ "s": "Captae: локальная библиотека и загрузчик медиа с расширением для браузера и MCP-сервером для ИИ-ассистентов",
+ "f": [
+  "Captae (sol1560/Captae) — бесплатное приложение с открытым кодом для Windows/macOS/Linux: «Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants» — оно сохраняет медиафайлы из браузера в вашу локальную библиотеку и наводит в ней порядок, а также отдаёт библиотеку ИИ-ассистентам через MCP.",
+  "Как работает: в браузер ставится расширение, которое «ловит» медиа на страницах (видео/аудио/изображения — по возможностям) и передаёт ссылки в Captae; приложение ставит загрузки в очередь, сохраняет файлы локально и раскладывает их в библиотеку (папки/коллекции, поиск, теги/метаданные, предпросмотр — по версии), а встроенный MCP-сервер позволяет ИИ-агентам (Claude Desktop и др.) искать и использовать вашу библиотеку в задачах.",
+  "Captae бесплатен (открытый код, лицензия в репозитории), Windows-сборка Captae_1.0.0_x64-setup.exe (1.0.0, 164 МБ, Windows 10/11 x64, Tauri). Полезен тем, кто собирает и хранит медиа локально (без облака) и хочет удобно забирать файлы прямо из браузера. Требует установить расширение браузера (Chrome/Edge/Firefox — по README), интернет для загрузок, прав администратора для установки; для некоторых форматов (склейка видео/аудио) может понадобиться ffmpeg — по README; версия 1.0.0 молодая; СОБЛЮДАЙТЕ авторские права и условия сайтов: скачивайте только контент, который вам разрешено сохранять (не нарушайте ToS и закон); в MCP-режиме не давайте агентам доступ к личным файлам без необходимости."
+ ],
+ "g": [
+  "Скачайте Captae_1.0.0_x64-setup.exe со страницы релизов GitHub (sol1560/Captae) и установите; запустите Captae.",
+  "Установите браузерное расширение: ссылка/инструкция в интерфейсе приложения или README (Chrome/Edge/Firefox); включите расширение и при необходимости разрешите ему доступ к локальному приложению.",
+  "Откройте страницу с медиа в браузере и нажмите кнопку расширения: выберите нужные файлы/потоки и отправьте их в Captae.",
+  "В приложении проверьте очередь загрузок: дождитесь завершения и убедитесь, что файл сохранён в выбранную папку библиотеки.",
+  "Разложите материал: создайте коллекции/папки, добавьте теги, проверьте поиск и предпросмотр (по версии) — так библиотека станет управляемой.",
+  "При желании подключите MCP: включите MCP-сервер в настройках и добавьте его в конфигурацию ИИ-клиента (Claude Desktop и др.) по README — проверьте, что агент видит библиотеку.",
+  "Обновляйтесь через релизы; скачивайте только разрешённый контент (авторские права, условия сайтов); не давайте ИИ-агенту доступ к лишним папкам."
+ ],
+ "es": "Captae: a local media downloader and library with a browser extension and an MCP server for AI assistants",
+ "ef": [
+  "Captae (sol1560/Captae) is a free open-source app for Windows/macOS/Linux: a local media downloader and library, with a browser extension and an MCP server for AI assistants — it saves media from the browser into your local library, keeps it organised and exposes it to AI assistants via MCP.",
+  "How it works: a browser extension catches media on pages (video/audio/images per capabilities) and hands links to Captae; the app queues downloads, stores files locally and organises them in a library (folders/collections, search, tags/metadata, preview per version), while the built-in MCP server lets AI agents (Claude Desktop etc.) search and use your library in tasks.",
+  "Captae is free (open source, licence in repo), Windows build Captae_1.0.0_x64-setup.exe (1.0.0, 164 MB, Windows 10/11 x64, Tauri). Useful for keeping media locally (no cloud) and grabbing files right from the browser. Needs the browser extension installed (Chrome/Edge/Firefox per README), internet for downloads, admin rights for setup; some formats may need ffmpeg (per README); 1.0.0 is young; RESPECT copyright and site terms: download only content you are allowed to save; in MCP mode do not give agents unnecessary access to private files."
+ ],
+ "eg": [
+  "Download Captae_1.0.0_x64-setup.exe from GitHub releases (sol1560/Captae), install and launch Captae.",
+  "Install the browser extension: link/instructions in the app UI or README (Chrome/Edge/Firefox); enable it and allow access to the local app if asked.",
+  "Open a media page in the browser and click the extension button: pick files/streams and send them to Captae.",
+  "Check the download queue in the app: wait for completion and confirm the file landed in the chosen library folder.",
+  "Organise: create collections/folders, add tags, test search and preview (per version).",
+  "Optionally enable the MCP server in settings and add it to your AI client config (Claude Desktop etc.) per README — verify the agent sees the library.",
+  "Update via releases; download only permitted content (copyright, site terms); do not grant agents access to unrelated folders."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также macOS/Linux)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (рекомендуется 512 МБ)",
+  "disk": "400 МБ + место под медиа",
+  "extra": "Расширение для браузера (Chrome/Edge/Firefox — по README); интернет для загрузок; ffmpeg для части форматов (по README); права администратора для установки; версия 1.0.0 — молодая; соблюдение авторских прав",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (512 MB recommended)",
+  "diskEn": "400 MB + media space",
+  "extraEn": "Browser extension (Chrome/Edge/Firefox per README); internet for downloads; ffmpeg for some formats (per README); admin rights for setup; 1.0.0 is young; respect copyright"
+ },
+ "shot": {"action": "keep"}
+},
+"624": {
+ "s": "Yovoice: локальная открытая ИИ-студия аудио и музыки — синтез речи (TTS), клонирование голоса, песни с текстом и многодорожечные партитуры офлайн",
+ "f": [
+  "Yovoice (leemysw/yovoice) — бесплатная локальная ИИ-студия аудио и музыки с открытым кодом для Windows/macOS: «Open-source local AI audio & music studio for macOS & Windows. TTS, voice cloning, songs with lyrics, and multi-track scores — 100% offline, zero API fees» — всё работает на вашем компьютере: озвучивание текста, клонирование голоса, генерация песен по тексту (вокал) и многодорожечные музыкальные партитуры, без облака и платы за API.",
+  "Возможности: синтез речи (TTS) с выбором голоса/языка/эмоции и скорости (по моделям), клонирование голоса по образцу (загрузка образца речи — только с согласия владельца голоса), генерация песен: текст → вокал/песня (модель певческого синтеза), многодорожечные партитуры (несколько дорожек — вокал/инструменты — сведение по версии), локальные модели и офлайн-режим (после загрузки моделей), а также сохранение/экспорт аудио (WAV/MP3 — по версии).",
+  "Yovoice бесплатен (открытый код, лицензия в репозитории), Windows-сборка yovoice-v1.1.0-windows-x64-cuda13.3-setup.exe (1.1.0, 795 МБ, Windows 10/11 x64; сборка под CUDA 13.3 — требуется NVIDIA GPU и свежий драйвер). Полезен авторам контента, музыкантам, подкастерам и разработчикам, которым нужны локальные TTS/клонирование/песни без подписок. Требует NVIDIA GPU (рекомендуется 8+ ГБ VRAM; CUDA-сборка), 16 ГБ ОЗУ (рекомендуется), 15+ ГБ диска под модели, интернет для первой загрузки моделей; права администратора для установки; ЭТИКА И ЗАКОН: клонируйте только свой голос или голос с письменного согласия; запрещено создавать дипфейки голоса для обмана, мошенничества или дискредитации; используйте только легальные тексты/музыку; версия 1.1.0 молодая — проверяйте результаты и сохраняйте проекты."
+ ],
+ "g": [
+  "Проверьте железо: NVIDIA GPU с актуальным драйвером (CUDA 13.3), 16 ГБ ОЗУ, 15+ ГБ свободного диска; скачайте yovoice-v1.1.0-windows-x64-cuda13.3-setup.exe со страницы релизов GitHub (leemysw/yovoice) и установите.",
+  "Запустите Yovoice; при первом старте дождитесь загрузки/инициализации моделей (нужен интернет; далее работа офлайн).",
+  "TTS: откройте раздел синтеза речи, введите текст, выберите голос/язык/скорость и сгенерируйте аудио — проверьте результат в плеере студии.",
+  "Клонирование голоса (только с согласия!): загрузите чистый образец речи (10–30 секунд без шума), задайте имя голоса и протестируйте на короткой фразе; при искажениях попробуйте другой образец.",
+  "Песни: в разделе песен введите текст с разметкой (по подсказкам), выберите голос и параметры и запустите генерацию; дождитесь результата и прослушайте.",
+  "Партитуры: создайте многодорожечный проект (вокал/инструменты — по возможностям), разместите дорожки/сегменты и сведите; экспортируйте аудиофайл в нужном формате.",
+  "Сохраняйте проекты и готовые файлы; не используйте чужие голоса и музыкальные произведения без прав; обновляйтесь через релизы (1.1.0 — молодая версия, следите за совместимостью моделей и драйвера CUDA)."
+ ],
+ "es": "Yovoice: a local open AI audio & music studio — TTS, voice cloning, songs with lyrics and multi-track scores offline",
+ "ef": [
+  "Yovoice (leemysw/yovoice) is a free local AI audio & music studio with open source for Windows/macOS: an open-source local AI audio & music studio for macOS & Windows. TTS, voice cloning, songs with lyrics, and multi-track scores — 100% offline, zero API fees — everything runs on your computer: text-to-speech, voice cloning, song generation from lyrics and multi-track scores, with no cloud and no API bills.",
+  "Features: TTS with voice/language/emotion and speed selection (per models), voice cloning from a sample (only with the voice owner's consent), song generation (lyrics → vocal/song), multi-track scores (several tracks — vocal/instruments — mixed per version), local models and offline mode (after models are downloaded), audio export (WAV/MP3 per version).",
+  "Yovoice is free (open source, licence in repo), Windows build yovoice-v1.1.0-windows-x64-cuda13.3-setup.exe (1.1.0, 795 MB, Windows 10/11 x64; CUDA 13.3 build — NVIDIA GPU and a recent driver required). Useful for content creators, musicians, podcasters and developers wanting local TTS/cloning/songs without subscriptions. Needs an NVIDIA GPU (8+ GB VRAM recommended), 16 GB RAM (recommended), 15+ GB disk for models, internet for the first model download; admin rights for setup; ETHICS AND LAW: clone only your own voice or with written consent; no voice deepfakes for deception, fraud or defamation; use only legal texts/music; 1.1.0 is young — verify results and save projects."
+ ],
+ "eg": [
+  "Check hardware: NVIDIA GPU with a current driver (CUDA 13.3), 16 GB RAM, 15+ GB free disk; download yovoice-v1.1.0-windows-x64-cuda13.3-setup.exe from GitHub releases (leemysw/yovoice) and install.",
+  "Launch Yovoice; on first start wait for model download/init (needs internet; offline afterwards).",
+  "TTS: open the speech synthesis section, type text, pick voice/language/speed and generate — listen in the studio player.",
+  "Voice cloning (with consent only!): upload a clean speech sample (10–30 s, no noise), name the voice and test a short phrase; try another sample on artefacts.",
+  "Songs: in the song section enter lyrics with markup (see hints), pick a voice and parameters and generate; wait and listen.",
+  "Scores: create a multi-track project (vocal/instruments per capabilities), place tracks/segments and mix; export the audio file.",
+  "Save projects and outputs; never use others' voices or music without rights; update via releases (1.1.0 is young — watch model and CUDA driver compatibility)."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также macOS)",
+  "bit": "x64",
+  "cpu": "x86-64 (4+ ядра; основная нагрузка — GPU)",
+  "ram": "16 ГБ (рекомендуется 32 ГБ для крупных моделей)",
+  "disk": "2 ГБ + 15–30 ГБ под модели",
+  "extra": "NVIDIA GPU (рекомендуется 8+ ГБ VRAM) и драйвер CUDA 13.3; интернет для первой загрузки моделей; права администратора для установки; клонирование голоса — только с согласия владельца; версия 1.1.0",
+  "cpuEn": "x86-64 (4+ cores; main load is GPU)",
+  "ramEn": "16 GB (32 GB recommended for larger models)",
+  "diskEn": "2 GB + 15–30 GB for models",
+  "extraEn": "NVIDIA GPU (8+ GB VRAM recommended) and CUDA 13.3 driver; internet for first model download; admin rights for setup; voice cloning only with the owner's consent; 1.1.0"
+ },
+ "shot": {"action": "keep"}
+},
+"625": {
+ "s": "Translate Subtitle File (Zimoo): перевод субтитров SRT/ASS/VTT с помощью ИИ (DeepSeek, Gemini, GPT, Claude и др.) — пакетно, с двуязычными субтитрами",
+ "f": [
+  "Translate Subtitle File (1c7/Translate-Subtitle-File, приложение Zimoo) — бесплатный переводчик субтитров с открытым кодом: веб-версия и десктоп-приложение (Windows/macOS/Linux на Electron). Он переводит файлы субтитров .srt, .ass, .vtt на выбранный язык с помощью больших языковых моделей через ваши собственные API-ключи: DeepSeek, Google Gemini, OpenAI GPT, Anthropic Claude, Kimi, GLM и др. (набор провайдеров — в настройках).",
+  "Возможности: пакетный перевод нескольких файлов и папок (очередь, параллельные потоки), выбор модели и языка-источника/цели, автоматическое определение языка, сохранение таймкодов и форматирования, режим двуязычных субтитров (оригинал + перевод), глоссарий/промпт для терминов и имён (по версии), учёт лимитов и повторные попытки при ошибках, а также работа в браузере или в десктоп-клиенте без отправки файлов на сторонний сервер (кроме самих запросов к выбранному ИИ-провайдеру).",
+  "Translate Subtitle File бесплатен (открытый код, лицензия в репозитории), Windows-сборка Zimoo-win32-x64-5.11.0.zip (5.11.0, 182 МБ, Windows 10/11 x64, распаковать и запустить exe). Полезен переводчикам видео, авторам курсов и зрителям, которым нужны субтитры на русском/другом языке: перевод выполняется быстрее и естественнее, чем машинным переводчиком из коробки, при корректной настройке промпта. Требует API-ключ выбранного провайдера и интернет (запросы платные/по квоте — тарифы провайдера), права администратора не требуются (портативно); интерфейс преимущественно на китайском/английском (английская документация в репозитории); НЕ отправляйте на публичные/бесплатные API конфиденциальные субтитры; проверяйте результат перевода (ИИ может ошибаться в именах/терминах); соблюдайте авторские права на исходные субтитры."
+ ],
+ "g": [
+  "Скачайте Zimoo-win32-x64-5.11.0.zip со страницы релизов GitHub (1c7/Translate-Subtitle-File), распакуйте и запустите Zimoo.exe (либо откройте веб-версию проекта в браузере).",
+  "Откройте настройки и добавьте API-ключ вашего ИИ-провайдера (DeepSeek/Gemini/GPT/Claude и др. — по списку в приложении) и выберите модель; проверьте подключение тестовым запросом.",
+  "Загрузите файл(ы) субтитров .srt/.ass/.vtt (перетащите или через выбор файлов/папки); укажите язык перевода (например, русский), при необходимости — язык источника.",
+  "Настройте параметры: двуязычные субтитры (оригинал+перевод), глоссарий/термины и промпт, число потоков/повторных попыток — по вашим предпочтениям.",
+  "Запустите перевод; следите за прогрессом и логом (ошибки квоты/ключа/сети выводятся в интерфейсе); дождитесь завершения очереди.",
+  "Проверьте готовые файлы субтитров (откройте в плеере/редакторе, сверьте таймкоды, имена, термины) и при необходимости поправьте глоссарий и перезапустите проблемные файлы.",
+  "Сохраните/перенесите переводы рядом с видео; не отправляйте конфиденциальный контент в бесплатные API; обновляйтесь через релизы (провайдеры/модели меняются)."
+ ],
+ "es": "Translate Subtitle File (Zimoo): AI subtitle translation for SRT/ASS/VTT (DeepSeek, Gemini, GPT, Claude etc.) — batch, bilingual subtitles",
+ "ef": [
+  "Translate Subtitle File (1c7/Translate-Subtitle-File, the Zimoo app) is a free open-source subtitle translator: a web version and a desktop app (Windows/macOS/Linux, Electron). It translates .srt, .ass and .vtt subtitle files into a chosen language with large language models through your own API keys: DeepSeek, Google Gemini, OpenAI GPT, Anthropic Claude, Kimi, GLM etc. (provider list in settings).",
+  "Features: batch translation of several files and folders (queue, parallel workers), model and source/target language selection, auto language detection, preserving timecodes and formatting, bilingual subtitle mode (original + translation), a glossary/prompt for terms and names (per version), quota-aware retry on errors, working in the browser or desktop without uploading files to a third party (only requests to the chosen AI provider).",
+  "It is free (open source, licence in repo), Windows build Zimoo-win32-x64-5.11.0.zip (5.11.0, 182 MB, Windows 10/11 x64, unpack and run the exe). Useful for video translators, course authors and viewers needing subtitles in Russian/another language. Needs an API key of the chosen provider and internet (paid/quota requests), no admin rights (portable); UI mostly Chinese/English (English docs in the repo); do not send confidential subtitles to public/free APIs; verify translations (AI can err on names/terms); respect copyright."
+ ],
+ "eg": [
+  "Download Zimoo-win32-x64-5.11.0.zip from GitHub releases (1c7/Translate-Subtitle-File), unpack and run Zimoo.exe (or open the project's web version in a browser).",
+  "Open settings, add your AI provider API key (DeepSeek/Gemini/GPT/Claude etc. — per the in-app list) and pick a model; test the connection.",
+  "Load subtitle file(s) .srt/.ass/.vtt (drag-and-drop or file/folder picker); set the target language (e.g. Russian) and the source language if needed.",
+  "Configure options: bilingual subtitles (original+translation), glossary/terms and prompt, workers/retries.",
+  "Start translation; watch progress and the log (quota/key/network errors appear in the UI); wait for the queue to finish.",
+  "Check the output subtitles in a player/editor (timecodes, names, terms) and fix the glossary and re-run failed files if needed.",
+  "Keep the translations next to the video; do not send confidential content to free APIs; update via releases (providers/models change)."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также macOS/Linux/браузер)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "512 МБ (рекомендуется 1 ГБ)",
+  "disk": "400 МБ + место под субтитры",
+  "extra": "API-ключ выбранного ИИ-провайдера (DeepSeek/Gemini/GPT/Claude и др.) и интернет; права администратора не требуются (портативно); интерфейс преимущественно китайский/английский; проверка результата перевода",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "512 MB (1 GB recommended)",
+  "diskEn": "400 MB + subtitle space",
+  "extraEn": "API key of the chosen AI provider (DeepSeek/Gemini/GPT/Claude etc.) and internet; no admin rights (portable); UI mostly Chinese/English; verify translations"
+ },
+ "shot": {"action": "keep"}
+},
+"626": {
+ "s": "Winutils: Windows-бинарники Hadoop (winutils.exe, hadoop.dll) для запуска Hadoop/Spark на Windows — компонент для разработчиков",
+ "f": [
+  "Winutils (steveloughran/winutils) — бесплатный набор с открытым кодом (Apache-2.0): «Windows binaries for Hadoop versions (built from the git commit ID used for the ASF release)» — это Windows-сборки нативных компонентов Hadoop (winutils.exe, hadoop.dll и др.), без которых Hadoop и Spark в Windows-режиме не могут работать с файловой системой и правами доступа.",
+  "Зачем нужно: Hadoop исторически рассчитан на Linux, и на Windows его консольные утилиты (hdfs, hadoop, spark с локальной ФС) требуют нативных «помощников» — winutils.exe (chmod/chown-эмуляция, работу с локальными файлами и HDFS-клиентом) и hadoop.dll. Winutils содержит zip-архивы по версиям Hadoop (hadoop-2.8.1.zip — 543 КБ, среди других версий в релизах), собранные из тех же коммитов, что и официальные релизы ASF; распаковываются в %HADOOP_HOME%\\bin.",
+  "Winutils бесплатен (Apache-2.0), Windows-файл hadoop-2.8.1.zip (2017 г., 543 КБ, Windows x64/для Hadoop 2.8.1; в релизах есть и другие версии 2.6–3.x). Это НЕ программа с интерфейсом, а библиотека/утилиты для разработчиков: используется при работе с Hadoop/Spark/Hive на Windows (локальный режим, IDE, PySpark). Требует совпадения версии с вашим Hadoop (для Hadoop 3.x берите соответствующий архив или собирайте сами), переменных HADOOP_HOME и PATH (bin), прав администратора не требует (кроме правки системных переменных); архив 2017 года — для новых версий Hadoop проверяйте совместимость; на Windows 10/11 с Hadoop 3.x иногда требуются дополнительные шаги (см. README); интерфейса нет — проверка через командную строку (winutils.exe ls / и т.п.)."
+ ],
+ "g": [
+  "Определите версию вашего Hadoop (например, hadoop version или из дистрибутива Spark/Hadoop); скачайте соответствующий zip со страницы релизов GitHub (steveloughran/winutils) — для Hadoop 2.8.1 это hadoop-2.8.1.zip.",
+  "Создайте папку HADOOP_HOME (например, C:\\hadoop) и распакуйте архив так, чтобы winutils.exe и hadoop.dll оказались в C:\\hadoop\\bin.",
+  "Задайте переменные среды: HADOOP_HOME=C:\\hadoop и добавьте %HADOOP_HOME%\\bin в Path (Система → Переменные среды; перезапустите терминал/IDE).",
+  "Проверьте работу: в командной строке выполните winutils.exe ls C:\\ — должна отобразиться информация о файлах/правах (ошибка «не найден» — проверьте PATH).",
+  "Настройте Hadoop/Spark: убедитесь, что приложение видит HADOOP_HOME (в PySpark/Spark можно задать переменную окружения в скрипте запуска; в IntelliJ — в Run Configuration).",
+  "Запустите тестовую задачу (например, hdfs dfs -ls / или спарк-джобу в локальном режиме) и проверьте, что ошибка «Could not locate executable null\\bin\\winutils.exe» исчезла.",
+  "При использовании Hadoop 3.x на Windows 10/11 сверьтесь с README (совместимость версий/дополнительные dll); обновляйте версию winutils под версию Hadoop; права администратора нужны только для правки системных переменных."
+ ],
+ "es": "Winutils: Windows binaries for Hadoop (winutils.exe, hadoop.dll) to run Hadoop/Spark on Windows — a developer component",
+ "ef": [
+  "Winutils (steveloughran/winutils) is a free open-source (Apache-2.0) set: Windows binaries for Hadoop versions (built from the git commit ID used for the ASF release) — Windows builds of Hadoop's native helpers (winutils.exe, hadoop.dll etc.) without which Hadoop and Spark on Windows cannot work with the file system and permissions.",
+  "Why: Hadoop targets Linux; on Windows its CLI tools (hdfs, hadoop, Spark with local FS) need native helpers — winutils.exe (chmod/chown emulation, local files and HDFS client) and hadoop.dll. Winutils ships zip archives per Hadoop version (hadoop-2.8.1.zip — 543 KB, other versions in releases) built from the same commits as ASF releases; unpack into %HADOOP_HOME%\\bin.",
+  "Winutils is free (Apache-2.0), Windows file hadoop-2.8.1.zip (2017, 543 KB, Windows x64 / Hadoop 2.8.1; other 2.6–3.x versions in releases). It is NOT a GUI app but developer libraries/utilities for Hadoop/Spark/Hive on Windows (local mode, IDE, PySpark). The version must match your Hadoop, HADOOP_HOME and PATH (bin) env vars are needed; no admin rights (except system env vars); the 2017 archive — check compatibility with newer Hadoop; no UI — verify in the command line (winutils.exe ls /)."
+ ],
+ "eg": [
+  "Find your Hadoop version (hadoop version or the Spark/Hadoop distribution); download the matching zip from GitHub releases (steveloughran/winutils) — hadoop-2.8.1.zip for Hadoop 2.8.1.",
+  "Create HADOOP_HOME (e.g. C:\\hadoop) and unpack so winutils.exe and hadoop.dll are in C:\\hadoop\\bin.",
+  "Set environment variables: HADOOP_HOME=C:\\hadoop and add %HADOOP_HOME%\\bin to Path (System → Environment Variables; restart the terminal/IDE).",
+  "Verify: run winutils.exe ls C:\\ in a command prompt — file/permission info appears (not found means check PATH).",
+  "Configure Hadoop/Spark to see HADOOP_HOME (set it in the launcher script for PySpark/Spark; Run Configuration in IntelliJ).",
+  "Run a test job (hdfs dfs -ls / or a local-mode Spark job) and confirm the «Could not locate executable null\\bin\\winutils.exe» error is gone.",
+  "For Hadoop 3.x on Windows 10/11 check the README (version compatibility/extra dlls); keep winutils in sync with Hadoop; admin only for system env vars."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; архив под конкретную версию Hadoop)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "16 МБ",
+  "disk": "2 МБ свободного места",
+  "extra": "Установленный Hadoop/Spark соответствующей версии; переменные HADOOP_HOME и PATH; права администратора только для системных переменных; интерфейса нет; архив 2017 г. (Hadoop 2.8.1)",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "16 MB",
+  "diskEn": "2 MB free space",
+  "extraEn": "Matching Hadoop/Spark installed; HADOOP_HOME and PATH env vars; admin only for system variables; no GUI; 2017 archive (Hadoop 2.8.1)"
+ },
+ "shot": {"action": "keep"}
+},
+"627": {
+ "s": "COMTool: кроссплатформенный помощник для связи — отладка COM-порта (последовательный интерфейс), сети (TCP/UDP/WebSocket) и терминал с плагинами",
+ "f": [
+  "COMTool (Neutree/COMTool) — бесплатный инструмент с открытым кодом (MIT): «Cross platform communicate assistant (Serial/network/terminal tool)» — кроссплатформенный помощник для отладки каналов связи: последовательный порт (COM/USB-Serial), сетевые соединения (TCP-клиент/сервер, UDP, WebSocket — по версии) и терминал, с поддержкой плагинов и вторичной разработки.",
+  "Возможности: отладка последовательного порта — выбор COM-порта, скорость/биты/чётность/стоп-биты, приём и отправка в текстовом и HEX-режиме, построчная/циклическая отправка, шкала времени и логирование в файл, настраиваемые цвета/кодировка; сетевой отладчик (TCP/UDP/WebSocket — клиент и сервер), терминал; несколько вкладок/окон, настройки отправки, а также плагины (расширения на Python — свои протоколы/скрипты обработки данных — по README) и возможность встраивания/доработки.",
+  "COMTool бесплатен (MIT), Windows-сборка comtool_windows_v3.4.1.7z (3.4.1, 42,5 МБ, Windows 10/11 x64, распаковать 7-Zip). Полезен инженерам-электронщикам, разработчикам микроконтроллеров (Arduino/STM32/ESP), тестировщикам оборудования и сетевым администраторам: один инструмент для COM- и сетевой отладки. Требует драйвер для вашего USB-Serial адаптера (CH340/CP2102/FTDI — драйверы ставятся отдельно, могут требовать прав администратора), интерфейс на китайском/английском (см. README — есть английская документация), Python-окружение для части плагинов/функций (по README); сеть — для сетевых режимов; не отправляйте опасные команды на реальное оборудование без проверки; закройте COM-порт в других программах (порт занимается монопольно)."
+ ],
+ "g": [
+  "Скачайте comtool_windows_v3.4.1.7z со страницы релизов GitHub (Neutree/COMTool), распакуйте архиватором 7-Zip и запустите COMTool.exe.",
+  "Подключите USB-Serial адаптер/плату; при необходимости установите драйвер (CH340/CP2102/FTDI) и проверьте, что в Диспетчере устройств появился COM-порт.",
+  "Откройте вкладку последовательного порта: выберите порт, скорость (baud), 8-N-1 и нажмите Open/Connect; при занятом порте закройте его в других программах.",
+  "Проверьте приём: настройте отображение (текст/HEX, кодировка, временные метки) и отправьте тестовое сообщение (введите строку и Enter → Send).",
+  "Настройте автоотправку (построчно/циклически) и логирование в файл; сохраните профиль настроек для повторного использования.",
+  "Для сетевой отладки откройте вкладку TCP/UDP/WebSocket: выберите режим клиента/сервера, адрес/порт, подключитесь и обменивайтесь сообщениями.",
+  "Для нестандартных протоколов подключите плагин (Python — по README); обновляйтесь через релизы; на реальном оборудовании проверяйте команды перед отправкой."
+ ],
+ "es": "COMTool: a cross-platform communication assistant — serial port (COM) debugging, network (TCP/UDP/WebSocket) and terminal with plugins",
+ "ef": [
+  "COMTool (Neutree/COMTool) is a free open-source (MIT) tool: a cross-platform communicate assistant (Serial/network/terminal tool) — it debugs communication links: serial port (COM/USB-Serial), network connections (TCP client/server, UDP, WebSocket per version) and a terminal, with plugins and secondary development support.",
+  "Features: serial debugging — COM port, baud/data bits/parity/stop bits, text and HEX send/receive, line/cyclic send, timestamps and file logging, colours/encoding; network debugger (TCP/UDP/WebSocket client and server), terminal; several tabs/windows, send settings, Python plugins (custom protocols/data processing per README) and embeddability.",
+  "COMTool is free (MIT), Windows build comtool_windows_v3.4.1.7z (3.4.1, 42.5 MB, Windows 10/11 x64, unpack with 7-Zip). Useful for electronics engineers, microcontroller developers (Arduino/STM32/ESP), hardware testers and network admins: one tool for COM and network debugging. Needs a driver for your USB-serial adapter (CH340/CP2102/FTDI, installed separately, may need admin); UI Chinese/English (English docs in README); Python for some plugins (per README); network for network modes; double-check commands sent to real hardware; close the COM port in other apps."
+ ],
+ "eg": [
+  "Download comtool_windows_v3.4.1.7z from GitHub releases (Neutree/COMTool), unpack with 7-Zip and run COMTool.exe.",
+  "Connect the USB-serial adapter/board; install its driver (CH340/CP2102/FTDI) if needed and check the COM port in Device Manager.",
+  "Open the serial tab: pick the port, baud rate, 8-N-1 and press Open/Connect; if busy close it in other apps.",
+  "Test receiving: set the view (text/HEX, encoding, timestamps) and send a test message (type and Enter → Send).",
+  "Set up periodic/line sending and file logging; save the settings profile.",
+  "For network debugging open the TCP/UDP/WebSocket tab: client/server mode, address/port, connect and exchange messages.",
+  "For custom protocols enable a Python plugin (per README); update via releases; verify commands before sending to real hardware."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также Linux/macOS)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "150 МБ (рекомендуется 256 МБ)",
+  "disk": "150 МБ свободного места",
+  "extra": "7-Zip для распаковки; драйвер USB-Serial адаптера (CH340/CP2102/FTDI — по устройству); права администратора для установки драйверов; Python для части плагинов (по README); чистый COM-порт (закрыть в других программах)",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "150 MB (256 MB recommended)",
+  "diskEn": "150 MB free space",
+  "extraEn": "7-Zip to unpack; USB-serial adapter driver (CH340/CP2102/FTDI); admin rights for drivers; Python for some plugins (per README); free COM port (closed elsewhere)"
+ },
+ "shot": {"action": "keep"}
+},
+"628": {
+ "s": "Chatterino2: лёгкий клиент чата Twitch для Windows/Linux/macOS — вкладки, эмодзи BTTV/FFZ/7TV, подсветка сообщений, модерация, темы",
+ "f": [
+  "Chatterino2 (Chatterino/chatterino2) — бесплатный клиент чата Twitch с открытым кодом (MIT) для Windows, Linux и macOS: «Chat client for https://twitch.tv» — быстрый нативный (C++/Qt) клиент, который делает чтение и модерацию твич-чатов удобнее штатного веб-чата: вкладки, подсветки, эмодзи сторонних наборов, логи и инструменты модератора.",
+  "Возможности: несколько окон и вкладок/разделённых панелей на разные каналы, эмодзи BTTV/FFZ/7TV и свои, подсветка сообщений по слову/пользователю/фразе (Highlights и звук), история/логи чатов, модерация (удаление сообщений, таймауты, баны — при наличии прав), режим «только чтение» и несколько аккаунтов (по версии), темы оформления, масштабирование, а также ссылки/встроенные просмотры (по настройкам), автообновление и портативный режим.",
+  "Chatterino2 бесплатен (MIT), Windows-сборка Chatterino.Installer.exe (2.5.6, 39,1 МБ, Windows 10/11 x64; есть portable-сборка в релизах). Полезен стримерам, модераторам и активным зрителям Twitch, которые сидят в нескольких чатах одновременно. Требует аккаунт Twitch для отправки сообщений и модерации (читать чат можно без входа), интернет; права администратора для установки (портативно — не требуются); логи чатов хранятся локально — учитывайте приватность; не нарушайте правила Twitch и уважайте участников чата; при изменениях API Twitch обновляйтесь через релизы."
+ ],
+ "g": [
+  "Скачайте Chatterino.Installer.exe со страницы релизов GitHub (Chatterino/chatterino2) и установите (или возьмите portable-архив из релизов); запустите Chatterino2.",
+  "Войдите в аккаунт Twitch: Settings/Accounts → добавьте аккаунт (OAuth-окно в браузере) — понадобится для отправки сообщений/модерации.",
+  "Откройте чат канала: введите название канала в адресной строке вкладки (или откройте по ссылке twitch.tv/канал → кнопка Chatterino); добавьте несколько вкладок/окон.",
+  "Настройте эмодзи: раздел Emotes — включите BTTV/FFZ/7TV и при необходимости свои наборы; проверьте отображение.",
+  "Настройте Highlights: добавьте ключевые слова/имена и звук уведомления — важное не потеряется в потоке чата.",
+  "Проверьте модерацию (если вы модератор): правый клик по сообщению/пользователю — удалить, таймаут, бан; настройте быстрые команды.",
+  "Включите логи чатов (Settings → Logging) и выберите тему; обновляйтесь через релизы; соблюдайте правила Twitch."
+ ],
+ "es": "Chatterino2: a light Twitch chat client for Windows/Linux/macOS — tabs, BTTV/FFZ/7TV emotes, highlights, moderation, themes",
+ "ef": [
+  "Chatterino2 (Chatterino/chatterino2) is a free open-source (MIT) Twitch chat client for Windows, Linux and macOS: Chat client for https://twitch.tv — a fast native (C++/Qt) client that makes reading and moderating Twitch chats better than the web chat: tabs, highlights, third-party emotes, logs and moderation tools.",
+  "Features: several windows and tabs/split panes for different channels, BTTV/FFZ/7TV and custom emotes, highlight words/users/phrases with sound, chat history/logs, moderation (delete, timeout, ban with rights), read-only mode, multiple accounts per version, themes, zoom, links/inline views per settings, auto-update and a portable mode.",
+  "Chatterino2 is free (MIT), Windows build Chatterino.Installer.exe (2.5.6, 39.1 MB, Windows 10/11 x64; portable build in releases). Useful for streamers, moderators and active Twitch viewers in several chats at once. Needs a Twitch account to send/moderate (reading works without login), internet; admin rights for install (portable — none); logs are stored locally — mind privacy; follow Twitch rules; update via releases when the Twitch API changes."
+ ],
+ "eg": [
+  "Download Chatterino.Installer.exe from GitHub releases (Chatterino/chatterino2) and install (or grab the portable archive); launch Chatterino2.",
+  "Sign in to Twitch: Settings/Accounts → add account (OAuth in a browser) — needed for sending/moderating.",
+  "Open a channel chat: type the channel name in the tab address bar (or open twitch.tv/channel → Chatterino button); add more tabs/windows.",
+  "Set up emotes: Emotes section — enable BTTV/FFZ/7TV and custom sets; verify rendering.",
+  "Configure Highlights: add keywords/names and a notification sound so nothing important is missed.",
+  "Check moderation (if you are a mod): right-click a message/user — delete, timeout, ban; set up quick commands.",
+  "Enable chat logging (Settings → Logging) and pick a theme; update via releases; follow Twitch rules."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также Linux/macOS)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "150 МБ (рекомендуется 300 МБ)",
+  "disk": "100 МБ + логи чатов",
+  "extra": "Аккаунт Twitch для отправки/модерации (чтение доступно без входа); интернет; права администратора для установки (портативно — не требуются); соблюдение правил Twitch",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "150 MB (300 MB recommended)",
+  "diskEn": "100 MB + chat logs",
+  "extraEn": "Twitch account for sending/moderation (reading without login); internet; admin rights for setup (portable — none); follow Twitch rules"
+ },
+ "shot": {"action": "keep"}
+},
+"629": {
+ "s": "DSH × Blender Plugin: ИИ-мост для Blender — агент DSH управляет сценой через 15 инструментов (GUI/headless, транзакции, откат, рецепты)",
+ "f": [
+  "DSH × Blender Plugin (sixtysevenlf/dsh-blender-plugin) — бесплатное дополнение с открытым кодом: прямой мост между ИИ-агентом DSH и Blender: 15 инструментов для модели, позволяющих ИИ управлять Blender (GUI-режим, пользовательские ракурсы, headless-воркер, слой заданий, откат транзакций, библиотека рецептов) поверх контрактного слоя из 34 семейств и 228 операций.",
+  "Как работает: пакет ставится через npm (клиентская часть/мост) и zip-аддон устанавливается в Blender; агент DSH подключается к запущенному Blender (приоритет — работа с живым GUI: вьюпорт, камера, выделение, вызовы операций; при недоступности — headless-воркер) и выполняет задания: моделирование/материалы/сцены/рендер батчами, с откатом при ошибке (транзакции) и готовыми рецептами для типовых операций. Проект ориентирован на разработчиков и пользователей ИИ-агентов.",
+  "Плагин бесплатен (открытый код, лицензия в репозитории), файл dsh_blender_bridge.zip (3.0.6, 306 КБ — zip-аддон; мост ставится через npm по README). Полезен 3D-художникам и разработчикам, которые хотят автоматизировать Blender с помощью ИИ-агента: массовые правки объектов, рендеры, генерация сцен по описанию. Требует УСТАНОВЛЕННЫЕ Blender (совместимая версия — по README), Node.js/npm и агента DSH (документация на китайском/английском — см. README); права администратора не требуются; интернет — для npm/зависимостей; проект молодой (3.0.6) — тестируйте на копии проекта; ПЕРЕД массовыми операциями сохраняйте .blend-файл (откат транзакций помогает, но резервная копия обязательна); ИИ может ошибаться в командах — проверяйте результат."
+ ],
+ "g": [
+  "Установите Blender нужной версии (см. требования в README) и Node.js/npm; убедитесь, что агент DSH у вас настроен и работает.",
+  "Скачайте dsh_blender_bridge.zip со страницы релизов GitHub (sixtysevenlf/dsh-blender-plugin); установите аддон в Blender: Edit → Preferences → Add-ons → Install from Disk (или перетащите zip в окно) и включите его.",
+  "Установите npm-часть моста по инструкции README (npm install/запуск сервера DSH-моста) — проверьте вывод в консоли.",
+  "Откройте ваш .blend-проект (сохраните резервную копию!), запустите мост и подключите агента DSH к Blender (команда/инструмент из README).",
+  "Дайте агенту простое задание: например, «создай куб и установи камеру для рендера» — проверьте, что изменения появились во вьюпорте, а агент получил отчёт об операциях.",
+  "Попробуйте более сложный сценарий (материалы, массовое копирование, рендер через headless-воркер, библиотека рецептов); при ошибке используйте откат транзакции и проверьте лог.",
+  "Сохраняйте результаты под новым именем; обновляйтесь через релизы (проект молодой); не давайте агенту доступ к лишним файлам; документация в основном на китайском — ориентируйтесь на README/примеры."
+ ],
+ "es": "DSH × Blender Plugin: an AI bridge for Blender — the DSH agent drives the scene through 15 tools (GUI/headless, transactions, rollback, recipes)",
+ "ef": [
+  "DSH × Blender Plugin (sixtysevenlf/dsh-blender-plugin) is a free open-source add-on: a direct bridge between the DSH AI agent and Blender — 15 model tools letting AI drive Blender (GUI mode, custom views, headless worker, job layer, transaction rollback, recipe library) on top of a contract layer of 34 families and 228 operations.",
+  "How it works: the npm package (bridge) plus a zip add-on installed in Blender; the DSH agent connects to the running Blender (GUI first: viewport, camera, selection, operators; headless worker as fallback) and performs jobs: modelling/materials/scenes/batch renders, with rollback on errors (transactions) and recipes for typical tasks. Aimed at developers and AI-agent users.",
+  "The plugin is free (open source, licence in repo), file dsh_blender_bridge.zip (3.0.6, 306 KB — Blender add-on; the bridge is installed via npm per README). Useful for 3D artists/developers automating Blender with an AI agent: bulk edits, renders, scene generation. Requires installed Blender (compatible version per README), Node.js/npm and the DSH agent (docs mostly Chinese/English — see README); no admin rights; internet for npm; young project (3.0.6) — test on a copy; ALWAYS save a .blend backup before bulk operations; AI can err — verify results."
+ ],
+ "eg": [
+  "Install the required Blender version (see README) and Node.js/npm; make sure the DSH agent is configured and working.",
+  "Download dsh_blender_bridge.zip from GitHub releases (sixtysevenlf/dsh-blender-plugin); install the add-on in Blender: Edit → Preferences → Add-ons → Install from Disk (or drag the zip into the window) and enable it.",
+  "Install the npm bridge part per README (npm install/start the bridge) — check the console output.",
+  "Open your .blend project (make a backup!), start the bridge and connect the DSH agent to Blender (command/tool per README).",
+  "Give the agent a simple task: e.g. «create a cube and set a render camera» — verify changes in the viewport and the agent's operation report.",
+  "Try a more complex scenario (materials, bulk duplication, headless render, recipe library); on errors use transaction rollback and check the log.",
+  "Save results under a new name; update via releases (young project); limit agent access to unrelated files; docs mostly Chinese — rely on README/examples."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также macOS/Linux)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый (рендер — по нагрузке)",
+  "ram": "512 МБ + требования Blender",
+  "disk": "10 МБ + Blender/проекты",
+  "extra": "Установленные Blender (совместимая версия) и Node.js/npm; настроенный агент DSH; права администратора не требуются; интернет для npm/зависимостей; резервная копия .blend перед массовыми операциями; версия 3.0.6 молодая",
+  "cpuEn": "Any x86-compatible (rendering per load)",
+  "ramEn": "512 MB + Blender requirements",
+  "diskEn": "10 MB + Blender/projects",
+  "extraEn": "Installed Blender (compatible version) and Node.js/npm; configured DSH agent; no admin rights; internet for npm; .blend backup before bulk ops; 3.0.6 is young"
+ },
+ "shot": {"action": "keep"}
+},
+"630": {
+ "s": "RedisDesktopManager Windows: графический клиент Redis (сборка RESP.app/RDM 2022.5 с открытым кодом) — ключи, значения, TTL, консоль, кластеры",
+ "f": [
+  "RedisDesktopManager Windows (lework/RedisDesktopManager-Windows) — бесплатная сборка/исходники графического клиента Redis для Windows: «RedisDesktopManager для Windows» — это версия RedisDesktopManager (RDM, позже RESP.app) 2022.5, последней открытой (community) ветки до перехода проекта на платную подписку RESP.app. Позволяет удобно просматривать и редактировать данные в Redis из Windows.",
+  "Возможности: подключение к серверам Redis (локальным/удалённым, с паролем/SSL, кластеры и Sentinel — по сборке), дерево ключей с поиском и группировкой по пространствам имён, просмотр и редактирование значений всех основных типов (String, Hash, List, Set, Sorted Set, Stream — по версии), TTL/время жизни ключей, встроенная консоль Redis (выполнение произвольных команд), импорт/экспорт ключей и дампов, а также просмотр статистики сервера и настроек соединения.",
+  "RedisDesktopManager Windows бесплатен (открытый код, лицензия в репозитории — GPL/BSD-проект RDM), файл resp-2022.5-src.zip (2022.5, 241 МБ — архив исходников/сборки; готовые Windows-бинарники смотрите в релизах/CI репозитория или собирайте по README, для сборки нужны Qt/cmake и компилятор MSVC/минgw). Полезен разработчикам и администраторам Redis: быстрый просмотр ключей, отладка кэша/очередей, правка значений. Требует доступный сервер Redis (Windows/Linux/Docker) и интернет для подключения; для сборки из исходников — инструменты Qt/сборки, права администратора для установки; НЕ подключайтесь к чужим/боевым серверам без разрешения; осторожно с удалением ключей и командами во встроенной консоли (FLUSHDB/FLUSHALL необратимы); для новых версий Redis и современной альтернативы бесплатно доступны RedisInsight, Another Redis Desktop Manager и др."
+ ],
+ "g": [
+  "Проверьте страницу релизов репозитория (lework/RedisDesktopManager-Windows): если есть готовый установщик/архив для Windows — скачайте его; иначе скачайте resp-2022.5-src.zip и соберите по README (Qt + CMake + MSVC).",
+  "Запустите RDM/установите приложение; откройте окно подключения (Connect to Redis Server).",
+  "Укажите параметры: имя соединения, адрес (localhost/хост), порт (6379 по умолчанию), пароль (если задан auth), при необходимости SSL/SSH-туннель и базу (database number).",
+  "Проверьте подключение и дерево ключей: найдите нужный ключ через поиск по шаблону (например, user:*); откройте его и посмотрите/отредактируйте значение (String/Hash/List/Set/ZSet — по типу).",
+  "Для проверки TTL откройте свойства ключа (TTL) и при необходимости обновите срок жизни; для новых ключей используйте создание (New key).",
+  "Откройте встроенную консоль (Console) для команд Redis (INFO, DBSIZE, SCAN и др.) — будьте осторожны с командами изменения/удаления данных.",
+  "Используйте импорт/экспорт ключей и дампов для резервных копий; не подключайтесь к продакшн-серверам без разрешения; обновляйте сборку по мере выхода релизов (ветка 2022.5 — последняя открытая; новые версии RESP.app платные)."
+ ],
+ "es": "RedisDesktopManager Windows: a Redis GUI client (the open-source RESP.app/RDM 2022.5 line) — keys, values, TTL, console, clusters",
+ "ef": [
+  "RedisDesktopManager Windows (lework/RedisDesktopManager-Windows) is a free Windows build/source of the Redis GUI client: the Windows version of RedisDesktopManager (RDM, later RESP.app) 2022.5, the last open (community) line before the project moved to paid RESP.app. It lets you view and edit Redis data conveniently on Windows.",
+  "Features: connecting to Redis servers (local/remote, password/SSL, clusters and Sentinel per build), a key tree with search and namespace grouping, viewing/editing values of all main types (String, Hash, List, Set, Sorted Set, Stream per version), key TTL, a built-in Redis console (arbitrary commands), key/dump import/export, server stats and connection settings.",
+  "It is free (open source, licence in repo — the GPL/BSD RDM project), file resp-2022.5-src.zip (2022.5, 241 MB — source/build archive; ready Windows binaries are in the repo releases/CI or build per README with Qt/CMake/MSVC). Useful for Redis developers/admins: quick key inspection, cache/queue debugging, value edits. Requires a reachable Redis server and internet; build tools for the source, admin rights for install; never connect to others' production servers without permission; FLUSHDB/FLUSHALL and deletes are irreversible; free alternatives for newer Redis: RedisInsight, Another Redis Desktop Manager etc."
+ ],
+ "eg": [
+  "Check the repo releases page (lework/RedisDesktopManager-Windows): if a ready Windows installer/archive exists — download it; otherwise download resp-2022.5-src.zip and build per README (Qt + CMake + MSVC).",
+  "Run the app; open Connect to Redis Server.",
+  "Fill in: connection name, host (localhost/host), port (6379 default), password if set, SSL/SSH tunnel and database number if needed.",
+  "Verify the connection and key tree: find a key via the pattern search (e.g. user:*); open it and view/edit the value (String/Hash/List/Set/ZSet per type).",
+  "Check the key TTL in properties and refresh it if needed; create new keys with New key.",
+  "Open the built-in Console for Redis commands (INFO, DBSIZE, SCAN etc.) — be careful with mutating/deleting commands.",
+  "Use key/dump import/export for backups; never connect to production without permission; follow new builds (2022.5 is the last open line; newer RESP.app is paid)."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (рекомендуется 512 МБ)",
+  "disk": "300 МБ свободного места",
+  "extra": "Доступный сервер Redis (локальный/удалённый); интернет/сеть до сервера; для сборки из исходников — Qt/CMake/MSVC; права администратора для установки; ветка 2022.5 — последняя открытая (новый RESP.app платный)",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (512 MB recommended)",
+  "diskEn": "300 MB free space",
+  "extraEn": "Reachable Redis server (local/remote); network to the server; Qt/CMake/MSVC to build from source; admin rights for setup; 2022.5 is the last open line (new RESP.app is paid)"
+ },
+ "shot": {"action": "keep"}
+},
+"631": {
+ "s": "Airhand: высокоскоростной удалённый рабочий стол через QUIC — аппаратное кодирование, до 120 fps, Windows/macOS/Linux/Android/iOS/браузер",
+ "f": [
+  "Airhand (sqlpxc/airhand) — бесплатное приложение с открытым кодом для удалённого доступа: «High-performance, low-latency remote desktop QUIC transport · hardware encoding and decoding · up to 120 fps Windows · macOS · Linux · Android · iOS · browser» — удалённый рабочий стол на транспорте QUIC (UDP) с аппаратным кодированием/декодированием видео (NVENC/QSV/AMF/VideoToolbox — по платформе) и частотой до 120 кадров/с, что даёт низкую задержку и плавную картинку.",
+  "Возможности: режим хоста (расшаривание экрана Windows/macOS/Linux) и клиента (Windows/macOS/Linux/Android/iOS/веб-браузер — по версии), выбор монитора/качества/битрейта и FPS (до 120), аппаратное ускорение энкодера/декодера, передача управления мышью/клавиатурой, буфер обмена и файлы (по версии), автоподбор параметров сети, а также защита подключения паролем/кодом (по версии).",
+  "Airhand бесплатен (открытый код, лицензия в репозитории), Windows-сборка Airhand_0.5.8_windows-x64-setup.exe (0.5.8, 31,3 МБ, Windows 10/11 x64; также macOS/Linux/Android/iOS/браузер). Полезен для удалённой работы, помощи коллегам и управления своим ПК с другого устройства при хорошем канале (QUIC требует UDP). Требует сетевого доступа (UDP-порт, NAT/проброс или VPN/туннель для подключения извне), прав администратора для установки и разрешения в брандмауэре/службы, аппаратных кодеков для максимальной производительности (без них — программное кодирование, медленнее); проект молодой (0.5.8) — возможны шероховатости; БЕЗОПАСНОСТЬ: задайте надёжный пароль доступа и не выставляйте хост напрямую в интернет без VPN/ограничения по IP — удалённый доступ даёт полный контроль над ПК; используйте только для своих устройств."
+ ],
+ "g": [
+  "Скачайте Airhand_0.5.8_windows-x64-setup.exe со страницы релизов GitHub (sqlpxc/airhand) и установите на ПК, которым будете управлять (хост) и на клиентское устройство; запустите приложение.",
+  "На хосте откройте раздел Host/Share: выберите монитор, задайте пароль доступа (обязательно!), качество/битрейт и FPS (для 120 fps нужен монитор 120+ Гц и аппаратный кодек).",
+  "Разрешите Airhand в брандмауэре Windows (частная сеть; UDP-порт из настроек) или запустите службу/сервер от имени администратора.",
+  "Проверьте локально: с другого устройства в той же сети введите адрес хоста (IP:порт) в клиенте Airhand (или откройте веб-клиент в браузере), подключитесь по паролю.",
+  "Оцените задержку и качество; при лагах снизьте битрейт/FPS или включите аппаратное кодирование/декодирование (GPU NVIDIA/Intel/AMD) в настройках.",
+  "Для подключения через интернет не открывайте порт напрямую — используйте VPN (WireGuard/ZeroTier) или туннель; при необходимости пробросьте UDP-порт на роутере осознанно.",
+  "Проверьте управление (мышь/клавиатура), буфер обмена и завершение сеанса; обновляйтесь через релизы (0.5.x — молодая версия); используйте только для собственных машин."
+ ],
+ "es": "Airhand: a high-speed remote desktop over QUIC — hardware encoding, up to 120 fps, Windows/macOS/Linux/Android/iOS/browser",
+ "ef": [
+  "Airhand (sqlpxc/airhand) is a free open-source remote access app: high-performance, low-latency remote desktop on QUIC transport, hardware encoding and decoding, up to 120 fps on Windows, macOS, Linux, Android, iOS and browser — a remote desktop over QUIC (UDP) with hardware video encode/decode (NVENC/QSV/AMF/VideoToolbox per platform) and up to 120 fps for low latency and smooth motion.",
+  "Features: host mode (share a Windows/macOS/Linux screen) and client (Windows/macOS/Linux/Android/iOS/web browser per version), monitor/quality/bitrate/FPS choice (up to 120), hardware encoder/decoder, mouse/keyboard control, clipboard and files per version, network auto-tuning and password/code protection per version.",
+  "Airhand is free (open source, licence in repo), Windows build Airhand_0.5.8_windows-x64-setup.exe (0.5.8, 31.3 MB, Windows 10/11 x64; macOS/Linux/Android/iOS/browser too). Useful for remote work, helping colleagues and controlling your PC from another device on a good link (QUIC needs UDP). Needs network access (UDP port, NAT/forwarding or VPN/tunnel for external access), admin rights for setup/firewall/service, hardware codecs for top performance; young project (0.5.8); SECURITY: set a strong password and never expose the host directly to the internet — remote access grants full control; use for your own devices only."
+ ],
+ "eg": [
+  "Download Airhand_0.5.8_windows-x64-setup.exe from GitHub releases (sqlpxc/airhand), install on the host PC and the client device; launch the app.",
+  "On the host open Host/Share: pick the monitor, set an access password (mandatory), quality/bitrate and FPS (120 fps needs a 120+ Hz monitor and a hardware codec).",
+  "Allow Airhand in Windows Firewall (Private network; UDP port from settings) or run the service/server as administrator.",
+  "Test locally: on another device in the same LAN enter the host IP:port in the Airhand client (or open the web client in a browser) and connect with the password.",
+  "Judge latency/quality; on lag lower the bitrate/FPS or enable hardware encoding/decoding (NVIDIA/Intel/AMD GPU) in settings.",
+  "For internet access do not expose the port directly — use a VPN (WireGuard/ZeroTier) or tunnel; forward UDP on the router only deliberately.",
+  "Check control (mouse/keyboard), clipboard and session end; update via releases (0.5.x is young); use for your own machines only."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также macOS/Linux/Android/iOS/браузер)",
+  "bit": "x64",
+  "cpu": "x86-64 (рекомендуется аппаратный кодек GPU: NVENC/QSV/AMF)",
+  "ram": "512 МБ (рекомендуется 1 ГБ)",
+  "disk": "100 МБ свободного места",
+  "extra": "Сетевой доступ (UDP/QUIC; VPN/туннель для подключения извне); права администратора для установки/брандмауэра; для 120 fps — монитор 120+ Гц и аппаратный кодек; надёжный пароль доступа; версия 0.5.8 молодая",
+  "cpuEn": "x86-64 (GPU hardware codec recommended: NVENC/QSV/AMF)",
+  "ramEn": "512 MB (1 GB recommended)",
+  "diskEn": "100 MB free space",
+  "extraEn": "Network access (UDP/QUIC; VPN/tunnel from outside); admin rights for setup/firewall; 120 fps needs a 120+ Hz monitor and hardware codec; strong access password; 0.5.8 is young"
+ },
+ "shot": {"action": "keep"}
+},
+"632": {
+ "s": "WhisperJAV: генератор субтитров (ASR/STT) для шумных аудиодорожек — Qwen3-ASR, локальная LLM, Whisper, TEN-VAD; вывод SRT",
+ "f": [
+  "WhisperJAV (meizhong986/WhisperJAV) — бесплатный инструмент с открытым кодом для Windows: «ASR/STT subtitle generator. Uses Qwen3-ASR, local LLM, Whisper, TEN-VAD. Noise-robust for JAV» — генератор субтитров, совмещающий модели распознавания речи (Qwen3-ASR, Whisper), локальную языковую модель для пост-обработки текста и VAD-детектор речи TEN-VAD; проект изначально создан для шумных/сложных звуковых дорожек японских видео для взрослых (JAV) и хорошо справляется с фоновой музыкой и шумом.",
+  "Возможности: извлечение аудио из видео, детектирование речи (VAD — пропуск тишины), распознавание речи в субтитры с таймкодами, использование разных «бэкендов» (Qwen3-ASR/Whisper — по версии и настройкам), локальная LLM для проверки/исправления текста, а также экспорт субтитров в .srt (и перевод — по версии) с возможностью пакетной обработки; установщик сам разворачивает окружение (Python/модели) по выбору.",
+  "WhisperJAV бесплатен (открытый код, лицензия в репозитории), Windows-сборка WhisperJAV-1.10.4-Windows-x86_64.exe (1.10.4, 349 МБ, Windows 10/11 x64). Полезен тем, кому нужно субтитры для записей с шумным звуком/японской речью — лекций, интервью, видео (проект ориентирован на японский; другие языки — по возможностям моделей). Требует желательно NVIDIA GPU (CUDA, 6–8+ ГБ VRAM) — на CPU работает, но медленно; 16 ГБ ОЗУ (рекомендуется), 10+ ГБ диска под модели, интернет при первой установке/скачивании моделей; права администратора для установки; ВАЖНО: тематика проекта — взрослый контент (18+), обрабатывайте только материалы, на которые у вас есть права, и соблюдайте законы; точность распознавания проверяйте (имена/термины могут искажаться); настройка путей/моделей — в мастере установки."
+ ],
+ "g": [
+  "Скачайте WhisperJAV-1.10.4-Windows-x86_64.exe со страницы релизов GitHub (meizhong986/WhisperJAV) и запустите установщик; выберите вариант установки (с GPU/CUDA — рекомендуется при наличии NVIDIA; иначе CPU) и дождитесь разворачивания окружения (нужен интернет).",
+  "Запустите WhisperJAV (ярлык на рабочем столе/меню Пуск); при первом запуске дождитесь загрузки моделей (объём — несколько ГБ).",
+  "Укажите входной файл видео/аудио (или папку для пакетной обработки) и папку вывода субтитров.",
+  "В настройках распознавания выберите бэкенд/модель (Qwen3-ASR/Whisper — по доступным) и язык (японский); при необходимости включите пост-обработку локальной LLM и VAD.",
+  "Запустите обработку; следите за журналом (извлечение аудио, VAD, распознавание); на слабом GPU уменьшите модель/размер батча.",
+  "Проверьте полученный .srt: откройте с видео в плеере, сверьте таймкоды и текст; при ошибках имён/терминов отредактируйте вручную или включите LLM-постобработку.",
+  "Храните результат и модели на диске с запасом; обновляйтесь через релизы; обрабатывайте только легальный контент (18+ для тематического материала)."
+ ],
+ "es": "WhisperJAV: a subtitle generator (ASR/STT) for noisy audio tracks — Qwen3-ASR, local LLM, Whisper, TEN-VAD; SRT output",
+ "ef": [
+  "WhisperJAV (meizhong986/WhisperJAV) is a free open-source Windows tool: an ASR/STT subtitle generator. Uses Qwen3-ASR, local LLM, Whisper, TEN-VAD. Noise-robust for JAV — a subtitle generator combining speech recognition models (Qwen3-ASR, Whisper), a local language model for post-processing and the TEN-VAD speech detector; originally built for noisy Japanese adult-video audio (JAV) and robust to background music/noise.",
+  "Features: extracting audio from video, voice activity detection (skipping silence), speech-to-subtitle recognition with timecodes, multiple backends (Qwen3-ASR/Whisper per version/settings), a local LLM to check/repair text, and .srt export (translation per version) with batch processing; the installer sets up the environment (Python/models) as chosen.",
+  "WhisperJAV is free (open source, licence in repo), Windows build WhisperJAV-1.10.4-Windows-x86_64.exe (1.10.4, 349 MB, Windows 10/11 x64). Useful for subtitles of noisy recordings/Japanese speech — lectures, interviews, video (Japanese-oriented; other languages per models). An NVIDIA GPU (CUDA, 6–8+ GB VRAM) is recommended (CPU works but is slow); 16 GB RAM (recommended), 10+ GB disk for models, internet on first install; admin rights for setup; NOTE: the project's context is adult content (18+) — process only material you have rights to and obey the law; verify accuracy (names/terms); setup paths/models in the wizard."
+ ],
+ "eg": [
+  "Download WhisperJAV-1.10.4-Windows-x86_64.exe from GitHub releases (meizhong986/WhisperJAV) and run the installer; choose the install variant (GPU/CUDA recommended with NVIDIA; CPU otherwise) and wait for setup (internet needed).",
+  "Launch WhisperJAV; on first run wait for model downloads (several GB).",
+  "Pick the input video/audio file (or a folder for batch) and the subtitle output folder.",
+  "In recognition settings choose the backend/model (Qwen3-ASR/Whisper as available) and the language (Japanese); enable local LLM post-processing and VAD if needed.",
+  "Start processing; watch the log (audio extraction, VAD, recognition); on weak GPUs reduce the model/batch size.",
+  "Review the resulting .srt in a player with the video (timecodes, text); fix names/terms manually or enable LLM post-processing.",
+  "Keep room on disk for models; update via releases; process only legal content (18+ for the project's niche)."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "x86-64 (4+ ядра; рекомендуется NVIDIA GPU с CUDA)",
+  "ram": "16 ГБ (рекомендуется 32 ГБ)",
+  "disk": "5 ГБ + 10–20 ГБ под модели и аудио",
+  "extra": "Желательно NVIDIA GPU (6–8+ ГБ VRAM) для приемлемой скорости; интернет при установке/загрузке моделей; права администратора для установки; только легальный контент (тематика 18+)",
+  "cpuEn": "x86-64 (4+ cores; NVIDIA GPU with CUDA recommended)",
+  "ramEn": "16 GB (32 GB recommended)",
+  "diskEn": "5 GB + 10–20 GB for models/audio",
+  "extraEn": "NVIDIA GPU (6–8+ GB VRAM) preferred for speed; internet on install/model download; admin rights for setup; legal content only (18+ context)"
+ },
+ "shot": {"action": "keep"}
+},
+"633": {
+ "s": "WritingTools: системный ИИ-помощник по тексту — исправление грамматики, переписывание, тон, краткость в любом приложении Windows по горячей клавише",
+ "f": [
+  "WritingTools (theJayTea/WritingTools) — бесплатное приложение с открытым кодом (на Windows — zip-сборка): «The world's smartest system-wide grammar assistant; a better version of the Apple Intelligence Writing Tools. Works on Windows, Linux, & macOS, with the free Gemini API, local LLMs, & more» — системный помощник по письму, работающий в любом приложении: выделите текст, нажмите горячую клавишу и выберите действие.",
+  "Возможности: исправление ошибок и грамматики (Proofread), дружелюбный/профессиональный/лаконичный стиль (Friendly/Professional/Concise), переписывание (Rewrite), краткое изложение (Summary), ключевые пункты (Key Points), список задач (List) и другие (набор действий зависит от версии — см. интерфейс), а также окно результата с заменой/копированием; работает поверх любых программ (браузер, Word, письма, мессенджеры), иконка в трее и настраиваемая горячая клавиша; модели — бесплатный Gemini API (по ключу Google AI Studio) или локальная LLM через Ollama (офлайн).",
+  "WritingTools бесплатен (открытый код, лицензия в репозитории), Windows-сборка Writing.Tools.Windows.v9.zip (Windows v9, 59,6 МБ, Windows 10/11 x64, распаковать). Полезен всем, кто много пишет: быстрая вычитка и переформулировка без переключения приложений. Требует .NET Desktop Runtime 8 (по README — установщик/инструкция), API-ключ Gemini (бесплатный тариф Google AI Studio) ИЛИ локальный Ollama с моделью (потребляет ОЗУ/GPU), интернет для Gemini; права администратора не требуются (портативно); ПРИВАТНОСТЬ: при облачном Gemini выделенный текст отправляется Google — не обрабатывайте так пароли/секреты/конфиденциальные документы (для них — локальная LLM); ИИ может ошибаться — проверяйте результат перед отправкой."
+ ],
+ "g": [
+  "Установите .NET Desktop Runtime 8 (x64), если его нет (см. README). Скачайте Writing.Tools.Windows.v9.zip со страницы релизов GitHub (theJayTea/WritingTools) и распакуйте в папку; запустите WritingTools.exe.",
+  "Настройте модель: в настройках вставьте API-ключ Google Gemini (получить в Google AI Studio) ЛИБО выберите локальную LLM (Ollama — установите Ollama и загрузите модель) — проверьте подключение.",
+  "Включите значок в трее и назначьте горячую клавишу вызова (например, Ctrl+пробел или по умолчанию — см. настройки).",
+  "Проверьте в любом приложении: выделите текст с ошибками → нажмите горячую клавишу → появится меню действий WritingTools.",
+  "Выберите Proofread (проверка) — появится исправленный вариант; скопируйте или замените исходный текст (Copy/Replace — по интерфейсу).",
+  "Попробуйте Rewrite/Friendly/Professional/Concise/Summary на абзаце — оцените стиль; при странных ответах смените модель/промпт в настройках.",
+  "Не отправляйте через облачный Gemini пароли и конфиденциальные данные (используйте локальную LLM); обновляйтесь через релизы; проверяйте результат перед отправкой текста."
+ ],
+ "es": "WritingTools: a system-wide AI writing assistant — grammar fixes, rewriting, tone, brevity in any Windows app via a hotkey",
+ "ef": [
+  "WritingTools (theJayTea/WritingTools) is a free open-source app (zip build on Windows): the world's smartest system-wide grammar assistant; a better version of the Apple Intelligence Writing Tools. Works on Windows, Linux, & macOS, with the free Gemini API, local LLMs, & more — a system helper that works in any app: select text, press the hotkey and pick an action.",
+  "Features: proofreading, Friendly/Professional/Concise tone, Rewrite, Summary, Key Points, List, translation per version, a result window with replace/copy; works over any app (browser, Word, mail, messengers), tray icon and configurable hotkey; models — the free Gemini API (key from Google AI Studio) or a local LLM via Ollama (offline).",
+  "WritingTools is free (open source, licence in repo), Windows build Writing.Tools.Windows.v9.zip (Windows v9, 59.6 MB, Windows 10/11 x64, unpack). Useful for anyone writing a lot: quick proofreading/rephrasing without app switching. Needs .NET Desktop Runtime 8 (per README), a Gemini API key (free Google AI Studio tier) OR local Ollama with a model, internet for Gemini; no admin rights (portable); PRIVACY: with cloud Gemini the selected text goes to Google — do not process passwords/secrets/confidential docs that way (use a local LLM); AI can err — check the result before sending."
+ ],
+ "eg": [
+  "Install .NET Desktop Runtime 8 (x64) if missing (see README). Download Writing.Tools.Windows.v9.zip from GitHub releases (theJayTea/WritingTools), unpack and run WritingTools.exe.",
+  "Configure the model: in settings paste a Google Gemini API key (from Google AI Studio) OR choose a local LLM (Ollama — install Ollama and pull a model) — test the connection.",
+  "Enable the tray icon and set the hotkey (e.g. Ctrl+Space or the default — see settings).",
+  "Test in any app: select text with mistakes → press the hotkey → the WritingTools action menu appears.",
+  "Pick Proofread — the corrected variant shows up; copy or replace the original text (Copy/Replace per UI).",
+  "Try Rewrite/Friendly/Professional/Concise/Summary on a paragraph — judge the style; on odd answers change the model/prompt in settings.",
+  "Do not send passwords or confidential data via cloud Gemini (use a local LLM); update via releases; check the result before sending text."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый (для локальной LLM — мощнее)",
+  "ram": "300 МБ (для локальной LLM через Ollama — 8+ ГБ)",
+  "disk": "150 МБ + модели Ollama (по желанию)",
+  "extra": ".NET Desktop Runtime 8; API-ключ Gemini (бесплатный тариф) или локальный Ollama; интернет для Gemini; права администратора не требуются; не отправлять конфиденциальный текст в облако",
+  "cpuEn": "Any x86-compatible (stronger for a local LLM)",
+  "ramEn": "300 MB (8+ GB with a local Ollama LLM)",
+  "diskEn": "150 MB + Ollama models (optional)",
+  "extraEn": ".NET Desktop Runtime 8; Gemini API key (free tier) or local Ollama; internet for Gemini; no admin rights; do not send confidential text to the cloud"
+ },
+ "shot": {"action": "keep"}
+},
+"634": {
+ "s": "WSA-Next: подсистема Android 15 для Windows 10/11 (и ARM64) вместо WSA — сборка из AOSP с Google Play, Bluetooth, NFC, USB, SIM/SMS, root",
+ "f": [
+  "Wsa Next (wesmar/wsa-next) — бесплатная подсистема Android для Windows с открытым кодом: «WSA-Next: Android 15 for WSA on Windows 11, Windows 10 and ARM64, built from AOSP with Google Play and Linux 6.18. C++23 installer, Bluetooth, NFC, USB devices, Windows Hello fingerprint, SIM/SMS/MMS, root via Windows Hello, Magisk or KernelSU-Next, Vulkan» — альтернативная реализация Windows Subsystem for Android на базе Android 15 (AOSP) с Google Play и ядром Linux 6.18, работающая на Windows 11, Windows 10 и ARM64.",
+  "Возможности: запуск Android-приложений в окнах Windows, установка APK и через Google Play (встроенный образ с GApps), Bluetooth, NFC, проброс USB-устройств, эмуляция отпечатка через Windows Hello, поддержка SIM/SMS/MMS, а также root-режим (через Windows Hello, Magisk или KernelSU-Next), Vulkan-графика, интеграция буфера/файлов/окон и собственный установщик на C++23 (MSI).",
+  "WSA-Next бесплатна (открытый код, лицензия в репозитории), Windows-установщик WSA-Next-Windows10.msi (3,48 МБ, для Windows 10/11 x64 и ARM64 — файл образа/компоненты скачиваются при установке; релиз с тегом latest). Полезна тем, кто хочет запускать Android-приложения на ПК после прекращения поддержки WSA от Microsoft или на Windows 10. Требует включённой виртуализации (BIOS/UEFI: VT-x/AMD-V, компонент «Платформа виртуальной машины»/Hyper-V), 8 ГБ ОЗУ (рекомендуется 16 ГБ), 10+ ГБ диска, интернета для загрузки образов, прав администратора и перезагрузки; проект молодой и неофициальный — возможны ошибки; включение Google Play в сборках AOSP находится в «серой зоне» лицензирования Google (используйте на свой риск); ПЕРЕД установкой сделайте точку восстановления/резервную копию; используйте только легальные приложения; при сбоях проверяйте логи/README."
+ ],
+ "g": [
+  "Проверьте требования: Windows 10 2004+ или Windows 11 (x64/ARM64), включённая виртуализация в BIOS/UEFI (VT-x/AMD-V), 8+ ГБ ОЗУ, 10+ ГБ свободного диска на системном разделе; создайте точку восстановления системы.",
+  "Включите компоненты Windows: «Платформа виртуальной машины» (Virtual Machine Platform) и при необходимости Hyper-V (Панель управления → Программы → Компоненты Windows), перезагрузитесь.",
+  "Скачайте WSA-Next-Windows10.msi со страницы релизов GitHub (wesmar/wsa-next) и запустите установку от имени администратора; дождитесь загрузки образа/компонентов (нужен интернет).",
+  "После установки перезагрузите ПК; откройте приложение WSA-Next из меню «Пуск» — должен появиться интерфейс управления подсистемой (настройки, список приложений).",
+  "Включите Google Play (или установите APK) и авторизуйте аккаунт Google; установите тестовое приложение и проверьте запуск в окне.",
+  "При необходимости включите дополнительные функции: Bluetooth, проброс USB, Windows Hello/SIM/SMS, Vulkan, root (по README — с осторожностью) и настройте распределение памяти.",
+  "При проблемах перезапустите службу подсистемы/проверьте логи; не устанавливайте непроверенные APK; обновляйтесь через релизы (проект молодой); при нестабильности откатитесь на точку восстановления и удалите MSI."
+ ],
+ "es": "WSA-Next: the Android 15 subsystem for Windows 10/11 (and ARM64) replacing WSA — built from AOSP with Google Play, Bluetooth, NFC, USB, SIM/SMS, root",
+ "ef": [
+  "Wsa Next (wesmar/wsa-next) is a free open-source Android subsystem for Windows: WSA-Next: Android 15 for WSA on Windows 11, Windows 10 and ARM64, built from AOSP with Google Play and Linux 6.18. C++23 installer, Bluetooth, NFC, USB devices, Windows Hello fingerprint, SIM/SMS/MMS, root via Windows Hello, Magisk or KernelSU-Next, Vulkan — an alternative Windows Subsystem for Android on Android 15 (AOSP) with Google Play and Linux 6.18 kernel, on Windows 11, Windows 10 and ARM64.",
+  "Features: Android apps in Windows windows, APK install and Google Play (GApps image), Bluetooth, NFC, USB passthrough, Windows Hello fingerprint emulation, SIM/SMS/MMS, root (via Windows Hello, Magisk or KernelSU-Next), Vulkan graphics, clipboard/files/window integration and a C++23 MSI installer.",
+  "WSA-Next is free (open source, licence in repo), installer WSA-Next-Windows10.msi (3.48 MB, for Windows 10/11 x64 and ARM64 — images/components download at install; release tag latest). Useful for running Android apps on a PC after Microsoft ended WSA, or on Windows 10. Needs virtualization (BIOS/UEFI VT-x/AMD-V, Virtual Machine Platform/Hyper-V), 8 GB RAM (16 GB recommended), 10+ GB disk, internet for images, admin rights and a reboot; young unofficial project; Google Play in AOSP builds is a licensing grey area (use at your own risk); make a restore point first; legal apps only; check logs/README on failures."
+ ],
+ "eg": [
+  "Check requirements: Windows 10 2004+ or Windows 11 (x64/ARM64), virtualization enabled in BIOS/UEFI (VT-x/AMD-V), 8+ GB RAM, 10+ GB free system disk; create a restore point.",
+  "Enable Windows features: Virtual Machine Platform and Hyper-V if needed (Control Panel → Programs → Turn Windows features on or off), reboot.",
+  "Download WSA-Next-Windows10.msi from GitHub releases (wesmar/wsa-next) and install as administrator; wait for image/component download (internet).",
+  "Reboot; launch WSA-Next from Start — the subsystem management UI opens (settings, app list).",
+  "Enable Google Play (or install an APK) and sign in; install a test app and verify it runs in a window.",
+  "Optionally enable Bluetooth, USB passthrough, Windows Hello/SIM/SMS, Vulkan, root (per README — carefully) and tune memory allocation.",
+  "On issues restart the subsystem service/check logs; do not install untrusted APKs; update via releases (young project); on instability roll back/remove the MSI."
+ ],
+ "spec": {
+  "os": "Windows 10 2004+ / Windows 11 (x64 и ARM64)",
+  "bit": "x64/ARM64",
+  "cpu": "x86-64/ARM64 с виртуализацией (VT-x/AMD-V в BIOS/UEFI)",
+  "ram": "8 ГБ (рекомендуется 16 ГБ)",
+  "disk": "10+ ГБ свободного места",
+  "extra": "Включённые компоненты «Платформа виртуальной машины»/Hyper-V; интернет для образов; права администратора и перезагрузка; точка восстановления; проект молодой неофициальный; Google Play — на свой риск",
+  "cpuEn": "x86-64/ARM64 with virtualization (VT-x/AMD-V in BIOS/UEFI)",
+  "ramEn": "8 GB (16 GB recommended)",
+  "diskEn": "10+ GB free space",
+  "extraEn": "Virtual Machine Platform/Hyper-V enabled; internet for images; admin rights and a reboot; restore point; young unofficial project; Google Play at your own risk"
+ },
+ "shot": {"action": "keep"}
+},
+"635": {
+ "s": "Passenger: бесплатная открытая IDE для C# и .NET — отладка с шагом назад, Hot Reload, профилировщик CPU/памяти, базы данных, XAML-превью и инструменты для ИИ-агентов",
+ "f": [
+  "Passenger (Zaneris/passenger) — бесплатная IDE с открытым кодом (MIT) для C# и .NET на Windows/macOS/Linux: «Debugger, profiler and Hot Reload, built in. The free IDE for C# and .NET: step back from any stop through what led to it, read every line's values, change the code while it runs, see where the time and memory go, query and edit your databases, watch your XAML take shape as you type, and debug every service of a compose file or an Aspire app. Your coding agent can use all of it too. Built on .NET 11, it reads C# 15 and steps runtime async as written» — IDE, в которой функции, обычно доступные только в платных средах, встроены бесплатно.",
+  "Возможности: отладчик со «шагом назад» (Step Back — можно вернуться к причине остановки и прочитать значения на каждой строке), Hot Reload (правка кода во время работы), профилировщик CPU и памяти, встроенные инструменты для баз данных (запросы/правка), живой предпросмотр XAML по мере ввода, отладка всех сервисов compose-файла и приложений .NET Aspire, поддержка C# 15 и .NET 11 (включая шаг по async-коду как написано), а также API для вашего ИИ-кодинг-агента (агент может пользоваться отладчиком/профилировщиком/БД); интерфейс на 11 языках.",
+  "Passenger бесплатна (MIT), Windows-сборка Passenger-windows-x64.exe (0.5.10, 304 МБ, Windows 10/11 x64). Полезна .NET-разработчикам как лёгкая бесплатная альтернатива платным IDE (Rider/Visual Studio) с сильной отладкой. Требует .NET SDK для ваших проектов (.NET 11/C# 15 — по README; установщик ставит нужное окружение), интернет для восстановления NuGet-пакетов/обновлений, прав администратора для установки; версия 0.5.10 — ранняя (бета): часть интеграций/плагинов может отсутствовать, возможны сбои — для критичных проектов держите запасную IDE; проверяйте совместимость с вашими проектами .NET Framework/.NET 8–10 (по поддержке в README); лицензия MIT — можно использовать в коммерческих проектах."
+ ],
+ "g": [
+  "Скачайте Passenger-windows-x64.exe со страницы релизов GitHub (Zaneris/passenger) и установите; запустите Passenger.",
+  "Откройте существующий .NET-проект (Open/Solution или папку с .csproj/.sln) — при необходимости установите .NET SDK, требуемый для C# 15/.NET 11 (см. README).",
+  "Дождитесь загрузки/восстановления зависимостей (NuGet); проверьте, что проект собирается (Build).",
+  "Запустите отладку с точкой останова (F5): при остановке изучите значения переменных на строке и попробуйте Step Back — вернуться к строке, которая привела к остановке.",
+  "Проверьте Hot Reload: измените значение/код во время отладки и примените изменения без перезапуска (по возможностям отладчика).",
+  "Откройте профилировщик CPU/памяти, запустите сценарий и посмотрите горячие методы/аллокации; для БД — подключитесь к базе в разделе Database и выполните запрос.",
+  "Для XAML — откройте XAML-файл и проверьте живой предпросмотр; для compose/Aspire — запустите отладку сервисов; при желании настройте подключение ИИ-агента к инструментам IDE (по README); обновляйтесь через релизы (0.5.x — ранняя версия)."
+ ],
+ "es": "Passenger: a free open-source IDE for C# and .NET — step-back debugging, Hot Reload, CPU/memory profiler, databases, XAML previews and tools for AI agents",
+ "ef": [
+  "Passenger (Zaneris/passenger) is a free open-source (MIT) IDE for C# and .NET on Windows/macOS/Linux: Debugger, profiler and Hot Reload, built in. The free IDE for C# and .NET: step back from any stop through what led to it, read every line's values, change the code while it runs, see where the time and memory go, query and edit your databases, watch your XAML take shape as you type, and debug every service of a compose file or an Aspire app. Your coding agent can use all of it too. Built on .NET 11, it reads C# 15 and steps runtime async as written — paid-IDE-class features built in for free.",
+  "Features: a debugger with Step Back (return to the cause of a stop and read values on each line), Hot Reload (edit code while running), a CPU and memory profiler, built-in database tools (queries/edits), live XAML preview as you type, debugging all services of a compose file and .NET Aspire apps, C# 15/.NET 11 support (runtime async stepping), and an API for your AI coding agent to use the debugger/profiler/DB; UI in 11 languages.",
+  "Passenger is free (MIT), Windows build Passenger-windows-x64.exe (0.5.10, 304 MB, Windows 10/11 x64). Useful for .NET developers as a light free alternative to paid IDEs (Rider/Visual Studio) with strong debugging. Needs the .NET SDK for your projects (.NET 11/C# 15 per README; the installer sets up the needed runtime), internet for NuGet/updates, admin rights for setup; 0.5.10 is early (beta) — some integrations may be missing, keep a backup IDE for critical work; check .NET Framework/.NET 8–10 project support in README; MIT licence — fine for commercial projects."
+ ],
+ "eg": [
+  "Download Passenger-windows-x64.exe from GitHub releases (Zaneris/passenger) and install; launch Passenger.",
+  "Open an existing .NET project (solution or folder with .csproj/.sln) — install the .NET SDK required for C# 15/.NET 11 if needed (see README).",
+  "Wait for NuGet restore and confirm the project builds (Build).",
+  "Start debugging with a breakpoint (F5): inspect values on the line and try Step Back to return to the line that led to the stop.",
+  "Test Hot Reload: change code/values while debugging and apply without restart (per debugger capabilities).",
+  "Open the CPU/memory profiler, run a scenario and inspect hot methods/allocations; for databases connect in the Database section and run a query.",
+  "For XAML open the file and check the live preview; for compose/Aspire debug the services; optionally hook your AI agent to the IDE tools (per README); update via releases (0.5.x is early)."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также macOS/Linux)",
+  "bit": "x64",
+  "cpu": "x86-64 (4+ ядра рекомендуется)",
+  "ram": "4 ГБ (рекомендуется 8 ГБ)",
+  "disk": "1 ГБ + SDK/пакеты проектов",
+  "extra": ".NET SDK (.NET 11/C# 15 — по README); интернет для NuGet/обновлений; права администратора для установки; версия 0.5.10 — ранняя (бета); запасная IDE для критичных проектов",
+  "cpuEn": "x86-64 (4+ cores recommended)",
+  "ramEn": "4 GB (8 GB recommended)",
+  "diskEn": "1 GB + SDK/project packages",
+  "extraEn": ".NET SDK (.NET 11/C# 15 per README); internet for NuGet/updates; admin rights for setup; 0.5.10 is early (beta); backup IDE for critical work"
+ },
+ "shot": {"action": "keep"}
+},
+"636": {
+ "s": "Sparrow App: лёгкий API-клиент для тестирования и разработки — REST, GraphQL, WebSocket, коллекции и окружения, локальные данные (Tauri)",
+ "f": [
+  "Sparrow App (sparrowapp-dev/sparrow-app) — бесплатный инструмент с открытым кодом для тестирования API: «Your next-gen API testing and development tool» — лёгкое десктопное приложение (Tauri, 16 МБ установщик) для отправки и отладки запросов к REST/GraphQL/WebSocket API с удобным интерфейсом и локальным хранением данных.",
+  "Возможности: HTTP-запросы (GET/POST/PUT/PATCH/DELETE и др.) с параметрами, заголовками, телом (JSON/форма/файлы), авторизацией (Bearer/Basic/API-ключи — по версии), GraphQL-запросы (с переменными), WebSocket, коллекции и рабочие пространства, окружения и переменные ({{var}}), история запросов, сохранение и предпросмотр ответов (JSON/XML), вкладки для нескольких запросов, тёмная/светлая тема, а также импорт/экспорт коллекций (Postman/OpenAPI — по поддержке версии) и совместная работа/синхронизация (по настройкам).",
+  "Sparrow App бесплатен (открытый код, лицензия в репозитории), Windows-сборка Sparrow_2.39.0_x64-setup.exe (2.39.0, 15,9 МБ, Windows 10/11 x64; также macOS/Linux). Полезен разработчикам и тестировщикам API: ежедневная проверка эндпоинтов, отладка интеграций, подготовка примеров запросов для команды. Требует интернет/доступ к тестируемым API; права администратора для установки; данные хранятся локально (делайте экспорт коллекций как резервную копию); при облачной синхронизации/командной работе учитывайте, что токены/секреты могут попасть в общий доступ — не храните чувствительные ключи в общих коллекциях; интерфейс англоязычный."
+ ],
+ "g": [
+  "Скачайте Sparrow_2.39.0_x64-setup.exe со страницы релизов GitHub (sparrowapp-dev/sparrow-app) и установите; запустите Sparrow.",
+  "Создайте рабочее пространство/коллекцию (New workspace/collection) и новый запрос: метод, URL (например, https://api.github.com/repos/sparrowapp-dev/sparrow-app).",
+  "Добавьте параметры (Params), заголовки (Headers), тело (Body) и авторизацию (Auth: Bearer/Basic/API key) — для GraphQL выберите соответствующий тип запроса и укажите запрос/переменные.",
+  "Нажмите Send — проверьте ответ: статус, время, размер, заголовки и тело (предпросмотр JSON/XML); сохраните запрос в коллекцию.",
+  "Создайте окружение с переменными ({{baseUrl}}, {{token}}) для разных стендов и переключайтесь между ними.",
+  "Для WebSocket создайте соединение, подключитесь и обменяйтесь сообщениями; для повторяемых сценариев используйте вкладки/сохранённые запросы.",
+  "Экспортируйте коллекции для резервной копии и команды; не храните секреты в общих коллекциях; обновляйтесь через релизы (набор функций меняется от версии к версии)."
+ ],
+ "es": "Sparrow App: a light API testing and development client — REST, GraphQL, WebSocket, collections and environments, local data (Tauri)",
+ "ef": [
+  "Sparrow App (sparrowapp-dev/sparrow-app) is a free open-source API testing tool: Your next-gen API testing and development tool — a light desktop app (Tauri, 16 MB installer) to send and debug REST/GraphQL/WebSocket API requests with a convenient UI and local data storage.",
+  "Features: HTTP requests (GET/POST/PUT/PATCH/DELETE etc.) with params, headers, body (JSON/form/files), auth (Bearer/Basic/API key per version), GraphQL requests (variables), WebSocket, collections and workspaces, environments and variables ({{var}}), request history, saved responses and previews (JSON/XML), tabs for several requests, dark/light theme, collection import/export (Postman/OpenAPI per version support) and collaboration/sync per settings.",
+  "Sparrow App is free (open source, licence in repo), Windows build Sparrow_2.39.0_x64-setup.exe (2.39.0, 15.9 MB, Windows 10/11 x64; macOS/Linux too). Useful for API developers/testers: daily endpoint checks, integration debugging, request samples for the team. Needs internet/API access; admin rights for setup; data is stored locally (export collections as backup); with cloud sync/team sharing keep tokens out of shared collections; English UI."
+ ],
+ "eg": [
+  "Download Sparrow_2.39.0_x64-setup.exe from GitHub releases (sparrowapp-dev/sparrow-app), install and launch Sparrow.",
+  "Create a workspace/collection and a new request: method, URL (e.g. https://api.github.com/repos/sparrowapp-dev/sparrow-app).",
+  "Add Params, Headers, Body and Auth (Bearer/Basic/API key); for GraphQL choose the GraphQL request type and enter the query/variables.",
+  "Press Send — inspect status, time, size, headers and body (JSON/XML preview); save the request to the collection.",
+  "Create an environment with variables ({{baseUrl}}, {{token}}) for different stands and switch between them.",
+  "For WebSocket create a connection, connect and exchange messages; use tabs/saved requests for repeatable scenarios.",
+  "Export collections for backup/team; never store secrets in shared collections; update via releases (features change between versions)."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также macOS/Linux)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "150 МБ (рекомендуется 300 МБ)",
+  "disk": "100 МБ свободного места",
+  "extra": "Интернет/доступ к тестируемым API; права администратора для установки; локальное хранение данных (экспорт коллекций как резервная копия); интерфейс англоязычный",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "150 MB (300 MB recommended)",
+  "diskEn": "100 MB free space",
+  "extraEn": "Internet/API access; admin rights for setup; local data storage (export collections as backup); English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"637": {
+ "s": "Jarvis: приватный локальный ИИ-ассистент для рабочего стола — неограниченные MCP-инструменты, память с самообучением, голосовой ввод (диктовка)",
+ "f": [
+  "Jarvis (isair/jarvis) — бесплатный ИИ-ассистент для рабочего стола с открытым кодом для Windows/macOS/Linux: «A 100% private and local AI assistant for your desktop. Always present, able to jump into conversations. Supports unlimited MCP tools and unlimited memory with self-learning. Free WisprFlow alternative with its dictation support» — ассистент, который живёт на вашем компьютере, всегда под рукой, подключает инструменты через MCP, запоминает предпочтения и умеет диктовать текст голосом.",
+  "Возможности: чат-ассистент с локальной моделью/подключением к вашим провайдерам (по настройкам), «прыжок» в текущий разговор/выделенный текст (быстрый вызов с клавиатуры — по версии), неограниченное подключение MCP-инструментов (файлы, браузер, календарь, почта и т.п. — то, что вы настроите) и долговременная память с самообучением (запоминает факты/предпочтения о вас), диктовка речи (Speech-to-Text) в любое поле ввода — бесплатная альтернатива WisprFlow, а также настраиваемые горячие клавиши и локальное хранение данных.",
+  "Jarvis бесплатен (открытый код, лицензия в репозитории), Windows-сборка Jarvis-Windows-x64.zip (2.10.1, 258 МБ, Windows 10/11 x64, распаковать и запустить; автообновление). Полезен тем, кто хочет приватного ИИ-помощника с инструментами и памятью на своём ПК без подписок на облачные сервисы. Требует настроенную локальную LLM (например, Ollama) или API-ключи провайдеров (по настройкам), микрофон для диктовки, 16 ГБ ОЗУ (рекомендуется) и диск под модели (несколько ГБ), интернет для API/загрузки моделей; права администратора не требуются; ПРИВАТНОСТЬ: при использовании облачных моделей ваши тексты/аудио уходят провайдеру — для полной локальности выбирайте локальные модели; MCP-инструменты дают ассистенту доступ к вашим данным/действиям — подключайте только доверенные; проверяйте ответы ИИ; версия 2.x — проект молодой, возможны недочёты."
+ ],
+ "g": [
+  "Установите локальную LLM (например, Ollama с моделью) или подготовьте API-ключ выбранного провайдера; скачайте Jarvis-Windows-x64.zip со страницы релизов GitHub (isair/jarvis), распакуйте и запустите Jarvis.exe.",
+  "Пройдите первичную настройку: выберите модель/провайдера (локальная или облачная), укажите ключ при необходимости и проверьте, что ассистент отвечает в чате.",
+  "Включите диктовку (Speech-to-Text): в настройках назначьте горячую клавишу; нажмите её в любом приложении, произнесите фразу в микрофон и проверьте вставку текста в активное поле.",
+  "Настройте быстрый вызов ассистента (горячая клавиша «подхватить» выделенный текст/разговор) и проверьте работу в браузере/редакторе.",
+  "Подключите MCP-инструменты (по README): добавьте нужные серверы MCP и проверьте, что ассистент может ими пользоваться (например, прочитать файл/папку); подключайте только доверенные инструменты.",
+  "Проверьте память: сообщите предпочтение («запомни, что…») и убедитесь, что ассистент учитывает его в следующих диалогах; при желании очистите/отредактируйте память в настройках.",
+  "Обновляйтесь через релизы (2.x молодая версия); для полной приватности используйте локальные модели; не давайте ассистенту лишних прав и не подключайте сомнительные MCP-серверы."
+ ],
+ "es": "Jarvis: a private local AI desktop assistant — unlimited MCP tools, self-learning memory, dictation support",
+ "ef": [
+  "Jarvis (isair/jarvis) is a free open-source AI desktop assistant for Windows/macOS/Linux: A 100% private and local AI assistant for your desktop. Always present, able to jump into conversations. Supports unlimited MCP tools and unlimited memory with self-learning. Free WisprFlow alternative with its dictation support — an assistant living on your computer, always at hand, connecting tools via MCP, remembering preferences and dictating text by voice.",
+  "Features: a chat assistant with a local model/your providers (per settings), jumping into the current conversation/selected text (hotkey per version), unlimited MCP tool connections (files, browser, calendar, mail — whatever you configure), long-term self-learning memory (facts/preferences about you), speech-to-text dictation into any input field — a free WisprFlow alternative, configurable hotkeys and local data storage.",
+  "Jarvis is free (open source, licence in repo), Windows build Jarvis-Windows-x64.zip (2.10.1, 258 MB, Windows 10/11 x64, unpack and run; auto-update). Useful for a private AI helper with tools and memory on your PC without cloud subscriptions. Needs a configured local LLM (e.g. Ollama) or provider API keys, a microphone for dictation, 16 GB RAM (recommended), disk for models (several GB), internet for APIs/model downloads; no admin rights; PRIVACY: with cloud models your text/audio goes to the provider — choose local models for full privacy; MCP tools grant access to your data — trusted servers only; verify AI answers; 2.x is young."
+ ],
+ "eg": [
+  "Install a local LLM (e.g. Ollama with a model) or prepare a provider API key; download Jarvis-Windows-x64.zip from GitHub releases (isair/jarvis), unpack and run Jarvis.exe.",
+  "Complete onboarding: pick the model/provider (local or cloud), enter the key if needed and confirm the assistant replies in chat.",
+  "Enable dictation: set the hotkey in settings; press it in any app, speak into the microphone and verify text is inserted into the active field.",
+  "Set up the quick-summon hotkey (grab selected text/conversation) and test in a browser/editor.",
+  "Connect MCP tools (per README): add the MCP servers you need and verify the assistant can use them (e.g. read a folder); trusted tools only.",
+  "Check memory: state a preference («remember that…») and confirm it is used in later chats; clear/edit memory in settings if desired.",
+  "Update via releases (2.x is young); use local models for full privacy; do not give the assistant excess rights and avoid dubious MCP servers."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также macOS/Linux)",
+  "bit": "x64",
+  "cpu": "x86-64 (для локальной LLM — с AVX2, 4+ ядра)",
+  "ram": "8 ГБ (рекомендуется 16 ГБ)",
+  "disk": "600 МБ + 4–10 ГБ под локальные модели",
+  "extra": "Локальная LLM (например, Ollama) или API-ключи провайдеров; микрофон для диктовки; интернет для облачных моделей/загрузки; права администратора не требуются; только доверенные MCP-инструменты",
+  "cpuEn": "x86-64 (AVX2, 4+ cores for a local LLM)",
+  "ramEn": "8 GB (16 GB recommended)",
+  "diskEn": "600 MB + 4–10 GB for local models",
+  "extraEn": "A local LLM (e.g. Ollama) or provider API keys; a microphone for dictation; internet for cloud models/downloads; no admin rights; trusted MCP tools only"
+ },
+ "shot": {"action": "keep"}
+},
+"638": {
+ "s": "smcFanControl: управление вентиляторами Intel Mac через SMC (macOS) — ВНИМАНИЕ: это приложение для macOS, на Windows не запускается",
+ "f": [
+  "smcFanControl (hholtmann/smcFanControl) — бесплатная утилита с открытым кодом (GPL) для macOS: «Control the fans of every Intel Mac to make it run cooler» — она управляет вентиляторами на Intel-маках через системный контроллер SMC: показывает обороты и температуру и позволяет задать минимальную скорость вращения вентиляторов, чтобы компьютер оставался холоднее под нагрузкой.",
+  "Возможности: отображение текущих оборотов вентиляторов и температур датчиков в строке меню, установка минимальной скорости для каждого вентилятора (пресеты «Default», «High», пользовательские), переключение профилей в один клик, настройка запускаемого приложения/режима, а также опция автозапуска при входе в систему. Приложение работает на уровне SMC (System Management Controller) Intel-маков.",
+  "ВАЖНО: smcFanControl — приложение ДЛЯ macOS (архив smcfancontrol_2_6.zip — 1,43 МБ содержит macOS-приложение .app), НЕ для Windows: на Windows оно не устанавливается и не запускается — файл попал в каталог программ для ПК ошибочно. Полезно владельцам Intel-маков (iMac/MacBook/Mac Pro с Intel) для охлаждения; на Apple Silicon (M1–M4) не работает (другой контроллер). Требует macOS и прав администратора (пароль) для изменения скорости вентиляторов; версия 2.6 — старая: на новых версиях macOS может не запускаться (см. репозиторий). Пользователям Windows для управления вентиляторами нужны другие программы (MacsFanControl, FanControl, утилиты производителя ноутбука/ПК); предупреждение: ручное повышение оборотов увеличивает шум и износ, а необоснованное снижение может привести к перегреву — используйте разумные пресеты."
+ ],
+ "g": [
+  "Убедитесь, что у вас Intel Mac (не Apple Silicon) с macOS; на Windows эта программа НЕ работает — используйте приложение для Windows (MacsFanControl/FanControl и др.).",
+  "Скачайте smcfancontrol_2_6.zip со страницы релизов GitHub (hholtmann/smcFanControl) и распакуйте; перетащите SMCFanControl.app в папку «Программы» (Applications).",
+  "Запустите приложение; при первом запуске разрешите доступ (macOS может запросить подтверждение/пароль администратора для доступа к SMC).",
+  "Проверьте показания: в строке меню/окне видны обороты вентиляторов и температуры; сравните со значениями по умолчанию.",
+  "Создайте пресет: например, «Cool» с повышенной минимальной скоростью вентиляторов; переключитесь на него и убедитесь, что обороты выросли (по показаниям).",
+  "Для возврата к штатному поведению выберите пресет «Default» или «Auto» (по версии); не занижайте обороты ниже разумных значений — риск перегрева.",
+  "Включите автозапуск (Preferences → Launch at login) при необходимости; на новых macOS, если приложение не запускается, проверьте совместимость в репозитории и подберите актуальную альтернативу."
+ ],
+ "es": "smcFanControl: Intel Mac fan control via SMC (macOS) — NOTE: this is a macOS app and does not run on Windows",
+ "ef": [
+  "smcFanControl (hholtmann/smcFanControl) is a free open-source (GPL) utility for macOS: Control the fans of every Intel Mac to make it run cooler — it drives the fans on Intel Macs through the SMC (System Management Controller): shows RPM and temperatures and lets you set a minimum fan speed so the machine stays cooler under load.",
+  "Features: current fan RPM and sensor temperatures in the menu bar, minimum speed per fan (Default, High and custom presets), one-click preset switching, an app to launch on preset change and launch at login. It works at the SMC level of Intel Macs.",
+  "IMPORTANT: smcFanControl is a macOS app (smcfancontrol_2_6.zip, 1.43 MB, contains a macOS .app) and NOT for Windows — it will not install or run there; the file was added to the PC catalogue by mistake. Useful for Intel Mac owners (Intel iMac/MacBook/Mac Pro); it does not work on Apple Silicon (M1–M4). Needs macOS and admin rights (password) to change fan speeds; 2.6 is old and may not start on new macOS (see repo). Windows users need other tools (MacsFanControl, FanControl, vendor utilities); warning: higher RPM means noise/wear, unreasonably low RPM can overheat — use sensible presets."
+ ],
+ "eg": [
+  "Make sure you have an Intel Mac (not Apple Silicon) with macOS; on Windows this app does NOT work — use a Windows tool (MacsFanControl/FanControl etc.).",
+  "Download smcfancontrol_2_6.zip from GitHub releases (hholtmann/smcFanControl), unpack and drag SMCFanControl.app into Applications.",
+  "Launch the app; allow access (macOS may ask for the admin password to access the SMC).",
+  "Check readings: fan RPM and temperatures in the menu bar/window; compare with defaults.",
+  "Create a preset, e.g. «Cool» with a higher minimum fan speed; switch to it and confirm higher RPM in the readings.",
+  "Return to stock behaviour with the Default/Auto preset (per version); never set unreasonably low speeds — overheating risk.",
+  "Enable Launch at login (Preferences) if needed; if the app does not start on a new macOS, check the repo and pick a current alternative."
+ ],
+ "spec": {
+  "os": "macOS (Intel Mac); НЕ Windows — на Windows не запускается",
+  "bit": "x64 (Intel Mac)",
+  "cpu": "Intel Mac (не Apple Silicon)",
+  "ram": "32 МБ",
+  "disk": "5 МБ свободного места",
+  "extra": "macOS; пароль администратора для изменения оборотов; Intel Mac с SMC; версия 2.6 старая — на новых macOS может не запускаться; на Windows используйте MacsFanControl/FanControl",
+  "cpuEn": "Intel Mac (not Apple Silicon)",
+  "ramEn": "32 MB",
+  "diskEn": "5 MB free space",
+  "extraEn": "macOS; admin password to change fan speeds; Intel Mac with SMC; 2.6 is old and may fail on new macOS; on Windows use MacsFanControl/FanControl"
+ },
+ "shot": {"action": "keep"}
+},
+"639": {
+ "s": "WinShun: быстрый поиск и лаунчер для Windows — двойной Ctrl, поиск файлов по пиньиню, полнотекстовый поиск Word/Excel/PDF, буфер обмена, плагины, MCP",
+ "f": [
+  "WinShun (LingCore/WinShun) — бесплатный быстрый лаунчер и поиск для Windows с открытым кодом: «WinShun — бесплатный открытый лаунчер быстрого поиска для Windows: двойное нажатие Ctrl — и мгновенный поиск файлов (в т.ч. по пиньиню), полнотекстовый поиск Word/Excel/PDF, история буфера обмена (замена Win+V), поиск по диалогам и панели задач, плагины и ИИ-помощник MCP» — по двойному нажатию Ctrl открывается строка поиска: мгновенный поиск файлов (в т.ч. по пиньиню), полнотекстовый поиск по документам Word/Excel/PDF, история буфера обмена (замена Win+V), поиск по открытым диалогам/окнам и панели задач, плагины и ИИ-помощник через MCP.",
+  "Возможности: индексация файлов и мгновенный поиск по имени (поддержка пиньиня — удобно для китайских имён, обычные имена/расширения тоже ищутся), полнотекстовый поиск внутри Word/Excel/PDF/TXT (по индексу), история буфера обмена с поиском и вставкой, поиск/переключение окон и элементов диалогов, плагины (расширения — по README), ИИ-ассистент с MCP-инструментами, настраиваемые горячие клавиши и темы.",
+  "WinShun бесплатен (открытый код, лицензия в репозитории), Windows-сборка WinShun-0.99.28-x64-offline-setup.exe (0.99.28, 77,7 МБ, офлайн-установщик, Windows 10/11 x64). Полезен пользователям, которым нужна быстрая «командная строка» поверх рабочего стола (аналог uTools/Listary/PowerToys Run): запуск программ, поиск файлов и документов, буфер обмена. Требует первичной индексации дисков (занимает место/время — настройте папки/исключения), прав администратора для установки; интерфейс преимущественно на китайском (английский — по README/версии); ИИ-функции требуют API-ключ/локальную модель (по настройке); версия 0.99.x — предрелизная; ПРИВАТНОСТЬ: индекс и история буфера хранятся локально — очищайте буфер перед передачей ПК; не добавляйте в индексацию конфиденциальные папки без необходимости."
+ ],
+ "g": [
+  "Скачайте WinShun-0.99.28-x64-offline-setup.exe со страницы релизов GitHub (LingCore/WinShun) и установите (права администратора); запустите WinShun.",
+  "Дождитесь первичной индексации или настройте её: в настройках укажите диски/папки для индексации и исключения (например, node_modules, кэши, личные документы — по желанию).",
+  "Нажмите дважды Ctrl — появится строка поиска; начните вводить имя файла/программы (можно пиньинем для китайских имён) и нажмите Enter для открытия.",
+  "Проверьте полнотекстовый поиск: введите слово из документа Word/Excel/PDF — WinShun найдёт файлы по содержимому (по мере индексации).",
+  "Включите историю буфера обмена в настройках и проверьте: скопируйте несколько фрагментов, откройте историю (горячая клавиша/двойной Ctrl) и вставьте нужный.",
+  "При желании настройте ИИ-помощника/MCP (введите API-ключ или локальную модель по README) и плагины; проверьте, что инструменты отвечают.",
+  "Очищайте историю буфера и при необходимости переиндексируйте (после массовых изменений файлов); обновляйтесь через релизы (0.99.x — предрелиз); интерфейс может быть на китайском — ориентируйтесь на README."
+ ],
+ "es": "WinShun: a fast Windows search launcher — double Ctrl, pinyin file search, full-text Word/Excel/PDF search, clipboard history, plugins, MCP",
+ "ef": [
+  "WinShun (LingCore/WinShun) is a free open-source fast launcher and search for Windows: a free open-source Windows quick search launcher — double-press Ctrl and get instant file search (including pinyin), full-text search in Word/Excel/PDF, clipboard history (a Win+V replacement), dialog/taskbar search, plugins and an AI assistant via MCP.",
+  "Features: file indexing and instant name search (pinyin support for Chinese names; regular names/extensions too), full-text search inside Word/Excel/PDF/TXT (by index), searchable clipboard history, window/dialog element search and switching, plugins (per README), an AI assistant with MCP tools, configurable hotkeys and themes.",
+  "WinShun is free (open source, licence in repo), Windows build WinShun-0.99.28-x64-offline-setup.exe (0.99.28, 77.7 MB offline installer, Windows 10/11 x64). Useful for a quick command bar over the desktop (uTools/Listary/PowerToys Run-like): launch apps, find files and documents, clipboard. Needs initial indexing (time/space — set folders/exclusions), admin rights for setup; UI mostly Chinese (English per README/version); AI features need an API key/local model; 0.99.x is pre-release; PRIVACY: index and clipboard history are local — clear the clipboard before handing over the PC; keep confidential folders out of the index if not needed."
+ ],
+ "eg": [
+  "Download WinShun-0.99.28-x64-offline-setup.exe from GitHub releases (LingCore/WinShun), install (admin rights) and launch WinShun.",
+  "Wait for initial indexing or configure it: set drives/folders and exclusions in settings (e.g. node_modules, caches, private docs).",
+  "Press Ctrl twice to open the search bar; type a file/app name (pinyin works for Chinese names) and press Enter to open.",
+  "Test full-text search: type a word from a Word/Excel/PDF document — matches appear as the index builds.",
+  "Enable clipboard history in settings: copy a few items, open history (hotkey/double Ctrl) and paste the needed one.",
+  "Optionally configure the AI assistant/MCP (API key or local model per README) and plugins; verify the tools respond.",
+  "Clear clipboard history and reindex after mass file changes if needed; update via releases (0.99.x is pre-release); UI may be Chinese — follow the README."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "300 МБ (рекомендуется 512 МБ; индексация — больше)",
+  "disk": "300 МБ + место под индекс",
+  "extra": "Права администратора для установки; время/место на первичную индексацию; интерфейс преимущественно китайский; API-ключ/локальная модель для ИИ-функций (по желанию); версия 0.99.x — предрелизная",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "300 MB (512 MB recommended; more while indexing)",
+  "diskEn": "300 MB + index space",
+  "extraEn": "Admin rights for setup; time/space for initial indexing; UI mostly Chinese; API key/local model for AI features (optional); 0.99.x is pre-release"
+ },
+ "shot": {"action": "keep"}
+},
+"640": {
+ "s": "Windows Update Disabler: лёгкий пакетный скрипт для отключения/включения обновлений Windows — осторожно: снижает безопасность системы",
+ "f": [
+  "Windows Update Disabler (tsgrgo/windows-update-disabler) — бесплатный набор скриптов с открытым кодом: «Disable/Enable Windows update with a lightweight batch tool» — лёгкий пакетный инструмент (.bat-скрипты) для отключения или повторного включения службы обновлений Windows: отключает службы/задачи/политики Windows Update (в т.ч. UsoSvc/WaaSMedic, планировщик задач, параметры реестра), чтобы Windows не скачивала и не ставила обновления; в комплекте есть обратный скрипт включения.",
+  "Что делает: отключает службы Windows Update (wuauserv), Update Orchestrator (UsoSvc), Windows Update Medic Service (WaaSMedicSvc — через правку прав/реестра), задачи обновления в Планировщике, а также меняет политики/ключи реестра (отключение автообновлений/драйверов — по выбранному скрипту); скрипт enable возвращает службы и настройки к штатному состоянию (обновления снова устанавливаются). Проект простой и прозрачный — скрипты можно открыть и прочитать.",
+  "Windows Update Disabler бесплатен (открытый код, лицензия в репозитории), файл windows-update-disabler-main.zip (2.0.0, 361 КБ, Windows 10/11). Полезен только в особых случаях: тестовые/изолированные стенды, автоматизированные системы/киоски, где обновления должны быть жёстко заморожены на время, или для отладки проблем с обновлениями. ВАЖНО и СЕРЬЁЗНО: отключение обновлений лишает систему исправлений безопасности и уязвимостей — НЕ рекомендуется обычным пользователям и на рабочих машинах; после «разморозки» обязательно установите накопленные обновления; часть компонентов может обновляться в обход (Store/Defender) — защита неполная; требует прав администратора (запуск скриптов от имени администратора), интернет не требуется; перед запуском создайте точку восстановления; антивирус может предупредить о правке системных служб; используйте на свой риск и только на своих устройствах."
+ ],
+ "g": [
+  "Создайте точку восстановления системы (Система → Защита системы → Создать). Скачайте windows-update-disabler-main.zip со страницы релизов GitHub (tsgrgo/windows-update-disabler) и распакуйте.",
+  "Откройте папку и прочитайте скрипты (.bat/.cmd) и README — убедитесь, что понимаете действия; выберите нужный (disable для отключения, enable для включения).",
+  "Запустите нужный скрипт от имени администратора: правый клик → «Запуск от имени администратора» (или из командной строки, открытой от администратора).",
+  "Дождитесь завершения и перезагрузите ПК (если требуется); проверьте: Параметры → Центр обновления Windows — обновления не ищутся/служба wuauserv остановлена (services.msc).",
+  "Помните, что система без обновлений безопасности уязвима: ограничьте период «заморозки» и не выходите с такой машиной в интернет без нужды.",
+  "Для возврата запустите скрипт включения (enable) от администратора, перезагрузитесь и проверьте, что обновления снова устанавливаются (Параметры → Центр обновления → Проверить наличие обновлений).",
+  "После включения установите все накопленные обновления; при ошибках используйте точку восстановления; используйте инструмент только на своих тестовых/специализированных системах."
+ ],
+ "es": "Windows Update Disabler: a lightweight batch tool to disable/enable Windows Update — warning: it lowers system security",
+ "ef": [
+  "Windows Update Disabler (tsgrgo/windows-update-disabler) is a free open-source batch script set: Disable/Enable Windows update with a lightweight batch tool — lightweight .bat scripts to turn Windows Update off or on: they disable services/tasks/policies of Windows Update (wuauserv, UsoSvc/WaaSMedic, scheduler tasks, registry values) so Windows does not download or install updates; an enable script is included.",
+  "What it does: disables Windows Update (wuauserv), Update Orchestrator (UsoSvc), Windows Update Medic Service (WaaSMedicSvc via ACL/registry), update tasks in Task Scheduler, and changes policies/registry keys (auto-updates/drivers per script); the enable script restores services and settings so updates install again. Simple and transparent — the scripts can be opened and read.",
+  "It is free (open source, licence in repo), file windows-update-disabler-main.zip (2.0.0, 361 KB, Windows 10/11). Useful only in special cases: test/isolated stands, kiosks/automation where updates must be frozen, or troubleshooting. IMPORTANT: disabling updates removes security fixes — NOT recommended for regular users or work machines; after unfreezing install all pending updates; some components may still update (Store/Defender) — protection is incomplete; needs admin rights (run scripts as administrator), no internet; make a restore point first; antivirus may warn; use at your own risk on your own devices only."
+ ],
+ "eg": [
+  "Create a restore point (System → System Protection → Create). Download windows-update-disabler-main.zip from GitHub releases (tsgrgo/windows-update-disabler) and unpack.",
+  "Read the scripts (.bat/.cmd) and README to understand the actions; choose the needed one (disable to turn off, enable to turn on).",
+  "Run the script as administrator: right-click → Run as administrator (or from an elevated command prompt).",
+  "Wait for completion and reboot if required; verify: Settings → Windows Update — updates are not checked and wuauserv is stopped (services.msc).",
+  "Remember an unpatched system is vulnerable: keep the freeze short and avoid using it on the internet unnecessarily.",
+  "To restore run the enable script as administrator, reboot and verify updates install again (Settings → Windows Update → Check for updates).",
+  "After re-enabling install all pending updates; on errors use the restore point; use the tool only on your own test/specialised systems."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "16 МБ",
+  "disk": "2 МБ свободного места",
+  "extra": "Права администратора (запуск скриптов от имени администратора); точка восстановления; интернет не требуется; отключение обновлений снижает безопасность — только для тестовых/специальных систем",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "16 MB",
+  "diskEn": "2 MB free space",
+  "extraEn": "Admin rights (run scripts as administrator); restore point; no internet needed; disabling updates lowers security — test/special systems only"
+ },
+ "shot": {"action": "keep"}
+},
+"641": {
+ "s": "Sheprd: нативное приложение для параллельной работы ИИ-агентов (Claude Code, Codex) — отдельные git worktree, обзор изменений, чаты и терминалы на телефоне",
+ "f": [
+  "Sheprd (sheprd-labs/sheprd) — бесплатное приложение с открытым кодом (Rust + GPUI) для macOS/Linux/Windows: «Native client for Herdr… View terminal sessions, workspaces, Git worktrees, and agent activity through your local Herdr daemon» — нативное приложение для запуска кодинг-агентов бок о бок, локально или на удалённых машинах: «Give Claude Code and Codex separate Git worktrees, see who needs an answer, and review their changes without leaving the app. Pick up the same chats and terminals on your phone».",
+  "Возможности: запуск Claude Code и Codex в отдельных git worktree (каждый агент в своей ветке — изменения не конфликтуют), список проектов/хостов/сессий с индикацией «кто ждёт ответа» и уведомлениями, просмотр изменений и ревью без выхода из приложения, терминалы и чаты (продолжить на телефоне — по версии), работа с несколькими удалёнными хостами через локальный демон Herdr, режим демо без аккаунта (Help → Try the Demo или sheprd --demo --preset warrior) и CLI.",
+  "Sheprd бесплатен (открытый код, лицензия в репозитории), Windows-установщик Sheprd-20261220.350-x86_64-pc-windows-msvc-setup.exe (сборка от 20.12.2026, 151 МБ, Windows 10/11 x64; также macOS/Linux). Полезен разработчикам, которые ведут несколько задач с ИИ-агентами одновременно: Sheprd упорядочивает worktree, сессии и ревью. Требует установленных Claude Code/Codex (или других используемых агентов) с вашими подписками/ключами, Git, доступа к Herdr-демону (локальному или на удалённых хостах — по README), интернет/API провайдеров; права администратора для установки; проект молодой (сборки частые, 2026 г.) — возможны ошибки; БЕЗОПАСНОСТЬ: агенты меняют код и выполняют команды — ревьюйте изменения перед слиянием, не давайте доступа посторонним к сессиям/хостам, используйте сильные ключи/SSH; демо-режим безопасен для знакомства (без подключения к вашим данным)."
+ ],
+ "g": [
+  "Скачайте Sheprd-20261220.350-x86_64-pc-windows-msvc-setup.exe со страницы релизов GitHub (sheprd-labs/sheprd) и установите; запустите Sheprd.",
+  "Для знакомства включите демо: Help → Try the Demo (или в терминале sheprd --demo --preset warrior) — увидите пример с несколькими хостами и агентами; выход из демо не затрагивает ваши сессии.",
+  "Подключите реальное окружение: установите/проверьте Herdr-демон и Git, добавьте проект (репозиторий) и при необходимости удалённые хосты (SSH — по README).",
+  "Создайте задачу для агента: выберите проект и агента (Claude Code/Codex), укажите задачу — Sheprd выделит агенту отдельный git worktree и откроет сессию/терминал.",
+  "Запустите второй-третий агент на другие задачи параллельно; следите за списком «кто ждёт ответа» и отвечайте в соответствующем чате/терминале.",
+  "По завершении откройте обзор изменений (diff) и сделайте ревью в приложении; при необходимости попросите агента доработать, затем слейте ветку/создайте PR вручную.",
+  "Проверьте, что сессии/чаты доступны с телефона (по README); обновляйтесь через релизы (проект молодой); не давайте посторонним доступ к хостам и ключам."
+ ],
+ "es": "Sheprd: a native app for running AI agents side by side (Claude Code, Codex) — separate git worktrees, change review, chats and terminals on your phone",
+ "ef": [
+  "Sheprd (sheprd-labs/sheprd) is a free open-source app (Rust + GPUI) for macOS/Linux/Windows: a native client for Herdr — view terminal sessions, workspaces, Git worktrees, and agent activity through your local Herdr daemon — a native app for running coding agents side by side, locally or on remote machines: give Claude Code and Codex separate Git worktrees, see who needs an answer, and review their changes without leaving the app. Pick up the same chats and terminals on your phone.",
+  "Features: running Claude Code and Codex in separate git worktrees (no conflicts), a list of projects/hosts/sessions with «who needs an answer» indicators and notifications, change review inside the app, terminals and chats (continue on your phone per version), multiple remote hosts via the local Herdr daemon, a demo mode without an account (Help → Try the Demo or sheprd --demo --preset warrior) and a CLI.",
+  "Sheprd is free (open source, licence in repo), Windows installer Sheprd-20261220.350-x86_64-pc-windows-msvc-setup.exe (build 2026-12-20, 151 MB, Windows 10/11 x64; macOS/Linux too). Useful for developers running several agent tasks at once. Needs installed Claude Code/Codex with your subscriptions/keys, Git, access to the Herdr daemon (local or remote per README), internet/LLM APIs; admin rights for setup; young project (2026 builds) — bugs possible; SECURITY: agents edit code and run commands — review before merging, never share sessions/hosts, use strong keys/SSH; demo mode is safe to explore."
+ ],
+ "eg": [
+  "Download Sheprd-20261220.350-x86_64-pc-windows-msvc-setup.exe from GitHub releases (sheprd-labs/sheprd), install and launch Sheprd.",
+  "For a tour enable the demo: Help → Try the Demo (or sheprd --demo --preset warrior in a terminal) — a multi-host, multi-agent sample; exiting demo leaves your sessions untouched.",
+  "Connect the real environment: make sure the Herdr daemon and Git are set up, add a project (repo) and remote hosts if needed (SSH per README).",
+  "Create an agent task: pick a project and an agent (Claude Code/Codex), describe the task — Sheprd gives the agent its own git worktree and opens a session/terminal.",
+  "Start a second/third agent on other tasks; watch the «who needs an answer» list and reply in the right chat/terminal.",
+  "When done open the change review (diff) in the app; ask the agent for fixes if needed, then merge the branch/create a PR manually.",
+  "Check phone access to chats/terminals (per README); update via releases (young project); never share host access or keys."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также macOS/Linux)",
+  "bit": "x64",
+  "cpu": "x86-64 (4+ ядра рекомендуется)",
+  "ram": "1 ГБ (рекомендуется 2 ГБ+)",
+  "disk": "500 МБ + репозитории",
+  "extra": "Установленные Claude Code/Codex и ваши подписки/ключи; Git; Herdr-демон (локально/удалённо — по README); интернет/API провайдеров; права администратора для установки; проект молодой",
+  "cpuEn": "x86-64 (4+ cores recommended)",
+  "ramEn": "1 GB (2 GB+ recommended)",
+  "diskEn": "500 MB + repositories",
+  "extraEn": "Installed Claude Code/Codex and your subscriptions/keys; Git; Herdr daemon (local/remote per README); internet/LLM APIs; admin rights for setup; young project"
+ },
+ "shot": {"action": "keep"}
+},
+"642": {
+ "s": "WiiUDownloader: кроссплатформенный загрузчик Wii U (NUS) — скачивание тайтлов с официального CDN Nintendo без ключей, альтернатива Wii U USB Helper",
+ "f": [
+  "WiiUDownloader (Xpl0itU/WiiUDownloader) — бесплатная программа с открытым кодом для Windows/macOS/Linux: «Cross-platform Wii U NUS downloader for Windows, macOS & Linux. No title keys needed. Alternative to Wii U USB Helper» — она скачивает игры и обновления Wii U из официального NUS-CDN Nintendo (файлы .h3/.app/.tmd и т.п.), не требуя title keys, — как Wii U USB Helper, но кроссплатформенно и с открытым кодом.",
+  "Возможности: поиск тайтлов по имени и выбор из списка (игры/обновления/DLC — по версии), скачивание содержимого из NUS (Wii U) с выбором папки назначения, распаковка/декодирование в структуру, понятную эмулятору Cemu (после расшифровки ключами вашей консоли — титульные ключи всё же нужны для запуска в эмуляторе, программа лишь скачивает зашифрованные данные; для установки на консоль используется WUP-формат — по README), отображение размера/прогресса и очереди, а также настройки региона/языка и проверка целостности скачанного.",
+  "WiiUDownloader бесплатна (открытый код, лицензия в репозитории), Windows-сборка WiiUDownloader-Windows.zip (3.5, 60,5 МБ, Windows 10/11 x64, распаковать и запустить). Полезна владельцам Wii U и пользователям Cemu, которые хотят скачать свои игры и обновления с официального CDN Nintendo в удобном виде. Требует интернет (CDN Nintendo), достаточно места на диске (игры Wii U — от 1 до 20+ ГБ), права администратора не требуются (портативно); ЮРИДИЧЕСКОЕ ПРЕДУПРЕЖДЕНИЕ: скачивайте только те игры, которые у вас есть на законном носителе (или свободный контент), и не распространяйте скачанное — это охраняемые авторским правом произведения Nintendo; инструмент не обходит защиту (файлы остаются зашифрованными), для запуска в Cemu нужны ключи вашей собственной консоли; обновляйтесь через релизы."
+ ],
+ "g": [
+  "Скачайте WiiUDownloader-Windows.zip со страницы релизов GitHub (Xpl0itU/WiiUDownloader), распакуйте и запустите WiiUDownloader.exe.",
+  "Проверьте настройки: папка назначения для скачивания (на диске должно хватать места — от 1 до 20+ ГБ на игру) и регион/язык, если доступно.",
+  "Найдите нужную игру: введите название в поиске и выберите тайтл из списка (проверьте регион и тип — игра/обновление/DLC).",
+  "Выберите компоненты для загрузки (базовая игра, обновление, DLC — по списку) и запустите скачивание; следите за прогрессом/скоростью.",
+  "Дождитесь завершения и проверьте целостность/структуру папок: файлы должны находиться в папке титула (NUS-формат).",
+  "Для Cemu: распакуйте/декодируйте содержимое (по README — с ключами вашей собственной консоли) и добавьте игру в Cemu; для установки на консоль используйте WUP-формат (см. README).",
+  "Не распространяйте скачанный контент; скачивайте только легально принадлежащие вам игры; обновляйтесь через релизы."
+ ],
+ "es": "WiiUDownloader: a cross-platform Wii U (NUS) downloader — pulls titles from Nintendo's official CDN without keys, an alternative to Wii U USB Helper",
+ "ef": [
+  "WiiUDownloader (Xpl0itU/WiiUDownloader) is a free open-source app for Windows/macOS/Linux: a cross-platform Wii U NUS downloader for Windows, macOS & Linux. No title keys needed. Alternative to Wii U USB Helper — it downloads Wii U games and updates from Nintendo's official NUS CDN (.h3/.app/.tmd etc.) without title keys, like Wii U USB Helper but cross-platform and open source.",
+  "Features: title search and selection (games/updates/DLC per version), NUS download with a chosen destination folder, unpacking/decoding into a Cemu-friendly layout (after decrypting with your console's keys — title keys are still needed to run in an emulator; the tool downloads encrypted data; WUP format for console install per README), size/progress/queue display and region/language settings.",
+  "It is free (open source, licence in repo), Windows build WiiUDownloader-Windows.zip (3.5, 60.5 MB, Windows 10/11 x64, unpack and run). Useful for Wii U/cemu owners wanting their games and updates from the official Nintendo CDN. Needs internet (Nintendo CDN), disk space (Wii U games: 1–20+ GB), no admin rights (portable); LEGAL WARNING: download only games you legally own (or free content) and never redistribute — Nintendo's copyrighted works; the tool does not bypass protection (files stay encrypted) and Cemu needs your own console keys; update via releases."
+ ],
+ "eg": [
+  "Download WiiUDownloader-Windows.zip from GitHub releases (Xpl0itU/WiiUDownloader), unpack and run WiiUDownloader.exe.",
+  "Check settings: destination folder (needs 1–20+ GB per game) and region/language if available.",
+  "Find a game: type the title in the search and pick it (check region and type — game/update/DLC).",
+  "Select the components (base game, update, DLC per list) and start the download; watch progress/speed.",
+  "When finished verify integrity/folder layout: files live in the title folder (NUS format).",
+  "For Cemu unpack/decode the content (per README, with your own console keys) and add the game to Cemu; for console install use WUP format (see README).",
+  "Never redistribute downloaded content; download only games you legally own; update via releases."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также macOS/Linux)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (рекомендуется 512 МБ)",
+  "disk": "100 МБ + 1–20+ ГБ на игры",
+  "extra": "Интернет (CDN Nintendo); место на диске под игры; права администратора не требуются (портативно); скачивать только легально принадлежащие игры; для Cemu — ключи своей консоли",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (512 MB recommended)",
+  "diskEn": "100 MB + 1–20+ GB for games",
+  "extraEn": "Internet (Nintendo CDN); disk space for games; no admin rights (portable); download only legally owned games; own console keys for Cemu"
+ },
+ "shot": {"action": "keep"}
+},
+"643": {
+ "s": "ReHex: hex-редактор для реверс-инжиниринга — битовое редактирование, визуализация данных, декодирование, скрипты (Lua/Python), сравнение",
+ "f": [
+  "ReHex (solemnwarning/rehex) — бесплатный продвинутый hex-редактор с открытым кодом (GPL-3.0) для Windows/Linux/macOS: «Reverse Engineers' Hex Editor» — инструмент для реверс-инжиниринга и анализа бинарных файлов: не просто просмотр байтов, а работа с битами, визуализация структур данных, декодирование, сравнение и автоматизация скриптами.",
+  "Возможности: редактирование на уровне битов (Bit edit — менять отдельные биты в байте), встроенные визуализации (растровые изображения/спрайты — bitmap visualiser, разбор структур и др. (по версии: Bitmap, панели структур, сводки)), декодирование и кодирование данных в разных представлениях (числа, даты, базовые типы, цветовые модели — по версии), поиск/замена (байты/строки/маски), закладки и комментарии к смещениям, сравнение файлов (дифф), а также плагины/скрипты на Lua и Python (свои проверки/декодеры/правки — см. документацию), поддержка больших файлов и многодокументный интерфейс.",
+  "ReHex бесплатен (GPL-3.0), Windows-сборки rehex-0.65.0-win-setup.exe (0.65.0, установщик x64) и rehex-0.65.0-win-x86.zip (портативная 32-битная). Полезен реверс-инженерам, разработчикам проприетарных форматов, аналитикам безопасности и энтузиастам модов: разбор файлов, правка бинарных данных, поиск сигнатур, визуализация ресурсов. Требует Windows 10/11 (x64/x86), прав администратора для установки (портативно — не требуются); интерфейс англоязычный; при правке бинарных файлов ВСЕГДА делайте резервную копию (ошибка в смещении ломает файл); используйте только на своих файлах или в рамках авторизованного анализа (не обходите защиту чужих программ/лицензий — это может нарушать закон); документация и примеры скриптов — в репозитории."
+ ],
+ "g": [
+  "Скачайте rehex-0.65.0-win-setup.exe (или rehex-0.65.0-win-x86.zip) со страницы релизов GitHub (solemnwarning/rehex), установите/распакуйте и запустите ReHex.",
+  "Откройте файл (File → Open); сделайте копию файла заранее — редактирование бинарных данных необратимо без бэкапа.",
+  "Освойте навигацию: перейдите к смещению (Go to), включите hex-вид и представление данных (Bytes/Decoded/Structures — по панелям внизу/справа); проверьте отображение байтов и столбцов.",
+  "Попробуйте поиск/замену (Ctrl+F): байтовая последовательность или текст; проверьте найденные смещения и закладки/комментарии.",
+  "Откройте визуализацию (Decode/Visualisers): например, просмотр данных как изображения/структуры (Bitmap/структуры — по версии), чтобы понять формат.",
+  "Правка: измените нужные байты/биты (Bit edit), проверьте результат; при необходимости используйте сравнение с оригиналом (Diff) — увидите отличия.",
+  "Для автоматизации подключите скрипт на Lua/Python (примеры в репозитории) — свои декодеры/проверки; сохраните файл под новым именем; обновляйтесь через релизы."
+ ],
+ "es": "ReHex: a reverse engineers' hex editor — bit-level editing, data visualisation, decoding, Lua/Python scripts, diff",
+ "ef": [
+  "ReHex (solemnwarning/rehex) is a free advanced open-source (GPL-3.0) hex editor for Windows/Linux/macOS: Reverse Engineers' Hex Editor — a reverse-engineering and binary analysis tool: not just viewing bytes but bit-level work, data structure visualisation, decoding, diff and script automation.",
+  "Features: bit-level editing (flip individual bits in a byte), built-in visualisers (bitmap images/sprites, structure parsing, per version), decoding/encoding in multiple representations (numbers, dates, colour models per version), search/replace (bytes/strings/masks), bookmarks and comments at offsets, file diff, and Lua and Python scripting/plugins (custom checks/decoders/edits — see docs), large file support and a multi-document UI.",
+  "ReHex is free (GPL-3.0), Windows builds rehex-0.65.0-win-setup.exe (0.65.0, x64 installer) and rehex-0.65.0-win-x86.zip (portable 32-bit). Useful for reverse engineers, proprietary format developers, security analysts and modders: file parsing, binary edits, signature search, resource visualisation. Needs Windows 10/11 (x64/x86), admin for setup (portable — none); English UI; ALWAYS back up binaries before editing (a wrong offset breaks a file); use only on your own files or in authorised analysis (never to bypass others' protection/licences); docs and script examples in the repo."
+ ],
+ "eg": [
+  "Download rehex-0.65.0-win-setup.exe (or rehex-0.65.0-win-x86.zip) from GitHub releases (solemnwarning/rehex), install/unpack and launch ReHex.",
+  "Open a file (File → Open); make a copy beforehand — binary edits are irreversible without a backup.",
+  "Learn navigation: Go to offset, switch hex view and data representation (Bytes/Decoded/Structures — per panels); check byte rendering.",
+  "Try search/replace (Ctrl+F): a byte sequence or text; inspect found offsets, add bookmarks/comments.",
+  "Open visualisers (Decode/Visualisers): e.g. view data as an image/structure (per version) to understand the format.",
+  "Edit: change the bytes/bits (Bit edit) and check the result; use Diff against the original to see changes.",
+  "For automation add a Lua/Python script (examples in the repo) — custom decoders/checks; save under a new name; update via releases."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64/x86; также Linux/macOS)",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "150 МБ (большие файлы — больше)",
+  "disk": "60 МБ свободного места",
+  "extra": "Права администратора для установки (портативно — не требуются); резервная копия файла перед правкой; интерфейс англоязычный; интернет не требуется; только свои файлы или авторизованный анализ",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "150 MB (more for large files)",
+  "diskEn": "60 MB free space",
+  "extraEn": "Admin rights for setup (portable — none); back up the file before editing; English UI; no internet needed; own files or authorised analysis only"
+ },
+ "shot": {"action": "keep"}
+},
+"644": {
+ "s": "MarkFlowy: лёгкий локальный Markdown-редактор (Tauri) — WYSIWYG и исходный режим, вкладки, офлайн-установщик, ИИ-помощник по желанию",
+ "f": [
+  "MarkFlowy (drl990114/MarkFlowy) — бесплатный редактор Markdown и текста с открытым кодом для Windows/macOS/Linux: «A high-performance, local-first Markdown editor and general-purpose text editor for Windows, macOS, and Linux, with WYSIWYG and Markdown source editing» — быстрый лёгкий редактор (Tauri, без тяжёлого Electron), работающий с обычными файлами на диске (local-first: без облачной привязки).",
+  "Возможности: режимы редактирования WYSIWYG (как в текстовом редакторе — сразу с форматированием) и исходник Markdown с подсветкой, дерево файлов/папок и вкладки, поиск/замена, настройки шрифтов/темы (тёмная/светлая), подсветка кода, таблицы/списки/чек-листы, экспорт (HTML/PDF — по версии), история/статистика слов, а также ИИ-помощник (по настройке — со своим API-ключом; отключается) и расширяемость (по версии).",
+  "MarkFlowy бесплатен (открытый код, лицензия в репозитории), Windows-сборка MarkFlowy_v1.5.2_offline_installer_x64-setup.exe (1.5.2, 309 МБ, офлайн-установщик, Windows 10/11 x64; также macOS/Linux). Полезен тем, кто пишет документацию, заметки и статьи в Markdown и ценит быстрый редактор с WYSIWYG без подписок. Требует Windows 10/11 x64 (WebView2 присутствует в системе), права администратора для установки; интернет не требуется для основной работы (офлайн-установщик; ИИ-помощник — только при подключении); данные — ваши файлы .md на диске (делайте обычные резервные копии/используйте Git); при работе с ИИ-помощником не отправляйте в облако конфиденциальные тексты; проект активно развивается (1.5.x) — обновляйтесь через релизы."
+ ],
+ "g": [
+  "Скачайте MarkFlowy_v1.5.2_offline_installer_x64-setup.exe со страницы релизов GitHub (drl990114/MarkFlowy) и установите; запустите MarkFlowy.",
+  "Откройте папку с заметками или отдельный файл .md (File → Open folder/Open file) — дерево файлов появится слева.",
+  "Создайте новый документ и наберите текст; переключите режим WYSIWYG/исходник (кнопка/горячая клавиша) и оцените отображение заголовков, списков, кода и таблиц.",
+  "Проверьте вкладки и автосохранение: измените документ, закройте и снова откройте — изменения должны сохраниться (сохраняйте Ctrl+S для контроля).",
+  "Настройте внешний вид (тема, шрифт, размер) и горячие клавиши в настройках; при необходимости подключите ИИ-помощника (свой API-ключ) — или оставьте его отключённым.",
+  "Попробуйте экспорт документа (HTML/PDF — по версии) и поиск по файлам/папке; при работе с большими папками используйте фильтры/исключения.",
+  "Обновляйтесь через релизы; храните заметки в Git/облачном диске для резервных копий; не отправляйте конфиденциальные тексты в облачный ИИ."
+ ],
+ "es": "MarkFlowy: a light local Markdown editor (Tauri) — WYSIWYG and source modes, tabs, offline installer, optional AI assistant",
+ "ef": [
+  "MarkFlowy (drl990114/MarkFlowy) is a free open-source Markdown and text editor for Windows/macOS/Linux: a high-performance, local-first Markdown editor and general-purpose text editor for Windows, macOS, and Linux, with WYSIWYG and Markdown source editing — a fast light editor (Tauri, not heavy Electron) that works with plain files on disk (local-first, no cloud lock-in).",
+  "Features: WYSIWYG editing (formatted as you type) and Markdown source with highlighting, a file tree and tabs, search/replace, fonts/themes (dark/light), code highlighting, tables/lists/checklists, export (HTML/PDF per version), word statistics and an AI assistant (optional, your own API key, can be disabled) and extensibility per version.",
+  "MarkFlowy is free (open source, licence in repo), Windows build MarkFlowy_v1.5.2_offline_installer_x64-setup.exe (1.5.2, 309 MB offline installer, Windows 10/11 x64; macOS/Linux too). Useful for docs, notes and articles in Markdown with a fast WYSIWYG editor and no subscription. Needs Windows 10/11 x64 (WebView2 present in the OS), admin rights for setup; no internet for core work (offline installer; AI assistant only if connected); data are your .md files on disk (keep ordinary backups/use Git); do not send confidential texts to the cloud AI; actively developed (1.5.x) — update via releases."
+ ],
+ "eg": [
+  "Download MarkFlowy_v1.5.2_offline_installer_x64-setup.exe from GitHub releases (drl990114/MarkFlowy), install and launch MarkFlowy.",
+  "Open a notes folder or a single .md file (File → Open folder/Open file) — the file tree appears on the left.",
+  "Create a new document and type; toggle WYSIWYG/source mode (button/hotkey) and check headings, lists, code and tables.",
+  "Check tabs and autosave: edit, close and reopen — changes persist (Ctrl+S to be sure).",
+  "Set appearance (theme/font/size) and hotkeys in settings; optionally enable the AI assistant (own API key) or keep it off.",
+  "Try document export (HTML/PDF per version) and folder search; use filters/exclusions for big folders.",
+  "Update via releases; keep notes in Git/cloud drive for backups; never send confidential texts to cloud AI."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также macOS/Linux)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "150 МБ (рекомендуется 300 МБ)",
+  "disk": "500 МБ свободного места",
+  "extra": "WebView2 (есть в Windows 10/11); права администратора для установки; интернет не требуется (кроме ИИ-помощника); резервные копии/Git для заметок",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "150 MB (300 MB recommended)",
+  "diskEn": "500 MB free space",
+  "extraEn": "WebView2 (in Windows 10/11); admin rights for setup; no internet needed (except the AI assistant); backups/Git for notes"
+ },
+ "shot": {"action": "keep"}
+},
+"645": {
+ "s": "Navop: нативное рабочее пространство для баз данных, серверов и ИИ (Rust + GPUI) — MySQL/PostgreSQL/Redis/MongoDB, SSH/SFTP, терминалы, RDP в одном окне",
+ "f": [
+  "Navop (feigeCode/navop) — бесплатное нативное приложение с открытым кодом для Windows/macOS/Linux: «Native desktop workspace for databases, servers, and AI — built with Rust and GPUI. No WebView, no Electron. MySQL, PostgreSQL, Redis, MongoDB, SSH/SFTP, terminals, remote desktop, and AI agents in one window. Focused Navop Shell and Navop Data editions available» — единое окно для работы с базами данных, серверами и ИИ-агентами, без WebView/Electron, с молниеносным запуском.",
+  "Возможности: редакции Navop Shell (серверы/терминалы/SSH) и Navop Data (базы данных) — в одном интерфейсе: подключения к MySQL, PostgreSQL, Redis, MongoDB (просмотр таблиц/схем, выполнение SQL-запросов, редактирование данных — по редакции), SSH/SFTP (файлы, терминалы, ключи), удалённый рабочий стол, локальный терминал, а также ИИ-агенты (помощь с запросами/командами — с вашими ключами/настройками), сессии, вкладки и настраиваемые подключения.",
+  "Navop бесплатен (открытый код, лицензия в репозитории), Windows-сборки navop-shell-0.28.2-windows-x64.exe (0.28.2, портативный exe 44,5 МБ) и navop-0.28.2-win32.msi (установщик, Windows 10/11 x64; также macOS/Linux). Полезен разработчикам и администраторам, которые не хотят держать рядом DBeaver, терминал, файловый ssh-клиент и RDP-клиент: Navop объединяет их в одном лёгком приложении. Требует настроенных подключений (адреса/логины/ключи) и сетевого доступа к БД/серверам, интернет/API — не обязательны (только для ИИ-функций и обновлений), права администратора для MSI (exe — портативно); проект молодой (0.28.x) — возможны недочёты, интерфейс преимущественно англоязычный; БЕЗОПАСНОСТЬ: храните пароли/ключи ответственно (не на общих ПК), осторожно с SQL-запросами на правку/удаление и командами на серверах, ИИ-агент может ошибаться — проверяйте запросы перед выполнением; не подключайтесь к чужим/боевым системам без разрешения."
+ ],
+ "g": [
+  "Скачайте navop-shell-0.28.2-windows-x64.exe (портативно) или navop-0.28.2-win32.msi со страницы релизов GitHub (feigeCode/navop) и запустите/установите; откройте Navop.",
+  "Создайте подключение SSH: выберите тип SSH/терминал, укажите хост, порт, пользователя и ключ (или пароль), сохраните и подключитесь — проверьте терминал и, если нужно, файловый менеджер SFTP.",
+  "Создайте подключение к базе: выберите MySQL/PostgreSQL/Redis/MongoDB, введите адрес/порт/базу/логин/пароль и проверьте соединение; откройте дерево схем/таблиц.",
+  "Выполните тестовый запрос (SELECT 1/показ первых строк таблицы), проверьте результат и вкладки редактора; настройте безопасные лимиты выборки (по редакции).",
+  "Попробуйте удалённый рабочий стол (RDP) к нужному хосту в отдельной вкладке (если выбранная редакция поддерживает).",
+  "При желании подключите ИИ-подсказки (ключ провайдера в настройках) — генерируйте/объясняйте запросы, но проверяйте их перед выполнением на реальных данных.",
+  "Сохраняйте подключения и используйте понятные имена; не храните пароли на общих ПК; обновляйтесь через релизы (0.28.x — молодая версия)."
+ ],
+ "es": "Navop: a native workspace for databases, servers and AI (Rust + GPUI) — MySQL/PostgreSQL/Redis/MongoDB, SSH/SFTP, terminals, RDP in one window",
+ "ef": [
+  "Navop (feigeCode/navop) is a free native open-source app for Windows/macOS/Linux: a native desktop workspace for databases, servers, and AI — built with Rust and GPUI. No WebView, no Electron. MySQL, PostgreSQL, Redis, MongoDB, SSH/SFTP, terminals, remote desktop, and AI agents in one window. Focused Navop Shell and Navop Data editions available — one window for databases, servers and AI agents with instant start.",
+  "Features: Navop Shell (servers/terminals/SSH) and Navop Data (databases) editions in one UI: MySQL, PostgreSQL, Redis, MongoDB connections (schemas/tables, SQL queries, data edits per edition), SSH/SFTP (files, terminals, keys), remote desktop, local terminal, AI agents (query/command help with your keys), sessions, tabs and saved connections.",
+  "Navop is free (open source, licence in repo), Windows builds navop-shell-0.28.2-windows-x64.exe (0.28.2, portable exe 44.5 MB) and navop-0.28.2-win32.msi (installer, Windows 10/11 x64; macOS/Linux too). Useful for developers/admins replacing DBeaver + terminal + ssh file client + RDP with one light app. Needs configured connections and network access to DBs/servers; internet/API only for AI/updates; admin rights for MSI (exe — portable); young project (0.28.x); UI mostly English; SECURITY: keep passwords/keys safe, be careful with mutating SQL and server commands, AI can err — verify before running; never connect to others' production without permission."
+ ],
+ "eg": [
+  "Download navop-shell-0.28.2-windows-x64.exe (portable) or navop-0.28.2-win32.msi from GitHub releases (feigeCode/navop) and run/install; open Navop.",
+  "Create an SSH connection: SSH/terminal type, host, port, user and key (or password), save and connect — check the terminal and SFTP file manager if needed.",
+  "Create a DB connection: MySQL/PostgreSQL/Redis/MongoDB, address/port/database/login/password, test, open the schema/table tree.",
+  "Run a test query (SELECT 1/first rows), check the result and editor tabs; set safe fetch limits (per edition).",
+  "Try remote desktop (RDP) to a host in a tab if your edition supports it.",
+  "Optionally enable AI hints (provider key in settings) — generate/explain queries, but verify before running on real data.",
+  "Save connections with clear names; do not store passwords on shared PCs; update via releases (0.28.x is young)."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также macOS/Linux)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "150 МБ (рекомендуется 300 МБ)",
+  "disk": "120 МБ свободного места",
+  "extra": "Сетевой доступ к БД/серверам и настроенные подключения (логины/ключи); права администратора для MSI (exe — портативно); API-ключ для ИИ (по желанию); версия 0.28.x — молодая",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "150 MB (300 MB recommended)",
+  "diskEn": "120 MB free space",
+  "extraEn": "Network access to DBs/servers and configured connections (logins/keys); admin rights for MSI (exe portable); API key for AI (optional); 0.28.x is young"
+ },
+ "shot": {"action": "keep"}
+}
+}

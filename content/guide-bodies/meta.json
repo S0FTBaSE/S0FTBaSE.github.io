@@ -1,0 +1,32 @@
+{
+  "bmw-ista-install": {
+    "title": "Установка BMW ISTA+ (Rheingold): пошаговый фото-отчёт, пути, PSdZData, K+DCAN и ошибки",
+    "intro": "Живая инструкция практика: что вычистить перед установкой, куда распаковать PSdZData и SQLiteDBs, как связать базу mklink-ом, настроить COM3 для K+DCAN и обойти ошибку места на диске C: — со скриншотом каждого шага.",
+    "titleEn": "Installing BMW ISTA+ (Rheingold): step-by-step photo report, paths, PSdZData, K+DCAN and errors",
+    "introEn": "A hands-on walkthrough: what to clean before installing, where to unpack PSdZData and SQLiteDBs, how to link the database with mklink, tune COM3 for K+DCAN and bypass the C: space error — with a screenshot per step."
+  },
+  "bmw-esys-install": {
+    "title": "Установка BMW E-Sys 3.30.1 + Launcher PRO и E-Sys 24.06: пошагово, psdZData в C:\\Data, токен и ошибки",
+    "intro": "По шагам, как у практика: одна Java, папки C:\\EC-Apps и C:\\Data, база psdZData строго в C:\\Data\\psdzdata, токен FreeToken.est, сверка I-Step и таблица частых ошибок со скриншотами окон E-Sys.",
+    "titleEn": "Installing BMW E-Sys 3.30.1 + Launcher PRO and E-Sys 24.06: step by step, psdZData into C:\\Data, token and errors",
+    "introEn": "Step by step the way a practitioner does it: a single Java, the C:\\EC-Apps and C:\\Data folders, psdZData strictly in C:\\Data\\psdzdata, the FreeToken.est token, I-Step matching and a common-errors table with E-Sys window screenshots."
+  },
+  "odis-service-install": {
+    "title": "Установка ODIS Service + PostSetup: пошаговый фото-отчёт (офлайн, база марок, ошибки)",
+    "intro": "Каждое окно установщика с фотографией: путь по умолчанию, замена launcher-а, PostSetup с локального диска, языки DE/GB/US/RU, проверка версий и подключение VAS5054A или J2534 — плюс таблица частых ошибок.",
+    "titleEn": "Installing ODIS Service + PostSetup: step-by-step photo report (offline, brand database, errors)",
+    "introEn": "Every installer window photographed: default path, launcher replacement, PostSetup from a local disk, DE/GB/US/RU languages, version check and VAS5054A or J2534 connection — plus a common-errors table."
+  },
+  "odis-engineering-install": {
+    "title": "Установка ODIS Engineering: фото-отчёт по шагам (PostSetup, Projects, ODX по маркам, контроль ПО)",
+    "intro": "Инженерный ODIS без воды: шрифт Arialuni, замена launcher-а, PostSetup с корня образа, русский через Admin, индексные файлы ODXUpdate.xml по маркам, обновление всех марок и отключение контроля ПО — со скриншотами.",
+    "titleEn": "Installing ODIS Engineering: step-by-step photo report (PostSetup, Projects, per-brand ODX, software validation)",
+    "introEn": "Engineering ODIS without fluff: the Arialuni font, launcher replacement, PostSetup from the image root, Russian via Admin, per-brand ODXUpdate.xml index files, updating all brands and disabling software validation — with screenshots."
+  },
+  "xentry-install": {
+    "title": "Установка Mercedes Xentry PassThru (XDOS): пошаговый фото-отчёт, пути, PassThruServices.xml и ошибки",
+    "intro": "От томов part01–part13 до рабочего Xentry: распаковка не на C:, выбор «Клиент из США» и «Без Retail storage», проверка лицензии в ConfigAssist, прописка J2534 в PassThruServices.xml и контроль версии — всё со скриншотами.",
+    "titleEn": "Installing Mercedes Xentry PassThru (XDOS): step-by-step photo report, paths, PassThruServices.xml and errors",
+    "introEn": "From part01–part13 volumes to a working Xentry: unpacking off C:, choosing US client and No Retail storage, licence check in ConfigAssist, registering a J2534 adapter in PassThruServices.xml and a version check — all with screenshots."
+  }
+}

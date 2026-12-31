@@ -1,0 +1,182 @@
+{
+"1067": {
+ "s": "NVIDIA Inspector 1.9.8.7: набор инструментов для видеокарт NVIDIA — подробные сведения о GPU, разгон по смещениям частот, управление вентиляторами и профилями, скрытые параметры драйвера; бесплатно; 0,2 МБ",
+ "f": [
+  "NVIDIA Inspector — компактная утилита (автор Orbmu2k) для тонкой настройки видеокарт NVIDIA: показывает подробные сведения о GPU (кодовое имя ядра, техпроцесс, частоты, напряжения, температуру, обороты вентилятора, лимиты Power и Temp), а также открывает доступ к скрытым параметрам драйвера и профилям.",
+  "Возможности: разгон через смещения частот ядра, шейдеров и памяти, изменение напряжений и лимитов, ручное и автоматическое управление вентилятором по кривой, мониторинг датчиков, просмотр и правка профилей NVIDIA (сглаживание, режимы синхронизации, LOD, энергосбережение, CUDA, OptiX и десятки других настроек), сохранение и загрузка профилей.",
+  "Нюансы: программа бесплатная, но неофициальная — все изменения вы делаете на свой риск; обновляется редко и может не знать новые карты, а часть датчиков на них не отображается. Версия в каталоге — 1.9.8.7 (архив nvidiaInspector.zip с зеркала SoftPortal, 0,2 МБ); работает только на Windows с драйверами NVIDIA, интерфейс на английском; запускайте от имени администратора."
+ ],
+ "g": [
+  "Распакуйте архив nvidiaInspector.zip в отдельную папку.",
+  "Запустите nvidiaInspector.exe от имени администратора; библиотека nvapi должна лежать рядом с программой.",
+  "Кнопкой «Show Overclocking» (внизу) откройте панель разгона: Base Clock Offset, Memory Clock Offset, Power / Thermal Limit, Voltage.",
+  "Повышайте смещения небольшими шагами, после каждого применяя изменения и проверяя стабильность игрой или стресс-тестом.",
+  "Для вентилятора включите ручной режим (Fan override) и выставьте нужный процент или кривую.",
+  "В выпадающем списке «Driver profile» выберите профиль игры или создайте новый, измените параметры и нажмите «Apply changes».",
+  "Кнопкой «Export» сохраните профиль в файл .npi, чтобы вернуть настройки после переустановки драйвера."
+ ],
+ "es": "NVIDIA Inspector 1.9.8.7: a toolkit for NVIDIA graphics cards — detailed GPU information, frequency-offset overclocking, fan and profile control, hidden driver settings; free; 0.2 MB",
+ "ef": [
+  "NVIDIA Inspector is a compact utility (by Orbmu2k) for fine-tuning NVIDIA graphics cards: it shows detailed GPU information (core codename, process node, clocks, voltages, temperature, fan speed, Power and Temp limits) and unlocks hidden driver settings and profiles.",
+  "Features: overclocking via core, shader and memory clock offsets, voltage and limit adjustments, manual and curve-based fan control, sensor monitoring, viewing and editing NVIDIA profiles (antialiasing, sync modes, LOD, power saving, CUDA, OptiX and dozens more) and saving or loading profiles.",
+  "Caveats: the program is free but unofficial — you change settings at your own risk; updates are rare and new cards may be unknown, with some sensors missing. The catalog version is 1.9.8.7 (archive nvidiaInspector.zip from a SoftPortal mirror, 0.2 MB); it works only on Windows with NVIDIA drivers, the UI is English; run it as administrator."
+ ],
+ "eg": [
+  "Unpack the nvidiaInspector.zip archive into a separate folder.",
+  "Run nvidiaInspector.exe as administrator; the nvapi library must sit next to the tool.",
+  "Press “Show Overclocking” at the bottom to open the tuning panel: Base Clock Offset, Memory Clock Offset, Power / Thermal Limit, Voltage.",
+  "Raise offsets in small steps, applying and stability-testing with a game or stress test each time.",
+  "For the fan enable manual mode (Fan override) and set the percentage or curve.",
+  "In the Driver profile drop-down pick a game profile or create a new one, change settings and press Apply changes.",
+  "Use Export to save the profile to a .npi file so you can restore it after reinstalling drivers."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x86 (работает и в 64-битной Windows)",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 256 МБ",
+  "disk": "Около 5 МБ",
+  "extra": "Видеокарта NVIDIA с драйверами; права администратора; разгон и правка профилей выполняются на ваш риск",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "256 MB or more",
+  "diskEn": "About 5 MB",
+  "extraEn": "An NVIDIA graphics card with drivers; administrator rights; overclocking and profile edits are at your own risk"
+ },
+ "shot": {"action": "keep"}
+},
+"1068": {
+ "s": "FPS Monitor 5520: утилита, которая выводит поверх игры счётчик FPS и показания датчиков процессора, видеокарты, памяти и сети — время кадра, температуры, частоты, загрузку и статистику 1% low; свои оверлеи, запись и удалённый мониторинг; демо-версия и платная лицензия; 14,9 МБ",
+ "f": [
+  "FPS Monitor — оверлей-утилита для геймеров и стримеров: поверх игры показывает счётчик кадров в секунду, время кадра (frametime), а также показания датчиков процессора (частота, температура, загрузка, отдельные ядра), видеокарты (температура, частота, загрузка, вентиляторы, видеопамять), оперативной памяти и сети.",
+  "Возможности: настраиваемые оверлеи (разные наборы для разных игр), гибкое размещение, шрифты и прозрачность, графики FPS и времени кадра, запись статистики (мин., сред., макс. FPS, значения 1% и 0.1% low), экспорт в CSV, горячие клавиши, удалённый мониторинг со смартфона через приложение и веб-интерфейс, пресеты и импорт/экспорт настроек.",
+  "Лицензия и нюансы: условно-бесплатная — бесплатная демо-версия имеет ограничения, лицензия снимает их и стоит недорого (порядка 10 долларов). Версия в каталоге — 5520 (ссылка на зеркало SoftPortal, файл fpsmon-5520.exe); для чтения датчиков нужны права администратора, а некоторым античитам может не нравиться оверлей — добавляйте игру в исключения. Поддерживаются Windows 7–11."
+ ],
+ "g": [
+  "Запустите скачанный fpsmon-5520.exe от имени администратора и завершите установку.",
+  "Запустите FPS Monitor — в трее появится значок, а поверх экрана — тестовый оверлей.",
+  "Откройте настройки (правой кнопкой по значку → Settings) и выберите, какие датчики показывать: FPS, frametime, CPU, GPU, RAM, сеть.",
+  "Настройте внешний вид: положение, шрифт, размер, цвет и прозрачность; создайте отдельные пресеты для игр.",
+  "Запустите игру — оверлей отобразит FPS и датчики; клавишами можно скрыть его при необходимости.",
+  "Для сбора статистики включите запись: после выхода из игры посмотрите мин./сред./макс. FPS и 1% low, экспортируйте данные в CSV.",
+  "Активируйте лицензию в разделе «О программе» (About → Register), чтобы снять ограничения демо-версии."
+ ],
+ "es": "FPS Monitor 5520: a tool that overlays in-game FPS and CPU, GPU, memory and network sensors — frame time, temperatures, clocks, load and 1% low stats; custom overlays, logging and remote monitoring; demo and paid licence; 14.9 MB",
+ "ef": [
+  "FPS Monitor is an overlay utility for gamers and streamers: on top of the game it shows frames per second, frame time, plus CPU sensors (clock, temperature, load, individual cores), GPU sensors (temperature, clock, load, fans, VRAM), RAM and network.",
+  "Features: configurable overlays (different sets per game), flexible placement, fonts and transparency, FPS and frame-time graphs, recorded stats (min, avg, max FPS, 1% and 0.1% low), CSV export, hotkeys, remote monitoring from a smartphone via app and web interface, presets and settings import/export.",
+  "Licence and caveats: shareware — the free demo has limits, and the licence lifts them for a modest price (around 10 USD). The catalog version is 5520 (link to a SoftPortal mirror, file fpsmon-5520.exe); reading sensors needs administrator rights, and some anti-cheats may dislike the overlay — whitelist the game. Windows 7–11 are supported."
+ ],
+ "eg": [
+  "Run the downloaded fpsmon-5520.exe as administrator and finish setup.",
+  "Launch FPS Monitor — a tray icon and a test overlay appear.",
+  "Open settings (right-click the tray icon → Settings) and pick sensors: FPS, frametime, CPU, GPU, RAM, network.",
+  "Adjust the look: position, font, size, colour and transparency; create per-game presets.",
+  "Start a game — the overlay shows FPS and sensors; hotkeys can hide it when needed.",
+  "For stats enable recording: after quitting the game review min/avg/max FPS and 1% low, export to CSV.",
+  "Activate the licence under About → Register to remove demo limits."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x86 и x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 512 МБ",
+  "disk": "Около 100 МБ",
+  "extra": "Права администратора для чтения датчиков; DirectX 11-совместимая видеокарта; демо-версия с ограничениями, полная — по платной лицензии",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "512 MB or more",
+  "diskEn": "About 100 MB",
+  "extraEn": "Administrator rights to read sensors; a DirectX 11-capable GPU; demo with limits, full version needs a paid licence"
+ },
+ "shot": {"action": "keep"}
+},
+"1069": {
+ "s": "Uninstall Tool 3.8.1 (CrystalIDEA): быстрый менеджер удаления программ — полностью очищает систему от остатков приложений, управляет автозагрузкой, службами и точками восстановления, отслеживает установку; пробный период, затем платная лицензия; 6,9 МБ",
+ "f": [
+  "Uninstall Tool от CrystalIDEA Software — быстрый менеджер удаления программ и утилита очистки системы: полностью удаляет приложения вместе с остатками в реестре, папках, службах и файлах; работает заметно быстрее штатного списка «Программы и компоненты» и кэширует перечень установленного ПО.",
+  "Возможности: удаление программ с поиском остатков (leftovers), принудительное удаление сломанных записей и битых установок, пакетное удаление, встроенный менеджер автозагрузки, управление службами и точками восстановления, отслеживание установки (Installation Tracker) для контроля изменений, поиск по установленным программам, показ «скрытых» и недавно установленных приложений.",
+  "Лицензия и нюансы: условно-бесплатная — после установки действует пробный период, затем требуется платная лицензия (порядка 20 долларов); есть портативная сборка. Версия в каталоге — 3.8.1 (официальная ссылка crystalidea.com, файл uninstalltool_setup.exe); поддерживаются Windows 7–11 (x86 и x64), интерфейс на русском."
+ ],
+ "g": [
+  "Запустите скачанный uninstalltool_setup.exe и установите программу.",
+  "Запустите Uninstall Tool — на главном экране появится список установленных программ в виде дерева по категориям.",
+  "Выберите ненужную программу и нажмите «Удалить»; после штатного деинсталлятора программа предложит найти и удалить остатки.",
+  "Для сломанной программы без деинсталлятора используйте «Принудительное удаление» (Force Removal).",
+  "Откройте вкладку «Автозагрузка», чтобы отключить лишние программы, стартующие с Windows.",
+  "Во вкладке «Службы» отключите ненужные, а в «Точках восстановления» создайте контрольную точку перед чисткой.",
+  "Для контроля новых установок включите «Отслеживание установки» (Installation Tracker) кнопкой на панели."
+ ],
+ "es": "Uninstall Tool 3.8.1 (CrystalIDEA): a fast program uninstaller — fully cleans leftovers, manages startup, services and restore points, tracks installations; trial period, then a paid licence; 6.9 MB",
+ "ef": [
+  "Uninstall Tool by CrystalIDEA Software is a fast program uninstaller and system cleaner: it removes apps completely along with registry, folder, service and file leftovers, runs noticeably faster than the standard Programs and Features list and caches the installed software inventory.",
+  "Features: removal with leftover search, forced removal of broken entries and corrupted installs, batch uninstalling, a built-in startup manager, service and restore point management, Installation Tracker for monitoring changes, installed software search, and display of hidden and recently installed apps.",
+  "Licence and caveats: shareware — a trial runs after installation, then a paid licence is required (around 20 USD); a portable build exists. The catalog version is 3.8.1 (official crystalidea.com link, file uninstalltool_setup.exe); Windows 7–11 are supported (x86 and x64), the UI is in Russian."
+ ],
+ "eg": [
+  "Run the downloaded uninstalltool_setup.exe and install.",
+  "Launch Uninstall Tool — the main screen lists installed programs as a category tree.",
+  "Select an unwanted program and click Uninstall; after the stock uninstaller, the tool offers to find and remove leftovers.",
+  "For a broken program without an uninstaller use Force Removal.",
+  "Open the Startup tab to disable extra programs that start with Windows.",
+  "Under Services disable unneeded ones, and under Restore Points create a checkpoint before cleaning.",
+  "Enable Installation Tracker from the toolbar to monitor new installs."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x86 и x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 256 МБ",
+  "disk": "Около 50 МБ",
+  "extra": "Права администратора; пробный период, затем платная лицензия; точка восстановления перед массовой чисткой",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "256 MB or more",
+  "diskEn": "About 50 MB",
+  "extraEn": "Administrator rights; a trial period, then a paid licence; a restore point before bulk cleaning"
+ },
+ "shot": {"action": "keep"}
+},
+"1070": {
+ "s": "DriverHub 2.3.8.0: бесплатное приложение для автоматического поиска, загрузки и установки драйверов, а также резервного копирования и восстановления драйверов на случай сбоев; в интерфейсе реклама и предложения, ссылка в каталоге партнёрская; 0,8 МБ",
+ "f": [
+  "DriverHub — бесплатная русскоязычная программа для автоматического поиска, загрузки и установки драйверов: сканирует оборудование, подбирает драйверы из собственной базы, показывает версии, даты выпуска и оценки, а также умеет делать резервные копии и восстанавливать драйверы на случай сбоя.",
+  "Возможности: установка драйверов «в один клик», ручной выбор версий для конкретных устройств, резервное копирование и откат, список устройств с проблемами (жёлтые значки в диспетчере устройств), набор дополнительных инструментов для обслуживания системы и проверка состояния ПК.",
+  "Честно о минусах: бесплатность обеспечивается рекламой и партнёрскими предложениями — ссылка в каталоге партнёрская (az-partners.net), а установщик может предлагать сторонний софт и показывать баннеры; снимайте галочки и не устанавливайте лишнее. Драйверы в базе не всегда самые свежие, поэтому для видеокарты и чипсета лучше скачать драйвер с сайта производителя. Версия в каталоге — 2.3.8.0; поддерживаются Windows 7–11 (x86 и x64), интерфейс на русском."
+ ],
+ "g": [
+  "Запустите скачанный установщик DriverHub и на всех экранах мастера снимите галочки с дополнительных программ.",
+  "После запуска нажмите «Найти драйверы» — программа просканирует оборудование.",
+  "Просмотрите список найденных драйверов: устройства, текущая и доступная версии, важность обновления.",
+  "Нажмите «Установить все» или установите выбранные драйверы по одному.",
+  "Перед обновлением зайдите в раздел резервного копирования и сохраните текущие драйверы в папку.",
+  "После установки перезагрузите компьютер и проверьте устройства в диспетчере устройств.",
+  "Для видеокарты и чипсета отдельно скачайте свежий драйвер с сайта NVIDIA, AMD или Intel."
+ ],
+ "es": "DriverHub 2.3.8.0: a free app that finds, downloads and installs drivers automatically and backs up or restores drivers after failures; the UI shows ads and offers, the catalog link is an affiliate; 0.8 MB",
+ "ef": [
+  "DriverHub is a free Russian-language program that finds, downloads and installs drivers automatically: it scans hardware, picks drivers from its own database, shows versions, release dates and ratings, and can back up and restore drivers after a failure.",
+  "Features: one-click driver installation, manual version choice for specific devices, backup and rollback, a list of problem devices (yellow marks in Device Manager), a set of extra system maintenance tools and a PC health check.",
+  "Honest drawbacks: free use is paid for by ads and partner offers — the catalog link is an affiliate one (az-partners.net), and the installer may offer third-party software and show banners; untick boxes and install nothing extra. Drivers in the database are not always the freshest, so for graphics and chipset get drivers from the vendor's site. The catalog version is 2.3.8.0; Windows 7–11 are supported (x86 and x64), the UI is in Russian."
+ ],
+ "eg": [
+  "Run the downloaded DriverHub installer and untick extra programs on every wizard screen.",
+  "Once running, click “Find drivers” — the app scans the hardware.",
+  "Review the found drivers: devices, current and available versions, update importance.",
+  "Click “Install all” or install the chosen drivers one by one.",
+  "Before updating, open the backup section and save current drivers to a folder.",
+  "Reboot after installation and check devices in Device Manager.",
+  "For graphics and chipset separately download fresh drivers from NVIDIA, AMD or Intel."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x86 и x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 512 МБ",
+  "disk": "Около 200 МБ плюс место под драйверы",
+  "extra": "Доступ в интернет; права администратора; бесплатно за счёт рекламы и предложений, на экране установки снимайте галочки",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "512 MB or more",
+  "diskEn": "About 200 MB plus space for drivers",
+  "extraEn": "Internet access; administrator rights; free thanks to ads and offers, untick boxes on the setup screen"
+ },
+ "shot": {"action": "keep"}
+}
+}

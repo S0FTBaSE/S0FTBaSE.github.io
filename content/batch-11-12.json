@@ -1,0 +1,272 @@
+{
+"1159": {
+ "s": "Sublime Text 4 build 4215: быстрый и лёгкий редактор кода с поддержкой множества языков, множественными курсорами, мощным поиском (Goto Anything), миникартой и плагинами (Package Control); условно-бесплатно (бесплатный пробный период без ограничений функций); 21,0 МБ",
+ "f": [
+  "Sublime Text — известный редактор кода от Sublime HQ с репутацией одного из самых быстрых редакторов на рынке: он мгновенно открывает огромные файлы и проекты, работает на слабом железе и при этом остаётся очень мощным инструментом для программирования на Python, C++, JavaScript, PHP, Go, Rust, HTML/CSS и десятках других языков.",
+  "Возможности: подсветка синтаксиса для сотен языков, множественные курсоры и «колоночное» выделение, Goto Anything (Ctrl+P) — мгновенный переход к файлу, символу или строке, Command Palette (Ctrl+Shift+P) с доступом ко всем командам, мини-карта, мультипанели и вкладки, проекты (.sublime-project) и сохранение сессий, мощный поиск по проекту с регулярными выражениями, «умные» кавычки и скобки, автоотступы, сниппеты, макросы, настраиваемые сочетания клавиш и схемы подсветки, режим Vintage (клавиатурные команды Vim), Package Control с тысячами плагинов (LSP, Git, Terminus, Emmet, Markdown), высокая скорость и стабильность.",
+  "Лицензия и нюансы: Sublime Text — платный проприетарный редактор (около 99 долларов за личную лицензию), но его можно бесплатно использовать в пробном режиме без ограничения функций — периодически появляется окно с напоминанием о покупке. Исходный код закрыт; бесплатные открытые альтернативы — Visual Studio Code, Notepad++, Geany. В каталоге официальная ссылка download.sublimetext.com на sublime_text_build_4215_x64_setup.exe (21,0 МБ, 64-битный установщик). Версия — 4 build 4215; поддерживаются Windows 7 SP1–11 (x64); интерфейс на английском (переводы ставятся плагинами)."
+ ],
+ "g": [
+  "Запустите скачанный sublime_text_build_4215_x64_setup.exe и установите редактор (можно отметить «Add to context menu»).",
+  "Запустите Sublime Text; для проверки нажмите Ctrl+N, наберите код и сохраните с расширением (.py, .js, .cpp) — подсветка включится сама.",
+  "Откройте папку проекта: «File → Open Folder»; переход к файлу/символу/строке — Ctrl+P.",
+  "Установите Package Control: Ctrl+Shift+P → «Install Package Control», затем через ту же панель ставьте плагины (например, LSP, Git, Emmet).",
+  "Настройте редактор: «Preferences → Settings – User» — здесь задаются шрифт, размер табуляции, перенос строк и прочее.",
+  "Попробуйте множественные курсоры: выделите слово и нажмите Ctrl+D для следующего совпадения; Alt+клик ставит курсор в любом месте.",
+  "Поиск по проекту: Ctrl+Shift+F; «View → Show Console» откроет консоль Python; для регистрации выберите «Help → Enter License»."
+ ],
+ "es": "Sublime Text 4 build 4215: a fast, lightweight code editor with many languages, multi-cursor, powerful Goto Anything search, minimap and plugins (Package Control); shareware (full-featured free evaluation period); 21.0 MB",
+ "ef": [
+  "Sublime Text by Sublime HQ is a code editor famous for being one of the fastest on the market: it opens huge files and projects instantly, runs on modest hardware and remains a powerful tool for Python, C++, JavaScript, PHP, Go, Rust, HTML/CSS and dozens of other languages.",
+  "Features: syntax highlighting for hundreds of languages, multi-cursor and column selection, Goto Anything (Ctrl+P) for instant jumping to files, symbols or lines, Command Palette (Ctrl+Shift+P) exposing every command, a minimap, split panes and tabs, projects (.sublime-project) and session restore, project-wide search with regex, smart quotes and brackets, auto-indent, snippets, macros, custom keybindings and colour schemes, Vintage mode (Vim keybindings), Package Control with thousands of plugins (LSP, Git, Terminus, Emmet, Markdown), high speed and stability.",
+  "Licence and caveats: Sublime Text is a paid proprietary editor (about $99 per personal licence) but can be evaluated free of charge with no feature limits — a purchase reminder pops up periodically. The source is closed; free open alternatives are Visual Studio Code, Notepad++ and Geany. The catalog uses the official download.sublimetext.com link to sublime_text_build_4215_x64_setup.exe (21.0 MB, 64-bit installer). Version 4 build 4215; Windows 7 SP1–11 supported (x64); English UI (translations via plugins)."
+ ],
+ "eg": [
+  "Run the downloaded sublime_text_build_4215_x64_setup.exe and install (you can tick Add to context menu).",
+  "Launch Sublime Text; press Ctrl+N, type code and save with an extension (.py, .js, .cpp) — highlighting turns on by itself.",
+  "Open the project folder: File → Open Folder; jump to a file/symbol/line with Ctrl+P.",
+  "Install Package Control: Ctrl+Shift+P → Install Package Control, then install plugins via the same palette (e.g. LSP, Git, Emmet).",
+  "Configure: Preferences → Settings – User — set font, tab size, word wrap and more.",
+  "Try multi-cursor: select a word and press Ctrl+D for the next match; Alt+click places a cursor anywhere.",
+  "Project search is Ctrl+Shift+F; View → Show Console opens the Python console; to register use Help → Enter License."
+ ],
+ "spec": {
+  "os": "Windows 7 SP1, 8, 8.1, 10, 11",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 512 МБ (рекомендуется 2 ГБ)",
+  "disk": "Около 100 МБ",
+  "extra": "Права администратора для установки; интернет для Package Control; лицензия платная (99 долларов), бесплатный пробный режим без ограничений функций",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "512 MB or more (2 GB recommended)",
+  "diskEn": "About 100 MB",
+  "extraEn": "Administrator rights for installation; internet for Package Control; paid licence ($99), free full-featured evaluation mode"
+ },
+ "shot": {"action": "keep"}
+},
+"1160": {
+ "s": "Python 3.14.11 (python.org): официальный дистрибутив Python для Windows — интерпретатор, стандартная библиотека, pip, IDLE и venv для разработки на одном из самых популярных языков программирования; бесплатно (PSF License); 31,8 МБ",
+ "f": [
+  "Python — один из самых популярных языков программирования в мире: простой синтаксис, огромная стандартная библиотека и экосистема пакетов (PyPI) делают его идеальным для автоматизации, веб-разработки, анализа данных, машинного обучения, скриптов и обучения программированию. Официальный дистрибутив для Windows содержит всё необходимое для старта.",
+  "Что входит: интерпретатор CPython 3.14, стандартная библиотека (модули os, sys, json, re, sqlite3, tkinter, email, urllib и сотни других), менеджер пакетов pip, среда разработки IDLE (редактор + интерактивная оболочка), модуль venv для виртуальных окружений, launcher для запуска версий Python (py.exe), поддержка установки в профиль пользователя без администратора, опциональные компоненты (tcl/tk, pip, документация, отладочные символы), глобальные команды «python» и «py», файловые ассоциации .py, улучшения 3.14: отложенная оценка аннотаций (PEP 649), шаблонные строки t-strings (PEP 750), встроенный менеджер окружений и др.",
+  "Лицензия и нюансы: Python распространяется бесплатно под лицензией PSF License (Python Software Foundation), открытый исходный код; в каталоге официальная ссылка python.org на python-3.14.11-amd64.exe (31,8 МБ, 64-битный установщик). Ветка 3.14 поддерживает Windows 10/11 (x64); для Windows 7/8 нужны старые версии Python (3.8 и ранее). При установке обязательно поставьте галочку «Add python.exe to PATH», иначе команды python и pip не будут работать в командной строке. Для разработки удобно использовать вместе с VS Code или PyCharm."
+ ],
+ "g": [
+  "Запустите скачанный python-3.14.11-amd64.exe и отметьте внизу галочку «Add python.exe to PATH».",
+  "Нажмите «Install Now» (рекомендуется) или «Customize installation» для выбора компонентов и папки.",
+  "Дождитесь окончания установки; на экране «Setup was successful» можно нажать «Disable path length limit».",
+  "Проверьте установку: откройте командную строку (Win+R → cmd) и выполните python --version и pip --version.",
+  "Запустите IDLE из меню «Пуск» → Python 3.14 → IDLE: в интерактивном окне введите print(2+2) и нажмите Enter.",
+  "Создайте файл скрипта (например, hello.py с print('Привет')) и запустите python hello.py в командной строке.",
+  "Для изоляции зависимостей проекта выполните python -m venv venv и активируйте окружение: venv\\Scripts\\activate; пакеты ставьте через pip install имя."
+ ],
+ "es": "Python 3.14.11 (python.org): the official Python distribution for Windows — interpreter, standard library, pip, IDLE and venv for one of the most popular programming languages; free (PSF License); 31.8 MB",
+ "ef": [
+  "Python is one of the world's most popular programming languages: simple syntax, a huge standard library and a package ecosystem (PyPI) make it ideal for automation, web development, data analysis, machine learning, scripting and learning to code. The official Windows distribution includes everything needed to start.",
+  "Contents: the CPython 3.14 interpreter, the standard library (os, sys, json, re, sqlite3, tkinter, email, urllib and hundreds more), the pip package manager, the IDLE development environment (editor plus interactive shell), the venv module for virtual environments, the Python launcher (py.exe), per-user installation without administrator rights, optional components (tcl/tk, pip, docs, debug symbols), global python and py commands, .py file associations; 3.14 highlights: deferred evaluation of annotations (PEP 649), template string literals (PEP 750), a built-in environments manager and more.",
+  "Licence and caveats: Python is free under the PSF License (Python Software Foundation), open source; the catalog uses the official python.org link to python-3.14.11-amd64.exe (31.8 MB, 64-bit installer). The 3.14 branch supports Windows 10/11 (x64); Windows 7/8 need older Python builds (3.8 and earlier). Be sure to tick Add python.exe to PATH during setup, otherwise python and pip will not work in the command line. VS Code or PyCharm pair well for development."
+ ],
+ "eg": [
+  "Run the downloaded python-3.14.11-amd64.exe and tick Add python.exe to PATH at the bottom.",
+  "Click Install Now (recommended) or Customize installation to pick components and folder.",
+  "Wait for setup to finish; on Setup was successful you may click Disable path length limit.",
+  "Verify: open a command prompt (Win+R → cmd) and run python --version and pip --version.",
+  "Start IDLE from Start → Python 3.14 → IDLE: type print(2+2) in the interactive window and press Enter.",
+  "Create a script file (e.g. hello.py with print('Hello')) and run python hello.py in the command line.",
+  "To isolate project dependencies run python -m venv venv and activate it: venv\\Scripts\\activate; install packages with pip install name."
+ ],
+ "spec": {
+  "os": "Windows 10, 11",
+  "bit": "x64 (есть 32-битный и ARM64 установщики)",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 1 ГБ",
+  "disk": "Около 200 МБ",
+  "extra": "Права администратора для установки для всех пользователей; интернет для pip; бесплатно (PSF License)",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "1 GB or more",
+  "diskEn": "About 200 MB",
+  "extraEn": "Administrator rights for an all-users install; internet for pip; free (PSF License)"
+ },
+ "shot": {"action": "keep"}
+},
+"1161": {
+ "s": "Open Server 6.5.1: портативная серверная платформа для веб-разработки — Apache, Nginx, PHP, MySQL, PostgreSQL и другие модули с удобной панелью управления; бесплатно; 1,7 ГБ",
+ "f": [
+  "Open Server (Open Server Panel) — портативная серверная платформа для локальной веб-разработки на Windows: в одном комплекте собраны веб-серверы Apache и Nginx, интерпретаторы PHP нескольких версий, СУБД MySQL/MariaDB, PostgreSQL, MongoDB, Redis, а также Node.js, Python и множество других модулей с удобной графической панелью управления. Часто используется вместо ручной настройки WAMP-стека.",
+  "Возможности: панель в системном трее с запуском, остановкой и перезапуском сервисов (Apache, Nginx, PHP, MySQL, PostgreSQL, Redis, Memcached и др.), переключение версий PHP/Nginx/Apache/MySQL без переустановки, выбор домена (локальный домен, например проект.local, или «localhost»), подстановка виртуальных хостов и автоматическая правка hosts, доступ к phpMyAdmin, Adminer, phpPgAdmin и другим веб-инструментам, редактор конфигурационных файлов, встроенные модули PHP с популярными расширениями (intl, mbstring, curl, gd, opcache, xdebug), журналы и диагностика, портативность (можно запускать с флешки), работа на разных дисках, настройка портов, поддержка HTTPS (самоподписанные сертификаты), утилиты для задач и консоль.",
+  "Лицензия и нюансы: программа бесплатная (freeware, Open Server Panel); в каталоге файл open_server_panel_6_5_1_setup.exe с зеркала SoftPortal (1,7 ГБ). Установка портативная: все файлы складываются в выбранную папку, поэтому для первого запуска рекомендуется путь без пробелов и русских букв (например, C:\\OpenServer). Порт 80 может конфликтовать с IIS, Skype, TeamViewer или другими серверами — при необходимости смените его в настройках. Для правки файла hosts программе потребуются права администратора. Версия — 6.5.1; поддерживаются Windows 7–11 (x86 и x64); интерфейс на русском."
+ ],
+ "g": [
+  "Запустите скачанный open_server_panel_6_5_1_setup.exe и укажите папку установки без пробелов и кириллицы (например, C:\\OpenServer).",
+  "Завершите установку; при первом старте выберите редакцию (полную или базовую) и движок (Nginx+PHP или Apache+PHP).",
+  "Щёлкните по значку в трее и нажмите «Запустить» — индикатор станет зелёным, сервисы поднимутся.",
+  "Откройте «Настройки → Домены» и укажите каталог ваших сайтов (например, C:\\OpenServer\\domains) и локальный домен.",
+  "Создайте папку проекта внутри доменов (например, mysite) и откройте в браузере http://mysite.local.",
+  "Для управления базами включите MySQL или PostgreSQL в модулях и откройте phpMyAdmin/Adminer из панели.",
+  "Переключайте версии PHP, Nginx, Apache и MySQL в меню «Модули»; для остановки нажмите «Остановить» в трее."
+ ],
+ "es": "Open Server 6.5.1: a portable server platform for web development — Apache, Nginx, PHP, MySQL, PostgreSQL and other modules with a convenient control panel; free; 1.7 GB",
+ "ef": [
+  "Open Server (Open Server Panel) is a portable server platform for local web development on Windows: it bundles Apache and Nginx web servers, several PHP versions, MySQL/MariaDB, PostgreSQL, MongoDB, Redis databases, plus Node.js, Python and many other modules behind a convenient GUI panel. A common replacement for hand-building a WAMP stack.",
+  "Features: a tray panel to start, stop and restart services (Apache, Nginx, PHP, MySQL, PostgreSQL, Redis, Memcached and more), switching PHP/Nginx/Apache/MySQL versions without reinstalling, domain selection (a local domain such as project.local or localhost), automatic virtual hosts and hosts editing, phpMyAdmin, Adminer, phpPgAdmin and other web tools, a config file editor, PHP modules with popular extensions (intl, mbstring, curl, gd, opcache, xdebug), logs and diagnostics, full portability (can run from a flash drive), configurable ports, HTTPS with self-signed certificates, task utilities and a console.",
+  "Licence and caveats: freeware (Open Server Panel); the catalog file is open_server_panel_6_5_1_setup.exe from a SoftPortal mirror (1.7 GB). Installation is portable: all files go into the chosen folder, so for the first launch use a path without spaces or Cyrillic (e.g. C:\\OpenServer). Port 80 may clash with IIS, Skype, TeamViewer or other servers — change it in settings if needed. Editing the hosts file requires administrator rights. Version 6.5.1; Windows 7–11 supported (x86 and x64); Russian UI."
+ ],
+ "eg": [
+  "Run the downloaded open_server_panel_6_5_1_setup.exe and pick an install folder without spaces or Cyrillic (e.g. C:\\OpenServer).",
+  "Finish setup; on first start choose the edition (full or basic) and engine (Nginx+PHP or Apache+PHP).",
+  "Click the tray icon and press Start — the indicator turns green and services come up.",
+  "Open Settings → Domains and point at your sites folder (e.g. C:\\OpenServer\\domains) and local domain.",
+  "Create a project folder inside the domains folder (e.g. mysite) and open http://mysite.local in a browser.",
+  "To manage databases enable MySQL or PostgreSQL in Modules and open phpMyAdmin/Adminer from the panel.",
+  "Switch PHP, Nginx, Apache and MySQL versions in the Modules menu; to stop press Stop in the tray."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x86 и x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 1 ГБ (рекомендуется 2 ГБ и больше)",
+  "disk": "Около 4 ГБ (портативная установка)",
+  "extra": "Права администратора для правки hosts и запуска сервисов; путь установки без пробелов и кириллицы; бесплатно",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "1 GB or more (2 GB+ recommended)",
+  "diskEn": "About 4 GB (portable install)",
+  "extraEn": "Administrator rights to edit hosts and run services; a path without spaces or Cyrillic; free"
+ },
+ "shot": {"action": "keep"}
+},
+"1162": {
+ "s": "XAMPP 8.4.28 (Apache Friends): полный стек веб-разработки — Apache, MariaDB, PHP и Perl в одном установщике с графическим менеджером для локального тестирования сайтов; бесплатно (GPL-2.0); 199,9 МБ",
+ "f": [
+  "XAMPP от сообщества Apache Friends — один из самых известных сборников для локальной веб-разработки: в одном установщике собраны веб-сервер Apache, СУБД MariaDB (совместима с MySQL), интерпретаторы PHP и Perl, а также phpMyAdmin, локальный почтовый сервер Mercury и FTP-сервер FileZilla. Позволяет за считанные минуты поднять сайт на собственном компьютере.",
+  "Возможности: единая панель управления Control Panel для запуска и остановки модулей (Apache, MySQL/MariaDB, FileZilla FTP, Mercury), настройка портов Apache и MySQL прямо в панели, phpMyAdmin для работы с базами через браузер, phpPgAdmin/SQLite Manager для других баз, просмотр логов, обновлённые версии PHP 8.4 (с расширениями curl, mbstring, openssl, gd, intl, opcache, xdebug), поддержка виртуальных хостов через vhosts.conf и файл hosts, HTTPS с самоподписанным сертификатом, портативная версия, множество официальных документации и иконок приложений, поддержка Windows x64 и VC17.",
+  "Лицензия и нюансы: XAMPP бесплатный с открытым исходным кодом (GPL-2.0, проект Apache Friends); в каталоге файл xampp-windows-x64-8.4.28-2-VS17-installer.exe с зеркала SoftPortal (199,9 МБ). XAMPP предназначен для разработки и обучения, а не для публикации сайтов в интернет: по умолчанию нет пароля root у MariaDB и открыты панели, поэтому не выставляйте его напрямую наружу. Если порт 80 занят (IIS, Skype, Open Server), смените порт Apache на 8080 в панели. Версия — 8.4.28 (PHP 8.4, MariaDB 10.4+, x64); поддерживаются Windows 7–11 (x64); интерфейс на английском и других языках."
+ ],
+ "g": [
+  "Запустите скачанный xampp-windows-x64-8.4.28-2-VS17-installer.exe и установите пакет в C:\\xampp (без пробелов).",
+  "После установки оставьте галочку «Do you want to start the Control Panel now» и запустите XAMPP Control Panel.",
+  "В панели нажмите Start напротив Apache и MySQL — статус модуля станет зелёным (на порту 80 и 443).",
+  "Откройте http://localhost/phpmyadmin, создайте базу данных и пользователя, задайте пароль root (учётная запись/Пароль).",
+  "Разместите файлы сайта в папке C:\\xampp\\htdocs (например, C:\\xampp\\htdocs\\mysite) и откройте http://localhost/mysite.",
+  "Для виртуального хоста добавьте запись в C:\\Windows\\System32\\drivers\\etc\\hosts и настройте блок в C:\\xampp\\apache\\conf\\extra\\httpd-vhosts.conf.",
+  "Для смены порта нажмите Config в строке Apache, выберите порт 8080 и перезапустите сервер; логи — кнопка Logs в панели."
+ ],
+ "es": "XAMPP 8.4.28 (Apache Friends): a full web development stack — Apache, MariaDB, PHP and Perl in one installer with a graphical manager for local site testing; free (GPL-2.0); 199.9 MB",
+ "ef": [
+  "XAMPP by the Apache Friends community is one of the best-known local web development bundles: a single installer brings the Apache web server, MariaDB (MySQL-compatible), PHP and Perl, plus phpMyAdmin, a local Mercury mail server and a FileZilla FTP server. It lets you run a site on your own PC in minutes.",
+  "Features: one Control Panel to start and stop modules (Apache, MySQL/MariaDB, FileZilla FTP, Mercury), Apache and MySQL port settings right in the panel, phpMyAdmin for browser-based database work, phpPgAdmin/SQLite Manager for other databases, log viewing, updated PHP 8.4 with extensions (curl, mbstring, openssl, gd, intl, opcache, xdebug), virtual hosts via vhosts.conf and the hosts file, HTTPS with a self-signed certificate, a portable build, extensive documentation and application icons, Windows x64 with VC17 support.",
+  "Licence and caveats: XAMPP is free and open source (GPL-2.0, Apache Friends); the catalog file is xampp-windows-x64-8.4.28-2-VS17-installer.exe from a SoftPortal mirror (199.9 MB). XAMPP is for development and learning, not for publishing sites to the internet: MariaDB root has no password by default and panels are open, so never expose it directly. If port 80 is busy (IIS, Skype, Open Server) change Apache to 8080 in the panel. Version 8.4.28 (PHP 8.4, MariaDB 10.4+, x64); Windows 7–11 supported (x64); English and other UI languages."
+ ],
+ "eg": [
+  "Run the downloaded xampp-windows-x64-8.4.28-2-VS17-installer.exe and install to C:\\xampp (no spaces).",
+  "After setup keep the box Do you want to start the Control Panel now and launch XAMPP Control Panel.",
+  "In the panel click Start next to Apache and MySQL — the module status turns green (ports 80 and 443).",
+  "Open http://localhost/phpmyadmin, create a database and a user, set the root password (User accounts).",
+  "Put site files into C:\\xampp\\htdocs (e.g. C:\\xampp\\htdocs\\mysite) and open http://localhost/mysite.",
+  "For a virtual host add an entry to C:\\Windows\\System32\\drivers\\etc\\hosts and configure a block in C:\\xampp\\apache\\conf\\extra\\httpd-vhosts.conf.",
+  "To change the port click Config on the Apache row, pick 8080 and restart; logs are under the Logs button."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 1 ГБ (рекомендуется 2 ГБ)",
+  "disk": "Около 1,5 ГБ",
+  "extra": "Права администратора для установки и настройки hosts; свободные порты 80/443 (или смена порта); бесплатно (GPL-2.0)",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "1 GB or more (2 GB recommended)",
+  "diskEn": "About 1.5 GB",
+  "extraEn": "Administrator rights for installation and hosts; free ports 80/443 (or change the port); free (GPL-2.0)"
+ },
+ "shot": {"action": "keep"}
+},
+"1163": {
+ "s": "Apache HTTP Server 2.4.72 (Windows x64, сборка Apache Lounge): один из самых популярных веб-серверов — кроссплатформенный, гибко настраиваемый, с модульной архитектурой (mod_rewrite, mod_ssl, mod_proxy, HTTP/2) и поддержкой современных протоколов; бесплатно (Apache-2.0); 14,1 МБ",
+ "f": [
+  "Apache HTTP Server (httpd) — один из старейших и самых распространённых веб-серверов в мире: на нём работает значительная часть сайтов интернета. Он кроссплатформенный, открытый, гибко настраивается через конфигурационные файлы и поддерживает модульную архитектуру, позволяющую добавлять нужные функции без пересборки ядра.",
+  "Возможности: виртуальные хосты (несколько сайтов на одном сервере по имени и порту), модульная система (mod_rewrite для ЧПУ-ссылок, mod_ssl для HTTPS, mod_proxy и mod_proxy_http для реверс-прокси, mod_headers, mod_expires, mod_deflate для сжатия gzip, mod_http2 для HTTP/2, mod_php/mod_fcgid), .htaccess и управление доступом (Require, AllowOverride), базовая и дайджест-аутентификация, логирование (access/error log) с ротацией, балансировка нагрузки и кеширование (mod_cache), SSL/TLS через OpenSSL (в сборке Apache Lounge), работа как служба Windows (httpd -k install), средства диагностики (httpd -t, -M, -S), поддержка CGI/FastCGI, MPM-модули (WinNT, event).",
+  "Лицензия и нюансы: Apache HTTP Server бесплатный с открытым кодом (Apache License 2.0, проект Apache Software Foundation); в каталоге архив httpd-2.4.72-261209-Win64-VS18.zip с apachelounge.com (14,1 МБ) — официальная 64-битная сборка для Windows от Apache Lounge (включает OpenSSL), а не установщик: распаковывается в папку и настраивается вручную. Требуется распространяемый пакет Microsoft Visual C++ (VC++ 14.x/2015–2022, x64); после распаковки в httpd.conf нужно указать ServerRoot, Listen и DocumentRoot. Apache часто работает в связке с PHP и MySQL (см. XAMPP, Open Server) — он не подходит для новичков без опыта настройки конфигурации. Версия — 2.4.72; поддерживаются Windows 10/11 (x64); интерфейс отсутствует (управление из консоли и файлов конфигурации)."
+ ],
+ "g": [
+  "Скачайте и распакуйте архив httpd-2.4.72-261209-Win64-VS18.zip в папку без пробелов, например C:\\Apache24.",
+  "Установите распространяемый пакет Microsoft Visual C++ x64 (если не установлен).",
+  "Откройте C:\\Apache24\\conf\\httpd.conf в блокноте и поправьте пути: Define SRVROOT «C:/Apache24».",
+  "Найдите Listen 80 (при необходимости смените порт, например на 8080) и DocumentRoot «C:/Apache24/htdocs».",
+  "Проверьте конфигурацию командой: от администратора в C:\\Apache24\\bin выполните httpd -t; должно быть Syntax OK.",
+  "Установите службу: httpd -k install, затем запуск net start Apache2.4 или через оснастку «Службы».",
+  "Откройте в браузере http://localhost/ — должна появиться страница «It works!»; свои файлы кладите в папку htdocs."
+ ],
+ "es": "Apache HTTP Server 2.4.72 (Windows x64, Apache Lounge build): one of the most popular web servers — cross-platform, highly configurable, modular (mod_rewrite, mod_ssl, mod_proxy, HTTP/2) with modern protocol support; free (Apache-2.0); 14.1 MB",
+ "ef": [
+  "Apache HTTP Server (httpd) is one of the oldest and most widely used web servers: a large share of the web runs on it. It is cross-platform, open, configured through text files and modular, so features are added without rebuilding the core.",
+  "Features: virtual hosts (multiple sites on one server by name and port), a module system (mod_rewrite for clean URLs, mod_ssl for HTTPS, mod_proxy and mod_proxy_http for reverse proxying, mod_headers, mod_expires, mod_deflate for gzip compression, mod_http2 for HTTP/2, mod_php/mod_fcgid), .htaccess and access control (Require, AllowOverride), basic and digest auth, logging (access/error log) with rotation, load balancing and caching (mod_cache), SSL/TLS via OpenSSL (in the Apache Lounge build), running as a Windows service (httpd -k install), diagnostics (httpd -t, -M, -S), CGI/FastCGI and MPM modules (WinNT, event).",
+  "Licence and caveats: Apache HTTP Server is free and open source (Apache License 2.0, Apache Software Foundation); the catalog archive httpd-2.4.72-261209-Win64-VS18.zip from apachelounge.com (14.1 MB) is the official 64-bit Windows build by Apache Lounge (with OpenSSL), not an installer: unzip and configure manually. It needs the Microsoft Visual C++ 2015–2022 x64 redistributable; after unpacking set ServerRoot, Listen and DocumentRoot in httpd.conf. Apache is often paired with PHP and MySQL (see XAMPP, Open Server) and is not aimed at beginners without config experience. Version 2.4.72; Windows 10/11 supported (x64); no GUI (console and config files)."
+ ],
+ "eg": [
+  "Download and unzip httpd-2.4.72-261209-Win64-VS18.zip to a folder without spaces, e.g. C:\\Apache24.",
+  "Install the Microsoft Visual C++ x64 redistributable if it is missing.",
+  "Open C:\\Apache24\\conf\\httpd.conf in Notepad and fix paths: Define SRVROOT «C:/Apache24».",
+  "Find Listen 80 (change the port, e.g. 8080, if needed) and DocumentRoot «C:/Apache24/htdocs».",
+  "Check config: in C:\\Apache24\\bin as administrator run httpd -t; it should print Syntax OK.",
+  "Install the service: httpd -k install, then net start Apache2.4 or via the Services console.",
+  "Open http://localhost/ — the It works! page should appear; put your files into htdocs."
+ ],
+ "spec": {
+  "os": "Windows 10, 11",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 512 МБ",
+  "disk": "Около 100 МБ",
+  "extra": "Распространяемый пакет Visual C++ x64; права администратора для службы и порта 80; сборка без установщика (zip); бесплатно (Apache-2.0)",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "512 MB or more",
+  "diskEn": "About 100 MB",
+  "extraEn": "Visual C++ x64 redistributable; administrator rights for the service and port 80; zip build without installer; free (Apache-2.0)"
+ },
+ "shot": {"action": "keep"}
+},
+"1164": {
+ "s": "MySQL 8.0.40 (Oracle, Community Edition): популярная реляционная СУБД — высокая скорость работы, репликация, транзакции InnoDB и установщик с графическими средствами управления; бесплатно (GPL-2.0, с открытым кодом); 306,5 МБ",
+ "f": [
+  "MySQL — одна из самых популярных реляционных систем управления базами данных в мире: на ней работают сайты, интернет-магазины, CRM и корпоративные приложения. MySQL Community Edition распространяется бесплатно с открытым кодом и включает всё для развёртывания сервера баз данных на Windows.",
+  "Возможности: движок InnoDB с транзакциями ACID, внешними ключами и блокировками на уровне строк; язык SQL, хранимые процедуры и функции, триггеры, представления, оконные функции и CTE (WITH), JSON-типы и функции, полнотекстовый поиск, репликация master-replica и групповая репликация InnoDB Cluster, партиционирование таблиц, шифрование соединений и данных (TLS), аутентификация caching_sha2_password, роли и управление правами, бэкап и восстановление через mysqldump/mysqlpump, утилиты mysql, mysqladmin, MySQL Installer с графическим выбором продуктов (Server, Workbench, Shell, Router, Connectors) и настройкой конфигурации, ведение журнала, мониторинг через Performance Schema, совместимость с phpMyAdmin, XAMPP, Open Server и большинством PHP-скриптов.",
+  "Лицензия и нюансы: MySQL Community Edition бесплатна и открыта (GPL-2.0, владелец — Oracle Corporation); коммерческая лицензия нужна для закрытого кода и платной поддержки. В каталоге файл mysql-installer-community-8.0.40.0.msi с зеркала SoftPortal (306,5 МБ) — установщик MySQL Installer Community, через который ставится сервер 8.0.40 и сопутствующие продукты. Ветка 8.0 — предыдущая (актуальная линейка — 8.4 LTS и инновационная 9.x), но 8.0 широко используется и совместима со старыми приложениями. Требуются права администратора, при установке задаётся пароль root; по умолчанию сервер слушает только localhost. Поддерживаются Windows 10/11 (x64); интерфейс MySQL Workbench на английском."
+ ],
+ "g": [
+  "Запустите скачанный mysql-installer-community-8.0.40.0.msi и выберите «Developer Default» или «Custom» (Server + Workbench + Shell).",
+  "В списке продуктов нажмите «Execute», чтобы установить MySQL Server 8.0.40 и компоненты, затем Next.",
+  "На шаге «Type and Networking» выберите Config Type: Development Computer, порт 3306, откройте порт в брандмауэре.",
+  "Задайте пароль пользователя root («Authentication Method» — Use Strong Password Encryption) и при желании добавьте пользователей.",
+  "На шаге «Windows Service» оставьте галочку настройки службы Windows (MySQL80), автозапуск.",
+  "Примените конфигурацию («Execute») и завершите мастер; убедитесь, что служба MySQL80 запущена в оснастке «Службы».",
+  "Подключитесь: в командной строке mysql -u root -p (пароль root), создайте базу CREATE DATABASE site; в Workbench откройте подключение Local instance MySQL80."
+ ],
+ "es": "MySQL 8.0.40 (Oracle, Community Edition): a popular relational DBMS — high performance, replication, InnoDB transactions and an installer with graphical management tools; free (GPL-2.0, open source); 306.5 MB",
+ "ef": [
+  "MySQL is one of the world's most popular relational database management systems: websites, online stores, CRM and enterprise apps run on it. MySQL Community Edition is free, open source and includes everything needed to deploy a database server on Windows.",
+  "Features: the InnoDB engine with ACID transactions, foreign keys and row-level locking; SQL, stored procedures and functions, triggers, views, window functions and CTEs (WITH); JSON types and functions; full-text search; master-replica and InnoDB Cluster group replication; table partitioning; TLS encryption for connections and data; caching_sha2_password authentication; roles and privilege management; backup and restore via mysqldump/mysqlpump; mysql, mysqladmin; MySQL Installer with graphical product selection (Server, Workbench, Shell, Router, Connectors) and configuration; logging, Performance Schema monitoring; compatibility with phpMyAdmin, XAMPP, Open Server and most PHP apps.",
+  "Licence and caveats: MySQL Community Edition is free and open source (GPL-2.0, owned by Oracle Corporation); a commercial licence is needed for closed-source redistribution and paid support. The catalog file mysql-installer-community-8.0.40.0.msi from a SoftPortal mirror (306.5 MB) is the MySQL Installer Community that installs server 8.0.40 and related products. The 8.0 branch is the previous one (current lines are 8.4 LTS and innovation 9.x) but remains widely used and compatible with legacy apps. Administrator rights required, a root password is set during setup; by default the server listens on localhost only. Windows 10/11 supported (x64); MySQL Workbench UI is English."
+ ],
+ "eg": [
+  "Run the downloaded mysql-installer-community-8.0.40.0.msi and pick Developer Default or Custom (Server + Workbench + Shell).",
+  "In the product list click Execute to install MySQL Server 8.0.40 and components, then Next.",
+  "On Type and Networking choose Config Type: Development Computer, port 3306, open the port in the firewall.",
+  "Set the root password (Authentication Method — Use Strong Password Encryption) and add users if needed.",
+  "On Windows Service keep the Windows service option (MySQL80) with auto-start.",
+  "Click Execute to apply configuration and finish the wizard; confirm the MySQL80 service is running in Services.",
+  "Connect: mysql -u root -p in a prompt (root password), create a database CREATE DATABASE site; in Workbench open Local instance MySQL80."
+ ],
+ "spec": {
+  "os": "Windows 10, 11",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 2 ГБ (рекомендуется 4 ГБ)",
+  "disk": "Около 1,5 ГБ (плюс место под базы данных)",
+  "extra": "Права администратора; свободный порт 3306; интернет для загрузки некоторых продуктов установщика; бесплатно (GPL-2.0)",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "2 GB or more (4 GB recommended)",
+  "diskEn": "About 1.5 GB (plus space for databases)",
+  "extraEn": "Administrator rights; free port 3306; internet for some installer products; free (GPL-2.0)"
+ },
+ "shot": {"action": "keep"}
+}
+}

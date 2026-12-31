@@ -1,0 +1,346 @@
+{
+"911": {
+ "s": "JellyBox Player: музыкальный клиент для Jellyfin, Emby и Navidrome (AGPL-3.0) — офлайн-загрузки, кастинг, CarPlay и Android Auto, синхронные тексты песен, скробблинг Last.fm и ListenBrainz, цветовая схема из обложки альбома; это клиент, а не сервер",
+ "f": [
+  "JellyBox (avdept/JellyBoxPlayer) — бесплатный музыкальный клиент с открытым кодом (AGPL-3.0): «Navidrome, Jellyfin and Emby music player for Android, iOS, macOS, Windows, Linux and Android TV»; также протестирован с gonic и LMS. Важно: JellyBox — клиент, а не сервер — нужен доступ к работающему серверу Jellyfin, Emby или Navidrome с музыкальной библиотекой.",
+  "Возможности (по README): подключение к Jellyfin, Emby или Navidrome (Subsonic API) и переключение между серверами без выхода; вход Jellyfin Quick Connect; альбомы, исполнители, жанры, плейлисты и поиск по всей библиотеке; любимые треки синхронизируются с сервером; воспроизведение помнит очередь и позицию между запусками; синхронные тексты песен; потоковые профили с автоматическим транскодированием; офлайн-загрузки и полный офлайн-режим; скробблинг в ListenBrainz и Last.fm; цветовая схема из обложки альбома; медиа-клавиши и глобальные горячие клавиши.",
+  "windows-setup.exe (2.14.0, 31,4 МБ, Windows 10/11 x64; есть и портативный zip). Права администратора для установки; интернет или локальная сеть до вашего музыкального сервера; интерфейс английский."
+ ],
+ "g": [
+  "Убедитесь, что у вас есть доступ к серверу Jellyfin, Emby или Navidrome с музыкальной библиотекой.",
+  "Скачайте windows-setup.exe со страницы релизов GitHub (avdept/JellyBoxPlayer) и установите (или возьмите портативный zip).",
+  "Запустите JellyBox и добавьте свой сервер: адрес, логин и пароль (или Jellyfin Quick Connect).",
+  "Выберите библиотеку и просматривайте альбомы, исполнителей, жанры и плейлисты.",
+  "Настройте качество потока и скачайте любимые альбомы для офлайн-прослушивания.",
+  "При желании подключите в настройках скробблинг Last.fm или ListenBrainz."
+ ],
+ "es": "JellyBox Player: a music client for Jellyfin, Emby and Navidrome (AGPL-3.0) — offline downloads, casting, CarPlay and Android Auto, synced lyrics, Last.fm and ListenBrainz scrobbling, artwork-driven colour scheme; a client, not a server",
+ "ef": [
+  "JellyBox (avdept/JellyBoxPlayer) is a free open-source (AGPL-3.0) music client: Navidrome, Jellyfin and Emby music player for Android, iOS, macOS, Windows, Linux and Android TV; also tested with gonic and LMS. Important: JellyBox is a client, not a server — you need access to a running Jellyfin, Emby or Navidrome server with a music library.",
+  "Features (per README): connect to Jellyfin, Emby or Navidrome (Subsonic API) and switch between servers without signing out; Jellyfin Quick Connect; albums, artists, genres, playlists and search across the library; favourite tracks sync back to your server; playback memory keeps the queue and position between restarts; time-synced lyrics; per-connection streaming profiles with automatic transcoding; offline downloads and a full offline mode; ListenBrainz and Last.fm scrobbling; a colour scheme generated from the album artwork; media keys and global keyboard shortcuts.",
+  "windows-setup.exe (2.14.0, 31.4 MB, Windows 10/11 x64; a portable zip exists too). Admin rights for installation; internet or LAN access to your music server; English UI."
+ ],
+ "eg": [
+  "Make sure you have access to a Jellyfin, Emby or Navidrome server with a music library.",
+  "Download windows-setup.exe from the GitHub releases page (avdept/JellyBoxPlayer) and install it (or take the portable zip).",
+  "Launch JellyBox and add your server: address, login and password (or Jellyfin Quick Connect).",
+  "Pick the library and browse albums, artists, genres and playlists.",
+  "Configure streaming quality and download favourite albums for offline listening.",
+  "Optionally connect Last.fm or ListenBrainz scrobbling in the settings."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый x64",
+  "ram": "300 МБ (рекомендуется 512 МБ)",
+  "disk": "150 МБ + место под офлайн-загрузки",
+  "extra": "Доступ к серверу Jellyfin, Emby или Navidrome; интернет или локальная сеть; права администратора для установки; интерфейс английский",
+  "cpuEn": "Any x86-64 compatible",
+  "ramEn": "300 MB (512 MB recommended)",
+  "diskEn": "150 MB + room for offline downloads",
+  "extraEn": "Access to a Jellyfin, Emby or Navidrome server; internet or LAN; admin rights for installation; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"912": {
+ "s": "WinXcorners: лёгкая утилита активных углов экрана для Windows 10/11 (MIT) — наведите мышь в угол, чтобы открыть представление задач, свернуть окна, запустить заставку, погасить мониторы, открыть меню или выполнить свой exe либо последовательность клавиш; не срабатывает в полноэкранных играх",
+ "f": [
+  "WinXcorners (vhanla/winxcorners) — бесплатная лёгкая утилита с открытым кодом (MIT) для Windows 10 и 11: назначает действия, которые срабатывают при наведении мыши на углы экрана.",
+  "Возможности (по README): действия по углам — показать все окна (Win+Tab), показать рабочий стол, запустить экранную заставку, погасить мониторы, открыть меню «Пуск» или центр уведомлений, спрятать другие окна (как Win+Home), запустить свой exe с параметрами или выполнить последовательность нажатий клавиш; для каждого угла — своё действие; тонкая настройка чувствительности и задержки, автозапуск, работа в системном трее; не срабатывает при перетаскивании мышью и в полноэкранных приложениях; опциональный видимый обратный отсчёт; учитывает тёмную и светлую темы Windows 10/11.",
+  "WinXCorners1.3.2.zip (1.3.2, 507 КБ, Windows 10 x86/x64 и Windows 11; по README нужно около 9 МБ ОЗУ и 1,4 МБ на диске). Портативная: распаковать и запустить, настройки сохраняются рядом; интерфейс английский (есть переводы)."
+ ],
+ "g": [
+  "Скачайте WinXCorners1.3.2.zip со страницы релизов GitHub (vhanla/winxcorners) и распакуйте в постоянную папку.",
+  "Запустите exe — программа свернётся в системный трей.",
+  "Откройте окно настроек из значка в трее.",
+  "Для каждого угла экрана выберите действие (представление задач, рабочий стол, заставка, погасить мониторы и др.).",
+  "Настройте задержку и чувствительность срабатывания, при желании включите автозапуск.",
+  "Для своего действия выберите Custom и укажите exe с параметрами или последовательность клавиш."
+ ],
+ "es": "WinXcorners: a lightweight hot-corners utility for Windows 10/11 (MIT) — hover the mouse in a corner to open Task View, show the desktop, start the screensaver, turn off monitors, open Start or run your own exe or key sequence; does not fire in fullscreen games",
+ "ef": [
+  "WinXcorners (vhanla/winxcorners) is a free lightweight open-source (MIT) utility for Windows 10 and 11: it assigns actions triggered when you hover the mouse over screen corners.",
+  "Features (per README): corner actions — Show All Windows (Win+Tab), Show Desktop, Start Screen Saver, Turn Off Monitors, Start Menu, Action Center, Hide Other Windows (like Win+Home), run a custom exe with command-line parameters or fire a custom hotkey sequence; a different action per corner; fine-tuning of hover sensitivity and delay, autostart, system tray integration; does not trigger while dragging content or in fullscreen apps; an optional visible countdown timer; follows Windows 10/11 dark and light themes.",
+  "WinXCorners1.3.2.zip (1.3.2, 507 KB, Windows 10 x86/x64 and Windows 11; about 9 MB RAM and 1.4 MB disk per README). Portable: unzip and run, settings are saved next to it; English UI (translations available)."
+ ],
+ "eg": [
+  "Download WinXCorners1.3.2.zip from the GitHub releases page (vhanla/winxcorners) and unpack it into a permanent folder.",
+  "Run the exe: the app minimises to the system tray.",
+  "Open the settings window from the tray icon.",
+  "For each screen corner pick an action (Task View, desktop, screensaver, turn off monitors, etc.).",
+  "Tune the trigger delay and sensitivity and enable autostart if you like.",
+  "For your own action choose Custom and specify an exe with parameters or a key sequence."
+ ],
+ "spec": {
+  "os": "Windows 10 (x86/x64) / Windows 11",
+  "bit": "x86 / x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "50 МБ (по README около 9 МБ)",
+  "disk": "5 МБ (по README 1,4 МБ)",
+  "extra": "Установка и права администратора не нужны; интерфейс английский (есть переводы)",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "50 MB (about 9 MB per README)",
+  "diskEn": "5 MB (1.4 MB per README)",
+  "extraEn": "No installation or admin rights; English UI (translations available)"
+ },
+ "shot": {"action": "keep"}
+},
+"913": {
+ "s": "Atlas Filemanager: нативный файловый менеджер на Rust и GPUI с GPU-ускорением (AGPL-3.0) — вкладки и разделённые панели, пять режимов просмотра (сетка, список, детали, колонки Miller, дерево), мгновенный fuzzy-поиск, архивы как папки, Quick Look по пробелу, командная палитра, темы Nord, Dracula, Rose Pine",
+ "f": [
+  "Atlas (neondeex/atlas-filemanager) — бесплатный файловый менеджер с открытым кодом (AGPL-3.0): «The file manager at the speed of thought. Native, GPU-accelerated and local-first — built with Rust and GPUI for Windows and Linux»; есть версия в Microsoft Store и сайт atlasnative.com.",
+  "Возможности (по README): пять видов в каждой панели — сетка, список, детали, колонки Miller и дерево, каждая вкладка и панель помнит свою раскладку; вкладки и разделённые панели (перетащите вкладку в сплит) с автоматическим восстановлением сеанса; индексовый fuzzy-поиск по миллионам путей с превью и переходом к папке по Ctrl+K; командная палитра Ctrl+Shift+P и поиск по меню; архивы ZIP, RAR, 7Z, TAR и ISO как папки без распаковки; Quick Look по пробелу для изображений, PDF, Office, медиа и кода, Drop Zone; темы Light, Dark, Nord, Dracula, Rose Pine и наборы значков VS Code; нативное перечисление NtQueryDirectoryFile, GPU-рендеринг, параллельный CopyFile2; все сочетания клавиш переназначаются (Ctrl+,).",
+  "AtlasSetup-0.3.3.exe (0.3.3, 36 МБ, Windows 10/11 x64; есть портативный ZIP и версия в Microsoft Store). Бесплатно, без аккаунта; необязательная платная лицензия Founding снимает лимиты панелей и профилей; интерфейс многоязычный, включая русский."
+ ],
+ "g": [
+  "Скачайте AtlasSetup-0.3.3.exe со страницы релизов GitHub (neondeex/atlas-filemanager) или установите из Microsoft Store; есть портативный ZIP.",
+  "Запустите Atlas: открывайте вкладки по Ctrl+T, а чтобы разделить панель — перетащите вкладку к краю.",
+  "Переключайте виды (сетка, список, детали, колонки Miller, дерево) и раскладки панелей.",
+  "Нажмите Ctrl+F для фильтра папки или Ctrl+Shift+F для поиска по подпапкам; Ctrl+K — быстрый переход к папке.",
+  "Выделите файл и нажмите Пробел для Quick Look; открывайте архивы ZIP/RAR/7Z/TAR/ISO как папки.",
+  "Вызовите командную палитру по Ctrl+Shift+P или переназначьте сочетания клавиш через Ctrl+,."
+ ],
+ "es": "Atlas Filemanager: a native Rust/GPUI GPU-accelerated file manager (AGPL-3.0) — tabs and split panes, five views (grid, list, details, Miller columns, tree), instant fuzzy search, archives as folders, Space Quick Look, command palette, Nord, Dracula, Rose Pine themes",
+ "ef": [
+  "Atlas (neondeex/atlas-filemanager) is a free open-source (AGPL-3.0) file manager: The file manager at the speed of thought. Native, GPU-accelerated and local-first — built with Rust and GPUI for Windows and Linux; also in the Microsoft Store, website atlasnative.com.",
+  "Features (per README): five views per pane — Grid, List, Details, Miller columns and Tree, each tab and split pane remembers its own layout; tabs and splits (drag a tab into a split) with automatic session restore; indexed fuzzy search across millions of paths with live inline previews and Ctrl+K folder jump; command palette Ctrl+Shift+P and searchable menus; archives ZIP, RAR, 7Z, TAR and ISO as folders without extracting; Space Quick Look for images, PDFs, Office files, media and code, plus a Drop Zone; Light, Dark, Nord, Dracula and Rose Pine themes and VS Code icon packs; native NtQueryDirectoryFile enumeration, GPU rendering and parallel CopyFile2; every shortcut is remappable (Ctrl+,).",
+  "AtlasSetup-0.3.3.exe (0.3.3, 36 MB, Windows 10/11 x64; a portable ZIP and a Microsoft Store build exist). Free with no account; an optional one-time Founding License raises pane and profile limits; multilingual UI including Russian."
+ ],
+ "eg": [
+  "Download AtlasSetup-0.3.3.exe from the GitHub releases page (neondeex/atlas-filemanager) or install from the Microsoft Store; a portable ZIP is available.",
+  "Launch Atlas: open tabs with Ctrl+T and drag a tab to an edge to create a split.",
+  "Switch views (Grid, List, Details, Miller columns, Tree) and pane layouts.",
+  "Press Ctrl+F to filter the folder or Ctrl+Shift+F to search subfolders; Ctrl+K jumps to a folder.",
+  "Select a file and press Space for Quick Look; open ZIP/RAR/7Z/TAR/ISO archives as folders.",
+  "Open the command palette with Ctrl+Shift+P or remap shortcuts via Ctrl+,."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый x64",
+  "ram": "300 МБ (рекомендуется 512 МБ)",
+  "disk": "100 МБ свободного места",
+  "extra": "Права администратора для установки; бесплатно без аккаунта; интерфейс многоязычный, включая русский",
+  "cpuEn": "Any x86-64 compatible",
+  "ramEn": "300 MB (512 MB recommended)",
+  "diskEn": "100 MB free space",
+  "extraEn": "Admin rights for installation; free with no account; multilingual UI including Russian"
+ },
+ "shot": {"action": "keep"}
+},
+"914": {
+ "s": "AdbFileManager: альтернатива медленному MTP для перекидывания файлов на Android — копирует через отладочный протокол adb (около 41 МиБ/с по USB 2.0 против примерно 10 Мбит/с у MTP); нужна включённая отладка по USB",
+ "f": [
+  "AdbFileManager (T0biasCZe/AdbFileManager) — бесплатная программа с открытым кодом (лицензия в репозитории): «Alternative for the MTP which is very slow. It uses adb protocol to copy files which is lot faster» — нативный менеджер файлов для Android-устройств с ПК.",
+  "По тестам автора (README): копирование идёт со скоростью около 41,6 МиБ/с по USB 2.0, тогда как MTP — около 10 Мбит/с. Написан на C# и Windows Forms; версий для Linux и macOS нет. Управление: двойной клик — войти в папку (или Enter), Backspace — на уровень вверх (или двойной клик по заголовку списка), затем выделить файлы и нажать стрелку в нужную сторону копирования.",
+  "AFM.v1.10.1.with.NET.Runtime.bundled.zip (1.10.1, 70,9 МБ, Windows 10/11 x64 — .NET 8 Runtime уже внутри). На Android нужно включить «Отладка по USB» в настройках для разработчиков; подключение по кабелю USB; интерфейс английский."
+ ],
+ "g": [
+  "На Android включите «Для разработчиков» и «Отладка по USB», подключите телефон кабелем и разрешите отладку на экране устройства.",
+  "Скачайте AFM.v1.10.1.with.NET.Runtime.bundled.zip со страницы релизов GitHub (T0biasCZe/AdbFileManager) и распакуйте (или установите 32-битный .NET 8 Runtime и возьмите вариант без Runtime).",
+  "Запустите программу — она покажет подключённые Android-устройства.",
+  "В двух панелях откройте нужные папки на ПК и на телефоне (двойной клик — вход, Backspace — наверх).",
+  "Выделите файлы и нажмите стрелку в сторону назначения, чтобы скопировать их.",
+  "Дождитесь завершения — скорость заметно выше, чем у MTP."
+ ],
+ "es": "AdbFileManager: an alternative to slow MTP for moving files to Android — copies over the adb debugging protocol (~41 MiB/s over USB 2.0 vs ~10 Mbit/s with MTP); USB debugging must be enabled",
+ "ef": [
+  "AdbFileManager (T0biasCZe/AdbFileManager) is a free open-source (licence in repo) program: Alternative for the MTP which is very slow. It uses adb protocol to copy files which is lot faster — a native file manager for Android devices from a PC.",
+  "Per the author's tests (README): copying runs at about 41.6 MiB/s over USB 2.0, while MTP manages around 10 Mbit/s. Written in C# with Windows Forms; there is no Linux or macOS version. Controls: double-click to enter a folder (or Enter), Backspace to go up (or double-click the list header), select files and press the arrow in the copy direction.",
+  "AFM.v1.10.1.with.NET.Runtime.bundled.zip (1.10.1, 70.9 MB, Windows 10/11 x64 — .NET 8 Runtime bundled). Enable USB debugging in Android developer settings; connect over a USB cable; English UI."
+ ],
+ "eg": [
+  "On Android enable Developer options and USB debugging, connect the phone with a cable and allow debugging on the device screen.",
+  "Download AFM.v1.10.1.with.NET.Runtime.bundled.zip from the GitHub releases page (T0biasCZe/AdbFileManager) and unpack it (or install the 32-bit .NET 8 Runtime and take the non-bundled build).",
+  "Run the program: it shows connected Android devices.",
+  "Open the folders you need on the PC and on the phone in the two panes (double-click to enter, Backspace to go up).",
+  "Select files and press the arrow toward the destination to copy them.",
+  "Wait for completion: speed is noticeably higher than with MTP."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64 (.NET 8 Runtime внутри архива)",
+  "cpu": "Любой x86-совместимый",
+  "ram": "300 МБ (рекомендуется 512 МБ)",
+  "disk": "150 МБ свободного места",
+  "extra": "Android-смартфон с включённой отладкой по USB и USB-кабель; интерфейс английский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "300 MB (512 MB recommended)",
+  "diskEn": "150 MB free space",
+  "extraEn": "An Android phone with USB debugging enabled and a USB cable; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"915": {
+ "s": "Ggh: консольная утилита для SSH (Apache-2.0) — ggh без аргументов открывает интерактивный список прошлых SSH-сессий; ggh - показывает и фильтрует хосты из ~/.ssh/config; запуск как обычного ssh: ggh user@server -p2222",
+ "f": [
+  "Ggh (byawitz/ggh) — бесплатная консольная утилита с открытым кодом (Apache-2.0): «Recall your SSH sessions (also search your SSH config file)» — написана на Go, распространяется одним бинарником.",
+  "Как работает (по README): ggh без аргументов — интерактивный список предыдущих сессий; ggh - — интерактивный список всех записей ~/.ssh/config; ggh - stage — фильтр списка конфигурации по строке; при этом ggh работает как обычный ssh: ggh root@server.com, ggh root@server.com -p2440; есть неинтерактивный вывод истории и конфигурации (см. README); установка скриптом PowerShell, go install или готовым бинарником.",
+  "ggh_windows_x86_64.exe (0.1.5, 3,66 МБ, Windows 10/11 x64 — один exe, установка не нужна). Нужен клиент OpenSSH (ssh встроен в Windows 10/11); интерфейс командной строки (английский)."
+ ],
+ "g": [
+  "Скачайте ggh_windows_x86_64.exe со страницы релизов GitHub (byawitz/ggh) и положите в папку из PATH (например, C:\\Tools).",
+  "Выполните ggh root@server.com — утилита работает как обычный ssh и запоминает сессию.",
+  "Запустите ggh без аргументов — появится интерактивный список прошлых сессий; выберите нужную стрелками и Enter.",
+  "Выполните ggh - — увидите интерактивный список хостов из ~/.ssh/config.",
+  "Выполните ggh - stage — список конфигурации отфильтруется по строке.",
+  "Для неинтерактивного вывода истории и конфигурации используйте флаги из README репозитория."
+ ],
+ "es": "Ggh: a command-line SSH helper (Apache-2.0) — ggh with no arguments opens an interactive list of past SSH sessions; ggh - lists and filters hosts from ~/.ssh/config; run it like plain ssh: ggh user@server -p2222",
+ "ef": [
+  "Ggh (byawitz/ggh) is a free open-source (Apache-2.0) command-line utility: Recall your SSH sessions (also search your SSH config file) — written in Go, shipped as a single binary.",
+  "How it works (per README): ggh with no arguments opens an interactive list of previous sessions; ggh - opens an interactive list of all ~/.ssh/config entries; ggh - stage filters the config list by a string; ggh can also be used like plain ssh: ggh root@server.com, ggh root@server.com -p2440; non-interactive history and config output flags are in the README; install via the PowerShell script, go install or the release binary.",
+  "ggh_windows_x86_64.exe (0.1.5, 3.66 MB, Windows 10/11 x64 — a single exe, no installation). Needs an OpenSSH client (ssh is built into Windows 10/11); command-line interface (English)."
+ ],
+ "eg": [
+  "Download ggh_windows_x86_64.exe from the GitHub releases page (byawitz/ggh) and put it into a folder in PATH (for example C:\\Tools).",
+  "Run ggh root@server.com: it works like plain ssh and remembers the session.",
+  "Run ggh with no arguments: an interactive list of previous sessions appears; pick one with the arrows and Enter.",
+  "Run ggh -: you get an interactive list of hosts from ~/.ssh/config.",
+  "Run ggh - stage: the config list is filtered by the string.",
+  "For non-interactive history and config output use the flags from the repository README."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "50 МБ свободной памяти",
+  "disk": "10 МБ свободного места",
+  "extra": "Клиент OpenSSH (встроен в Windows 10/11) и доступ к SSH-серверу; установка не требуется; интерфейс командной строки",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "50 MB of free memory",
+  "diskEn": "10 MB free space",
+  "extraEn": "An OpenSSH client (built into Windows 10/11) and access to an SSH server; no installation; command-line interface"
+ },
+ "shot": {"action": "keep"}
+},
+"916": {
+ "s": "OneXray: открытый клиент на ядре Xray-core для Windows, macOS, Linux, Android и iOS (GPL-3.0) — ссылки-шаринг, Xray JSON, подписки, ручные группы, проверка серверов, умная и своя маршрутизация, тёмная и светлая темы, пять языков интерфейса; только клиент, серверов и подписок не даёт",
+ "f": [
+  "OneXray (YuanDevTeam/OneXray) — бесплатный клиент с открытым кодом (GPL-3.0 с исключением для VPN-провайдеров): «An open-source Xray-core client for phones, tablets and desktops» — для iPhone, iPad, Mac, Android, Windows и Linux.",
+  "Возможности (по README): светлая и тёмная темы и пять языков интерфейса; ссылки-шаринг, Xray JSON, подписки, ручные группы серверов и тестирование серверов; Smart и Custom Routing, Raw JSON и полные конфигурации провайдеров, включая Remnawave; для региональных категорий GeoIP/GeoSite можно добавить сторонние .dat-файлы; без аккаунтов, рекламы, аналитики и трекинга. Важно: OneXray — только клиент, он не предоставляет серверы, не продаёт подписки и не берёт денег.",
+  "OneXray-windows-amd64.exe (26.12.4, 55,2 МБ, Windows 10/11 x64 — один исполняемый файл). Нужны собственные серверы или подписка у выбранного провайдера; права администратора не нужны; интерфейс английский (есть русский и китайский)."
+ ],
+ "g": [
+  "Скачайте OneXray-windows-amd64.exe со страницы релизов GitHub (YuanDevTeam/OneXray) и запустите.",
+  "Добавьте серверы: по ссылке-шарингу, из Xray JSON, по подписке или вручную группой.",
+  "Протестируйте серверы и выберите рабочий.",
+  "Настройте маршрутизацию: Smart Routing или свой набор правил (Raw JSON, категории GeoIP/GeoSite).",
+  "Включите подключение и проверьте работу через выбранный сервер.",
+  "При желании смените тему и язык интерфейса в настройках; помните, что программа не продаёт подписки и не оказывает услуги доступа."
+ ],
+ "es": "OneXray: an open-source Xray-core client for Windows, macOS, Linux, Android and iOS (GPL-3.0) — share links, Xray JSON, subscriptions, manual groups, server testing, smart and custom routing, dark and light themes, five UI languages; a client only, no servers or subscriptions",
+ "ef": [
+  "OneXray (YuanDevTeam/OneXray) is a free open-source (GPL-3.0 with a VPN Provider Exception) client: An open-source Xray-core client for phones, tablets and desktops — for iPhone, iPad, Mac, Android, Windows and Linux.",
+  "Features (per README): light and dark themes and five interface languages; share links, Xray JSON, subscriptions, manual groups and server testing; Smart and Custom Routing, Raw JSON and complete provider configurations including Remnawave; third-party .dat files can be added for regional GeoIP/GeoSite categories; no accounts, advertising, analytics or tracking. Important: OneXray is a client only — it provides no servers, sells no subscriptions and charges no fees.",
+  "OneXray-windows-amd64.exe (26.12.4, 55.2 MB, Windows 10/11 x64 — a single executable). You need your own servers or a subscription from your provider; no admin rights; English UI (Russian and Chinese included)."
+ ],
+ "eg": [
+  "Download OneXray-windows-amd64.exe from the GitHub releases page (YuanDevTeam/OneXray) and run it.",
+  "Add servers: via a share link, Xray JSON, a subscription or a manual group.",
+  "Test the servers and pick a working one.",
+  "Configure routing: Smart Routing or your own rule set (Raw JSON, GeoIP/GeoSite categories).",
+  "Turn the connection on and check that traffic works through the selected server.",
+  "Optionally change the theme and UI language in settings; remember the app sells no subscriptions and provides no access service."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый x64",
+  "ram": "300 МБ (рекомендуется 512 МБ)",
+  "disk": "150 МБ свободного места",
+  "extra": "Собственные серверы или подписка у провайдера; интернет; права администратора не нужны; интерфейс английский (есть русский и китайский)",
+  "cpuEn": "Any x86-64 compatible",
+  "ramEn": "300 MB (512 MB recommended)",
+  "diskEn": "150 MB free space",
+  "extraEn": "Your own servers or a provider subscription; internet; no admin rights; English UI (Russian and Chinese included)"
+ },
+ "shot": {"action": "keep"}
+},
+"917": {
+ "s": "PCLink Server: веб-ориентированный сервер удалённого управления ПК — потоковый экран с низкой задержкой, клавиатура и мышь, громкость и медиа-клавиши, удалённый проводник и диспетчер процессов, встроенный терминал в браузере; HTTPS, ручное подтверждение устройств, система расширений",
+ "f": [
+  "PCLink Server (BYTEDz/PCLink) — бесплатный сервер с открытым кодом (двойная лицензия BYTEDZ, условия в репозитории): «The secure backbone for your personal PC remote control ecosystem» — бэкенд на FastAPI, адаптивный веб-интерфейс и система плагинов.",
+  "Возможности (по README): управление из браузера — настройка сервера и управление спаренными устройствами из веб-интерфейса; zero-trust безопасность — обязательный HTTPS, ручное подтверждение устройств и криптографически стойкие сессии; синхронизация периферии — клавиатура, мышь, системная громкость и медиа-воспроизведение; удалённый проводник — файловый браузер и менеджер процессов; встроенный терминал; потоковый экран с ультранизкой задержкой на движке ferrumcast; расширяемая архитектура; мобильное приложение для Android с сопряжением по QR-коду.",
+  "PCLink-5.2.0-windows-x86_64-installer.exe (5.2.0, 57,5 МБ, Windows 10/11 x64). Программа глубоко интегрируется в систему (удалённый ввод, захват экрана, терминал), поэтому антивирус может давать ложные срабатывания (по README); права администратора; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте PCLink-5.2.0-windows-x86_64-installer.exe со страницы релизов GitHub (BYTEDz/PCLink) и установите.",
+  "Запустите PCLink Server — поднимется веб-интерфейс; откройте его в браузере.",
+  "При желании установите приложение PCLink Mobile (Android), отсканируйте QR-код из веб-интерфейса и одобрите подключение.",
+  "Новые устройства подтверждайте вручную — доступ выдаётся только спаренным.",
+  "Пользуйтесь удалённым экраном, клавиатурой и мышью, проводником и терминалом из браузера.",
+  "При необходимости добавляйте возможности через систему расширений (Wiki проекта)."
+ ],
+ "es": "PCLink Server: a web-first remote PC control server — low-latency screen streaming, keyboard and mouse, volume and media keys, remote explorer and process manager, a built-in browser terminal; HTTPS, manual device approval, extension system",
+ "ef": [
+  "PCLink Server (BYTEDz/PCLink) is a free open-source (BYTEDZ dual licence, see repo) server: The secure backbone for your personal PC remote control ecosystem — a FastAPI backend, a responsive Web UI and a plugin system.",
+  "Features (per README): Web-First Management — configure the server and manage paired devices from your browser; Zero-Trust Security — mandatory HTTPS, manual device approval and cryptographically secure sessions; Peripheral Sync — keyboard, mouse, system volume and media playback; Remote Explorer — remote file browser and process manager; Integrated Shell — WebSocket-powered terminal; Ultra-Low Latency Streaming — screen capture and streaming powered by ferrumcast; Extensible Architecture — the built-in extension system; an Android companion app pairs via QR code.",
+  "PCLink-5.2.0-windows-x86_64-installer.exe (5.2.0, 57.5 MB, Windows 10/11 x64). It integrates deeply with the system (remote input, screen capture, terminal), so antivirus may show false positives (per README); admin rights; English UI."
+ ],
+ "eg": [
+  "Download PCLink-5.2.0-windows-x86_64-installer.exe from the GitHub releases page (BYTEDz/PCLink) and install it.",
+  "Start PCLink Server: the web UI comes up; open it in a browser.",
+  "Optionally install PCLink Mobile (Android), scan the QR code from the web UI and approve the connection.",
+  "Approve new devices manually: access is granted only to paired devices.",
+  "Use the remote screen, keyboard and mouse, the explorer and the terminal from the browser.",
+  "Add capabilities through the extension system if needed (project Wiki)."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый x64",
+  "ram": "512 МБ (рекомендуется 1 ГБ)",
+  "disk": "300 МБ свободного места",
+  "extra": "Права администратора; порт для веб-интерфейса и HTTPS; для управления с телефона — PCLink Mobile (Android); интерфейс английский",
+  "cpuEn": "Any x86-64 compatible",
+  "ramEn": "512 MB (1 GB recommended)",
+  "diskEn": "300 MB free space",
+  "extraEn": "Admin rights; a port for the web UI and HTTPS; PCLink Mobile (Android) for phone control; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"918": {
+ "s": "Ipasim: эмулятор iOS-приложений для Windows (MIT) — берёт скомпилированное iOS-приложение, эмулирует его машинный код, а системные функции iOS переводит на возможности Windows; по README работают только простые приложения",
+ "f": [
+  "Ipasim (ipasimulator/ipasim) — бесплатный эмулятор с открытым кодом (MIT): «an iOS emulator for Windows» — академический проект Jan Jones, в репозитории есть его диссертация.",
+  "Как работает (по README): принимает скомпилированное iOS-приложение и эмулирует его — при этом эмулируется только машинный код приложения, а системные функции, которые обычно даёт iOS, транслируются в эквивалентные возможности Windows. Статус проекта: сейчас можно эмулировать только простые приложения, рабочие примеры лежат в папке samples, список реализованных и нереализованных возможностей — в диссертации автора (docs/thesis); как альтернатива упоминается touchHLE.",
+  "ipasim-build-v1.0.1-2023-01-01.exe (1.0.1, 32,6 МБ, Windows 10/11 x64 — сборка от 1 января 2023 года). Подходит для изучения и экспериментов с простыми приложениями; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте ipasim-build-v1.0.1-2023-01-01.exe со страницы релизов GitHub (ipasimulator/ipasim) и установите.",
+  "Запустите ipasim и откройте скомпилированное iOS-приложение (по документации в папке docs).",
+  "Логика приложения начнёт исполняться, а обращения к системным API переводятся на Windows.",
+  "Начните с простых примеров из папки samples — автор гарантирует работу только простых приложений.",
+  "Если приложение ведёт себя странно, сверьтесь со списком нереализованных возможностей в диссертации (docs/thesis).",
+  "Для более широкой совместимости рассмотрите альтернативу touchHLE (упомянута в README)."
+ ],
+ "es": "Ipasim: an iOS emulator for Windows (MIT) — takes a compiled iOS app, emulates its machine code and translates iOS system functionality to Windows equivalents; only simple apps work per README",
+ "ef": [
+  "Ipasim (ipasimulator/ipasim) is a free open-source (MIT) emulator: an iOS emulator for Windows — an academic project by Jan Jones with a thesis included in the repository.",
+  "How it works (per README): it takes a compiled iOS application and emulates it — only the app's machine code is emulated, while system functionality originally provided by iOS is translated to equivalent functionality available on Windows. Project status: currently only simple applications can be emulated, working samples are in the samples folder, and the list of implemented and unimplemented features is in the author's thesis (docs/thesis); touchHLE is listed as an alternative.",
+  "ipasim-build-v1.0.1-2023-01-01.exe (1.0.1, 32.6 MB, Windows 10/11 x64 — built on 1 January 2023). Suitable for exploring and experimenting with simple apps; English UI."
+ ],
+ "eg": [
+  "Download ipasim-build-v1.0.1-2023-01-01.exe from the GitHub releases page (ipasimulator/ipasim) and install it.",
+  "Run ipasim and open a compiled iOS app (per the documentation in the docs folder).",
+  "The app's logic starts running while system API calls are translated to Windows.",
+  "Start with the simple samples in the samples folder: the author guarantees only simple apps work.",
+  "If an app behaves oddly, check the list of unimplemented features in the thesis (docs/thesis).",
+  "For broader compatibility consider the touchHLE alternative (mentioned in the README)."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "512 МБ (рекомендуется 1 ГБ)",
+  "disk": "150 МБ свободного места",
+  "extra": "Скомпилированное iOS-приложение (поддерживаются только простые приложения); интерфейс английский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "512 MB (1 GB recommended)",
+  "diskEn": "150 MB free space",
+  "extraEn": "A compiled iOS application (only simple apps are supported); English UI"
+ },
+ "shot": {"action": "keep"}
+}
+}

@@ -1,0 +1,1127 @@
+{
+"1": {
+ "s": "Инженерное ПО BMW для кодирования FDL и прошивки блоков F/G/U-серий по ENET и ICOM",
+ "f": [
+  "BMW E-Sys 3.30.1 — заводское инженерное приложение линейки ISTA, через которое выполняют FDL-кодирование скрытых функций, смену комплектации (FA/VO), параметрирование и программирование (Flash) блоков управления BMW и MINI серий F, G и частично U. Launcher PRO — удобная оболочка запуска, которая снимает проверки лицензий, подменяет PIN/pin-коды и упрощает старт E-Sys на чистой Windows.",
+  "Программа работает с заводскими файлами CAFD, SVT и psdZData: по VIN читается FA и дерево ECU, затем меняются нужные параметры (например, включение CarPlay, видеовоспроизведение с USB, отключение старт-стоп, режимы подсветки и памяти). Для прошивки используется TAL-процессинг: блок переводится в загрузочный режим и получает свежую прошивку из psdZData. Поддерживаются адаптеры ENET (кабель OBD-RJ45), ICOM A2/B/C и VXDIAG.",
+  "E-Sys даёт доступ к тем же функциям, что и дилерские приборы, но без подписки и онлайна: полный бэкап изменённых блоков, калькулятор FA, экспорт/импорт FDL и работа с несколькими брендами BMW Group. Главное — точная версия psdZData под прошивку автомобиля, стабильное питание 13,8 В и обязательное сохранение SVT перед любыми изменениями."
+ ],
+ "g": [
+  "Установите Java 8 (JRE x86) и только затем распакуйте архив с E-Sys — запускайте через Launcher PRO от имени администратора.",
+  "Поместите папку psdZData в путь C:\\Data\\psdzdata или F:\\Data\\psdzdata (в зависимости от конфигурации запуска).",
+  "Подключите зажигание автомобиля и ENET-кабель; в Windows задайте IP 169.254.0.1 с маской 255.255.0.0 или включите автоматический IP.",
+  "В Launcher PRO нажмите Start E-Sys и дождитесь окна входа с выбором профиля и языка.",
+  "В меню Vehicles выберите External Application → VCM, нажмите Read FA (Read ECU) и сохраните резервную копию SVT/CAFD.",
+  "Для кодирования откройте Expert Mode → Coding → Read FA → Activate FA → Read ECU, правьте FDL-параметры и нажимайте Code FDL.",
+  "После кодирования перезагрузите блок или выполните короткий тест ISTA; для прошивки используйте TAL-Calculating и TAL-Processing, поддерживая зарядное устройство."
+ ],
+ "es": "BMW engineering software for FDL coding and flashing F/G/U-series modules via ENET and ICOM",
+ "ef": [
+  "BMW E-Sys 3.30.1 is the factory engineering application from the ISTA family used for FDL coding of hidden features, changing vehicle order (FA/VO), parameterization and flashing control units on BMW and MINI F, G and some U-series cars. Launcher PRO is a launcher wrapper that removes licence checks and simplifies starting E-Sys on a clean Windows installation.",
+  "The program works with factory CAFD, SVT and psdZData files: the FA and ECU tree are read by VIN, then the required parameters are changed (CarPlay activation, USB video playback, start-stop disable, lighting and memory tweaks). Flashing uses TAL processing, putting a module into boot mode and writing the fresh firmware from psdZData. ENET cables, ICOM A2/B/C and VXDIAG adapters are supported.",
+  "E-Sys gives the same capabilities as dealer equipment without a subscription: full backup of modified modules, FA calculator, FDL export/import and multi-brand BMW Group support. The keys are matching psdZData to the car's software, stable 13.8 V power and always saving the SVT before any change."
+ ],
+ "eg": [
+  "Install Java 8 (x86 JRE), then unpack the E-Sys archive and start it via Launcher PRO as administrator.",
+  "Place the psdZData folder at C:\\Data\\psdzdata or F:\\Data\\psdzdata depending on the launcher configuration.",
+  "Switch on the ignition and connect the ENET cable; set the Windows IP to 169.254.0.1 with mask 255.255.0.0 or enable automatic IP.",
+  "Press Start E-Sys in Launcher PRO and wait for the login window with profile and language selection.",
+  "In the Vehicles menu open External Application → VCM, press Read FA (Read ECU) and save a backup of the SVT/CAFD.",
+  "For coding open Expert Mode → Coding → Read FA → Activate FA → Read ECU, edit the FDL parameters and press Code FDL.",
+  "Restart the module or run a short ISTA test; for flashing use TAL-Calculating and TAL-Processing while keeping a charger connected."
+ ],
+ "spec": {
+  "os": "Windows 7 SP1 / 8.1 / 10 / 11",
+  "bit": "x64",
+  "cpu": "2-ядерный 2 ГГц и выше",
+  "ram": "4 ГБ (рекомендуется 8 ГБ)",
+  "disk": "20 ГБ свободного места",
+  "extra": "Java 8 (x86), .NET Framework 4.7.2+, Visual C++ 2010/2013 (x86); адаптер ENET, ICOM A2/B/C или VXDIAG; блок питания 13,8 В",
+  "cpuEn": "Dual-core 2 GHz or faster",
+  "ramEn": "4 GB (8 GB recommended)",
+  "diskEn": "20 GB free space",
+  "extraEn": "Java 8 (x86), .NET Framework 4.7.2+, Visual C++ 2010/2013 (x86); ENET, ICOM A2/B/C or VXDIAG adapter; 13.8 V power supply"
+ },
+ "shot": {"action": "keep"}
+},
+"2": {
+ "s": "Дилерская диагностика, электросхемы и ремонтные инструкции BMW и MINI (ISTA+)",
+ "f": [
+  "BMW ISTA+ (Rheingold) — полный дилерский диагностический комплекс BMW Group: чтение и удаление ошибок по всем блокам, планы проверки с пошаговыми тестами, датчики в реальном времени, сервисные функции (сброс сервиса, замена АКБ, регистрация форсунок, калибровка радаров), электросхемы WDS и ремонтные руководства.",
+  "В отличие от «читалок» OBD, ISTA+ работает через дилерский протокол: для F/G-серий подключается по ENET или ICOM, для E-серии — по K+DCAN/ICOM, а режим ISTA-P отвечает за программирование блоков заводскими прошивками. В комплекте идёт база PSdZData, цикл диагностики строится по VIN и автоматически подбирает нужную модель и комплектацию.",
+  "Программа полезна и диагностам, и владельцам BMW/MINI: она показывает понятные описания кодов неисправностей, подсказывает вероятные причины и порядок проверки, содержит моменты затяжки, объёмы заправки и расположение разъёмов. Минус — большой объём базы и требовательность к ресурсам, поэтому лучше ставить на отдельный SSD."
+ ],
+ "g": [
+  "Скопируйте архив на диск с 120+ ГБ свободного места, распакуйте в корень (например, C:\\ISTA) и добавьте папку в исключения Защитника Windows.",
+  "Установите psdZData в C:\\Data\\psdzdata и при необходимости языковой пакет базы.",
+  "Запустите ISTA Launcher от имени администратора, выберите «Русский» и профиль Rheingold.",
+  "Для ENET задайте IP 169.254.0.1/255.255.0.0 (или автоматически), для K+DCAN установите драйвер и укажите COM-порт в EDIABAS.",
+  "Включите зажигание, в окне VCI-конфигурации выберите VIN и подключитесь к автомобилю (Operation → Read out vehicle data).",
+  "Запустите «Идентификация» → «Диагностика»: читайте ошибки, открывайте план проверки и интерактивные тесты, при необходимости смотрите схемы в разделе «Документация».",
+  "Перед кодированием/программированием убедитесь в стабильном питании 13,8 В и не выключайте зажигание до завершения процедуры."
+ ],
+ "es": "Dealer-level diagnostics, wiring diagrams and repair instructions for BMW and MINI (ISTA+)",
+ "ef": [
+  "BMW ISTA+ (Rheingold) is the complete BMW Group dealer diagnostic suite: fault reading and clearing across all modules, test plans with step-by-step checks, live sensor data, service functions (service reset, battery registration, injector coding, radar calibration), WDS wiring diagrams and repair manuals.",
+  "Unlike generic OBD readers, ISTA+ speaks the dealer protocol: F/G-series cars connect via ENET or ICOM, E-series via K+DCAN/ICOM, and ISTA-P mode programmes modules with factory firmware. The PSdZData database is included, and the diagnostic cycle is driven by VIN with automatic model and equipment selection.",
+  "The program is useful for both workshops and BMW/MINI owners: it shows clear fault code descriptions, suggests probable causes and test order, and contains tightening torques, fluid capacities and connector locations. The drawback is the huge database and hardware appetite, so an SSD is recommended."
+ ],
+ "eg": [
+  "Copy the archive to a drive with 120+ GB free, unpack it to the root (e.g. C:\\ISTA) and add the folder to Windows Defender exclusions.",
+  "Install psdZData to C:\\Data\\psdzdata and add the language pack if needed.",
+  "Start ISTA Launcher as administrator, choose Russian and the Rheingold profile.",
+  "For ENET set IP 169.254.0.1/255.255.0.0 (or automatic); for K+DCAN install the driver and set the COM port in EDIABAS.",
+  "Switch on the ignition, select the VIN in the VCI configuration window and connect (Operation → Read out vehicle data).",
+  "Run Identification → Diagnostics: read faults, open the test plan and interactive tests, and check wiring diagrams in the Documentation section.",
+  "Before coding/flashing ensure a stable 13.8 V supply and do not switch off the ignition until the procedure finishes."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11",
+  "bit": "x64",
+  "cpu": "4-ядерный 2,5 ГГц и выше",
+  "ram": "8 ГБ (рекомендуется 16 ГБ)",
+  "disk": "120 ГБ свободного места (SSD)",
+  "extra": ".NET Framework 4.8, Visual C++ 2005-2019 (x86/x64), PSdZData; адаптер ENET, ICOM или K+DCAN; питание 13,8 В",
+  "cpuEn": "Quad-core 2.5 GHz or faster",
+  "ramEn": "8 GB (16 GB recommended)",
+  "diskEn": "120 GB free space (SSD)",
+  "extraEn": ".NET Framework 4.8, Visual C++ 2005-2019 (x86/x64), PSdZData; ENET, ICOM or K+DCAN adapter; 13.8 V power supply"
+ },
+ "shot": {"action": "keep"}
+},
+"3": {
+ "s": "Диагностика, кодирование и прошивка BMW E-серии (E46/E60/E90) через INPA, NCS Expert и WinKFP",
+ "f": [
+  "BMW Standard Tools 2.12 — классический набор заводских утилит BMW для E-серии и частично F-серии: INPA (чтение ошибок и датчиков, активации), NCS Expert (кодирование по FA и FDL), WinKFP (прошивка блоков), Tool32 (выполнение заводских заданий по SGBD) и сам EDIABAS как транспортный слой.",
+  "Комплект работает через K+DCAN-кабель (OBD2-USB на FTDI), ICOM или ENET для новых машин. INPA показывает живые значения и позволяет проводить простые активации (вентилятор, форсунки, реле), NCS Expert умеет менять кодировки скрытых опций (приветствие, складывание зеркал, подсветка, привязка ключей), а WinKFP прошивает блоки заводскими файлами в Comfort Mode.",
+  "Это самый народный пакет для E46, E39, E60, E70, E90 и MINI R50/R56: огромная база SGBD-описаний, минимальные требования к ПК и низкая цена адаптера. Важно правильно настроить EDIABAS.INI и obd.ini (COM-порт, Latency Timer = 1 мс) и помнить, что кодирование требует точных данных FA."
+ ],
+ "g": [
+  "Установите драйвер FTDI (CDM) для K+DCAN-кабеля и в Диспетчере устройств назначьте COM-порт от COM1 до COM4, Latency Timer = 1 мс.",
+  "Запустите установщик BMW Standard Tools 2.12 от имени администратора и установите INPA, EDIABAS, NCS Expert, WinKFP, Tool32.",
+  "В файле C:\\EC-APPS\\INPA\\CFGDAT\\EDIABAS.INI укажите Interface=STD:OBD, а в obd.ini пропишите COM-порт и Baudrate.",
+  "Запустите INPA, выберите модель (например, E90 → Engine), проверьте индикаторы Battery On и Ignition On.",
+  "Считайте и удалите ошибки, посмотрите живые данные; для кодирования откройте NCS Expert, выберите профиль, VIN и нужный блок.",
+  "Для прошивки используйте WinKFP → Comfort Mode: введите VIN, выберите блок и номер ZUSB, затем Start.",
+  "Сохраняйте резервные копии NCS-трейс-файлов и перед прошивкой подключайте зарядное устройство 13,8 В."
+ ],
+ "es": "Diagnostics, coding and flashing for BMW E-series (E46/E60/E90) with INPA, NCS Expert and WinKFP",
+ "ef": [
+  "BMW Standard Tools 2.12 is the classic BMW factory toolkit for E-series and some F-series cars: INPA (faults, live data, activations), NCS Expert (FA and FDL coding), WinKFP (module flashing), Tool32 (factory SGBD jobs) and EDIABAS as the transport layer.",
+  "The kit works with a K+DCAN cable (FTDI USB-OBD2), ICOM or ENET for newer cars. INPA shows live values and performs simple activations, NCS Expert changes hidden option coding (welcome message, mirror folding, lighting, key binding), and WinKFP flashes modules with factory files in Comfort Mode.",
+  "This is the most popular package for E46, E39, E60, E70, E90 and MINI R50/R56: a huge SGBD database, minimal PC requirements and a cheap adapter. Correct setup of EDIABAS.INI and obd.ini (COM port, Latency Timer 1 ms) is essential, and coding requires accurate FA data."
+ ],
+ "eg": [
+  "Install the FTDI (CDM) driver for the K+DCAN cable and set COM1-COM4 with Latency Timer = 1 ms in Device Manager.",
+  "Run the BMW Standard Tools 2.12 installer as administrator and install INPA, EDIABAS, NCS Expert, WinKFP and Tool32.",
+  "In C:\\EC-APPS\\INPA\\CFGDAT\\EDIABAS.INI set Interface=STD:OBD, and set the COM port and baudrate in obd.ini.",
+  "Start INPA, choose the model (e.g. E90 → Engine) and confirm the Battery On and Ignition On indicators.",
+  "Read and clear faults, check live data; to code, open NCS Expert, choose the profile, VIN and the required module.",
+  "For flashing use WinKFP → Comfort Mode: enter VIN, select the module and ZUSB number, then press Start.",
+  "Keep backups of NCS trace files and connect a 13.8 V charger before flashing."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x86/x64",
+  "cpu": "1-ядерный 1,5 ГГц и выше",
+  "ram": "2 ГБ",
+  "disk": "5 ГБ свободного места",
+  "extra": "Драйвер FTDI CDM (K+DCAN), адаптер K+DCAN/ICOM/ENET, зарядное устройство 13,8 В",
+  "cpuEn": "1-core 1.5 GHz or faster",
+  "ramEn": "2 GB",
+  "diskEn": "5 GB free space",
+  "extraEn": "FTDI CDM driver (K+DCAN), K+DCAN/ICOM/ENET adapter, 13.8 V charger"
+ },
+ "shot": {"action": "keep"}
+},
+"5": {
+ "s": "Дилерская диагностика VAG (VW, Audi, Skoda, Seat, Bentley, Lamborghini) с базой PostSetup",
+ "f": [
+  "ODIS Service — официальная дилерская диагностическая система концерна Volkswagen Group. Она читает и стирает ошибки всех блоков, показывает измеряемые величины, выполняет ведомые тесты, адаптации, длинное кодирование, базовые установки, сервисные функции и прошивку блоков через SVM/Flash. PostSetup — обязательный пакет данных марок (VWMCD и др.), без которого ODIS не видит автомобиль.",
+  "Работает с дилерскими головками VAS5054A, VAS6154, VNCI 6154A, VAS6154A/6154B, а также с J2534-адаптерами (Scanmatik 2 PRO, Tactrix OpenPort, Chipsoft) через D-PDU API. Поддерживаются все современные платформы MQB, MLB, MEB, PQ25/PQ35 и старые машины через DAS-совместимые шины: K-Line, CAN, DoIP.",
+  "ODIS даёт доступ к заводским тест-планам, параметрии, онлайн-кодированию по PR-кодам и обновлению прошивок. Для установки нужна чистая Windows 10/11 x64, отключённый Защитник, патч OffboardDiagLauncher и правильный порядок установки PostSetup; в базе уже собраны все марки и языки."
+ ],
+ "g": [
+  "Отключите на время установки Защитник Windows и антивирус, распакуйте архив с ODIS Service и PostSetup на диск с 60+ ГБ свободного места.",
+  "Запустите установщик ODIS Service 23.0.1 от имени администратора, дождитесь окончания и перезагрузки.",
+  "Установите PostSetup (Offboard Diagnostic Information System) и выберите все нужные марки, затем запустите Update для дозагрузки данных.",
+  "Замените OffboardDiagLauncher.exe на патченный из папки Crack и добавьте папку установки в исключения Защитника.",
+  "Установите драйвер адаптера: VAS5054A (VAS-PC/Softing), VNCI 6154A (D-PDU API) или J2534-драйвер Scanmatik/OpenPort.",
+  "В ODIS выберите «Диагностика» → марка/модель/год → VIN, при запросе интерфейса укажите свой адаптер и нажмите «Подключиться».",
+  "Проверьте блоки управления (считать ошибки), при необходимости выполните тест-план, кодирование или прошивку с подключённым зарядным устройством 13,8 В."
+ ],
+ "es": "Dealer diagnostics for VAG (VW, Audi, Skoda, Seat, Bentley, Lamborghini) with the PostSetup brand database",
+ "ef": [
+  "ODIS Service is the official dealer diagnostic system of the Volkswagen Group. It reads and clears faults in all control units, displays measured values, runs guided tests, adaptations, long coding, basic settings, service functions and module flashing via SVM/Flash. PostSetup is the mandatory brand data package (VWMCD etc.) without which ODIS cannot identify the car.",
+  "It works with dealer heads VAS5054A, VAS6154, VNCI 6154A, VAS6154A/B as well as J2534 adapters (Scanmatik 2 PRO, Tactrix OpenPort, Chipsoft) through D-PDU API. All modern platforms MQB, MLB, MEB, PQ25/PQ35 and older K-Line/CAN/DoIP cars are supported.",
+  "ODIS provides factory test plans, parameterization, online coding by PR codes and firmware updates. Installation requires clean Windows 10/11 x64, disabled Defender, the OffboardDiagLauncher patch and the correct PostSetup order; the package already contains all brands and languages."
+ ],
+ "eg": [
+  "Temporarily disable Windows Defender and antivirus, then unpack the ODIS Service and PostSetup archive to a drive with 60+ GB free.",
+  "Run the ODIS Service 23.0.1 installer as administrator, wait for completion and reboot.",
+  "Install PostSetup (Offboard Diagnostic Information System), select the required brands and run Update to download the data.",
+  "Replace OffboardDiagLauncher.exe with the patched one from the Crack folder and add the install folder to Defender exclusions.",
+  "Install the adapter driver: VAS5054A (VAS-PC/Softing), VNCI 6154A (D-PDU API) or a J2534 driver for Scanmatik/OpenPort.",
+  "In ODIS choose Diagnostics → brand/model/year → VIN, select your adapter when prompted and press Connect.",
+  "Scan the control units for faults and run the test plan, coding or flashing with a 13.8 V charger connected."
+ ],
+ "spec": {
+  "os": "Windows 8.1 / 10 / 11",
+  "bit": "x64",
+  "cpu": "2-ядерный 2,5 ГГц и выше",
+  "ram": "8 ГБ (рекомендуется 16 ГБ)",
+  "disk": "60 ГБ свободного места",
+  "extra": ".NET Framework 3.5 и 4.8, Visual C++ 2008/2010/2013 (x86); головка VAS5054A, VAS6154, VNCI 6154A или J2534-адаптер; зарядное устройство 13,8 В",
+  "cpuEn": "Dual-core 2.5 GHz or faster",
+  "ramEn": "8 GB (16 GB recommended)",
+  "diskEn": "60 GB free space",
+  "extraEn": ".NET Framework 3.5 and 4.8, Visual C++ 2008/2010/2013 (x86); VAS5054A, VAS6154, VNCI 6154A head or J2534 adapter; 13.8 V charger"
+ },
+ "shot": {"action": "replace", "src": "img/guides/gh/odis-s-connection.jpg", "credit": "ODIS Service · VAS6154A"}
+},
+"6": {
+ "s": "Инженерное ПО VAG для прошивки блоков файлами SGO/FRF, параметрии и адаптаций",
+ "f": [
+  "ODIS Engineering — инженерная версия дилерской платформы для углублённой работы с автомобилями VAG: запись прошивок в форматах SGO и FRF, параметрирование блоков (dataset), инженерное кодирование, адаптации и тесты, которые недоступны в обычном ODIS Service.",
+  "Программа поддерживает те же интерфейсы, что и Service: VAS5054A, VAS6154, VNCI 6154A, J2534-адаптеры через D-PDU API и DoIP для MQB Evo/MLB Evo. Внутри есть редактор задач Engineering Tasks, просмотр ID блоков, версий софта и параметрий (PDX), а также возможность сохранять и записывать дампы параметрии.",
+  "ODIS Engineering выбирают для ручной прошивки после замены блоков, отката версий, включения функций скрытых опций и восстановления «убитых» модулей. Работает только с заводскими файлами VAG, поэтому безопаснее онлайн-обновлений: перед записью сама сохраняет текущие версии и проверяет совместимость."
+ ],
+ "g": [
+  "Установите ODIS Engineering 17.0.1 на Windows 10/11 x64 (60 ГБ на диске), отключив Защитник и антивирус.",
+  "Установите PostSetup и MCD-Projects-E (VWMCD), затем замените OffboardDiagLauncher.exe патченной версией.",
+  "Установите драйвер адаптера VAS5054A или J2534 (Scanmatik/OpenPort) и проверьте связь в «Интерфейсы».",
+  "Выберите язык (русский/английский), марку и тип автомобиля; введите VIN или определите вручную.",
+  "Откройте режим Engineering → Tasks: выберите блок, посмотрите версии Flash/Parameter и при необходимости сделайте бэкап.",
+  "Для прошивки загрузите файл SGO/FRF, проверьте совместимость по номеру блока и запустите программирование с питанием 13,8 В.",
+  "После завершения выполните чтение ошибок в ODIS Service и убедитесь, что блок корректно кодируется и прошился."
+ ],
+ "es": "VAG engineering software for flashing modules with SGO/FRF files, parameterization and adaptations",
+ "ef": [
+  "ODIS Engineering is the engineering edition of the dealer platform for advanced work on VAG vehicles: writing SGO and FRF firmware, module parameterization (datasets), engineering coding, adaptations and tests not available in regular ODIS Service.",
+  "It supports the same interfaces as Service: VAS5054A, VAS6154, VNCI 6154A, J2534 adapters through D-PDU API and DoIP for MQB Evo/MLB Evo. Inside there is the Engineering Tasks editor, viewing of ECU IDs, software and parameter versions (PDX), and saving/writing parameter dumps.",
+  "ODIS Engineering is chosen for manual flashing after module replacement, version rollback, enabling hidden features and recovering bricked modules. It works only with factory VAG files and saves current versions before writing, making it safer than online updates."
+ ],
+ "eg": [
+  "Install ODIS Engineering 17.0.1 on Windows 10/11 x64 (60 GB free) with Defender and antivirus disabled.",
+  "Install PostSetup and MCD-Projects-E (VWMCD), then replace OffboardDiagLauncher.exe with the patched build.",
+  "Install the VAS5054A or J2534 (Scanmatik/OpenPort) adapter driver and check the connection in Interfaces.",
+  "Choose the language, brand and vehicle type; enter the VIN or identify manually.",
+  "Open Engineering → Tasks: select the module, check Flash/Parameter versions and make a backup if needed.",
+  "To flash, load the SGO/FRF file, verify compatibility by module number and start programming with 13.8 V power.",
+  "When finished, read faults in ODIS Service and confirm the module is coded and flashed correctly."
+ ],
+ "spec": {
+  "os": "Windows 8.1 / 10 / 11",
+  "bit": "x64",
+  "cpu": "2-ядерный 2,5 ГГц и выше",
+  "ram": "8 ГБ (рекомендуется 16 ГБ)",
+  "disk": "40 ГБ свободного места",
+  "extra": ".NET Framework 3.5 и 4.8, Visual C++ 2008-2013; головка VAS5054A, VNCI 6154A или J2534-адаптер; питание 13,8 В",
+  "cpuEn": "Dual-core 2.5 GHz or faster",
+  "ramEn": "8 GB (16 GB recommended)",
+  "diskEn": "40 GB free space",
+  "extraEn": ".NET Framework 3.5 and 4.8, Visual C++ 2008-2013; VAS5054A, VNCI 6154A head or J2534 adapter; 13.8 V power supply"
+ },
+ "shot": {"action": "keep"}
+},
+"7": {
+ "s": "Диагностика, кодирование и адаптации VAG через HEX-V2/HEX-NET с русским интерфейсом",
+ "f": [
+  "VCDS (VAG-COM Diagnostic System) — самый популярный диагностический пакет для Volkswagen, Audi, Skoda, Seat и коммерческих моделей VAG. Он читает и сбрасывает ошибки, показывает измеряемые группы и графики, выполняет базовые установки, адаптации, длинное кодирование и логирование в реальном времени.",
+  "В русскоязычных сборках «Вася Диагност» интерфейс и подсказки переведены, есть удобные мастера кодирования и база кодов неисправностей. Работает с оригинальными адаптерами Ross-Tech HEX-V2, HEX-NET, старыми HEX-USB+CAN и KKL, а также с совместимыми клонами (для них нужна правильная версия VCDS).",
+  "Программа закрывает повседневные задачи владельца и мастера: чтение ошибок, проверка турбины и EGR, адаптация ДЗ, кодирование скрытых функций (Cornering, DRL, Coming Home, видео в движении), сброс сервиса, проверка DSG и полного привода. В отличие от ODIS, требует меньше ресурсов и проще в освоении."
+ ],
+ "g": [
+  "Распакуйте архив и запустите установщик VCDS (или installer из папки), установите драйвер адаптера HEX-V2/HEX-NET.",
+  "Подключите адаптер к USB или Wi-Fi, в окне VCDS нажмите «Опции» и «Тест» — индикатор интерфейса должен загореться зелёным.",
+  "Включите зажигание (двигатель можно не запускать) и нажмите «Считать» для автоопределения VIN и блоков.",
+  "Откройте блок (01 Двигатель, 09 Центральная электрика и т.д.), посмотрите и сохраните ошибки, очистите их.",
+  "Для скрытых функций: Кодирование → Длинное кодирование или Адаптация → мастера подсказок по байтам.",
+  "Логи измеряемых групп записывайте через «Логи» (CSV) и смотрите графики в «Измеряемых значениях».",
+  "После изменений сохраните исходное кодирование (Копия) — так всегда можно откатиться."
+ ],
+ "es": "Diagnostics, coding and adaptations for VAG cars via HEX-V2/HEX-NET with a Russian interface",
+ "ef": [
+  "VCDS (VAG-COM Diagnostic System) is the most popular diagnostic package for Volkswagen, Audi, Skoda, Seat and VAG commercial vehicles. It reads and clears faults, shows measuring blocks and graphs, performs basic settings, adaptations, long coding and real-time logging.",
+  "Russian localizations add translated interfaces and hints, coding wizards and a fault code database. It works with genuine Ross-Tech HEX-V2, HEX-NET, older HEX-USB+CAN and KKL adapters, and compatible clones when the matching VCDS version is used.",
+  "The program covers everyday owner and workshop tasks: fault reading, turbo and EGR checks, throttle adaptation, hidden feature coding (Cornering, DRL, Coming Home, video in motion), service reset, DSG and AWD checks. Compared to ODIS it needs fewer resources and is easier to learn."
+ ],
+ "eg": [
+  "Unpack the archive, run the VCDS installer and install the HEX-V2/HEX-NET adapter driver.",
+  "Connect the adapter via USB or Wi-Fi, open Options and run Test — the interface indicator should turn green.",
+  "Switch on the ignition (engine may stay off) and press Read to auto-detect VIN and modules.",
+  "Open a module (01 Engine, 09 Central Electrics, etc.), check and save faults, then clear them.",
+  "For hidden features use Coding → Long Coding or Adaptation with the byte hint wizards.",
+  "Record measuring block logs as CSV and review graphs in Measuring Blocks.",
+  "After any change keep a copy of the original coding so you can always roll back."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x86/x64",
+  "cpu": "1-ядерный 1,5 ГГц и выше",
+  "ram": "2 ГБ",
+  "disk": "200 МБ свободного места",
+  "extra": "Адаптер Ross-Tech HEX-V2 / HEX-NET / KKL (USB 2.0) и его драйвер",
+  "cpuEn": "1-core 1.5 GHz or faster",
+  "ramEn": "2 GB",
+  "diskEn": "200 MB free space",
+  "extraEn": "Ross-Tech HEX-V2 / HEX-NET / KKL adapter (USB 2.0) and its driver"
+ },
+ "shot": {"action": "keep"}
+},
+"8": {
+ "s": "Дилерская диагностика Mercedes-Benz через J2534-адаптеры (Xentry PassThru + DAS)",
+ "f": [
+  "Mercedes Xentry PassThru 2023.03 — дилерская диагностическая система Mercedes-Benz для легковых и коммерческих автомобилей. Она проводит полное сканирование блоков, показывает коды ошибок с описаниями, измеряемые величины, активации, адаптации, кодирование, сервисные функции и программирование блоков через PassThru.",
+  "Версия PassThru работает с любыми J2534-адаптерами: Scanmatik 2 PRO, Tactrix OpenPort 2.0, VXDIAG, Chipsoft, а также с дилерским C4/C5/C6. Старые кузова (W202, W210, W163 и др.) диагностируются через встроенный DAS с теми же адаптерами или через VCI-мультиплексор.",
+  "Xentry содержит заводские тест-планы, электросхемы WIS, сервисные функции (сброс ТО, замена АКБ, регистрация компонентов, калибровка), онлайн-кодирование и обновление прошивок. Установка офлайн требует патча XDOS и правильного набора драйверов, зато не зависит от онлайн-лицензии."
+ ],
+ "g": [
+  "Установите Xentry PassThru 2023.03 на Windows 10 x64 (лучше отдельный диск/раздел с 80+ ГБ), отключив Защитник и антивирус.",
+  "Установите драйвер J2534-адаптера (Scanmatik/OpenPort/VXDIAG) и проверьте его в диспетчере устройств.",
+  "Примените патч XDOS (папка Crack) и запустите Xentry Diagnostics; при первом запуске введите данные и выберите тип подключения PassThru.",
+  "Подключите адаптер к OBD2, включите зажигание и дождитесь определения VIN.",
+  "Выберите автомобиль → «Диагностика» → модули: читайте и удаляйте ошибки, смотрите данные и активации.",
+  "Для кодирования/адаптаций откройте соответствующий блок в Xentry → Steuergerät → Anpassungen/Kodierung.",
+  "Для старых кузовов запускайте DAS; перед прошивкой подключайте зарядное устройство и не отключайте зажигание."
+ ],
+ "es": "Dealer diagnostics for Mercedes-Benz via J2534 adapters (Xentry PassThru + DAS)",
+ "ef": [
+  "Mercedes Xentry PassThru 2023.03 is the Mercedes-Benz dealer diagnostic system for passenger and commercial vehicles. It scans all modules, shows fault codes with descriptions, live values, actuations, adaptations, coding, service functions and module programming through PassThru.",
+  "The PassThru edition works with any J2534 adapter: Scanmatik 2 PRO, Tactrix OpenPort 2.0, VXDIAG, Chipsoft and dealer C4/C5/C6. Older bodies (W202, W210, W163 etc.) are diagnosed through the built-in DAS with the same adapters or a VCI multiplexer.",
+  "Xentry contains factory test plans, WIS wiring diagrams, service functions (service reset, battery replacement, component registration, calibration), online coding and software updates. Offline installation needs the XDOS patch and the right drivers, but does not depend on an online licence."
+ ],
+ "eg": [
+  "Install Xentry PassThru 2023.03 on Windows 10 x64 (ideally a dedicated disk with 80+ GB) with Defender and antivirus disabled.",
+  "Install the J2534 adapter driver (Scanmatik/OpenPort/VXDIAG) and check it in Device Manager.",
+  "Apply the XDOS patch from the Crack folder and start Xentry Diagnostics; on first run enter the data and choose PassThru connection.",
+  "Connect the adapter to OBD2, switch on the ignition and wait for VIN detection.",
+  "Select the vehicle → Diagnostics → modules: read and clear faults, check data and actuations.",
+  "For coding/adaptations open the module in Xentry → Steuergerät → Anpassungen/Kodierung.",
+  "For older cars use DAS; connect a charger before flashing and never switch off the ignition during the procedure."
+ ],
+ "spec": {
+  "os": "Windows 10",
+  "bit": "x64",
+  "cpu": "4-ядерный 2,5 ГГц и выше",
+  "ram": "8 ГБ (рекомендуется 16 ГБ)",
+  "disk": "80 ГБ свободного места",
+  "extra": ".NET Framework 4.x, Visual C++ 2005-2019; J2534-адаптер (Scanmatik 2 PRO, OpenPort 2.0, VXDIAG) или VCI C4/C5/C6; питание 13,8 В",
+  "cpuEn": "Quad-core 2.5 GHz or faster",
+  "ramEn": "8 GB (16 GB recommended)",
+  "diskEn": "80 GB free space",
+  "extraEn": ".NET Framework 4.x, Visual C++ 2005-2019; J2534 adapter (Scanmatik 2 PRO, OpenPort 2.0, VXDIAG) or VCI C4/C5/C6; 13.8 V power supply"
+ },
+ "shot": {"action": "keep"}
+},
+"10": {
+ "s": "Бесплатная диагностика и кодирование Ford, Mazda и Lincoln с extended-лицензией",
+ "f": [
+  "FORScan — специализированная диагностическая программа для Ford, Mazda и Lincoln, которая читает заводские протоколы HS-CAN, MS-CAN, SCP, ISO и UBP. Она показывает ошибки всех модулей, живые данные с графиками, тесты датчиков и сервисные процедуры: проверка ELM327, адаптация АКПП, обучение ХХ, прожиг DPF, регистрация АКБ.",
+  "Главная сила FORScan — работа с конфигурацией AS-BUILT: можно менять блоки BCM/GEM/APIM/IPC, активировать скрытые функции (круиз-контроль, подсветка, автозапирание, видео в движении, Tow/Haul), прописывать ключи PATS и форсунки. Расширенная лицензия бесплатна на 2 месяца для пользователей форума (код генерируется по Hardware ID).",
+  "Программа поддерживает адаптеры OBDLink MX+/EX, модифицированные ELM327 с переключателем HS/MS-CAN, J2534-адаптеры (Scanmatik, OpenPort, VXDIAG) и оригинальные VCM II. Работает офлайн, обновляется часто и фактически заменяет дилерский IDS для большинства задач."
+ ],
+ "g": [
+  "Скачайте FORScan с официального сайта и установите (или распакуйте portable-версию); при первом запуске скопируйте Hardware ID из окна About.",
+  "На сайте forscan.org получите бесплатный код extended-лицензии по Hardware ID и введите его в окне About → License.",
+  "Подключите адаптер: OBDLink EX/MX, модифицированный ELM327 (переключатель HS/MS-CAN в положении HS) или J2534.",
+  "В настройках Connection выберите интерфейс и скорость (обычно Auto), включите зажигание и нажмите Connect.",
+  "Откройте вкладку DTC: считайте ошибки по всем модулям, сохраните и удалите их.",
+  "Для кодирования откройте Configuration and Programming → As-Built (BCM/GEM) или Module Configuration, сохрaните резервную копию и меняйте байты.",
+  "После изменений выполните Service Procedures (сброс адаптаций, прожиг DPF) и проверьте ошибки повторно."
+ ],
+ "es": "Free diagnostics and coding for Ford, Mazda and Lincoln with an extended licence",
+ "ef": [
+  "FORScan is a diagnostic application for Ford, Mazda and Lincoln that reads factory protocols HS-CAN, MS-CAN, SCP, ISO and UBP. It shows faults across all modules, live data graphs, sensor tests and service procedures: ELM327 check, transmission adaptation, idle relearn, DPF static regeneration, battery registration.",
+  "The key strength of FORScan is AS-BUILT configuration: it edits BCM/GEM/APIM/IPC blocks, enables hidden features (cruise control, lighting, auto-lock, video in motion, Tow/Haul), programs PATS keys and injectors. The extended licence is free for 2 months for forum users (code generated from the Hardware ID).",
+  "The program supports OBDLink MX+/EX, modified ELM327 with HS/MS-CAN switch, J2534 adapters (Scanmatik, OpenPort, VXDIAG) and genuine VCM II. It works offline, is updated often and effectively replaces dealer IDS for most tasks."
+ ],
+ "eg": [
+  "Download FORScan from the official site and install it (or unpack the portable build); on first run copy the Hardware ID from the About window.",
+  "Get a free extended licence code for your Hardware ID on forscan.org and enter it in About → License.",
+  "Connect the adapter: OBDLink EX/MX, modified ELM327 (HS/MS-CAN switch in HS position) or J2534.",
+  "In Connection settings choose the interface and speed (usually Auto), switch on the ignition and press Connect.",
+  "Open the DTC tab: read faults in all modules, save and clear them.",
+  "For coding open Configuration and Programming → As-Built (BCM/GEM) or Module Configuration, save a backup and edit the bytes.",
+  "After changes run Service Procedures (adaptation reset, DPF regeneration) and check faults again."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x86/x64",
+  "cpu": "1-ядерный 1,5 ГГц и выше",
+  "ram": "2 ГБ",
+  "disk": "150 МБ свободного места",
+  "extra": "Адаптер OBDLink EX/MX, модифицированный ELM327 (HS/MS-CAN) или J2534 (Scanmatik/OpenPort); драйвер USB-UART",
+  "cpuEn": "1-core 1.5 GHz or faster",
+  "ramEn": "2 GB",
+  "diskEn": "150 MB free space",
+  "extraEn": "OBDLink EX/MX, modified ELM327 (HS/MS-CAN) or J2534 adapter (Scanmatik/OpenPort); USB-UART driver"
+ },
+ "shot": {"action": "keep"}
+},
+"11": {
+ "s": "Дилерская диагностика Toyota, Lexus и Scion через J2534 с Techstream 18",
+ "f": [
+  "Toyota Techstream — официальная диагностическая программа Toyota Motor Corporation для автомобилей Toyota, Lexus и Scion. Она читает и сбрасывает ошибки по всем блокам, показывает живые данные с графиками, выполняет активные тесты, адаптации (обучение ХХ, DPF, вариатор, тормоза), программирование ключей и запись конфигураций ECU.",
+  "Techstream 18.00.008 работает через J2534-адаптеры: MINI VCI, Tactrix OpenPort 2.0, Scanmatik 2 PRO, VXDIAG VCX, Chipsoft, а также оригинальный Mongoose. Поддерживаются как новые модели с Toyota Safety Sense, так и машины 2000-х годов через K-Line/ISO-TP.",
+  "Программа полезна для диагностики двигателя, АКПП, гибридной системы (HV), ABS, SRS, круиз-контроля, камер и парктроников, а также для сброса сервисных интервалов и проверки датчиков в реальном времени. В комплекте уже есть база данных моделей до 2018–2023 годов."
+ ],
+ "g": [
+  "Установите Techstream 18.00.008 на Windows 10 x64 (можно в режиме совместимости с Win7), отключив антивирус на время установки.",
+  "Установите драйвер J2534-адаптера (MINI VCI, OpenPort 2.0, Scanmatik 2 PRO и т.д.) и проверьте его в диспетчере устройств.",
+  "Поместите патч в папку установки Techstream и запустите от имени администратора (или введите ключ из комплекта).",
+  "Подключите адаптер к OBD2, включите зажигание (для гибридов — систему HV в READY при необходимости).",
+  "В Techstream выберите Configure → VIM Select → J2534, затем Connect to Vehicle: определится VIN и модель.",
+  "Откройте Diagnostics → Trouble Codes и Data List, смотрите графики, выполняйте Active Test и Adaptation.",
+  "Для программирования ключей/ECU используйте раздел Programming/Customize; сохраняйте отчёты (Save Report) для истории."
+ ],
+ "es": "Dealer diagnostics for Toyota, Lexus and Scion through J2534 with Techstream 18",
+ "ef": [
+  "Toyota Techstream is the official diagnostics program of Toyota Motor Corporation for Toyota, Lexus and Scion vehicles. It reads and clears faults across all modules, shows live data graphs, runs active tests, adaptations (idle learn, DPF, CVT, brakes), key programming and ECU configuration writing.",
+  "Techstream 18.00.008 works through J2534 adapters: MINI VCI, Tactrix OpenPort 2.0, Scanmatik 2 PRO, VXDIAG VCX, Chipsoft and the original Mongoose. Both modern cars with Toyota Safety Sense and 2000s models over K-Line/ISO-TP are supported.",
+  "The program helps diagnose engine, transmission, hybrid system (HV), ABS, SRS, cruise control, cameras and parking sensors, and resets service intervals and checks sensors in real time. The database already covers models up to 2018–2023."
+ ],
+ "eg": [
+  "Install Techstream 18.00.008 on Windows 10 x64 (Win7 compatibility mode also works) with antivirus disabled during setup.",
+  "Install the J2534 adapter driver (MINI VCI, OpenPort 2.0, Scanmatik 2 PRO etc.) and verify it in Device Manager.",
+  "Place the patch into the Techstream install folder and start it as administrator (or enter the supplied key).",
+  "Connect the adapter to OBD2 and switch on the ignition (for hybrids put the HV system in READY if required).",
+  "In Techstream open Configure → VIM Select → J2534, then Connect to Vehicle to detect VIN and model.",
+  "Open Diagnostics → Trouble Codes and Data List, review graphs and run Active Test and Adaptation.",
+  "Use Programming/Customize for key/ECU programming and save reports (Save Report) for history."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64",
+  "cpu": "2-ядерный 2 ГГц и выше",
+  "ram": "4 ГБ",
+  "disk": "4 ГБ свободного места",
+  "extra": "J2534-адаптер (MINI VCI, OpenPort 2.0, Scanmatik 2 PRO, VXDIAG, Mongoose) и его драйвер; .NET Framework 4.0+, Internet Explorer 11",
+  "cpuEn": "Dual-core 2 GHz or faster",
+  "ramEn": "4 GB",
+  "diskEn": "4 GB free space",
+  "extraEn": "J2534 adapter (MINI VCI, OpenPort 2.0, Scanmatik 2 PRO, VXDIAG, Mongoose) and its driver; .NET Framework 4.0+, Internet Explorer 11"
+ },
+ "shot": {"action": "keep"}
+},
+"12": {
+ "s": "Дилерская диагностика и адаптация Renault и Dacia через CAN Clip и PyRen",
+ "f": [
+  "Renault CAN Clip — официальная дилерская программа Renault для диагностики и ремонта автомобилей Renault, Dacia, Samsung и некоторых Lada. Она читает и сбрасывает ошибки, показывает живые параметры, выполняет активные тесты, адаптации, кодирование блоков, привязку ключей/карт и сброс сервисных интервалов.",
+  "В сборке 236 есть UpdateClip для обновления базы и версии, а PyRen — открытая Python-альтернатива для CLIP-адаптера и дешёвых ELM327, которая умеет читать ошибки, дампы блоков, сброс Airbag и обучение ХХ. Вместе они закрывают почти все задачи владельца и мастера.",
+  "CAN Clip поддерживает протоколы CAN, K-Line, ISO и работает через фирменный адаптер AN2135/CLIP II. Программа содержит электросхемы, описания кодов неисправностей, методики ремонта и процедуры инициализации блоков (UCH, карты, EMS, EDC, ABS)."
+ ],
+ "g": [
+  "Установите CAN Clip 236 на Windows 7 или 10 x86/x64 (для старых версий лучше Win7), отключив Защитник на время установки.",
+  "Подключите CLIP-адаптер к USB и установите драйвер (AN2135/CLIP), дайте Windows присвоить порт.",
+  "Запустите Clip от имени администратора, введите VIN или выберите модель/год/двигатель вручную.",
+  "Проверьте связь с блоком (After-Sales → Diagnostic), при необходимости обновите базу через UpdateClip.",
+  "В разделе Diagnostic читайте ошибки, параметры, выполните Active Test и Adaptation.",
+  "Для старых версий и ELM327 можно запустить PyRen.py (Python 2.7) после настройки порта адаптера.",
+  "После кодирования/сброса Airbag проверьте, что ошибки не возвращаются на запущенном двигателе."
+ ],
+ "es": "Dealer diagnostics and adaptation for Renault and Dacia via CAN Clip and PyRen",
+ "ef": [
+  "Renault CAN Clip is the official Renault dealer program for diagnosing and repairing Renault, Dacia, Samsung and some Lada vehicles. It reads and clears faults, shows live parameters, runs active tests, adaptations, module coding, key/card matching and service interval reset.",
+  "Build 236 includes UpdateClip for database updates and PyRen, an open Python alternative for the CLIP adapter and cheap ELM327 dongles that can read faults, dump modules, reset Airbags and learn idle. Together they cover almost every owner and workshop task.",
+  "CAN Clip supports CAN, K-Line and ISO protocols through the genuine AN2135/CLIP II adapter. The program includes wiring diagrams, fault code descriptions, repair methods and module initialization procedures (UCH, cards, EMS, EDC, ABS)."
+ ],
+ "eg": [
+  "Install CAN Clip 236 on Windows 7 or 10 x86/x64 (older builds prefer Win7) with Defender disabled during setup.",
+  "Connect the CLIP adapter to USB, install the AN2135/CLIP driver and let Windows assign the port.",
+  "Start Clip as administrator, enter the VIN or choose model/year/engine manually.",
+  "Check communication with the modules (After-Sales → Diagnostic) and update the database via UpdateClip if needed.",
+  "In Diagnostics read faults and parameters, run Active Test and Adaptation.",
+  "For older builds and ELM327 you can run PyRen.py (Python 2.7) after configuring the adapter port.",
+  "After coding or Airbag resets, verify the faults do not return on a running engine."
+ ],
+ "spec": {
+  "os": "Windows 7 / 10",
+  "bit": "x86/x64",
+  "cpu": "2-ядерный 1,8 ГГц и выше",
+  "ram": "4 ГБ",
+  "disk": "3 ГБ свободного места",
+  "extra": "Адаптер Renault CAN Clip (AN2135) или ELM327 для PyRen; .NET Framework 4.0, Python 2.7 для PyRen",
+  "cpuEn": "Dual-core 1.8 GHz or faster",
+  "ramEn": "4 GB",
+  "diskEn": "3 GB free space",
+  "extraEn": "Renault CAN Clip (AN2135) adapter or ELM327 for PyRen; .NET Framework 4.0, Python 2.7 for PyRen"
+ },
+ "shot": {"action": "keep"}
+},
+"13": {
+ "s": "Чтение и запись прошивок ЭБУ через J2534-адаптеры: модули Bosch, Continental, Delphi, Denso",
+ "f": [
+  "PCMflash — профессиональный загрузчик прошивок ЭБУ, работающий через универсальные J2534-адаптеры (Scanmatik 2 PRO, Tactrix OpenPort 2.0, Chipsoft, Dialink, Mongoose). Программа поддерживает чтение и запись Flash и EEPROM, идентификацию блока, сброс адаптаций и работу с прошивками на столе и по OBD2.",
+  "Модули охватывают Bosch ME7/MED17/EDC16/EDC17, Continental SIM2K/SID, Delphi MT/Multec, Denso, Mitsubishi, Siemens и другие популярные блоки. Для каждого блока есть проверка контрольных сумм, безопасное чтение в несколько проходов, режимы Recovery и восстановление при обрыве связи.",
+  "PCMflash выбирают за стабильность, быстрое чтение и разумную цену лицензий по модулям. Перед записью всегда сохраняйте сток и EEPROM, используйте стабилизированный блок питания 13,5–14,4 В и качественный J2534-адаптер — это главная защита от «кирпича»."
+ ],
+ "g": [
+  "Распакуйте архив и запустите PCMflash от имени администратора; установите драйвер J2534-адаптера (Scanmatik, OpenPort и т.д.).",
+  "В окне программы нажмите «Настройки» и выберите адаптер J2534, его DLL и скорость соединения.",
+  "Подключите адаптер к ОБД2 или к блоку на столе по схеме выбранного модуля; включите зажигание.",
+  "Нажмите «Идентификация» — программа определит тип ЭБУ и доступные модули, выберите нужный.",
+  "Считайте прошивку («Чтение Flash») и сохраните сток в отдельную папку, затем считайте EEPROM.",
+  "Откройте файл тюнинг-прошивки, проверьте контрольные суммы и нажмите «Запись Flash».",
+  "Дождитесь окончания записи, выключите/включите зажигание, считайте ошибки и проверьте авто."
+ ],
+ "es": "Reading and writing ECU firmware through J2534 adapters: Bosch, Continental, Delphi and Denso modules",
+ "ef": [
+  "PCMflash is a professional ECU firmware bootloader working through universal J2534 adapters (Scanmatik 2 PRO, Tactrix OpenPort 2.0, Chipsoft, Dialink, Mongoose). It supports reading and writing Flash and EEPROM, module identification, adaptation reset and works on the bench and via OBD2.",
+  "Modules cover Bosch ME7/MED17/EDC16/EDC17, Continental SIM2K/SID, Delphi MT/Multec, Denso, Mitsubishi, Siemens and other popular ECUs. Each module has checksum verification, multi-pass safe reading, Recovery modes and recovery after a dropped connection.",
+  "PCMflash is chosen for stability, fast reading and fair per-module licence pricing. Always back up the stock file and EEPROM, use a stabilized 13.5–14.4 V power supply and a quality J2534 adapter — this is the main protection against bricking a module."
+ ],
+ "eg": [
+  "Unpack the archive and run PCMflash as administrator; install the J2534 adapter driver (Scanmatik, OpenPort etc.).",
+  "In Settings choose the J2534 adapter, its DLL and connection speed.",
+  "Connect the adapter to OBD2 or to the ECU on the bench per the selected module wiring; switch on the ignition.",
+  "Press Identify — the program detects the ECU type and available modules; select the right one.",
+  "Read the firmware (Read Flash) and save the stock file to a separate folder, then read the EEPROM.",
+  "Open the tuned firmware file, verify checksums and press Write Flash.",
+  "Wait for completion, cycle the ignition, read faults and test the car."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x86/x64",
+  "cpu": "2-ядерный 2 ГГц и выше",
+  "ram": "2 ГБ (рекомендуется 4 ГБ)",
+  "disk": "2 ГБ свободного места",
+  "extra": "J2534-адаптер (Scanmatik 2 PRO, OpenPort 2.0, Chipsoft, Dialink) с драйвером; стабилизированный блок питания 13,5–14,4 В",
+  "cpuEn": "Dual-core 2 GHz or faster",
+  "ramEn": "2 GB (4 GB recommended)",
+  "diskEn": "2 GB free space",
+  "extraEn": "J2534 adapter (Scanmatik 2 PRO, OpenPort 2.0, Chipsoft, Dialink) with driver; stabilized 13.5–14.4 V power supply"
+ },
+ "shot": {"action": "keep"}
+},
+"14": {
+ "s": "Загрузчик прошивок Bosch, Denso, Continental и Delphi с работой через OBD, Bench и Boot",
+ "f": [
+  "BitBox 3.5 — аппаратно-программный комплекс для чип-тюнинга: интерфейсный блок и ПО, которые читают и записывают прошивки ЭБУ Bosch (MED17, EDC17, ME7, MG1), Denso, Continental, Delphi, Siemens и Mitsubishi. Работает по OBD2, на столе (Bench) и в BSL/Boot-режиме.",
+  "Для блоков MED17/EDC17 доступно виртуальное чтение (Virtual Read) по идентификаторам, запись Modified-прошивки, сброс EEPROM и Counter, восстановление после неудачного тюнинга. Программа сама подбирает протокол и защищает от записи несовместимого файла.",
+  "BitBox ценят за аккуратный интерфейс, русскоязычную поддержку, встроенные справки по подключению и обширную базу модулей с лицензиями. Требует оригинального USB-ключа BitBox и стабильного питания при работе на столе."
+ ],
+ "g": [
+  "Установите ПО BitBox 3.5 с драйвером USB-ключа, подключите интерфейс BitBox к ПК и проверьте определение в диспетчере устройств.",
+  "В программе выберите раздел модуля: Bosch → MED17/EDC17 (OBD или Bench) либо нужный Denso/Continental/Delphi.",
+  "Подключите жгут-переходник по схеме из встроенной справки (для Bench — питание 12 В и CAN/Line на пинах ЭБУ).",
+  "Нажмите Identify/Read ID: программа покажет тип блока, версию софта и доступные операции.",
+  "Сохраните оригинал: Read Flash (Full) и Read EEPROM, проверьте размеры файлов.",
+  "Откройте тюнинг-файл и нажмите Write Flash; дождитесь завершения и проверки контрольной суммы.",
+  "Отключите питание, подключите ЭБУ к автомобилю и проверьте работу двигателя и отсутствие ошибок."
+ ],
+ "es": "Firmware bootloader for Bosch, Denso, Continental and Delphi ECUs with OBD, Bench and Boot modes",
+ "ef": [
+  "BitBox 3.5 is a hardware-software chip tuning package: an interface box and software that read and write ECU firmware for Bosch (MED17, EDC17, ME7, MG1), Denso, Continental, Delphi, Siemens and Mitsubishi. It works via OBD2, on the bench and in BSL/Boot mode.",
+  "For MED17/EDC17 modules it offers Virtual Read by identifiers, writing a Modified file, EEPROM and Counter reset and recovery after a failed tune. The program selects the protocol automatically and prevents writing an incompatible file.",
+  "BitBox is valued for its clean interface, Russian support, built-in wiring hints and an extensive module and licence database. It requires the original BitBox USB key and stable bench power."
+ ],
+ "eg": [
+  "Install BitBox 3.5 with the USB key driver, connect the BitBox interface to the PC and check it in Device Manager.",
+  "In the program choose a module section: Bosch → MED17/EDC17 (OBD or Bench) or the required Denso/Continental/Delphi.",
+  "Wire the adapter harness per the built-in wiring help (Bench: 12 V and CAN/Line to the ECU pins).",
+  "Press Identify/Read ID: the program shows the module type, software version and available operations.",
+  "Back up the original: Read Flash (Full) and Read EEPROM, verify file sizes.",
+  "Open the tuned file and press Write Flash; wait for completion and checksum verification.",
+  "Power off, reconnect the ECU to the car and check the engine and fault codes."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x86/x64",
+  "cpu": "2-ядерный 2 ГГц и выше",
+  "ram": "4 ГБ",
+  "disk": "500 МБ свободного места",
+  "extra": "Интерфейс BitBox с USB-ключом, драйвер USB; блок питания 12–13,8 В, CAN-жгут для Bosch MED17/EDC17 (Bench)",
+  "cpuEn": "Dual-core 2 GHz or faster",
+  "ramEn": "4 GB",
+  "diskEn": "500 MB free space",
+  "extraEn": "BitBox interface with USB key and driver; 12–13.8 V power supply, CAN harness for Bosch MED17/EDC17 (Bench)"
+ },
+ "shot": {"action": "keep"}
+},
+"16": {
+ "s": "Официальное ПО, драйвер PassThru J2534 и прошивка для адаптеров Сканматик 2 / 2 PRO",
+ "f": [
+  "Сканматик 2 / 2 PRO — популярный мультипротокольный адаптер для профессиональной диагностики и чип-тюнинга: CAN, K-Line, ISO-TP, DoIP, J2534 PassThru, поддержка грузовиков и легковых авто. В поставку входят драйверы USB, утилита обновления прошивки и J2534 DLL.",
+  "ПО Сканматик 2.21.29 позволяет обновлять прошивку адаптера, проверять его состояние, настраивать каналы и использовать адаптер как J2534-интерфейс в сторонних программах: ODIS, Techstream, Xentry, Ford IDS, PCMflash, BitBox, WinOLS и др.",
+  "Сканматик 2 PRO поддерживает два CAN-канала, переключение питания и работу с 24-вольтовыми системами грузовиков, поэтому он стал одним из самых универсальных адаптеров для мастерских. Драйвер ставится на Windows 7–11 и не требует дополнительных библиотек."
+ ],
+ "g": [
+  "Подключите адаптер Сканматик к USB-порту компьютера (Windows 7/10/11).",
+  "Запустите установщик ПО Сканматик 2.21.29 от имени администратора и завершите установку драйвера.",
+  "Откройте утилиту Сканматик 2 и убедитесь, что в окне определяется адаптер и его серийный номер.",
+  "При необходимости нажмите «Обновить прошивку» и дождитесь завершения, не отключая USB.",
+  "Для использования в стороннем софте выберите в его настройках J2534 DLL из папки установки Сканматик (j2534.dll).",
+  "Проверьте связь с автомобилем: включите зажигание и запустите диагностику в Сканматик 2 или сторонней программе.",
+  "Для чип-тюнинга используйте стабилизированный источник питания и режим Bench по распиновке ЭБУ."
+ ],
+ "es": "Official software, J2534 PassThru driver and firmware for Scanmatik 2 / 2 PRO adapters",
+ "ef": [
+  "Scanmatik 2 / 2 PRO is a popular multi-protocol adapter for professional diagnostics and chip tuning: CAN, K-Line, ISO-TP, DoIP, J2534 PassThru, passenger cars and trucks. The package includes USB drivers, a firmware update tool and the J2534 DLL.",
+  "Scanmatik 2.21.29 software updates the adapter firmware, checks its status, configures channels and lets the adapter work as a J2534 interface in third-party tools: ODIS, Techstream, Xentry, Ford IDS, PCMflash, BitBox, WinOLS and others.",
+  "Scanmatik 2 PRO offers two CAN channels, power switching and 24 V truck systems, making it one of the most universal workshop adapters. The driver installs on Windows 7–11 without extra libraries."
+ ],
+ "eg": [
+  "Plug the Scanmatik adapter into a USB port (Windows 7/10/11).",
+  "Run the Scanmatik 2.21.29 installer as administrator and let the driver finish installing.",
+  "Open the Scanmatik 2 utility and confirm the adapter and its serial number are detected.",
+  "If needed press Update firmware and wait for completion without unplugging USB.",
+  "To use it in third-party software, select the Scanmatik J2534 DLL (j2534.dll) from its install folder.",
+  "Check vehicle communication: switch on the ignition and start diagnostics in Scanmatik 2 or the third-party app.",
+  "For chip tuning use a stabilized power supply and the bench wiring for the ECU."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x86/x64",
+  "cpu": "1-ядерный 1,5 ГГц и выше",
+  "ram": "1 ГБ",
+  "disk": "100 МБ свободного места",
+  "extra": "Адаптер Сканматик 2 / 2 PRO, USB 2.0; для Bench-режима — стабилизированный блок питания 13,8 В",
+  "cpuEn": "1-core 1.5 GHz or faster",
+  "ramEn": "1 GB",
+  "diskEn": "100 MB free space",
+  "extraEn": "Scanmatik 2 / 2 PRO adapter, USB 2.0; for bench work a stabilized 13.8 V power supply"
+ },
+ "shot": {"action": "keep"}
+},
+"17": {
+ "s": "Драйверы FTDI CDM для кабелей BMW K+DCAN, VAG KKL и диагностических USB-COM адаптеров",
+ "f": [
+  "FTDI CDM (Virtual COM Port) — официальный пакет драйверов для микросхем FT232R, FT2232, FT232H и FT4232, которые стоят в большинстве диагностических кабелей: BMW K+DCAN (INPA), VAG KKL 409.1, шнуры Renault/PyRen, переходники USB-RS232 и USB-OBD2.",
+  "Драйвер создаёт в системе виртуальный COM-порт, через который диагностические программы общаются с автомобилем. В комплекте оба набора — VCP и D2XX, поддержка Windows 7/8/10/11 x86 и x64, а также утилита настройки Latency Timer.",
+  "Для стабильной работы K+DCAN важно после установки задать в Диспетчере устройств Latency Timer = 1 мс и закрепить порт COM1–COM4 — иначе INPA/NCS Expert могут терять связь с блоком. В архиве также есть переключатель режимов и подсказка по проверке порта."
+ ],
+ "g": [
+  "Подключите кабель к USB-порту; Windows определит неизвестное устройство.",
+  "Запустите установщик CDM (setup) от имени администратора и дождитесь копирования файлов.",
+  "Откройте Диспетчер устройств → Порты (COM и LPT) и убедитесь, что появился USB Serial Port (COMx).",
+  "Нажмите правой кнопкой → Свойства → Параметры порта → Дополнительно: Latency Timer = 1 мс, измените номер порта на COM1–COM4.",
+  "Проверьте кабель в INPA/Tool32 или в терминале (PuTTY) на нужной скорости.",
+  "Если Windows 10/11 ставит драйвер сама и он не работает — вручную выберите «Обновить драйвер» → папку с распакованным архивом (Windows 7 — вкладка совместимости).",
+  "Для VAG KKL дополнительно проверьте Baudrate 9600/10400 в настройках программы."
+ ],
+ "es": "FTDI CDM drivers for BMW K+DCAN, VAG KKL cables and USB-COM diagnostic adapters",
+ "ef": [
+  "FTDI CDM (Virtual COM Port) is the official driver package for FT232R, FT2232, FT232H and FT4232 chips used in most diagnostic cables: BMW K+DCAN (INPA), VAG KKL 409.1, Renault/PyRen leads, USB-RS232 and USB-OBD2 adapters.",
+  "The driver creates a virtual COM port that diagnostic software uses to talk to the car. Both VCP and D2XX sets are included, with Windows 7/8/10/11 x86 and x64 support and a Latency Timer utility.",
+  "For stable K+DCAN operation set Latency Timer = 1 ms in Device Manager and pin the port to COM1–COM4 after installation, otherwise INPA/NCS Expert may lose the module link. The archive also includes a mode switch and port check tips."
+ ],
+ "eg": [
+  "Plug the cable into a USB port; Windows will report an unknown device.",
+  "Run the CDM setup installer as administrator and wait for file copying.",
+  "Open Device Manager → Ports (COM & LPT) and confirm USB Serial Port (COMx) appears.",
+  "Right-click → Properties → Port Settings → Advanced: set Latency Timer = 1 ms and change the port number to COM1–COM4.",
+  "Test the cable in INPA/Tool32 or in a terminal (PuTTY) at the required baudrate.",
+  "If Windows 10/11 auto-installs a driver that fails, use Update driver → browse to the unpacked folder (Windows 7: compatibility tab).",
+  "For VAG KKL also verify baudrate 9600/10400 in the software settings."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x86/x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "512 МБ",
+  "disk": "10 МБ свободного места",
+  "extra": "Кабель на чипе FT232R/FT2232 (K+DCAN, VAG KKL), USB-порт; права администратора",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "512 MB",
+  "diskEn": "10 MB free space",
+  "extraEn": "Cable with FT232R/FT2232 chip (K+DCAN, VAG KKL), USB port; administrator rights"
+ },
+ "shot": {"action": "keep"}
+},
+"18": {
+ "s": "Драйвер USB-UART для адаптеров ELM327, Arduino и переходников на чипе CH340/CH341",
+ "f": [
+  "CH340 / CH341 USB Driver — драйвер виртуального COM-порта для микросхем CH340G, CH340T, CH341A, которые массово используются в недорогих USB-OBD2 адаптерах ELM327, USB-TTL переходниках, программаторах и платах Arduino.",
+  "После установки драйвера Windows создаёт порт USB-SERIAL CH340 (COMx), который выбирают в FORScan, PCMflash (в режиме ELM), PyRen, ScanMaster ELM, терминалах и других программах. Поддерживаются Windows 7/8/10/11 x86 и x64, есть версии с цифровой подписью.",
+  "Драйвер бесплатный, весит меньше мегабайта и не требует перезагрузки. Если адаптер не определяется, проверьте кабель USB, порт и вручную укажите драйвер из Диспетчера устройств; для старых Windows 7 подходит версия 3.5, для 10/11 — 3.8/3.9."
+ ],
+ "g": [
+  "Подключите адаптер ELM327/CH340 к USB-порту компьютера.",
+  "Распакуйте архив и запустите установщик CH341SER.EXE от имени администратора.",
+  "Нажмите «Установить (INSTALL)» и дождитесь сообщения «Драйвер успешно установлен».",
+  "Откройте Диспетчер устройств → Порты (COM и LPT), запомните номер порта USB-SERIAL CH340 (COMx).",
+  "Запустите диагностическую программу (FORScan, PyRen и др.), выберите этот COM-порт и скорость 38400/115200 (для ELM — Auto).",
+  "Если устройство не определилось, нажмите в Диспетчере «Обновить драйвер» → «Выбрать из списка» → укажите папку из архива.",
+  "Проверьте связь с автомобилем при включённом зажигании."
+ ],
+ "es": "USB-UART driver for ELM327 adapters, Arduino boards and CH340/CH341 USB-COM dongles",
+ "ef": [
+  "CH340 / CH341 USB Driver is a virtual COM port driver for CH340G, CH340T and CH341A chips widely used in budget ELM327 USB-OBD2 adapters, USB-TTL converters, programmers and Arduino boards.",
+  "Once installed, Windows creates a USB-SERIAL CH340 (COMx) port that you select in FORScan, PCMflash (ELM mode), PyRen, ScanMaster ELM, terminals and other tools. Windows 7/8/10/11 x86 and x64 are supported, with digitally signed builds.",
+  "The driver is free, under a megabyte and needs no reboot. If the adapter is not detected, check the USB cable and port and point Device Manager to the driver folder manually; version 3.5 suits Windows 7, builds 3.8/3.9 suit 10/11."
+ ],
+ "eg": [
+  "Plug the ELM327/CH340 adapter into a USB port.",
+  "Unpack the archive and run CH341SER.EXE as administrator.",
+  "Press INSTALL and wait for the driver successfully installed message.",
+  "Open Device Manager → Ports (COM & LPT) and note the USB-SERIAL CH340 (COMx) port number.",
+  "Start your diagnostic software (FORScan, PyRen etc.), select that COM port and baudrate 38400/115200 (Auto for ELM).",
+  "If the device is missing, use Update driver → Let me pick → point to the unpacked archive folder.",
+  "Check vehicle communication with the ignition on."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x86/x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "512 МБ",
+  "disk": "5 МБ свободного места",
+  "extra": "Адаптер на чипе CH340/CH341 (ELM327, USB-TTL), USB-порт; права администратора",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "512 MB",
+  "diskEn": "5 MB free space",
+  "extraEn": "CH340/CH341 adapter (ELM327, USB-TTL), USB port; administrator rights"
+ },
+ "shot": {"action": "keep"}
+},
+"19": {
+ "s": "Драйвер J2534 и программа EcuFlash для перепрошивки Mitsubishi, Subaru, Opel и Chrysler через OpenPort 2.0",
+ "f": [
+  "Tactrix OpenPort 2.0 — универсальный J2534-интерфейс с поддержкой CAN, ISO-TP, K-Line, J1850 и SW-CAN, а также со встроенным слотом microSD для логирования. В комплекте Tactrix OpenPort EcuFlash 1.44 — драйверы J2534 и программа для чтения/записи прошивок ЭБУ.",
+  "EcuFlash работает с Mitsubishi (Lancer Evolution, Eclipse, Pajero), Subaru (Impreza WRX, Forester, Legacy), Opel/Vauxhall, Chrysler/Dodge и некоторыми другими марками: читает и записывает ROM, редактирует карты и калибровки, пересчитывает контрольные суммы, поддерживает XML-описания.",
+  "OpenPort 2.0 используют не только с EcuFlash, но и как J2534-адаптер для Techstream, FORScan, PCMflash, RomRaider, Scanmatik-совместимых приложений и логирования CAN. Драйвер устанавливается одним пакетом и работает на Windows 7–11 x86/x64."
+ ],
+ "g": [
+  "Подключите Tactrix OpenPort 2.0 к USB и установите пакет драйверов OpenPort 2.0 (J2534) от имени администратора.",
+  "Установите EcuFlash 1.44 и запустите его; при первом запуске проверьте, что адаптер OpenPort 2.0 виден в списке.",
+  "Подключите адаптер к OBD2 автомобиля, включите зажигание (для чтения) или подготовьте питание 13,8 В (для записи).",
+  "В EcuFlash выберите Read from ECU → тип двигателя/ROM (например, Mitsubishi Evo X или Subaru WRX) и сохраните сток.",
+  "Отредактируйте ROM в EcuFlash или стороннем редакторе (RomRaider, ECUFlash definitions), проверьте контрольные суммы.",
+  "Нажмите Write to ECU, выберите записываемый ROM и дождитесь завершения — не отключайте адаптер.",
+  "После записи запустите двигатель, проверьте ошибки и при необходимости повторите чтение для верификации."
+ ],
+ "es": "J2534 driver and EcuFlash software for reflashing Mitsubishi, Subaru, Opel and Chrysler via OpenPort 2.0",
+ "ef": [
+  "Tactrix OpenPort 2.0 is a universal J2534 interface supporting CAN, ISO-TP, K-Line, J1850 and SW-CAN plus a built-in microSD slot for logging. The package includes Tactrix OpenPort EcuFlash 1.44 — J2534 drivers and software for reading and writing ECU firmware.",
+  "EcuFlash works with Mitsubishi (Lancer Evolution, Eclipse, Pajero), Subaru (Impreza WRX, Forester, Legacy), Opel/Vauxhall, Chrysler/Dodge and a few other brands: it reads and writes ROMs, edits maps and calibrations, fixes checksums and supports XML definitions.",
+  "OpenPort 2.0 is used not only with EcuFlash but also as a J2534 adapter for Techstream, FORScan, PCMflash, RomRaider and CAN logging tools. The driver installs as a single package on Windows 7–11 x86/x64."
+ ],
+ "eg": [
+  "Plug the Tactrix OpenPort 2.0 into USB and install the OpenPort 2.0 (J2534) driver package as administrator.",
+  "Install EcuFlash 1.44 and start it; on first run confirm OpenPort 2.0 is listed as the adapter.",
+  "Connect the adapter to the car's OBD2, switch on the ignition for reading or prepare a 13.8 V supply for writing.",
+  "In EcuFlash choose Read from ECU → engine/ROM type (e.g. Mitsubishi Evo X or Subaru WRX) and save the stock file.",
+  "Edit the ROM in EcuFlash or an external editor (RomRaider, ECUFlash definitions) and verify checksums.",
+  "Press Write to ECU, select the ROM and wait for completion without unplugging the adapter.",
+  "Start the engine, check faults and optionally read the ROM again to verify."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x86/x64",
+  "cpu": "2-ядерный 1,8 ГГц и выше",
+  "ram": "2 ГБ",
+  "disk": "200 МБ свободного места",
+  "extra": "Адаптер Tactrix OpenPort 2.0, драйвер J2534; зарядное устройство 13,8 В для записи",
+  "cpuEn": "Dual-core 1.8 GHz or faster",
+  "ramEn": "2 GB",
+  "diskEn": "200 MB free space",
+  "extraEn": "Tactrix OpenPort 2.0 adapter, J2534 driver; 13.8 V charger for writing"
+ },
+ "shot": {"action": "keep"}
+},
+"20": {
+ "s": "Бесплатный архиватор с высокой степенью сжатия и поддержкой 7z, ZIP, RAR, ISO и TAR",
+ "f": [
+  "7-Zip — бесплатный архиватор с открытым кодом и одним из лучших алгоритмов сжатия LZMA2. Он создаёт и распаковывает архивы 7z, ZIP, GZIP, BZIP2, XZ, TAR, а также открывает RAR, ISO, CAB, MSI, WIM, DMG, VHD и десятки других форматов.",
+  "Программа встраивается в контекстное меню Проводника, умеет шифровать архивы паролем с AES-256, разбивать их на тома, восстанавливать повреждённые контейнеры и работать с 7z-методами (Solid, многопоточность). 7-Zip File Manager позволяет просматривать архивы как папки.",
+  "Версия 24.09 стабильна, не содержит рекламы и телеметрии, работает на Windows 7–11 x86 и x64 и занимает меньше 2 МБ. Для современных ПК берите x64-сборку, для старых 32-битных систем — x86."
+ ],
+ "g": [
+  "Выберите разрядность: 7-Zip x64 для 64-битной Windows или x86 для 32-битных систем.",
+  "Скачайте установщик .msi или .exe и запустите его от имени администратора (для .exe можно выбрать папку установки).",
+  "Нажмите Install, дождитесь завершения и закройте мастер.",
+  "Щёлкните правой кнопкой по файлу или папке — в меню появятся пункты 7-Zip: «Добавить к архиву», «Извлечь в…».",
+  "Для создания архива: 7-Zip → Добавить к архиву, выберите формат 7z, степень сжатия и при необходимости пароль (AES-256).",
+  "Для распаковки: 7-Zip → Извлечь в «имя_папки» или откройте архив через 7-Zip File Manager.",
+  "Если контекстного меню нет, переустановите 7-Zip с правами администратора или включите его в Настройках → Интеграция."
+ ],
+ "es": "Free archiver with high compression and support for 7z, ZIP, RAR, ISO and TAR",
+ "ef": [
+  "7-Zip is a free open-source archiver with one of the best compression algorithms, LZMA2. It creates and extracts 7z, ZIP, GZIP, BZIP2, XZ and TAR archives and opens RAR, ISO, CAB, MSI, WIM, DMG, VHD and dozens of other formats.",
+  "The program integrates into the Explorer context menu, encrypts archives with AES-256, splits them into volumes, recovers damaged containers and uses 7z methods (solid, multithreaded). 7-Zip File Manager browses archives like folders.",
+  "Version 24.09 is stable, ad-free and telemetry-free, runs on Windows 7–11 x86 and x64 and takes under 2 MB. Pick the x64 build for modern PCs and x86 for old 32-bit systems."
+ ],
+ "eg": [
+  "Choose the architecture: 7-Zip x64 for 64-bit Windows or x86 for 32-bit systems.",
+  "Download the .msi or .exe installer and run it as administrator (the .exe allows choosing the install folder).",
+  "Press Install, wait for completion and close the wizard.",
+  "Right-click a file or folder — the 7-Zip entries (Add to archive, Extract to) appear in the menu.",
+  "To create an archive: 7-Zip → Add to archive, choose 7z, compression level and a password (AES-256) if needed.",
+  "To extract: 7-Zip → Extract to folder or open the archive in 7-Zip File Manager.",
+  "If the context menu is missing, reinstall 7-Zip as administrator or enable it in Settings → Integration."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "1 ГБ (рекомендуется 2 ГБ для больших архивов)",
+  "disk": "20 МБ свободного места",
+  "extra": "Не требует дополнительных компонентов; для .exe-версии — права администратора",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "1 GB (2 GB recommended for large archives)",
+  "diskEn": "20 MB free space",
+  "extraEn": "No extra components; administrator rights for the .exe build"
+ },
+ "shot": {"action": "keep"}
+},
+"21": {
+ "s": "Архиватор RAR 7.01 с восстановлением повреждённых архивов, томами и шифрованием AES",
+ "f": [
+  "WinRAR 7.01 — один из самых известных архиваторов для Windows, основной формат которого — RAR5. Он создаёт и распаковывает RAR, ZIP, 7z, TAR, GZ, ISO и другие форматы, умеет разбивать архивы на тома, ставить пароль (AES-256) и защищать их от модификации.",
+  "Главные плюсы — восстановление повреждённых архивов (Recovery Record), встроенная консольная версия rar.exe для скриптов, оболочка с деревом файлов, интеграция в Проводник и работа с большими архивами в многопоточном режиме. Поддерживаются ZIP-шифрование и UTF-8 имена файлов.",
+  "В версии 7.01 ускорена работа с большими архивами и улучшена совместимость с Windows 11. Программа условно-бесплатная: после 40 дней предлагает купить лицензию, но продолжает работать без ограничения функциональности."
+ ],
+ "g": [
+  "Скачайте установщик WinRAR 7.01 (x64 для 64-битной Windows или x86 для 32-битной) и запустите его.",
+  "Примите лицензию, выберите «Установить»; при желании отключите интеграцию с Проводником или ассоциации форматов.",
+  "После установки запустите WinRAR: появится окно с деревом дисков и файлов.",
+  "Чтобы создать архив, выделите файлы/папки → «Добавить в архив», выберите RAR5 или ZIP, степень сжатия и параметры томов.",
+  "Для пароля откройте вкладку «Дополнительно» → «Установить пароль», отметьте «Шифровать имена файлов» (AES-256).",
+  "Для восстановления повреждённого архива выберите «Операции» → «Восстановить архив» или используйте встроенный Recovery Record.",
+  "Для распаковки щёлкните архив правой кнопкой → «Извлечь в текущую папку» / «Извлечь в папку с именем архива»."
+ ],
+ "es": "WinRAR 7.01 archiver with recovery records, multi-volume archives and AES encryption",
+ "ef": [
+  "WinRAR 7.01 is one of the best-known Windows archivers built around the RAR5 format. It creates and extracts RAR, ZIP, 7z, TAR, GZ and ISO archives, can split them into volumes, protect them with AES-256 passwords and prevent modification.",
+  "Its key strengths are damaged archive recovery (Recovery Record), the bundled rar.exe console tool for scripts, a two-pane shell with a file tree, Explorer integration and multithreaded work with large archives. ZIP encryption and UTF-8 filenames are supported.",
+  "Version 7.01 improves speed on large archives and Windows 11 compatibility. The program is shareware: after 40 days it asks for a licence but keeps working without feature limits."
+ ],
+ "eg": [
+  "Download the WinRAR 7.01 installer (x64 for 64-bit Windows, x86 for 32-bit) and run it.",
+  "Accept the licence and press Install; optionally disable Explorer integration or file associations.",
+  "Start WinRAR to see the drive tree and file list.",
+  "To create an archive select files/folders → Add to archive, choose RAR5 or ZIP, compression level and volume options.",
+  "For a password open the Advanced tab → Set password and tick Encrypt file names (AES-256).",
+  "To repair a damaged archive use Tools → Repair archive or rely on the built-in Recovery Record.",
+  "To extract, right-click the archive → Extract here / Extract to folder name."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "1 ГБ (рекомендуется 2 ГБ)",
+  "disk": "50 МБ свободного места",
+  "extra": "Не требует дополнительных компонентов",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "1 GB (2 GB recommended)",
+  "diskEn": "50 MB free space",
+  "extraEn": "No additional components required"
+ },
+ "shot": {"action": "keep"}
+},
+"22": {
+ "s": "Быстрый бесплатный редактор текста и кода с подсветкой, плагинами и поддержкой кодировок",
+ "f": [
+  "Notepad++ 8.7.5 — легкий редактор текста и исходного кода для Windows с открытым кодом. Он поддерживает более 80 языков программирования (C++, Python, PHP, SQL, JS, INI, XML, JSON), подсветку синтаксиса, сворачивание блоков, автодополнение и макросы.",
+  "Программа открывает файлы любого размера мгновенно, корректно определяет кодировки (UTF-8, ANSI, UTF-16), умеет сравнивать два документа (Compare), искать и заменять с регулярными выражениями, работать с несколькими вкладками и сессиями. Плагины (Manager) расширяют функциональность: FTP, JSON Viewer, HEX, Markdown, Explorer.",
+  "Notepad++ особенно полезен при работе с конфигами, логами, дампами и скриптами: вкладки сохраняют состояние при перезапуске, есть «Найти в файлах» по папке и подсветка непечатаемых символов. Занимает меньше 5 МБ и не требует установки для portable-версии."
+ ],
+ "g": [
+  "Скачайте установщик Notepad++ 8.7.5 (x64 для современной Windows, x86 для 32-битной) и запустите его.",
+  "Выберите язык интерфейса, примите лицензию и нажмите «Далее» → «Установить»; для переносной версии распакуйте архив в удобную папку.",
+  "Откройте нужный файл: Язык → выберите подсветку (или определится автоматически).",
+  "Настройте кодировку через Кодировки → Преобразовать в UTF-8 (без BOM), если файл должен читаться в других программах — например, для data.txt.",
+  "Установите плагины через Плагины → Управление плагинами (Compare, JSON Viewer, Explorer).",
+  "Для пакетной замены нажмите Ctrl+H и включите «Регулярное выражение»; для поиска по папке — Ctrl+Shift+F.",
+  "Сохраняйте часто используемые файлы в Сессию (Файл → Сохранить сеанс), чтобы открывать их одной командой."
+ ],
+ "es": "Fast free text and code editor with syntax highlighting, plugins and encoding support",
+ "ef": [
+  "Notepad++ 8.7.5 is a lightweight open-source text and source code editor for Windows. It supports over 80 programming languages (C++, Python, PHP, SQL, JS, INI, XML, JSON), syntax highlighting, code folding, autocompletion and macros.",
+  "The program opens files of any size instantly, detects encodings (UTF-8, ANSI, UTF-16) correctly, compares two documents (Compare), searches and replaces with regular expressions, and works with tabs and sessions. Plugins (Manager) add FTP, JSON Viewer, HEX, Markdown, Explorer and more.",
+  "Notepad++ is especially useful for configs, logs, dumps and scripts: tabs persist across restarts, Find in Files searches whole folders and non-printable characters can be shown. It weighs under 5 MB and the portable build needs no installation."
+ ],
+ "eg": [
+  "Download the Notepad++ 8.7.5 installer (x64 for modern Windows, x86 for 32-bit) and run it.",
+  "Choose the interface language, accept the licence and press Next → Install; for a portable copy just unpack the archive into a folder.",
+  "Open the file and pick the highlighting via Language (or let it auto-detect).",
+  "Set the encoding via Encoding → Convert to UTF-8 (without BOM) when a file must be read elsewhere, for example data.txt.",
+  "Install plugins via Plugins → Plugins Admin (Compare, JSON Viewer, Explorer).",
+  "For batch replacement press Ctrl+H and enable Regular expression; for folder search use Ctrl+Shift+F.",
+  "Save frequently used files into a Session (File → Save Session) to reopen them with one command."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ",
+  "disk": "50 МБ свободного места",
+  "extra": "Не требует дополнительных компонентов",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB",
+  "diskEn": "50 MB free space",
+  "extraEn": "No additional components required"
+ },
+ "shot": {"action": "keep"}
+},
+"23": {
+ "s": "Шестнадцатеричный редактор для просмотра и правки бинарных файлов, дисков и памяти",
+ "f": [
+  "HxD — быстрый и бесплатный hex-редактор для Windows, который открывает файлы любого размера, физические диски, оперативную память других процессов и образы ISO. Он показывает данные в шестнадцатеричном и текстовом виде, поддерживает поиск по hex-строкам, таблицам кодировок и регулярным выражениям.",
+  "Инструмент незаменим для чип-тюнинга и автоэлектроники: правка бинарных прошивок, сравнение двух дампов (Compare), вставка/перезапись байтов, пересчёт контрольных сумм (Checksum), изменение EEPROM, поиск строк в файлах прошивок. Есть проверка изменений файла на диске в реальном времени.",
+  "HxD бесплатен для личного использования, весит около 3 МБ, не требует установки (portable-версия) и работает на Windows 7–11. Поддерживает буфер обмена (копирование как C, Pascal, Java, hex), undo/redo без ограничений и безопасное открытие файлов только для чтения."
+ ],
+ "g": [
+  "Распакуйте архив и запустите HxD.exe (или установите установщиком) от имени администратора, если нужно редактировать диски.",
+  "Откройте файл через Файл → Открыть; для диска выберите Файл → Открыть диск → укажите физический диск или логический том.",
+  "Включите режим вставки/перезаписи (клавиша Insert) и найдите нужный байт через Поиск → Найти (hex-значение или текст).",
+  "Для правки прошивки используйте вкладку Данные → Проверка контрольной суммы (CRC, MD5, SHA) до и после изменений.",
+  "Сравните два файла: Анализ → Сравнить файлы, чтобы увидеть различия между стоком и тюнингом.",
+  "Сохраните файл (Ctrl+S); для дисков подтвердите запись и при необходимости сохраните образ.",
+  "Перед записью в ЭБУ/диск всегда делайте резервную копию — HxD меняет байты безвозвратно."
+ ],
+ "es": "Hex editor for viewing and editing binary files, disks and memory",
+ "ef": [
+  "HxD is a fast free Windows hex editor that opens files of any size, physical disks, the memory of other processes and ISO images. It shows data as hex and text and supports hex-string, encoding-table and regular expression search.",
+  "It is indispensable for chip tuning and automotive electronics: editing binary firmware, comparing two dumps (Compare), inserting/overwriting bytes, recalculating checksums, patching EEPROM and searching strings in firmware files. It also monitors disk changes in real time.",
+  "HxD is free for personal use, about 3 MB, portable and runs on Windows 7–11. It supports clipboard export (C, Pascal, Java, hex), unlimited undo/redo and safe read-only opening."
+ ],
+ "eg": [
+  "Unpack the archive and run HxD.exe (or install it) as administrator if you need to edit disks.",
+  "Open a file via File → Open; for a disk use File → Open disk and select the physical disk or logical volume.",
+  "Toggle insert/overwrite mode (Insert key) and find the byte via Search → Find (hex or text).",
+  "Before and after firmware edits use Analysis → Checksum (CRC, MD5, SHA).",
+  "Compare two files with Analysis → Compare files to see the difference between stock and tuned binaries.",
+  "Save with Ctrl+S; for disks confirm the write and optionally save an image first.",
+  "Always back up before writing to an ECU or disk — HxD changes bytes irreversibly."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ",
+  "disk": "20 МБ свободного места",
+  "extra": "Для правки дисков — права администратора; дополнительных компонентов не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB",
+  "diskEn": "20 MB free space",
+  "extraEn": "Administrator rights for disk editing; no extra components"
+ },
+ "shot": {"action": "keep"}
+},
+"24": {
+ "s": "Лёгкий бесплатный BitTorrent-клиент с открытым кодом, магнет-ссылками и RSS",
+ "f": [
+  "qBittorrent 5.0.3 — легкий кроссплатформенный BitTorrent-клиент с открытым исходным кодом и интерфейсом, похожим на µTorrent, но без рекламы и сторонних дополнений. Он поддерживает magnet-ссылки, DHT, PEX, LSD, µTP, шифрование трафика и ограничение скорости.",
+  "В программе есть встроенный поиск по торрент-каталогам, RSS-автозагрузка, планировщик, категории и теги, IP-фильтры, последовательная загрузка и удалённое управление через веб-интерфейс. qBittorrent умеет работать как фоновый сервис и запускаться в трее.",
+  "Версия 5.0.3 перешла на Qt6, стала быстрее и стабильнее при большом количестве раздач, поддерживает Windows 7–11 x64. Настройки производительности (кэш, число соединений) позволяют достичь полной скорости гигабитного канала."
+ ],
+ "g": [
+  "Скачайте установщик qBittorrent 5.0.3 x64 с официального сайта и запустите его.",
+  "Примите лицензию, выберите папку установки и нажмите «Установить»; при желании отключите добавление в автозагрузку.",
+  "При первом запуске проверьте папку загрузок: Инструменты → Параметры → Загрузки.",
+  "Откройте ссылку magnet или файл .torrent — задача появится в списке, выберите категорию и путь.",
+  "В настройках «Соединение» включите шифрование (режим «Разрешено» или «Требуется») и укажите порт прослушивания.",
+  "Для автозагрузки RSS добавьте ленту в разделе RSS и настройте правило загрузчика.",
+  "Для доступа удалённо включите «Веб-интерфейс» в Параметрах и откройте http://localhost:8080 в браузере."
+ ],
+ "es": "Lightweight free open-source BitTorrent client with magnet links and RSS",
+ "ef": [
+  "qBittorrent 5.0.3 is a lightweight cross-platform BitTorrent client with an open-source µTorrent-like interface but no ads or bundled extras. It supports magnet links, DHT, PEX, LSD, µTP, traffic encryption and speed limits.",
+  "The program offers built-in search across torrent sites, RSS auto-download, a scheduler, categories and tags, IP filters, sequential download and remote control via the web UI. qBittorrent can run as a background service and minimise to tray.",
+  "Version 5.0.3 moved to Qt6, became faster and more stable with many torrents, and supports Windows 7–11 x64. Performance settings (cache, connections) let it saturate a gigabit link."
+ ],
+ "eg": [
+  "Download the qBittorrent 5.0.3 x64 installer from the official site and run it.",
+  "Accept the licence, choose the install folder and press Install; optionally untick auto-start.",
+  "On first launch check the download folder in Tools → Options → Downloads.",
+  "Open a magnet link or .torrent file — the task appears in the list, pick a category and path.",
+  "In Connection settings enable encryption (Enabled or Required) and set the listening port.",
+  "For auto-download add a feed in the RSS section and configure the downloader rule.",
+  "For remote access enable Web UI in Options and open http://localhost:8080 in a browser."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64",
+  "cpu": "1-ядерный 1,5 ГГц и выше",
+  "ram": "1 ГБ (рекомендуется 2 ГБ)",
+  "disk": "100 МБ свободного места",
+  "extra": "Не требует дополнительных компонентов; интернет-соединение",
+  "cpuEn": "1-core 1.5 GHz or faster",
+  "ramEn": "1 GB (2 GB recommended)",
+  "diskEn": "100 MB free space",
+  "extraEn": "No extra components; internet connection"
+ },
+ "shot": {"action": "keep"}
+},
+"25": {
+ "s": "Бесплатный удалённый доступ с открытым кодом и собственным сервером ретрансляции",
+ "f": [
+  "RustDesk 1.3.7 — бесплатная альтернатива TeamViewer и AnyDesk с открытым исходным кодом. Программа позволяет удалённо управлять компьютером, передавать файлы, общаться в чате, делать скриншоты и пробрасывать звук/буфер обмена, причём трафик шифруется сквозным образом.",
+  "Главная особенность — возможность развернуть собственный relay/ID-сервер (self-hosted) и не зависеть от чужих облаков, а также работать в локальной сети. Поддерживаются Windows, Linux, macOS, Android и iOS, есть portable-режим и установка как службы Windows.",
+  "RustDesk удобен для удалённой помощи клиентам, настройки автософта, администрирования парка ПК и работы из дома. Бесплатная версия не ограничивает личное и небольшое коммерческое использование; платные опции касаются только командных функций."
+ ],
+ "g": [
+  "Скачайте RustDesk 1.3.7 для Windows (установщик или portable) и запустите файл.",
+  "При установке выберите «Установить» (служба) или «Запустить без установки» для разового использования.",
+  "В главном окне скопируйте свой ID и задайте постоянный пароль в Настройки → Безопасность.",
+  "Чтобы подключиться к другому ПК, введите его ID в поле «Удалённый ID» и нажмите «Подключиться», затем введите пароль.",
+  "Включите нужные разрешения (управление, файлы, буфер, звук) в настройках сеанса и подтвердите доступ на стороне клиента.",
+  "Для собственного сервера откройте Настройки → Сеть и укажите адрес ID/Relay-сервера (hbbs/hbbr).",
+  "Для постоянной работы включите «Запускать при старте» и «Скрыть в трей» в Настройках → Общие."
+ ],
+ "es": "Free open-source remote desktop with an option to run your own relay server",
+ "ef": [
+  "RustDesk 1.3.7 is a free open-source alternative to TeamViewer and AnyDesk. It lets you control a remote computer, transfer files, chat, take screenshots and share audio/clipboard, with end-to-end encrypted traffic.",
+  "Its key feature is the ability to deploy your own relay/ID server (self-hosted) and avoid third-party clouds, plus work inside a LAN. Windows, Linux, macOS, Android and iOS are supported, with a portable mode and Windows service installation.",
+  "RustDesk is handy for remote support, setting up automotive software, administering a fleet of PCs and working from home. The free version places no limits on personal and small commercial use; paid options cover team features only."
+ ],
+ "eg": [
+  "Download RustDesk 1.3.7 for Windows (installer or portable) and run it.",
+  "Choose Install (service) or Run without installation for one-off use.",
+  "Copy your ID from the main window and set a permanent password in Settings → Security.",
+  "To connect to another PC enter its ID in the Remote ID field, press Connect and type the password.",
+  "Enable the required permissions (control, files, clipboard, audio) in session settings and accept the request on the client side.",
+  "For your own server open Settings → Network and enter the ID/Relay server address (hbbs/hbbr).",
+  "For permanent use enable Start on boot and minimise to tray in Settings → General."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64",
+  "cpu": "1-ядерный 1,5 ГГц и выше",
+  "ram": "1 ГБ",
+  "disk": "100 МБ свободного места",
+  "extra": "Не требует дополнительных компонентов; для прямого подключения — интернет или локальная сеть",
+  "cpuEn": "1-core 1.5 GHz or faster",
+  "ramEn": "1 GB",
+  "diskEn": "100 MB free space",
+  "extraEn": "No extra components; internet or LAN for direct connections"
+ },
+ "shot": {"action": "keep"}
+},
+"26": {
+ "s": "Чтение и запись прошивок ЭБУ по OBD2 и на столе программаторами KESS v2 / KTAG",
+ "f": [
+  "KSuite 2.80 — официальное ПО для работы с программаторами Alientech KESS v2 (прошивка по OBD) и KTAG (работа на столе и в Boot-режиме). Программа читает и записывает Flash и EEPROM, автоматически определяет ЭБУ и объём памяти, поддерживает виртуальное чтение по ID для блоков Bosch, Continental, Delphi, Denso, Siemens и других.",
+  "В KSuite есть редактор прошивки, проверка и автоматический пересчёт контрольных сумм, функция сравнения файлов, сохранение и восстановление стока, а также база «мастеров» для популярных блоков. Последние версии работают быстрее и поддерживают больше модулей (MED17, EDC17, MG1, MD1, SID, SIM2K).",
+  "KESS v2 позволяет работать без вскрытия блока (OBD2), а KTAG — с разбором и Boot-режимом для сложных ЭБУ или восстановления. Для записи обязательны внешний блок питания 13,8–14,4 В и стабильное USB-соединение; всегда сохраняйте полный сток и EEPROM."
+ ],
+ "g": [
+  "Установите KSuite 2.80 и драйверы USB-программатора KESS v2 / KTAG (в комплекте с архивом).",
+  "Подключите программатор к ПК и проверьте его в окне KSuite (индикатор статуса должен быть активен).",
+  "Подключите программатор к ОБД2 автомобиля (KESS) или к ЭБУ на столе по распиновке (KTAG); включите зажигание.",
+  "В KSuite нажмите «Identificazione / Identification»: программа определит марку, ЭБУ и считает ID.",
+  "Выберите «Leggi / Read» для чтения Flash (и EEPROM) и сохраните оригинал в отдельную папку.",
+  "Откройте тюнинг-файл, проверьте контрольные суммы и нажмите «Scrivi / Write».",
+  "После записи выключите и включите зажигание, проверьте ошибки и работу двигателя."
+ ],
+ "es": "Reading and writing ECU firmware via OBD2 and on the bench with KESS v2 / KTAG programmers",
+ "ef": [
+  "KSuite 2.80 is the official Alientech software for KESS v2 (OBD flashing) and KTAG (bench and boot mode) programmers. It reads and writes Flash and EEPROM, auto-detects the ECU and memory size and supports virtual reading by ID for Bosch, Continental, Delphi, Denso, Siemens and other modules.",
+  "KSuite includes a firmware editor, checksum verification and auto-correction, file comparison, stock backup and restore, and a wizard database for popular modules. Recent versions are faster and support more units (MED17, EDC17, MG1, MD1, SID, SIM2K).",
+  "KESS v2 works without opening the module (OBD2), while KTAG handles boot-mode jobs and recovery. Writing requires a 13.8–14.4 V power supply and a stable USB link; always save the full stock file and EEPROM."
+ ],
+ "eg": [
+  "Install KSuite 2.80 and the USB programmer drivers for KESS v2 / KTAG from the package.",
+  "Connect the programmer to the PC and confirm it is active in KSuite.",
+  "Connect the programmer to OBD2 (KESS) or to the ECU on the bench per wiring (KTAG), then switch on the ignition.",
+  "Press Identification in KSuite: the brand, ECU and ID are detected.",
+  "Choose Read for Flash (and EEPROM) and save the original to a separate folder.",
+  "Open the tuned file, verify checksums and press Write.",
+  "Cycle the ignition, read faults and test the engine."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x86/x64",
+  "cpu": "2-ядерный 2 ГГц и выше",
+  "ram": "4 ГБ",
+  "disk": "5 ГБ свободного места",
+  "extra": "Программатор KESS v2 или KTAG с USB-драйвером; стабилизированный блок питания 13,8–14,4 В, кабели/переходники для KTAG",
+  "cpuEn": "Dual-core 2 GHz or faster",
+  "ramEn": "4 GB",
+  "diskEn": "5 GB free space",
+  "extraEn": "KESS v2 or KTAG programmer with USB driver; stabilized 13.8–14.4 V power supply, KTAG cables/adapters"
+ },
+ "shot": {"action": "keep"}
+},
+"27": {
+ "s": "Профессиональный редактор карт прошивок ЭБУ с автоопределением и пересчётом контрольных сумм",
+ "f": [
+  "WinOLS 4.7 — эталонный редактор калибровок ЭБУ для чип-тюнеров. Он открывает бинарные прошивки (BIN) объёмом от нескольких килобайт до 16 МБ, показывает их в виде hex-дампа с 2D/3D-картами, графиками и таблицами, позволяет находить, подписывать и редактировать калибровки (топливо, зажигание, наддув, EGR, DPF, лимитеры).",
+  "Ключевые инструменты — автоматический поиск карт по шаблонам (Automatic Map Search), ручное создание проектов и групп карт, сравнение версий прошивок (Compare), пересчёт контрольных сумм (Checksum, несколько алгоритмов) и экспорт изменений в виде DAM/OLS-проекта. Есть база готовых проектов (A2L/DRV) для многих Bosch, Siemens, Delphi, Denso.",
+  "WinOLS 4.7 поддерживает многомониторный режим, быстрый рендеринг больших карт (DirectX), улучшенную работу с 64-битной Windows и подключаемые плагины. Без лицензии работает в демо-режиме с ограничениями по сохранению; для профессиональной работы нужен ключ."
+ ],
+ "g": [
+  "Установите WinOLS 4.7 и запустите её от имени администратора; при первом запуске выберите язык и папку проектов.",
+  "Создайте проект: Файл → Импорт → выберите BIN-файл прошивки, укажите тип ЭБУ и объём.",
+  "Найдите карты: Проект → Автоматический поиск карт (по шаблону) или вручную выделите область и создайте карту (2D/3D).",
+  "Подпишите и сохраните карты в проект (группы: топливо, зажигание, момент и т.д.), отредактируйте значения или кривую.",
+  "Проверьте изменения: Файл → Сравнить с оригиналом (покажет отличия байтов).",
+  "Пересчитайте контрольные суммы: Проект → Checksum → выберите алгоритм и нажмите Calculate.",
+  "Экспортируйте прошивку (Файл → Экспорт BIN) и запишите её загрузчиком (PCMflash, KESS, BitBox и т.п.)."
+ ],
+ "es": "Professional ECU map editor with automatic map search and checksum correction",
+ "ef": [
+  "WinOLS 4.7 is the reference calibration editor for chip tuners. It opens binary firmware (BIN) from a few kilobytes to 16 MB, shows it as a hex dump with 2D/3D maps, graphs and tables, and lets you find, label and edit calibrations (fuel, ignition, boost, EGR, DPF, limiters).",
+  "Key tools include Automatic Map Search by patterns, manual project/map creation, firmware comparison, checksum calculation with several algorithms and export of changes as DAM/OLS projects. Ready project databases (A2L/DRV) cover many Bosch, Siemens, Delphi and Denso ECUs.",
+  "WinOLS 4.7 supports multi-monitor setups, fast DirectX rendering of large maps, improved 64-bit Windows handling and plugins. Without a licence it runs in demo mode with save limits; professional work needs a key."
+ ],
+ "eg": [
+  "Install WinOLS 4.7 and start it as administrator; on first run pick the language and project folder.",
+  "Create a project: File → Import → select the BIN firmware, specify the ECU type and size.",
+  "Find maps: Project → Automatic Map Search or select a region manually and create a 2D/3D map.",
+  "Label maps into project groups (fuel, ignition, torque etc.) and edit values or curves.",
+  "Verify changes: File → Compare with original shows byte differences.",
+  "Recalculate checksums: Project → Checksum → choose algorithm and press Calculate.",
+  "Export the firmware (File → Export BIN) and flash it with a bootloader (PCMflash, KESS, BitBox etc.)."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x86/x64",
+  "cpu": "2-ядерный 2 ГГц и выше",
+  "ram": "4 ГБ (рекомендуется 8 ГБ)",
+  "disk": "2 ГБ свободного места",
+  "extra": "Для работы нужен лицензионный ключ WinOLS; DirectX 9+ для 3D-отображения карт",
+  "cpuEn": "Dual-core 2 GHz or faster",
+  "ramEn": "4 GB (8 GB recommended)",
+  "diskEn": "2 GB free space",
+  "extraEn": "WinOLS licence key required; DirectX 9+ for 3D map view"
+ },
+ "shot": {"action": "keep"}
+},
+"28": {
+ "s": "Программа для отключения DPF, EGR, AdBlue, вихревых заслонок и DTC в прошивках Bosch, Continental, Delphi",
+ "f": [
+  "DaVinci ECU Solution 1.0.28 — специализированная программа для экологического тюнинга дизельных и бензиновых ЭБУ. Она автоматически находит и отключает (Solution) сажевый фильтр (DPF/FAP), систему EGR, SCR/AdBlue, вихревые заслонки, заслонки впуска, датчики NOx/лямбда и отдельные ошибки DTC в считанной прошивке.",
+  "Поддерживаются блоки Bosch EDC15/EDC16/EDC17 (включая некоторые MED17), Siemens/Continental SID, Delphi DCM, Denso и другие. Для каждого блока есть база «решений» (Solutions) и калькулятор контрольных сумм; можно отключать отдельные системы и выбирать тип решения (Swirl, EGR, DPF, AdBlue, Lambda, DTC).",
+  "DaVinci работает с считанным BIN-файлом: выберите ЭБУ, примените нужные решения и сохраните модифицированный файл, который затем записывается любым загрузчиком. Программа не требует подключения к автомобилю и потому безопасна для исходной прошивки — оригинал остаётся нетронутым."
+ ],
+ "g": [
+  "Установите DaVinci ECU Solution 1.0.28 на Windows 10/11 и активируйте при наличии ключа (демо-режим ограничивает сохранение).",
+  "Считайте прошивку с ЭБУ любым загрузчиком (KESS, PCMflash, KTAG, BitBox) и сохраните оригинал BIN.",
+  "Откройте файл в DaVinci: программа определит тип ЭБУ и доступные решения.",
+  "Убедитесь, что блок и версия софта совпадают; выберите нужные пункты — DPF, EGR, AdBlue, Swirl, Lambda, DTC.",
+  "Нажмите Apply/Solution: программа применит патчи к картам и таблицам, пересчитает контрольные суммы.",
+  "Сохраните модифицированный файл и запишите его загрузчиком в ЭБУ.",
+  "После записи проверьте ошибки: при корректном отключении DTC по удалённым системам не должны возвращаться."
+ ],
+ "es": "Software for disabling DPF, EGR, AdBlue, swirl flaps and DTC in Bosch, Continental and Delphi firmware",
+ "ef": [
+  "DaVinci ECU Solution 1.0.28 is a specialised software for ecological tuning of diesel and petrol ECUs. It automatically finds and disables (Solutions) the particulate filter (DPF/FAP), EGR system, SCR/AdBlue, swirl flaps, intake flaps, NOx/lambda sensors and individual DTC codes in a read-out firmware.",
+  "Supported modules include Bosch EDC15/EDC16/EDC17 (and some MED17), Siemens/Continental SID, Delphi DCM, Denso and others. Each module has a Solutions database and a checksum calculator; systems can be disabled individually with selectable solution types (Swirl, EGR, DPF, AdBlue, Lambda, DTC).",
+  "DaVinci works on a read BIN file: select the ECU, apply the required solutions and save the modified file for flashing with any bootloader. The program needs no car connection and never touches the original firmware — it stays intact."
+ ],
+ "eg": [
+  "Install DaVinci ECU Solution 1.0.28 on Windows 10/11 and activate with a key if available (demo mode limits saving).",
+  "Read the ECU firmware with any bootloader (KESS, PCMflash, KTAG, BitBox) and save the original BIN.",
+  "Open the file in DaVinci: it detects the ECU type and available solutions.",
+  "Confirm the module and software version match, then select the options — DPF, EGR, AdBlue, Swirl, Lambda, DTC.",
+  "Press Apply/Solution: the program patches maps and tables and recalculates checksums.",
+  "Save the modified file and write it to the ECU with the bootloader.",
+  "Check faults after flashing: correctly disabled systems should not return DTCs."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x86/x64",
+  "cpu": "2-ядерный 2 ГГц и выше",
+  "ram": "4 ГБ",
+  "disk": "2 ГБ свободного места",
+  "extra": ".NET Framework 4.5+, Visual C++ 2013/2015-2019 (x86); лицензионный ключ DaVinci; загрузчик для чтения/записи ЭБУ",
+  "cpuEn": "Dual-core 2 GHz or faster",
+  "ramEn": "4 GB",
+  "diskEn": "2 GB free space",
+  "extraEn": ".NET Framework 4.5+, Visual C++ 2013/2015-2019 (x86); DaVinci licence key; ECU bootloader for reading/writing"
+ },
+ "shot": {"action": "keep"}
+}
+}

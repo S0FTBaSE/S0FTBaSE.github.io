@@ -1,0 +1,346 @@
+{
+"887": {
+ "s": "MagicTrackpad2ForWindows: полноценная работа Apple Magic Trackpad 2 в Windows 10/11 — мультитач-жесты, уровень заряда, сила тактильной отдачи, панель настроек; форк драйвера mac-precision-touchpad, в Windows 11 подписан Microsoft",
+ "f": [
+  "MagicTrackpad2ForWindows (vitoplantamura/MagicTrackpad2ForWindows) — бесплатный драйвер с открытым кодом (лицензия в репозитории), форк imbushuo/mac-precision-touchpad: превращает Apple Magic Trackpad 2 в полноценный Precision Touchpad для Windows 10 и 11.",
+  "Возможности (по README): подключение по Bluetooth (а для моделей с USB-C — и по проводу, по README); отображение уровня заряда; управление силой тактильной отдачи; настройки точности указателя; собственная панель управления; в Windows 11 драйвер подписан Microsoft, а для Windows 10 AMD64 выпускается самоподписанный пакет.",
+  "MT2FW10-amd64-20261218-SelfSigned.zip (2.3.1, 57,2 МБ, Windows 10 AMD64; Windows 11 x64 — подписанный драйвер). ARM64 в Windows 10 не поддерживается; нужны права администратора; перед установкой удалите прежний драйвер трекпада (например, через DriverStore Explorer); интерфейс английский."
+ ],
+ "g": [
+  "Удалите ранее установленный драйвер Magic Trackpad (например, через DriverStore Explorer), если он был.",
+  "Скачайте архив со страницы релизов GitHub (vitoplantamura/MagicTrackpad2ForWindows) для своей архитектуры и распакуйте.",
+  "Правой кнопкой по INF-файлу в папке драйвера выберите «Установить» и подтвердите запрос администратора.",
+  "Подключите Magic Trackpad 2 по Bluetooth (или по кабелю USB-C, если ваша модель это поддерживает).",
+  "Откройте панель управления драйвером: проверьте жесты, точность указателя, силу тактильной отдачи и уровень заряда.",
+  "Для Windows 11 больше ничего не нужно; для Windows 10 AMD64 используется самоподписанный пакет из вашего архива."
+ ],
+ "es": "MagicTrackpad2ForWindows: full Apple Magic Trackpad 2 support in Windows 10/11 — multitouch gestures, battery level, haptic strength, a control panel; a fork of the mac-precision-touchpad driver, Microsoft-signed on Windows 11",
+ "ef": [
+  "MagicTrackpad2ForWindows (vitoplantamura/MagicTrackpad2ForWindows) is a free open-source (licence in repo) driver, a fork of imbushuo/mac-precision-touchpad: it turns the Apple Magic Trackpad 2 into a full Precision Touchpad for Windows 10 and 11.",
+  "Features (per README): Bluetooth connection (and USB-C for models that support it); battery level display; haptic feedback strength control; pointer precision options; its own control panel; on Windows 11 the driver is signed by Microsoft, while a self-signed package is provided for Windows 10 AMD64.",
+  "MT2FW10-amd64-20261218-SelfSigned.zip (2.3.1, 57.2 MB, Windows 10 AMD64; Windows 11 x64 uses the signed driver). ARM64 on Windows 10 is not supported; administrator rights are required; remove any previous trackpad driver first (for example with DriverStore Explorer); English UI."
+ ],
+ "eg": [
+  "Uninstall any previously installed Magic Trackpad driver (for example with DriverStore Explorer).",
+  "Download the archive from the GitHub releases page (vitoplantamura/MagicTrackpad2ForWindows) for your architecture and unpack it.",
+  "Right-click the INF file in the driver folder, choose Install and confirm the administrator prompt.",
+  "Pair the Magic Trackpad 2 over Bluetooth (or connect it over USB-C if your model supports it).",
+  "Open the driver control panel: check gestures, pointer precision, haptic strength and battery level.",
+  "On Windows 11 nothing else is needed; on Windows 10 AMD64 the self-signed package from your archive is used."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; ARM64 в Windows 10 не поддерживается)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "100 МБ свободной памяти",
+  "disk": "60 МБ свободного места",
+  "extra": "Apple Magic Trackpad 2; Bluetooth (или USB-C для моделей с ним); права администратора; удалить прежний драйвер; интерфейс английский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "100 MB of free memory",
+  "diskEn": "60 MB free space",
+  "extraEn": "An Apple Magic Trackpad 2; Bluetooth (or USB-C on models with it); admin rights; remove the old driver first; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"888": {
+ "s": "Win11hdr Srgb To Gamma2.2 Icm: набор ICM-профилей, меняющих кривую SDR-в-HDR в Windows 11 с кусочного sRGB на гамму 2.2 — лечит «выцветшие» HDR-игры и рабочий стол; просто устанавливаются через управление цветом",
+ "f": [
+  "Win11hdr Srgb To Gamma2.2 Icm (dylanraga/win11hdr-srgb-to-gamma2.2-icm) — бесплатный набор ICM-профилей (лицензия в репозитории): они преобразуют виртуальную кривую SDR-в-HDR Windows 11 из кусочно-линейной sRGB в гамму 2.2.",
+  "Зачем это нужно (по README): при включённом HDR Windows 11 отображает SDR-контент (игры, рабочий стол) по кривой sRGB, из-за чего картинка выглядит блёклой; гамма 2.4 — эталон Rec.709 для тёмной комнаты, а гамма 2.2 — привычная компьютерная кривая для освещения более 50 люкс; профили возвращают игре и интерфейсу насыщенность и контраст (в README есть пример с Diablo IV).",
+  "release.zip (v1, 1,38 МБ, Windows 10/11 x86/x64). Нужен HDR-дисплей; распакуйте архив, установите .icm-профили через «Управление цветом» и назначьте нужный профиль монитору — подробности в README репозитория; устанавливаются как обычные ICC/ICM-профили, без установки программы."
+ ],
+ "g": [
+  "Скачайте release.zip со страницы релизов GitHub (dylanraga/win11hdr-srgb-to-gamma2.2-icm) и распакуйте.",
+  "Откройте «Панель управления → Управление цветом» и убедитесь, что HDR-монитор выбран.",
+  "Нажмите «Добавить» и выберите .icm-файлы из архива (гамма 2.2 — для обычного освещения, гамма 2.4 — для тёмной комнаты).",
+  "Назначьте подходящий профиль монитору в «Управлении цветом» и примените изменения.",
+  "Запустите игру или рабочий стол с включённым HDR и сравните картинку.",
+  "При желании откатитесь на прежний профиль в том же окне «Управление цветом»."
+ ],
+ "es": "Win11hdr Srgb To Gamma2.2 Icm: a set of ICM profiles that change Windows 11's virtual SDR-in-HDR curve from piecewise sRGB to gamma 2.2 — fixes washed-out HDR games and desktop; simply installed via Color Management",
+ "ef": [
+  "Win11hdr Srgb To Gamma2.2 Icm (dylanraga/win11hdr-srgb-to-gamma2.2-icm) is a free set of ICM profiles (licence in repo): they transform Windows 11's virtual SDR-in-HDR curve from piecewise sRGB to gamma 2.2.",
+  "Why it matters (per README): with HDR enabled Windows 11 shows SDR content (games, desktop) with an sRGB curve, which looks washed out; gamma 2.4 is the Rec.709 reference for dark rooms, while gamma 2.2 is the usual computer curve for lighting above 50 lux; the profiles bring back saturation and contrast in games and UI (the README shows a Diablo IV example).",
+  "release.zip (v1, 1.38 MB, Windows 10/11 x86/x64). An HDR display is required; unpack the archive, install the .icm profiles via Color Management and assign the right profile to the monitor — details in the repository README; they install as ordinary ICC/ICM profiles with no program to install."
+ ],
+ "eg": [
+  "Download release.zip from the GitHub releases page (dylanraga/win11hdr-srgb-to-gamma2.2-icm) and unpack it.",
+  "Open Control Panel, Color Management, and make sure the HDR monitor is selected.",
+  "Click Add and pick the .icm files from the archive (gamma 2.2 for normal lighting, gamma 2.4 for a dark room).",
+  "Assign the appropriate profile to the monitor in Color Management and apply the changes.",
+  "Launch a game or use the desktop with HDR enabled and compare the picture.",
+  "If needed, switch back to the previous profile in the same Color Management window."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x86 и x64)",
+  "bit": "x86 / x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ свободной памяти",
+  "disk": "5 МБ свободного места",
+  "extra": "HDR-дисплей; установка ICM-профилей через «Управление цветом»; программа не устанавливается",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB of free memory",
+  "diskEn": "5 MB free space",
+  "extraEn": "An HDR display; ICM profiles installed via Color Management; no program installation"
+ },
+ "shot": {"action": "keep"}
+},
+"889": {
+ "s": "Win3wm: оконный менеджер-тайлинг в духе i3wm для Windows — автоматическая раскладка окон, несколько мониторов, скрипты на LuaJIT; раньше был платным, теперь открытый; без установки — распаковал и запустил WinWM.exe",
+ "f": [
+  "Win3wm (McYoloSwagHam/win3wm) — бесплатный оконный менеджер с открытым кодом (лицензия в репозитории): тайлинг в духе i3wm для Windows; раньше был коммерческим, теперь исходники открыты.",
+  "Устройство и возможности (по репозиторию): ядро twm, DLL ForceResize и WinHook, дочерний процесс x86ipc для 32-битных приложений и графическая WinWMGUI на C#; поддержка нескольких мониторов; настройка скриптами на LuaJIT; подробное руководство и обучающий курс по скриптам — на сайте mcyoloswagham.github.io/win3wm.",
+  "WinWM.zip (1.0.4, 350 КБ, Windows 10/11 x64). Установка не требуется: распакуйте архив и запустите WinWM.exe; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте WinWM.zip со страницы релизов GitHub (McYoloSwagHam/win3wm) и распакуйте в постоянную папку.",
+  "Запустите WinWM.exe — установка не нужна, настройки хранятся рядом с программой.",
+  "Откройте несколько окон: они автоматически разложатся по экрану (тайлинг).",
+  "Изучите горячие клавиши из руководства на mcyoloswagham.github.io/win3wm.",
+  "Подключите второй монитор — окна распределятся по обоим экранам.",
+  "Для тонкой настройки создайте конфигурацию на LuaJIT, ориентируясь на обучающий курс с сайта."
+ ],
+ "es": "Win3wm: an i3wm-inspired tiling window manager for Windows — automatic window layout, multiple monitors, LuaJIT scripting; formerly commercial, now open source; no install — unpack and run WinWM.exe",
+ "ef": [
+  "Win3wm (McYoloSwagHam/win3wm) is a free open-source (licence in repo) window manager: i3wm-inspired tiling for Windows; it used to be commercial and is now open source.",
+  "Architecture and features (per repository): a twm core, ForceResize and WinHook DLLs, an x86ipc child process for 32-bit apps and the C# WinWMGUI; multi-monitor support; LuaJIT scripting; a manual and a scripting tutorial are at mcyoloswagham.github.io/win3wm.",
+  "WinWM.zip (1.0.4, 350 KB, Windows 10/11 x64). No installation: unpack the archive and run WinWM.exe; English UI."
+ ],
+ "eg": [
+  "Download WinWM.zip from the GitHub releases page (McYoloSwagHam/win3wm) and unpack it into a permanent folder.",
+  "Run WinWM.exe: no installation needed, settings live next to the program.",
+  "Open several windows: they are tiled across the screen automatically.",
+  "Learn the hotkeys from the manual at mcyoloswagham.github.io/win3wm.",
+  "Attach a second monitor: windows are distributed across both screens.",
+  "For fine tuning write a LuaJIT configuration, following the tutorial on the site."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "100 МБ свободной памяти",
+  "disk": "10 МБ свободного места",
+  "extra": "Установка и права администратора не нужны; настройка скриптами LuaJIT; интерфейс английский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "100 MB of free memory",
+  "diskEn": "10 MB free space",
+  "extraEn": "No installation or admin rights; LuaJIT scripting; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"890": {
+ "s": "Jvms: менеджер версий JDK для Windows — ставит несколько JDK рядом и переключает активную одной командой; распаковал, выполнил jvms.exe init — и работаешь",
+ "f": [
+  "Jvms (ystyle/jvms) — бесплатный менеджер версий JDK для Windows с открытым кодом (лицензия в репозитории): «JDK Version Manager for Windows» — держит несколько установленных JDK рядом и переключает активную версию без ручной правки PATH.",
+  "Возможности (по README): установка, просмотр списка и переключение версий JDK командами jvms; после инициализации программа сама ведёт символическую ссылку и переменные окружения; на Linux и macOS вместо неё используют SDKMAN.",
+  "jvms_v2.1.20_amd64.zip (2.1.20, 4,32 МБ, Windows 10/11 x64). Установка вручную: распаковать, скопировать jvms.exe в выбранную папку (например, C:\\Tools\\jvms), открыть cmd или PowerShell от имени администратора, перейти в папку и выполнить jvms.exe init; интерфейс командной строки (английский)."
+ ],
+ "g": [
+  "Скачайте jvms_v2.1.20_amd64.zip со страницы релизов GitHub (ystyle/jvms) и распакуйте.",
+  "Скопируйте jvms.exe в постоянную папку, например C:\\Tools\\jvms.",
+  "Откройте командную строку или PowerShell от имени администратора и перейдите в эту папку.",
+  "Выполните jvms.exe init — программа настроит рабочую папку и символическую ссылку для JDK.",
+  "Установите нужные версии JDK и переключайтесь между ними командами jvms (список команд — в README).",
+  "Перезапустите терминал и проверьте java -version — должна показать выбранную вами версию."
+ ],
+ "es": "Jvms: a JDK version manager for Windows — installs several JDKs side by side and switches the active one with a single command; unpack, run jvms.exe init and go",
+ "ef": [
+  "Jvms (ystyle/jvms) is a free open-source (licence in repo) JDK version manager for Windows: JDK Version Manager for Windows — it keeps several installed JDKs side by side and switches the active one without editing PATH by hand.",
+  "Features (per README): install, list and switch JDK versions with jvms commands; after initialisation it maintains a symbolic link and environment variables itself; on Linux and macOS SDKMAN is used instead.",
+  "jvms_v2.1.20_amd64.zip (2.1.20, 4.32 MB, Windows 10/11 x64). Manual setup: unpack, copy jvms.exe to a folder of your choice (for example C:\\Tools\\jvms), open cmd or PowerShell as administrator, change into that folder and run jvms.exe init; command-line interface (English)."
+ ],
+ "eg": [
+  "Download jvms_v2.1.20_amd64.zip from the GitHub releases page (ystyle/jvms) and unpack it.",
+  "Copy jvms.exe into a permanent folder such as C:\\Tools\\jvms.",
+  "Open a command prompt or PowerShell as administrator and change into that folder.",
+  "Run jvms.exe init: it sets up the working folder and the symbolic link for JDK.",
+  "Install the JDK versions you need and switch between them with jvms commands (command list in the README).",
+  "Reopen the terminal and check java -version: it should show the version you selected."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "100 МБ свободной памяти",
+  "disk": "50 МБ + место под JDK",
+  "extra": "Права администратора для jvms.exe init; интернет для загрузки JDK; интерфейс командной строки (английский)",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "100 MB of free memory",
+  "diskEn": "50 MB + room for JDKs",
+  "extraEn": "Admin rights for jvms.exe init; internet to download JDKs; command-line interface (English)"
+ },
+ "shot": {"action": "keep"}
+},
+"891": {
+ "s": "HexWalk: мощный hex-редактор, просмотрщик и анализатор (GPLv3) — дизассемблер x86/ARM/MIPS на Capstone, сигнатурный сканер HexDig в духе binwalk, анализ энтропии, карта байтов, поиск по HEX/UTF-8/UTF-16/regex, хеши, сравнение файлов",
+ "f": [
+  "HexWalk (gcarmix/HexWalk) — бесплатный hex-редактор, просмотрщик и анализатор с открытым кодом (GPLv3): «HexWalk is a Hex editor, viewer, analyzer. Built on qhexedit2, Capstone and Qt, with a built-in signature scanner HexDig, inspired by binwalk».",
+  "Возможности (по README): продвинутый поиск — шаблоны в HEX, UTF-8, UTF-16 и регулярные выражения; сигнатурный сканер и экстрактор — встроенный HexDig или внешний Binwalk (выбирается в настройках); анализ энтропии; карта байтов; калькулятор хешей; конвертер bin/dec/hex; редактирование hex-файлов; сравнение файлов; шаблоны байтов для разбора заголовков; дизассемблер x86, ARM и MIPS.",
+  "HexWalk_2.2.1_Windows_X64_Installer.exe (2.2.1, 42,7 МБ, Windows 10/11 x64). Релизные сборки самодостаточны; нужны права администратора для установки; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте HexWalk_2.2.1_Windows_X64_Installer.exe со страницы релизов GitHub (gcarmix/HexWalk) и установите.",
+  "Откройте файл через File → Open — например, прошивку или бинарник.",
+  "Воспользуйтесь «Advanced Find»: ищите строки в HEX, UTF-8, UTF-16 или по регулярному выражению.",
+  "Включите «Binary Analyzer» — сканер HexDig или внешний Binwalk — чтобы найти сигнатуры и извлечь вложенные данные.",
+  "Проверьте энтропию, карту байтов и хеши; при необходимости используйте дизассемблер x86/ARM/MIPS и Diff-анализ.",
+  "Правьте байты в редакторе и сохраняйте изменения или экспортируйте найденное."
+ ],
+ "es": "HexWalk: a powerful hex editor, viewer and analyzer (GPLv3) — an x86/ARM/MIPS disassembler on Capstone, the HexDig binwalk-style signature scanner, entropy analysis, byte map, HEX/UTF-8/UTF-16/regex search, hashes, file diff",
+ "ef": [
+  "HexWalk (gcarmix/HexWalk) is a free open-source (GPLv3) hex editor, viewer and analyzer: HexWalk is a Hex editor, viewer, analyzer. Built on qhexedit2, Capstone and Qt, with a built-in signature scanner HexDig, inspired by binwalk.",
+  "Features (per README): Advanced Find — patterns in HEX, UTF-8, UTF-16 and regular expressions; a binary signature scanner and extractor using the built-in HexDig or external Binwalk (selectable in Options); entropy analysis; byte map; hash calculator; bin/dec/hex converter; hex file editing; diff file analysis; byte patterns for parsing headers; a disassembler for x86, ARM and MIPS.",
+  "HexWalk_2.2.1_Windows_X64_Installer.exe (2.2.1, 42.7 MB, Windows 10/11 x64). Release builds are self-contained; admin rights for installation; English UI."
+ ],
+ "eg": [
+  "Download HexWalk_2.2.1_Windows_X64_Installer.exe from the GitHub releases page (gcarmix/HexWalk) and install it.",
+  "Open a file via File, Open — a firmware image or a binary, for example.",
+  "Use Advanced Find: search in HEX, UTF-8, UTF-16 or by regular expression.",
+  "Enable the Binary Analyzer — the HexDig scanner or external Binwalk — to find signatures and extract embedded data.",
+  "Check entropy, the byte map and hashes; use the x86/ARM/MIPS disassembler and diff analysis when needed.",
+  "Edit bytes in the editor and save changes or export what you found."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "300 МБ (рекомендуется 512 МБ)",
+  "disk": "200 МБ свободного места",
+  "extra": "Права администратора для установки; интернет не нужен; интерфейс английский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "300 MB (512 MB recommended)",
+  "diskEn": "200 MB free space",
+  "extraEn": "Admin rights for installation; no internet needed; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"892": {
+ "s": "Pikatorrent: лёгкий кроссплатформенный торрент-клиент нового поколения (GPLv3) с просмотром медиа на лету — «WebTorrent Desktop», но ещё и для Android и iOS; в релизе 0.15.0 считается бета-версией",
+ "f": [
+  "Pikatorrent (G-Ray/pikatorrent) — бесплатный торрент-клиент с открытым кодом (GPLv3) для Windows, Linux, macOS, Android и iOS: «Just pick a Torrent. Stream and download on all your devices».",
+  "Возможности (по README): «торрент-клиенты 2025 года не должны быть только для продвинутых пользователей» — красивый, лёгкий и кроссплатформенный интерфейс; просмотр медиа прямо во время загрузки, как в WebTorrent Desktop; сборки сейчас помечаются как бета, поэтому ошибки стоит сообщать в issues; для Windows есть версия в Microsoft Store (рекомендуется автором для автообновлений).",
+  "PikaTorrent-v0.15.0-windows-x64.zip (0.15.0, 73,4 МБ, Windows 10/11 x64 — распаковать и запустить без установки). Настройки и торренты хранятся в %APPDATA%\\pikatorrent; права администратора не нужны; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте PikaTorrent-v0.15.0-windows-x64.zip со страницы релизов GitHub (G-Ray/pikatorrent) и распакуйте в отдельную папку.",
+  "Запустите PikaTorrent.exe — установка не нужна.",
+  "Добавьте магнит-ссылку, торрент-файл или вставьте ссылку из буфера обмена.",
+  "Дождитесь появления метаданных и выберите приоритет файлов; для видео нажмите «Play», чтобы смотреть во время загрузки.",
+  "Проверьте папку загрузок и лимиты скорости в настройках.",
+  "Помните, что сборки сейчас бета: о найденных ошибках сообщайте в issues репозитория."
+ ],
+ "es": "Pikatorrent: a lightweight cross-platform next-generation torrent client (GPLv3) with on-the-fly media streaming — like WebTorrent Desktop, but also for Android and iOS; releases such as 0.15.0 are considered beta",
+ "ef": [
+  "Pikatorrent (G-Ray/pikatorrent) is a free open-source (GPLv3) torrent client for Windows, Linux, macOS, Android and iOS: Just pick a Torrent. Stream and download on all your devices.",
+  "Features (per README): torrent clients in 2025 should not be reserved for advanced users — a beautiful, lightweight and cross-platform UI; streaming media while downloading, like WebTorrent Desktop; releases are marked beta, so bugs should be reported in issues; a Microsoft Store build exists for Windows (the author recommends it for automatic updates).",
+  "PikaTorrent-v0.15.0-windows-x64.zip (0.15.0, 73.4 MB, Windows 10/11 x64 — unpack and run, no installation). Settings and torrents are stored in %APPDATA%\\pikatorrent; no admin rights; English UI."
+ ],
+ "eg": [
+  "Download PikaTorrent-v0.15.0-windows-x64.zip from the GitHub releases page (G-Ray/pikatorrent) and unpack it into a separate folder.",
+  "Run PikaTorrent.exe: no installation needed.",
+  "Add a magnet link, a torrent file, or paste a clipboard link.",
+  "Wait for metadata, pick file priorities; for video click Play to watch while downloading.",
+  "Check the download folder and speed limits in the settings.",
+  "Keep in mind that releases are beta: report bugs in the repository issues."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый (2+ ядра)",
+  "ram": "512 МБ (рекомендуется 1 ГБ)",
+  "disk": "300 МБ + место под загрузки",
+  "extra": "Интернет для трекеров и пиров; права администратора не нужны; интерфейс английский",
+  "cpuEn": "Any x86-compatible (2+ cores)",
+  "ramEn": "512 MB (1 GB recommended)",
+  "diskEn": "300 MB + room for downloads",
+  "extraEn": "Internet for trackers and peers; no admin rights; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"893": {
+ "s": "Open Gamepad UI: открытый игровой лаунчер и оверлей для ПК и портативных консолей (GPLv3+) на движке Godot 4 — управление только геймпадом, внутриигровое меню, переназначение кнопок через InputPlumber, профили на каждую игру, обложки и плагины",
+ "f": [
+  "Open Gamepad UI (ShadowBlip/OpenGamepadUI) — бесплатный игровой лаунчер и оверлей с открытым кодом (GNU GPLv3+), написанный на Godot Engine 4: «designed with a gamepad native experience in mind» — управление интерфейсом с геймпада без клавиатуры и мыши.",
+  "Возможности (по README): внутриигровое меню-оверлей; инструменты питания (TDP, SMT и другое) через PowerStation — там, где это поддерживает железо; настраиваемый ввод с геймпада (кнопки, оси, эмуляция мыши и клавиатуры) через InputPlumber; отдельные профили геймпада для каждой игры; запуск игр из разных источников; автоматическая загрузка обложек; архитектура плагинов. Авторы честно предупреждают, что проект в ранней стадии разработки.",
+  "update-x86_64.zip (0.47.0, 38,7 МБ, Windows 10/11 x64). Документация — opengamepadui.readthedocs.io (установка, руководство пользователя, плагины); интерфейс английский."
+ ],
+ "g": [
+  "Скачайте архив update-x86_64.zip из релиза v0.47.0 на странице GitHub (ShadowBlip/OpenGamepadUI) и распакуйте в отдельную папку.",
+  "Подключите геймпад (XInput-совместимый или настраиваемый через InputPlumber).",
+  "Запустите Open Gamepad UI из распакованной папки.",
+  "Добавьте источники игр в настройках — лаунчер сам подтянет обложки.",
+  "Выберите игру и настройте профиль геймпада: кнопки, оси, при желании эмуляцию мыши и клавиатуры.",
+  "Во время игры вызывайте оверлей кнопкой геймпада; при вопросах сверяйтесь с opengamepadui.readthedocs.io."
+ ],
+ "es": "Open Gamepad UI: an open-source game launcher and overlay for PCs and handhelds (GPLv3+) built on Godot 4 — gamepad-only control, in-game overlay menu, InputPlumber remapping, per-game profiles, artwork and plugins",
+ "ef": [
+  "Open Gamepad UI (ShadowBlip/OpenGamepadUI) is a free open-source (GNU GPLv3+) game launcher and overlay written in Godot Engine 4: designed with a gamepad native experience in mind — the whole UI works from a gamepad without keyboard or mouse.",
+  "Features (per README): in-game overlay menus; power tools (TDP control, SMT and more) through PowerStation where the hardware supports it; fully configurable gamepad input (buttons, axes, mouse and keyboard emulation) through InputPlumber; per-game gamepad profiles; launching games from multiple sources; automatic artwork downloading; a plugin architecture. The authors warn it is in the very early stages of development.",
+  "update-x86_64.zip (0.47.0, 38.7 MB, Windows 10/11 x64). Documentation at opengamepadui.readthedocs.io (install guide, user guide, plugins); English UI."
+ ],
+ "eg": [
+  "Download update-x86_64.zip from the v0.47.0 release on the GitHub page (ShadowBlip/OpenGamepadUI) and unpack it into a separate folder.",
+  "Connect a gamepad (XInput-compatible or configurable through InputPlumber).",
+  "Launch Open Gamepad UI from the unpacked folder.",
+  "Add game sources in the settings: the launcher will fetch artwork automatically.",
+  "Pick a game and configure its gamepad profile: buttons, axes and optional mouse and keyboard emulation.",
+  "Call up the overlay with a gamepad button while playing; see opengamepadui.readthedocs.io for details."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый x64",
+  "ram": "512 МБ (рекомендуется 1 ГБ)",
+  "disk": "200 МБ свободного места",
+  "extra": "Геймпад (XInput или настраиваемый через InputPlumber); инструменты PowerStation работают там, где железо их поддерживает; ранняя стадия разработки; интерфейс английский",
+  "cpuEn": "Any x86-64 compatible",
+  "ramEn": "512 MB (1 GB recommended)",
+  "diskEn": "200 MB free space",
+  "extraEn": "A gamepad (XInput or configurable via InputPlumber); PowerStation tools work where the hardware supports them; early-stage project; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"894": {
+ "s": "Remote Desktop Control: учебный проект удалённого рабочего стола с открытым кодом на Java — управляющий (Master), сервер-ретранслятор (Server) и управляемый ПК (Puppet); соединение через промежуточный сервер в обход NAT, подробный разбор архитектуры в README",
+ "f": [
+  "Remote Desktop Control (Cool-Coding/remote-desktop-control) — любительский открытый проект (лицензия в репозитории не указана): автор прямо пишет, что делал его для интереса, а не как коммерческий продукт.",
+  "Как устроен (по README): три роли — управляющий Master, ретранслирующий Server и управляемый Puppet; все подключаются к серверу, поэтому работа идёт через NAT между домом и офисом; сетевой слой на Netty, слой Desktop отвечает за интерфейс, CommandHandler — за приём и отправку команд; обработчики команд загружаются из конфигурации commandhandlers; в README есть диаграммы, разбор классов, эффект-демонстрация и раздел о запуске проекта; автор сам перечислил слабые места (задержки при быстрой печати, зависимость от сервера).",
+  "remote-desktop-control.zip (1.1, 17 МБ). Написан на Java — по README нужен JDK 1.8; интерфейс и документация китайские; для соединения нужен работающий сервер-ретранслятор."
+ ],
+ "g": [
+  "Скачайте remote-desktop-control.zip со страницы релизов GitHub (Cool-Coding/remote-desktop-control) и распакуйте.",
+  "Установите Java (по README — JDK 1.8) и проверьте java -version в командной строке.",
+  "Запустите серверный компонент (Server) на машине с доступным адресом или на VPS.",
+  "Запустите Puppet на управляемом компьютере и укажите адрес сервера.",
+  "Запустите Master на своём компьютере, подключитесь к серверу и выберите управляемый ПК.",
+  "Если окно не появляется или соединения нет, сверьтесь с разделом о запуске и разделом о недостатках в README репозитория."
+ ],
+ "es": "Remote Desktop Control: a hobbyist open-source remote desktop project in Java — a Master controller, a relay Server and a managed Puppet PC; connects through an intermediate server to get around NAT, with a detailed architecture write-up in the README",
+ "ef": [
+  "Remote Desktop Control (Cool-Coding/remote-desktop-control) is a hobbyist open-source project (no licence stated in the repo): the author says it was made out of interest rather than as a commercial product.",
+  "Architecture (per README): three roles — the Master controller, the relay Server and the managed Puppet; all of them connect to the server, so it works across NAT between home and office; the network layer is Netty, the Desktop layer handles the UI and CommandHandler receives and sends commands; command handlers are loaded from the commandhandlers configuration; the README includes diagrams, a class-level walkthrough, a demo section and a section on running the project; the author lists the weak points himself (lag on fast typing, dependence on the server).",
+  "remote-desktop-control.zip (1.1, 17 MB). Written in Java — the README specifies JDK 1.8; the UI and documentation are Chinese; a working relay server is required for connections."
+ ],
+ "eg": [
+  "Download remote-desktop-control.zip from the GitHub releases page (Cool-Coding/remote-desktop-control) and unpack it.",
+  "Install Java (JDK 1.8 per the README) and check java -version in a command prompt.",
+  "Start the Server component on a machine with a reachable address or on a VPS.",
+  "Start the Puppet on the managed computer and point it to the server address.",
+  "Start the Master on your computer, connect to the server and pick the managed PC.",
+  "If the window does not appear or no connection is made, consult the run and limitations sections of the repository README."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "512 МБ (рекомендуется 1 ГБ)",
+  "disk": "100 МБ свободного места",
+  "extra": "Java (JDK 1.8 по README); работающий сервер-ретранслятор; права администратора не нужны; интерфейс и документация китайские",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "512 MB (1 GB recommended)",
+  "diskEn": "100 MB free space",
+  "extraEn": "Java (JDK 1.8 per README); a running relay server; no admin rights; Chinese UI and docs"
+ },
+ "shot": {"action": "keep"}
+}
+}

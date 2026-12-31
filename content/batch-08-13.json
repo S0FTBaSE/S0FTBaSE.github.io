@@ -1,0 +1,174 @@
+{
+"867": {
+ "s": "Eleven: приложение для реверс-инжиниринга «агент в центре» — Ghidra/REA или Rizin, jadx и apktool для APK, любой ACP-агент (Claude, Codex, Gemini, Cursor и др.) управляет окном через MCP; правки журналируются и отменяются; .eleven-проекты",
+ "f": [
+  "Eleven (Zfinix/eleven) — бесплатное приложение с открытым кодом (лицензия в репозитории) для macOS, Windows и Linux: «Agent-first reverse-engineering app» — реверс-инжиниринг с ИИ-агентом в центре рабочего процесса; README на многих языках, включая русский.",
+  "Возможности (по README): нативный код читается Ghidra через REA или Rizin; APK — Java через jadx, smali через apktool; подключайте своего агента (Aster, Claude, Codex, Gemini, Cursor, Copilot, OpenCode, любой ACP-агент; несколько на одном проекте, у каждого свой чат); агенты управляют окном через MCP-инструменты (открыть функцию, переключить вид, переименовать, заметки, изменить типы, предложить патч); вопросы о коде — выделите строки в псевдокоде, ассемблере или исходнике, ответ откроется под строками; все изменения журналируются с автором и отменяются; байтовые патчи как предложения.",
+  "Eleven-0.1.16-windows-x64.zip (0.1.16, 204 МБ, Windows 10/11 x64). Поддерживаются Mach-O, ELF, PE (функции, псевдокод, asm, CFG, xrefs, строки, сегменты, hex), APK (манифест, ресурсы, нативные библиотеки, split-бандлы), исходники, Swift-типы, GPU-ядра CUDA/HIP (PTX), шейдеры Metal, ML-модели GGUF/safetensors/PyTorch/ONNX; переписывание функций на C/C++/Rust/Go/Swift/Python/TypeScript/Java/C#/Zig; отладка под LLDB; экспорт PDF; проект — один .eleven-файл; версия ранняя (0.1.16) — только законное использование; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте Eleven-0.1.16-windows-x64.zip со страницы релизов GitHub (Zfinix/eleven) и распакуйте.",
+  "Запустите Eleven и создайте проект: один бинарник или приложение, сохраняется в .eleven.",
+  "Укажите свой бинарник (PE/ELF/Mach-O) или APK — анализируйте функции, псевдокод, CFG, xrefs, строки и hex.",
+  "Настройте ACP-агента в параметрах (Claude, Codex, Gemini, Cursor, Copilot и др.) — у каждого свой чат.",
+  "Через MCP-инструменты агент открывает функции, переключает виды, оставляет заметки, меняет типы и предлагает патчи; подтверждайте изменения.",
+  "Переписывание функции на нужном языке — в панели функции; отладка под LLDB и экспорт PDF — из меню; все изменения отменяются."
+ ],
+ "es": "Eleven: an agent-first reverse-engineering app — Ghidra/REA or Rizin, jadx and apktool for APKs, any ACP agent (Claude, Codex, Gemini, Cursor etc.) drives the window via MCP; changes are logged and undoable; .eleven projects",
+ "ef": [
+  "Eleven (Zfinix/eleven) is a free open-source (licence in repo) app for macOS, Windows and Linux: Agent-first reverse-engineering app — reverse engineering with an AI agent at the centre of the workflow; README in many languages including Russian.",
+  "Features (per README): native code is read by Ghidra through REA or by Rizin; APK — Java via jadx, smali via apktool; bring your own agent (Aster, Claude, Codex, Gemini, Cursor, Copilot, OpenCode, any ACP agent; several on one project, each with its own chat); agents drive the window through MCP tools (open a function, switch views, rename, notes, change types, propose patches); ask about code by selecting lines in pseudocode, asm or source and the answer opens under them; all changes are logged with an author and are undoable; byte patches come as suggestions.",
+  "Eleven-0.1.16-windows-x64.zip (0.1.16, 204 MB, Windows 10/11 x64). Supports Mach-O, ELF, PE (functions, pseudocode, asm, CFG, xrefs, strings, segments, hex), APK (manifest, resources, native libs, split bundles), source files, Swift types, CUDA/HIP GPU kernels (PTX), Metal shaders, ML models GGUF/safetensors/PyTorch/ONNX; rewriting functions in C/C++/Rust/Go/Swift/Python/TypeScript/Java/C#/Zig; debugging under LLDB; PDF export; a project is one .eleven file; early version (0.1.16), lawful use only; English UI."
+ ],
+ "eg": [
+  "Download Eleven-0.1.16-windows-x64.zip from the GitHub releases page (Zfinix/eleven) and unpack it.",
+  "Launch Eleven and create a project: one app or binary, saved as a .eleven file.",
+  "Point it to your own binary (PE/ELF/Mach-O) or APK: inspect functions, pseudocode, CFG, xrefs, strings and hex.",
+  "Configure an ACP agent in the settings (Claude, Codex, Gemini, Cursor, Copilot etc.): each gets its own chat.",
+  "Through MCP tools the agent opens functions, switches views, leaves notes, changes types and proposes patches; confirm the changes.",
+  "Rewrite a function in the language you need from the function panel; use LLDB debugging and PDF export from the menu; all changes are undoable."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также macOS, Linux)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый (2+ ядра)",
+  "ram": "4 ГБ (рекомендуется 8 ГБ)",
+  "disk": "1 ГБ + место под проекты",
+  "extra": "ACP-агент (Claude, Codex, Gemini и др.) и доступ к модели; права администратора не нужны; только законное использование; интерфейс английский",
+  "cpuEn": "Any x86-compatible (2+ cores)",
+  "ramEn": "4 GB (8 GB recommended)",
+  "diskEn": "1 GB + room for projects",
+  "extraEn": "An ACP agent (Claude, Codex, Gemini etc.) with model access; no admin rights; lawful use only; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"868": {
+ "s": "Tequila: совместимый рантайм D3D12 для Windows с настольным лаунчером — плавный фрейм-пейсинг, RTX, менеджер модов VISE с откатом, трассировка лучей, XeSS/DLSS, подсказки контроллеров; файлы игр не входят; GPL-3.0-or-later",
+ "f": [
+  "Tequila (recompdev/tequila) — бесплатный проект с открытым кодом (GPL-3.0-or-later): «Windows D3D12 compatibility runtime with desktop launcher» — чистая картинка, плавный фрейм-пейсинг и стабильность на NVIDIA RTX (8–16 ГБ и больше) и современных мониторах; рекомендуется RTX; поддержка AMD Radeon и Intel Arc ранняя, с версии 0.8 (не на всех картах).",
+  "Возможности (по README): файлы игр, защищённые авторским правом ассеты и проприетарные DLL рантайма не распространяются; проект основан на более ранних открытых работах (ATTRIBUTION.md); новости версии 0.8.2: Mod Manager V2 и установка VISE 1.2.0 в один клик (пакеты, обновления, откат, коллекции, постраничные источники модов, UI Liquid Glass, SHA-256-проверка, по умолчанию выключена), вкладка Debug с поиском по ~1689 переменным LARP_*/TEQUILA_*, переключатель трассировки лучей, общий лимит FPS, горячая клавиша оверлея, очистка кэша шейдеров; XeSS/XeMFG и DLSS 5 Force On (Off/On/Force on), пейсинг 3x/4x фреймгена на RTX 20/30; исправления RTX 50, теней AMD RDNA 2, path tracing и отражений; ускоренный запуск, исправления гибридных Intel E-ядер, самовосстановление кэша драйвера; подсказки и виброотклик контроллеров (DualSense/Xbox); источники модов маркетплейса (ничего не вложено); поиск по настройкам Ctrl+K, страница звука; чат сообщества Fluxer.",
+  "tequila-win64.zip (0.7.2, 57,2 МБ, Windows 10/11 x64). Нужна игра, к которой применяется рантайм (файлы игры не входят); права администратора не нужны; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте tequila-win64.zip со страницы релизов GitHub (recompdev/tequila) и распакуйте в отдельную папку.",
+  "Запустите настольный лаунчер Tequila.",
+  "Установите моды через Mod Manager V2 и VISE 1.2.0 (пакеты, обновления, откат, коллекции).",
+  "Включите нужные опции: трассировку лучей, общий лимит FPS, XeSS/XeMFG или DLSS 5 Force On, оверлей по горячей клавише.",
+  "Подключите контроллер (DualSense/Xbox) — подсказки и виброотклик поддерживаются.",
+  "Для отладки откройте вкладку Debug с поиском по переменным LARP_*/TEQUILA_*; файлы игры приобретайте отдельно — они не входят."
+ ],
+ "es": "Tequila: a Windows D3D12 compatibility runtime with a desktop launcher — smooth frame pacing, RTX, VISE mod manager with rollback, ray tracing toggle, XeSS/DLSS, controller prompts; game files not included; GPL-3.0-or-later",
+ "ef": [
+  "Tequila (recompdev/tequila) is a free open-source (GPL-3.0-or-later) project: Windows D3D12 compatibility runtime with desktop launcher — clean visuals, smooth frame pacing and stability on NVIDIA RTX (8–16 GB+) and modern monitors; RTX is recommended; AMD Radeon and Intel Arc support is early, since v0.8 (not every card).",
+  "Features (per README): game files, copyrighted assets and proprietary runtime DLLs are not distributed; the project builds on earlier open works (ATTRIBUTION.md); v0.8.2 news: Mod Manager V2 and one-click VISE 1.2.0 (package installs, updates, undo/rollback, collections, paginated mod sources, Liquid Glass UI, SHA-256 verification, off by default), a Debug tab searching ~1689 LARP_*/TEQUILA_* variables, a ray tracing toggle, a total FPS cap, an overlay hotkey, Clear Shader Cache; XeSS/XeMFG and DLSS 5 Force On (Off/On/Force on), 3x/4x frame generation pacing on RTX 20/30; fixes for RTX 50, AMD RDNA 2 shadows, path tracing and reflections; faster startup, hybrid Intel E-core fixes, driver cache self-healing; controller prompts and haptics (DualSense/Xbox); marketplace mod sources (none bundled); Ctrl+K settings search, Sound page; Fluxer community chat.",
+  "tequila-win64.zip (0.7.2, 57.2 MB, Windows 10/11 x64). Requires the game the runtime is applied to (game files not included); no admin rights; English UI."
+ ],
+ "eg": [
+  "Download tequila-win64.zip from the GitHub releases page (recompdev/tequila) and unpack it into a separate folder.",
+  "Launch the Tequila desktop launcher.",
+  "Install mods through Mod Manager V2 and VISE 1.2.0 (packages, updates, rollback, collections).",
+  "Enable the options you need: ray tracing, total FPS cap, XeSS/XeMFG or DLSS 5 Force On, the overlay hotkey.",
+  "Connect a controller (DualSense/Xbox): prompts and haptics are supported.",
+  "For debugging open the Debug tab and search the LARP_*/TEQUILA_* variables; obtain the game files separately, they are not included."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый (2+ ядра)",
+  "ram": "8 ГБ (рекомендуется 16 ГБ)",
+  "disk": "300 МБ + место под игру и моды",
+  "extra": "NVIDIA RTX 8–16 ГБ+ (рекомендуется); AMD Radeon и Intel Arc — ранняя поддержка; файлы игры не входят; интерфейс английский",
+  "cpuEn": "Any x86-compatible (2+ cores)",
+  "ramEn": "8 GB (16 GB recommended)",
+  "diskEn": "300 MB + room for the game and mods",
+  "extraEn": "NVIDIA RTX 8–16 GB+ (recommended); AMD Radeon and Intel Arc are early support; game files not included; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"869": {
+ "s": "SMPlayer: бесплатный медиаплеер для Windows, Linux и Mac OS на mpv/MPlayer — встроенные кодеки, запоминание позиции, субтитры, скины, плейлисты, YouTube с yt-dlp; интерфейс на многих языках; сборка unsigned",
+ "f": [
+  "SMPlayer (smplayer-dev/smplayer) — бесплатный медиаплеер с открытым кодом (лицензия в репозитории) для Windows, Linux и Mac OS с поддержкой YouTube; сайт smplayer.info; основан на mpv/MPlayer.",
+  "Возможности: встроенные кодеки, запоминание позиции воспроизведения, субтитры, скины и темы (включая минималистичный интерфейс mpv), плейлисты, браузер YouTube и yt-dlp, переводы интерфейса на многие языки.",
+  "smplayer-26.8.29-x64-qt5.6-unsigned.exe (26.8.29, 63,8 МБ, Windows 10/11 x64; в релизе есть win32). Сборка unsigned — возможен запрос SmartScreen; скачивайте только с официальной страницы релизов GitHub; права администратора нужны для установки; интерфейс многоязычный (по репозиторию)."
+ ],
+ "g": [
+  "Скачайте smplayer-26.8.29-x64-qt5.6-unsigned.exe со страницы релизов GitHub (smplayer-dev/smplayer) — только из официального релиза.",
+  "Запустите установщик; при предупреждении SmartScreen выберите «Подробнее → Выполнить в любом случае» (сборка unsigned).",
+  "Запустите SMPlayer и откройте видео: кодеки встроены, ничего доустанавливать не нужно.",
+  "Настройте скины и темы (включая минималистичный интерфейс mpv) в Параметры → Интерфейс.",
+  "Включите запоминание позиции, субтитры и плейлисты в настройках.",
+  "Для YouTube откройте браузер YouTube в плеере и установите yt-dlp по запросу."
+ ],
+ "es": "SMPlayer: a free media player for Windows, Linux and Mac OS based on mpv/MPlayer — built-in codecs, resume playback, subtitles, skins, playlists, YouTube via yt-dlp; many UI languages; unsigned build",
+ "ef": [
+  "SMPlayer (smplayer-dev/smplayer) is a free open-source (licence in repo) media player for Windows, Linux and Mac OS with YouTube support; website smplayer.info; based on mpv/MPlayer.",
+  "Features: built-in codecs, remembers the playback position, subtitles, skins and themes (including the minimalist mpv interface), playlists, a YouTube browser and yt-dlp, UI translations in many languages.",
+  "smplayer-26.8.29-x64-qt5.6-unsigned.exe (26.8.29, 63.8 MB, Windows 10/11 x64; a win32 build exists in the release). The build is unsigned, so SmartScreen may warn; download only from the official GitHub releases page; admin rights are needed for installation; multilingual UI (per repository)."
+ ],
+ "eg": [
+  "Download smplayer-26.8.29-x64-qt5.6-unsigned.exe from the GitHub releases page (smplayer-dev/smplayer), official releases only.",
+  "Run the installer; if SmartScreen warns choose More info, Run anyway (the build is unsigned).",
+  "Launch SMPlayer and open a video: codecs are built in, nothing else to install.",
+  "Pick skins and themes (including the minimalist mpv interface) under Options, Interface.",
+  "Enable resume playback, subtitles and playlists in the settings.",
+  "For YouTube open the YouTube browser in the player and install yt-dlp when prompted."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; win32 в релизе)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (рекомендуется 512 МБ)",
+  "disk": "150 МБ свободного места",
+  "extra": "Сборка unsigned — предупреждение SmartScreen; права администратора для установки; yt-dlp для YouTube; интерфейс многоязычный",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (512 MB recommended)",
+  "diskEn": "150 MB free space",
+  "extraEn": "Unsigned build, SmartScreen warning possible; admin rights for installation; yt-dlp for YouTube; multilingual UI"
+ },
+ "shot": {"action": "keep"}
+},
+"870": {
+ "s": "GoXLR Utility: неофициальная программа для управления TC-Helicon GoXLR и GoXLR Mini на Linux, macOS и Windows — полный контроль как в официальном приложении, совместимость с его профилями, доступный UI, удалённый доступ, CLI и API, интеграция со StreamDeck",
+ "f": [
+  "GoXLR Utility (GoXLR-on-Linux/goxlr-utility) — бесплатный инструмент с открытым кодом (лицензия в репозитории) для Linux, macOS и Windows: настройка и контроль TC-Helicon GoXLR или GoXLR Mini.",
+  "Возможности (по README): полный контроль, как в официальном приложении; совместимость с профилями, созданными официальным приложением; доступный интерфейс для вспомогательных технологий; удалённый доступ с другого компьютера в сети; Sample Pre-Buffer; Exit Actions (сохранение профилей, загрузка других профилей и подсветки); несколько устройств на одном ПК; командная строка и API; интеграция со StreamDeck (отдельный репозиторий); Discord.",
+  "goxlr-utility-1.2.4.exe (1.2.4, 43,6 МБ, Windows 10/11 x64). Нужно физическое устройство GoXLR; официальные приложения не должны занимать устройство; права администратора для установки; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте goxlr-utility-1.2.4.exe со страницы релизов GitHub (GoXLR-on-Linux/goxlr-utility) и установите от имени администратора.",
+  "Подключите GoXLR или GoXLR Mini; закройте официальные приложения, чтобы они не занимали устройство.",
+  "Запустите GoXLR Utility и откройте веб-интерфейс (адрес и порт смотрите в README и выводе программы).",
+  "Настройте микшер, подсветку, сэмплы и Exit Actions (сохранение и загрузка профилей).",
+  "При необходимости загрузите профиль, созданный официальным приложением, и подключите несколько устройств к одному ПК.",
+  "Для автоматизации используйте CLI и API, для StreamDeck — отдельный плагин из репозитория."
+ ],
+ "es": "GoXLR Utility: an unofficial app to control TC-Helicon GoXLR and GoXLR Mini on Linux, macOS and Windows — full control like the official app, compatibility with its profiles, an accessible UI, remote access, CLI and API, StreamDeck integration",
+ "ef": [
+  "GoXLR Utility (GoXLR-on-Linux/goxlr-utility) is a free open-source (licence in repo) tool for Linux, macOS and Windows: configuring and controlling a TC-Helicon GoXLR or GoXLR Mini.",
+  "Features (per README): full control similar to the official app; compatibility with profiles created by the official app; an accessible UI for assistive technologies; remote access from another computer on the network; Sample Pre-Buffer; Exit Actions (save profiles, load other profiles and lighting); multiple devices on one PC; command line and API; StreamDeck integration (a separate repository); Discord.",
+  "goxlr-utility-1.2.4.exe (1.2.4, 43.6 MB, Windows 10/11 x64). A physical GoXLR device is required; official apps must not hold the device; admin rights for installation; English UI."
+ ],
+ "eg": [
+  "Download goxlr-utility-1.2.4.exe from the GitHub releases page (GoXLR-on-Linux/goxlr-utility) and install it as administrator.",
+  "Connect the GoXLR or GoXLR Mini; close the official apps so they do not hold the device.",
+  "Launch GoXLR Utility and open the web UI (address and port are in the README and the program output).",
+  "Configure the mixer, lighting, samples and Exit Actions (save and load profiles).",
+  "If needed load a profile created by the official app and connect several devices to one PC.",
+  "For automation use the CLI and API; for StreamDeck install the separate plugin from the repository."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также Linux, macOS)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "100 МБ (рекомендуется 256 МБ)",
+  "disk": "50 МБ свободного места",
+  "extra": "Устройство TC-Helicon GoXLR или GoXLR Mini; официальные приложения не должны занимать устройство; права администратора для установки; интерфейс английский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "100 MB (256 MB recommended)",
+  "diskEn": "50 MB free space",
+  "extraEn": "A TC-Helicon GoXLR or GoXLR Mini device; official apps must not hold the device; admin rights for installation; English UI"
+ },
+ "shot": {"action": "keep"}
+}
+}

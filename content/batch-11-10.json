@@ -1,0 +1,362 @@
+{
+"1143": {
+ "s": "ACDSee Free 2.6.0.1307 (ACD Systems): бесплатный просмотрщик изображений от создателя ACDSee — быстрый просмотр в полноэкранном режиме, масштабирование, поворот, базовые правки и слайд-шоу; бесплатно; 1,2 МБ",
+ "f": [
+  "ACDSee Free — бесплатная облегчённая версия знаменитого просмотрщика ACDSee от канадской ACD Systems: она открывает и листает фотографии очень быстро, показывает снимки в полноэкранном режиме и позволяет выполнять базовые операции — поворот, обрезку, масштабирование и простую коррекцию, не покупая платный ACDSee Home/Pro.",
+  "Возможности: мгновенный просмотр и перелистывание папок, полноэкранный режим и режим эскизов, масштабирование с высоким качеством, поворот и зеркальное отражение, обрезка, удаление красных глаз, простая коррекция яркости/контраста, слайд-шоу, установка обоев рабочего стола, печать и отправка по e-mail, работа с JPEG, BMP, GIF, PNG, TIFF и др., ассоциация файлов и очень низкие требования к системе.",
+  "Лицензия и нюансы: программа бесплатная (freeware, acdsee.com); в каталоге файл acdsee-free.exe с зеркала SoftPortal (1,2 МБ, 32-битная версия). ACDSee Free не содержит каталогизатор, редактор слоёв и RAW-конвертер — это есть только в платных ACDSee Home/Photo Studio/Pro; в установщике возможны предложения других продуктов. Версия в каталоге — 2.6.0.1307; поддерживаются Windows 7–11 (x86, работает и в 64-битной Windows); интерфейс на английском и других языках."
+ ],
+ "g": [
+  "Запустите скачанный acdsee-free.exe и установите программу (снимите галочки дополнительных предложений).",
+  "При первом запуске выберите папку с фотографиями в левой панели — справа появятся эскизы.",
+  "Дважды щёлкните фото для просмотра; листайте стрелками клавиатуры или кнопками на панели.",
+  "Нажмите F для полноэкранного режима и колёсико мыши для масштаба.",
+  "Для поворота используйте кнопки Rotate слева/справа, для обрезки — Crop, для удаления красных глаз — Red Eye.",
+  "Для простой коррекции откройте кнопку Adjust (яркость/контраст/насыщенность).",
+  "Для слайд-шоу нажмите Slide Show; сохраняйте изменения кнопкой Save."
+ ],
+ "es": "ACDSee Free 2.6.0.1307 (ACD Systems): a free image viewer from the maker of ACDSee — fast full-screen viewing, zoom, rotate, basic edits and slideshows; free; 1.2 MB",
+ "ef": [
+  "ACDSee Free is the free stripped-down edition of the famous ACDSee viewer by Canadian ACD Systems: it opens and flips photos very fast, shows them full screen and handles basic tasks — rotate, crop, resize and simple correction — without buying paid ACDSee Home/Pro.",
+  "Features: instant browsing of folders, full screen and thumbnail modes, high-quality zoom, rotate and flip, crop, red-eye removal, basic brightness/contrast correction, slideshows, setting desktop wallpapers, printing and e-mail sending, JPEG, BMP, GIF, PNG, TIFF and more, file association and very low system requirements.",
+  "Licence and caveats: freeware (acdsee.com); the catalog file is acdsee-free.exe from a SoftPortal mirror (1.2 MB, 32-bit). ACDSee Free has no cataloguer, layer editor or RAW converter — those live only in paid ACDSee Home/Photo Studio/Pro; the installer may offer other products. The catalog version is 2.6.0.1307; Windows 7–11 supported (x86, runs on 64-bit Windows); several UI languages."
+ ],
+ "eg": [
+  "Run the downloaded acdsee-free.exe and install (untick extra offers).",
+  "On first launch pick a photo folder in the left pane — thumbnails appear on the right.",
+  "Double-click a photo to view; flip with arrow keys or toolbar buttons.",
+  "Press F for full screen and use the mouse wheel to zoom.",
+  "Use Rotate buttons for turning, Crop for trimming and Red Eye to fix eyes.",
+  "For simple correction click Adjust (brightness/contrast/saturation).",
+  "Press Slide Show for a slideshow; save edits with Save."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x86 (работает и в 64-битной Windows)",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 256 МБ",
+  "disk": "Около 30 МБ",
+  "extra": "Бесплатно; права администратора для установки; интерфейс на английском",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "256 MB or more",
+  "diskEn": "About 30 MB",
+  "extraEn": "Free; administrator rights for installation; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"1144": {
+ "s": "Blender 5.3.1 (Blender Foundation): профессиональный свободный пакет для 3D-моделирования и анимации — скульптинг, рендеринг Cycles/EEVEE, симуляции, композитинг, видеомонтаж, риггинг и геометрические ноды; бесплатно, открытый исходный код (GPL); 405,6 МБ",
+ "f": [
+  "Blender — самый известный в мире свободный 3D-пакет от Blender Foundation: в нём можно смоделировать объект, слепить персонажа, развернуть UV, покрыть текстурами, зариговать, анимировать, отрендерить и смонтировать видео. Его выбирают студии, инди-разработчики игр, архитекторы, дизайнеры и 3D-печатники.",
+  "Возможности: полигональное и NURBS-моделирование, скульптинг с кистями, ретопология, модификаторы и Geometry Nodes (процедурная генерация), физически корректный рендеринг Cycles (CPU/GPU, OptiX, HIP, Metal) и быстрый EEVEE, симуляции жидкостей, ткани, дыма, волос и твёрдых тел, риггинг и анимация персонажей (Armature, Grease Pencil, Shape Keys), 2D-анимация, композитинг (Compositor), видеоредактор (VSE), интерфейс на Python API для сценариев и аддонов, мощное сообщество и тысячи бесплатных ассетов.",
+  "Лицензия и нюансы: бесплатно, открытый исходный код (GPL); в каталоге официальная ссылка download.blender.org на архив blender-5.3.1-windows-x64.zip (405,6 МБ, портативная версия — распаковать и запустить blender.exe). Требуются Windows 10/11 (x64), OpenGL 4.3+ (видеокарта с актуальными драйверами), для Cycles желательно GPU. Интерфейс на русском (включите в Preferences → Interface → Translation); v 5.3.1 — ветка 2026 года."
+ ],
+ "g": [
+  "Скачайте архив blender-5.3.1-windows-x64.zip, распакуйте в папку без русских букв в пути (например, C:\\Blender) и запустите blender.exe.",
+  "При первом запуске выберите язык и темы: Edit → Preferences → Interface → Language (Russian) и нажмите Save Preferences.",
+  "Удалите куб по умолчанию (X → Delete) и добавьте нужный примитив: Shift+A → Mesh → Cube/Sphere/Cylinder.",
+  "Переключитесь в режим редактирования (Tab), выделяйте вершины/грани и используйте E (экструзия), I (вставка), Ctrl+B (фаска).",
+  "Для сглаживания нажмите правую кнопку → Shade Auto Smooth; для модификаторов откройте вкладку Modifiers и добавьте Subdivision Surface/Mirror.",
+  "Настройте материалы: вкладка Material Properties → New, задайте цвет и шероховатость; добавьте свет (Shift+A → Light) и камеру.",
+  "Настройте рендер: Render Properties → Render Engine (Cycles или EEVEE), F12 — рендер кадра, F11 — показать результат; сохраните: File → Save As (.blend)."
+ ],
+ "es": "Blender 5.3.1 (Blender Foundation): a professional free suite for 3D modelling and animation — sculpting, Cycles/EEVEE rendering, simulations, compositing, video editing, rigging and geometry nodes; free and open source (GPL); 405.6 MB",
+ "ef": [
+  "Blender is the world's best-known free 3D suite from the Blender Foundation: you can model an object, sculpt a character, unwrap UVs, texture it, rig, animate, render and edit video. It is chosen by studios, indie game devs, architects, designers and 3D printing enthusiasts.",
+  "Features: polygon and NURBS modelling, brush sculpting, retopology, modifiers and Geometry Nodes (procedural generation), physically based Cycles rendering (CPU/GPU, OptiX, HIP, Metal) and fast EEVEE, simulations of fluids, cloth, smoke, hair and rigid bodies, rigging and character animation (Armature, Grease Pencil, Shape Keys), 2D animation, compositing, a video editor (VSE), a Python API for scripts and add-ons, a huge community and thousands of free assets.",
+  "Licence and caveats: free and open source (GPL); the catalog uses the official download.blender.org link to blender-5.3.1-windows-x64.zip (405.6 MB, portable — unzip and run blender.exe). Needs Windows 10/11 (x64), OpenGL 4.3+ (GPU with current drivers) and ideally a GPU for Cycles. Russian UI (Preferences → Interface → Translation); v 5.3.1 is the 2026 branch."
+ ],
+ "eg": [
+  "Download blender-5.3.1-windows-x64.zip, unzip into a path without Cyrillic (e.g. C:\\Blender) and run blender.exe.",
+  "On first launch set the language: Edit → Preferences → Interface → Language (Russian) and Save Preferences.",
+  "Delete the default cube (X → Delete) and add a primitive: Shift+A → Mesh → Cube/Sphere/Cylinder.",
+  "Switch to Edit Mode (Tab), select vertices/faces and use E (extrude), I (inset), Ctrl+B (bevel).",
+  "Smooth shading: right-click → Shade Auto Smooth; add modifiers in the Modifiers tab (Subdivision Surface/Mirror).",
+  "Set materials: Material Properties → New, pick colour and roughness; add a light (Shift+A → Light) and a camera.",
+  "Set rendering: Render Properties → Render Engine (Cycles or EEVEE), F12 renders the frame, F11 shows it; save with File → Save As (.blend)."
+ ],
+ "spec": {
+  "os": "Windows 10, 11",
+  "bit": "x64",
+  "cpu": "Четырёхъядерный процессор с поддержкой SSE4.2",
+  "ram": "От 8 ГБ (рекомендуется 16 ГБ)",
+  "disk": "Около 1 ГБ плюс место под проекты",
+  "extra": "Видеокарта с OpenGL 4.3+ и свежими драйверами (для Cycles — GPU); бесплатно (GPL); архив портативный",
+  "cpuEn": "Quad-core CPU with SSE4.2",
+  "ramEn": "8 GB or more (16 GB recommended)",
+  "diskEn": "About 1 GB plus space for projects",
+  "extraEn": "A video card with OpenGL 4.3+ and fresh drivers (GPU for Cycles); free (GPL); the zip is portable"
+ },
+ "shot": {"action": "keep"}
+},
+"1145": {
+ "s": "FastStone Capture 11.2 (FastStone Soft): инструмент для скриншотов и записи экрана — захват окон, областей, прокручиваемых страниц, меню и видео, встроенный редактор и конвертер; бесплатно для личного использования, для коммерческого нужна лицензия; 8,6 МБ",
+ "f": [
+  "FastStone Capture от FastStone Soft — один из лучших инструментов для снимков экрана: он умеет захватывать активное окно, произвольную область, весь экран, прокручиваемое окно или веб-страницу целиком, меню, несколько окон и даже записывать экранное видео с звуком. Результат сразу открывается во встроенном редакторе.",
+  "Возможности: захват области, окна, полноэкранный, «свободное выделение», прокручиваемых окон и веб-страниц, захват по таймеру, запись видео экрана (WMW/AVI/MP4) с микрофоном и системным звуком, встроенный редактор (аннотации, стрелки, текст, размытие, рамки, эффекты «воды» и тени, изменение размера, обрезка, поворот), конвертер и пакетная обработка (PDF, JPG, PNG, BMP, TIFF, GIF), отправка в буфер, печать, настройка горячих клавиш, плавающая панель, портативный режим, работа в трее и фоновый захват.",
+  "Лицензия и нюансы: программа условно-бесплатная: бесплатна для личного (домашнего) использования, для коммерческого применения и организаций требуется платная лицензия (недорогая, на одного пользователя, с бесплатными обновлениями в пределах версии); пробный период обычно 30 дней. В каталоге официальная ссылка faststonesoft.net на FSCaptureSetup112.exe (8,6 МБ); поддерживаются Windows XP–11 (x86 и x64); интерфейс на русском (файл языка выбирается в установщике или настройках)."
+ ],
+ "g": [
+  "Запустите скачанный FSCaptureSetup112.exe и установите FastStone Capture; при первом запуске выберите язык интерфейса.",
+  "В плавающей панели нажмите «Захват активного окна», «Захват области» или «Захват окна со прокруткой» (для длинных страниц).",
+  "При захвате области выделите нужный прямоугольник мышью — редактор откроется сразу после снимка.",
+  "В редакторе добавьте стрелки, текст, размытие: панель инструментов сверху и внизу окна.",
+  "Сохраните: Ctrl+S (JPG/PNG) или Ctrl+T (сохранить как PDF); копировать в буфер — Ctrl+C.",
+  "Для записи экрана нажмите «Записать экранное видео» (значок камеры), выберите область, звук и нажмите «Начать».",
+  "Для пакетного преобразования используйте «Инструменты → Пакетная обработка» (конвертер в PDF, изменение размера, поворот)."
+ ],
+ "es": "FastStone Capture 11.2 (FastStone Soft): a screenshot and screen recording tool — captures windows, regions, scrolling pages, menus and video, with a built-in editor and converter; free for personal use, a licence is needed for commercial use; 8.6 MB",
+ "ef": [
+  "FastStone Capture by FastStone Soft is one of the best screenshot tools: it captures the active window, a region, the full screen, a scrolling window or whole web page, menus, several windows and even records screen video with sound. The result opens at once in the built-in editor.",
+  "Features: region, window, full-screen, freehand, scrolling window and web page capture, timed capture, screen video recording (WMV/AVI/MP4) with microphone and system sound, a built-in editor (annotations, arrows, text, blur, frames, water and shadow effects, resize, crop, rotate), a converter and batch processing (PDF, JPG, PNG, BMP, TIFF, GIF), clipboard and print output, hotkey settings, a floating toolbar, portable mode, tray operation and background capture.",
+  "Licence and caveats: shareware — free for personal (home) use, while commercial and organisational use needs a paid licence (inexpensive, per user, free updates within the version); the trial is usually 30 days. The catalog uses the official faststonesoft.net link to FSCaptureSetup112.exe (8.6 MB); Windows XP–11 supported (x86 and x64); Russian UI (language file chosen in the installer or settings)."
+ ],
+ "eg": [
+  "Run the downloaded FSCaptureSetup112.exe and install; pick the UI language on first launch.",
+  "On the floating toolbar click Active window capture, Region capture or Scrolling window capture (for long pages).",
+  "For a region drag a rectangle — the editor opens right after the shot.",
+  "In the editor add arrows, text and blur using the toolbars at the top and bottom.",
+  "Save: Ctrl+S (JPG/PNG) or Ctrl+T (save as PDF); copy to clipboard — Ctrl+C.",
+  "To record the screen click Record screen video (camera icon), pick the region and audio and press Start.",
+  "For batch conversion use Tools → Batch processing (PDF converter, resize, rotate)."
+ ],
+ "spec": {
+  "os": "Windows XP, Vista, 7, 8, 8.1, 10, 11",
+  "bit": "x86 и x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 256 МБ",
+  "disk": "Около 30 МБ",
+  "extra": "Бесплатно для личного использования, для коммерческого — платная лицензия; права администратора для установки",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "256 MB or more",
+  "diskEn": "About 30 MB",
+  "extraEn": "Free for personal use, commercial use needs a paid licence; administrator rights for installation"
+ },
+ "shot": {"action": "keep"}
+},
+"1146": {
+ "s": "MyCam 2.5 (Apowersoft): программа для записи видео с веб-камеры и создания снимков — наложение эффектов и фильтров, масштабирование, задержка съёмки, запись звука с микрофона и фоновые сцены; пробная версия, полная — платная; 42,2 МБ",
+ "f": [
+  "MyCam от Apowersoft Limited — простая программа для работы с веб-камерой: она записывает видео и делает снимки, накладывает забавные эффекты и фоны, умеет снимать по таймеру и писать звук с микрофона. Подходит для видеоблогов, видеозвонков, записей обращений и просто весёлых роликов для друзей.",
+  "Возможности: запись видео с веб-камеры в HD-качестве (до 1080p, зависит от камеры), фотоснимки, десятки эффектов (фильтры, рамки, стикеры, «маски» на лицо, замена фона/хромакей), масштабирование и поворот изображения, настройка яркости/контраста/насыщенности, таймер задержки (чтобы успеть встать в кадр), запись звука с микрофона и микширование, выбор разрешения и частоты кадров, пауза во время записи, горячие клавиши, предпросмотр в реальном времени, встроенная библиотека готовых записей.",
+  "Лицензия и нюансы: программа условно-бесплатная — в каталоге файл MyCam_v2.5.exe с зеркала SoftPortal (42,2 МБ), пробная версия накладывает водяной знак или ограничивает длительность записей, для полного доступа нужна платная лицензия; бесплатная альтернатива — встроенное приложение «Камера» Windows 10/11 или OBS Studio. Версия — 2.5; поддерживаются Windows 7–11 (x86 и x64); интерфейс на английском и других языках (русский может быть в настройках)."
+ ],
+ "g": [
+  "Подключите веб-камеру, запустите скачанный MyCam_v2.5.exe и установите программу.",
+  "Запустите MyCam; в окне предпросмотра отобразится изображение с камеры (выберите её в настройках, если камер несколько).",
+  "Нажмите значок настроек (шестерёнка) и выберите разрешение, частоту кадров, папку сохранения и устройства звука.",
+  "Нажмите «Effects» и выберите фильтр, рамку или фон; при желании включите «Face»-эффекты.",
+  "Для фото нажмите кнопку «Snapshot» (камера), для видео — «Record» (кружок).",
+  "Включите таймер задержки (значок часов) для съёмки с задержкой 3–10 секунд.",
+  "Остановите запись той же кнопкой — файл появится в библиотеке внизу окна; откройте папку кнопкой «Open folder»."
+ ],
+ "es": "MyCam 2.5 (Apowersoft): an app for recording webcam video and taking snapshots — effects and filters, zoom, capture delay, microphone sound and background scenes; trial, full version paid; 42.2 MB",
+ "ef": [
+  "MyCam by Apowersoft — a simple webcam app: it records video and takes snapshots, overlays fun effects and backgrounds, supports a timed shot and records microphone audio. Suitable for video blogs, video calls, recorded messages and fun clips for friends.",
+  "Features: webcam video recording in HD (up to 1080p, camera-dependent), photo snapshots, dozens of effects (filters, frames, stickers, face masks, background replacement/chroma key), zoom and rotation, brightness/contrast/saturation settings, a delay timer to get into the frame, microphone recording and mixing, resolution and frame rate choice, pause while recording, hotkeys, live preview and a built-in library of clips.",
+  "Licence and caveats: shareware — the catalog file MyCam_v2.5.exe from a SoftPortal mirror (42.2 MB) is a trial that watermarks or limits recording length; full access needs a paid licence, while the built-in Windows 10/11 Camera app or OBS Studio are free alternatives. Version 2.5; Windows 7–11 supported (x86 and x64); English and other UI languages."
+ ],
+ "eg": [
+  "Plug in a webcam, run the downloaded MyCam_v2.5.exe and install.",
+  "Launch MyCam; the preview shows the camera feed (pick it in settings if there are several).",
+  "Click the gear icon and choose resolution, frame rate, output folder and audio devices.",
+  "Click Effects and pick a filter, frame or background; optionally enable Face effects.",
+  "Press Snapshot (camera) for a photo or Record (circle) for video.",
+  "Enable the delay timer (clock icon) for a 3–10 second countdown.",
+  "Stop recording with the same button — the file appears in the bottom library; click Open folder to see it."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x86 и x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 512 МБ",
+  "disk": "Около 150 МБ",
+  "extra": "Веб-камера (встроенная или USB); микрофон для записи звука; пробная версия, полная — платная",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "512 MB or more",
+  "diskEn": "About 150 MB",
+  "extraEn": "A webcam (built-in or USB); a microphone for audio; a trial, the full version is paid"
+ },
+ "shot": {"action": "keep"}
+},
+"1147": {
+ "s": "Free DWG Viewer 16.2.0.172 (Brava/Informative Graphics): бесплатный просмотрщик чертежей DWG, DXF и DWF — панорамирование, масштабирование, слои, измерение размеров и печать без AutoCAD; бесплатно; 54,6 МБ",
+ "f": [
+  "Brava! Free DWG Viewer от Informative Graphics (ныне OpenText) — бесплатная программа для просмотра CAD-чертежей без установки AutoCAD: она открывает форматы DWG, DXF и DWF, позволяет панорамировать, масштабировать, включать и отключать слои, измерять расстояния и печатать чертежи. Подходит тем, кто лишь смотрит проекты, а не редактирует их.",
+  "Возможности: открытие DWG (версии до 2018 включительно), DXF и DWF, панорамирование и плавное масштабирование, панель слоёв (показать/скрыть, изолировать), измерение длины, площади и углов, режим увеличения области, печать на плоттере/принтере с предпросмотром, экспорт в PDF (в платной версии), поиск по тексту чертежа, просмотр 3D-моделей (орбитальная навигация) и видов, панель миниатюр, копирование в буфер, работа в браузере через ActiveX (устаревшая интеграция), поддержка многолистовых DWF.",
+  "Лицензия и нюансы: программа бесплатная (freeware, бесплатная редакция без ограничения срока); платная Brava! Desktop добавляет редактирование, аннотации, сравнение и экспорт. Важно: сборка 16.2.0.172 (файл bravafreedwg.exe с зеркала SoftPortal, 54,6 МБ) уже давно не обновляется и не открывает DWG новее 2018 года, а на Windows 10/11 возможны проблемы с установкой старых компонентов; для свежих форматов лучше подходят ODA Viewer, DWG TrueView или LibreCAD. Поддерживаются Windows XP–10 (x86); интерфейс на английском."
+ ],
+ "g": [
+  "Запустите скачанный bravafreedwg.exe и установите программу (можно выбрать тип установки Typical).",
+  "Запустите Brava! Free DWG Viewer через меню «Пуск» и нажмите «File → Open».",
+  "Выберите чертёж .dwg, .dxf или .dwf — он откроется в отдельном окне.",
+  "Масштабируйте колёсиком мыши, панорамируйте перетаскиванием средней кнопкой или инструментом Pan.",
+  "Откройте панель слоёв (Layers) и включайте/выключайте нужные слои галочками.",
+  "Для измерения выберите инструмент Measure и щёлкните точки — появится длина/угол.",
+  "Для печати нажмите File → Print и выберите диапазон листов и масштаб; для PDF-вывода используйте виртуальный принтер Microsoft Print to PDF."
+ ],
+ "es": "Free DWG Viewer 16.2.0.172 (Brava/Informative Graphics): a free viewer for DWG, DXF and DWF drawings — pan, zoom, layers, measuring and printing without AutoCAD; free; 54.6 MB",
+ "ef": [
+  "Brava! Free DWG Viewer by Informative Graphics (now OpenText) is a free program to view CAD drawings without AutoCAD: it opens DWG, DXF and DWF files, supports panning, zooming, layer toggling, measuring distances and printing. Good for people who only view projects rather than edit them.",
+  "Features: DWG (versions up to 2018), DXF and DWF opening, panning and smooth zoom, a layers panel (show/hide, isolate), measuring length, area and angles, zoom-window, plotter/printer output with preview, PDF export (paid edition), text search in the drawing, 3D model viewing with orbit navigation, thumbnails, clipboard copy, browser ActiveX integration (legacy) and multi-sheet DWF support.",
+  "Licence and caveats: freeware (the free edition has no time limit); paid Brava! Desktop adds editing, markup, comparison and export. Important: build 16.2.0.172 (file bravafreedwg.exe from a SoftPortal mirror, 54.6 MB) is long unmaintained, cannot open DWG newer than 2018 and may hit Windows 10/11 install issues with old components; for modern formats use ODA Viewer, DWG TrueView or LibreCAD. Windows XP–10 supported (x86); English UI."
+ ],
+ "eg": [
+  "Run the downloaded bravafreedwg.exe and install (Typical setup works).",
+  "Launch Brava! Free DWG Viewer from Start and press File → Open.",
+  "Pick a .dwg, .dxf or .dwf drawing — it opens in its own window.",
+  "Zoom with the mouse wheel and pan by dragging with the middle button or the Pan tool.",
+  "Open the Layers panel and toggle layers with checkboxes.",
+  "To measure pick the Measure tool and click points — length/angle appears.",
+  "To print hit File → Print and set sheets and scale; for PDF output use the Microsoft Print to PDF virtual printer."
+ ],
+ "spec": {
+  "os": "Windows XP, Vista, 7, 8, 10 (на Windows 11 возможны проблемы установки)",
+  "bit": "x86",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 512 МБ (для больших чертежей — от 2 ГБ)",
+  "disk": "Около 150 МБ",
+  "extra": "Права администратора; бесплатно; программа устарела и не читает DWG новее 2018 года",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "512 MB or more (2 GB+ for large drawings)",
+  "diskEn": "About 150 MB",
+  "extraEn": "Administrator rights; free; outdated and cannot read DWG newer than 2018"
+ },
+ "shot": {"action": "keep"}
+},
+"1148": {
+ "s": "ABBYY FineReader PDF 16.0.14.7295 (ABBYY): система распознавания текста и работы с PDF — преобразует сканы и фото в редактируемые документы, распознаёт более 190 языков, сравнивает версии файлов и редактирует PDF; пробная версия, полная — платная; 749,0 МБ",
+ "f": [
+  "ABBYY FineReader PDF — эталонная система оптического распознавания текста (OCR) и работы с PDF: она превращает сканы документов, фотографии страниц и PDF-файлы в редактируемые Word/Excel/PDF с сохранением оформления, таблиц и форматирования, поддерживая более 190 языков, включая русский, украинский и английский.",
+  "Возможности: OCR с высоким качеством (включая рукописный текст и сложные таблицы), конвертация в Word, Excel, PowerPoint, PDF/A, HTML, EPUB, TXT; распознавание многоязычных документов и смешанных языков, сравнение версий документов (Compare Documents), редактирование PDF (изменение текста, добавление комментариев, страниц, штампов, подписей), создание PDF из любых документов и сканирование с подключением сканера или камеры смартфона, сжатие и конвертация PDF в PDF/A для архивов, горячие клавиши и автоматизация (Hot Folder), проверка орфографии, защита и снятие паролей с моральными ограничениями, интеграция с облачными сервисами (часть — в платных редакциях).",
+  "Лицензия и нюансы: программа платная; в каталоге файл ABBYY_FineReader_PDF_16_Trial_Corporate.exe с зеркала SoftPortal (749 МБ) — пробная корпоративная сборка (обычно 14–30 дней и ограничение на число страниц), для постоянного использования нужна лицензия (Standard/Corporate). Версия 16.0.14.7295 — ветка 2021 года (ныне ABBYY выпускает FineReader PDF 20+); поддерживаются Windows 7–11 (x64); интерфейс на русском."
+ ],
+ "g": [
+  "Запустите скачанный ABBYY_FineReader_PDF_16_Trial_Corporate.exe, примите лицензию и установите программу.",
+  "Запустите FineReader PDF; при первом старте выберите «Пробная версия» или введите код из e-mail.",
+  "На главном экране нажмите «Распознать документ» (OCR) или «Открыть» и выберите скан/PDF.",
+  "Выберите язык распознавания в панели «Язык документа» (например, Русский и Английский).",
+  "Нажмите «Распознать» — дождитесь обработки страниц; результат откроется в редакторе.",
+  "Проверьте текст и при необходимости поправьте его; затем нажмите «Сохранить» и выберите формат (DOCX, PDF, XLSX, TXT).",
+  "Для редактирования PDF откройте файл и используйте вкладку «Редактировать»; для сравнения двух версий — «Сравнить документы»."
+ ],
+ "es": "ABBYY FineReader PDF 16.0.14.7295 (ABBYY): an OCR and PDF suite — turns scans and photos into editable documents, recognises 190+ languages, compares file versions and edits PDFs; trial, full version paid; 749.0 MB",
+ "ef": [
+  "ABBYY FineReader PDF is the reference optical character recognition (OCR) and PDF suite: it converts document scans, page photos and PDFs into editable Word/Excel/PDF while keeping layout, tables and formatting, covering over 190 languages including Russian, Ukrainian and English.",
+  "Features: high-accuracy OCR (handwriting and complex tables included), conversion to Word, Excel, PowerPoint, PDF/A, HTML, EPUB, TXT; multilingual and mixed-language documents; Compare Documents; PDF editing (edit text, comments, pages, stamps, signatures); building PDFs from any documents and scanning from a scanner or phone camera; compressing and converting PDF to PDF/A for archives; hotkeys and automation (Hot Folder); spell check; cloud integration in paid editions.",
+  "Licence and caveats: paid software; the catalog file ABBYY_FineReader_PDF_16_Trial_Corporate.exe from a SoftPortal mirror (749 MB) is a corporate trial (usually 14–30 days with a page limit) that needs a licence (Standard/Corporate) for continued use. Version 16.0.14.7295 is the 2021 branch (ABBYY now ships FineReader PDF 20+); Windows 7–11 supported (x64); Russian UI."
+ ],
+ "eg": [
+  "Run the downloaded ABBYY_FineReader_PDF_16_Trial_Corporate.exe, accept the licence and install.",
+  "Launch FineReader PDF; on first start pick the trial or enter the e-mail code.",
+  "On the main screen click Recognize document (OCR) or Open and pick a scan/PDF.",
+  "Set the recognition language in the Document language pane (e.g. Russian and English).",
+  "Click Recognize and wait for processing; the result opens in the editor.",
+  "Check the text and fix it if needed; then click Save and pick a format (DOCX, PDF, XLSX, TXT).",
+  "To edit a PDF open it and use the Edit tab; to compare two versions use Compare Documents."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x64",
+  "cpu": "Двухъядерный процессор или лучше",
+  "ram": "От 4 ГБ",
+  "disk": "Около 3 ГБ",
+  "extra": "Права администратора; для сканирования — сканер или камера; пробная версия с ограничениями, полная лицензия платная",
+  "cpuEn": "Dual-core CPU or better",
+  "ramEn": "4 GB or more",
+  "diskEn": "About 3 GB",
+  "extraEn": "Administrator rights; a scanner or camera for scanning; a limited trial, the full licence is paid"
+ },
+ "shot": {"action": "keep"}
+},
+"1149": {
+ "s": "WinScan2PDF 9.83 (Nenad Hrg/SoftwareOK): крошечная программа для сканирования документов прямо в PDF — выбирает сканер, разрешение и формат, сохраняет многостраничные файлы; бесплатно, работает без установки; 0,2 МБ",
+ "f": [
+  "WinScan2PDF от немецкого разработчика Ненада Хрга (автор SoftwareOK) — одна из самых маленьких и удобных утилит для сканирования: она позволяет отсканировать одну или несколько страниц сразу в PDF-файл, без промежуточных изображений и без тяжёлых офисных пакетов. Пригодится, когда нужно быстро перевести бумажные документы в PDF.",
+  "Возможности: выбор сканера (WIA/TWAIN), настройка разрешения (DPI), цветности (чёрно-белый, оттенки серого, цвет), размера страницы, многостраничное сканирование в один PDF, добавление новых страниц к уже созданному файлу, предпросмотр, поворот, удаление последней страницы, настройка папки сохранения, портативный режим (не требует установки), работа из командной строки, крошечный размер (менее 200 КБ).",
+  "Лицензия и нюансы: программа бесплатная (freeware, softwareok.com); в каталоге архив WinScan2PDF.zip с зеркала SoftPortal (0,2 МБ) — распаковать и запустить WinScan2PDF.exe. Нужен установленный драйвер сканера или МФУ (WIA/TWAIN), без сканера программа бесполезна; функция OCR (распознавание текста) отсутствует — PDF получается «скановый». Версия 9.83; поддерживаются Windows XP–11 (x86 и x64); интерфейс на английском."
+ ],
+ "g": [
+  "Убедитесь, что сканер или МФУ подключён и установлен драйвер; распакуйте WinScan2PDF.zip в отдельную папку.",
+  "Запустите WinScan2PDF.exe от имени администратора.",
+  "В выпадающем списке «Select Scanner» выберите свой сканер.",
+  "Нажмите «Select Source» и задайте DPI (например, 200 или 300), цветность и размер бумаги.",
+  "Нажмите «Scan» — откроется предпросмотр страницы; при необходимости поверните её кнопкой Rotate.",
+  "Нажмите «Save to PDF» и укажите имя файла; для добавления страниц нажмите «Scan to PDF»/«Append» ещё раз.",
+  "Закройте программу, когда все страницы добавлены, — PDF будет сохранён в папке, которую вы указали."
+ ],
+ "es": "WinScan2PDF 9.83 (Nenad Hrg/SoftwareOK): a tiny tool to scan documents straight to PDF — picks the scanner, resolution and format and saves multi-page files; free, portable; 0.2 MB",
+ "ef": [
+  "WinScan2PDF by German developer Nenad Hrg (author of SoftwareOK) is one of the smallest and handiest scanning utilities: it scans one or several pages straight into a PDF file, without intermediate images or heavy office suites. Handy when paper documents must become PDFs quickly.",
+  "Features: scanner selection (WIA/TWAIN), resolution (DPI), colour mode (black-and-white, grayscale, colour), paper size, multi-page scanning into one PDF, appending new pages to an existing file, preview, rotate, delete the last page, output folder choice, portable mode (no installation), command-line use and a tiny size (under 200 KB).",
+  "Licence and caveats: freeware (softwareok.com); the catalog archive WinScan2PDF.zip from a SoftPortal mirror (0.2 MB) — unzip and run WinScan2PDF.exe. A scanner or MFP driver (WIA/TWAIN) must be installed; without a scanner the tool is useless, and there is no OCR — the PDF is image-only. Version 9.83; Windows XP–11 supported (x86 and x64); English UI."
+ ],
+ "eg": [
+  "Make sure the scanner/MFP is connected with its driver; unzip WinScan2PDF.zip into a folder.",
+  "Run WinScan2PDF.exe as administrator.",
+  "Pick your scanner in the Select Scanner dropdown.",
+  "Click Select Source and set DPI (e.g. 200 or 300), colour mode and paper size.",
+  "Click Scan — a page preview opens; rotate it with Rotate if needed.",
+  "Click Save to PDF and name the file; press Scan/Append again to add pages.",
+  "Close the app when all pages are in — the PDF is saved in the chosen folder."
+ ],
+ "spec": {
+  "os": "Windows XP, Vista, 7, 8, 8.1, 10, 11",
+  "bit": "x86 и x64 (работает без установки)",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 64 МБ",
+  "disk": "Менее 1 МБ",
+  "extra": "Сканер или МФУ с драйвером WIA/TWAIN; права администратора; бесплатно; OCR отсутствует",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "64 MB or more",
+  "diskEn": "Less than 1 MB",
+  "extraEn": "A scanner or MFP with a WIA/TWAIN driver; administrator rights; free; no OCR"
+ },
+ "shot": {"action": "keep"}
+},
+"1150": {
+ "s": "Балаболка 2.15.0.926 (cross-plus-a.com): программа чтения текста вслух — озвучивает документы и книги с помощью речевых движков Windows, поддерживает синтез речи и сохраняет результат в аудиофайлы; бесплатно; 32,1 МБ",
+ "f": [
+  "Балаболка (Balabolka) — популярная бесплатная программа для чтения вслух от российского разработчика Ильи Морозова (сайт cross-plus-a.com): она озвучивает текстовые документы, книги и веб-страницы с помощью установленных в Windows речевых движков (SAPI 4/5, Microsoft Speech Platform), а также умеет сохранять синтезированную речь в WAV/MP3/OGG, чтобы слушать на плеере или смартфоне.",
+  "Возможности: открытие TXT, RTF, DOC/DOCX, HTML, FB2, EPUB, MOBI, CHM, PDF (через плагин), LIT, PDB, ODT и др.; чтение вслух с подсветкой текущего слова и предложения, настройка голоса, скорости, высоты, громкости, паузы, экранный диктор для буфера обмена; сохранение в WAV, MP3, OGG, WMA, M4B (с разбивкой на главы по метаданным), синхронизация текста с аудио, коррекция произношения (словарь замен, ударения), разбивка текста на части, командная строка, работа из трея, портативный режим.",
+  "Лицензия и нюансы: программа бесплатная (freeware, cross-plus-a.com); в каталоге официальная ссылка на balabolka.zip (32,1 МБ) — распаковать и запустить Balabolka.exe. Качество озвучки зависит от речевых движков в системе: стандартные голоса Windows (Ирина, Павел и др.) есть не во всех редакциях, для качественного русского голоса рекомендуют установить Microsoft Speech Platform с голосами Pavel/Irina или сторонние SAPI5-голоса. Поддерживаются Windows XP–11 (x86 и x64); интерфейс на русском и других языках."
+ ],
+ "g": [
+  "Распакуйте скачанный balabolka.zip в любую папку и запустите balabolka.exe (можно с флешки).",
+  "Проверьте доступные голоса в меню «Параметры → Настройки голоса» (при отсутствии русского голоса установите речевой пакет Microsoft Irina/Pavel).",
+  "Откройте документ: «Файл → Открыть» и выберите TXT/DOCX/FB2/EPUB/HTML.",
+  "Нажмите «Речь → Читать» (или F5) — программа начнёт читать текст вслух, подсвечивая слова.",
+  "Настройте скорость/тон в «Параметрах» или с помощью ползунков внизу окна.",
+  "Для сохранения в аудио: «Файл → Сохранить как аудиофайл» → выберите формат (MP3/WAV) и папку, нажмите «Сохранить».",
+  "Для правильного ударения добавьте слово в словарь: выделите его, «Параметры → Словарь → Добавить»; для разбивки на главы используйте «Правка → Разбить на части»."
+ ],
+ "es": "Balabolka 2.15.0.926 (cross-plus-a.com): a text-to-speech reader — voices documents and books via Windows speech engines, supports synthesis and saves the result to audio files; free; 32.1 MB",
+ "ef": [
+  "Balabolka is a popular free text-to-speech program by Russian developer Ilya Morozov (cross-plus-a.com): it reads text documents, books and web pages aloud using installed Windows speech engines (SAPI 4/5, Microsoft Speech Platform) and can save the synthesized speech as WAV/MP3/OGG for listening on a player or phone.",
+  "Features: opening TXT, RTF, DOC/DOCX, HTML, FB2, EPUB, MOBI, CHM, PDF (via a plugin), LIT, PDB, ODT and more; read-aloud with current word and sentence highlighting; voice, speed, pitch, volume and pause settings; a clipboard reader; saving to WAV, MP3, OGG, WMA, M4B (chapter splitting by metadata); text-audio sync; pronunciation correction (replacement and stress dictionaries); splitting into parts; command-line mode; tray operation and portable use.",
+  "Licence and caveats: freeware (cross-plus-a.com); the catalog links to the official balabolka.zip (32.1 MB) — unzip and run Balabolka.exe. Voice quality depends on installed speech engines: standard Windows voices (Irina, Pavel, etc.) are not present in every edition, so for good Russian speech install Microsoft Speech Platform voices or third-party SAPI5 voices. Windows XP–11 supported (x86 and x64); Russian and other UI languages."
+ ],
+ "eg": [
+  "Unzip the downloaded balabolka.zip into a folder and run balabolka.exe (works from a flash drive).",
+  "Check available voices under Options → Voice settings (install Microsoft Irina/Pavel if no Russian voice is listed).",
+  "Open a document: File → Open and pick TXT/DOCX/FB2/EPUB/HTML.",
+  "Press Speech → Read aloud (or F5) — the program starts reading and highlights words.",
+  "Adjust speed and pitch in Options or with the sliders at the bottom.",
+  "To save audio: File → Save as audio file → pick MP3/WAV and a folder, click Save.",
+  "For correct stress add a word to the dictionary: select it, Options → Dictionary → Add; to split at chapters use Edit → Split into parts."
+ ],
+ "spec": {
+  "os": "Windows XP, Vista, 7, 8, 8.1, 10, 11",
+  "bit": "x86 и x64 (работает без установки)",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 256 МБ",
+  "disk": "Около 50 МБ",
+  "extra": "Установленный речевой движок SAPI (для русского языка — голоса Microsoft Speech Platform); звуковая карта; бесплатно",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "256 MB or more",
+  "diskEn": "About 50 MB",
+  "extraEn": "An installed SAPI speech engine (for Russian, Microsoft Speech Platform voices); a sound card; free"
+ },
+ "shot": {"action": "keep"}
+}
+}

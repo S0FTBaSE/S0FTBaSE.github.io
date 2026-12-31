@@ -1,0 +1,1127 @@
+{
+"321": {
+ "s": "Bruno: быстрый offline-клиент для тестирования и документирования API",
+ "f": [
+  "Bruno (usebruno/bruno) — бесплатный API-клиент с открытым кодом, который хранит коллекции запросов локально в виде простых файлов (Bru/JSON). Он поддерживает REST, GraphQL и другие методы, окружения (prod/dev) с переменными, pre-request/after-response скрипты, тесты (assertions), коллекции и папки, а также генерацию документации.",
+  "В отличие от облачных клиентов, Bruno не синхронизирует ваши запросы с чужими серверами: данные лежат в папке проекта и версионируются вместе с кодом (Git-friendly). Интерфейс на Electron, поддерживает коллекции, импорт из Postman/Insomnia/OpenAPI, прокси, сертификаты, cookie-менеджер и плагины.",
+  "Bruno бесплатен (MIT), работает на Windows 7–11 x64 (≈100 МБ установщик), macOS и Linux. Полезен разработчикам и администраторам, которым нужно отлаживать API (REST/JSON, веб-хуки, локальные сервисы каталога/панели) без обязательной регистрации и с исходниками в Git."
+ ],
+ "g": [
+  "Скачайте bruno_2.14.3_x64_win.exe со страницы релизов GitHub (usebruno/bruno) или с usebruno.com и установите.",
+  "Запустите Bruno; создайте коллекцию: «Create Collection» → выберите папку (например, в репозитории проекта).",
+  "Добавьте запрос: «New Request» → метод (GET/POST), URL, вкладки Params/Headers/Body/Auth.",
+  "Для окружений: значок «No Environment» → Configure → добавьте окружение ({{baseUrl}}) и переменные.",
+  "Для тестов/скриптов: вкладки Pre Request и Tests (например, expect(res.status).to.equal(200)) → кнопка «Run».",
+  "Нажмите «Send» и изучите ответ (Body/Headers/Timeline); сохраните запрос (Ctrl+S).",
+  "Для команды импортируйте коллекцию OpenAPI/Postman: «Collection → Import»; документация генерируется из коллекции."
+ ],
+ "es": "Bruno: fast offline API client for testing and documenting APIs",
+ "ef": [
+  "Bruno (usebruno/bruno) is a free open-source API client storing request collections locally as plain files (Bru/JSON). It supports REST, GraphQL and more, environments with variables, pre-request/after-response scripts, tests (assertions), collections/folders and docs generation.",
+  "Unlike cloud clients, Bruno never syncs your requests to third-party servers: data lives in a project folder and is versioned with code (Git-friendly). Electron UI, Postman/Insomnia/OpenAPI import, proxy, certificates, cookie manager and plugins.",
+  "Bruno is free (MIT), runs on Windows 7–11 x64 (~100 MB installer), macOS and Linux. Useful for developers/admins debugging APIs (REST/JSON, webhooks, local services) without mandatory sign-up, with sources in Git."
+ ],
+ "eg": [
+  "Download bruno_2.14.3_x64_win.exe from GitHub releases (usebruno/bruno) or usebruno.com and install it.",
+  "Launch Bruno and create a collection pointing to a folder (e.g. in the project repo).",
+  "Add a request: New Request → method (GET/POST), URL, tabs Params/Headers/Body/Auth.",
+  "For environments: No Environment → Configure → add an environment ({{baseUrl}}) and variables.",
+  "For tests/scripts: Pre Request and Tests tabs (e.g. expect(res.status).to.equal(200)) → Run.",
+  "Press Send and inspect the response (Body/Headers/Timeline); save with Ctrl+S.",
+  "Import OpenAPI/Postman collections: Collection → Import; docs are generated from the collection."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "512 МБ (рекомендуется 1 ГБ)",
+  "disk": "300 МБ свободного места",
+  "extra": "Electron встроен; права администратора для установки; интернет не требуется для работы (нужен только для запросов к вашим API)",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "512 MB (1 GB recommended)",
+  "diskEn": "300 MB free space",
+  "extraEn": "Electron bundled; administrator rights for setup; no internet needed to run (only for calling your APIs)"
+ },
+ "shot": {"action": "keep"}
+},
+"322": {
+ "s": "NVM for Windows: управление несколькими версиями Node.js на одном ПК",
+ "f": [
+  "NVM for Windows (nvm-windows/nvm) — бесплатный менеджер версий Node.js для Windows: позволяет устанавливать несколько версий Node (LTS, Current, старые), переключаться между ними одной командой и держать разные версии для разных проектов.",
+  "Команды: nvm list (установленные), nvm install lts / nvm install 22.11.0, nvm use 20.18.0, nvm uninstall, nvm current. Менеджер создаёт символьную ссылку на активную версию и корректирует PATH, поэтому «node -v» и «npm -v» показывают выбранную версию; поддерживает зеркала (для скачивания из регионов), указание архитектуры (x64/x86) и настройки через nvm settings.txt.",
+  "NVM for Windows бесплатен (MIT), работает на Windows 7–11 x64/x86 (нужен установщик nvm-setup.exe). Полезен разработчикам, которые собирают проекты на разных версиях Node.js (сайты, Electron-приложения, CLI-инструменты), и для тестирования сборки под требуемую версию Node без переустановки вручную."
+ ],
+ "g": [
+  "Скачайте nvm-setup.exe (или nvm-noinstall.zip) со страницы релизов GitHub (coreybutler/nvm-windows) и запустите установщик.",
+  "При установке укажите путь для NVM (например, C:\\nvm) и папку для Node (например, C:\\nvm\\nodejs) — пути без пробелов.",
+  "Откройте новый терминал (cmd/PowerShell) и проверьте: nvm version.",
+  "Установите нужную версию: nvm install lts (или nvm install 22.11.0).",
+  "Активируйте её: nvm use 22.11.0 (нужны права администратора, если папка NVM защищена).",
+  "Проверьте: node -v и npm -v — должны соответствовать выбранной версии; nvm list покажет установленные.",
+  "Если загрузка из интернета медленная/недоступна, задайте зеркало: nvm node_mirror https://npmmirror.com/mirrors/node/ и nvm npm_mirror https://npmmirror.com/mirrors/npm/."
+ ],
+ "es": "NVM for Windows: managing multiple Node.js versions on one PC",
+ "ef": [
+  "NVM for Windows (nvm-windows/nvm) is a free Node.js version manager for Windows: install several Node versions (LTS, Current, legacy), switch between them with one command and use per-project versions.",
+  "Commands: nvm list, nvm install lts / nvm install 22.11.0, nvm use 20.18.0, nvm uninstall, nvm current. It maintains a symlink to the active version and updates PATH, so node -v and npm -v show the selected version; mirrors and settings.txt are supported.",
+  "NVM for Windows is free (MIT), runs on Windows 7–11 x64/x86 (nvm-setup.exe). Useful for developers building projects on different Node.js versions (websites, Electron apps, CLIs) and for testing builds without manual reinstalls."
+ ],
+ "eg": [
+  "Download nvm-setup.exe (or nvm-noinstall.zip) from GitHub releases (coreybutler/nvm-windows) and run the installer.",
+  "Choose the NVM folder (e.g. C:\\nvm) and Node folder (e.g. C:\\nvm\\nodejs) — no spaces in paths.",
+  "Open a new terminal (cmd/PowerShell) and check: nvm version.",
+  "Install a version: nvm install lts (or nvm install 22.11.0).",
+  "Activate it: nvm use 22.11.0 (admin rights if the NVM folder is protected).",
+  "Check: node -v and npm -v match the selected version; nvm list shows installed ones.",
+  "If downloads are slow/blocked set mirrors: nvm node_mirror https://npmmirror.com/mirrors/node/ and nvm npm_mirror https://npmmirror.com/mirrors/npm/."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ",
+  "disk": "100 МБ + место под версии Node.js (≈100 МБ на версию)",
+  "extra": "Права администратора для установки и nvm use (симлинк/PATH); интернет для скачивания версий; не устанавливайте Node.js поверх NVM (удалите прежний Node)",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB",
+  "diskEn": "100 MB + space per Node.js version (~100 MB each)",
+  "extraEn": "Administrator rights for setup and nvm use (symlink/PATH); internet to download versions; do not install Node.js outside NVM (remove existing Node)"
+ },
+ "shot": {"action": "keep"}
+},
+"323": {
+ "s": "Curl 8.24.0: консольный инструмент для передачи данных по URL (HTTP/HTTPS/FTP и др.)",
+ "f": [
+  "curl — легендарный консольный инструмент передачи данных по протоколам HTTP/HTTPS, FTP, SFTP, SCP, SMTP, POP3, IMAP, LDAP, RTSP, WebSocket и др. Он умеет выполнять GET/POST/PUT/DELETE, работать с заголовками, cookies, авторизацией (Basic/Bearer/Digest), сертификатами, прокси, редиректами, докачкой (-C -), отправкой файлов (-F), работой через HTTP/2 и HTTP/3.",
+  "В сборке для Windows (curl-for-win) доступны статические бинарники без внешних DLL (OpenSSL вкомпилирован), curl.exe и libcurl. Формат вывода удобно контролировать: -o файл, -O (имя из URL), -I (только заголовки), -v (подробно), --json (JSON-запрос), -w (формат вывода), -s (тихий).",
+  "Curl бесплатен (curl license), работает на Windows 7–11 x64/x86, portable (распаковать и запускать). В мастерской и администрировании полезен для проверки доступности сайтов/серверов (HTTP-коды), скачивания прошивок/дистрибутивов по прямым ссылкам, отладки API, проверки сертификатов и автоматизации в bat/PowerShell-скриптах без браузера."
+ ],
+ "g": [
+  "Скачайте curl-for-win архив (curl_8.24.0_*-windows-*.zip) со страницы релизов GitHub (curl/curl-for-win) и распакуйте в папку (например, C:\\Tools\\curl).",
+  "При необходимости добавьте папку в PATH (Параметры → Переменные среды → Path) или указывайте полный путь curl.exe.",
+  "Проверьте: curl.exe --version — убедитесь, что версия 8.24.0 и поддержка HTTPS/HTTP2/HTTP3.",
+  "Запрос страницы/заголовков: curl.exe -I https://example.com (или -s -o NUL -w \"%{http_code}\" для кода ответа).",
+  "Скачивание файла с продолжением: curl.exe -L -O -C - https://site/file.zip.",
+  "Отправка JSON: curl.exe -X POST -H \"Content-Type: application/json\" -d \"{\\\"key\\\":\\\"value\\\"}\" https://api.example.com/endpoint.",
+  "Отладка TLS/подключения: curl.exe -v https://example.com; для самоподписанного сертификата — -k (небезопасно, только для тестов)."
+ ],
+ "es": "Curl 8.24.0: command-line tool for transferring data with URLs (HTTP/HTTPS/FTP etc.)",
+ "ef": [
+  "curl is the legendary command-line data transfer tool for HTTP/HTTPS, FTP, SFTP, SCP, SMTP, POP3, IMAP, LDAP, RTSP, WebSocket and more. It does GET/POST/PUT/DELETE, headers, cookies, auth (Basic/Bearer/Digest), certificates, proxy, redirects, resume (-C -), uploads (-F), HTTP/2 and HTTP/3.",
+  "The Windows build (curl-for-win) provides static binaries without external DLLs. Output control: -o file, -O (name from URL), -I (headers only), -v (verbose), --json, -w (write-out), -s (silent).",
+  "curl is free (curl license), runs on Windows 7–11 x64/x86 and is portable. Useful for checking site/server availability (HTTP codes), downloading firmware/installers from direct links, API debugging, certificate checks and batching in scripts."
+ ],
+ "eg": [
+  "Download the curl-for-win archive (curl_8.24.0_*-windows-*.zip) from GitHub releases (curl/curl-for-win) and unpack it (e.g. C:\\Tools\\curl).",
+  "Optionally add the folder to PATH or use the full curl.exe path.",
+  "Check: curl.exe --version — expect 8.24.0 with HTTPS/HTTP2/HTTP3 support.",
+  "Page/headers: curl.exe -I https://example.com (or -s -o NUL -w \"%{http_code}\" for the status code).",
+  "Resumable download: curl.exe -L -O -C - https://site/file.zip.",
+  "JSON POST: curl.exe -X POST -H \"Content-Type: application/json\" -d \"{\\\"key\\\":\\\"value\\\"}\" https://api.example.com/endpoint.",
+  "Debug: curl.exe -v https://example.com; -k for self-signed certs (insecure, tests only)."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "16 МБ",
+  "disk": "10 МБ свободного места",
+  "extra": "Не требует установки и прав администратора; интернет и доступ к целевым портам; статическая сборка без DLL",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "16 MB",
+  "diskEn": "10 MB free space",
+  "extraEn": "No installation or admin rights; internet and access to target ports; static build without DLLs"
+ },
+ "shot": {"action": "keep"}
+},
+"324": {
+ "s": "sing-box: универсальная платформа прокси-ядер с единым конфигом",
+ "f": [
+  "sing-box (SagerNet) — бесплатное прокси-ядро с открытым кодом (Go), поддерживающее широкий набор протоколов: Shadowsocks, VMess, VLESS, Trojan, Hysteria/Hysteria2, TUIC, WireGuard, SOCKS, HTTP, а также туннелирование и маршрутизацию по правилам (домены, IP, geoip/geosite, процессы).",
+  "Конфигурация задаётся одним JSON-файлом: inbounds (socks/http/tun), outbounds (прокси-серверы), route (правила, final, автоопределение) и DNS. Есть CLI-версия (sing-box.exe run -c config.json), проверка конфига, а также GUI-клиенты (sing-box for Windows/Android/iOS) на базе ядра. Поддерживаются TUN-режим (через wintun) для перехвата всего трафика и обход локальной сети.",
+  "sing-box бесплатен (GPL-3.0), работает на Windows 7–11 x64/x86 (архивы sing-box-windows-amd64.zip). Используйте легальные серверы/подписки и соблюдайте законодательство. В мастерской/личном использовании — мощная единая замена V2Ray/Xray для сложной маршрутизации и работы с несколькими протоколами."
+ ],
+ "g": [
+  "Скачайте sing-box-windows-amd64.zip со страницы релизов GitHub (SagerNet/sing-box) и распакуйте в папку (например, C:\\Tools\\sing-box).",
+  "Создайте config.json: inbounds (mixed socks/http 127.0.0.1:2080), outbounds (ваш сервер: Shadowsocks/VMess/VLESS и др.), route (правила и final).",
+  "Проверьте конфигурацию: sing-box.exe check -c config.json — ошибок быть не должно.",
+  "Запустите: sing-box.exe run -c config.json (для TUN-режима — от имени администратора).",
+  "Настройте системный прокси/приложение на 127.0.0.1:2080 (или включите TUN inbound для глобального перехвата).",
+  "Проверьте маршрутизацию: «sing-box.exe run -c config.json -D» (режим отладки) и лог подключений к серверу.",
+  "Для остановки нажмите Ctrl+C; для автозапуска — задача/служба (NSSM), для GUI используйте официальный клиент."
+ ],
+ "es": "sing-box: universal proxy platform with a single config",
+ "ef": [
+  "sing-box (SagerNet) is a free open-source proxy core (Go) supporting many protocols: Shadowsocks, VMess, VLESS, Trojan, Hysteria/Hysteria2, TUIC, WireGuard, SOCKS, HTTP, plus tunnelling and rule-based routing (domains, IP, geoip/geosite, processes).",
+  "Config is one JSON: inbounds (socks/http/tun), outbounds (proxy servers), route (rules, final, sniffing) and DNS. There is a CLI (sing-box.exe run -c config.json), config check, and GUI clients (sing-box for Windows/Android/iOS) built on the core. TUN mode (via wintun) intercepts all traffic.",
+  "sing-box is free (GPL-3.0), runs on Windows 7–11 x64/x86 (sing-box-windows-amd64.zip). Use legal servers/subscriptions; obey laws. A powerful unified alternative to V2Ray/Xray for complex routing and multiple protocols."
+ ],
+ "eg": [
+  "Download sing-box-windows-amd64.zip from GitHub releases (SagerNet/sing-box) and unpack it (e.g. C:\\Tools\\sing-box).",
+  "Create config.json: inbounds (mixed socks/http 127.0.0.1:2080), outbounds (your server: Shadowsocks/VMess/VLESS etc.), route (rules and final).",
+  "Validate: sing-box.exe check -c config.json — no errors expected.",
+  "Run: sing-box.exe run -c config.json (as administrator for TUN mode).",
+  "Point the system proxy/app at 127.0.0.1:2080 (or enable TUN inbound for global capture).",
+  "Check routing: sing-box.exe run -c config.json -D (debug) and the connection log.",
+  "Stop with Ctrl+C; for autostart use Task Scheduler/NSSM; for a GUI use the official client."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ",
+  "disk": "30 МБ свободного места",
+  "extra": "Права администратора для TUN-режима (драйвер wintun); валидный JSON-конфиг и серверы; соблюдайте законодательство; не требует установщика",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB",
+  "diskEn": "30 MB free space",
+  "extraEn": "Administrator rights for TUN mode (wintun driver); valid JSON config and servers; obey the law; no installer"
+ },
+ "shot": {"action": "keep"}
+},
+"325": {
+ "s": "Argus: современный диспетчер задач для Windows на Rust с мониторингом процессов и устройств",
+ "f": [
+  "Argus (Ray-lea/Argus) — бесплатный современный диспетчер задач для Windows, написанный на Rust (GPUI). Он показывает процессы с CPU, памятью, диском и сетью, дерево процессов, автозагрузку, службы, а также сведения о системе: процессор, ОЗУ, GPU, диски, сеть и детали устройств — в быстром нативном интерфейсе.",
+  "В отличие от классического Диспетчера задач, Argus делает акцент на современном UI (тёмная/светлая тема, плавные графики), подробностях о процессе (потоки, дескрипторы, модули, командная строка), управлении процессами (завершение, приоритет, приостановка) и мониторинге производительности в реальном времени.",
+  "Argus бесплатен (открытый код), работает на Windows 10/11 x64 (лёгкий exe/установщик). Полезен для диагностики «тормозов» ПК и программ (кто ест CPU/RAM/диск, какие службы/автозапуск, что грузит GPU/диск) и как более информативная замена стандартному диспетчеру задач; для доступа к системным сведениям и завершения защищённых процессов нужны права администратора."
+ ],
+ "g": [
+  "Скачайте релиз Argus (.zip/.msi) со страницы GitHub (Ray-lea/Argus) и запустите/установите.",
+  "При необходимости запустите от имени администратора (для полного списка процессов и сведений об устройствах).",
+  "На вкладке «Processes» отсортируйте по CPU/Памяти/Диску, чтобы найти «тяжёлые» процессы.",
+  "Раскройте процесс для подробностей: командная строка, потоки, модули, дескрипторы; завершите/приостановите (End/Suspend).",
+  "Проверьте вкладки автозагрузки/служб — отключите лишнее (Startup/Services).",
+  "Изучите вкладку «System/Devices»: CPU, RAM, GPU, диски, сеть — для оценки узкого места.",
+  "Для мониторинга оставьте окно открытым/сверните в трей — графики обновляются в реальном времени."
+ ],
+ "es": "Argus: modern Windows task manager written in Rust with process and device monitoring",
+ "ef": [
+  "Argus (Ray-lea/Argus) is a free modern Windows task manager written in Rust (GPUI). It shows processes with CPU, memory, disk and network, process trees, startup items, services and system info: CPU, RAM, GPU, disks, network and device details in a fast native UI.",
+  "Unlike the classic Task Manager, Argus focuses on a modern UI (dark/light, smooth graphs), process details (threads, handles, modules, command line), process controls (end, priority, suspend) and real-time performance monitoring.",
+  "Argus is free (open source), runs on Windows 10/11 x64. Useful for diagnosing slow PCs/apps (who eats CPU/RAM/disk, services, startup, GPU/disk load) as a more informative replacement for Task Manager; admin rights for system info and protected processes."
+ ],
+ "eg": [
+  "Download the Argus release (.zip/.msi) from GitHub (Ray-lea/Argus) and run/install it.",
+  "Run as administrator if needed (full process list and device info).",
+  "On the Processes tab sort by CPU/Memory/Disk to find heavy processes.",
+  "Expand a process for details: command line, threads, modules, handles; end/suspend it.",
+  "Check startup/services tabs and disable what you do not need.",
+  "Open System/Devices: CPU, RAM, GPU, disks, network to spot the bottleneck.",
+  "Keep the window open/minimized to the tray to watch real-time graphs."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "128 МБ",
+  "disk": "50 МБ свободного места",
+  "extra": "Права администратора для полного списка процессов и сведений об устройствах; Direct3D/GPU для графики; интернет не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "128 MB",
+  "diskEn": "50 MB free space",
+  "extraEn": "Administrator rights for full process list and device info; Direct3D/GPU for rendering; no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"326": {
+ "s": "Another Redis Desktop Manager: кроссплатформенный GUI для Redis",
+ "f": [
+  "Another Redis Desktop Manager (ARDM, qishibo) — бесплатный менеджер Redis с открытым кодом для Windows/macOS/Linux. Он подключается к локальным и удалённым серверам (Standalone, Cluster, Sentinel, SSH-туннель, SSL/TLS), показывает дерево ключей с поиском и фильтрами и позволяет просматривать/редактировать значения разных типов: String, List, Set, ZSet, Hash, Stream, Bitmap, HyperLogLog, Geo.",
+  "В интерфейсе есть консоль команд (CLI), монитор, массовое удаление/переименование/копирование ключей, экспорт/импорт, статистика памяти, TTL, формат значений (JSON/Hex/MessagePack и др.), тёмная тема. Утилита легковесная (Electron/Vue) и не требует установки сервера управления.",
+  "ARDM бесплатен (MIT), работает на Windows 7–11 x64 (≈85 МБ установщик/portable). Полезен разработчикам и администраторам для отладки кешей/очередей Redis, инспекции ключей и очистки данных; поддерживает несколько подключений и работает через SSH-туннель к закрытым серверам."
+ ],
+ "g": [
+  "Скачайте установщик Another-Redis-Desktop-Manager.1.6.8-win.exe (или portable) со страницы релизов GitHub (qishibo/AnotherRedisDesktopManager) и установите.",
+  "Запустите ARDM и нажмите «New Connection»: введите имя, Host/Port (по умолчанию 127.0.0.1:6379), пароль и базу (DB 0..15).",
+  "Для удалённого сервера при необходимости включите SSH Tunnel (хост/пользователь/ключ или пароль) или включите SSL/TLS.",
+  "Нажмите «Test Connection» → «OK»; в левой панели появится дерево ключей.",
+  "Кликните ключ — справа откроется значение в удобном формате (переключите String/JSON/Hex в верхней строке).",
+  "Для команд откройте вкладку «CLI»: SET key value, GET key и т.д.; «Monitor» — поток команд сервера.",
+  "Для массовых операций выделите ключи (Ctrl/Shift) → правый клик (Delete/Rename/Copy/TTL); фильтр по шаблону — поле сверху."
+ ],
+ "es": "Another Redis Desktop Manager: cross-platform GUI for Redis",
+ "ef": [
+  "Another Redis Desktop Manager (ARDM, qishibo) is a free open-source Redis GUI for Windows/macOS/Linux. It connects to local/remote servers (Standalone, Cluster, Sentinel, SSH tunnel, SSL/TLS), shows a key tree with search/filters and edits values of all types: String, List, Set, ZSet, Hash, Stream, Bitmap, HyperLogLog, Geo.",
+  "It includes a CLI console, monitor, bulk delete/rename/copy keys, export/import, memory stats, TTL, value formats (JSON/Hex/MessagePack etc.) and a dark theme. Lightweight and needs no management server.",
+  "ARDM is free (MIT), runs on Windows 7–11 x64 (~85 MB). Useful for developers/admins debugging Redis caches/queues, inspecting keys and cleaning data; supports multiple connections and SSH tunnels."
+ ],
+ "eg": [
+  "Download Another-Redis-Desktop-Manager.1.6.8-win.exe (or portable) from GitHub releases (qishibo/AnotherRedisDesktopManager) and install it.",
+  "Launch ARDM and click New Connection: name, Host/Port (127.0.0.1:6379), password and DB (0..15).",
+  "For remote servers enable SSH Tunnel (host/user/key or password) or SSL/TLS if needed.",
+  "Press Test Connection → OK; the key tree appears on the left.",
+  "Click a key to view/edit its value (switch String/JSON/Hex in the top bar).",
+  "Open the CLI tab for commands (SET key value, GET key) and Monitor for the server command stream.",
+  "For bulk operations select keys (Ctrl/Shift) → right-click (Delete/Rename/Copy/TTL); use the top filter for patterns."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ",
+  "disk": "200 МБ свободного места",
+  "extra": "Доступ к серверу Redis (TCP 6379 или SSH/TLS); для Cluster/Sentinel — соответствующие порты; права администратора для установки",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB",
+  "diskEn": "200 MB free space",
+  "extraEn": "Access to a Redis server (TCP 6379 or SSH/TLS); Cluster/Sentinel ports as needed; admin rights for setup"
+ },
+ "shot": {"action": "keep"}
+},
+"327": {
+ "s": "YesPlayMusic: неофициальный настольный клиент NetEase Cloud Music с открытым кодом",
+ "f": [
+  "YesPlayMusic (qier222) — бесплатный неофициальный клиент для сервиса NetEase Cloud Music (облачная музыкальная платформа). Он воспроизводит музыку по вашему аккаунту, показывает плейлисты, альбомы, исполнителей, ежедневные рекомендации, поиск, тексты песен с переводом, лирику и обложки, а также умеет импортировать плейлисты из других сервисов.",
+  "Интерфейс на Vue/Electron с современным дизайном (тёмная/светлая тема, обложки, мини-плеер, трей), поддержкой MPRIS/медиа-клавиш, Last.fm скробблинга, качества звука (по возможности), загрузки треков и работы с локальными файлами. Работает без рекламы и всплывающих окон.",
+  "YesPlayMusic бесплатен (MIT), работает на Windows 7–11 x64 (версия для Windows ≈80 МБ), macOS и Linux. Требует интернета и аккаунта NetEase Cloud Music (регион может влиять на доступность); соблюдайте условия сервиса и авторские права. Удобен как лёгкий музыкальный плеер для фоновой музыки при работе."
+ ],
+ "g": [
+  "Скачайте YesPlayMusic-Setup-*.exe со страницы релизов GitHub (qier222/YesPlayMusic) и установите.",
+  "Запустите приложение и войдите через аккаунт NetEase Cloud Music (или используйте режим без входа для ограниченного доступа).",
+  "Найдите музыку через поиск (трек/исполнитель/альбом) или откройте «Рекомендации/Ежедневные». ",
+  "Нажмите на трек для воспроизведения; добавьте в плейлист (сердце/плюс).",
+  "Настройте качество звука, тему и эквалайзер: «Настройки» → Звук/Внешний вид.",
+  "Включите мини-плеер/трей и медиа-клавиши; при желании — скробблинг Last.fm в настройках.",
+  "Для импорта плейлистов используйте раздел импорта/ссылку на плейлист (см. настройки)."
+ ],
+ "es": "YesPlayMusic: unofficial open-source desktop client for NetEase Cloud Music",
+ "ef": [
+  "YesPlayMusic (qier222) is a free unofficial client for NetEase Cloud Music. It plays music with your account, shows playlists, albums, artists, daily recommendations, search, lyrics with translation and covers, and can import playlists from other services.",
+  "The Vue/Electron UI is modern (dark/light themes, covers, mini player, tray), with MPRIS/media keys, Last.fm scrobbling, quality options, track download and local files. No ads or popups.",
+  "YesPlayMusic is free (MIT), runs on Windows 7–11 x64 (~80 MB), macOS and Linux. Needs internet and a NetEase Cloud Music account (availability may depend on region); obey the service terms and copyright. A lightweight music player for background listening."
+ ],
+ "eg": [
+  "Download YesPlayMusic-Setup-*.exe from GitHub releases (qier222/YesPlayMusic) and install it.",
+  "Launch it and sign in with a NetEase Cloud Music account (or use guest mode).",
+  "Find music via search (track/artist/album) or open Recommendations/Daily.",
+  "Click a track to play; add to a playlist (heart/plus).",
+  "Configure audio quality, theme and equalizer in Settings.",
+  "Enable the mini player/tray and media keys; optionally Last.fm scrobbling in settings.",
+  "Use the import section/link to import playlists."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (рекомендуется 512 МБ)",
+  "disk": "200 МБ свободного места + место под кэш/загрузки",
+  "extra": "Интернет; аккаунт NetEase Cloud Music (регион может влиять на доступность); права администратора для установки; аудиовыход",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (512 MB recommended)",
+  "diskEn": "200 MB free space + cache/downloads",
+  "extraEn": "Internet; NetEase Cloud Music account (region may apply); admin rights for setup; audio output"
+ },
+ "shot": {"action": "keep"}
+},
+"328": {
+ "s": "Meetily: приватный ИИ-помощник для протоколов встреч с локальной транскрибацией",
+ "f": [
+  "Meetily (Zackriya-Solutions/meetily) — бесплатный ИИ-инструмент для заметок с встреч с приоритетом приватности: транскрибация на устройстве (Whisper/Parakeet), диаризация спикеров и автоматическое создание протокола (summary, действия, решения) с помощью локальных или подключённых LLM.",
+  "В отличие от облачных ботов, Meetily не приглашает бота на встречи и не отправляет аудио на сторонние серверы: оно захватывает системный звук/микрофон, обрабатывает локально и сохраняет записи/транскрипты на вашем ПК. Поддерживаются русский и другие языки (выбор модели Whisper), настройки LLM (Ollama/OpenAI-совместимые API) и экспорт заметок.",
+  "Meetily бесплатен (MIT; часть функций в Pro-подписке облака), работает на Windows 10/11 x64 (нужен .NET/WebView2) и macOS. Полезен для деловых встреч, техподдержки и обучения: автоматические заметки и протоколы без утечки конфиденциальных разговоров; для больших моделей рекомендуется 16 ГБ RAM и GPU (опционально)."
+ ],
+ "g": [
+  "Скачайте установщик Meetily для Windows со страницы релизов/сайта GitHub (Zackriya-Solutions/meetily) и установите.",
+  "Запустите приложение; при первом старте разрешите доступ к микрофону (и системному звуку для захвата встречи).",
+  "Выберите модель транскрибации (Whisper small/medium/large — больше = точнее и тяжелее) в настройках модели.",
+  "Для протоколов подключите LLM: локальную через Ollama (http://localhost:11434) или API-ключ OpenAI-совместимого провайдера в настройках.",
+  "Начните запись: «Start Recording» — говорите/проводите встречу; следите за транскриптом в реальном времени.",
+  "По окончании нажмите «Stop»; приложение сформирует суммаризацию/список задач (если включено).",
+  "Экспортируйте заметки (Markdown/PDF) и проверьте папку с записями/транскриптами; для приватности отключите облачные функции."
+ ],
+ "es": "Meetily: privacy-first AI meeting note taker with on-device transcription",
+ "ef": [
+  "Meetily (Zackriya-Solutions/meetily) is a free privacy-first AI meeting notes tool: on-device transcription (Whisper/Parakeet), speaker diarization and automatic minutes (summary, actions, decisions) via local or connected LLMs.",
+  "Unlike cloud bots, Meetily never joins meetings and does not upload audio: it captures system/microphone sound, processes locally and keeps recordings/transcripts on your PC. Russian and other languages are supported, with LLM settings (Ollama/OpenAI-compatible APIs) and note export.",
+  "Meetily is free (MIT; some cloud Pro features), runs on Windows 10/11 x64 (.NET/WebView2) and macOS. Useful for business meetings, support and training: automatic notes without leaking confidential talks; 16 GB RAM and a GPU are recommended for large models."
+ ],
+ "eg": [
+  "Download the Meetily Windows installer from GitHub releases/site (Zackriya-Solutions/meetily) and install it.",
+  "Launch and allow microphone access (and system audio for meeting capture).",
+  "Pick a transcription model (Whisper small/medium/large) in model settings.",
+  "For summaries connect an LLM: local via Ollama (http://localhost:11434) or an OpenAI-compatible API key in settings.",
+  "Press Start Recording and speak/run the meeting; watch the live transcript.",
+  "Press Stop; the app builds the summary/action items if enabled.",
+  "Export notes (Markdown/PDF) and check the recordings/transcripts folder; disable cloud features for privacy."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также macOS)",
+  "bit": "x64",
+  "cpu": "4-ядерный 2,5 ГГц+ (для локальной Whisper рекомендуется 6+ ядер)",
+  "ram": "8 ГБ (рекомендуется 16 ГБ для средних/больших моделей)",
+  "disk": "3 ГБ свободного места (модели Whisper занимают 0,5–3 ГБ)",
+  "extra": "Микрофон; WebView2 Runtime; .NET Desktop Runtime (в установщике); GPU (опционально, для ускорения); Ollama или API-ключ LLM для суммаризации (опционально)",
+  "cpuEn": "Quad-core 2.5 GHz+ (6+ cores recommended for local Whisper)",
+  "ramEn": "8 GB (16 GB recommended for medium/large models)",
+  "diskEn": "3 GB free space (Whisper models take 0.5–3 GB)",
+  "extraEn": "Microphone; WebView2 Runtime; .NET Desktop Runtime (bundled); GPU (optional, for speed); Ollama or LLM API key for summaries (optional)"
+ },
+ "shot": {"action": "keep"}
+},
+"329": {
+ "s": "Koodo Reader: современный кроссплатформенный ридер для EPUB, PDF, MOBI и др.",
+ "f": [
+  "Koodo Reader (koodo-reader) — бесплатное приложение для чтения электронных книг с открытым кодом для Windows/macOS/Linux. Оно поддерживает форматы EPUB, PDF, MOBI, AZW3, TXT, FB2, Comic Book (CBZ/CBR), а также аудиокниги/форматы; предлагает настраиваемые шрифты, темы, поля, режим двух страниц, прокрутку/перелистывание и синхронизацию прогресса.",
+  "Приложение умеет вести библиотеку с полками, тегами и поиском, хранить закладки и аннотации, читать вслух (TTS), переводить выделенный текст, импортировать из Calibre/Kindle и синхронизировать данные через облачные диски (OneDrive/Google Drive/WebDAV) или локально. Интерфейс на Electron/React с плавными анимациями.",
+  "Koodo Reader бесплатен (AGPL-3.0), работает на Windows 7–11 x64 (≈90 МБ установщик/portable). Полезен для чтения технической документации, книг по диагностике/программированию и мануалов в удобном формате без привязки к магазинам; не требует аккаунта."
+ ],
+ "g": [
+  "Скачайте Koodo-Reader-*.exe (или portable zip) со страницы релизов GitHub (koodo-reader/koodo-reader) и установите.",
+  "Запустите приложение; нажмите «Import» → «Import File/Folder» и выберите книги (EPUB/PDF/MOBI/FB2/CBZ...).",
+  "Откройте книгу из библиотеки двойным щелчком; переключайте вид (прокрутка/страницы) кнопками внизу.",
+  "Настройте чтение: шрифт, размер, тема (светлая/тёмная/сепия), поля — панель «A»/шестерёнка.",
+  "Выделяйте текст для закладок/заметок/перевода (правый клик → Highlight/Note/Translate); TTS — кнопка «Read aloud».",
+  "Для синхронизации: «Settings → Sync» → выберите WebDAV/OneDrive/Google Drive/Local и авторизуйтесь (или укажите папку).",
+  "Проверьте настройки клавиш (← →, Space) и режим двух колонок для больших экранов."
+ ],
+ "es": "Koodo Reader: modern cross-platform e-book reader for EPUB, PDF, MOBI and more",
+ "ef": [
+  "Koodo Reader (koodo-reader) is a free open-source e-book reader for Windows/macOS/Linux. It supports EPUB, PDF, MOBI, AZW3, TXT, FB2, Comic Book (CBZ/CBR) and more, with custom fonts, themes, margins, two-page mode, scroll/page flip and progress sync.",
+  "It manages a library with shelves, tags and search, bookmarks and notes, read-aloud (TTS), translate selected text, import from Calibre/Kindle and sync via cloud drives (OneDrive/Google Drive/WebDAV) or locally. Electron/React UI with smooth animations.",
+  "Koodo Reader is free (AGPL-3.0), runs on Windows 7–11 x64 (~90 MB installer/portable). Useful for reading technical docs, diagnostics/programming books and manuals without store lock-in; no account needed."
+ ],
+ "eg": [
+  "Download Koodo-Reader-*.exe (or portable zip) from GitHub releases (koodo-reader/koodo-reader) and install it.",
+  "Launch and press Import → Import File/Folder, choose books (EPUB/PDF/MOBI/FB2/CBZ...).",
+  "Open a book from the library; switch view (scroll/pages) with the bottom buttons.",
+  "Tune reading: font, size, theme, margins in the A/gear panel.",
+  "Select text for highlights/notes/translation (right-click → Highlight/Note/Translate); TTS via Read aloud.",
+  "Sync: Settings → Sync → choose WebDAV/OneDrive/Google Drive/Local and sign in (or pick a folder).",
+  "Check hotkeys (← →, Space) and two-column mode for large screens."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (рекомендуется 512 МБ)",
+  "disk": "250 МБ + место под книги/кэш",
+  "extra": "Electron встроен; права администратора для установки; интернет не обязателен (нужен только для синхронизации/перевода)",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (512 MB recommended)",
+  "diskEn": "250 MB + space for books/cache",
+  "extraEn": "Electron bundled; admin rights for setup; internet not required (only for sync/translation)"
+ },
+ "shot": {"action": "keep"}
+},
+"330": {
+ "s": "GoodbyeDPI: обход DPI-блокировок на Windows без прокси и VPN",
+ "f": [
+  "GoodbyeDPI (ValdikSS) — бесплатная утилита с открытым кодом (C) для Windows, которая помогает обходить систему глубокой инспекции пакетов (DPI) провайдеров: разбивает и искажает TCP-пакеты (fragmentation, fake SNI, TTL/флаги) так, что DPI не распознаёт соединение, а сервер его принимает. Она восстанавливает доступ к части заблокированных у провайдера сайтов и сервисов без VPN-сервера.",
+  "Утилита работает как служба/драйвер уровня LSP (WinDivert) и не меняет системный прокси: трафик идёт напрямую. В комплекте несколько режимов (Mode 1–5 и их сочетания) и .cmd-файлы для запуска; ключевые параметры: -o (блокировать QUIC/UDP 443, чтобы браузер шёл по TCP), -d (DNS), -q (тихий), --set-ttl, --auto-ttl, --blacklist, --allowlist, --ip-id.",
+  "GoodbyeDPI бесплатен (Apache-2.0), работает на Windows 7–11 x64/x86 (нужен драйвер WinDivert, который идёт в архиве и устанавливается службой). Требует прав администратора; может конфликтовать с антивирусами/другим ПО. Используйте в соответствии с законодательством вашей страны; полезен, когда провайдер замедляет/блокирует ресурсы по DPI, а VPN недоступен."
+ ],
+ "g": [
+  "Скачайте архив goodbyedpi-*.zip со страницы релизов GitHub (ValdikSS/GoodbyeDPI) и распакуйте в папку (например, C:\\Tools\\goodbyedpi).",
+  "Запустите нужный .cmd от имени администратора: для большинства провайдеров подходит «1_russia_blacklist.cmd» или «2_any_country.cmd» (см. README).",
+  "Проверьте стимуляцию: служба «GoodbyeDPI» появится в services.msc; окно консоли можно свернуть.",
+  "Тест: откройте заблокированный сайт/сервис — если не открывается, попробуйте следующий режим (.cmd): 3, 4, 5.",
+  "Для точечной настройки запустите вручную: goodbyedpi.exe -q --set-ttl 5 --dns-addr 1.1.1.1 -o (пример; параметры см. goodbyedpi.exe -h).",
+  "Для остановки выполните .cmd-файл из папки «service_remove.cmd» или удалите службу: sc stop goodbyedpi & sc delete goodbyedpi (от администратора).",
+  "Проверьте, что HTTPS-сайты открываются, а банковские/госуслуги работают — при проблемах отключите GOODBYEDPI и используйте другой режим."
+ ],
+ "es": "GoodbyeDPI: bypassing DPI blocks on Windows without proxy or VPN",
+ "ef": [
+  "GoodbyeDPI (ValdikSS) is a free open-source C tool for Windows that bypasses ISP deep packet inspection (DPI): it fragments and alters TCP packets (fragmentation, fake SNI, TTL/flags) so DPI does not recognise the connection while the server accepts it, restoring access to some blocked sites without a VPN server.",
+  "It runs as a service/LSP-level driver (WinDivert) and does not change the system proxy: traffic goes direct. Several modes (1–5 and combinations) ship as .cmd files; options include -o (block QUIC/UDP 443), -d (DNS), -q (quiet), --set-ttl, --auto-ttl, --blacklist, --allowlist.",
+  "GoodbyeDPI is free, runs on Windows 7–11 x64/x86 (WinDivert driver). Needs admin rights; may conflict with antivirus/other software. Use in line with your country's laws; useful when an ISP throttles/blocks via DPI and VPN is unavailable."
+ ],
+ "eg": [
+  "Download goodbyedpi-*.zip from GitHub releases (ValdikSS/GoodbyeDPI) and unpack it (e.g. C:\\Tools\\goodbyedpi).",
+  "Run the needed .cmd as administrator: for most ISPs 1_russia_blacklist.cmd or 2_any_country.cmd fits (see README).",
+  "Check: the GoodbyeDPI service appears in services.msc; the console can be minimized.",
+  "Test a blocked site/service; if it fails try the next mode (.cmd): 3, 4, 5.",
+  "For manual tuning run: goodbyedpi.exe -q --set-ttl 5 --dns-addr 1.1.1.1 -o (options: goodbyedpi.exe -h).",
+  "Stop: run service_remove.cmd or sc stop goodbyedpi & sc delete goodbyedpi (admin).",
+  "Verify HTTPS sites and banking/government services work; switch mode if not."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "16 МБ",
+  "disk": "5 МБ свободного места",
+  "extra": "Права администратора; драйвер WinDivert (в комплекте, подписан); интернет; не конфликтует с VPN-клиентами (используйте что-то одно); соблюдайте законодательство",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "16 MB",
+  "diskEn": "5 MB free space",
+  "extraEn": "Administrator rights; WinDivert driver (bundled, signed); internet; do not combine with VPN clients; obey the law"
+ },
+ "shot": {"action": "keep"}
+},
+"331": {
+ "s": "Cascadia Code: бесплатный шрифт с лигатурами для терминалов и редакторов кода от Microsoft",
+ "f": [
+  "Cascadia Code (microsoft/cascadia-code) — бесплатный шрифт с открытым кодом (OFL-1.1), созданный Microsoft для терминалов (Windows Terminal) и редакторов кода. Он моноширинный, с поддержкой программирования: лигатуры (=>, !=, ===, ->), чёткое различие похожих символов (0/O, 1/l/I), курсив и Powerline-глифы.",
+  "В семейство входят: Cascadia Code (с лигатурами), Cascadia Mono (без лигатур), варианты PL (с Powerline) и NF (Nerd Font) для значков в приглашениях PowerShell/Starship. Доступны статические и вариативные шрифты (Variable: вес/наклон), а также начертания Light, Regular, SemiBold, Bold, Italic.",
+  "Cascadia Code бесплатен (SIL OFL 1.1), работает на Windows 7–11 (установить .ttf/.otf двойным щелчком → «Установить»), а также macOS/Linux. Полезен разработчикам и администраторам для удобного чтения кода/логов в Windows Terminal, VS Code, Notepad++ и консолях; не требует установки ПО."
+ ],
+ "g": [
+  "Скачайте архив cascadia-code-*.zip со страницы релизов GitHub (microsoft/cascadia-code) или установите шрифт через Microsoft Store/ПО «Шрифты».",
+  "Распакуйте архив; выберите нужный файл из папки ttf/ (например, CascadiaCode.ttf или CascadiaCodePL.ttf) или variable/ttf/CascadiaCode[wdth,wght].ttf.",
+  "Двойной щелчок по .ttf → «Установить» (или «Установить для всех пользователей»).",
+  "Откройте Windows Terminal → Настройки (Ctrl+,) → Профили → ваш профиль → «Внешний вид» → Шрифт → Cascadia Code.",
+  "В VS Code: Ctrl+, → «Font Family» → Cascadia Code, ligatures — настройка «Editor: Font Ligatures» = true.",
+  "Проверьте лигатуры: наберите в редакторе a !== b && c => d — символы должны объединяться.",
+  "Для Powerline-подсказок (Oh My Posh/Starship) установите Cascadia Code PL или Nerd Font вариант."
+ ],
+ "es": "Cascadia Code: free ligature font for terminals and code editors from Microsoft",
+ "ef": [
+  "Cascadia Code (microsoft/cascadia-code) is a free open-source font (OFL-1.1) by Microsoft for terminals (Windows Terminal) and code editors. It is monospaced, coding-friendly: ligatures (=>, !=, ===, ->), clear lookalikes (0/O, 1/l/I), italics and Powerline glyphs.",
+  "Family: Cascadia Code (ligatures), Cascadia Mono (none), PL and NF (Nerd Font) variants for prompts (PowerShell/Starship). Static and Variable (weight/slant) fonts are available in Light, Regular, SemiBold, Bold, Italic.",
+  "Cascadia Code is free (SIL OFL 1.1), runs on Windows 7–11 (install .ttf/.otf), macOS/Linux. Useful for developers/admins to read code/logs in Windows Terminal, VS Code, Notepad++ and consoles; needs no software."
+ ],
+ "eg": [
+  "Download cascadia-code-*.zip from GitHub releases (microsoft/cascadia-code) or install via Microsoft Store.",
+  "Unpack; pick a file in ttf/ (CascadiaCode.ttf or CascadiaCodePL.ttf) or variable/ttf/CascadiaCode[wdth,wght].ttf.",
+  "Double-click the .ttf → Install (or Install for all users).",
+  "Open Windows Terminal → Settings (Ctrl+,) → Profiles → your profile → Appearance → Font face → Cascadia Code.",
+  "In VS Code: Ctrl+, → Font Family → Cascadia Code; Editor: Font Ligatures = true.",
+  "Check ligatures: type a !== b && c => d in the editor — symbols should combine.",
+  "For Powerline prompts (Oh My Posh/Starship) install Cascadia Code PL or the Nerd Font variant."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11 (также macOS/Linux)",
+  "bit": "x64/x86",
+  "cpu": "Любой",
+  "ram": "Любой",
+  "disk": "10 МБ свободного места",
+  "extra": "Не требует установки ПО; для лигатур нужен редактор/терминал с их поддержкой (Windows Terminal, VS Code); права администратора для установки «для всех пользователей»",
+  "cpuEn": "Any",
+  "ramEn": "Any",
+  "diskEn": "10 MB free space",
+  "extraEn": "No software needed; ligatures require an editor/terminal that supports them (Windows Terminal, VS Code); admin rights to install for all users"
+ },
+ "shot": {"action": "keep"}
+},
+"332": {
+ "s": "Mister Download Manager 0.6.1: лёгкий менеджер загрузок для Windows",
+ "f": [
+  "Mister Download Manager (anefzaoui/misterdownloadmanager) — простой менеджер загрузок для Windows с многопоточным скачиванием (разбиение файла на части, загрузка сегментами), паузой/возобновлением, ограничением скорости и списком загрузок. Он удобен для скачивания больших дистрибутивов/архивов (Windows ISO, прошивки, наборы драйверов), где встроенный браузер не даёт докачки и управления скоростью.",
+  "Утилита поддерживает HTTP/HTTPS-ссылки, буфер обмена (автоматический перехват ссылок), очередь загрузок, переименование/перемещение файлов, категории/папки назначения, а также «докачать» после обрыва соединения. Интерфейс простой, без навязчивых рекламных модулей.",
+  "Mister Download Manager бесплатен (открытый код), работает на Windows 7–11 x64/x86 (есть отдельные сборки для x64 и x86). Полезен в мастерской при медленном/нестабильном интернете: можно скачивать крупные образы в несколько потоков, ставить в очередь и докачивать после потери связи; соблюдайте авторские права при загрузке файлов."
+ ],
+ "g": [
+  "Скачайте установщик MisterDownloadManager-0.6.1-setup-win7-x64.exe (или x86) со страницы релизов GitHub (anefzaoui/misterdownloadmanager) и установите.",
+  "Запустите программу; проверьте папку загрузок по умолчанию: «Настройки/Options → Download folder».",
+  "Добавьте ссылку вручную: «Add URL/Новая загрузка» → вставьте http(s)-адрес → OK.",
+  "Либо скопируйте ссылку в буфер обмена — менеджер предложит добавить её (если включён перехват).",
+  "Выберите число потоков/сегментов (если доступно) и нажмите «Start/Resume».",
+  "Наблюдайте скорость/прогресс в списке; при обрыве нажмите «Resume» — загрузка продолжится с места разрыва.",
+  "По завершении откройте файл: правый клик → «Open folder/file»; проверьте размер и контрольную сумму."
+ ],
+ "es": "Mister Download Manager 0.6.1: a lightweight download manager for Windows",
+ "ef": [
+  "Mister Download Manager is a simple Windows download manager with multi-threaded (segmented) downloading, pause/resume, speed limits and a download list. Handy for large installers/archives (Windows ISO, firmware, driver packs) where the browser lacks resume and speed control.",
+  "It supports HTTP/HTTPS links, clipboard capture, a download queue, renaming/moving files, destination folders and resuming interrupted downloads. Simple UI without intrusive ads.",
+  "Mister Download Manager is free (open source), runs on Windows 7–11 x64/x86 (portable/installer). Useful in a workshop on slow/unstable internet: queue large images and resume after connection loss; respect copyright."
+ ],
+ "eg": [
+  "Download the MisterDownloadManager-0.6.1-setup-win7-x64.exe (or x86) installer from GitHub releases (anefzaoui/misterdownloadmanager) and install it.",
+  "Launch it and check the default download folder in Settings/Options.",
+  "Add a link manually: Add URL/New download → paste the http(s) address → OK.",
+  "Or copy a link to the clipboard — the manager offers to add it (if capture is on).",
+  "Choose the number of threads/segments (if available) and press Start/Resume.",
+  "Watch speed/progress; after a drop press Resume to continue from the break point.",
+  "When done right-click → Open folder/file; check the size and checksum."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ",
+  "disk": "20 МБ свободного места + место под загрузки",
+  "extra": "Интернет; права администратора для установки в Program Files (portable не требует); антивирус может проверять загружаемые файлы",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB",
+  "diskEn": "20 MB free space + space for downloads",
+  "extraEn": "Internet; admin rights to install to Program Files (portable needs none); antivirus may scan downloaded files"
+ },
+ "shot": {"action": "keep"}
+},
+"333": {
+ "s": "iTerm2 Color Schemes: коллекция тем оформления для терминалов (iTerm2, Windows Terminal, VS Code)",
+ "f": [
+  "iTerm2 Color Schemes (mbadolato/iTerm2-Color-Schemes) — бесплатная коллекция из нескольких сотен цветовых схем для терминалов: тёмные и светлые палитры (Dracula, Solarized, Monokai, One Dark, Nord, Gruvbox, Tokyo Night и др.). Исходно формат для iTerm2 (.itermcolors), но в репозитории есть готовые конвертации для Windows Terminal (schemes JSON), Xresources, Konsole, Alacritty, Kitty, VS Code, Putty, MobaXterm, Terminator и др.",
+  "Схемы определяют 16 цветов ANSI (чёрный..белый + яркие), фон, курсор и цвет выделения. Для Windows Terminal в папке windows_terminal/schemes лежат .json-фрагменты, которые вставляются в раздел «schemes» файла settings.json; можно также сгенерировать/преобразовать тему скриптами репозитория.",
+  "Коллекция бесплатна (MIT), подходит для Windows 7–11 (любая ОС) — это набор файлов, а не программа. Полезен разработчикам/администраторам, которые проводят много времени в терминале/редакторе: улучшает читаемость логов и кода, снижает утомляемость глаз; не требует установки, только импорт схемы в ваш терминал."
+ ],
+ "g": [
+  "Скачайте архив репозитория (Code → Download ZIP с GitHub mbadolato/iTerm2-Color-Schemes) и распакуйте.",
+  "Для Windows Terminal откройте папку windows_terminal/schemes — выберите схему (например, Dracula.json).",
+  "Откройте settings.json Windows Terminal (Ctrl+Shift+, или «Настройки → Открыть JSON-файл»).",
+  "Вставьте содержимое JSON-фрагмента в массив \"schemes\": [ ... ] (через запятую между объектами).",
+  "В профиле укажите \"colorScheme\": \"Dracula\" (имя схемы из поля \"name\").",
+  "Сохраните файл — терминал применит цвета сразу.",
+  "Для VS Code/другого терминала найдите нужную папку (alacritty, kitty, putty и др.) и импортируйте по инструкции README."
+ ],
+ "es": "iTerm2 Color Schemes: a collection of terminal colour schemes (iTerm2, Windows Terminal, VS Code)",
+ "ef": [
+  "iTerm2 Color Schemes (mbadolato/iTerm2-Color-Schemes) is a free collection of hundreds of terminal colour schemes: dark and light palettes (Dracula, Solarized, Monokai, One Dark, Nord, Gruvbox, Tokyo Night and more). Originally .itermcolors for iTerm2, the repo has conversions for Windows Terminal (schemes JSON), Xresources, Konsole, Alacritty, Kitty, VS Code, Putty, MobaXterm and more.",
+  "Schemes define the 16 ANSI colours, background, cursor and selection. For Windows Terminal, windows_terminal/schemes contains .json snippets to paste into the \"schemes\" array of settings.json.",
+  "The collection is free (MIT), works on any OS, including Windows 7–11 — it is a set of files, not software. Useful for developers/admins spending time in terminals/editors: better readability of logs and code; no installation, just import."
+ ],
+ "eg": [
+  "Download the repo archive (Code → Download ZIP from GitHub mbadolato/iTerm2-Color-Schemes) and unpack it.",
+  "For Windows Terminal open windows_terminal/schemes and pick a scheme (e.g. Dracula.json).",
+  "Open Windows Terminal settings.json (Ctrl+Shift+, or Settings → Open JSON file).",
+  "Paste the JSON snippet into the \"schemes\": [ ... ] array (comma-separated).",
+  "In your profile set \"colorScheme\": \"Dracula\" (the name from the snippet).",
+  "Save — the terminal applies the colours immediately.",
+  "For VS Code/other terminals find the matching folder (alacritty/kitty/putty) and import per README."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11 (любая ОС)",
+  "bit": "Любая",
+  "cpu": "Любой",
+  "ram": "Любой",
+  "disk": "50 МБ свободного места",
+  "extra": "Нужен терминал/редактор с поддержкой схем (Windows Terminal и др.); интернет только для скачивания; прав администратора не требует",
+  "cpuEn": "Any",
+  "ramEn": "Any",
+  "diskEn": "50 MB free space",
+  "extraEn": "A terminal/editor supporting schemes (Windows Terminal etc.); internet only to download; no admin rights"
+ },
+ "shot": {"action": "keep"}
+},
+"334": {
+ "s": "Cmder: консольный эмулятор для Windows с вкладками и Unix-утилитами",
+ "f": [
+  "Cmder — бесплатный консольный эмулятор для Windows на базе ConEmu и Clink, с удобным интерфейсом: вкладки, сплиты (разделение окна), прозрачность, горячие клавиши, история, автодополнение, подсветка синтаксиса и цветовые схемы. Он делает работу в cmd/PowerShell удобнее терминала Windows и приближает её к Linux-консоли.",
+  "В комплект входят портативные Unix-утилиты (git, ls, grep, curl, find, ssh, vim и др. — в полной версии) и Git for Windows, поддержка профилей cmd/PowerShell/Bash, интеграция с Проводником («Cmder here»), задачи и макросы ConEmu, а также настройки шрифтов (Cascadia, Consolas) и тем.",
+  "Cmder бесплатен (MIT, основан на открытых ConEmu/Clink), работает на Windows 7–11 x64/x86. Портативная версия не требует установки и её удобно держать на флешке. В мастерской полезен как единая консоль для диагностических команд (ipconfig, ping, tracert, curl, git, скрипты PowerShell) с вкладками и удобным копированием — без переключения между окнами."
+ ],
+ "g": [
+  "Скачайте архив (cmder.zip или cmder_mini.zip) с сайта cmder.app или со страницы релизов GitHub (cmderdev/cmder) и распакуйте в постоянную папку (например, C:\\Tools\\cmder — не в Program Files).",
+  "Запустите Cmder.exe; при первом старте примите лицензию/первоначальную настройку.",
+  "Добавьте в меню Проводника: правый клик по Cmder.exe → «Run as administrator» → выполните cmder.exe /REGISTER ALL (для «Cmder here»).",
+  "Настройте шрифт/тему: Win+Alt+P (Settings ConEmu) → Appearance/Fonts (например, Cascadia Code, прозрачность).",
+  "Откройте вкладки: Ctrl+T; сплиты: Ctrl+Shift+E/O; переключение: Ctrl+Tab/Ctrl+1..9.",
+  "Пользуйтесь Unix-командами в полной версии: ls, grep -r \"text\" ., git status, curl -I https://example.com; в мини-версии — только cmd/PowerShell.",
+  "Для задачи PowerShell/Bash выберите профиль в меню «+» рядом со вкладками; для обновления скачайте новый архив и перенесите папку config (сохранение настроек)."
+ ],
+ "es": "Cmder: console emulator for Windows with tabs and Unix utilities",
+ "ef": [
+  "Cmder is a free Windows console emulator built on ConEmu and Clink, with a friendly UI: tabs, splits, transparency, hotkeys, history, autocompletion, syntax highlighting and colour schemes. It makes cmd/PowerShell far nicer and closer to a Linux console.",
+  "The full bundle includes portable Unix utilities (git, ls, grep, curl, find, ssh, vim etc.), Git for Windows, cmd/PowerShell/Bash profiles, Explorer integration (Cmder here), ConEmu tasks/macros and font/theme settings (Cascadia, Consolas).",
+  "Cmder is free (MIT, based on open ConEmu/Clink), runs on Windows 7–11 x64/x86. A portable build runs from a USB stick. In a workshop it is a single console for diagnostic commands (ipconfig, ping, tracert, curl, git, PowerShell scripts) with tabs and easy copy."
+ ],
+ "eg": [
+  "Download cmder.zip or cmder_mini.zip from cmder.app or GitHub releases (cmderdev/cmder) and unpack to a permanent folder (e.g. C:\\Tools\\cmder — not Program Files).",
+  "Run Cmder.exe; accept the license/first-run setup.",
+  "Add the Explorer menu: right-click Cmder.exe → Run as administrator → cmder.exe /REGISTER ALL.",
+  "Set font/theme: Win+Alt+P (ConEmu Settings) → Appearance/Fonts (Cascadia Code, transparency).",
+  "Tabs: Ctrl+T; splits: Ctrl+Shift+E/O; switching: Ctrl+Tab/Ctrl+1..9.",
+  "Use Unix commands in the full edition: ls, grep -r \"text\" ., git status, curl -I https://example.com; mini has cmd/PowerShell only.",
+  "Pick PowerShell/Bash profiles via the + menu; to update download a new archive and keep your config folder."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ",
+  "disk": "200 МБ (полная версия с Git/утилитами) или 20 МБ (mini)",
+  "extra": "Не требует установки (portable); права администратора для регистрации в контекстном меню; ПК-версия с Git — отдельно; шрифт с поддержкой кириллицы (Cascadia/Consolas в комплекте)",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB",
+  "diskEn": "200 MB (full with Git/tools) or 20 MB (mini)",
+  "extraEn": "Portable (no installation); admin rights for context-menu registration; Cyrillic-capable font (Cascadia/Consolas included)"
+ },
+ "shot": {"action": "keep"}
+},
+"335": {
+ "s": "Winget CLI: штатный менеджер пакетов Windows (установка и обновление программ из командной строки)",
+ "f": [
+  "Winget CLI (Windows Package Manager, microsoft/winget-cli) — официальный менеджер пакетов Windows: установка, обновление, удаление и поиск программ одной командой (winget install, winget upgrade, winget uninstall, winget search). Пакеты берутся из репозитория Microsoft (winget-pkgs) и устанавливаются из официальных источников (EXE/MSI/Store/MSIX) с проверкой хэшей.",
+  "Возможности: winget search/ show, --id для точного совпадения, --silent/--accept-package-agreements, --scope user/machine, экспорт/импорт списка установленного (winget export -o list.json, winget import), обновление всего (winget upgrade --all), источники (winget source), блокировка версий и настройки через settings.json. В Windows 11 доступен из коробки (App Installer), в Windows 10 — через App Installer/Microsoft Store.",
+  "Winget бесплатен (MIT), работает на Windows 10 1809+ и Windows 11 (x64/x86/ARM64); в Windows 7/8.1 не поддерживается. Полезен для автоматизации развёртывания ПК в мастерской: одним скриптом установить набор программ (браузер, 7-Zip, runtime, утилиты), обновить всё, зафиксировать эталонный список и повторить его на другой машине."
+ ],
+ "g": [
+  "Проверьте наличие: откройте PowerShell/Терминал и выполните winget --version.",
+  "Если нет — установите App Installer из Microsoft Store (или скачайте .msixbundle «App Installer» и установите).",
+  "Обновите источники: winget source update; поиск: winget search 7zip (или winget search --name \"Notepad++\").",
+  "Установка: winget install --id 7zip.7zip -e --silent --accept-package-agreements --accept-source-agreements.",
+  "Обновление всех пакетов: winget upgrade (список), затем winget upgrade --all.",
+  "Экспорт установленного: winget export -o apps.json; на другом ПК: winget import -i apps.json.",
+  "Настройки по умолчанию (silent/scope) задаются в settings.json: winget settings; справка: winget --help / winget install --help."
+ ],
+ "es": "Winget CLI: the built-in Windows package manager (installing and updating apps from the command line)",
+ "ef": [
+  "Winget CLI (Windows Package Manager, microsoft/winget-cli) is Microsoft's package manager: install, upgrade, uninstall and search apps with one command (winget install, upgrade, uninstall, search). Packages come from the Microsoft repository (winget-pkgs) and install from official sources (EXE/MSI/Store/MSIX) with hash checks.",
+  "Features: search/show, --id for exact match, --silent/--accept-package-agreements, --scope user/machine, export/import installed lists (winget export/import), winget upgrade --all, sources, version pinning and settings.json. Built into Windows 11 (App Installer); on Windows 10 install App Installer/Store.",
+  "Winget is free (MIT), runs on Windows 10 1809+ and Windows 11; not supported on Windows 7/8.1. Great for automating workshop PC setups: install a set of apps with one script, update everything and replay the list on another machine."
+ ],
+ "eg": [
+  "Check availability: open PowerShell/Terminal and run winget --version.",
+  "If missing install App Installer from Microsoft Store (or download the App Installer .msixbundle).",
+  "Update sources: winget source update; search: winget search 7zip.",
+  "Install: winget install --id 7zip.7zip -e --silent --accept-package-agreements --accept-source-agreements.",
+  "Upgrade: winget upgrade (list), then winget upgrade --all.",
+  "Export: winget export -o apps.json; on another PC: winget import -i apps.json.",
+  "Defaults (silent/scope) go to settings.json: winget settings; help: winget --help."
+ ],
+ "spec": {
+  "os": "Windows 10 (1809+) / 11; на Windows 7/8.1 не поддерживается",
+  "bit": "x64/x86/ARM64",
+  "cpu": "Любой x86-совместимый/ARM64",
+  "ram": "64 МБ",
+  "disk": "100 МБ свободного места + место под устанавливаемые пакеты",
+  "extra": "App Installer (Microsoft Store); интернет; права администратора для установки пакетов machine-scope; PowerShell/Terminal",
+  "cpuEn": "Any x86-compatible/ARM64",
+  "ramEn": "64 MB",
+  "diskEn": "100 MB free space + space for installed packages",
+  "extraEn": "App Installer (Microsoft Store); internet; admin rights for machine-scope packages; PowerShell/Terminal"
+ },
+ "shot": {"action": "keep"}
+},
+"336": {
+ "s": "Spicetify CLI 2.46.7: кастомизация клиента Spotify (темы, расширения, плагины)",
+ "f": [
+  "Spicetify CLI (spicetify/cli) — бесплатный инструмент с открытым кодом для настройки клиента Spotify на Windows/macOS/Linux: пользовательские цветовые схемы/темы, расширения (Extensions), пользовательские приложения (Custom Apps), кнопки и макет, скрытие ненужных элементов, исправление/патч ресурсов клиента.",
+  "CLI-команды: spicetify backup (резервная копия), spicetify config (настройки), spicetify apply (применить тему/расширения), spicetify restore (вернуть оригинал), spicetify update (обновить), а также Market (магазин тем/расширений). Конфигурация хранится в %APPDATA%\\spicetify; поддерживаются версии Spotify из Store и установщика (Desktop).",
+  "Spicetify бесплатен (LGPL-3.0), работает на Windows 7–11 x64 (zip spicetify-2.46.7-windows-x64.zip / установка через spicetify-cli). Требует установленного Spotify и (для установки) PowerShell. Используйте на свой риск: обновления Spotify могут временно ломать патчи; перед изменениями делайте резервную копию (spicetify backup) и при необходимости восстанавливайте (spicetify restore). Соблюдайте условия Spotify."
+ ],
+ "g": [
+  "Убедитесь, что установлен Spotify (из сайта или Microsoft Store); закройте его.",
+  "Скачайте spicetify-2.46.7-windows-x64.zip со страницы релизов GitHub (spicetify/cli), распакуйте и скопируйте spicetify.exe в папку из PATH (например, C:\\Tools\\spicetify).",
+  "Откройте PowerShell и выполните: spicetify --version — должна показать 2.46.7.",
+  "Создайте резервную копию: spicetify backup apply (если просит — выполните spicetify backup).",
+  "Установите тему/расширение (например, из Market): spicetify config current_theme <имя> и spicetify config extensions <ext>.js — или перетащите файлы в папку Themes/Extensions.",
+  "Примените: spicetify apply. Перезапустите Spotify — увидите тему/кнопки.",
+  "Для отката: spicetify restore (вернуть оригинальные файлы Spotify); для обновления: spicetify update."
+ ],
+ "es": "Spicetify CLI 2.46.7: customising the Spotify client (themes, extensions, plugins)",
+ "ef": [
+  "Spicetify CLI (spicetify/cli) is a free open-source tool to customise the Spotify desktop client on Windows/macOS/Linux: custom colour schemes/themes, Extensions, Custom Apps, buttons/layout tweaks, hiding unwanted UI elements and patching client resources.",
+  "CLI commands: spicetify backup, config, apply, restore, update, plus Market (theme/extension store). Config lives in %APPDATA%\\spicetify; supports Store and Desktop Spotify builds.",
+  "Spicetify is free (LGPL-3.0), runs on Windows 7–11 x64 (spicetify-2.46.7-windows-x64.zip). Requires Spotify installed and PowerShell for setup. Use at your own risk: Spotify updates may break patches; back up (spicetify backup) and restore (spicetify restore). Obey Spotify terms."
+ ],
+ "eg": [
+  "Make sure Spotify is installed (site or Microsoft Store); close it.",
+  "Download spicetify-2.46.7-windows-x64.zip from GitHub releases (spicetify/cli), unpack and put spicetify.exe in a PATH folder (e.g. C:\\Tools\\spicetify).",
+  "In PowerShell run: spicetify --version — should show 2.46.7.",
+  "Back up: spicetify backup apply (or spicetify backup).",
+  "Install a theme/extension (e.g. from Market): spicetify config current_theme <name> and spicetify config extensions <ext>.js — or copy files into Themes/Extensions.",
+  "Apply: spicetify apply. Restart Spotify — theme/buttons appear.",
+  "To undo: spicetify restore; to update: spicetify update."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ (кроме самого Spotify)",
+  "disk": "20 МБ свободного места",
+  "extra": "Установленный клиент Spotify (Desktop/Microsoft Store); PowerShell для установки; права пользователя; интернет для загрузки тем",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB (besides Spotify itself)",
+  "diskEn": "20 MB free space",
+  "extraEn": "Installed Spotify client (Desktop/Microsoft Store); PowerShell for setup; user rights; internet for themes"
+ },
+ "shot": {"action": "keep"}
+},
+"337": {
+ "s": "Pdfcraft: открытый PDF-просмотрщик и редактор на чистом Rust",
+ "f": [
+  "Pdfcraft (storytold/pdfcraft) — бесплатный PDF-просмотрщик и редактор с открытым кодом, написанный на чистом Rust. Он ставит целью быструю и лёгкую работу с PDF: резкий рендеринг текста/страниц, открытие больших файлов, навигацию по страницам, закладки/оглавление, поиск, масштабирование и печать.",
+  "Инструмент развивается как современная альтернатива тяжёлым PDF-приложениям: акцент на производительности (нативный рендер без Electron/браузера), простоте интерфейса и кроссплатформенности (Windows/macOS/Linux). Включает базовое редактирование/аннотации по мере развития проекта (см. README/релизы), тёмную тему и поддержку различных шрифтов/кодировок.",
+  "Pdfcraft бесплатен (открытый код, см. лицензию репозитория), работает на Windows 10/11 x64 (нативный GUI, см. релизы на GitHub). Полезен для чтения технической документации (мануалы, схемы, руководства по ремонту) и быстрого поиска по большим PDF без тормозов; проект молодой — проверяйте корректность отображения сложных PDF."
+ ],
+ "g": [
+  "Скачайте последний релиз Pdfcraft для Windows (.msi/.exe/.zip) со страницы GitHub (storytold/pdfcraft) и установите/распакуйте.",
+  "Запустите приложение; откройте PDF: «File → Open» (Ctrl+O) или перетащите файл в окно.",
+  "Перемещайтесь по страницам: колесо/PageUp/PageDown, поле номера страницы или миниатюры в боковой панели.",
+  "Масштабируйте: Ctrl + колесо, «Fit width/page»; включите непрерывную прокрутку или постраничный режим.",
+  "Поиск: Ctrl+F → введите слово; переходите по результатам (Enter/Shift+Enter).",
+  "Откройте оглавление/закладки (боковая панель) для навигации по разделам; при необходимости — печать (Ctrl+P).",
+  "Проверьте сложный документ (шрифты/сканы) на корректность; при проблемах сообщите в Issues проекта или используйте другой просмотрщик."
+ ],
+ "es": "Pdfcraft: an open-source PDF viewer and editor in pure Rust",
+ "ef": [
+  "Pdfcraft (storytold/pdfcraft) is a free open-source PDF viewer/editor written in pure Rust. It aims at fast, lightweight PDF handling: crisp text/page rendering, opening large files, page navigation, bookmarks/outline, search, zoom and printing.",
+  "It is a modern alternative to heavy PDF apps: performance-first native rendering (no Electron/browser), a simple UI and cross-platform support (Windows/macOS/Linux), plus basic editing/annotations as the project grows (see README/releases), dark theme and font/encoding support.",
+  "Pdfcraft is free, runs on Windows 10/11 x64 (see GitHub releases). Useful for reading technical documentation (service manuals, diagrams, repair guides) and fast search in large PDFs; the project is young — verify complex PDFs render correctly."
+ ],
+ "eg": [
+  "Download pdfcraft-0.23.2-windows-x64.msi from GitHub releases (storytold/pdfcraft) and install it.",
+  "Launch it and open a PDF: File → Open (Ctrl+O) or drag the file into the window.",
+  "Navigate pages: wheel/PageUp/PageDown, page number box or sidebar thumbnails.",
+  "Zoom: Ctrl + wheel, Fit width/page; toggle continuous or single-page mode.",
+  "Search: Ctrl+F, type the word, jump through results (Enter/Shift+Enter).",
+  "Open the outline/bookmarks panel; print with Ctrl+P if needed.",
+  "Check complex documents (fonts/scans); report issues or use another viewer if needed."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также macOS/Linux)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (рекомендуется 512 МБ для больших PDF)",
+  "disk": "50 МБ свободного места",
+  "extra": "Нативный GUI (без Electron); права администратора для установщика; интернет не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (512 MB recommended for large PDFs)",
+  "diskEn": "50 MB free space",
+  "extraEn": "Native GUI (no Electron); admin rights for the installer; no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"338": {
+ "s": "Windows 95 в Electron: запуск классической Windows 95 как приложения",
+ "f": [
+  "Windows95 (felixrieseberg/windows95) — бесплатный проект с открытым кодом, который запускает полноценную Windows 95 в окне приложения на Electron для Windows/macOS/Linux. Оригинальный образ Windows 95 работает в эмуляторе (v86) прямо в окне: рабочий стол, Проводник, Paint, Блокнот, Сапёр, WordPad, DOS-программы и игры.",
+  "Внутри — настоящая Windows 95 (со звуками, курсором, заставками), с поддержкой совместного доступа к папке (v86/гостевая папка), перетаскиванием файлов, интернета через эмуляцию сети (некоторые сайты/протоколы могут не работать) и настройками окна/масштаба. Это не виртуальная машина в привычном смысле, а эмулятор x86 в браузерном движке Electron, поэтому запуск лёгкий.",
+  "Windows95 бесплатен (MIT), работает на Windows 7–11 x64 (≈90 МБ установщик .exe), macOS, Linux. Полезен для ностальгии, обучения истории ПК, запуска старых DOS/Win95-программ (диагностические утилиты 90-х, старые игры) и демонстраций в мастерской; не предназначен для серьёзной работы/безопасности (сеть эмулирована, данные не защищены)."
+ ],
+ "g": [
+  "Скачайте установщик windows95-*-win32-x64.exe (или .zip portable) со страницы релизов GitHub (felixrieseberg/windows95) и установите/распакуйте.",
+  "Запустите приложение — откроется окно с загрузкой Windows 95 (подождите несколько секунд).",
+  "Кликайте по рабочему столу мышью/клавиатурой (Tab — освободить курсор мыши из окна эмулятора).",
+  "Откройте «Мой компьютер», Проводник, Paint, Сапёр; запускайте DOS-программы из командной строки (Пуск → Выполнить → command).",
+  "Для передачи файлов перетащите файл в окно (если включена гостевая папка) или используйте «File → Shared folder» (см. меню).",
+  "Настройте масштаб/звук/окно в меню приложения (View/Window).",
+  "Для выключения: Пуск → Завершение работы → Выключить компьютер (или закройте окно приложения)."
+ ],
+ "es": "Windows 95 in Electron: running classic Windows 95 as an app",
+ "ef": [
+  "Windows95 (felixrieseberg/windows95) is a free open-source project running full Windows 95 inside an Electron app on Windows/macOS/Linux. The original Windows 95 image runs in the v86 emulator in a window: desktop, Explorer, Paint, Notepad, Minesweeper, WordPad, DOS programs and games.",
+  "It is real Windows 95 (sounds, cursor, screensavers) with shared folder access, drag-and-drop files, emulated networking (some sites/protocols may fail) and window/scale settings. It is an x86 emulator inside Electron rather than a traditional VM, so it starts easily.",
+  "Windows95 is free (MIT), runs on Windows 7–11 x64 (~90 MB .exe), macOS, Linux. Useful for nostalgia, teaching PC history, running old DOS/Win95 apps (90s diagnostic tools, games) and demos in a workshop; not for serious work/security (emulated network, unprotected data)."
+ ],
+ "eg": [
+  "Download windows95-*-win32-x64.exe (or portable .zip) from GitHub releases (felixrieseberg/windows95) and install/unpack it.",
+  "Launch it — a window boots Windows 95 (wait a few seconds).",
+  "Click the desktop with mouse/keyboard (Tab releases the mouse cursor from the emulator).",
+  "Open My Computer, Explorer, Paint, Minesweeper; run DOS programs via Start → Run → command.",
+  "To transfer files drag a file into the window or use File → Shared folder (see menu).",
+  "Adjust scale/sound/window in the app menu (View/Window).",
+  "To shut down: Start → Shut Down → Shut down the computer (or close the app)."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11 (также macOS/Linux)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый (эмуляция требует ~1 ядра)",
+  "ram": "512 МБ (рекомендуется 1 ГБ)",
+  "disk": "500 МБ свободного места",
+  "extra": "Electron встроен; права администратора для установки; интернет не обязателен; не используйте для хранения важных данных/работы в сети",
+  "cpuEn": "Any x86-compatible (~1 core for emulation)",
+  "ramEn": "512 MB (1 GB recommended)",
+  "diskEn": "500 MB free space",
+  "extraEn": "Electron bundled; admin rights for setup; internet optional; do not store important data or use for secure network work"
+ },
+ "shot": {"action": "keep"}
+},
+"339": {
+ "s": "Beekeeper Studio: кроссплатформенный SQL-редактор и менеджер баз данных",
+ "f": [
+  "Beekeeper Studio (beekeeper-studio) — бесплатный (Community) SQL-клиент с открытым кодом для PostgreSQL, MySQL/MariaDB, SQLite, SQL Server, CockroachDB, Oracle (в платных редакциях) и др. Он объединяет редактор SQL с подсветкой/автодополнением, табличный просмотр и редактирование данных, структуру БД (таблицы, колонки, индексы, внешние ключи), миграции/историю запросов и графики.",
+  "Интерфейс на Electron/Vue с тёмной/светлой темой: вкладки запросов, сохранённые запросы, экспорт результатов в CSV/JSON/Excel/SQL, импорт, SSH-туннель/SSL-подключения, безопасное хранение паролей (шифрованное). Есть платные редакции (Ultimate — с расширенными функциями и поддержкой), но Community-версия бесплатна для всех.",
+  "Beekeeper Studio бесплатен (GPL-3.0 для Community), работает на Windows 7–11 x64 (≈100 МБ установщик), macOS, Linux. Полезен разработчикам, администраторам и аналитикам для работы с БД без тяжёлых IDE: быстро подключиться к SQLite/MySQL/PostgreSQL, посмотреть/отредактировать таблицу, выполнить запрос и экспортировать данные; для удалённых БД поддерживается SSH-туннель."
+ ],
+ "g": [
+  "Скачайте Beekeeper Studio Community Edition для Windows (.exe) с beekeeperstudio.io или GitHub (beekeeper-studio/beekeeper-studio) и установите.",
+  "Запустите приложение и нажмите «New connection»: выберите тип (PostgreSQL/MySQL/SQLite/SQL Server...).",
+  "Введите параметры подключения (хост, порт, пользователь, пароль, база); для SQLite — путь к .db/.sqlite файлу.",
+  "При необходимости включите «Use SSH Tunnel» и укажите SSH-хост/пользователя/ключ; для облачных БД — SSL.",
+  "Нажмите «Connect»; в левой панели откроется список таблиц/схем (Tables).",
+  "Откройте таблицу «Browse» или создайте запрос (Query): SELECT * FROM table LIMIT 100; → Ctrl+Enter (Run).",
+  "Редактируйте ячейки в таблице (двойной клик) и сохраняйте (Apply); экспортируйте результат (Download CSV/JSON) и сохраните запрос."
+ ],
+ "es": "Beekeeper Studio: cross-platform SQL editor and database manager",
+ "ef": [
+  "Beekeeper Studio (beekeeper-studio) is a free Community open-source SQL client for PostgreSQL, MySQL/MariaDB, SQLite, SQL Server and more. It combines a SQL editor with highlighting/autocomplete, tabular data browse/edit, schema view (tables, columns, indexes, FKs), query history and charts.",
+  "An Electron/Vue UI with dark/light themes: query tabs, saved queries, export results to CSV/JSON/Excel/SQL, import, SSH tunnel/SSL connections and encrypted password storage. Paid editions add features/support; Community is free for everyone.",
+  "Beekeeper Studio is free (GPL-3.0 Community), runs on Windows 7–11 x64 (~100 MB installer), macOS, Linux. Useful for developers, admins and analysts: quickly connect to SQLite/MySQL/PostgreSQL, view/edit a table, run a query and export data; SSH tunnels for remote DBs."
+ ],
+ "eg": [
+  "Download Beekeeper Studio Community for Windows (.exe) from beekeeperstudio.io or GitHub and install it.",
+  "Launch and press New connection: pick the type (PostgreSQL/MySQL/SQLite/SQL Server...).",
+  "Enter connection details (host, port, user, password, database); for SQLite — the .db/.sqlite path.",
+  "Enable Use SSH Tunnel (host/user/key) if needed; SSL for cloud DBs.",
+  "Press Connect; the left panel shows tables/schemas.",
+  "Browse a table or open a Query tab: SELECT * FROM table LIMIT 100; → Ctrl+Enter (Run).",
+  "Edit cells in the table (double-click) and Apply; export the result (Download CSV/JSON) and save the query."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11 (также macOS/Linux)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "512 МБ (рекомендуется 1 ГБ)",
+  "disk": "350 МБ свободного места",
+  "extra": "Electron встроен; права администратора для установки; сетевой доступ к СУБД (или SSH-туннель); драйверы СУБД встроены",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "512 MB (1 GB recommended)",
+  "diskEn": "350 MB free space",
+  "extraEn": "Electron bundled; admin rights for setup; network access to the DBMS (or SSH tunnel); DB drivers bundled"
+ },
+ "shot": {"action": "keep"}
+},
+"340": {
+ "s": "WinBoat: запуск Windows-приложений в Linux через контейнер с интегрированным рабочим столом",
+ "f": [
+  "WinBoat (winboat-org/winboat) — бесплатный проект с открытым кодом, позволяющий запускать приложения Windows в Linux. Он разворачивает Windows в контейнере/виртуальной среде (гостевой сервер WinBoat) с RemoteApp-подобной интеграцией: окна Windows-программ выглядят как нативные окна Linux, файловая система и буфер обмена общие, есть трей и меню «Пуск».",
+  "Компоненты: хост-приложение (Electron/Docker) и гостевой сервер (Windows guest server .exe/.msi), который запускается внутри Windows-среды и связывает окна/файлы. Поддерживаются автоматическая установка гостевой Windows (Docker + QEMU/KVM), общий диск, USB-проброс и запуск .exe-программ по клику.",
+  "WinBoat бесплатен (MIT), хост-часть работает на Linux (Ubuntu/Debian/Fedora/Arch с KVM/Docker), а на Windows в его списке есть «guest server zip» — но это гостевой компонент, а не полноценный клиент для Windows. Полезен пользователям Linux, которым нужно запустить пару Windows-программ (например, диагностика/офис) рядом с Linux без двойной загрузки; требует аппаратной виртуализации (VT-x/AMD-V), KVM и Docker, поэтому на Windows-хосте не применяется."
+ ],
+ "g": [
+  "ЭТО КОМПОНЕНТ ДЛЯ LINUX: на Windows-ПК WinBoat полноценно не работает (в каталоге — гостевой сервер). Установите на Linux-хост: Docker и KVM (sudo apt install docker.io qemu-kvm libvirt-daemon).",
+  "Убедитесь, что включена виртуализация (БИОС: VT-x/AMD-V) и у пользователя есть права на /dev/kvm (группа kvm/libvirt).",
+  "Скачайте релиз WinBoat для Linux (.AppImage/.deb) и «windows-guest-server.zip» (гостевой сервер) со страницы GitHub (winboat-org/winboat).",
+  "Запустите WinBoat, выберите «Automatic installation» — он скачает/подготовит образ Windows и запустит гостя в контейнере.",
+  "Дождитесь установки гостевого сервера внутри Windows-среды и подключения (WinBoat Dashboard → Connected).",
+  "Установите Windows-программу: перетащите .exe в окно WinBoat или «Install app» — приложение появится в меню Linux.",
+  "Проверьте общий диск/буфер обмена (Shared folders), USB-проброс и трей; для отладки смотрите логи контейнера (docker logs)."
+ ],
+ "es": "WinBoat: running Windows apps on Linux via a container with integrated desktop",
+ "ef": [
+  "WinBoat (winboat-org/winboat) is a free open-source project to run Windows applications on Linux. It deploys Windows in a container/virtual environment (Windows guest server) with RemoteApp-like integration: Windows app windows look native on Linux, shared filesystem/clipboard, tray and Start menu.",
+  "Components: a host app (Electron/Docker) and a guest server (Windows guest server .exe/.msi) running inside the Windows environment. Automatic guest Windows setup (Docker + QEMU/KVM), shared drive, USB passthrough and click-to-run .exe are supported.",
+  "WinBoat is free (MIT); the host part runs on Linux (Ubuntu/Debian/Fedora/Arch with KVM/Docker). The Windows-listed «guest server zip» is a guest component, not a Windows client. Useful for Linux users who need a few Windows apps next to Linux without dual boot; needs VT-x/AMD-V, KVM and Docker."
+ ],
+ "eg": [
+  "LINUX COMPONENT: WinBoat does not run as a full app on Windows (the catalog entry is the guest server). On the Linux host install Docker and KVM (sudo apt install docker.io qemu-kvm libvirt-daemon).",
+  "Ensure virtualisation is enabled (BIOS VT-x/AMD-V) and the user can access /dev/kvm.",
+  "Download the WinBoat Linux release (.AppImage/.deb) and windows-guest-server.zip from GitHub (winboat-org/winboat).",
+  "Launch WinBoat and choose Automatic installation — it prepares the Windows image and starts the guest in a container.",
+  "Wait for the guest server installation and connection (Dashboard → Connected).",
+  "Install a Windows app: drag the .exe into WinBoat or Install app — it appears in the Linux menu.",
+  "Check shared folders, clipboard and USB passthrough; debug with docker logs."
+ ],
+ "spec": {
+  "os": "Хост: Linux с KVM/Docker (Ubuntu/Debian/Fedora/Arch); на Windows ПК не является полноценным клиентом",
+  "bit": "x64",
+  "cpu": "4-ядерный с поддержкой VT-x/AMD-V (обязательно)",
+  "ram": "8 ГБ (рекомендуется 16 ГБ: Linux + гостевая Windows)",
+  "disk": "30 ГБ свободного места (образ Windows + контейнер)",
+  "extra": "Docker, QEMU/KVM, libvirt; включённая виртуализация в BIOS/UEFI; доступ к /dev/kvm; интернет для загрузки образа",
+  "cpuEn": "Quad-core with VT-x/AMD-V (required)",
+  "ramEn": "8 GB (16 GB recommended: Linux + guest Windows)",
+  "diskEn": "30 GB free space (Windows image + container)",
+  "extraEn": "Docker, QEMU/KVM, libvirt; virtualisation enabled in BIOS/UEFI; /dev/kvm access; internet for the image"
+ },
+ "shot": {"action": "keep"}
+},
+"341": {
+ "s": "Hysteria: быстрый прокси-протокол на QUIC для обхода блокировок и ускорения сети",
+ "f": [
+  "Hysteria (HyNetworks/hysteria) — бесплатный прокси-инструмент с открытым кодом (Go), построенный на протоколе QUIC/UDP. Он создаёт защищённый туннель с обфускацией (Salamander), который устойчив к потерям пакетов и «удушению» трафика, и поддерживает быструю передачу через UDP, а также режимы HTTP/SOCKS5 прокси и TCP/UDP-форвардинг.",
+  "Hysteria состоит из клиента (hysteria.exe, режимы client/server) и сервера (на VPS). Конфигурация в YAML: server (адрес, пароль/аутентификация), bandwidth (upload/download для congestion control — BBR/Brutal), TLS (самоподписанный/Let's Encrypt), obfs (salamander-пароль), а также outbound/ACL для правил. Клиент запускает локальный HTTP/SOCKS5 прокси (например, 127.0.0.1:1080) и поддерживает локальный HTTP/SOCKS5/TUN-прокси (TUN-режим настраивается по документации; в v2 также есть TUN через sing-box/клиенты).",
+  "Hysteria бесплатен (MIT), работает на Windows 7–11 x64/x86 (hysteria-windows-amd64.exe), Linux, macOS. Используйте легальные серверы/подписки и соблюдайте законодательство. В условиях плохого/замедленного интернета работает лучше классических TCP-протоколов за счёт QUIC и управления полосой; требует собственного VPS с публичным UDP-портом и домена/сертификата для полноценной работы."
+ ],
+ "g": [
+  "Подготовьте VPS с публичным IP и установите на него Hysteria (бинарник hysteria-linux-amd64 + конфиг server.yaml).",
+  "Создайте server.yaml: listen: :443, tls (cert/key или acme), auth (userpass/plain с паролем), bandwidth (up/down), obfs.type: salamander с паролем, masquerade (опционально).",
+  "Откройте UDP-порт 443 на VPS и запустите: hysteria server -c server.yaml (как службу systemd).",
+  "На Windows скачайте hysteria-windows-amd64.exe со страницы релизов GitHub (HyNetworks/hysteria) и создайте client.yaml: server: ВАШ_IP:443, auth: пароль, tls (sni/insecure/ca), obfs: salamander, socks5/http listen: 127.0.0.1:1080, bandwidth up/down.",
+  "Запустите: hysteria.exe client -c client.yaml — локальный прокси на 127.0.0.1:1080.",
+  "Проверьте: curl.exe -x socks5h://127.0.0.1:1080 https://api.ipify.org (должен показать IP VPS); настройте приложение/систему на этот прокси.",
+  "Для диагностики добавьте в client.yaml параметр loglevel: debug и смотрите консоль; при ошибках TLS проверьте SNI/сертификат."
+ ],
+ "es": "Hysteria: a fast QUIC-based proxy protocol for bypassing blocks and speeding up networks",
+ "ef": [
+  "Hysteria (HyNetworks/hysteria) is a free open-source proxy tool (Go) built on QUIC/UDP. It creates an obfuscated tunnel (Salamander) resilient to packet loss and throttling, supports fast UDP transfer and HTTP/SOCKS5 proxy and TCP/UDP forwarding modes.",
+  "It consists of a client (hysteria.exe client/server modes) and a server (on a VPS). YAML config: server (address, auth), bandwidth (upload/download for BBR/Brutal congestion control), TLS (self-signed/Let's Encrypt), obfs (salamander) and outbound/ACL rules. The client exposes a local HTTP/SOCKS5 proxy (e.g. 127.0.0.1:1080).",
+  "Hysteria is free (MIT), runs on Windows 7–11 x64/x86 (hysteria-windows-amd64.exe), Linux, macOS. Use legal servers/subscriptions; obey laws. It beats TCP protocols on poor/throttled links thanks to QUIC and bandwidth control; needs your own VPS with a public UDP port and a domain/cert for full use."
+ ],
+ "eg": [
+  "Prepare a VPS with a public IP and install Hysteria (hysteria-linux-amd64 + server.yaml).",
+  "Create server.yaml: listen: :443, tls (cert/key or acme), auth (password), bandwidth (up/down), obfs.type: salamander with a password, optional masquerade.",
+  "Open UDP 443 on the VPS and run: hysteria server -c server.yaml (as a systemd service).",
+  "On Windows download hysteria-windows-amd64.exe from GitHub releases (HyNetworks/hysteria) and create client.yaml: server: VPS_IP:443, auth: password, tls (sni/insecure/ca), obfs: salamander, socks5/http listen: 127.0.0.1:1080, bandwidth up/down.",
+  "Run: hysteria.exe client -c client.yaml — local proxy at 127.0.0.1:1080.",
+  "Test: curl.exe -x socks5h://127.0.0.1:1080 https://api.ipify.org (shows the VPS IP); point your app/system at the proxy.",
+  "For debugging set loglevel: debug in client.yaml; on TLS errors check SNI/certificate."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11 (клиент), сервер на Linux/VPS",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "32 МБ",
+  "disk": "20 МБ свободного места",
+  "extra": "Собственный сервер/VPS с публичным UDP-портом (443) для сервера; домен/сертификат (или self-signed); интернет; соблюдайте законодательство; не требует установки",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "32 MB",
+  "diskEn": "20 MB free space",
+  "extraEn": "Your own server/VPS with a public UDP port (443); domain/certificate (or self-signed); internet; obey laws; no installer"
+ },
+ "shot": {"action": "keep"}
+},
+"342": {
+ "s": "RustyFiles: быстрый файловый менеджер на Rust с вкладками, двумя панелями и архивами",
+ "f": [
+  "RustyFiles (gelenmedya/rustyfiles) — бесплатный файловый менеджер на Rust для Windows/Linux/macOS. Он сочетает вкладки, двухпанельный режим (как в Total Commander), быстрый просмотр (Quick Look/пробел), работу с архивами как с папками (zip/7z/tar распаковка и просмотр), операции с файлами (копирование/перемещение/удаление, переименование) и навигацию с клавиатуры.",
+  "Интерфейс напоминает современные «проводники» (например, macOS Finder/Windows 11): боковая панель дисков/закладок, сортировка, фильтры, поиск, предпросмотр изображений/текста, контекстное меню и тёмная тема. Благодаря нативному Rust-рендеру приложение стартует быстро и потребляет мало памяти.",
+  "RustyFiles бесплатен (MIT/Apache — см. лицензию репозитория), работает на Windows 10/11 x64 (установщик/exe). Полезен пользователям, которым нужны вкладки + две панели + архивы «как папки» без тяжёлых коммандеров: удобная работа с большими папками дистрибутивов/прошивок, быстрая навигация и предпросмотр."
+ ],
+ "g": [
+  "Скачайте rustyfiles-win-Setup.exe (v1.3.4) со страницы релизов GitHub (gelenmedya/rustyfiles) и установите.",
+  "Запустите приложение; откройте нужную папку через боковую панель или адресную строку (Ctrl+L).",
+  "Откройте несколько вкладок: Ctrl+T (новая вкладка) и переключайтесь Ctrl+Tab/кликом.",
+  "Включите двухпанельный режим (кнопка/горячая клавиша Split/F3 в настройках) — перетаскивайте файлы между панелями.",
+  "Нажмите Пробел/Quick Look на файле — предпросмотр (изображение, текст, PDF и т.п.).",
+  "Откройте архив (.zip/.7z/.tar) — содержимое покажется как папка; распакуйте (Extract) во вторую панель.",
+  "Настройте тему и сочетания клавиш в настройках; для операций с правами администратора запустите от администратора."
+ ],
+ "es": "RustyFiles: fast Rust file manager with tabs, dual panes and archives",
+ "ef": [
+  "RustyFiles (gelenmedya/rustyfiles) is a free Rust file manager for Windows/Linux/macOS. It combines tabs, dual-pane mode (like Total Commander), Quick Look preview (Space), archives as folders (browse/extract zip/7z/tar), file operations (copy/move/delete/rename) and keyboard navigation.",
+  "The UI resembles modern explorers (macOS Finder/Windows 11): drive/bookmark sidebar, sorting, filters, search, image/text preview, context menu and dark theme. Native Rust rendering makes it start fast and use little RAM.",
+  "RustyFiles is free, runs on Windows 10/11 x64. Useful for users who want tabs + dual panes + archives-as-folders without heavy commanders: working with big folders of installers/firmware, fast navigation and preview."
+ ],
+ "eg": [
+  "Download rustyfiles-win-Setup.exe (v1.3.4) from GitHub releases (gelenmedya/rustyfiles) and install it.",
+  "Launch it and open a folder via the sidebar or location bar (Ctrl+L).",
+  "Open several tabs: Ctrl+T, switch with Ctrl+Tab/click.",
+  "Enable dual-pane mode (Split button/hotkey) — drag files between panes.",
+  "Press Space/Quick Look on a file for a preview (image, text, PDF etc.).",
+  "Open an archive (.zip/.7z/.tar) as a folder and Extract it to the second pane.",
+  "Tune theme and hotkeys in settings; run as administrator for privileged operations."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также Linux/macOS)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "128 МБ",
+  "disk": "50 МБ свободного места",
+  "extra": "Нативный GUI (Rust, без Electron); права администратора для системных папок (опционально); интернет не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "128 MB",
+  "diskEn": "50 MB free space",
+  "extraEn": "Native GUI (Rust, no Electron); admin rights for system folders (optional); no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"343": {
+ "s": "Tiny11 Builder: скрипт для создания облегчённых образов Windows 11",
+ "f": [
+  "Tiny11 Builder (ntdevlabs/tiny11builder) — бесплатный набор PowerShell-скриптов, который создаёт облегчённый образ Windows 11 из официального ISO: удаляет предустановленное «лишнее» ПО (Bing/News, Teams, Xbox-приложения, Clipchamp, Solitaire и др.), отключает некоторые службы/задачи и ненужные компоненты, а также обходит проверки TPM/Secure Boot/учётной записи Microsoft при создании образа.",
+  "Доступны варианты tiny11maker.ps1 (с обслуживанием — позволяет добавлять обновления/языки/настройки через DISM) и tiny11coremaker.ps1 (быстрый, урезанный образ для тестов). Скрипт работает с установочным ISO (распакованным) и создаёт новый ISO с помощью oscdimg из Windows ADK (или встроенных инструментов на Windows 11).",
+  "Tiny11 Builder бесплатен (MIT), работает на Windows 10/11 (PowerShell от администратора, до 20 ГБ свободного места). Полезен для создания лёгких образов под слабое железо/виртуальные машины, чистых установок для мастерской и тестовых стендов; не для продакшена на чужих машинах — лицензия Windows сохраняется, а настройки безопасности ослабляются, поэтому используйте на свой риск и только с официальным ISO."
+ ],
+ "g": [
+  "Скачайте официальный ISO Windows 11 с сайта Microsoft и смонтируйте/подключите его (двойной щелчок по ISO → диск с буквой, например F:).",
+  "Скачайте репозиторий Tiny11 Builder (Code → Download ZIP с GitHub ntdevlabs/tiny11builder) и распакуйте в папку (например, C:\\tiny11).",
+  "Откройте PowerShell от имени администратора в папке и разрешите скрипты: Set-ExecutionPolicy Bypass -Scope Process -Force.",
+  "Укажите букву смонтированного ISO в скрипте (переменная $ISO в начале) или передайте путь (см. README).",
+  "Запустите: .\\tiny11maker.ps1 (или tiny11coremaker.ps1 для быстрого варианта); выберите редакцию образа (Pro/Home).",
+  "Дождитесь завершения — в папке появится tiny11.iso (размер меньше оригинала); создайте загрузочную флешку (Rufus, GPT/UEFI).",
+  "Установите Windows на тестовую машину/ВМ и проверьте нужные компоненты; при необходимости верните пропущенные функции (dism/ADD) или используйте обычный ISO."
+ ],
+ "es": "Tiny11 Builder: script to create trimmed Windows 11 images",
+ "ef": [
+  "Tiny11 Builder (ntdevlabs/tiny11builder) is a free set of PowerShell scripts creating a lightweight Windows 11 image from the official ISO: it removes preinstalled bloat (Bing/News, Teams, Xbox apps, Clipchamp, Solitaire etc.), disables some services/tasks/components and bypasses TPM/Secure Boot/Microsoft account checks when building the image.",
+  "Variants: tiny11maker.ps1 (serviceable — adds updates/languages/settings via DISM) and tiny11coremaker.ps1 (fast trimmed image for testing). The script works on a mounted/extracted ISO and builds a new ISO with oscdimg from Windows ADK (or built-in tools on Windows 11).",
+  "Tiny11 Builder is free (MIT), runs on Windows 10/11 (admin PowerShell, up to 20 GB free). Useful for lightweight images on weak hardware/VMs, clean workshop installs and test benches; not for third-party production — the Windows licence stays, security settings are relaxed, so use at your own risk with an official ISO only."
+ ],
+ "eg": [
+  "Download the official Windows 11 ISO from Microsoft and mount it (double-click → a drive letter, e.g. F:).",
+  "Download the Tiny11 Builder repo (Code → Download ZIP from GitHub ntdevlabs/tiny11builder) and unpack it (e.g. C:\\tiny11).",
+  "Open PowerShell as administrator in the folder and allow scripts: Set-ExecutionPolicy Bypass -Scope Process -Force.",
+  "Set the mounted ISO letter ($ISO variable at the top) or pass the path (see README).",
+  "Run: .\\tiny11maker.ps1 (or tiny11coremaker.ps1 for the fast build); pick the image edition (Pro/Home).",
+  "Wait — tiny11.iso appears (smaller than the original); make a bootable USB (Rufus, GPT/UEFI).",
+  "Install on a test PC/VM and verify components; add back needed features with DISM or use the normal ISO."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (скрипт-хост); целевой образ — Windows 11",
+  "bit": "x64",
+  "cpu": "4-ядерный 2 ГГц+ (обработка образа DISM)",
+  "ram": "8 ГБ (рекомендуется)",
+  "disk": "20–25 ГБ свободного места (ISO + распакованный образ + новый ISO)",
+  "extra": "PowerShell 5.1+ от администратора; официальный ISO Windows 11; oscdimg из Windows ADK (или встроенные средства Windows 11); Rufus для записи флешки",
+  "cpuEn": "Quad-core 2 GHz+ (DISM image processing)",
+  "ramEn": "8 GB (recommended)",
+  "diskEn": "20–25 GB free space (ISO + extracted image + new ISO)",
+  "extraEn": "PowerShell 5.1+ as administrator; official Windows 11 ISO; oscdimg from Windows ADK (or Win11 built-in tools); Rufus for the USB"
+ },
+ "shot": {"action": "keep"}
+},
+"344": {
+ "s": "Mimikatz 2.2.0: инструмент для тестирования безопасности учётных данных Windows (только для аудита)",
+ "f": [
+  "Mimikatz (gentilkiwi) — бесплатный инструмент с открытым кодом для исследования и аудита безопасности Windows: проверки защищённости учётных данных (LSASS, дампы памяти, DPAPI, Kerberos-билеты, SAM, кэш домена, сертификаты/карты) и демонстрации того, какие секреты доступны на конкретной машине при наличии прав администратора.",
+  "Это профессиональный инструмент специалистов по информационной безопасности (пентесты, форензика, проверка последствий компрометации): модули sekurlsa (пароли/хеши/билеты в LSASS), lsadump (SAM/LSA secrets/DC), dpapi, kerberos, crypto, process/token, а также множество отладочных возможностей. Проект развивается с 2007 года и давно является эталоном для тестирования защит (Credential Guard, LSA Protection, ограничение прав).",
+  "Mimikatz бесплатен (MIT/Apache-2.0 — см. репозиторий), работает на Windows 7–11 x64/x86 (архив с mimikatz.exe). ВАЖНО: запускайте ТОЛЬКО на своих системах/в рамках официального теста с письменным разрешением. На рабочем ПК антивирус и EDR обоснованно считают его подозрительным; без admin-прав большинство функций не работает. Используйте результаты для усиления защиты (отключение WDigest, Credential Guard, уменьшение привилегий), а не для несанкционированного доступа."
+ ],
+ "g": [
+  "Используйте только на собственных тестовых машинах/в рамках легального пентеста с разрешением. Скачайте релиз mimikatz*.zip со страницы GitHub (gentilkiwi/mimikatz) и распакуйте в изолированную ВМ.",
+  "На время аудита исключите папку из проверки антивируса (или работайте в изолированной лаборатории, где средство разрешено).",
+  "Откройте консоль от имени администратора в папке с mimikatz.exe (x64).",
+  "Запустите mimikatz.exe и проверьте привилегию: команда privilege::debug — должно быть «Privilege '20' OK» (иначе отладка недоступна).",
+  "Для проверки утечки паролей в памяти: sekurlsa::logonpasswords (только на тестовом стенде!) — покажет, что доступно злоумышленнику без Credential Guard/LSA Protection.",
+  "Для проверки SAM/локальных секретов: lsadump::sam (нужны SYSTEM-права; можно через sekurlsa/psexec); для DPAPI — dpapi::... (см. справку модулей: sekurlsa::help).",
+  "Задокументируйте результаты и отключите уязвимые настройки (RunAsPPL, Credential Guard, WDigest UseLogonCredential=0, LAPS). Удалите инструмент и изоляцию после теста."
+ ],
+ "es": "Mimikatz 2.2.0: Windows credential security testing tool (for audits only)",
+ "ef": [
+  "Mimikatz (gentilkiwi) is a free open-source tool for Windows security research and auditing: testing credential protection (LSASS, memory dumps, DPAPI, Kerberos tickets, SAM, domain cache, certificates/smart cards) and showing what secrets are exposed on a given machine with admin rights.",
+  "A professional tool for security specialists (pentests, forensics, breach assessment): modules sekurlsa (passwords/hashes/tickets in LSASS), lsadump (SAM/LSA secrets/DC), dpapi, kerberos, crypto, process/token and debugging features. It is the reference for testing defences (Credential Guard, LSA Protection, privilege restrictions).",
+  "Mimikatz is free, runs on Windows 7–11 x64/x86 (mimikatz.exe archive). IMPORTANT: run ONLY on your own systems or an authorised test with written permission. Antivirus/EDR legitimately flag it; most features need admin rights. Use findings to harden security (WDigest off, Credential Guard, least privilege), never for unauthorised access."
+ ],
+ "eg": [
+  "Use only on your own test machines or an authorised pentest. Download mimikatz*.zip from GitHub (gentilkiwi/mimikatz) and unpack it into an isolated VM.",
+  "During the audit exclude the folder from antivirus or work in an isolated lab where it is allowed.",
+  "Open an elevated console in the mimikatz.exe (x64) folder.",
+  "Start mimikatz.exe and check privilege: privilege::debug — expect «Privilege '20' OK».",
+  "To test memory credential exposure: sekurlsa::logonpasswords (test bench only!) — shows what an attacker gets without Credential Guard/LSA Protection.",
+  "For SAM/local secrets: lsadump::sam (SYSTEM rights needed); DPAPI: dpapi::... (see module help: sekurlsa::help).",
+  "Document findings and harden (RunAsPPL, Credential Guard, WDigest UseLogonCredential=0, LAPS). Remove the tool and isolation after testing."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11 (только тестовые/собственные системы)",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ",
+  "disk": "10 МБ свободного места",
+  "extra": "Права администратора (SYSTEM для lsadump); отключение/исключение антивируса на тестовом стенде; изолированная ВМ; письменное разрешение на пентест; не требует установки",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB",
+  "diskEn": "10 MB free space",
+  "extraEn": "Administrator rights (SYSTEM for lsadump); AV exclusion on the test bench; isolated VM; written pentest authorisation; no installer"
+ },
+ "shot": {"action": "keep"}
+},
+"345": {
+ "s": "TranslucentTB: прозрачная панель задач Windows 10/11 с тонкой настройкой",
+ "f": [
+  "TranslucentTB (TranslucentTB/TranslucentTB) — бесплатная утилита для Windows 10/11, делающая панель задач прозрачной, размытой (acrylic/blur) или окрашенной. Она настраивает панель по состояниям: обычное окно, окно на весь экран, меню «Пуск» открыто, максимизированное окно, окно UWP — для каждого можно задать свой стиль (Clear/Normal/Blur/Acrylic) и цвет (включая акцентный).",
+  "Утилита работает через недокументированные API панели задач (SetWindowCompositionAttribute) и лёгкий фоновый процесс (≈3 МБ RAM), поддерживает автозапуск, динамический режим (Dynamic — прозрачная при максимизации), запуск в трее, настройки в JSON-файле (settings.json) и горячие клавиши/командную строку для смены режима.",
+  "TranslucentTB бесплатен (GPL-3.0), работает на Windows 10 (1809+) и Windows 11 (часть функций на 11 ограничена/изменена из-за новой панели задач), x64/x86. Полезен для эстетичного рабочего стола, экономии места и единообразия при работе в тёмной теме; при обновлении Windows проверяйте совместимость и обновляйте утилиту."
+ ],
+ "g": [
+  "Установите TranslucentTB из Microsoft Store («TranslucentTB») или скачайте установщик с GitHub (TranslucentTB/TranslucentTB) и установите.",
+  "Запустите утилиту — она появится в системном трее (значок рядом с часами).",
+  "Правый клик по значку → «Desktop»: выберите режим панели на рабочем столе (Clear/Normal/Blur/Acrylic).",
+  "Настройте остальные состояния: «Maximised window», «Start opened», «Fullscreen apps» (например, Disabled для полного экрана).",
+  "Задайте цвет и прозрачность: «Colour» (акцент или свой цвет) и «Tint» (оттенок).",
+  "Включите автозапуск: правый клик → «Autostart»; проверьте «Dynamic mode» для автоматической смены стиля.",
+  "Для тонкой настройки откройте файл settings.json (правый клик → «Open setting file») и измените значения; перезапустите TranslucentTB (выход → запуск)."
+ ],
+ "es": "TranslucentTB: transparent Windows 10/11 taskbar with fine tuning",
+ "ef": [
+  "TranslucentTB (TranslucentTB/TranslucentTB) is a free tool for Windows 10/11 that makes the taskbar transparent, blurred (acrylic/blur) or coloured. Styles are set per state: desktop, maximised window, Start open, fullscreen apps, UWP — each with its own mode (Clear/Normal/Blur/Acrylic) and colour (including accent).",
+  "It uses undocumented taskbar APIs (SetWindowCompositionAttribute) and a tiny background process (~3 MB RAM), supports autostart, Dynamic mode (transparent when maximised), tray, JSON settings.json and hotkeys/CLI for mode switching.",
+  "TranslucentTB is free (GPL-3.0), runs on Windows 10 (1809+) and Windows 11 (some features differ on the new taskbar), x64/x86. Useful for a tidy desktop and consistent dark theme; check compatibility after Windows updates."
+ ],
+ "eg": [
+  "Install TranslucentTB from Microsoft Store or download the installer from GitHub (TranslucentTB/TranslucentTB).",
+  "Launch it — a tray icon appears next to the clock.",
+  "Right-click the icon → Desktop: choose the desktop taskbar mode (Clear/Normal/Blur/Acrylic).",
+  "Configure other states: Maximised window, Start opened, Fullscreen apps (e.g. Disabled for fullscreen).",
+  "Set colour/tint: Colour (accent or custom) and Tint.",
+  "Enable autostart: right-click → Autostart; try Dynamic mode.",
+  "For fine tuning open settings.json (right-click → Open setting file) and edit; restart TranslucentTB."
+ ],
+ "spec": {
+  "os": "Windows 10 (1809+) / Windows 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "32 МБ (≈3 МБ в фоне)",
+  "disk": "15 МБ свободного места",
+  "extra": "Windows 10/11 (в Windows 11 часть функций панели задач ограничена); права пользователя; Microsoft Store или установщик с GitHub; не требует перезагрузки",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "32 MB (~3 MB in background)",
+  "diskEn": "15 MB free space",
+  "extraEn": "Windows 10/11 (some taskbar features are limited on Windows 11); user rights; Microsoft Store or GitHub installer; no reboot needed"
+ },
+ "shot": {"action": "keep"}
+}
+}

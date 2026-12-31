@@ -1,0 +1,44 @@
+<h2>What to prepare before installing</h2>
+<table>
+<tr><th>Item</th><th>Minimum</th><th>Why</th></tr>
+<tr><td>Windows</td><td>10/11 x64 Pro</td><td>ISTA services fail to start more often on Home editions</td></tr>
+<tr><td>RAM</td><td>8 GB</td><td>ISTA+ keeps the PSdZData database in memory</td></tr>
+<tr><td>Free space on C:</td><td>300 GB (diagnostics) / 450 GB (full)</td><td>the installer unpacks temp files to C: only</td></tr>
+<tr><td>7-Zip</td><td>current version</td><td>other archivers corrupt the multi-volume PSdZData archives</td></tr>
+<tr><td>Prerequisites</td><td>.NET, VCRedist x86 and x64, Java — from the Windows folder of the distribution</td><td>without them ISTAGUI.exe silently refuses to start</td></tr>
+<tr><td>Adapter</td><td>ENET (F/G-series), K+DCAN (E-series), ICOM</td><td>the connection type is switched by a utility in the tool folder</td></tr>
+</table>
+<div class="warn"><b>Installing over an old ISTA?</b> Remove the previous version completely first: folders <code>C:\Program Files\BMW</code>, <code>C:\ProgramData\BMW</code>, <code>C:\EC-APPS\ISTA</code>, <code>C:\ISTA</code>, <code>C:\Users\&lt;name&gt;\AppData\Roaming\ISTA</code> and registry branches <code>HKLM\SOFTWARE\WOW6432Node\BMW</code>, <code>HKLM\SOFTWARE\WOW6432Node\BMWGroup</code>, <code>HKLM\SOFTWARE\BMW</code>, <code>HKLM\SOFTWARE\BMWGroup</code>. Two ISTA copies side by side mean a lost licence and database init errors.</div>
+<h2>Installation step by step</h2>
+<div class="gsteps">
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">1</span><b>Unpack the distribution and install the components from the Windows folder</b></div>
+<p>Unpack the ISTA archive with 7-Zip to a short path without Cyrillic or spaces: <code>C:\EC-APPS</code> (portable 4.57.x builds). For 4.6x builds run <code>BMW ISTA+ Standalone.exe</code> — it deploys ISTA to <code>C:\Program Files\BMW\ISPI\TRIC\ISTA</code>. First install all .NET and VCRedist x86/x64 packages from the <code>Windows</code> folder of the distribution. The install itself takes up to 2–3 hours, do not interrupt it.</p></div>
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">2</span><b>Add the ISTA folder to Windows Defender exclusions</b></div>
+<p>Right after installation add <code>C:\Program Files\BMW</code> (or <code>C:\EC-APPS</code>) to Windows Defender exclusions, otherwise it deletes DLLs from the Testmodule folder on first launch. At this point ISTA already works in diagnostics mode — PSdZData Lite is not needed for that.</p></div>
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">3</span><b>Full version: unpack PSdZData full into the data_swi folder</b></div>
+<p>For programming, unpack the PSdZData archive (volumes .001, .002… strictly in order, via 7-Zip) into <code>C:\Program Files\BMW\ISPI\TRIC\ISTA\PSdZ\data_swi</code>, or into <code>C:\EC-APPS\ISTA\PSdZ\data_swi</code> for portable 4.57.x. The PSdZData version must match the ISTA version: check the table in the <a href="bmw-psdzdata-esys-ista-compat.html">PSdZData and I-Step compatibility guide</a>.</p></div>
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">4</span><b>Database on another drive: symbolic link with mklink</b></div>
+<p>Few people have 450 GB free on C:. Put the database wherever convenient and link it to ISTA from an administrator command prompt:</p>
+<p><code>mklink /D "C:\EC-APPS\ISTA\PSdZ\data_swi\psdzdata" "C:\EC-APPS\PSDZ\data"</code></p>
+<p>The first argument is the path ISTA expects, the second is where the database really lives.</p>
+<figure class="gfig"><img src="img/guides/bmw-ista-install/mklink-psdz.jpg" alt="Administrator command prompt: mklink /D command for the psdzdata folder and the confirmation that the symbolic link was created"><figcaption><b>Administrator command prompt:</b> mklink /D links the psdzdata folder inside ISTA to a database stored elsewhere. The “symbolic link created” line confirms success.</figcaption></figure></div>
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">5</span><b>Russian interface: the SQLiteDBs_ru-RU database</b></div>
+<p>Unpack the Russian database archive <code>SQLiteDBs_ru-RU_&lt;version&gt;</code> with file replacement into <code>C:\EC-APPS\ISTA\SQLiteDBs</code> (or <code>C:\Program Files\BMW\ISPI\TRIC\ISTA\SQLiteDBs</code>), start ISTA as administrator and switch the language in Administration → Client settings. The Dealer data tab also shows installation health: brands BMW PKW / MINI / Rolls-Royce and License state: True.</p>
+<figure class="gfig"><img src="img/guides/bmw-ista-install/ista-pack.jpg" alt="ISTA+ 4.57.30: Administration window, Dealer data tab, licence active, brands BMW, MINI, Rolls-Royce"><figcaption><b>ISTA+ 4.57.30, Administration → Dealer data:</b> licence active (License state: True), brands BMW, MINI and Rolls-Royce enabled — this is what a healthy installation looks like.</figcaption></figure></div>
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">6</span><b>K+DCAN: switch the interface and tune the COM port</b></div>
+<p>For E-series with K+DCAN, before starting ISTA open <code>C:\EC-APPS\ISTA\tool</code> and run <code>Switch ICOM-ENET or DCAN (com3)</code>, press any key in the window that opens. Then in Device Manager open “USB Serial Port (COM3)” → Port Settings → Advanced: COM Port Number = COM3, and in BM Options set Latency Timer (msec) = 1. Run the switcher again to return to ICOM/ENET.</p>
+<figure class="gfig"><img src="img/guides/bmw-ista-install/dcan-switch.jpg" alt="Six setup frames: Device Manager, USB Serial Port COM3 properties, Advanced Settings, Latency Timer 1 ms"><figcaption><b>K+DCAN setup frame by frame:</b> Device Manager → USB Serial Port (COM3) properties → Port Settings → Advanced → COM3 and Latency Timer 1 msec → OK. Without latency 1 ms ISTA does not see the adapter.</figcaption></figure></div>
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">7</span><b>Installing to an external drive: bypassing the unpack error</b></div>
+<p>The installer writes temp files to C:. When space runs out it fails with an error naming a path like <code>C:\Users\&lt;name&gt;\AppData\Roaming\BMW Group\BMW Group ISTA 4.61.30.33676</code>. Create an empty <code>BMW Group</code> folder in AppData\Roaming, a target folder on another drive (for example <code>D:\BMW Group</code>) and link them: <code>mklink /D "C:\Users\&lt;name&gt;\AppData\Roaming\BMW Group\BMW Group ISTA 4.61.30.33676" "D:\BMW Group"</code> — take the version number in the folder name strictly from the error text. Then run the installer and pick the external drive.</p>
+<p>Caveat: from an external drive ISTA works with ICOM and ENET but K+DCAN drops out. Fix it by editing the ediabas registry file in <code>&lt;drive&gt;:\BMW\ISPI\TRIC\ISTA\Tools</code>: both parameters <code>BMW.Rheingold.ISTAGUI.BinPathModifications</code> and <code>BMW.Rheingold.ISTAGUI.EdiabasIDESBinPathModifications</code> must point to <code>&lt;letter&gt;:\\BMW\\ISPI\\TRIC\\ISTA\\EdiabasLib</code>.</p></div>
+</div>
+<h2 id="trouble">Common errors and how to fix them</h2>
+<table>
+<tr><th>Symptom</th><th>Cause</th><th>Fix</th></tr>
+<tr><td>Install error naming AppData\Roaming\BMW Group\…</td><td>not enough space on C: for temp files</td><td>mklink the version folder to another drive (step 7)</td></tr>
+<tr><td>ISTA starts and closes immediately</td><td>Defender deleted DLLs from Testmodule</td><td>add exclusions and restore the ABL_GES_AG6100_DEMAND_QUERY DLL from the kit</td></tr>
+<tr><td>“No suitable connection” with K+DCAN</td><td>interface not switched or latency not 1 ms</td><td>Switch ICOM-ENET or DCAN + COM3, Latency Timer 1 (step 6)</td></tr>
+<tr><td>Programming greyed out, no I-Step list</td><td>PSdZData version mismatch or wrong folder</td><td>check the compatibility table and unpack into data_swi</td></tr>
+<tr><td>Interface stays in English</td><td>SQLiteDBs placed in the wrong folder</td><td>path …\ISTA\SQLiteDBs, replace files, run as administrator</td></tr>
+</table>
+<div class="note">Get ISTA+ and ISTA-P distributions from the <a href="../prog/2-bmw-ista-rheingold.html">SOFTBASE catalog</a>. If something will not install following this guide — message us on Telegram <a href="https://t.me/Igorjan29">@Igorjan29</a> and we will sort it out together.</div>

@@ -1,0 +1,354 @@
+{
+"787": {
+ "s": "APT-Hunter: threat hunting по журналам событий Windows — правила для Security/System/Sysmon/PowerShell/Defender/WinRM, Sigma, шкала времени в Excel/CSV, веб-дашборд, локальная LLM; один exe",
+ "f": [
+  "APT-Hunter (ahmedkhlief/APT-Hunter) — бесплатный инструмент с открытым кодом (лицензия в репозитории) для threat hunting: «APT-Hunter is Threat Hunting tool for windows event logs which made by purple teamers to detect the occurrence of APT in the network» — охотник за угрозами, созданный специалистами purple team для выявления следов APT-атак по журналам событий Windows.",
+  "Возможности (по README): наборы правил для разных журналов — Security, System, Sysmon, PowerShell, Defender, WinRM, Scheduled Tasks, Terminal Services и др. (типы определяются автоматически); многопроцессорная обработка больших EVTX; охота по строкам, регулярным выражениям и файлам правил, поддержка Sigma; журналы аудита Office 365; временная шкала со значимыми событиями в Excel/CSV (импорт в Timesketch) и отдельные отчёты по логонам, процессам и объектам; встроенный веб-дашборд с фильтрами, графиками, таймлайном инцидента и экспортом IR-отчёта (Markdown/docx); локальная LLM через OpenAI-совместимый сервер (Ollama, LM Studio, llama.cpp) для агентной триажировки — без отправки данных в облако.",
+  "APT-Hunter.exe (V4.0, 39,3 МБ, Windows 10/11 x64) — один исполняемый файл без установки. Для анализа защищённых журналов (Security и др.) нужны права администратора; на больших объёмах EVTX рекомендуется 8+ ГБ ОЗУ; интернет не требуется, кроме загрузки локальной модели LLM; для максимальной пользы работайте с копиями журналов, а результаты сохраняйте в отдельную папку; интерфейс и отчёты английские."
+ ],
+ "g": [
+  "Скачайте APT-Hunter.exe со страницы релизов GitHub (ahmedkhlief/APT-Hunter) в отдельную папку.",
+  "Соберите EVTX-журналы с исследуемых машин (копиями) и положите их в рабочую папку.",
+  "Запустите APT-Hunter.exe от имени администратора (для чтения защищённых журналов) и укажите папку или файлы.",
+  "Дождитесь обработки: инструмент сам определит типы журналов и применит правила; на больших объёмах закройте лишние программы.",
+  "Откройте веб-дашборд и просмотрите фильтры, графики, таймлайн инцидента; экспортируйте отчёт (Markdown/docx).",
+  "При желании включите локальную LLM (Ollama, LM Studio, llama.cpp с OpenAI-совместимым API) для агентной триажировки — данные не покидают ПК.",
+  "Для дополнительного анализа используйте экспорт шкалы времени в Excel/CSV или импорт в Timesketch."
+ ],
+ "es": "APT-Hunter: threat hunting over Windows event logs — rules for Security/System/Sysmon/PowerShell/Defender/WinRM, Sigma, timeline in Excel/CSV, web dashboard, local LLM; single exe",
+ "ef": [
+  "APT-Hunter (ahmedkhlief/APT-Hunter) is a free open-source (licence in repo) threat hunting tool: APT-Hunter is Threat Hunting tool for windows event logs which made by purple teamers to detect the occurrence of APT in the network — a hunter built by purple teamers to spot APT attack traces in Windows event logs.",
+  "Features (per README): rule sets for different logs — Security, System, Sysmon, PowerShell, Defender, WinRM, Scheduled Tasks, Terminal Services and more (types are auto-detected); multiprocessed processing of large EVTX sets; hunting by strings, regular expressions and rule files, with Sigma support; Office 365 audit logs; a timeline of significant events in Excel/CSV (Timesketch import) plus separate reports for logons, processes and objects; a built-in web dashboard with filters, charts, incident timeline and IR report export (Markdown/docx); a local LLM via an OpenAI-compatible server (Ollama, LM Studio, llama.cpp) for agentic triage without sending data to the cloud.",
+  "APT-Hunter.exe (V4.0, 39.3 MB, Windows 10/11 x64) is a single executable, no install. Analysing protected logs (Security etc.) needs admin rights; 8+ GB RAM is recommended for large EVTX volumes; internet is not required except to download a local LLM; work on copies of logs and keep results in a separate folder; English UI and reports."
+ ],
+ "eg": [
+  "Download APT-Hunter.exe from the GitHub releases page (ahmedkhlief/APT-Hunter) into a separate folder.",
+  "Collect EVTX logs from the machines under investigation (as copies) and put them in a working folder.",
+  "Run APT-Hunter.exe as administrator (to read protected logs) and point it at the folder or files.",
+  "Wait for processing: the tool auto-detects log types and applies the rules; close other apps on large volumes.",
+  "Open the web dashboard and review filters, charts and the incident timeline; export the report (Markdown/docx).",
+  "Optionally point it at a local LLM (Ollama, LM Studio, llama.cpp with an OpenAI-compatible API) for agentic triage, data stays on the PC.",
+  "For further analysis use the Excel/CSV timeline export or import it into Timesketch."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "4+ ядра (многопоточный анализ)",
+  "ram": "4 ГБ (рекомендуется 8 ГБ для больших журналов)",
+  "disk": "500 МБ + место под журналы и отчёты",
+  "extra": "Права администратора для защищённых журналов; EVTX-журналы; интернет не требуется (кроме загрузки локальной LLM); интерфейс и отчёты английские",
+  "cpuEn": "4+ cores (multithreaded analysis)",
+  "ramEn": "4 GB (8 GB recommended for large logs)",
+  "diskEn": "500 MB + room for logs and reports",
+  "extraEn": "Admin rights for protected logs; EVTX logs; no internet needed (except to download a local LLM); English UI and reports"
+ },
+ "shot": {"action": "keep"}
+},
+"788": {
+ "s": "RustCord: нативный клиент Discord на Rust (egui, D3D/OpenGL) без Electron — лёгкий (~50 МБ ОЗУ), голос/видео/Go Live, мод-система Rencord, темы; неофициальный, PolyForm Noncommercial",
+ "f": [
+  "RustCord (VRonGitHub/RustCord) — неофициальный клиент Discord с открытым кодом (лицензия PolyForm Noncommercial): «A native lightweight, blazingly fast, feature-rich Discord client written in Rust» — один из самых лёгких нативных клиентов Discord: интерфейс на egui с рендерингом через Direct3D/OpenGL, без Electron и Chromium.",
+  "Возможности (по README): около 50 МБ ОЗУ в простое и менее 1% CPU, быстрый запуск, загрузка сообществ (community servers) примерно за 0,3 с; привычная раскладка как в Discord, градиентные Nitro-темы; голос, видео и Go Live, шумоподавление, камера, демонстрация экрана 60 fps, саундборд; система модов Rencord (порты плагинов Vencord, темы Vencord/BetterDiscord); нет телеметрии, токен хранится в хранилище учётных данных ОС.",
+  "ВАЖНО: RustCord неофициальный — Discord может приостановить аккаунт за использование стороннего клиента, поэтому применяйте на свой риск. Установщик RustCordSetup-0.4.60.exe (0.4.60, 77,1 МБ, Windows 10/11 x64; права администратора для установки); есть установка через Scoop; Linux и macOS — экспериментально; для сборки нужен Rust 1.98+; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте RustCordSetup-0.4.60.exe со страницы релизов GitHub (VRonGitHub/RustCord) и установите (права администратора).",
+  "Учтите предупреждение: неофициальный клиент — возможна приостановка аккаунта Discord; используйте на свой риск.",
+  "Запустите RustCord и войдите в аккаунт Discord (токен сохраняется в хранилище учётных данных ОС).",
+  "Настройте голос и видео: микрофон, шумоподавление, камера, демонстрация экрана (Go Live), саундборд.",
+  "При желании откройте менеджер модов Rencord и установите плагины или темы Vencord/BetterDiscord (по README).",
+  "Проверьте потребление памяти и CPU в диспетчере задач; обновляйтесь через страницы релизов."
+ ],
+ "es": "RustCord: a native Rust Discord client (egui, D3D/OpenGL) without Electron — light (~50 MB RAM), voice/video/Go Live, Rencord mod system, themes; unofficial, PolyForm Noncommercial",
+ "ef": [
+  "RustCord (VRonGitHub/RustCord) is an unofficial open-source (PolyForm Noncommercial licence) Discord client: A native lightweight, blazingly fast, feature-rich Discord client written in Rust — one of the lightest native Discord clients: an egui interface rendered via Direct3D/OpenGL, with no Electron or Chromium.",
+  "Features (per README): about 50 MB RAM idle and under 1% CPU, fast start-up, community servers load in roughly 0.3 s; the familiar Discord layout, gradient Nitro themes; voice, video and Go Live, noise suppression, camera, 60 fps screen share, soundboard; the Rencord mod system (ports of Vencord plugins, Vencord/BetterDiscord themes); no telemetry, the token is stored in the OS credential store.",
+  "NOTE: RustCord is unofficial — Discord may suspend your account for using a third-party client, so use it at your own risk. Installer RustCordSetup-0.4.60.exe (0.4.60, 77.1 MB, Windows 10/11 x64; admin rights for the installer); a Scoop package is available; Linux and macOS are experimental; building from source needs Rust 1.98+; English UI."
+ ],
+ "eg": [
+  "Download RustCordSetup-0.4.60.exe from the GitHub releases page (VRonGitHub/RustCord) and install (admin rights).",
+  "Read the warning: an unofficial client means your Discord account may be suspended; use at your own risk.",
+  "Launch RustCord and sign in to your Discord account (the token is stored in the OS credential store).",
+  "Configure voice and video: microphone, noise suppression, camera, screen share (Go Live), soundboard.",
+  "If you like, open the Rencord mod manager and install Vencord/BetterDiscord plugins or themes (per README).",
+  "Check memory and CPU use in Task Manager; update via the releases page."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый (2+ ядра)",
+  "ram": "1 ГБ (в простое потребляет около 50 МБ)",
+  "disk": "200 МБ свободного места",
+  "extra": "Аккаунт Discord; права администратора для установки; интернет; неофициальный клиент — риск приостановки аккаунта; интерфейс английский",
+  "cpuEn": "Any x86-compatible (2+ cores)",
+  "ramEn": "1 GB (about 50 MB used idle)",
+  "diskEn": "200 MB free space",
+  "extraEn": "A Discord account; admin rights for the installer; internet; unofficial client — risk of account suspension; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"789": {
+ "s": "DiskSpd: генератор нагрузки Microsoft для тестирования производительности дисков и СХД — IOPS, задержка, пропускная способность; CLI, 2.3; MIT",
+ "f": [
+  "DiskSpd (microsoft/diskspd) — бесплатная утилита Microsoft с открытым кодом (MIT): «A robust compositional workload generator for Windows, Windows Server and Nano Server» — генератор синтетических нагрузок для измерения производительности дисков, томов, файлов, CSV, SMB/NFS и других компонентов хранения: IOPS, задержка, пропускная способность.",
+  "Версия 2.3 (03.09.2026) по README: планирование потоков сначала на P-ядрах, затем на E-ядрах (флаг -aup возвращает прежнее поведение); ввод/вывод через IoRing -u[n][p]; зарегистрированные буферы и батчинг; BypassIO -Sy (частичный) и -SY (полный); привязка к топологии -ac, -as, -ap/-aP/-ae/-aE; отчёт по топологии CPU/кэша; раздельная буферизация -bs; глубина очереди завершения -oc. Пример: diskspd.exe -c1G -d60 -w50 -b8K -o32 -t4 -r testfile.dat (файл 1 ГБ, 60 с, 50% запись, блок 8 КБ, очередь 32, 4 потока). Документация — в вики репозитория.",
+  "DiskSpd.ZIP (2.3, 3,44 МБ, Windows 10/11/Server x64) — только командная строка, без установки. ВАЖНО: тесты на сырых дисках/разделах (пути вида \\\\.\\PhysicalDriveN или \\\\.\\D:) разрушают данные — проверяйте параметры; нагрузка на SSD расходует ресурс записи; права администратора нужны для сырых дисков и ETW-трассировки; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте DiskSpd.ZIP со страницы релизов GitHub (microsoft/diskspd) и распакуйте (diskspd.exe, примеры, документация).",
+  "Откройте командную строку от имени администратора в папке DiskSpd.",
+  "Начните с файлового теста: diskspd.exe -c1G -d60 -w50 -b8K -o32 -t4 -r testfile.dat (1 ГБ, 60 с, 50% запись, блок 8 КБ, очередь 32, 4 потока).",
+  "Меняйте параметры под задачу: -b размер блока, -t потоки, -o очередь, -w доля записи, -r случайный или -s последовательный доступ, -d длительность.",
+  "Для сырых дисков указывайте путь вида \\\\.\\PhysicalDriveN или \\\\.\\D: — данные на них будут уничтожены, поэтому перепроверьте всё до запуска.",
+  "Изучите итоговый отчёт: IOPS, МБ/с, средняя и максимальная задержка, 99-й процентиль; сравнивайте конфигурации при одинаковых условиях.",
+  "Для привязки к ядрам и отчёта по топологии CPU/кэша используйте -ac, -as, -ap/-ae (см. справку diskspd -h)."
+ ],
+ "es": "DiskSpd: Microsoft storage performance load generator — IOPS, latency, throughput; CLI, 2.3; MIT",
+ "ef": [
+  "DiskSpd (microsoft/diskspd) is a free open-source (MIT) Microsoft utility: A robust compositional workload generator for Windows, Windows Server and Nano Server — a synthetic load generator for measuring disks, volumes, files, CSV, SMB/NFS and other storage components: IOPS, latency, throughput.",
+  "Version 2.3 (2026-09-03) per README: threads are scheduled on P-cores before E-cores (flag -aup restores the old behaviour); I/O via IoRing -u[n][p]; registered buffers and batching; BypassIO -Sy (partial) and -SY (full); topology affinity -ac, -as, -ap/-aP/-ae/-aE; CPU/cache topology report; separate buffering -bs; completion-port dequeue depth -oc. Example: diskspd.exe -c1G -d60 -w50 -b8K -o32 -t4 -r testfile.dat (1 GB file, 60 s, 50% write, 8 KB blocks, queue 32, 4 threads). Docs live in the repository wiki.",
+  "DiskSpd.ZIP (2.3, 3.44 MB, Windows 10/11/Server x64) is command-line only, no install. NOTE: tests on raw disks or partitions (paths like \\\\.\\PhysicalDriveN or \\\\.\\D:) destroy data — double-check options; SSD load wears the drive; admin rights are needed for raw disks and ETW tracing; English UI."
+ ],
+ "eg": [
+  "Download DiskSpd.ZIP from the GitHub releases page (microsoft/diskspd) and unpack it (diskspd.exe, samples, docs).",
+  "Open a command prompt as administrator in the DiskSpd folder.",
+  "Start with a file test: diskspd.exe -c1G -d60 -w50 -b8K -o32 -t4 -r testfile.dat (1 GB, 60 s, 50% write, 8 KB blocks, queue 32, 4 threads).",
+  "Adjust options to your workload: -b block size, -t threads, -o queue depth, -w write share, -r random or -s sequential access, -d duration.",
+  "For raw disks (a PhysicalDrive path or a drive letter path) remember that data on them will be destroyed, so double-check everything before running.",
+  "Review the final report: IOPS, MB/s, average and maximum latency, 99th percentile; compare configurations under identical conditions.",
+  "For CPU pinning and the CPU/cache topology report use -ac, -as, -ap/-ae (see diskspd -h)."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 / Server (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый (2+ ядра)",
+  "ram": "256 МБ (рекомендуется 512 МБ; плюс буферы/файл)",
+  "disk": "50 МБ + место под тестовый файл (пример: 1 ГБ)",
+  "extra": "Командная строка; права администратора для сырых дисков и ETW; интернет не нужен; сырые диски разрушаются; интерфейс английский",
+  "cpuEn": "Any x86-compatible (2+ cores)",
+  "ramEn": "256 MB (512 MB recommended; plus buffers/file)",
+  "diskEn": "50 MB + room for the test file (1 GB in the example)",
+  "extraEn": "Command line; admin rights for raw disks and ETW; no internet; raw disks get destroyed; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"790": {
+ "s": "WinApp CLI: единый консольный инструмент Microsoft для Windows-разработки — создание/запуск/отладка приложений, Windows SDK, идентичность пакета, MSIX-упаковка и подпись; Public Preview, MIT",
+ "f": [
+  "WinApp CLI (microsoft/winappCli) — бесплатный инструмент Microsoft с открытым кодом (MIT): «A single CLI to create, run, debug, test, and package Windows apps» — единая консольная утилита, которая берёт на себя рутину Windows-разработки: Windows SDK, манифесты, идентичность упакованного приложения, сертификаты, упаковку и подпись MSIX.",
+  "Возможности (по README): работа с WinUI, .NET, Win32, CMake, Electron, Rust; команды winapp new и winapp run — создание проекта и запуск с отладкой с идентичностью упакованного приложения; упаковка MSIX, подпись и подготовка к Microsoft Store; идентичность открывает уведомления, интеграцию с Проводником/панелью задач/Share, обработчики протоколов yourapp://, Local LLM/Text/Image AI, AppExecutionAlias, доступ к камере/микрофону/геолокации, фоновые задачи, ассоциации файлов, задачи автозапуска, app services, чистую установку/удаление и автообновления; JS/TS-биндинги для Electron (winapp init --add-js-bindings).",
+  "WinApp CLI распространяется как winappcli-x64.zip (0.9.0, 129 МБ, Windows 10/11 x64) и в виде пакетов WinGet (winget install Microsoft.winappcli --source winget) и npm (@microsoft/winappcli). Статус — Public Preview, API может меняться; для сборки/подписи может понадобиться Visual Studio Build Tools и сертификат подписи; интернет нужен для загрузки SDK и пакетов; интерфейс английский."
+ ],
+ "g": [
+  "Установите CLI: winget install Microsoft.winappcli --source winget (или скачайте winappcli-x64.zip и добавьте папку в PATH).",
+  "Проверьте установку командой winapp --help (полный список команд — в документации репозитория).",
+  "Создайте проект (winapp new) или откройте существующий WinUI/.NET/Win32/CMake/Electron/Rust-проект.",
+  "Запустите приложение с отладкой: winapp run — CLI подготовит Windows SDK и идентичность пакета.",
+  "Проверьте возможности идентичности: протоколы yourapp://, уведомления, фоновые задачи, ассоциации файлов (по документации).",
+  "Для Electron добавьте JS/TS-биндинги: winapp init --add-js-bindings.",
+  "Упакуйте приложение в MSIX и подпишите для теста или Microsoft Store; обновляйте CLI через WinGet."
+ ],
+ "es": "WinApp CLI: a single Microsoft command-line tool for Windows development — create/run/debug apps, manage Windows SDKs, package identity, MSIX packaging and signing; Public Preview, MIT",
+ "ef": [
+  "WinApp CLI (microsoft/winappCli) is a free open-source (MIT) Microsoft tool: A single CLI to create, run, debug, test, and package Windows apps — one command-line utility that handles Windows development chores: Windows SDKs, manifests, packaged app identity, certificates, MSIX packaging and signing.",
+  "Features (per README): works with WinUI, .NET, Win32, CMake, Electron, Rust; winapp new and winapp run create a project and launch it for debugging with packaged app identity; MSIX packaging, signing and Store-ready output; identity unlocks notifications, Explorer/taskbar/Share integration, yourapp:// protocol handlers, Local LLM/Text/Image AI, AppExecutionAlias, camera/microphone/location, background tasks, file associations, startup tasks, app services, clean install/uninstall and auto-updates; JS/TS bindings for Electron (winapp init --add-js-bindings).",
+  "WinApp CLI ships as winappcli-x64.zip (0.9.0, 129 MB, Windows 10/11 x64) and via WinGet (winget install Microsoft.winappcli --source winget) and npm (@microsoft/winappcli). Status: Public Preview, the API may change; building and signing may need Visual Studio Build Tools and a signing certificate; internet is needed to fetch SDKs and packages; English UI."
+ ],
+ "eg": [
+  "Install the CLI: winget install Microsoft.winappcli --source winget (or download winappcli-x64.zip and add the folder to PATH).",
+  "Verify the install with winapp --help (the full command list is in the repository docs).",
+  "Create a project (winapp new) or open an existing WinUI/.NET/Win32/CMake/Electron/Rust project.",
+  "Launch the app for debugging: winapp run, and the CLI sets up the Windows SDK and package identity.",
+  "Try identity features: yourapp:// protocols, notifications, background tasks, file associations (per docs).",
+  "For Electron add JS/TS bindings: winapp init --add-js-bindings.",
+  "Package the app as MSIX and sign it for testing or the Microsoft Store; keep the CLI updated via WinGet."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый (2+ ядра)",
+  "ram": "2 ГБ (рекомендуется 4 ГБ)",
+  "disk": "1 ГБ свободного места (Windows SDK загружается отдельно)",
+  "extra": "Интернет для загрузки SDK/пакетов; Visual Studio Build Tools для сборки/подписи; Public Preview; интерфейс английский",
+  "cpuEn": "Any x86-compatible (2+ cores)",
+  "ramEn": "2 GB (4 GB recommended)",
+  "diskEn": "1 GB free space (Windows SDKs download separately)",
+  "extraEn": "Internet to fetch SDKs/packages; Visual Studio Build Tools for building/signing; Public Preview; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"791": {
+ "s": "Tidal Media Downloader PRO: загрузка альбомов, треков, видео и плейлистов Tidal с метаданными в выбранном качестве (GUI и CLI tidal-dl); только для личного использования",
+ "f": [
+  "Tidal Media Downloader PRO (yaronzz/Tidal-Media-Downloader-PRO) — бесплатный графический клиент с открытым кодом (лицензия в репозитории) для загрузки музыки и видео из Tidal: «A GUI and M3U8 parser for Tidal» — графический интерфейс (tidal-gui.exe) и консольный инструмент tidal-dl.",
+  "Возможности (по README): загрузка альбомов, треков, видео, плейлистов и альбомов исполнителя; сохранение метаданных (исполнитель, альбом, обложка и т.п.); выбор качества аудио и разрешения видео; консольная версия tidal-dl ставится через pip3 install tidal-dl и подходит для автоматизации; поддержка M3U-плейлистов.",
+  "Tidal Media Downloader PRO распространяется как tidal-gui.exe (1.2.1.10, 21,8 МБ, Windows 10/11 x64; нужен установленный .NET Framework 4.x, который уже есть в системе). ВАЖНО: инструмент предназначен только для личного использования; требуется действующая подписка Tidal (HiFi/HiFi Plus); использование может нарушать условия обслуживания Tidal и привести к приостановке аккаунта, а скачивание защищённого контента — нарушать законы; ответственность на пользователе; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте tidal-gui.exe со страницы релизов GitHub (yaronzz/Tidal-Media-Downloader-PRO) в отдельную папку.",
+  "Запустите tidal-gui.exe (.NET Framework 4.x уже есть в Windows 10/11).",
+  "Авторизуйтесь в аккаунте Tidal по инструкции приложения.",
+  "Вставьте ссылку на альбом, трек, плейлист или видео и выберите папку загрузки.",
+  "Выберите качество аудио или разрешение видео и формат.",
+  "Дождитесь загрузки и проверьте метаданные и файлы в папке; используйте результат только для личного прослушивания."
+ ],
+ "es": "Tidal Media Downloader PRO: download Tidal albums, tracks, videos and playlists with metadata in a chosen quality (GUI and tidal-dl CLI); personal use only",
+ "ef": [
+  "Tidal Media Downloader PRO (yaronzz/Tidal-Media-Downloader-PRO) is a free open-source (licence in repo) GUI client for downloading music and video from Tidal: «A GUI and M3U8 parser for Tidal» — a graphical app (tidal-gui.exe) and the tidal-dl command-line tool.",
+  "Features (per README): download albums, tracks, videos, playlists and artist albums; keep metadata (artist, album, cover etc.); choose audio quality and video resolution; the tidal-dl CLI installs via pip3 install tidal-dl for automation; M3U playlist support.",
+  "Tidal Media Downloader PRO ships as tidal-gui.exe (1.2.1.10, 21.8 MB, Windows 10/11 x64; .NET Framework 4.x is already present). NOTE: the tool is for personal use only; an active Tidal subscription (HiFi/HiFi Plus) is required; use may violate Tidal's Terms of Service and lead to account suspension, and downloading protected content may break the law; you are responsible; English UI."
+ ],
+ "eg": [
+  "Download tidal-gui.exe from the GitHub releases page (yaronzz/Tidal-Media-Downloader-PRO) into a separate folder.",
+  "Run tidal-gui.exe (.NET Framework 4.x is already present in Windows 10/11).",
+  "Sign in to your Tidal account following the instructions in the app.",
+  "Paste a link to an album, track, playlist or video and choose the download folder.",
+  "Choose the audio quality or video resolution and format.",
+  "Wait for the download and check the metadata and files in the folder; use the result for personal listening only."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (рекомендуется 512 МБ)",
+  "disk": "100 МБ + место под загружаемые файлы",
+  "extra": "Аккаунт и подписка Tidal; .NET Framework 4.x (входит в Windows 10/11); интернет; только личное использование; интерфейс английский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (512 MB recommended)",
+  "diskEn": "100 MB + room for downloaded files",
+  "extraEn": "A Tidal account and subscription; .NET Framework 4.x (bundled in Windows 10/11); internet; personal use only; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"792": {
+ "s": "CFnat Windows GUI: графическая оболочка CFnat для подбора и оптимизации IP-адресов Cloudflare (anycast) — пересылка через лучшие адреса; китайский интерфейс, только для учебных и исследовательских целей",
+ "f": [
+  "CFnat Windows GUI (cmliu/CFnat-Windows-GUI) — бесплатная графическая оболочка (лицензия в репозитории) для утилиты CFnat от автора из сообщества: «CFnat is a tool for finding and optimizing Cloudflare IP forwarding» — подбор и оптимизация IP-пересылки Cloudflare, решение нестабильности anycast и поиск лучших адресов для ускорения доступа. Оболочка управляет консольным cfnat-windows-amd64.exe из своего архива.",
+  "Основные параметры (по README автора): -addr (например 0.0.0.0:1234), -colo (предпочитаемый дата-центр, например HKG), -delay (порог задержки, например 100 мс), -port (80), -tls и др.; интерфейс преимущественно китайский; у автора есть видеоинструкция на YouTube и канал в Telegram (@CMLiussss).",
+  "CFnat.Windows.GUI.v0.1.0.14.zip (0.1.0.14, 21 МБ, Windows 10/11 x64). ВАЖНО: по заявлению автора инструмент предназначен исключительно для образования, исследований и тестирования безопасности; соблюдайте законодательство своей страны; удалите программу в течение 24 часов после тестирования; предоставляется без гарантий; сетевые утилиты могут блокироваться брандмауэром и антивирусом; интерфейс китайский."
+ ],
+ "g": [
+  "Скачайте CFnat.Windows.GUI.v0.1.0.14.zip со страницы релизов GitHub (cmliu/CFnat-Windows-GUI) и распакуйте в отдельную папку.",
+  "Запустите исполняемый файл GUI (в архиве также лежит cfnat-windows-amd64.exe).",
+  "Укажите параметры: -addr (0.0.0.0:1234), -colo (например HKG), -delay (100 мс), -port (80), -tls — по нужному сценарию (подробности в README автора).",
+  "Запустите пересылку и наблюдайте статистику и логи в окне программы.",
+  "Разрешите используемый порт в брандмауэре Windows и убедитесь, что антивирус не блокирует утилиту.",
+  "Остановите и закройте программу после завершения тестирования; используйте только для правомерных учебных и исследовательских целей."
+ ],
+ "es": "CFnat Windows GUI: a graphical front-end for CFnat that finds and optimizes Cloudflare (anycast) IP addresses — forwarding through the best IPs; Chinese UI, for educational and research use only",
+ "ef": [
+  "CFnat Windows GUI (cmliu/CFnat-Windows-GUI) is a free graphical front-end (licence in repo) for the CFnat utility by a community author: CFnat is a tool for finding and optimizing Cloudflare IP forwarding — it picks and optimizes Cloudflare IP forwarding to deal with anycast instability and find the best addresses. The GUI wraps the console cfnat-windows-amd64.exe from its archive.",
+  "Main parameters (per the author's README): -addr (e.g. 0.0.0.0:1234), -colo (preferred data centre, e.g. HKG), -delay (latency threshold, e.g. 100 ms), -port (80), -tls and more; the UI is primarily Chinese; the author provides a YouTube walkthrough and a Telegram channel (@CMLiussss).",
+  "CFnat.Windows.GUI.v0.1.0.14.zip (0.1.0.14, 21 MB, Windows 10/11 x64). NOTE: per the author the tool is for education, research and security testing only; comply with the laws of your country; delete the program within 24 hours after testing; provided without warranty; network tools may be blocked by firewalls or antivirus; Chinese UI."
+ ],
+ "eg": [
+  "Download CFnat.Windows.GUI.v0.1.0.14.zip from the GitHub releases page (cmliu/CFnat-Windows-GUI) and unpack it into a separate folder.",
+  "Run the GUI executable (the archive also contains cfnat-windows-amd64.exe).",
+  "Set the parameters: -addr (0.0.0.0:1234), -colo (e.g. HKG), -delay (100 ms), -port (80), -tls for your scenario (details in the author's README).",
+  "Start forwarding and watch the statistics and logs in the program window.",
+  "Allow the port in Windows Firewall and make sure antivirus is not blocking the tool.",
+  "Stop and close the program after testing; use it only for lawful educational and research purposes."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "128 МБ (рекомендуется 256 МБ)",
+  "disk": "50 МБ свободного места",
+  "extra": "Интернет и доступ к сети Cloudflare; разрешение порта в брандмауэре; только для учебных и исследовательских целей; интерфейс китайский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "128 MB (256 MB recommended)",
+  "diskEn": "50 MB free space",
+  "extraEn": "Internet and access to the Cloudflare network; a firewall rule for the port; educational and research use only; Chinese UI"
+ },
+ "shot": {"action": "keep"}
+},
+"793": {
+ "s": "Fly Island: «Dynamic Island» вверху экрана Windows — уведомления, AI-сессии Claude Code/Codex/Cursor, музыка с текстом, буфер обмена, перевод, заметки и таймеры, плагины; Tauri, лёгкий",
+ "f": [
+  "Fly Island (flyl1u/fly-island) — бесплатное приложение с открытым кодом (лицензия в репозитории) на Tauri для Windows: «Dynamic Island for Windows» — плавающая капсула вверху экрана, аналог Dynamic Island iPhone, объединяющая уведомления, управление музыкой, AI-задачи и быстрые инструменты.",
+  "Возможности (по README): в свёрнутом виде — AI-задачи, счётчики непрочитанного, пульс музыки, батарея; уведомления WeChat/QQ/почты (DingTalk, Feishu, WeCom, Telegram — частично через плагины; групповые «не беспокоить», кроме @вас); AI-сессии (Claude Code, Codex, Cursor, Kimi Code): запущено/готово/ожидает, кольца квот, одобрение или отклонение запросов на выполнение команд и доступ к файлам прямо на капсуле; управление музыкой с синхронными текстами; дела, заметки, календарь, таймеры; история буфера обмена Ctrl+Shift+V (текст, изображения, файлы, поиск, избранное, перетаскивание), полка для файлов; быстрый перевод по горячей клавише (китайский↔английский, испанский/японский/корейский/английский; бесплатно без ключа или ключи DeepSeek/Qwen); маркетплейс плагинов (батарея, время/погода, обратный отсчёт, аннотация скриншотов и OCR, защита глаз, календарь, источники сообщений); материалы classic/liquid glass/frosted; тёмная/светлая тема; настраиваемые размер, цвет, скругление, шрифт; языки интерфейса — упрощённый китайский и английский; потребление около 0,3% памяти.",
+  "Fly Island распространяется как fly-island_3.7.1_x64-setup.exe (3.7.1, 10,9 МБ, Windows 10/11 x64; нужен Microsoft Edge WebView2 Runtime). ВНИМАНИЕ к приватности: приложение видит уведомления и буфер обмена — не устанавливайте непроверенные плагины и не храните в буфере пароли дольше необходимого; права администратора для установки; интерфейс английский и китайский."
+ ],
+ "g": [
+  "Скачайте fly-island_3.7.1_x64-setup.exe со страницы релизов GitHub (flyl1u/fly-island) и установите (при отсутствии WebView2 установите Microsoft Edge WebView2 Runtime).",
+  "Запустите Fly Island — вверху экрана появится капсула; в параметрах настройте её размер, цвет, скругление и материал.",
+  "Настройте источники уведомлений (WeChat, QQ, почта и др. через плагины) и режим «не беспокоить» для групп.",
+  "Подключите AI-сессии (Claude Code, Codex, Cursor, Kimi Code) — статусы и запросы на разрешение команд появятся на капсуле.",
+  "Включите нужные плагины из маркетплейса: музыка с текстами, буфер обмена (Ctrl+Shift+V), перевод по горячей клавише, заметки и таймеры.",
+  "Сверните или скройте капсулу, когда она не нужна; обновляйтесь через страницы релизов."
+ ],
+ "es": "Fly Island: a Dynamic Island at the top of the Windows screen — notifications, AI sessions (Claude Code/Codex/Cursor), music with lyrics, clipboard history, translation, notes and timers, plugins; Tauri, lightweight",
+ "ef": [
+  "Fly Island (flyl1u/fly-island) is a free open-source (licence in repo) Tauri app for Windows: Dynamic Island for Windows — a floating capsule at the top of the screen, an iPhone Dynamic Island analogue that unites notifications, music control, AI tasks and quick tools.",
+  "Features (per README): collapsed it shows AI tasks, unread counters, a music pulse and battery; WeChat/QQ/mail notifications (DingTalk, Feishu, WeCom, Telegram partly via plugins; group DND except @you); AI sessions (Claude Code, Codex, Cursor, Kimi Code): running/done/waiting, quota rings, approve or deny command and file permission requests right on the island; music control with synced lyrics; todos, notes, calendar, timers; clipboard history Ctrl+Shift+V (text, images, files, search, favourites, drag-out) and a file drop shelf; quick translation via hotkey (Chinese/English, Spanish/Japanese/Korean/English; keyless or with DeepSeek/Qwen keys); plugin marketplace (battery, time/weather, countdown, screenshot annotation and OCR, eye care, calendar, message sources); classic/liquid glass/frosted materials; dark/light theme; adjustable size, colour, corner radius, font; UI languages Simplified Chinese and English; about 0.3% memory use.",
+  "Fly Island ships as fly-island_3.7.1_x64-setup.exe (3.7.1, 10.9 MB, Windows 10/11 x64; needs Microsoft Edge WebView2 Runtime). Privacy note: the app sees notifications and clipboard contents — avoid untrusted plugins and do not keep passwords in the clipboard longer than needed; admin rights for the installer; English and Chinese UI."
+ ],
+ "eg": [
+  "Download fly-island_3.7.1_x64-setup.exe from the GitHub releases page (flyl1u/fly-island) and install (install Microsoft Edge WebView2 Runtime if missing).",
+  "Launch Fly Island: a capsule appears at the top of the screen; adjust its size, colour, corner radius and material in the settings.",
+  "Configure notification sources (WeChat, QQ, mail etc. via plugins) and the group do-not-disturb mode.",
+  "Connect AI sessions (Claude Code, Codex, Cursor, Kimi Code): task statuses and command permission requests appear on the capsule.",
+  "Enable the plugins you need from the marketplace: music with lyrics, clipboard history (Ctrl+Shift+V), hotkey translation, notes and timers.",
+  "Collapse or hide the capsule when not needed; update via the releases page."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "200 МБ (рекомендуется 400 МБ)",
+  "disk": "150 МБ свободного места",
+  "extra": "Microsoft Edge WebView2 Runtime; права администратора для установки; для AI-сессий — установленные Claude Code/Codex/Cursor/Kimi Code; для перевода по ключу — аккаунт DeepSeek/Qwen (опционально); интерфейс английский и китайский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "200 MB (400 MB recommended)",
+  "diskEn": "150 MB free space",
+  "extraEn": "Microsoft Edge WebView2 Runtime; admin rights for the installer; Claude Code/Codex/Cursor/Kimi Code installed for AI sessions; a DeepSeek/Qwen account for keyed translation (optional); English and Chinese UI"
+ },
+ "shot": {"action": "keep"}
+},
+"794": {
+ "s": "DocuTranslate: перевод документов с помощью LLM — PDF, DOCX, XLSX, Markdown, TXT, JSON, EPUB, SRT, ASS с сохранением форматирования, глоссарием и параллельной работой с несколькими ИИ; веб-интерфейс и REST API",
+ "f": [
+  "DocuTranslate (xunbu/docutranslate) — бесплатный инструмент с открытым кодом (лицензия в репозитории) для перевода целых документов через большие языковые модели: «Use LLM to translate documents while maintaining the original format» — перевод с сохранением структуры и оформления исходника.",
+  "Возможности (по README): форматы pdf, docx, xlsx, md, txt, json, epub, srt, ass; автоматический глоссарий; PDF с таблицами, формулами и кодом через mineru (онлайн или локально); JSON через jsonpath-ng; сохраняется форматирование docx/xlsx (не doc/xls); одновременный перевод несколькими ИИ, пользовательские промпты, асинхронная обработка; работа в локальной сети и для нескольких пользователей; веб-интерфейс и REST API для автоматизации; компактные портативные сборки.",
+  "DocuTranslate-1.7.11-win.exe (1.7.11, 47,3 МБ, Windows 10/11 x64). ВАЖНО: PDF сначала конвертируется в Markdown — часть вёрстки теряется; содержимое документов отправляется выбранному провайдеру LLM (данные покидают ПК — учитывайте политику конфиденциальности); нужен API-ключ провайдера, токены платные; README на английском, китайском, японском и вьетнамском; интерфейс китайский и английский."
+ ],
+ "g": [
+  "Скачайте DocuTranslate-1.7.11-win.exe со страницы релизов GitHub (xunbu/docutranslate) и запустите.",
+  "Откройте веб-интерфейс (адрес и порт показываются в окне/консоли приложения).",
+  "В настройках укажите провайдера LLM и API-ключ (OpenAI-совместимый сервер или другой поддерживаемый ИИ).",
+  "Загрузите документ (PDF, DOCX, XLSX, MD, TXT, JSON, EPUB, SRT, ASS) или папку и выберите языки перевода.",
+  "При необходимости добавьте глоссарий, выберите модель, промпт и число параллельных запросов; для PDF включите mineru (онлайн или локально).",
+  "Запустите перевод, следите за прогрессом и скачайте готовый документ с сохранённой структурой.",
+  "Для автоматизации вызывайте REST API из своих скриптов; помните о стоимости токенов и конфиденциальности документов."
+ ],
+ "es": "DocuTranslate: LLM-based document translation — PDF, DOCX, XLSX, Markdown, TXT, JSON, EPUB, SRT, ASS with formatting preserved, glossary and several AI providers in parallel; web UI and REST API",
+ "ef": [
+  "DocuTranslate (xunbu/docutranslate) is a free open-source (licence in repo) tool for translating whole documents with large language models: Use LLM to translate documents while maintaining the original format — it translates while preserving the source structure and layout.",
+  "Features (per README): formats pdf, docx, xlsx, md, txt, json, epub, srt, ass; automatic glossary; PDF with tables, formulas and code via mineru (online or local); JSON via jsonpath-ng; docx/xlsx formatting is preserved (not doc/xls); concurrent translation with several AI providers, custom prompts, async processing; LAN and multi-user operation; web UI and REST API for automation; compact portable packages.",
+  "DocuTranslate-1.7.11-win.exe (1.7.11, 47.3 MB, Windows 10/11 x64). NOTE: PDF is first converted to Markdown, so some layout is lost; document content is sent to the chosen LLM provider (data leaves your PC — mind your privacy policy); a provider API key is required and tokens cost money; README in English, Chinese, Japanese and Vietnamese; Chinese and English UI."
+ ],
+ "eg": [
+  "Download DocuTranslate-1.7.11-win.exe from the GitHub releases page (xunbu/docutranslate) and run it.",
+  "Open the web UI (the address and port are shown in the app window or console).",
+  "In settings enter the LLM provider and API key (an OpenAI-compatible server or another supported AI).",
+  "Upload a document (PDF, DOCX, XLSX, MD, TXT, JSON, EPUB, SRT, ASS) or a folder and choose the source and target languages.",
+  "Optionally add a glossary, choose the model, prompt and number of parallel requests; for PDF enable mineru (online or local).",
+  "Start the translation, watch progress and download the finished document with its structure preserved.",
+  "For automation call the REST API from your scripts; mind token costs and document confidentiality."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый (2+ ядра)",
+  "ram": "2 ГБ (рекомендуется 4 ГБ)",
+  "disk": "300 МБ свободного места (плюс временные файлы для больших PDF)",
+  "extra": "API-ключ провайдера LLM и интернет (или локальный OpenAI-совместимый сервер); для mineru — онлайн-сервис или локальная установка; интерфейс китайский и английский",
+  "cpuEn": "Any x86-compatible (2+ cores)",
+  "ramEn": "2 GB (4 GB recommended)",
+  "diskEn": "300 MB free space (plus temp files for large PDFs)",
+  "extraEn": "An LLM provider API key and internet (or a local OpenAI-compatible server); mineru needs an online service or a local install; Chinese and English UI"
+ },
+ "shot": {"action": "keep"}
+}
+}

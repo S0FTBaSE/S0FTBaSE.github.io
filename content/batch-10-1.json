@@ -1,0 +1,362 @@
+{
+"971": {
+ "s": "Palworld Save Tools (PST): открытый редактор сохранений Palworld для Windows 10/11 (MIT) на Python/PySide6 — интерактивная карта мира с метками баз и игроков, глубокое редактирование палов (статы, IV, души, навыки, пассивки, пригодность к работе), управление игроками, гильдиями, базами и инвентарём, чистка заброшенных данных, перенос персонажей между мирами, конвертация GamePass в Steam; каждое сохранение — с автоматическим бэкапом",
+ "f": [
+  "Palworld Save Tools (deafdudecomputers/PalworldSaveTools, PST) — всё-в-одном настольное приложение для просмотра и редактирования сохранений Palworld, написанное на Python и PySide6: читает и пишет сжатые сохранения игры (Level.sav). Пригодится администраторам выделенных серверов, тем, кто переносит мир из кооператива на сервер и обратно, и тем, кому нужно почистить заброшенные данные или тонко настроить отдельных палов. При каждой операции сохранения автоматически создаётся резервная копия.",
+  "Возможности (по README): управление игроками — имена, уровни, статы, очки технологий, массовые операции с предметами, палами и технологиями, удаление неактивных и дублирующихся игроков. Редактор палов — статы, IV (0–100), души (0–20), ранг, активные навыки, пассивные черты, пригодность к работе, флаги босса, счастливчика и хищника, экспорт и импорт палов в .pstpal или .json, поиск и исправление нелегальных палов, «чит-режим» со снятием лимитов. Гильдии — переименование, смена лидера, уровни, исследования, перенос игроков между гильдиями. Базы — просмотр, экспорт и импорт чертежей, клонирование, перемещение по карте, изменение радиуса (50–1000 %), удаление неактивных баз. Карта мира — метки баз и игроков, зоны-исключения, масштаб, калибровка, виды World Map и Tree Map. Инвентарь — предметы, ключевые предметы, экипировка, открытие всех точек быстрого перемещения, контейнеры баз. Инструменты — конвертация SAV и JSON, GamePass в Steam, SteamID в UID Palworld, восстановление карты, расширение слотов палбокса, перенос персонажей между мирами, исправление хост-сохранений. Чистка и утилиты — удаление пустых гильдий, заброшенных баз и игроков, сброс подземелий, нефтяных вышек и припасов, исправление отрицательных таймстампов, генерация команд для PalDefender.",
+  "Поставка: PST_standalone_v2.4.6.zip (95,8 МБ) — автономная сборка для Windows 10/11: распаковать и запустить exe; нужен Microsoft Visual C++ Redistributable 2015–2022. В релизе также есть AppImage для Linux и .dmg для macOS, а сборка из исходников требует Python 3.11+ и uv. Лицензия MIT (файл license, Copyright 2026 Pylar), интерфейс и встроенные руководства переведены на 9 языков; проект также опубликован на Nexus Mods. Сохранение кооператива на Windows лежит в %LOCALAPPDATA%\\Pal\\Saved\\SaveGames\\<ID>\\<мир>\\Level.sav, выделенного сервера — в steamapps\\common\\Palworld\\Pal\\Saved\\SaveGames\\0\\<ID сервера>\\. На время правки игру или сервер лучше закрыть."
+ ],
+ "g": [
+  "Скачайте PST_standalone_v2.4.6.zip со страницы релизов deafdudecomputers/PalworldSaveTools и распакуйте в удобную папку.",
+  "Если система сообщает об отсутствующих библиотеках, установите Microsoft Visual C++ Redistributable 2015–2022.",
+  "Закройте Palworld (или остановите сервер), чтобы игра не перезаписала правки, и на всякий случай сделайте копию мира.",
+  "Запустите PalworldSaveTools.exe и загрузите сохранение: Menu → Load Save либо перетащите Level.sav в окно (путь %LOCALAPPDATA%\\Pal\\Saved\\SaveGames\\<ID>\\<мир>\\Level.sav).",
+  "Работайте по вкладкам Map, Tools, Players, Guilds, Bases, Player Inventory, Base Inventory, Pal Editor и Exclusions: левый клик выбирает, правый открывает действия, двойной — быстрое редактирование; в каждой вкладке есть встроенная справка.",
+  "Перед массовой чисткой пополните списки исключений (Exclusions) для нужных игроков, гильдий и баз.",
+  "Нажмите Menu → Save Changes — резервная копия создастся автоматически, после чего можно запускать игру."
+ ],
+ "es": "Palworld Save Tools (PST): an open-source Palworld save editor for Windows 10/11 (MIT) built with Python/PySide6 — an interactive world map with base and player markers, deep Pal editing (stats, IVs, souls, skills, passives, work suitability), player, guild, base and inventory management, abandoned-data cleanup, character transfer between worlds, GamePass to Steam conversion; every save creates an automatic backup",
+ "ef": [
+  "Palworld Save Tools (deafdudecomputers/PalworldSaveTools, PST) is an all-in-one desktop application for inspecting and editing Palworld save files, built with Python and PySide6: it reads and writes the game's compressed saves (Level.sav). It is handy for dedicated server admins, for moving a world from co-op to a server and back, and for anyone who needs to clean up abandoned data or fine-tune individual Pals. Every save operation creates a backup automatically.",
+  "Features (per README): player management — names, levels, stats, tech points, bulk operations on items, Pals and tech, removal of inactive and duplicate players. Pal editor — stats, IVs (0–100), souls (0–20), rank, active skills, passive traits, work suitability, boss, lucky and predator flags, export and import of Pals as .pstpal or .json, detection and fixing of illegal Pals, a cheat mode that lifts the caps. Guilds — renaming, leader changes, levels, lab research, moving players between guilds. Bases — view, export and import blueprints, cloning, repositioning on the map, radius adjustment (50–1000%), deleting inactive bases. Map viewer — base and player markers, exclusion zones, zoom, calibration, World Map and Tree Map views. Inventory — items, key items, equipment, unlocking all fast-travel points, base containers. Tools — SAV and JSON conversion, GamePass to Steam, SteamID to Palworld UID, map restore, palbox slot expansion, cross-world character transfer, host save fixes. Cleanup and utilities — deleting empty guilds, inactive bases and players, resetting dungeons, oil rig and supply drops, fixing negative timestamps, generating PalDefender commands.",
+  "Delivery: PST_standalone_v2.4.6.zip (95.8 MB) is a standalone Windows 10/11 build: unzip and run the exe; it needs the Microsoft Visual C++ Redistributable 2015–2022. The release also includes a Linux AppImage and a macOS .dmg, and building from source needs Python 3.11+ and uv. MIT licence (the license file, Copyright 2026 Pylar), the UI and in-app guides are localised into 9 languages; the project is also on Nexus Mods. A Windows co-op save lives in %LOCALAPPDATA%\\Pal\\Saved\\SaveGames\\<ID>\\<world>\\Level.sav, a dedicated server save in steamapps\\common\\Palworld\\Pal\\Saved\\SaveGames\\0\\<server ID>\\. Close the game or server while editing."
+ ],
+ "eg": [
+  "Download PST_standalone_v2.4.6.zip from the deafdudecomputers/PalworldSaveTools releases page and unpack it into a folder.",
+  "If Windows reports missing libraries, install the Microsoft Visual C++ Redistributable 2015–2022.",
+  "Close Palworld (or stop the server) so the game does not overwrite your edits, and make a copy of the world just in case.",
+  "Run PalworldSaveTools.exe and load the save: Menu → Load Save, or drag Level.sav into the window (path %LOCALAPPDATA%\\Pal\\Saved\\SaveGames\\<ID>\\<world>\\Level.sav).",
+  "Work through the tabs Map, Tools, Players, Guilds, Bases, Player Inventory, Base Inventory, Pal Editor and Exclusions: left click selects, right click opens actions, double click quick-edits; every tab has a built-in guide.",
+  "Before any bulk cleanup, fill the Exclusions lists with the players, guilds and bases you want to protect.",
+  "Click Menu → Save Changes: a backup is created automatically and you can launch the game."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11",
+  "bit": "x64",
+  "cpu": "Любой",
+  "ram": "4 ГБ",
+  "disk": "Около 300 МБ (плюс место под резервные копии сохранений)",
+  "extra": "Microsoft Visual C++ Redistributable 2015–2022; игра или сервер закрыты на время правки; интерфейс на 9 языках",
+  "cpuEn": "Any",
+  "ramEn": "4 GB",
+  "diskEn": "About 300 MB (plus space for save backups)",
+  "extraEn": "Microsoft Visual C++ Redistributable 2015–2022; game or server closed while editing; 9 UI languages"
+ },
+ "shot": {"action": "keep"}
+},
+"972": {
+ "s": "Gentle Shell (GPUI): открытое нативное рабочее пространство для AI-агентов кодинга (MIT) на Rust + GPUI — командный центр для всех сессий Gentle Shell, вкладки агентов, тайловые панели с терминалом, файлами, Git и предпросмотром, генеративный интерфейс (диаграммы, таблицы, доски), встроенный браузер и эмуляторы устройств, удалённые машины по SSH и Tailscale и мобильная веб-версия; общается с Gentle Shell по RPC",
+ "f": [
+  "gentle-shell-gpui (Gentleman-Programming/gentle-shell-gpui) — нативное настольное приложение для AI-агентов кодинга: окно, в котором собраны терминалы, файлы, Git и предпросмотры. Приложение не переизобретает Gentle Shell: каждая вкладка агента запускает gentle-shell --mode rpc и общается с ним по RPC-протоколу, а нарисовано всё на Rust и GPUI — это не веб-вью. Доступно для macOS, Windows и Linux.",
+  "Возможности (по README): командный центр — все сессии на этом компьютере и на подключённых машинах, одно поле ввода на все, карта сессий с проектами, задачами и субагентами. Тайловые панели «агент», «терминал», «файлы» с разделением в стиле Hyprland, перетаскиванием и отменой закрытия; файловая панель с деревом, редактором с подсветкой, Markdown с диаграммами Mermaid и диффами против HEAD; Git — stage, commit с автогенерированным сообщением Conventional Commits, граф веток, worktree, fetch, pull, push, stash, cherry-pick, revert, reset; палитра команд (Ctrl+K); чат с потоковым Markdown и карточками инструментов; генеративный интерфейс — агент рисует диаграммы, таблицы, формы, чек-листы, доски и графики прямо в переписке; агенты, профили моделей, уровень усилий, права (Normal, Auto, YOLO, Super YOLO), вход по подписке или API-ключу; встроенный браузер, симуляторы iOS и эмуляторы Android, дизайн-канвас, Maestro для UI-тестов; удалённые машины по SSH или Tailscale и мобильная веб-версия на tailnet — сессии живут в gentle-shell-server и переживают закрытие окна.",
+  "Поставка: gentle-shell-gpui-0.1.39-windows-x86_64-setup.exe (26,4 МБ) — установка только для текущего пользователя, без прав администратора; файлы Windows пока не подписаны, поэтому SmartScreen может предупредить (More info → Run anyway), к релизу приложен SHA256SUMS. Мастер первого запуска проверяет окружение: Node.js, Gentle Shell (gentle-pi) и его первичную настройку, вход в провайдера моделей, Git и опционально Engram; для сборки из исходников нужны Rust 1.100+. Лицензия MIT; интерфейс английский; проект финансируется сообществом через GitHub Sponsors, без инвесторов и пейволов."
+ ],
+ "g": [
+  "Скачайте gentle-shell-gpui-0.1.39-windows-x86_64-setup.exe со страницы релизов Gentleman-Programming/gentle-shell-gpui и запустите — установка идёт для вашего пользователя без прав администратора.",
+  "Если SmartScreen предупреждает о неизвестном издателе, нажмите More info → Run anyway; при желании сверьте SHA-256 с файлом SHA256SUMS из релиза.",
+  "При первом запуске пройдите мастер настройки: поставьте Node.js, Gentle Shell (gentle-pi) с первичной настройкой, войдите в провайдера (подписка или API-ключ), проверьте Git.",
+  "Откройте рабочее пространство проекта и создайте вкладку агента — она стартует gentle-shell --mode rpc.",
+  "Пользуйтесь командным центром и картой сессий, чтобы видеть, какая сессия ждёт ответа, и отвечать из одного поля ввода.",
+  "Разделяйте панели на агента, терминал и файлы, открывайте Git-панель, палитру команд и генеративные панели с диаграммами и таблицами.",
+  "В Configuration → Remote access добавьте другие машины по SSH или Tailscale и откройте мобильную веб-версию на своём tailnet."
+ ],
+ "es": "Gentle Shell (GPUI): an open-source native workspace for AI coding agents (MIT) built on Rust + GPUI — a command centre for every Gentle Shell session, agent tabs, tiling terminal, files, Git and preview panes, a generative UI (diagrams, tables, boards), a built-in browser and device emulators, remote machines over SSH and Tailscale and a mobile web app; talks to Gentle Shell over RPC",
+ "ef": [
+  "gentle-shell-gpui (Gentleman-Programming/gentle-shell-gpui) is a native desktop app for AI coding agents: one window holding terminals, files, Git and previews. The app does not reimplement Gentle Shell: every agent tab starts gentle-shell --mode rpc and talks to it over the RPC protocol, and the UI is drawn with Rust and GPUI, not a webview. Available for macOS, Windows and Linux.",
+  "Features (per README): a command centre showing every session on this computer and on connected machines, with one box to write to any of them and a map of sessions with projects, to-dos and subagents. Tiling agent, terminal and file panes with Hyprland-style splits, drag-and-drop and undoable closes; a file sidebar with a tree, syntax-highlighted editor, Markdown with Mermaid diagrams and diffs against HEAD; Git — stage, commit with a generated Conventional Commits message, a branch graph, worktrees, fetch, pull, push, stash, cherry-pick, revert, reset; a command palette (Ctrl+K); chat with streaming Markdown and live tool cards; a generative UI where the agent draws diagrams, tables, forms, checklists, boards and charts right in the conversation; agents, model profiles, effort levels, permissions (Normal, Auto, YOLO, Super YOLO), sign-in via subscription or API key; a built-in browser, iOS simulators and Android emulators, a design canvas and Maestro for UI testing; remote machines over SSH or Tailscale and a mobile web app on your tailnet, because sessions live in gentle-shell-server and outlive the window.",
+  "Delivery: gentle-shell-gpui-0.1.39-windows-x86_64-setup.exe (26.4 MB) installs per-user without admin rights; Windows files are not signed yet, so SmartScreen may warn (More info → Run anyway) and SHA256SUMS is attached to the release. The first-launch wizard checks the environment: Node.js, Gentle Shell (gentle-pi) and its one-time setup, a signed-in provider, Git and optionally Engram; building from source needs Rust 1.100+. MIT licence; English UI; the project is funded by its users through GitHub Sponsors, with no investors and no paywalls."
+ ],
+ "eg": [
+  "Download gentle-shell-gpui-0.1.39-windows-x86_64-setup.exe from the Gentleman-Programming/gentle-shell-gpui releases page and run it: it installs for your user without admin rights.",
+  "If SmartScreen warns about an unknown publisher, click More info → Run anyway; optionally compare the SHA-256 with SHA256SUMS from the release.",
+  "On first launch work through the setup wizard: install Node.js, Gentle Shell (gentle-pi) with its one-time setup, sign in to a provider (subscription or API key) and check Git.",
+  "Open a project workspace and create an agent tab: it starts gentle-shell --mode rpc.",
+  "Use the command centre and the session map to see which session needs you and answer from one box.",
+  "Split panes into agent, terminal and files, open the Git panel, the command palette and generative panels with diagrams and tables.",
+  "In Configuration → Remote access add other machines over SSH or Tailscale and open the mobile web app on your tailnet."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также macOS, Linux)",
+  "bit": "x64",
+  "cpu": "4-ядерный x64",
+  "ram": "8 ГБ",
+  "disk": "Около 1 ГБ",
+  "extra": "Node.js, Gentle Shell (gentle-pi), Git и вход в провайдера моделей (мастер первого запуска подскажет); файлы не подписаны — возможен SmartScreen; интерфейс английский",
+  "cpuEn": "4-core x64",
+  "ramEn": "8 GB",
+  "diskEn": "About 1 GB",
+  "extraEn": "Node.js, Gentle Shell (gentle-pi), Git and a signed-in model provider (the first-launch wizard guides you); files are unsigned, SmartScreen may warn; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"973": {
+ "s": "Native Client (native-client): открытый компонент Native Messaging для Windows, Linux и macOS (MPL-2.0) на Node.js — связывает расширения браузера с системой: открывать ссылки в Firefox, Chrome, IE, Edge, Safari, отправлять картинки в GIMP, медиа в VLC, конвертировать через FFmpeg; установщик install.bat или install.sh с интерактивным TUI, неинтерактивным режимом и полным удалением",
+ "f": [
+  "Native Client (andy-portmen/native-client) — небольшой компонент Native Messaging на Node.js, который помогает расширениям браузера общаться с операционной системой. Через него расширения семейства «Open in…» и «Media Converter» открывают ссылки в Firefox, Google Chrome, Internet Explorer, Microsoft Edge и Safari, передают изображения в редактор GIMP (data-URL конвертируются во временный локальный файл), открывают медиа в VLC, запускают FFmpeg для конвертации и муксирования и экспортируют файлы во временную папку. Полный список продуктов и официальные ID расширений — в файле config.js.",
+  "Установка (по README): скачайте архив для своей ОС со страницы релизов, распакуйте и запустите установщик — в Windows двойным щелчком по install.bat, в Linux и macOS через ./install.sh. Установщик открывается со сводкой настроек по умолчанию (оба семейства браузеров, все браузеры, все продукты), так что чаще всего достаточно нажать Install now. Есть три режима: TUI с чекбоксами (нужен Node 18+), построчный plain-режим (Node 7.6+, принимает all, none, номера и диапазоны вроде 1,3,5-8) и неинтерактивный --yes. Если Node.js нет или он старше 7.6, загрузчик сам скачивает переносимый Node.js, сверяет его с SHASUMS256.txt и кэширует для следующих запусков. В Windows записи реестра HKCU\\...\\NativeMessagingHosts\\com.add0n.node создаются для каждого браузера отдельно, чтобы у каждого был свой манифест. Удаление — uninstall.bat в Windows или пункт Uninstall в установщике; есть и npm-пакет native-client.",
+  "В релизе v2.0.1 лежат windows.zip, linux.zip, mac.zip и src_no_node.zip — последний указан ссылкой в каталоге: это архив без встроенного Node, и загрузчик сам подтянет переносимый Node.js, если подходящей версии нет. Есть ключи --plain, --yes, --browsers=, --products=, --chromium-ids= для точечной настройки, а также --uninstall --dry-run для проверки списка удаляемого. Лицензия Mozilla Public License 2.0 (файл COPYING); зависимости нужны только для разработки, у установленного пакета их нет; интерфейс установщика английский."
+ ],
+ "g": [
+  "Скачайте windows.zip (или src_no_node.zip, если Node.js уже установлен) со страницы релизов andy-portmen/native-client и распакуйте в папку.",
+  "Дважды щёлкните install.bat — откроется установщик со сводкой настроек по умолчанию.",
+  "Просмотрите список браузеров и продуктов и нажмите Install now либо перейдите к расширенным вопросам и отметьте нужное (пробел — отметить, a — все, i — инвертировать).",
+  "Если Node.js не установлен, установщик сам скачает переносимый Node.js и проверит его по SHASUMS256.txt.",
+  "Установите соответствующие расширения «Open in…» и «Media Converter» в браузер — они увидят компонент com.add0n.node.",
+  "Проверьте работу: правый клик по ссылке — открыть в другом браузере или VLC; картинка — открыть в GIMP; медиафайл — конвертация через FFmpeg.",
+  "Для удаления запустите uninstall.bat или выберите Uninstall в установщике — будут убраны манифесты, записи реестра и приложение."
+ ],
+ "es": "Native Client (native-client): an open-source Native Messaging component for Windows, Linux and macOS (MPL-2.0) written in Node.js — it lets browser extensions talk to the operating system: open links in Firefox, Chrome, IE, Edge and Safari, send images to GIMP, media to VLC, convert with FFmpeg; the install.bat or install.sh installer offers an interactive TUI, a plain mode, a non-interactive mode and clean uninstall",
+ "ef": [
+  "Native Client (andy-portmen/native-client) is a small Node.js-based Native Messaging component that helps browser extensions communicate with the operating system. Through it the Open in… and Media Converter extensions can open links in Firefox, Google Chrome, Internet Explorer, Microsoft Edge and Safari, send images to the GIMP photo editor (data-URLs are converted into a temporary local file), open media in VLC, call FFmpeg for conversion and muxing and export files to a temporary directory. The complete product list and official extension IDs live in config.js.",
+  "Installation (per README): download the archive for your OS from the releases page, extract it and run the installer — in Windows double-click install.bat, on Linux and macOS run ./install.sh. The installer opens with a summary of the defaults (both browser families, every browser, every product), so most users just press Install now. There are three modes: a checkbox TUI (Node 18+), a line-based plain mode (Node 7.6+, accepting all, none, numbers and ranges like 1,3,5-8) and a non-interactive --yes mode. If Node.js is missing or older than 7.6, the bootstrap downloads a portable Node.js, verifies it against SHASUMS256.txt and caches it for later runs. In Windows the HKCU\\...\\NativeMessagingHosts\\com.add0n.node registry entries are written per browser so each browser points at its own manifest. Uninstall with uninstall.bat in Windows or the Uninstall option of the installer; an npm package native-client also exists.",
+  "Release v2.0.1 contains windows.zip, linux.zip, mac.zip and src_no_node.zip — the last one is linked in the catalogue: it is the archive without a bundled Node, and the bootstrap downloads a portable Node.js when no suitable version is found. Keys such as --plain, --yes, --browsers=, --products= and --chromium-ids= allow precise selection, and --uninstall --dry-run previews what would be removed. Mozilla Public License 2.0 (COPYING file); dependencies are development-only and the installed package has none; the installer UI is English."
+ ],
+ "eg": [
+  "Download windows.zip (or src_no_node.zip if Node.js is already installed) from the andy-portmen/native-client releases page and unpack it into a folder.",
+  "Double-click install.bat: the installer opens with a summary of the default selection.",
+  "Review the list of browsers and products and press Install now, or go through the advanced prompts and pick what you need (space toggles, a selects all, i inverts).",
+  "If Node.js is missing, the installer downloads a portable Node.js automatically and verifies it against SHASUMS256.txt.",
+  "Install the matching Open in… and Media Converter extensions in your browser: they will find the com.add0n.node component.",
+  "Test it: right-click a link to open it in another browser or VLC, an image to open it in GIMP, a media file to convert it with FFmpeg.",
+  "To remove everything run uninstall.bat or choose Uninstall in the installer: manifests, registry entries and the app are deleted."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также Linux, macOS)",
+  "bit": "x64 / x86",
+  "cpu": "Любой",
+  "ram": "1 ГБ",
+  "disk": "Около 10 МБ (плюс переносимый Node.js около 80 МБ, если Node не установлен)",
+  "extra": "Node.js 7.6+ (при отсутствии установщик скачает переносимый); браузер с расширениями «Open in…» или «Media Converter»; GIMP, VLC и FFmpeg — по мере необходимости; интерфейс установщика английский",
+  "cpuEn": "Any",
+  "ramEn": "1 GB",
+  "diskEn": "About 10 MB (plus an ~80 MB portable Node.js if Node is not installed)",
+  "extraEn": "Node.js 7.6+ (the installer downloads a portable one if absent); a browser with the Open in… or Media Converter extensions; GIMP, VLC and FFmpeg as needed; English installer UI"
+ },
+ "shot": {"action": "keep"}
+},
+"974": {
+ "s": "OpenGlass: открытое восстановление нативного эффекта Aero Glass для Windows 10 1809+ и Windows 11 (GPL-3.0) на C++ — стеклянные рамки окон с настройкой размытия, отражений, тонировки, отрисовки заголовков и интеграции с темами; версия 3.1.0.4276 с подписанным установщиком; поддерживаются x64-сборки Win10 1809–22H2, Win11 21H2–26H2 и Server 2022",
+ "f": [
+  "OpenGlass (ALTaleX531/OpenGlass) — «Aero Glass For Windows 10+»: возвращает полноценный стеклянный эффект рамкам окон с управлением размытием, отражениями, цветовой тонировкой, отрисовкой заголовков и интеграцией с темами. Написан на C++ и распространяется под GPLv3.",
+  "Поддержка систем (таблица README): Windows 10 1809–22H2 (сборки 17763–19045) — стабильно; Windows 11 21H2–25H2 (22000–26200) — стабильно; Windows 11 26H2 (26300) — стабильно; Windows 11 26H1 (28000) — экспериментально; Windows Server 2022 (20348) — поддерживается. Только x64-выпуски General Availability, сборки Insider не поддерживаются. Установка: запустить OpenGlassSetup.Signed.exe, затем открыть окно настройки из ярлыка Configure OpenGlass в меню «Пуск» (или галочкой Launch OpenGlass GUI в конце установки) и подогнать внешний вид — параметры записываются сразу, Save принимает изменения, Revert или закрытие окна отменяет незавершённые. Начиная с v3.1.0 окно настройки открывается в общем представлении HKLM и задаёт обычные значения для всего компьютера, а личные настройки HKCU перекрывают их. Аварийный выход: удерживайте Ctrl+Win+Shift+Q, чтобы завершить DWM, если система зависла (Windows перезапустит его сама).",
+  "Честные предупреждения из README: у DWM нет официального механизма расширений, поэтому обновления Windows могут сломать OpenGlass, а постоянная поддержка не гарантируется; инструмент ориентирован на продвинутых пользователей и использует агрессивные оптимизации; если стекло выглядит непрозрачным, начните с вкладки Diagnostics и вики-руководства по устранению неполадок. Проект опирается на KNSoft.SlimDetours, VC-LTL, Windows Implementation Libraries и другие открытые библиотеки; идеи выросли из опыта TranslucentTB и libvalinet. Версия 3.1.0.4276, подписанный установщик OpenGlassSetup.Signed.exe (4,11 МБ). Интерфейс конфигуратора английский."
+ ],
+ "g": [
+  "Скачайте OpenGlassSetup.Signed.exe со страницы релизов ALTaleX531/OpenGlass и запустите от имени администратора.",
+  "Пройдите установку; на последнем экране можно отметить Launch OpenGlass GUI, чтобы сразу открыть настройку.",
+  "В окне настройки измените прозрачность, размытие, отражения, тонировку и отрисовку заголовков — рамки окон перерисуются сразу.",
+  "Нажмите Save, чтобы принять изменения; Revert или закрытие окна отменит незавершённые правки.",
+  "Для общих значений компьютера используйте открытое представление HKLM (с версии 3.1.0); личные переопределения HKCU имеют приоритет.",
+  "Если стекло выглядит непрозрачным, откройте вкладку Diagnostics и сверьтесь с руководством по устранению неполадок в вики проекта.",
+  "Если система зависла, зажмите и удерживайте Ctrl+Win+Shift+Q — DWM завершится и перезапустится."
+ ],
+ "es": "OpenGlass: an open-source restoration of the native Aero Glass effect for Windows 10 1809+ and Windows 11 (GPL-3.0) written in C++ — glassy window frames with control over blur, reflections, colorization, caption rendering and theme integration; version 3.1.0.4276 ships a signed installer; supports x64 builds of Win10 1809–22H2, Win11 21H2–26H2 and Server 2022",
+ "ef": [
+  "OpenGlass (ALTaleX531/OpenGlass) is Aero Glass For Windows 10+: it restores the full glass effect to window frames with control over blur, reflections, colorization, caption rendering and theme integration. Written in C++ and released under GPLv3.",
+  "Supported systems (README table): Windows 10 1809–22H2 (builds 17763–19045) — stable; Windows 11 21H2–25H2 (22000–26200) — stable; Windows 11 26H2 (26300) — stable; Windows 11 26H1 (28000) — experimental; Windows Server 2022 (20348) — supported. Only x64 General Availability releases are supported, Insider builds are not. Installation: run OpenGlassSetup.Signed.exe, then open the configuration window from the Configure OpenGlass Start menu shortcut (or the Launch OpenGlass GUI checkbox on the finish page) and adjust the look — settings are written immediately, Save accepts changes, Revert or closing the window undoes pending edits. Starting with v3.1.0 the configuration window opens in the shared HKLM view and sets ordinary defaults for the whole computer, while personal HKCU settings override them. Emergency exit: hold Ctrl+Win+Shift+Q to terminate DWM if the system becomes unresponsive (Windows restarts it automatically).",
+  "Honest warnings from the README: DWM has no official extension mechanism, so Windows updates may break OpenGlass and ongoing support cannot be guaranteed; the tool targets advanced users and uses aggressive optimisations; if glass looks opaque start with the Diagnostics tab and the troubleshooting wiki. The project builds on KNSoft.SlimDetours, VC-LTL, the Windows Implementation Libraries and other open-source libraries; its ideas grew from the experience of TranslucentTB and libvalinet. Version 3.1.0.4276, signed installer OpenGlassSetup.Signed.exe (4.11 MB). The configurator UI is English."
+ ],
+ "eg": [
+  "Download OpenGlassSetup.Signed.exe from the ALTaleX531/OpenGlass releases page and run it as administrator.",
+  "Complete the installer; on the finish page you can tick Launch OpenGlass GUI to open the settings right away.",
+  "In the configuration window adjust transparency, blur, reflections, colorization and caption rendering: window frames redraw immediately.",
+  "Press Save to accept the changes; Revert or closing the window undoes pending edits.",
+  "For computer-wide values use the shared HKLM view (since 3.1.0); personal HKCU overrides take priority.",
+  "If the glass looks opaque, open the Diagnostics tab and check the troubleshooting guide in the project wiki.",
+  "If the system becomes unresponsive, hold Ctrl+Win+Shift+Q: DWM is terminated and restarts."
+ ],
+ "spec": {
+  "os": "Windows 10 1809–22H2 (x64) / Windows 11 21H2–26H2 / Windows Server 2022; только x64-выпуски GA",
+  "bit": "x64",
+  "cpu": "Любой",
+  "ram": "2 ГБ",
+  "disk": "Около 30 МБ",
+  "extra": "Права администратора для установки; обновления Windows могут нарушать работу (у DWM нет официального механизма расширений); аварийный выход Ctrl+Win+Shift+Q; интерфейс английский",
+  "cpuEn": "Any",
+  "ramEn": "2 GB",
+  "diskEn": "About 30 MB",
+  "extraEn": "Admin rights for installation; Windows updates may break it (DWM has no official extension mechanism); emergency exit Ctrl+Win+Shift+Q; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"975": {
+ "s": "RSTGameTranslation (RST): открытый переводчик игр, манги и озвучки в реальном времени для Windows 10/11 (GPL-3.0) на WPF — распознаёт текст на экране (OneOCR или Windows OCR), переводит через Google Translate, Gemini, Groq, ChatGPT, Mistral или офлайн Ollama и LM Studio и рисует перевод поверх исходного текста; режим манги с пузырями и вертикальным японским, перевод голоса через Whisper или FunASR, озвучивание перевода (ElevenLabs, Google TTS, Windows TTS, офлайн Supertonic)",
+ "f": [
+  "RSTGameTranslation (thanhkeke97/RSTGameTranslation, RST) — Real-time Screen Translation for Gaming: программа переводит игры, мангу и игровые голоса в реальном времени с помощью OCR и AI-перевода. Написана на WPF (.NET), часть бэкенда — на Python и PyTorch, используются Whisper.Net, NAudio и System.Speech. Лицензия GPL-3.0 (LICENSE.md).",
+  "Возможности (по README): перевод любой игры в реальном времени — текст на экране распознаётся встроенными OneOCR или Windows OCR, а перевод показывается поверх оригинала. Сервисы перевода: бесплатный Google Translate без ключа, Gemini, Groq, ChatGPT, Mistral или полностью офлайн через Ollama и LM Studio. Аккуратный оверлей: исходный текст стирается, а перевод рисуется на его фоне подходящим цветом (есть автоподбор цвета фона). Режим манги находит речевые пузыри, читает вертикальный японский текст справа налево, пропускает фуригану и работает с английскими комиксами. Перевод голоса: Whisper или FunASR (японский, китайский, корейский, английский, кантонский) — модели работают локально; захват звука системы и детекция речи Silero VAD. Озвучивание перевода (TTS): ElevenLabs, Google Cloud TTS, Windows TTS или бесплатный офлайн Supertonic на 31 языке. Умный перевод учитывает предыдущие строки и описание игры (Info about the game можно сохранить под каждую игру), есть перевод буфера обмена, окно истории ChatBox, до 5 выделенных областей, исключаемые регионы и игнорируемые фразы, несколько API-ключей на случай лимитов.",
+  "Горячие клавиши по умолчанию (все перенастраиваются): Alt+G — старт и стоп перевода, Alt+Q — выделить область, Alt+F — показать или скрыть оверлей, Alt+C — ChatBox, Alt+T — перевести заново, Alt+K — перевод голоса, Alt+B — выбранные области, Alt+P — настройки, Alt+L — журнал. Требования: Windows 10 или 11, игру нужно запускать в оконном или безрамочно-оконном режиме — в эксклюзивном полноэкранном оверлей не виден; на Windows 10 сначала выберите приложение кнопкой Select Application. Рекомендуемые связки: быстро и бесплатно — OneOCR плюс Google Translate; лучшее качество — OneOCR плюс Gemini (модель gemini-flash-lite-latest по бесплатному ключу Google AI Studio); полностью офлайн — OneOCR или Windows OCR плюс Ollama или LM Studio. Поставка: RSTGameTranslation_v6.4.zip (320 МБ) — распаковать в любую папку и запустить rst.exe. Интерфейс английский, поддержка — в Discord проекта."
+ ],
+ "g": [
+  "Скачайте RSTGameTranslation_v6.4.zip со страницы релизов thanhkeke97/RSTGameTranslation, распакуйте в любую папку и запустите rst.exe.",
+  "Запустите игру в оконном или безрамочно-оконном режиме: в эксклюзивном полноэкранном оверлей не отображается.",
+  "В Settings → Language выберите язык игры и свой язык.",
+  "В Settings → Translation выберите сервис: Google Translate (бесплатно, без ключа), Gemini, Groq, ChatGPT, Mistral или офлайн Ollama и LM Studio; при необходимости добавьте ключи.",
+  "В Settings → OCR/Screen Selection выберите OneOCR (для манги включите Manga Mode) или Windows OCR.",
+  "Нажмите Select Application и укажите окно игры либо нажмите Alt+Q и выделите область с текстом (для манги — всю страницу).",
+  "Нажмите Alt+F, чтобы показать оверлей, и Alt+G — чтобы начать перевод; для озвучки голоса включите Whisper или FunASR в Settings → Audio и нажмите Alt+K."
+ ],
+ "es": "RSTGameTranslation (RST): an open-source real-time translator for games, manga and game voices on Windows 10/11 (GPL-3.0) built with WPF — reads on-screen text (OneOCR or Windows OCR), translates via Google Translate, Gemini, Groq, ChatGPT, Mistral or offline Ollama and LM Studio and draws the translation over the original text; a manga mode with speech bubbles and vertical Japanese, voice translation via Whisper or FunASR, text-to-speech output (ElevenLabs, Google TTS, Windows TTS, offline Supertonic)",
+ "ef": [
+  "RSTGameTranslation (thanhkeke97/RSTGameTranslation, RST) is Real-time Screen Translation for Gaming: it translates games, manga and game voices in real time with OCR and AI translation. Built with WPF (.NET) with part of the backend in Python and PyTorch, it uses Whisper.Net, NAudio and System.Speech. GPL-3.0 licence (LICENSE.md).",
+  "Features (per README): translate any game in real time — on-screen text is read by the built-in OneOCR or Windows OCR and the translation is shown over the original. Translation services: free Google Translate with no key, Gemini, Groq, ChatGPT, Mistral or fully offline via Ollama and LM Studio. A natural-looking overlay erases the original text and draws the translation on its background in a matching colour (automatic background colour matching is available). Manga Mode finds speech bubbles, reads vertical Japanese right to left, skips furigana and also works with English comics. Voice translation: Whisper or FunASR (Japanese, Chinese, Korean, English, Cantonese) with models running locally; system audio capture and Silero VAD speech detection. Text-to-speech: ElevenLabs, Google Cloud TTS, Windows TTS or free offline Supertonic in 31 languages. Smart translation uses previous lines and a description of the game (Info about the game can be saved per game); there is clipboard translation, a ChatBox history window, up to 5 selected areas, excluded regions and ignored phrases, and several API keys for rate limits.",
+  "Default hotkeys (all remappable): Alt+G start or stop translation, Alt+Q select an area, Alt+F show or hide the overlay, Alt+C ChatBox, Alt+T retranslate, Alt+K voice translation, Alt+B show selected areas, Alt+P settings, Alt+L log. Requirements: Windows 10 or 11, the game must run in windowed or borderless windowed mode because the overlay is hidden in exclusive fullscreen; on Windows 10 click Select Application first. Recommended setups: quick and free — OneOCR plus Google Translate; best quality — OneOCR plus Gemini (the gemini-flash-lite-latest model with a free Google AI Studio key); fully offline — OneOCR or Windows OCR plus Ollama or LM Studio. Delivery: RSTGameTranslation_v6.4.zip (320 MB), unzip anywhere and run rst.exe. English UI, support in the project Discord."
+ ],
+ "eg": [
+  "Download RSTGameTranslation_v6.4.zip from the thanhkeke97/RSTGameTranslation releases page, unpack it anywhere and run rst.exe.",
+  "Run your game in windowed or borderless windowed mode: the overlay does not show in exclusive fullscreen.",
+  "In Settings → Language pick the game's language and your own.",
+  "In Settings → Translation choose a service: Google Translate (free, no key), Gemini, Groq, ChatGPT, Mistral or offline Ollama and LM Studio; add keys if needed.",
+  "In Settings → OCR/Screen Selection choose OneOCR (turn on Manga Mode for manga) or Windows OCR.",
+  "Click Select Application and pick the game window, or press Alt+Q and drag a box around the text area (the whole page for manga).",
+  "Press Alt+F to show the overlay and Alt+G to start translating; for voice translation enable Whisper or FunASR in Settings → Audio and press Alt+K."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11",
+  "bit": "x64",
+  "cpu": "4-ядерный x64",
+  "ram": "4 ГБ (для локальных моделей — от 8 ГБ)",
+  "disk": "Около 1 ГБ (плюс модели Whisper, FunASR, Supertonic по желанию)",
+  "extra": "Для онлайн-переводчиков — интернет и при желании API-ключ (Google Translate работает без ключа); для офлайна — Ollama или LM Studio; игру запускать в оконном или безрамочном режиме; интерфейс английский",
+  "cpuEn": "4-core x64",
+  "ramEn": "4 GB (8 GB+ for local models)",
+  "diskEn": "About 1 GB (plus Whisper, FunASR and Supertonic models if you use them)",
+  "extraEn": "Internet and optionally an API key for online translators (Google Translate needs no key); Ollama or LM Studio for offline use; run the game in windowed or borderless mode; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"976": {
+ "s": "Torrentinim: открытый самохостируемый торрент-поисковик и краулер (API-only, без интерфейса) на Nim — крошечный бинарник около 700 КБ и в среднем 24 МБ RAM: сам собирает торренты и magnet-ссылки с eztv, 1337x, nyaa, yts и др. и отдаёт поиск по JSON API на localhost:50123; лицензия MIT + NO CLAUDE (MITNC-1.0); задуман для интеграции с Sonarr и Radarr",
+ "f": [
+  "Torrentinim (sergiotapia/torrentinim) — «очень экономичный по памяти самохостируемый API-only торрент-поисковик»: нативный для Linux, Mac и Windows, написан на Nim. Это не классический торрент-клиент, а поисковый движок с краулером: вы скачиваете бинарник, запускаете его — и он сам начинает собирать данные с поддерживаемых сайтов в локальную базу, а затем отвечает на поисковые запросы по HTTP в формате JSON. По README среднее потребление памяти — около 24 МБ, размер бинарника — около 700 КБ.",
+  "Как работает (по README): запуск без церемоний — скачал бинарник и запустил. Первый запуск с переменной окружения NUKE_MY_DATABASE=true инициализирует базу; все последующие запуски должны идти без неё, иначе база будет очищена. Сервер поднимается на http://localhost:50123, поиск идёт через JSON-эндпоинт /search с параметрами query и page. Переменные окружения TORRENTINIM_PORT (порт) и ALLOW_ORIGINS (разрешённые CORS-источники) позволяют встроить движок в свои сервисы. Полностью поддерживаемые сайты: eztv, 1337x, nyaa, rarbg, torrentdownloads.me, yts; thepiratebay раньше поддерживался, но сайт закрылся. Цели проекта: API-only, нативная поддержка Linux, Mac и Windows, обход нескольких индексаторов, высокая производительность и очень низкое потребление памяти, простой для понимания исходный код; интеграция с Sonarr и Radarr помечена как планируемая. У проекта есть официальный Discord.",
+  "Выпуск v0.9.0 (Torrentinim_windows.zip, 756 КБ; есть также linux и macos архивы) — распаковать и запускать exe из командной строки. Исходники собираются при Nim 1.2.0 или новее. Лицензия необычная: MIT + NO CLAUDE License (MITNC-1.0, файл LICENSE), вклад предыдущих авторов остаётся под исходной MIT (LICENSE-MIT). Графического интерфейса нет — только консоль и JSON API, поэтому программа рассчитана на интеграцию и автоматизацию, а не на ручной поиск. Репозиторий активен: последние коммиты датируются декабрём 2026 года."
+ ],
+ "g": [
+  "Скачайте Torrentinim_windows.zip со страницы релизов sergiotapia/torrentinim и распакуйте в удобную папку.",
+  "Откройте командную строку в этой папке и выполните первый запуск с инициализацией базы: задайте переменную окружения NUKE_MY_DATABASE=true и запустите torrentinim.exe.",
+  "Дождитесь сообщения о запуске на http://localhost:50123 — краулер начнёт сам собирать торренты и magnet-ссылки с поддерживаемых сайтов.",
+  "Проверьте поиск, запросив JSON-эндпоинт /search с параметрами query и page через браузер или curl.",
+  "При последующих запусках НЕ задавайте NUKE_MY_DATABASE, иначе база очистится: просто запускайте exe.",
+  "При необходимости смените порт переменной TORRENTINIM_PORT и разрешите CORS-источники через ALLOW_ORIGINS.",
+  "Подключите JSON-эндпоинт к своим скриптам или будущей интеграции с Sonarr и Radarr; обсуждение — в Discord проекта."
+ ],
+ "es": "Torrentinim: an open-source self-hosted API-only torrent search engine and crawler written in Nim — a tiny ~700 KB binary averaging 24 MB of RAM that crawls eztv, 1337x, nyaa, yts and more for torrents and magnet links and serves JSON search on localhost:50123; MIT + NO CLAUDE licence (MITNC-1.0); built for automation and Sonarr/Radarr integration",
+ "ef": [
+  "Torrentinim (sergiotapia/torrentinim) is a very low memory-footprint, self-hosted API-only torrent search engine with native support for Linux, Mac and Windows, written in Nim. It is not a torrent client but a search engine with a crawler: you download the binary, run it, and it starts slurping data from supported sites into a local database and answers search requests over HTTP as JSON. Per README, average RAM usage is about 24 MB and the binary is about 700 KB.",
+  "How it works (per README): run without ceremony — download the binary and run it. A first run with the NUKE_MY_DATABASE=true environment variable initialises the database; all later runs must omit it or the whole database is wiped. The server listens on http://localhost:50123 and search uses the /search JSON endpoint with query and page parameters. The TORRENTINIM_PORT (port) and ALLOW_ORIGINS (CORS origins) environment variables let you embed the engine in your own services. Fully supported sites: eztv, 1337x, nyaa, rarbg, torrentdownloads.me, yts; thepiratebay was supported before the site went down. Project goals: API-only, native Linux, Mac and Windows support, crawling multiple indexers, high performance with a very low memory footprint and easy-to-understand source code; Sonarr and Radarr integration is marked as planned. There is an official Discord server.",
+  "Release v0.9.0 (Torrentinim_windows.zip, 756 KB; linux and macos archives also exist) is unpacked and run from a command prompt. Source builds need Nim 1.2.0 or newer. The licence is unusual: MIT + NO CLAUDE License (MITNC-1.0, LICENSE file), with earlier contributions staying under the original MIT (LICENSE-MIT). There is no GUI, only the console and the JSON API, so the tool targets integration and automation rather than manual searching. The repository is active: the latest commits are from December 2026."
+ ],
+ "eg": [
+  "Download Torrentinim_windows.zip from the sergiotapia/torrentinim releases page and unpack it into a folder.",
+  "Open a command prompt in that folder and do the first run with database initialisation: set the NUKE_MY_DATABASE=true environment variable and run torrentinim.exe.",
+  "Wait for the message that it is running on http://localhost:50123: the crawler starts collecting torrents and magnet links from the supported sites.",
+  "Test search by requesting the /search JSON endpoint with query and page parameters from a browser or curl.",
+  "On later runs do NOT set NUKE_MY_DATABASE, otherwise the database is wiped: just run the exe.",
+  "If needed change the port with TORRENTINIM_PORT and allow CORS origins with ALLOW_ORIGINS.",
+  "Wire the JSON endpoint into your scripts or the future Sonarr and Radarr integration; discussion happens in the project Discord."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также Linux, macOS)",
+  "bit": "x64",
+  "cpu": "Любой",
+  "ram": "1 ГБ (среднее потребление около 24 МБ)",
+  "disk": "Около 50 МБ (плюс база данных)",
+  "extra": "Интернет для краулинга; консольный сервер на localhost:50123; графического интерфейса нет — только JSON API; интерфейс командной строки английский",
+  "cpuEn": "Any",
+  "ramEn": "1 GB (about 24 MB average use)",
+  "diskEn": "About 50 MB (plus the database)",
+  "extraEn": "Internet for crawling; a console server on localhost:50123; no GUI, JSON API only; English command-line interface"
+ },
+ "shot": {"action": "keep"}
+},
+"977": {
+ "s": "puNES: открытый эмулятор Nintendo Entertainment System (NES/Famicom) и проигрыватель музыки NSF/NSF2/NSFe на Qt (GPL-2.0) — высокоточная эмуляция с сотнями мапперов (0–547 и др.), переписанное ядро и поддержка FDS в версии 0.111, сборки OpenGL и D3D9 для x86_64 и i686 (32-битная работает и на Windows XP), портативный режим, 12 языков интерфейса, включая русский",
+ "f": [
+  "puNES (punesemu/puNES) — Qt-based Nintendo Entertainment System emulator and NSF/NSF2/NSFe Music Player: эмулятор приставки NES (Famicom) и проигрыватель чиптюн-музыки в форматах NSF, NSF2 и NSFe. Написан на C с интерфейсом на Qt; сборки есть для Windows (OpenGL и D3D9, x86_64 и i686), Linux (AppImage), FreeBSD и OpenBSD. Лицензия GPL-2.0 (файл COPYING).",
+  "В версии 0.111 (по changelog): переписаны все мапперы, переписано управление WRAM, VRAM, PRGROM, CHROM и nametables, переписана поддержка FDS — с выбором режима записи: хранить изменения в отдельном diff-файле (теперь в формате IPS, применимом к оригинальному образу) или писать прямо в образ FDS/QD, что делает его переносимым в другие эмуляторы; переписаны формат и управление сохранениями состояния. В README опубликован большой список поддерживаемых мапперов (0–547 и другие, сотни позиций). Внимание: сохранения состояния из версии 0.110 и старше больше не совместимы; 32-битные сборки совместимы с Windows XP.",
+  "Релиз v0.111: punes-0.111-x86_64-win-opengl.zip (23,9 МБ, указан в каталоге), а также варианты x86_64 и i686 с OpenGL и D3D9. Портативный режим включается тремя способами: exe лежит в папке с файлом puNES.cfg; exe переименован с суффиксом _p (например, punes64_p.exe); или запуск с ключом --portable. Список ключей командной строки выводится по -h. Интерфейс переведён сообществом на 12 языков: арабский, китайский, английский, французский, немецкий, венгерский, итальянский, польский, португальский, русский, испанский, турецкий (переводы через Crowdin). Разработка активна, ночные сборки в разработке выкладываются через nightly.link; автор предупреждает, что из-за переделки ядра могли появиться новые ошибки."
+ ],
+ "g": [
+  "Скачайте punes-0.111-x86_64-win-opengl.zip со страницы релизов punesemu/puNES и распакуйте в удобную папку.",
+  "Запустите punes64.exe; если нужен портативный режим без записи в профиль, положите рядом файл puNES.cfg, переименуйте exe с суффиксом _p или запускайте с ключом --portable.",
+  "Откройте через меню File → Open ROM образ игры NES/Famicom (или NSF/NSFe для музыки).",
+  "В настройках видео выберите OpenGL или D3D9 (зависит от сборки) и при необходимости масштабирование и фильтры.",
+  "Настройте управление в разделе Input и выберите язык интерфейса в настройках — русский среди поддерживаемых есть.",
+  "Сохраняйте состояние игры через меню; помните, что сохранения версии 0.110 и старше несовместимы.",
+  "Полный список опций командной строки можно посмотреть, запустив puNES с ключом -h."
+ ],
+ "es": "puNES: an open-source Nintendo Entertainment System (NES/Famicom) emulator and NSF/NSF2/NSFe music player built with Qt (GPL-2.0) — accurate emulation with hundreds of mappers (0–547 and more), a rewritten core and FDS support in version 0.111, OpenGL and D3D9 builds for x86_64 and i686 (the 32-bit one still runs on Windows XP), portable mode, 12 UI languages including Russian",
+ "ef": [
+  "puNES (punesemu/puNES) is a Qt-based Nintendo Entertainment System emulator and NSF/NSF2/NSFe Music Player: an emulator of the NES (Famicom) console and a chiptune player for NSF, NSF2 and NSFe files. Written in C with a Qt interface; builds exist for Windows (OpenGL and D3D9, x86_64 and i686), Linux (AppImage), FreeBSD and OpenBSD. GPL-2.0 licence (COPYING file).",
+  "In version 0.111 (per changelog): all mappers were rewritten, WRAM, VRAM, PRGROM, CHROM and nametables management was rewritten, FDS support was rewritten with a selectable write mode — keep changes in an external diff file (now in IPS format, applicable to the original image) or write them directly to the FDS/QD image, making it portable to other emulators; save state format and management were rewritten. The README lists a large set of supported mappers (0–547 and more, hundreds of entries). Note: save states from version 0.110 or earlier are no longer compatible; 32-bit builds are Windows XP compatible.",
+  "Release v0.111: punes-0.111-x86_64-win-opengl.zip (23.9 MB, the one linked in the catalogue), plus x86_64 and i686 variants in OpenGL and D3D9. Portable mode has three triggers: the exe sits in a folder containing puNES.cfg; the exe is renamed with the _p suffix (e.g. punes64_p.exe); or it is started with --portable. Command-line options are listed with -h. The community translated the UI into 12 languages: Arabic, Chinese, English, French, German, Hungarian, Italian, Polish, Portuguese, Russian, Spanish, Turkish (via Crowdin). Development is active, work-in-progress nightly builds are published through nightly.link, and the author warns that core changes may have introduced new bugs."
+ ],
+ "eg": [
+  "Download punes-0.111-x86_64-win-opengl.zip from the punesemu/puNES releases page and unpack it into a folder.",
+  "Run punes64.exe; for a portable mode that does not touch the profile put a puNES.cfg file next to it, rename the exe with the _p suffix or start it with --portable.",
+  "Open a NES/Famicom ROM image (or an NSF/NSFe file for music) via File → Open ROM.",
+  "In the video settings choose OpenGL or D3D9 (depending on the build) and set scaling and filters as you like.",
+  "Configure controls under Input and pick the UI language in settings: Russian is among the supported ones.",
+  "Save states from the menu; remember that save states from version 0.110 or earlier are not compatible.",
+  "Start puNES with the -h argument to see the full list of command-line options."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8 / 10 / 11 (32-битная сборка совместима с Windows XP)",
+  "bit": "x64 / x86",
+  "cpu": "Любой",
+  "ram": "1 ГБ",
+  "disk": "Около 100 МБ",
+  "extra": "Видеокарта с OpenGL или Direct3D 9; ROM-файлы игр в комплект не входят; интерфейс на 12 языках, включая русский",
+  "cpuEn": "Any",
+  "ramEn": "1 GB",
+  "diskEn": "About 100 MB",
+  "extraEn": "A GPU with OpenGL or Direct3D 9; game ROMs are not included; 12 UI languages including Russian"
+ },
+ "shot": {"action": "keep"}
+},
+"978": {
+ "s": "MirrorX: открытое решение удалённого рабочего стола, разворачиваемое на своём сервере или в облаке (GPL-3.0) на Rust и Tauri — GPU-ускорение, 4K при 60 FPS, передача видео, звука и файлов, сквозное шифрование; клиент для Windows и macOS, серверы Portal и Relay отдельными проектами; ранняя стадия развития, обратная совместимость не гарантируется",
+ "f": [
+  "MirrorX (MirrorX-Desktop/MirrorX) — открытое решение для удалённого рабочего стола, рассчитанное на компании, команды и частных пользователей. Всё под вашим контролем: систему можно развернуть на своих серверах или в облаке, поддерживается сквозное шифрование. Высокая производительность — GPU-ускорение, разрешение 4K и 60 FPS, чтобы удалённый рабочий стол ощущался как локальный. Лицензия GPL-3.0.",
+  "Состав и возможности (по README): клиент MirrorX (этот репозиторий), серверы MirrorX Portal Server и MirrorX Relay Server (отдельные репозитории) и бесплатные публичные серверы от сообщества (например, в Сеуле, 1 vCPU и 1 ГБ RAM — просьба не злоупотреблять). Заявленные функции: передача видео и аудио, передача файлов, кроссплатформенность и поддержка мобильных устройств. Платформы: macOS и Windows уже готовы (в v0.1.5 — MirrorX_x64.zip для Windows и .dmg для macOS), Linux, Android, iOS и Web — в разработке. Внимание из README: проект на ранней стадии, обратная совместимость не гарантируется. Технологии: Rust, Tauri, Tokio, FFmpeg, egui, windows-rs, SvelteKit, daisyUI и Tailwind CSS; медиабиблиотеки собираются отдельным проектом media_libraries_auto_build.",
+  "Сборка из исходников (по README): нужны Node.js и yarn v3, tauri-cli, заранее собранные медиабиблиотеки из MirrorX-Desktop/media_libraries_auto_build, путь к которым задаётся переменной окружения MIRRORX_MEDIA_LIBS_PATH (в Windows — через [Environment]::SetEnvironmentVariable на уровне Machine, от администратора), затем cargo tauri dev. Обычному пользователю проще взять готовый MirrorX_x64.zip (0.1.5, 32 МБ). Интерфейс английский; в репозитории есть китайская версия README."
+ ],
+ "g": [
+  "Скачайте MirrorX_x64.zip со страницы релизов MirrorX-Desktop/MirrorX и распакуйте в удобную папку.",
+  "Установите MirrorX и на вторую машину, к которой хотите подключаться (или соберите её из исходников по инструкции README).",
+  "Для подключения нужен Portal Server: поднимите собственный из репозитория MirrorX-Desktop/portal либо используйте публичный сервер сообщества (например, в Сеуле), не злоупотребляя им.",
+  "При необходимости разверните Relay Server из репозитория MirrorX-Desktop/relay и укажите его в настройках.",
+  "Запустите MirrorX и укажите адрес Portal Server, чтобы устройства нашли друг друга.",
+  "Подключитесь к удалённому рабочему столу и проверьте качество: разрешение до 4K, частота до 60 FPS, звук и передача файлов.",
+  "Учитывайте раннюю стадию проекта: протокол и форматы могут меняться без обратной совместимости — следите за обновлениями."
+ ],
+ "es": "MirrorX: an open-source remote desktop solution you can deploy on-premises or in the cloud (GPL-3.0), built with Rust and Tauri — GPU acceleration, 4K at 60 FPS, video, audio and file transfer, end-to-end encryption; a client for Windows and macOS, and separate Portal and Relay server projects; early-stage project, backward compatibility is not guaranteed",
+ "ef": [
+  "MirrorX (MirrorX-Desktop/MirrorX) is an open-source remote desktop solution designed for enterprises, teams and individuals. Everything stays under your control: it can be deployed on-premises and/or in the cloud and supports end-to-end encryption. Performance: GPU acceleration, 4K resolution and 60 FPS make the remote desktop feel like a local one. GPL-3.0 licence.",
+  "Components and features (per README): the MirrorX client (this repository), the MirrorX Portal Server and MirrorX Relay Server (separate repositories) and free public servers provided by the community (for example in Seoul, 1 vCPU and 1 GB RAM — please do not abuse them). Stated features: video and audio passthrough, file transfer, cross-platform support and mobile devices. Platforms: macOS and Windows are ready (v0.1.5 ships MirrorX_x64.zip for Windows and a .dmg for macOS), while Linux, Android, iOS and Web are work in progress. Note from the README: the project is at an early stage and backward compatibility is not guaranteed. Tech stack: Rust, Tauri, Tokio, FFmpeg, egui, windows-rs, SvelteKit, daisyUI and Tailwind CSS; media libraries are built by the separate media_libraries_auto_build project.",
+  "Building from source (per README): Node.js and yarn v3, tauri-cli, prebuilt media libraries from MirrorX-Desktop/media_libraries_auto_build whose path goes into the MIRRORX_MEDIA_LIBS_PATH environment variable (in Windows via [Environment]::SetEnvironmentVariable at Machine level, as administrator), then cargo tauri dev. End users are better off with the ready MirrorX_x64.zip (0.1.5, 32 MB). English UI; the repository also has a Chinese README."
+ ],
+ "eg": [
+  "Download MirrorX_x64.zip from the MirrorX-Desktop/MirrorX releases page and unpack it into a folder.",
+  "Install MirrorX on the second machine you want to connect to as well (or build it from source following the README).",
+  "A Portal Server is required for connections: host your own from the MirrorX-Desktop/portal repository or use the community public server (for example in Seoul) without abusing it.",
+  "If needed deploy a Relay Server from the MirrorX-Desktop/relay repository and point the settings at it.",
+  "Launch MirrorX and enter the Portal Server address so the devices can find each other.",
+  "Connect to the remote desktop and check the quality: up to 4K, up to 60 FPS, audio and file transfer.",
+  "Keep the early stage in mind: the protocol and formats may change without backward compatibility, so follow the updates."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (клиент также для macOS; Linux, Android, iOS и Web в разработке)",
+  "bit": "x64",
+  "cpu": "4-ядерный x64",
+  "ram": "4 ГБ",
+  "disk": "Около 150 МБ",
+  "extra": "Сервер MirrorX Portal (свой или публичный от сообщества) и при желании Relay; GPU ускоряет захват и отображение; проект ранний — совместимость версий не гарантируется; интерфейс английский",
+  "cpuEn": "4-core x64",
+  "ramEn": "4 GB",
+  "diskEn": "About 150 MB",
+  "extraEn": "A MirrorX Portal server (your own or a community public one) and optionally Relay; a GPU speeds up capture and display; early-stage project, version compatibility not guaranteed; English UI"
+ },
+ "shot": {"action": "keep"}
+}
+}

@@ -1,0 +1,346 @@
+{
+"859": {
+ "s": "Keypirinha: быстрый лаунчер по нажатию клавиш для Windows — запуск программ, открытие файлов и ссылок, поиск и вычисления; портативный 7z-архив, официальные пакеты и SDK",
+ "f": [
+  "Keypirinha (Keypirinha/Keypirinha) — бесплатный лаунчер с открытым кодом (лицензия в репозитории): «A fast keystroke launcher for Windows» — запуск программ, открытие файлов и ссылок по мере ввода; сайт keypirinha.com.",
+  "Возможности (по README и сайту): официальные пакеты (репозиторий Keypirinha/Packages) расширяют каталог, калькулятор, буфер обмена и многое другое; SDK (Keypirinha/SDK) для своих пакетов на Python; поддержка в Gitter; портативный режим.",
+  "keypirinha-2.26-x64-portable.7z (2.26, 8,33 МБ, Windows 10/11 x64; в релизе есть x86-сборка). Для распаковки нужен 7-Zip; права администратора не нужны; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте keypirinha-2.26-x64-portable.7z со страницы релизов GitHub (Keypirinha/Keypirinha) и распакуйте 7-Zip в постоянную папку.",
+  "Запустите keypirinha.exe — иконка появится в трее, а строка поиска откроется по Ctrl+Win (по умолчанию).",
+  "Начните вводить имя программы, файла или папки и нажмите Enter для запуска.",
+  "Установите нужные официальные пакеты (Keypirinha/Packages) через меню Configure Keypirinha или вручную в папку Packages.",
+  "Настройте горячую клавишу и внешний вид в конфигурационных файлах (PackageControl и др.).",
+  "Для автозапуска добавьте ярлык keypirinha.exe в автозагрузку; для своих пакетов используйте SDK (Python)."
+ ],
+ "es": "Keypirinha: a fast keystroke launcher for Windows — launch programs, open files and links, search and calculate; a portable 7z archive, official packages and an SDK",
+ "ef": [
+  "Keypirinha (Keypirinha/Keypirinha) is a free open-source (licence in repo) launcher: A fast keystroke launcher for Windows — launch programs, open files and links as you type; website keypirinha.com.",
+  "Features (per README and website): official packages (Keypirinha/Packages repository) extend the catalog, calculator, clipboard and more; the SDK (Keypirinha/SDK) is for your own Python packages; Gitter support; portable mode.",
+  "keypirinha-2.26-x64-portable.7z (2.26, 8.33 MB, Windows 10/11 x64; an x86 build exists in the release). 7-Zip is needed to unpack; no admin rights; English UI."
+ ],
+ "eg": [
+  "Download keypirinha-2.26-x64-portable.7z from the GitHub releases page (Keypirinha/Keypirinha) and unpack it with 7-Zip into a permanent folder.",
+  "Run keypirinha.exe: the tray icon appears and the search bar opens with Ctrl+Win (default).",
+  "Start typing a program, file or folder name and press Enter to launch it.",
+  "Install the official packages you need (Keypirinha/Packages) via the Configure Keypirinha menu or manually into the Packages folder.",
+  "Set the hotkey and appearance in the configuration files (PackageControl etc.).",
+  "For autostart put a shortcut to keypirinha.exe into Startup; use the SDK (Python) for your own packages."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; x86 в релизе)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "100 МБ (рекомендуется 256 МБ)",
+  "disk": "50 МБ свободного места",
+  "extra": "7-Zip для распаковки; права администратора не нужны; интернет не нужен; интерфейс английский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "100 MB (256 MB recommended)",
+  "diskEn": "50 MB free space",
+  "extraEn": "7-Zip to unpack; no admin rights; no internet needed; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"860": {
+ "s": "distribyted: торрент-клиент с загрузкой файлов по требованию как файловая система — торренты монтируются как ФС, файлы скачиваются при чтении, веб-интерфейс, YAML-конфиг; GPL-3.0",
+ "f": [
+  "distribyted (distribyted/distribyted) — бесплатный клиент с открытым кодом (GPL-3.0): «Torrent client with on-demand file downloading as a filesystem» — торренты монтируются как файловая система, файлы подгружаются при чтении.",
+  "Возможности (по README): веб-интерфейс, конфигурация в YAML, есть Docker-образ; на Windows для монтирования может понадобиться WinFsp (по README).",
+  "distribyted-v0.15.0-windows-amd64.exe (0.15.0, 81,1 МБ, Windows 10/11 x64 — один exe). Права администратора не нужны; интернет обязателен; соблюдайте законодательство о торрент-трафике в вашей стране; интерфейс английский (веб-UI)."
+ ],
+ "g": [
+  "Скачайте distribyted-v0.15.0-windows-amd64.exe со страницы релизов GitHub (distribyted/distribyted).",
+  "На Windows установите WinFsp, если планируете монтировать торренты как диск (по README).",
+  "Запустите distribyted — он создаст конфигурацию и запустит веб-интерфейс (адрес и порт смотрите в выводе).",
+  "Откройте веб-интерфейс и добавьте торрент (magnet или файл) в раздел конфигурации.",
+  "Откройте смонтированную папку или диск: файлы скачиваются по мере чтения.",
+  "Настройте папки и трекеры в YAML-конфиге; соблюдайте законодательство о торрент-трафике."
+ ],
+ "es": "distribyted: a torrent client with on-demand file downloading as a filesystem — torrents mounted as a filesystem, files fetched on read, web UI, YAML config; GPL-3.0",
+ "ef": [
+  "distribyted (distribyted/distribyted) is a free open-source (GPL-3.0) client: Torrent client with on-demand file downloading as a filesystem — torrents are mounted as a filesystem and files are fetched when read.",
+  "Features (per README): a web UI, YAML configuration, a Docker image; on Windows mounting may need WinFsp (per README).",
+  "distribyted-v0.15.0-windows-amd64.exe (0.15.0, 81.1 MB, Windows 10/11 x64, single exe). No admin rights; internet is mandatory; comply with the torrent laws of your country; English UI (web UI)."
+ ],
+ "eg": [
+  "Download distribyted-v0.15.0-windows-amd64.exe from the GitHub releases page (distribyted/distribyted).",
+  "On Windows install WinFsp if you plan to mount torrents as a drive (per README).",
+  "Run distribyted: it creates a config and starts the web UI (see its output for the address and port).",
+  "Open the web UI and add a torrent (magnet or file) in the configuration section.",
+  "Open the mounted folder or drive: files download as you read them.",
+  "Set folders and trackers in the YAML config; comply with the torrent laws of your country."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (рекомендуется 512 МБ)",
+  "disk": "200 МБ + место под кэш",
+  "extra": "WinFsp для монтирования (по README); интернет; соблюдение законодательства о торрент-трафике; интерфейс английский (веб-UI)",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (512 MB recommended)",
+  "diskEn": "200 MB + room for cache",
+  "extraEn": "WinFsp for mounting (per README); internet; comply with torrent laws; English UI (web UI)"
+ },
+ "shot": {"action": "keep"}
+},
+"861": {
+ "s": "Boxedwine: эмулятор для запуска Windows-приложений — 32-битный Wine плюс эмуляция ядра Linux и процессора; Windows, macOS, Linux и Web (WASM JIT), OpenGL, Direct3D до 9.0c, Vulkan; карточка — web-сборка TinyCore 15 + Wine 11.0",
+ "f": [
+  "Boxedwine (danoon2/Boxedwine) — бесплатный эмулятор с открытым кодом (GPL v2) на C++ и SDL: «Emulator that can run Windows programs» — запускает 32-битный Wine и эмулирует ядро Linux и процессор; Windows, macOS, Linux и Web.",
+  "Возможности (по README): 16- и 32-битные Windows-программы; OpenGL, Direct3D и Vulkan; версия 26R2 (26.1.1) до ~2 раз быстрее 26R1 (кроме Win32); WASM JIT для браузера (однопоточный и многопоточный); Direct3D до 9.0c в WASM/Web; нативные интерфейсы для Windows, macOS и Linux; CD/DVD ISO и BIN/CUE; в релизе: Boxedwine-26R2-Web.zip, Boxedwine26R2-Windows-Portable-x64-Arm64.zip, установщик Windows, сборки для Mac, Linux (flatpak, zip, deb), TinyCore15Wine11.0.zip и TinyCore15Wine11.0-web.zip.",
+  "TinyCore15Wine11.0-web.zip (26.1.1, 92,2 МБ — web-сборка с образом TinyCore Linux 15 и Wine 11.0; десктопные сборки лежат в том же релизе). 64-битные Windows-приложения не поддерживаются; права администратора не нужны; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте TinyCore15Wine11.0-web.zip со страницы релизов GitHub (danoon2/Boxedwine) — или десктопную сборку Boxedwine26R2-Windows-Portable-x64-Arm64.zip либо установщик.",
+  "Для web-сборки используйте её с браузерной версией Boxedwine (WASM JIT) по инструкции README.",
+  "Для десктопной сборки запустите Boxedwine.exe и укажите папку с образом TinyCore/Wine.",
+  "Поместите ваши 32-битные Windows-программы в папку образа или смонтируйте ISO (CD/DVD) по README.",
+  "Запустите приложение внутри Boxedwine; настройте OpenGL, Direct3D или Vulkan в параметрах.",
+  "Помните: 64-битные Windows-программы не запускаются; сохраняйте изменения в образе."
+ ],
+ "es": "Boxedwine: an emulator for running Windows apps — 32-bit Wine plus Linux kernel and CPU emulation; Windows, macOS, Linux and Web (WASM JIT), OpenGL, Direct3D up to 9.0c, Vulkan; this card is the web build with TinyCore 15 + Wine 11.0",
+ "ef": [
+  "Boxedwine (danoon2/Boxedwine) is a free open-source (GPL v2) emulator in C++ and SDL: Emulator that can run Windows programs — it runs 32-bit Wine and emulates the Linux kernel and CPU; Windows, macOS, Linux and Web.",
+  "Features (per README): 16- and 32-bit Windows programs; OpenGL, Direct3D and Vulkan; version 26R2 (26.1.1) is up to about 2x faster than 26R1 (except Win32); WASM JIT for the browser (single- and multi-threaded); Direct3D up to 9.0c in WASM/Web; native UIs for Windows, macOS and Linux; CD/DVD ISO and BIN/CUE; the release has Boxedwine-26R2-Web.zip, Boxedwine26R2-Windows-Portable-x64-Arm64.zip, a Windows installer, Mac and Linux builds (flatpak, zip, deb), TinyCore15Wine11.0.zip and TinyCore15Wine11.0-web.zip.",
+  "TinyCore15Wine11.0-web.zip (26.1.1, 92.2 MB, a web build with the TinyCore Linux 15 image and Wine 11.0; desktop builds are in the same release). 64-bit Windows apps are not supported; no admin rights; English UI."
+ ],
+ "eg": [
+  "Download TinyCore15Wine11.0-web.zip from the GitHub releases page (danoon2/Boxedwine), or the desktop Boxedwine26R2-Windows-Portable-x64-Arm64.zip build or installer.",
+  "For the web build use it with the browser version of Boxedwine (WASM JIT) as described in the README.",
+  "For the desktop build run Boxedwine.exe and point it to the TinyCore/Wine image folder.",
+  "Put your 32-bit Windows programs into the image folder or mount an ISO (CD/DVD) per README.",
+  "Start the app inside Boxedwine; configure OpenGL, Direct3D or Vulkan in the settings.",
+  "Remember: 64-bit Windows apps do not run; keep your changes in the image."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также macOS, Linux, Web)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый (2+ ядра)",
+  "ram": "1 ГБ (рекомендуется 2 ГБ)",
+  "disk": "500 МБ + место под образы",
+  "extra": "32-битные Windows-программы; браузер с WASM для web-сборки; права администратора не нужны; интерфейс английский",
+  "cpuEn": "Any x86-compatible (2+ cores)",
+  "ramEn": "1 GB (2 GB recommended)",
+  "diskEn": "500 MB + room for images",
+  "extraEn": "32-bit Windows programs; a WASM-capable browser for the web build; no admin rights; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"862": {
+ "s": "CleanMyTV: бесплатное приложение для Mac, Windows и Linux, которое чистит Android TV по Wi-Fi — отключает предустановленный мусор и ставит CleanMyTV Home, домашний экран без рекламы настраивается с компьютера; без Python, Java, Android Studio и adb",
+ "f": [
+  "CleanMyTV (wingedpanther/cleanmytv) — бесплатное приложение с открытым кодом (лицензия в репозитории) для macOS, Windows и Linux: чистит Android TV по Wi-Fi.",
+  "Возможности (по README): отключает предустановленные лишние приложения и ставит CleanMyTV Home — домашний экран без рекламы, настраиваемый с компьютера; не нужны Python, Java, Android Studio и adb; списки чистки для конкретных телевизоров от проекта cleanyourtv (Gathin23); USER-GUIDE.md (откат, устранение неполадок), KNOWN-DEVICES.md; Discord; в 0.15.7 — полировка, сворачиваемые ряды вроде «Все приложения», разблокировка до перезапуска ТВ, телевизоры Snowa.",
+  "CleanMyTV-Setup-0.15.7.exe (0.15.7, 112 МБ, Windows 10/11 x64). Компьютер и ТВ должны быть в одной Wi-Fi-сети, на ТВ включена отладка по сети (ADB); отключение системных приложений может сломать функции ТВ — читайте USER-GUIDE.md (есть откат); интерфейс английский."
+ ],
+ "g": [
+  "Скачайте CleanMyTV-Setup-0.15.7.exe со страницы релизов GitHub (wingedpanther/cleanmytv) и установите.",
+  "Подключите компьютер и Android TV к одной Wi-Fi-сети; на ТВ включите отладку по ADB (режим разработчика).",
+  "Запустите CleanMyTV и выберите ваш телевизор в списке (на ТВ подтвердите подключение).",
+  "Посмотрите список чистки для вашей модели (KNOWN-DEVICES.md) и отметьте, что отключать.",
+  "Нажмите кнопку очистки — приложение отключит выбранное и установит CleanMyTV Home.",
+  "Настройте домашний экран с компьютера; при проблемах или для возврата используйте USER-GUIDE.md (раздел откат)."
+ ],
+ "es": "CleanMyTV: a free Mac, Windows and Linux app that cleans an Android TV over Wi-Fi — turns off preinstalled bloat and installs CleanMyTV Home, an ad-free home screen configured from the computer; no Python, Java, Android Studio or adb",
+ "ef": [
+  "CleanMyTV (wingedpanther/cleanmytv) is a free open-source (licence in repo) app for macOS, Windows and Linux: it cleans an Android TV over Wi-Fi.",
+  "Features (per README): switches off preinstalled bloat apps and installs CleanMyTV Home — an ad-free home screen configured from the computer; no Python, Java, Android Studio or adb needed; per-TV cleanup lists from the cleanyourtv project (Gathin23); USER-GUIDE.md (rollback, troubleshooting), KNOWN-DEVICES.md; Discord; 0.15.7 brings polish, wrapping rows like All apps, unlocking lasting until the TV restarts, Snowa TVs.",
+  "CleanMyTV-Setup-0.15.7.exe (0.15.7, 112 MB, Windows 10/11 x64). The computer and TV must be on the same Wi-Fi network with network ADB debugging enabled on the TV; disabling system apps may break TV features, so read USER-GUIDE.md (rollback included); English UI."
+ ],
+ "eg": [
+  "Download CleanMyTV-Setup-0.15.7.exe from the GitHub releases page (wingedpanther/cleanmytv) and install it.",
+  "Connect the computer and the Android TV to the same Wi-Fi network; enable ADB debugging (developer mode) on the TV.",
+  "Launch CleanMyTV and pick your TV in the list (confirm the connection on the TV).",
+  "Check the cleanup list for your model (KNOWN-DEVICES.md) and tick what to disable.",
+  "Press the clean button: the app disables the selected items and installs CleanMyTV Home.",
+  "Configure the home screen from the computer; if anything goes wrong or to revert, follow USER-GUIDE.md (rollback section)."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также macOS, Linux)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "512 МБ (рекомендуется 1 ГБ)",
+  "disk": "300 МБ свободного места",
+  "extra": "Android TV в той же Wi-Fi-сети с включённой отладкой ADB; риск поломки функций ТВ, есть откат; интерфейс английский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "512 MB (1 GB recommended)",
+  "diskEn": "300 MB free space",
+  "extraEn": "Android TV on the same Wi-Fi network with ADB debugging enabled; risk of breaking TV features, rollback available; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"863": {
+ "s": "Rowel: локальный менеджер секретов — пароли, пасскейки, карты, ID, SSH-ключи, .env-файлы, банковские счета, Wi-Fi в одном зашифрованном хранилище на ваших устройствах; без аккаунта, сервера и подписки; GPL-3.0",
+ "f": [
+  "Rowel (fwdai/rowel) — бесплатный локальный менеджер секретов с открытым кодом (GPL-3.0): пароли, пасскейки, карты, удостоверения, SSH-ключи, .env-файлы, банковские счета и Wi-Fi в одном зашифрованном хранилище на собственных устройствах — без аккаунта, сервера и подписки.",
+  "Возможности (по README): macOS, Windows, Linux, iOS; синхронизация опционально через собственное облако (хранится только шифротекст); документация для браузерного расширения, агентов (docs/agents) и модель угроз (threat-model), SECURITY.md.",
+  "Rowel_1.2.3_x64-setup.exe (1.2.3, 15,3 МБ, Windows 10/11 x64; есть портативный zip). Мастер-пароль невосстанавливаем — храните его надёжно; проект молодой; права администратора для установки; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте Rowel_1.2.3_x64-setup.exe со страницы релизов GitHub (fwdai/rowel) и установите (или распакуйте портативный zip).",
+  "При первом запуске создайте мастер-пароль и сохраните его в надёжном месте — восстановить его нельзя.",
+  "Добавьте записи: пароли, пасскейки, карты, SSH-ключи, .env-файлы, Wi-Fi и банковские счета.",
+  "Хранилище остаётся зашифрованным локально; сервер и аккаунт не используются.",
+  "При необходимости включите синхронизацию через собственное облако (туда попадает только шифротекст).",
+  "Подключите браузерное расширение и агентов по документации (docs); модель угроз описана в threat-model и SECURITY.md."
+ ],
+ "es": "Rowel: a local-first secrets manager — passwords, passkeys, cards, IDs, SSH keys, .env files, bank accounts, Wi-Fi in one encrypted vault on your devices; no account, server or subscription; GPL-3.0",
+ "ef": [
+  "Rowel (fwdai/rowel) is a free open-source (GPL-3.0) local-first secrets manager: passwords, passkeys, cards, IDs, SSH keys, .env files, bank accounts and Wi-Fi in one encrypted vault on your own devices — no account, no server, no subscription.",
+  "Features (per README): macOS, Windows, Linux, iOS; optional sync through your own cloud (only ciphertext is stored); docs for the browser extension and for agents (docs/agents), a threat model and SECURITY.md.",
+  "Rowel_1.2.3_x64-setup.exe (1.2.3, 15.3 MB, Windows 10/11 x64; a portable zip exists too). The master password is unrecoverable, keep it safe; the project is young; admin rights for installation; English UI."
+ ],
+ "eg": [
+  "Download Rowel_1.2.3_x64-setup.exe from the GitHub releases page (fwdai/rowel) and install it (or unpack the portable zip).",
+  "On first launch create a master password and store it somewhere safe: it cannot be recovered.",
+  "Add entries: passwords, passkeys, cards, SSH keys, .env files, Wi-Fi and bank accounts.",
+  "The vault stays encrypted locally; no server or account is used.",
+  "If needed enable sync through your own cloud (only ciphertext goes there).",
+  "Connect the browser extension and agents as described in docs; the threat model is in threat-model and SECURITY.md."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также macOS, Linux, iOS)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "200 МБ (рекомендуется 512 МБ)",
+  "disk": "100 МБ свободного места",
+  "extra": "Мастер-пароль невосстанавливаем; права администратора для установки; интернет не нужен (кроме синхронизации); интерфейс английский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "200 MB (512 MB recommended)",
+  "diskEn": "100 MB free space",
+  "extraEn": "Master password is unrecoverable; admin rights for installation; no internet (except sync); English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"864": {
+ "s": "Torrent File Editor: GUI-редактор и создатель .torrent-файлов на Qt — создание торрентов и правка существующих: трекеры, web seeds, комментарий, флаг private",
+ "f": [
+  "Torrent File Editor (torrent-file-editor/torrent-file-editor) — бесплатный инструмент с открытым кодом (GNU GPL v3.0 или новее) на Qt: «Qt based GUI tool designed to create and edit .torrent files»; автор — Ivan Romanov, сайт torrent-file-editor.github.io.",
+  "Возможности (по README): создание и редактирование торрент-файлов — трекеры, web seeds, комментарий, флаг private (по README); переводы сообщества на Crowdin; инструкции по сборке — в README.",
+  "torrent-file-editor-1.0.3-x64.exe (1.0.3, 13,3 МБ, Windows 10/11 x64). Права администратора нужны для установки; интерфейс многоязычный (переводы Crowdin); интернет не нужен."
+ ],
+ "g": [
+  "Скачайте torrent-file-editor-1.0.3-x64.exe со страницы релизов GitHub (torrent-file-editor/torrent-file-editor) и установите.",
+  "Запустите программу: для нового торрента выберите Create Torrent File.",
+  "Укажите файл или папку, добавьте трекеры и web seeds, при необходимости комментарий и флаг private.",
+  "Нажмите Save и укажите имя .torrent-файла.",
+  "Для правки существующего торрента откройте его через Open Torrent File, измените поля и сохраните.",
+  "Проверьте результат, загрузив торрент в клиент; переводы и сборка описаны в README и на Crowdin."
+ ],
+ "es": "Torrent File Editor: a Qt GUI tool to create and edit .torrent files — build torrents and edit existing ones: trackers, web seeds, comment, private flag",
+ "ef": [
+  "Torrent File Editor (torrent-file-editor/torrent-file-editor) is a free open-source (GNU GPL v3.0 or later) Qt tool: Qt based GUI tool designed to create and edit .torrent files; author Ivan Romanov, website torrent-file-editor.github.io.",
+  "Features (per README): creating and editing torrent files — trackers, web seeds, comment, private flag (per README); community translations on Crowdin; build instructions in the README.",
+  "torrent-file-editor-1.0.3-x64.exe (1.0.3, 13.3 MB, Windows 10/11 x64). Admin rights are needed for installation; multilingual UI (Crowdin translations); no internet needed."
+ ],
+ "eg": [
+  "Download torrent-file-editor-1.0.3-x64.exe from the GitHub releases page (torrent-file-editor/torrent-file-editor) and install it.",
+  "Launch the app: for a new torrent choose Create Torrent File.",
+  "Pick a file or folder, add trackers and web seeds, optionally a comment and the private flag.",
+  "Press Save and choose the .torrent file name.",
+  "To edit an existing torrent open it via Open Torrent File, change the fields and save.",
+  "Check the result by loading the torrent into a client; translations and building are covered in the README and on Crowdin."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "100 МБ (рекомендуется 256 МБ)",
+  "disk": "50 МБ свободного места",
+  "extra": "Права администратора для установки; интерфейс многоязычный (переводы Crowdin); интернет не нужен",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "100 MB (256 MB recommended)",
+  "diskEn": "50 MB free space",
+  "extraEn": "Admin rights for installation; multilingual UI (Crowdin translations); no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"865": {
+ "s": "FlyPhotos: один из самых быстрых просмотрщиков фото для Windows, современная замена заброшенному Google Picasa Photo Viewer — WinUI 3, плавные анимации, мгновенный запуск; MSI с GitHub бесплатно",
+ "f": [
+  "FlyPhotos (riyasy/FlyPhotos) — бесплатный просмотрщик фотографий для Windows с открытым кодом (лицензия в репозитории): «One of the fastest photo viewers for Windows», современная замена прекратившего развитие Google Picasa Photo Viewer.",
+  "Возможности (по README): построен на WinUI 3, WinRT и Win2D; плавные анимации и мгновенный запуск; демонстрация на YouTube; версия в Microsoft Store платная, а MSI с GitHub — бесплатный (лучший способ поддержать автора — купить в Store).",
+  "FlyPhotosInstaller_2.10.1_x64.msi (2.10.1, 44,2 МБ, Windows 10/11 x64). Права администратора нужны для установки; интернет не нужен; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте FlyPhotosInstaller_2.10.1_x64.msi со страницы релизов GitHub (riyasy/FlyPhotos) и установите.",
+  "При желании свяжите просмотрщик с расширениями изображений в параметрах Windows по умолчанию.",
+  "Откройте фото двойным кликом или перетащите файл в окно FlyPhotos.",
+  "Листайте стрелками, масштабируйте колесом мыши — анимации плавные, запуск мгновенный.",
+  "Установите приложение в Microsoft Store, если хотите поддержать автора платной версией.",
+  "Проверяйте обновления на странице релизов; вернуть прежние ассоциации можно в параметрах Windows по умолчанию."
+ ],
+ "es": "FlyPhotos: one of the fastest photo viewers for Windows, a modern replacement for the discontinued Google Picasa Photo Viewer — WinUI 3, smooth animations, instant startup; the GitHub MSI is free",
+ "ef": [
+  "FlyPhotos (riyasy/FlyPhotos) is a free open-source (licence in repo) photo viewer for Windows: One of the fastest photo viewers for Windows, a modern replacement for the discontinued Google Picasa Photo Viewer.",
+  "Features (per README): built with WinUI 3, WinRT and Win2D; smooth animations and instant startup; a YouTube demo; the Microsoft Store version is paid while the GitHub MSI is free (buying it in the Store is the best way to support the author).",
+  "FlyPhotosInstaller_2.10.1_x64.msi (2.10.1, 44.2 MB, Windows 10/11 x64). Admin rights are needed for installation; no internet needed; English UI."
+ ],
+ "eg": [
+  "Download FlyPhotosInstaller_2.10.1_x64.msi from the GitHub releases page (riyasy/FlyPhotos) and install it.",
+  "Optionally associate the viewer with image extensions in the Windows Default apps settings.",
+  "Open a photo by double-click or drag a file into the FlyPhotos window.",
+  "Browse with the arrow keys and zoom with the mouse wheel: animations are smooth and startup is instant.",
+  "Install the app from the Microsoft Store if you want to support the author with the paid version.",
+  "Check for updates on the releases page; restore previous associations in Windows Default apps if needed."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый (2+ ядра)",
+  "ram": "200 МБ (рекомендуется 512 МБ)",
+  "disk": "100 МБ свободного места",
+  "extra": "Права администратора для установки; интернет не нужен; интерфейс английский",
+  "cpuEn": "Any x86-compatible (2+ cores)",
+  "ramEn": "200 MB (512 MB recommended)",
+  "diskEn": "100 MB free space",
+  "extraEn": "Admin rights for installation; no internet needed; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"866": {
+ "s": "Discord Proxy (version.dll): локальный прокси для Discord Desktop без глобального прокси и ускорение UDP в голосовых каналах — version.dll для перехвата только процессов Discord, поддержка SOCKS5 и HTTP, автопереключение и резервный режим для голоса",
+ "f": [
+  "Discord Proxy (aiqinxuancai/discord-proxy) — бесплатный инструмент с открытым кодом (лицензия в репозитории): «Discord Proxy (version.dll)» — локальный прокси для Discord Desktop без глобального прокси и ускорение UDP в голосовых каналах.",
+  "Как работает (по README): version.dll прозрачно форвардит вызовы; локальные хуки перехватывают только процессы Discord и дочерние; системный прокси Windows не изменяется; совместимость с обновлениями Discord 1.0.9273+: перехват updater.node (чтение ALL_PROXY/HTTPS_PROXY/HTTP_PROXY), блокировка перезаписи ProxyEnable, преобразование HTTP CONNECT в SOCKS5 (RFC 1928/1929 с авторизацией); голос UDP: настоящий SOCKS5 UDP ASSOCIATE с совместимостью IOCP/overlapped I/O для discord_voice.node (BND.ADDR=0.0.0.0, RFC 1929), резервный режим UDP preamble/decoy в auto, если прокси не умеет UDP; одноразовая установка хука на один поток; есть спутниковый репозиторий DiscordProxyStart.",
+  "x64.zip (0.0.14, 229 КБ, Windows 10/11 x64; есть x86.zip). Скопируйте содержимое x64.zip в папку установки Discord (по README) и перезапустите Discord; обновления Discord могут перезаписать файл; инструмент неофициальный; прокси должен поддерживать SOCKS5 или HTTP; документация китайская."
+ ],
+ "g": [
+  "Скачайте x64.zip со страницы релизов GitHub (aiqinxuancai/discord-proxy) и распакуйте.",
+  "Закройте Discord полностью.",
+  "Скопируйте содержимое x64.zip (включая version.dll) в папку установки Discord (по README).",
+  "Укажите адрес прокси SOCKS5 или HTTP в настройках или файле по README; инструмент сам перехватит updater.node и discord_voice.node.",
+  "Запустите Discord через DiscordProxyStart (по README) или обычным способом; голос в UDP ускорится, если прокси поддерживает UDP (иначе сработает резервный режим auto).",
+  "После обновлений Discord проверяйте, что файл на месте, и обновляйте прокси со страницы релизов; помните о неофициальности инструмента."
+ ],
+ "es": "Discord Proxy (version.dll): a local proxy for Discord Desktop without a global proxy plus UDP acceleration in voice channels — version.dll hooks only Discord processes, SOCKS5 and HTTP support, auto fallback for voice",
+ "ef": [
+  "Discord Proxy (aiqinxuancai/discord-proxy) is a free open-source (licence in repo) tool: Discord Proxy (version.dll) — a local proxy for Discord Desktop without a global proxy and UDP acceleration in voice channels.",
+  "How it works (per README): version.dll forwards calls transparently; local hooks intercept only Discord processes and their children; the Windows system proxy is not modified; compatible with Discord updater 1.0.9273+: it hooks updater.node (reads ALL_PROXY/HTTPS_PROXY/HTTP_PROXY), blocks the ProxyEnable override and converts HTTP CONNECT to SOCKS5 (RFC 1928/1929 with auth); voice UDP: a real SOCKS5 UDP ASSOCIATE with IOCP/overlapped I/O compatibility for discord_voice.node (BND.ADDR=0.0.0.0, RFC 1929), and a UDP preamble/decoy fallback in auto mode when the proxy has no UDP; one-time single-thread hook install; a companion DiscordProxyStart repository exists.",
+  "x64.zip (0.0.14, 229 KB, Windows 10/11 x64; x86.zip too). Copy the x64.zip contents into the Discord install folder (per README) and restart Discord; Discord updates may overwrite the file; the tool is unofficial; the proxy must support SOCKS5 or HTTP; Chinese docs."
+ ],
+ "eg": [
+  "Download x64.zip from the GitHub releases page (aiqinxuancai/discord-proxy) and unpack it.",
+  "Close Discord completely.",
+  "Copy the x64.zip contents (including version.dll) into the Discord install folder (per README).",
+  "Enter the SOCKS5 or HTTP proxy address in the settings or file described in the README; the tool hooks updater.node and discord_voice.node itself.",
+  "Start Discord via DiscordProxyStart (per README) or the usual way; voice over UDP speeds up if the proxy supports UDP (otherwise the auto fallback kicks in).",
+  "After Discord updates check that the file is still in place and update the proxy from the releases page; remember the tool is unofficial."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ свободной памяти",
+  "disk": "5 МБ свободного места",
+  "extra": "Установленный Discord Desktop; прокси SOCKS5 или HTTP; документация китайская; инструмент неофициальный",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB of free memory",
+  "diskEn": "5 MB free space",
+  "extraEn": "Installed Discord Desktop; a SOCKS5 or HTTP proxy; Chinese docs; unofficial tool"
+ },
+ "shot": {"action": "keep"}
+}
+}

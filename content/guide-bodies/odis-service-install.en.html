@@ -1,0 +1,40 @@
+<h2>What you need</h2>
+<ul>
+<li>Windows 10/11 x64, 8 GB+ RAM, 60 GB+ free on drive C:.</li>
+<li>Java 8 x64: ODIS is built on the Eclipse platform and will not start without Java.</li>
+<li>Diagnostic interface: VAS5054A (USB/Bluetooth) or any J2534 adapter with D-PDU API support.</li>
+<li>An ODIS Service distribution with the 01.Setup folder, the licence/launcher folder and the PostSetup image.</li>
+</ul>
+<div class="warn">Install ODIS on a clean system, or at least without other VAG diagnostic software next to it. Do not change the install path: PostSetup and the brand database are wired to the default directory and the update breaks elsewhere.</div>
+<h2>Installation step by step</h2>
+<div class="gsteps">
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">1</span><b>Run the installer from the 01.Setup folder</b></div>
+<p>Start <code>OffboardDiagSetup-Service_*.exe</code> as administrator and keep the suggested path — the program lands in <code>C:\Program Files (x86)\Offboard_Diagnostic_Information_System_Service</code>. When the installer asks for a licence file, point it at <code>license.dat</code> from the distribution folder and let the install finish.</p></div>
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">2</span><b>Replace OffboardDiagLauncher.exe in the program folder</b></div>
+<p>After installation copy <code>OffboardDiagLauncher.exe</code> from the licence folder of the distribution into <code>C:\Program Files (x86)\Offboard_Diagnostic_Information_System_Service</code>, replacing the existing file. Without this ODIS stops at a licence error on the splash screen.</p></div>
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">3</span><b>Mount the PostSetup image and point it to the local directory</b></div>
+<p>On Windows 10/11 an ISO mounts via right-click → Mount (otherwise use a virtual drive such as Alcohol 120%). Launch ODIS from the desktop shortcut — the PostSetup “Configuration data input” window appears. Press “Select local directory…” and pick the <code>postsetup\update</code> folder on the mounted drive: the URL field should show something like <code>file:///G:/postsetup/update</code>. Leave user name and password empty.</p>
+<figure class="gfig"><img src="img/guides/odis-service-install/postsetup-folder.jpg" alt="ODIS PostSetup configuration data input window with URL file:///G:/postsetup/update and the Select local directory button"><figcaption><b>PostSetup configuration data input:</b> the URL field points at the mounted drive with postsetup\update. If the path with update is rejected, use the postsetup folder or the drive root.</figcaption></figure></div>
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">4</span><b>Tick four languages: DE, GB, US, RU</b></div>
+<p>In the installation language list check Deutsch (de_DE), English (GB), English (US) and Russian — this exact set guarantees the brand database installs completely, including Russian block descriptions. Press next.</p>
+<figure class="gfig"><img src="img/guides/odis-service-install/postsetup-langs.jpg" alt="ODIS PostSetup language selection with Deutsch, English GB and English US checked"><figcaption><b>PostSetup language selection:</b> Deutsch, English (GB) and English (US) checked; add Russian and continue.</figcaption></figure></div>
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">5</span><b>Wait for the database update and verify versions</b></div>
+<p>The update takes 20–40 minutes, then ODIS restarts itself. Verify: open “Program information” → “Versions” on the right. You should see the product version, the MCD server (VW-MCD) and the list of ODX projects per brand — that means the database is in place.</p>
+<figure class="gfig"><img src="img/guides/odis-service-install/versions-info.jpg" alt="ODIS Service version information window with product version, MCD server and ODX project list"><figcaption><b>“Version information”:</b> product, didb diagnostic data per language, MCD server and ODX projects (AU21X, AU24x, …). An empty ODX list means PostSetup did not complete.</figcaption></figure></div>
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">6</span><b>Connect the VAS5054A or J2534 adapter</b></div>
+<p>The order matters: adapter into the car OBD socket → ignition on → USB or Bluetooth pairing with the laptop → launch ODIS. Device Manager should show VAS5054 (Windows usually installs the driver itself). For J2534 adapters install the driver from the adapter kit first, then select it in ODIS as the diagnostic interface.</p>
+<figure class="gfig"><img src="img/guides/odis-service-install/vas5054a.jpg" alt="ODIS Service splash screen with group brand logos and Java and Eclipse marks"><figcaption><b>ODIS Service splash:</b> the Java and Eclipse logos at the bottom are not decoration — without Java 8 x64 the program never starts.</figcaption></figure></div>
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">7</span><b>Enable offline mode so it stops asking for a login</b></div>
+<p>After connecting to a car ODIS may demand online access. The distribution kit contains an offline configuration file — copy it into the program folder per the kit readme and the online login prompts stop. Additionally keep the local connection profile active in Admin → Connections.</p></div>
+</div>
+<h2 id="trouble">Common errors and how to fix them</h2>
+<table>
+<tr><th>Symptom</th><th>Cause</th><th>Fix</th></tr>
+<tr><td>PostSetup: update source not found</td><td>wrong path on the mounted drive</td><td>try the folder without \update or the drive root (step 3)</td></tr>
+<tr><td>Licence error on start</td><td>OffboardDiagLauncher.exe not replaced</td><td>copy the launcher from the distribution with replacement (step 2)</td></tr>
+<tr><td>ODIS demands online login after connecting</td><td>offline config not applied</td><td>step 7 + local profile in Admin → Connections</td></tr>
+<tr><td>VAS5054A not detected</td><td>no Bluetooth pairing or USB driver</td><td>replug USB, pair BT again, Softing driver from the kit</td></tr>
+<tr><td>PostSetup update aborts</td><td>antivirus blocks writes to Program Files</td><td>run as administrator, pause AV until the update finishes</td></tr>
+<tr><td>ODX project list empty</td><td>PostSetup ran without languages/brand data</td><td>repeat steps 3–5 with DE/GB/US/RU ticked</td></tr>
+</table>
+<div class="note">Get the ODIS Service distribution with PostSetup and the brand database from the <a href="../prog/5-odis-service-postsetup.html">SOFTBASE catalog</a>. Did not work first try — message us on Telegram <a href="https://t.me/Igorjan29">@Igorjan29</a> and we will walk through the steps.</div>

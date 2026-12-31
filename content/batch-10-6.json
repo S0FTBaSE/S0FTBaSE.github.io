@@ -1,0 +1,364 @@
+{
+"1011": {
+ "s": "Яндекс Браузер с Алисой AI: браузер на Chromium от Яндекса — голосовой и AI-ассистент Алиса, перевод и озвучка видео с восьми языков, пересказ страниц и роликов, защита Протект от фишинга и слежки, синхронизация с телефоном; бесплатный; установщик 12,3 МБ",
+ "f": [
+  "Яндекс Браузер — браузер на движке Chromium, заточенный под русскоязычных пользователей. Главная фишка — Алиса AI: она живёт в поисковой строке, в чате и на любой открытой странице, отвечает на вопросы, пересказывает длинные тексты и видео, помогает писать и переводить. Встроенная нейросеть умеет переводить видео: распознаёт иностранную речь, переводит её и озвучивает на русском (заявлена поддержка восьми языков).",
+  "Кроме AI-функций: «Протект» — фирменная защита от фишинга, вредоносных сайтов и слежки (блокирует опасные загрузки и трекеры), встроенный перевод страниц и изображений, синхронизация вкладок, паролей, закладок и истории между компьютером и телефоном через аккаунт Яндекса, лента Дзен на стартовой странице, режим чтения, скриншоты и генерация текстов и картинок по запросу.",
+  "Лицензия и нюансы: браузер бесплатный и проприетарный, принадлежит Яндексу; поиск по умолчанию — Яндекс, часть функций (синхронизация, Алиса AI, генерация картинок) требует аккаунта Яндекса, а расширенные лимиты — подписки Яндекс Плюс. Программа собирает данные для персонализации поиска и рекламы, и это стоит учитывать тем, кто трепетно относится к приватности. Версия в каталоге — 26.12.1; заявлена поддержка Windows 11 и Windows 10 (64-бит), интерфейс на русском."
+ ],
+ "g": [
+  "Запустите скачанный установщик, примите соглашение и дождитесь установки.",
+  "При первом запуске войдите в аккаунт Яндекса, чтобы включить синхронизацию закладок, паролей, вкладок и истории, или пропустите этот шаг.",
+  "Импортируйте данные из другого браузера по предложению мастера или через «Настройки → Профили».",
+  "Вызовите Алису AI: введите запрос в адресную строку или нажмите кнопку Алисы на панели — она ответит, перескажет страницу или поможет с текстом.",
+  "Включите «Протект» в разделе «Настройки → Безопасность», а перевод страниц — кнопкой в адресной строке или через настройки языков.",
+  "На странице с иностранным видео нажмите кнопку перевода видео на панели браузера и выберите язык озвучки — перевод работает для поддерживаемых видео.",
+  "В «Настройки → Браузер» смените поисковик по умолчанию и при желании отключите ленту Дзен на странице новой вкладки."
+ ],
+ "es": "Yandex Browser with Alice AI: a Chromium-based browser from Yandex — the Alice voice and AI assistant, video translation and dubbing from eight languages, page and video summaries, Protect anti-phishing and anti-tracking, sync with your phone; free; 12.3 MB installer",
+ "ef": [
+  "Yandex Browser is a Chromium-based browser tailored to Russian-speaking users. Its headline feature is Alice AI: it lives in the address bar, in chat and on any open page, answers questions, summarises long texts and videos, and helps you write and translate. A built-in neural engine translates videos: it recognises foreign speech, translates it and dubs it in Russian (eight languages are claimed).",
+  "Beyond AI: Protect, Yandex's own shield against phishing, malicious sites and tracking (it blocks dangerous downloads and trackers); built-in translation of pages and images; syncing tabs, passwords, bookmarks and history between PC and phone via a Yandex account; the Zen feed on the start page; reading mode; screenshots; and text and image generation on request.",
+  "Licence and caveats: the browser is free and proprietary, owned by Yandex; Yandex is the default search engine, some features (sync, Alice AI, image generation) require a Yandex account, and extended limits come with a Yandex Plus subscription. The program collects data for search and ad personalisation, which privacy-conscious users should keep in mind. The catalog version is 26.12.1; Windows 11 and Windows 10 (64-bit) are supported, and the UI is in Russian."
+ ],
+ "eg": [
+  "Run the downloaded installer, accept the agreement and wait for installation to finish.",
+  "On first launch sign in with a Yandex account to enable sync of bookmarks, passwords, tabs and history, or skip this step.",
+  "Import data from another browser via the wizard or through Settings → Profiles.",
+  "Call Alice AI: type a request into the address bar or click the Alice button on the toolbar — it answers, summarises the page or helps with text.",
+  "Enable Protect under Settings → Security, and page translation via the address-bar button or the language settings.",
+  "On a page with a foreign-language video click the video translation button on the browser toolbar and pick the dubbing language — it works for supported videos.",
+  "Under Settings → Browser change the default search engine and, if you like, turn off the Zen feed on the new tab page."
+ ],
+ "spec": {
+  "os": "Windows 11 и Windows 10 (64-бит)",
+  "bit": "x64",
+  "cpu": "x86-64",
+  "ram": "Минимум 4 ГБ",
+  "disk": "Около 1 ГБ",
+  "extra": "Доступ в интернет; аккаунт Яндекса для синхронизации и части AI-функций; бесплатно, с рекламными интеграциями и лентой Дзен",
+  "cpuEn": "x86-64",
+  "ramEn": "4 GB minimum",
+  "diskEn": "About 1 GB",
+  "extraEn": "Internet access; a Yandex account for sync and some AI features; free, with advertising integrations and the Zen feed"
+ },
+ "shot": {"action": "keep"}
+},
+"1012": {
+ "s": "Punto Switcher: бесплатная утилита Яндекса, автоматически переключающая раскладку клавиатуры, когда текст набран не в том языке, — «ghbdtn» превращается в «привет»; горячие клавиши, история буфера обмена до 30 записей, дневник набранного текста с паролем, автозамена; 4,7 МБ",
+ "f": [
+  "Punto Switcher следит за тем, что вы печатаете, и само определяет, что текст набран в неверной раскладке: достаточно набрать «ghbdtn» или «Зщтщ», как утилита переключит язык и заменит набранное на «привет» или «Punto». Работает в любой программе — браузерах, мессенджерах, Word, Excel, почте; вручную преобразовать выделенный текст можно сочетанием Shift+Pause (на ноутбуках — Shift+Break).",
+  "Дополнительные возможности: настраиваемые горячие клавиши переключения и преобразования, список исключений для программ, где автопереключение мешает (игры, IDE, терминалы), буфер обмена с историей до 30 записей и сохранением в файл, «Дневник» — запись всего набранного на клавиатуре с защитой паролем, автозамена сокращений, транслитерация и смена системных горячих клавиш раскладки.",
+  "Лицензия и нюансы: программа бесплатная, проприетарная, разрабатывается Яндексом (первоначально — Сергеем Москалёвым). Установщик нередко предлагает дополнительно Яндекс Браузер и другие продукты — снимайте галочки. Некоторые антивирусы могут насторожиться из-за перехвата клавиатуры для автопереключения и дневника — это штатное поведение, но дневник лучше включать осознанно. Версия в каталоге — 4.5.0; заявлены Windows 10 и 11, интерфейс на русском."
+ ],
+ "g": [
+  "Запустите скачанный установщик Punto Switcher, примите соглашение и на этапе предложений снимите галочки с дополнительных программ (например, Яндекс Браузера).",
+  "После установки значок утилиты появится в системном трее рядом с часами — она уже следит за раскладкой.",
+  "Наберите текст не в той раскладке (например, «ghbdtn») — Punto автоматически переключит язык и заменит его на «привет»; вручную это делает сочетание Shift+Pause (на ноутбуках Shift+Break).",
+  "Откройте «Настройки → Горячие клавиши» и при необходимости назначьте свои сочетания для переключения раскладки и преобразования выделенного текста.",
+  "В «Настройки → Исключения» добавьте программы, в которых автопереключение мешает (игры, IDE, терминалы).",
+  "Включите буфер обмена в настройках — утилита запомнит до 30 скопированных текстов, которые можно вставлять заново.",
+  "При необходимости включите «Дневник» и задайте пароль: программа будет сохранять всё набранное на клавиатуре."
+ ],
+ "es": "Punto Switcher: a free Yandex utility that switches the keyboard layout automatically when text is typed in the wrong language — “ghbdtn” turns into the Russian word for “hello”; hotkeys, clipboard history of up to 30 entries, a password-protected typing diary and auto-replace; 4.7 MB",
+ "ef": [
+  "Punto Switcher watches what you type and detects when the text was entered in the wrong keyboard layout: type “ghbdtn” and the tool switches the language and replaces it with the Russian word for “hello”. It works in any application — browsers, messengers, Word, Excel, email; to convert selected text manually press Shift+Pause (Shift+Break on laptops).",
+  "Extras: configurable hotkeys for switching and converting, an exclusion list for apps where auto-switching gets in the way (games, IDEs, terminals), a clipboard with history of up to 30 entries and saving to a file, a Diary that records everything typed on the keyboard and is protected by a password, abbreviation auto-replace, transliteration and customisation of the system layout hotkeys.",
+  "Licence and caveats: the program is free and proprietary, developed by Yandex (originally by Sergey Moskalev). The installer often offers Yandex Browser and other products — untick them. Some antivirus engines may flag the keyboard interception used for auto-switching and the diary — that is expected behaviour, but enable the diary consciously. The catalog version is 4.5.0; Windows 10 and 11 are supported, with a Russian interface."
+ ],
+ "eg": [
+  "Run the downloaded Punto Switcher installer, accept the agreement and untick any extra programs (such as Yandex Browser) offered during setup.",
+  "After installation the tool's icon appears in the system tray next to the clock — it is already watching the layout.",
+  "Type text in the wrong layout (for example “ghbdtn”) — Punto switches the language and converts it automatically; manually do it with Shift+Pause (Shift+Break on laptops).",
+  "Open Settings → Hotkeys and assign your own combinations for switching the layout and converting selected text if needed.",
+  "Under Settings → Exclusions add apps where auto-switching gets in the way (games, IDEs, terminals).",
+  "Enable the clipboard in the settings — the tool remembers up to 30 copied texts you can paste again.",
+  "If needed, enable the Diary and set a password: the program will record everything typed on the keyboard."
+ ],
+ "spec": {
+  "os": "Windows 10 и Windows 11 (актуальная версия 4.x)",
+  "bit": "x86 и x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 256 МБ",
+  "disk": "Около 30 МБ",
+  "extra": "Права администратора для установки; программа висит в трее и запускается с Windows; бесплатно",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "256 MB or more",
+  "diskEn": "About 30 MB",
+  "extraEn": "Administrator rights for installation; the tool stays in the tray and starts with Windows; free"
+ },
+ "shot": {"action": "keep"}
+},
+"1013": {
+ "s": "Microsoft Edge: браузер Microsoft на движке Chromium — вертикальные вкладки, Workspaces, Коллекции, встроенный PDF-редактор, режим Internet Explorer для старых корпоративных сайтов, ИИ-помощник Copilot, спящие вкладки и экономия ресурсов; бесплатный; в каталоге — корпоративный MSI для x64 (203,6 МБ)",
+ "f": [
+  "Microsoft Edge — браузер на Chromium, который поставляется с Windows 10 и 11, но доступен и для ручной установки (в каталоге — корпоративный MSI-пакет MicrosoftEdgeEnterpriseX64.msi). Благодаря движку Chromium он совместим с большинством расширений из Chrome Web Store и Edge Add-ons, синхронизируется через учётную запись Microsoft и знаком по интерфейсу тем, кто работал с Chrome.",
+  "Заметные функции: вертикальные вкладки (удобно при десятках открытых страниц), группы вкладок и Workspaces — отдельные наборы вкладок под проекты, Коллекции для сбора ссылок и заметок, встроенный PDF-редактор с выделением и чтением вслух, «Спящие вкладки» и «Экономия ресурсов» для уменьшения нагрузки на память и процессор, режим IE для устаревших корпоративных сайтов, защита от отслеживания, SmartScreen, InPrivate, перевод страниц и помощник Copilot с пересказом страниц и PDF.",
+  "Лицензия и нюансы: браузер бесплатный, проприетарный; версия в каталоге — 151.0.4129.107 и рассчитана на Windows 10/11 (64-бит), старые Windows 7/8.1 актуальным Edge не поддерживаются. Корпоративный MSI удобен для развёртывания в организации (групповые политики, офлайн-установка), домашнему пользователю проще скачать обычный установщик с microsoft.com/edge. Учтите, что Edge активно предлагает учётную запись Microsoft, Bing по умолчанию и телеметрию, а в Windows 11 его нельзя полностью удалить штатными средствами."
+ ],
+ "g": [
+  "Запустите MicrosoftEdgeEnterpriseX64.msi (или скачайте обычный установщик с microsoft.com/edge) и подтвердите запрос UAC.",
+  "При первом запуске войдите в учётную запись Microsoft, если нужна синхронизация закладок, паролей и истории, или выберите вход без синхронизации.",
+  "Импортируйте данные из Chrome или другого браузера по предложению мастера либо начните с чистого профиля.",
+  "Включите вертикальные вкладки: правый клик по панели вкладок → «Включить вертикальные вкладки».",
+  "Для экономии памяти откройте «Настройки → Система и производительность» и включите «Спящие вкладки» и «Экономия ресурсов».",
+  "Для старых корпоративных сайтов включите «Режим Internet Explorer» в «Настройки → Браузер по умолчанию».",
+  "Значок Copilot в правом верхнем углу открывает ИИ-помощника для пересказа страниц и PDF-документов."
+ ],
+ "es": "Microsoft Edge: Microsoft's Chromium-based browser — vertical tabs, Workspaces, Collections, a built-in PDF editor, Internet Explorer mode for legacy corporate sites, the Copilot AI assistant, sleeping tabs and efficiency mode; free; the catalog holds the x64 Enterprise MSI (203.6 MB)",
+ "ef": [
+  "Microsoft Edge is a Chromium-based browser shipped with Windows 10 and 11 but also available for manual installation (the catalog offers the Enterprise MSI package MicrosoftEdgeEnterpriseX64.msi). Thanks to Chromium it runs most extensions from the Chrome Web Store and Edge Add-ons, syncs via a Microsoft account and looks familiar to anyone who has used Chrome.",
+  "Notable features: vertical tabs (handy with dozens of open pages), tab groups and Workspaces — separate tab sets per project, Collections for gathering links and notes, a built-in PDF editor with inking and read-aloud, sleeping tabs and efficiency mode to cut memory and CPU load, IE mode for legacy corporate sites, tracking prevention, SmartScreen, InPrivate, page translation and the Copilot assistant that summarises pages and PDFs.",
+  "Licence and caveats: the browser is free and proprietary; the catalog version 151.0.4129.107 targets Windows 10/11 (64-bit) and current Edge releases do not support Windows 7/8.1 any more. The Enterprise MSI suits organisational deployment (group policies, offline install), while home users may prefer the regular installer from microsoft.com/edge. Note that Edge pushes a Microsoft account, Bing as default and telemetry, and on Windows 11 it cannot be fully removed with standard tools."
+ ],
+ "eg": [
+  "Run MicrosoftEdgeEnterpriseX64.msi (or download the regular installer from microsoft.com/edge) and confirm the UAC prompt.",
+  "On first launch sign in with a Microsoft account if you want bookmarks, passwords and history synced, or choose to continue without sync.",
+  "Import data from Chrome or another browser via the wizard, or start with a clean profile.",
+  "Turn on vertical tabs: right-click the tab strip → “Turn on vertical tabs”.",
+  "To save memory open Settings → System and performance and enable “Sleeping tabs” and “Efficiency mode”.",
+  "For legacy corporate sites enable “Internet Explorer mode” under Settings → Default browser.",
+  "The Copilot icon in the top-right corner opens the AI assistant to summarise pages and PDF documents."
+ ],
+ "spec": {
+  "os": "Windows 11 и Windows 10 (64-бит)",
+  "bit": "x64 (32-битный MSI поставляется отдельно)",
+  "cpu": "x86-64",
+  "ram": "Минимум 4 ГБ",
+  "disk": "Около 1 ГБ",
+  "extra": "Доступ в интернет; права администратора для установки MSI; учётная запись Microsoft для синхронизации; бесплатно",
+  "cpuEn": "x86-64",
+  "ramEn": "4 GB minimum",
+  "diskEn": "About 1 GB",
+  "extraEn": "Internet access; administrator rights to install the MSI; a Microsoft account for sync; free"
+ },
+ "shot": {"action": "keep"}
+},
+"1014": {
+ "s": "Free Hex Editor Neo: бесплатный редактор бинарных файлов от HHD Software — файлы любого размера, правка в hex/dec/oct/bin, безлимитные отмена и повтор, поиск и замена, закладки, история операций; платные редакции Standard/Professional/Ultimate добавляют макросы, сравнение и продвинутый анализ; 15,3 МБ",
+ "f": [
+  "Free Hex Editor Neo — редактор двоичных файлов для программистов, системных администраторов, реверс-инженеров и всех, кто ковыряет файлы на уровне байтов: патчинг игр и прошивок, анализ форматов, восстановление данных, правка заголовков файлов. Бесплатная редакция открывает файлы любого размера и даёт базовое редактирование: вставку и удаление байтов, перезапись, безлимитные отмена и повтор, переход к смещению (GoTo Offset), сохранение и загрузку истории операций.",
+  "В бесплатной версии есть несколько представлений данных (Hex, Decimal, Octal, Binary) и кодировок, закладки и цветовая подсветка диапазонов, поиск и замена шестнадцатеричных и текстовых последовательностей, копирование в буфер в разных форматах (в том числе как hex-массив), подсчёт контрольных сумм и хешей, поддержка файлов гигабайтных размеров без полной загрузки в память. Платные редакции Standard, Professional и Ultimate открывают макросы и скрипты, побитовое сравнение файлов, дизассемблирование и другие продвинутые инструменты.",
+  "Лицензия и нюансы: бесплатная редакция бесплатна для личного и коммерческого использования с ограничениями по функциям; разработчик — HHD Software. Версия в каталоге — 8.6; поддерживаются Windows 7, 8, 8.1, 10 и 11 (x86 и x64). Интерфейс на английском, справка — на сайте hhdsoftwaredocs.online; ссылка в каталоге ведёт на зеркало SoftPortal — при желании всегда можно скачать свежую сборку с официального hhdsoftware.com."
+ ],
+ "g": [
+  "Запустите скачанный hex-editor-neo.exe, примите соглашение и завершите установку бесплатной редакции.",
+  "Откройте файл через «Файл → Открыть» или перетащите его в окно; большие файлы открываются без полной загрузки в память.",
+  "Переключайте представление (Hex, Decimal, Octal, Binary) и кодировку текста в нижней панели или через меню «Вид».",
+  "Для перехода к адресу нажмите Ctrl+G и введите смещение; для поиска используйте Ctrl+F (шестнадцатеричные или текстовые значения).",
+  "Правьте байты прямо в таблице: вставка (Insert), удаление (Delete), заполнение выделения; все действия отменяются через Ctrl+Z без ограничения глубины.",
+  "Помечайте важные места закладками и включайте цветовую подсветку диапазонов через панель «Закладки».",
+  "Сохраните файл (Ctrl+S); для побитового сравнения, макросов и скриптов понадобится платная редакция Standard, Professional или Ultimate."
+ ],
+ "es": "Free Hex Editor Neo: a free binary file editor from HHD Software — files of any size, hex/dec/oct/bin editing, unlimited undo and redo, search and replace, bookmarks, operation history; paid Standard/Professional/Ultimate editions add macros, comparison and advanced analysis; 15.3 MB",
+ "ef": [
+  "Free Hex Editor Neo is a binary file editor for programmers, system administrators, reverse engineers and anyone poking at files byte by byte: game and firmware patching, format analysis, data recovery, header editing. The free edition opens files of any size and offers basic editing: inserting and deleting bytes, overwriting, unlimited undo/redo, GoTo Offset, and saving/loading the operation history.",
+  "The free version includes several data views (Hex, Decimal, Octal, Binary) and encodings, bookmarks and colour highlighting of ranges, search and replace for hex and text sequences, copying to the clipboard in various formats (including hex arrays), checksum and hash calculation, and support for gigabyte-sized files without loading them fully into memory. The paid Standard, Professional and Ultimate editions unlock macros and scripts, bitwise file comparison, disassembly and other advanced tools.",
+  "Licence and caveats: the free edition is free for personal and commercial use with feature limits; the developer is HHD Software. The catalog version is 8.6; Windows 7, 8, 8.1, 10 and 11 are supported (x86 and x64). The interface is in English, documentation lives at hhdsoftwaredocs.online; the catalog link points to a SoftPortal mirror, and a fresh build can always be downloaded from the official hhdsoftware.com."
+ ],
+ "eg": [
+  "Run the downloaded hex-editor-neo.exe, accept the agreement and finish installing the free edition.",
+  "Open a file with File → Open or drag it into the window; large files open without being loaded fully into memory.",
+  "Switch the data view (Hex, Decimal, Octal, Binary) and text encoding in the bottom bar or via the View menu.",
+  "To jump to an address press Ctrl+G and type an offset; to search press Ctrl+F (hex or text values).",
+  "Edit bytes right in the grid: Insert, Delete, fill the selection; all actions are undone with Ctrl+Z with unlimited depth.",
+  "Bookmark important spots and enable colour highlighting of ranges via the Bookmarks panel.",
+  "Save the file (Ctrl+S); bitwise comparison, macros and scripts require a paid Standard, Professional or Ultimate edition."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x86 и x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "Минимум 1 ГБ",
+  "disk": "Около 50 МБ",
+  "extra": "Права администратора для установки; бесплатная редакция Free, платные — Standard, Professional и Ultimate",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "1 GB minimum",
+  "diskEn": "About 50 MB",
+  "extraEn": "Administrator rights for installation; the Free edition is free, Standard, Professional and Ultimate are paid"
+ },
+ "shot": {"action": "keep"}
+},
+"1015": {
+ "s": "MSI Afterburner: самый известный бесплатный инструмент для разгона видеокарт NVIDIA и AMD (разработчик — Unwinder по заказу MSI) — разгон ядра и памяти, кривая напряжения и частоты, OC Scanner, кривая вентиляторов, мониторинг и FPS-оверлей через RivaTuner Statistics Server; 43,6 МБ",
+ "f": [
+  "MSI Afterburner — де-факто стандарт для настройки видеокарт: разгон ядра и памяти, повышение лимитов мощности и температуры, управление вентиляторами и мониторинг в одном окне. Программа разработана Алексеем Николаевым (Alexey Nicolaychuk, ник Unwinder) по заказу MSI, но работает с видеокартами большинства производителей на чипах NVIDIA и AMD, а не только с картами MSI. В установочный комплект входит RivaTuner Statistics Server (RTSS) для оверлея поверх игр.",
+  "Возможности: смещения частот ядра и памяти, лимиты мощности (Power Limit) и температуры, напряжение, редактор кривой напряжения и частоты (Ctrl+F) для тонкого андервольта и разгона, автоматический OC Scanner для карт NVIDIA, настраиваемая кривая оборотов вентиляторов, графики мониторинга (температура, частоты, напряжение, мощность, обороты, FPS), экранный оверлей через RTSS, профили 1–5 с горячими клавишами, применение при старте Windows и поддержка нескольких GPU.",
+  "Лицензия и нюансы: программа бесплатная, спонсируется MSI (доступны и бета-версии 4.6.7 на Guru3D). Разгон — на ваш страх и риск: нестабильные частоты дают артефакты и вылеты, а повышение напряжения без запаса по охлаждению может навредить железу; всегда проверяйте стабильность стресс-тестом и настройками возврата к значениям по умолчанию (Reset). Актуальная стабильная версия в каталоге — 4.6.6 (в комплекте RTSS 7.3.x); интерфейс многоязычный, включая русский; ссылка в каталоге ведёт на зеркало — официальный источник msi.com или guru3d.com."
+ ],
+ "g": [
+  "Распакуйте скачанный архив MSIAfterburnerSetup.zip и запустите установщик, примите соглашение; RivaTuner Statistics Server ставится вместе с программой — согласитесь на его установку.",
+  "Запустите MSI Afterburner: при поддержке видеокарты программа покажет частоты, температуру, напряжение и обороты вентиляторов.",
+  "Для разгона сдвиньте ползунки Core Clock и Memory Clock (например, +100 МГц) и нажмите кнопку применения (галочка) — после этого обязательно проверьте стабильность стресс-тестом.",
+  "Для автоматического разгона или андервольта NVIDIA запустите OC Scanner (кнопка со сканированием), дождитесь окончания и сохраните результат.",
+  "Кривая напряжения и частоты: нажмите Ctrl+F, выберите Shift и перетащите нужную точку, затем примените изменения (Ctrl+A — применить).",
+  "Вентиляторы: включите ручной режим и постройте кривую «температура → обороты» в разделе Settings → Fan.",
+  "Мониторинг и оверлей: откройте вкладку Monitoring, отметьте нужные датчики и включите Show in On-Screen Display — их будет рисовать RTSS в играх.",
+  "Сохраните настройки в профиле 1–5 (кнопка Save) и при желании включите Apply at Windows startup; при нестабильности сбросьте значения кнопкой Reset."
+ ],
+ "es": "MSI Afterburner: the best-known free overclocking tool for NVIDIA and AMD graphics cards (developed by Unwinder for MSI) — core and memory overclocking, voltage/frequency curve, OC Scanner, fan curve, monitoring and an FPS overlay via RivaTuner Statistics Server; 43.6 MB",
+ "ef": [
+  "MSI Afterburner is the de facto standard for GPU tweaking: core and memory overclocking, raising power and temperature limits, fan control and monitoring in one window. It was developed by Alexey Nicolaychuk (Unwinder) for MSI but works with cards from most vendors on NVIDIA and AMD chips, not just MSI models. The installer bundles RivaTuner Statistics Server (RTSS) for the in-game overlay.",
+  "Capabilities: core and memory clock offsets, Power Limit and temperature limit, voltage, a voltage/frequency curve editor (Ctrl+F) for fine undervolting and overclocking, automated OC Scanner for NVIDIA cards, a custom fan curve, monitoring graphs (temperature, clocks, voltage, power, fan speed, FPS), an on-screen display via RTSS, profiles 1–5 with hotkeys, apply at Windows startup and multi-GPU support.",
+  "Licence and caveats: the program is free and sponsored by MSI (4.6.7 beta builds are available on Guru3D). Overclocking is at your own risk: unstable clocks cause artifacts and crashes, and raising voltage without cooling headroom can damage hardware; always verify stability with a stress test and keep the Reset button in mind. The current stable version in the catalog is 4.6.6 (with RTSS 7.3.x); the UI is multilingual including Russian; the catalog link points to a mirror — official sources are msi.com and guru3d.com."
+ ],
+ "eg": [
+  "Unpack the downloaded MSIAfterburnerSetup.zip and run the installer, accept the agreement; RivaTuner Statistics Server is installed alongside — allow it.",
+  "Launch MSI Afterburner: on a supported GPU it shows clocks, temperature, voltage and fan speed.",
+  "To overclock move the Core Clock and Memory Clock sliders (say +100 MHz) and click Apply (check mark) — then verify stability with a stress test.",
+  "For automated overclocking or undervolting on NVIDIA run OC Scanner (the scan button), wait for it to finish and save the result.",
+  "Voltage/frequency curve: press Ctrl+F, hold Shift and drag the point you need, then apply changes (Ctrl+A applies).",
+  "Fans: enable manual control and draw the temperature-to-fan-speed curve under Settings → Fan.",
+  "Monitoring and overlay: open the Monitoring tab, tick the sensors you want and enable Show in On-Screen Display — RTSS draws them in games.",
+  "Save settings to profile 1–5 (the Save button) and optionally enable Apply at Windows startup; if the system becomes unstable press Reset."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x86 и x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 512 МБ",
+  "disk": "Около 100 МБ",
+  "extra": "Видеокарта NVIDIA или AMD с установленным драйвером; права администратора; для оверлея — RivaTuner Statistics Server (входит в установщик); бесплатно",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "512 MB or more",
+  "diskEn": "About 100 MB",
+  "extraEn": "An NVIDIA or AMD graphics card with a driver installed; administrator rights; RivaTuner Statistics Server for the overlay (bundled with the installer); free"
+ },
+ "shot": {"action": "keep"}
+},
+"1016": {
+ "s": "FurMark 2 (Geeks3D): самый известный стресс-тест видеокарты с «бубликом» — тесты OpenGL и Vulkan, бенчмарк с баллами и онлайн-таблицами, проверка артефактов, мониторинг температур и частот через GPU Shark 2; бесплатно, но будьте осторожны: тест предельно нагружает GPU; 36,9 МБ",
+ "f": [
+  "FurMark 2 — преемник легендарного FurMark 1 и один из самых тяжёлых стресс-тестов для видеокарт: рисование пушистого «бублика» (torus) выводит GPU на предельную нагрузку и позволяет проверить стабильность разгона, эффективность охлаждения и поведение карты при троттлинге. Поддерживаются два API — OpenGL и Vulkan, есть версии для Windows (32 и 64 бита) и Linux.",
+  "Режимы и инструменты: стресс-тест с выбором разрешения (пресеты от 1280x720 до 4K), бенчмарк с итоговым баллом и отправкой результата в онлайн-таблицы Geeks3D, проверка на артефакты (Artifact Scanner) со счётчиком ошибок рендеринга, графики температуры, частот и оборотов, мониторинг GPU Shark 2 (температуры ядра, hotspot и памяти, мощность, частоты, VRAM), командная строка для автоматизации. Версия 2.11.0.4 (ноябрь 2026) добавила поддержку новых GPU (включая NVIDIA RTX Spark) и объединённый показ температур ядра, hotspot и памяти в Windows.",
+  "Лицензия и предостережения: программа бесплатная от Geeks3D, интерфейс на английском. FurMark — не игра: нагрузка на GPU, память и блок питания близка к максимальной, поэтому на ноутбуках и ПК со слабым охлаждением или блоком питания тест может вызвать перегрев, троттлинг и аварийное выключение. Следите за температурой, не запускайте длительный прогрев на неисправной системе охлаждения и не считайте успешный FurMark гарантией стабильности в играх; для диагностики используйте тест разумной длительности."
+ ],
+ "g": [
+  "Запустите FurMark_2.11.0.4_Win64_Setup.exe и установите программу (или распакуйте портативную сборку).",
+  "Запустите FurMark 2 и выберите API — Vulkan или OpenGL — в левой части окна.",
+  "Установите разрешение (пресеты от 1280x720 до 3840x2160) и нажмите «GO!» для запуска стресс-теста.",
+  "Наблюдайте графики температуры, частоты и оборотов внизу окна и не допускайте перегрева (ориентир — до 80–85 °C, если производитель карты не допускает большего).",
+  "Для замера производительности нажмите «Benchmark»: по окончании вы получите балл и сможете отправить результат в онлайн-таблицы Geeks3D.",
+  "Чтобы проверить карту на артефакты, запустите Artifact Scanner (кнопка детектора) — он покажет счётчик ошибок рендеринга.",
+  "Для длительного прогрева задайте время теста или остановите его вручную; при перегреве или артефактах прекратите тест и снизьте разгон."
+ ],
+ "es": "FurMark 2 (Geeks3D): the best-known graphics card stress test with the furry donut — OpenGL and Vulkan tests, a benchmark with scores and online charts, artifact scanning, temperature and clock monitoring via GPU Shark 2; free, but be careful: the test loads the GPU to the limit; 36.9 MB",
+ "ef": [
+  "FurMark 2 is the successor to the legendary FurMark 1 and one of the heaviest graphics stress tests around: rendering the furry torus pushes the GPU to the limit to verify overclock stability, cooling efficiency and throttling behaviour. Two APIs are supported — OpenGL and Vulkan — with Windows (32 and 64-bit) and Linux builds.",
+  "Modes and tools: a stress test with resolution presets from 1280x720 to 4K, a benchmark with a final score and submission to online Geeks3D charts, artifact scanning with a rendering-error counter, temperature/clock/fan graphs, GPU Shark 2 monitoring (core, hotspot and memory temperatures, power, clocks, VRAM) and a command line for automation. Version 2.11.0.4 (November 2026) added support for new GPUs (including NVIDIA RTX Spark) and merged core, hotspot and memory temperature display in Windows.",
+  "Licence and warnings: the program is free from Geeks3D with an English UI. FurMark is not a game: GPU, memory and power supply load is close to maximum, so on laptops and PCs with weak cooling or a small PSU it can cause overheating, throttling and shutdowns. Watch the temperature, do not run long burn-ins on a faulty cooling system, and do not treat a passed FurMark as a guarantee of in-game stability; keep test runs reasonably short."
+ ],
+ "eg": [
+  "Run FurMark_2.11.0.4_Win64_Setup.exe and install the program (or unpack the portable build).",
+  "Launch FurMark 2 and pick the API — Vulkan or OpenGL — in the left part of the window.",
+  "Choose a resolution (presets from 1280x720 to 3840x2160) and click “GO!” to start the stress test.",
+  "Watch the temperature, clock and fan graphs at the bottom of the window and avoid overheating (aim for 80–85 °C or less unless the card vendor allows more).",
+  "To measure performance click “Benchmark”: when it finishes you get a score and can submit it to the Geeks3D online charts.",
+  "To check the card for artifacts run the Artifact Scanner (the detector button) — it shows a rendering-error counter.",
+  "For a longer burn-in set the test duration or stop it manually; on overheating or artifacts stop the test and lower the overclock."
+ ],
+ "spec": {
+  "os": "Windows 10 и Windows 11 (32- и 64-бит; есть версия для Linux)",
+  "bit": "x86 и x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "Минимум 2 ГБ",
+  "disk": "Около 100 МБ",
+  "extra": "Видеокарта с OpenGL 4.x или Vulkan 1.0 и актуальным драйвером; желателен запас по охлаждению и блоку питания; бесплатно, интерфейс на английском",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "2 GB minimum",
+  "diskEn": "About 100 MB",
+  "extraEn": "A graphics card with OpenGL 4.x or Vulkan 1.0 and an up-to-date driver; cooling and PSU headroom recommended; free, English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"1017": {
+ "s": "Mem Reduct: лёгкая open-source утилита (GPL-3.0, проект henrypp) для мониторинга и очистки оперативной памяти — через внутренние Native API очищает рабочий набор, кэш, standby- и modified-списки страниц (обычно освобождает 10–50 %), живёт в трее, умеет автоочистку и портативный режим; 0,4 МБ",
+ "f": [
+  "Mem Reduct — крошечная утилита для тех, кому нужно быстро освободить оперативную память без перезагрузки. Она использует недокументированные внутренние возможности Windows (Native API) и очищает системный рабочий набор, рабочий набор, standby- и modified-списки страниц; по описанию автора эффект составляет примерно 10–50 % в зависимости от состояния системы. Приложение висит в трее и в реальном времени показывает процент занятой памяти.",
+  "Возможности: очистка памяти по нажатию на значок в трее, горячей клавише или настроенная автоматически при превышении порога заполнения (например, 90 %), выбор областей очистки, уведомления и журнал, автозапуск при входе в Windows. Для портативного режима достаточно создать файл memreduct.ini рядом с exe или перенести его из %APPDATA%\\Henry++\\Mem Reduct. Бинарники подписаны GPG: рядом с memreduct.exe лежит memreduct.exe.sig.",
+  "Лицензия и нюансы: открытый код под GPL-3.0 (© 2011–2026 Henry++); в каталоге — версия 3.5.2 (установщик 0,4 МБ, есть и портативный архив bin.7z). Требуются права администратора, поддерживаются Windows 7, 8, 8.1, 10 и 11 (64-бит и ARM64), процессор с SSE2, а на Windows 7 нужно обновление KB2533623. Понимайте ограничения: очистка не «добавляет» память — Windows сама заново занимает освободившееся кэшем, поэтому эффект временный, зато полезен перед запуском тяжёлой игры или программы на машинах с 8 ГБ и меньше."
+ ],
+ "g": [
+  "Скачайте memreduct-3.5.2-setup.exe и установите (либо возьмите портативный архив memreduct-3.5.2-bin.7z; для портативного режима создайте рядом файл memreduct.ini).",
+  "Запустите Mem Reduct от имени администратора — без прав администратора очистка работать не будет.",
+  "В трее появится значок с процентом занятой памяти; щёлкнув по нему, откройте окно и нажмите «Очистить память» (Clear Memory).",
+  "В «Настройки → Общие» выберите области очистки (рабочий набор, системный рабочий набор, standby- и modified-списки).",
+  "В «Настройки → Автоочистка» задайте порог (например, 90 %), при достижении которого память очистится автоматически.",
+  "При желании включите автозапуск при входе в Windows и горячую клавишу для быстрой очистки в разделе «Горячие клавиши».",
+  "Проверьте подпись: рядом с memreduct.exe должен лежать memreduct.exe.sig — GPG-подпись автора, а в релизе на GitHub есть файлы .sha256."
+ ],
+ "es": "Mem Reduct: a tiny open-source utility (GPL-3.0, project by henrypp) for monitoring and cleaning RAM — via internal Native API it clears the working set, cache, standby and modified page lists (usually freeing 10–50 %), lives in the tray and supports auto-cleaning and a portable mode; 0.4 MB",
+ "ef": [
+  "Mem Reduct is a tiny utility for freeing RAM quickly without a reboot. It uses undocumented internal Windows features (Native API) to clear the system working set, working set, standby and modified page lists; per the author the effect is about 10–50 % depending on system state. The app lives in the tray and shows the used-memory percentage in real time.",
+  "Features: cleaning memory from the tray icon, a hotkey or automatically when usage crosses a threshold (for example 90 %), selection of cleaning areas, notifications and a log, and auto-start at Windows sign-in. For portable mode create memreduct.ini next to the exe or move it from %APPDATA%\\Henry++\\Mem Reduct. Binaries are GPG-signed: memreduct.exe.sig sits next to memreduct.exe.",
+  "Licence and caveats: open source under GPL-3.0 (© 2011–2026 Henry++); the catalog version is 3.5.2 (0.4 MB installer, a portable bin.7z archive is also available). Administrator rights are required; Windows 7, 8, 8.1, 10 and 11 (64-bit and ARM64) are supported, the CPU must support SSE2, and Windows 7 needs update KB2533623. Understand the limits: cleaning does not add RAM — Windows fills the freed space with cache again, so the effect is temporary, yet it helps before launching a heavy game or app on machines with 8 GB or less."
+ ],
+ "eg": [
+  "Download memreduct-3.5.2-setup.exe and install it (or grab the portable memreduct-3.5.2-bin.7z archive; for portable mode create a memreduct.ini file next to it).",
+  "Run Mem Reduct as administrator — cleaning does not work without administrator rights.",
+  "A tray icon with the used-memory percentage appears; click it to open the window and press “Clear Memory”.",
+  "Under Settings → General choose the cleaning areas (working set, system working set, standby and modified lists).",
+  "Under Settings → Auto-cleanup set a threshold (for example 90 %) at which memory is cleaned automatically.",
+  "Optionally enable auto-start at Windows sign-in and a hotkey for quick cleaning in the Hotkeys section.",
+  "Verify the signature: memreduct.exe.sig (the author's GPG signature) must sit next to memreduct.exe, and the GitHub release also ships .sha256 files."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11 (64-бит и ARM64)",
+  "bit": "x64 и ARM64 (32-битные сборки не выпускаются)",
+  "cpu": "x86-64 или ARM64 с поддержкой SSE2",
+  "ram": "Минимум 512 МБ (сама утилита занимает считаные мегабайты)",
+  "disk": "Около 10 МБ",
+  "extra": "Права администратора; на Windows 7 — обновление KB2533623; портативный режим через файл memreduct.ini; бесплатно (GPL-3.0)",
+  "cpuEn": "x86-64 or ARM64 with SSE2 support",
+  "ramEn": "512 MB minimum (the utility itself takes a few megabytes)",
+  "diskEn": "About 10 MB",
+  "extraEn": "Administrator rights; on Windows 7 — update KB2533623; portable mode via a memreduct.ini file; free (GPL-3.0)"
+ },
+ "shot": {"action": "keep"}
+},
+"1018": {
+ "s": "Display Driver Uninstaller (DDU) от Wagnardsoft: бесплатная утилита для полного удаления драйверов видеокарт NVIDIA, AMD и Intel вместе с пакетами, папками, записями реестра и остатками — с запуском из безопасного режима, журналом и опциями «очистить и перезагрузить»; нужна при смене GPU и лечении проблем с драйверами; 1,8 МБ",
+ "f": [
+  "Display Driver Uninstaller (DDU) — специализированная утилита для полного удаления драйверов видеокарт NVIDIA, AMD и Intel. Стандартный деинсталлятор часто оставляет пакеты, папки, записи реестра и службы, из-за чего при смене видеокарты или установке драйвера другой версии возникают чёрные экраны, артефакты и конфликты; DDU вычищает всё это «под ноль». Дополнительно поддерживается базовая очистка аудиодрайверов Realtek.",
+  "Возможности: выбор вендора (NVIDIA, AMD, Intel) и типа устройства, режимы «Clean and restart» (очистить и перезагрузить), «Clean and shutdown» (очистить и выключить — удобно перед заменой карты) и «Clean without restart», автоматический переход в безопасный режим (программа сама предлагает перезагрузиться в него), создание точки восстановления системы, опция запрета автоматической установки драйверов видеокарты через Windows Update во время чистки, подробный журнал и работа без установки.",
+  "Лицензия и нюансы: программа бесплатная (поддерживается пожертвованиями) от Wagnardsoft; в каталоге — версия 18.1.6.3, у разработчика уже вышла 18.1.6.4 (декабрь 2026). Требуется Microsoft .NET Framework 4.8 или новее, поддерживаются Windows 7, 8, 8.1, 10 и 11 (x86 и x64), интерфейс многоязычный, включая русский. Запускайте DDU в безопасном режиме, отключите интернет или запретите Windows Update ставить драйверы на время чистки, а после перезагрузки установите свежий драйвер с сайта производителя; перед чисткой не помешает точка восстановления."
+ ],
+ "g": [
+  "Распакуйте скачанный архив DDU и запустите Display Driver Uninstaller.exe от имени администратора.",
+  "В первом окне выберите тип устройства — GPU — и вендора: NVIDIA, AMD или Intel (если чип определяется неверно, укажите вручную).",
+  "Создайте точку восстановления (пункт Launch System Restore) или отметьте опцию автоматического создания точки при чистке.",
+  "Закройте программы, использующие видеокарту, и отключите интернет либо включите опцию запрета установки драйверов через Windows Update, чтобы Windows не поставила старый драйвер сразу после перезагрузки.",
+  "Нажмите «Clean and restart» для полного удаления драйвера с перезагрузкой (или «Clean and shutdown», если дальше ставите новую видеокарту).",
+  "Рекомендуемый вариант — повторить чистку в безопасном режиме: DDU сам предложит перезагрузиться в него.",
+  "После перезагрузки установите свежий драйвер с сайта NVIDIA, AMD или Intel и при проблемах загляните в журнал DDU в папке Logs."
+ ],
+ "es": "Display Driver Uninstaller (DDU) by Wagnardsoft: a free tool that completely removes NVIDIA, AMD and Intel graphics drivers along with packages, folders, registry entries and leftovers — with Safe Mode launch, a log and “clean and restart” options; needed when swapping GPUs or fixing driver problems; 1.8 MB",
+ "ef": [
+  "Display Driver Uninstaller (DDU) is a dedicated tool for completely removing NVIDIA, AMD and Intel graphics drivers. The standard uninstaller often leaves packages, folders, registry keys and services behind, causing black screens, artifacts and conflicts when swapping a GPU or installing a different driver version; DDU wipes all of it clean. Basic cleanup of Realtek audio drivers is supported as well.",
+  "Features: vendor selection (NVIDIA, AMD, Intel) and device type, modes “Clean and restart”, “Clean and shutdown” (handy before replacing a card) and “Clean without restart”, automatic Safe Mode boot (the tool offers to reboot into it), System Restore point creation, an option to block automatic GPU driver installs via Windows Update during cleaning, a detailed log, and it runs without installation.",
+  "Licence and caveats: the program is free (donation-supported) from Wagnardsoft; the catalog version is 18.1.6.3 while the developer already ships 18.1.6.4 (December 2026). Microsoft .NET Framework 4.8 or newer is required; Windows 7, 8, 8.1, 10 and 11 are supported (x86 and x64), and the UI is multilingual including Russian. Run DDU in Safe Mode, disconnect the internet or block Windows Update driver installs during cleaning, and install a fresh driver from the vendor site after reboot; a restore point before cleaning is a good habit."
+ ],
+ "eg": [
+  "Unpack the downloaded DDU archive and run Display Driver Uninstaller.exe as administrator.",
+  "In the first window choose the device type — GPU — and the vendor: NVIDIA, AMD or Intel (select it manually if the chip is detected wrongly).",
+  "Create a restore point (Launch System Restore) or tick the option to create one automatically during cleaning.",
+  "Close apps that use the GPU and disconnect the internet, or enable the option that blocks Windows Update driver installs, so Windows does not reinstall an old driver right after reboot.",
+  "Click “Clean and restart” to remove the driver completely with a reboot (or “Clean and shutdown” if you are about to install a new card).",
+  "The recommended path is to repeat the cleanup in Safe Mode: DDU offers to reboot into it by itself.",
+  "After the reboot install a fresh driver from NVIDIA, AMD or Intel and check DDU's Logs folder if anything goes wrong."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x86 и x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 512 МБ",
+  "disk": "Около 50 МБ",
+  "extra": "Microsoft .NET Framework 4.8 или новее; права администратора; рекомендуется запуск в безопасном режиме; доступ в интернет для установки свежего драйвера после чистки",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "512 MB or more",
+  "diskEn": "About 50 MB",
+  "extraEn": "Microsoft .NET Framework 4.8 or newer; administrator rights; running in Safe Mode is recommended; internet access to install a fresh driver after cleaning"
+ },
+ "shot": {"action": "keep"}
+}
+}

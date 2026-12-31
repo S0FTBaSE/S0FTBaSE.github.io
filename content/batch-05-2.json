@@ -1,0 +1,1127 @@
+{
+"496": {
+ "s": "Gitify: уведомления GitHub на рабочем столе (issues, pull requests, релизы) — панель в трее",
+ "f": [
+  "Gitify (gitify-app/gitify) — бесплатное приложение с открытым кодом (Electron/TypeScript) для Windows, macOS и Linux, которое показывает уведомления GitHub в одном компактном окне/на панели задач: issues, pull requests, обсуждения, релизы, упоминания и проверки CI — без открытия вкладок браузера.",
+  "Возможности: вход через GitHub (OAuth/PAT), фильтрация уведомлений (по репозиторию/типу/участию), группировка и вкладки (Inbox, Filtered, Repo), действия прямо из списка (Mark as read, уведомить/открыть в браузере, Mute репозиторий), значок счётчика в трее, тёмная/светлая тема, настройки периодичности опроса, а также поддержка GitHub Enterprise Server (по настройке).",
+  "Gitify бесплатен (MIT), Windows-сборка Gitify-Setup-8.4.0.exe (Windows 10/11 x64; также macOS/Linux). Полезен разработчикам, мейнтейнерам и участникам open-source: сразу видно, где нужны ревью/ответ, и можно быстро разобрать входящие уведомления. Требует аккаунт GitHub и интернет; права администратора для установки; для приватных репозиториев нужен токен/OAuth-доступ (предоставляется при входе)."
+ ],
+ "g": [
+  "Скачайте Gitify-Setup-8.4.0.exe со страницы релизов GitHub (gitify-app/gitify) и установите.",
+  "Запустите Gitify; нажмите «Sign in with GitHub» — браузер откроет страницу авторизации GitHub, подтвердите доступ (при необходимости — для организаций/приватных репо).",
+  "После входа откроется список уведомлений (Inbox); в трее появится значок со счётчиком непрочитанных.",
+  "Настройте фильтры/вкладки (Filtered, Repo) и опрос уведомлений (Settings → Notifications/SSL polling); включите «Open at login» для автозапуска.",
+  "Кликните уведомление, чтобы открыть его в браузере; используйте кнопки действий — «Mark as read», «Unsubscribe/Mute» для шумных репозиториев.",
+  "Для GitHub Enterprise добавьте хост в настройках (Settings → Add hosts/GitHub Enterprise URL) и авторизуйтесь на нём.",
+  "Проверьте, что уведомления приходят: создайте/получите тестовое упоминание — оно появится в списке; при проблемах переподключите аккаунт (Sign out/Sign in)."
+ ],
+ "es": "Gitify: GitHub desktop notifications (issues, pull requests, releases) in a tray panel",
+ "ef": [
+  "Gitify (gitify-app/gitify) is a free open-source (Electron/TypeScript) app for Windows, macOS and Linux showing GitHub notifications in one compact window/taskbar: issues, pull requests, discussions, releases, mentions and CI checks — without browser tabs.",
+  "Features: GitHub sign-in (OAuth/PAT), notification filters (repo/type/participation), grouping and tabs (Inbox, Filtered, Repo), actions right in the list (Mark as read, open in browser, Mute repo), tray unread badge, dark/light theme, polling interval settings and GitHub Enterprise Server support (configured).",
+  "Gitify is free (MIT), Windows build Gitify-Setup-8.4.0.exe (Windows 10/11 x64; macOS/Linux too). Useful for developers, maintainers and open-source contributors: see where reviews/replies are needed and clear the inbox fast. Needs a GitHub account and internet; admin rights for setup; private repos need token/OAuth access (granted at sign-in)."
+ ],
+ "eg": [
+  "Download Gitify-Setup-8.4.0.exe from GitHub releases (gitify-app/gitify) and install it.",
+  "Launch Gitify; press Sign in with GitHub — the browser opens GitHub auth, confirm access (for orgs/private repos if needed).",
+  "The Inbox list opens; a tray icon with the unread count appears.",
+  "Set filters/tabs (Filtered, Repo) and polling (Settings → Notifications/polling); enable Open at login.",
+  "Click a notification to open it in the browser; use actions — Mark as read, Unsubscribe/Mute for noisy repos.",
+  "For GitHub Enterprise add the host in Settings (Add hosts/GitHub Enterprise URL) and sign in there.",
+  "Verify notifications arrive: get a test mention — it appears in the list; on problems sign out/in."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также macOS/Linux)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "200 МБ (рекомендуется 512 МБ)",
+  "disk": "250 МБ свободного места",
+  "extra": "Аккаунт GitHub (OAuth/токен) и интернет; Electron встроен; права администратора для установки; GitHub Enterprise — по настройке",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "200 MB (512 MB recommended)",
+  "diskEn": "250 MB free space",
+  "extraEn": "GitHub account (OAuth/token) and internet; Electron bundled; admin rights for setup; GitHub Enterprise if needed"
+ },
+ "shot": {"action": "keep"}
+},
+"497": {
+ "s": "FlyingCarpet: передача файлов между устройствами напрямую по Wi-Fi/точке доступа без интернета и настроек сети",
+ "f": [
+  "FlyingCarpet (spieglt/FlyingCarpet) — бесплатное кроссплатформенное приложение с открытым кодом для передачи файлов между устройствами напрямую (Windows↔Windows, Windows↔Android/macOS/Linux, Android↔Linux и т.д.): «передача и синхронизация файлов» без роутера, интернета и облака — устройства связываются по локальной сети/точке доступа Wi-Fi или через ad-hoc-соединение.",
+  "Как работает: на одном устройстве нажимаете «Send» и выбираете файлы/папки, на другом — «Receive» и сканируете QR-код (или вводите код); устройства обнаруживают друг друга по локальной сети (mDNS/QR), передача идёт напрямую, с шифрованием канала. Поддерживаются большие файлы (гигабайты), папки, несколько файлов одновременно, а также передача между ПК и телефоном без установки серверной части.",
+  "FlyingCarpet бесплатен (открытая лицензия, open source), Windows-сборка FlyingCarpet_10.0.1_x64_en-US.msi (10.0.0, Windows 10/11 x64; также macOS/Linux/Android). Полезен для быстрой передачи файлов/прошивок/скриптов между ПК и телефоном/ноутбуком без флешки и без интернета (в т.ч. в гараже/на выезде). Требует Wi-Fi-адаптер на обоих устройствах (если нет общей сети — включите мобильную точку доступа на телефоне или используйте режим соединения приложения); для передачи нужно запустить приложение на обоих устройствах; брандмауэр Windows может спросить разрешение — разрешите для частных сетей."
+ ],
+ "g": [
+  "Установите FlyingCarpet на оба устройства (Windows: FlyingCarpet_10.0.1_x64_en-US.msi; Android — из релиза/магазина; Linux/macOS — по релизам).",
+  "Подключите устройства к одной Wi-Fi-сети (или включите на телефоне точку доступа и подключите к ней ПК; ещё вариант — режим соединения через Wi-Fi Direct/локальную сеть приложения, если доступен).",
+  "На принимающем устройстве нажмите «Receive» — появится QR-код и/или адрес.",
+  "На отправляющем нажмите «Send», выберите файлы/папки, затем отсканируйте QR-код (камера) или выберите устройство в списке/введите адрес.",
+  "Подтвердите передачу на принимающей стороне — файлы пойдут напрямую по локальной сети; следите за прогрессом/скоростью.",
+  "При первом запуске разрешите приложению доступ к сети в брандмауэре Windows (частные сети) и на телефоне — локальный доступ/камера для QR.",
+  "Если устройства не видят друг друга: проверьте, что они в одной подсети (не в «гостевой» сети с изоляцией клиентов), отключите VPN и включите «Локальная сеть/Ad-hoc» в настройках приложения; для больших папок передавайте архивами."
+ ],
+ "es": "FlyingCarpet: transfer files device-to-device over Wi-Fi/hotspot without internet or network setup",
+ "ef": [
+  "FlyingCarpet (spieglt/FlyingCarpet) is a free cross-platform open-source app for direct device-to-device file transfer (Windows↔Windows, Windows↔Android/macOS/Linux, Android↔Linux etc.): file transfer without a router, internet or cloud — devices connect over a local Wi-Fi network/hotspot or ad-hoc link.",
+  "How it works: on one device press Send and pick files/folders, on the other press Receive and scan the QR code (or type the code); devices find each other on the local network (mDNS/QR) and transfer directly with an encrypted channel. Large files (gigabytes), folders and multiple files are supported, PC↔phone included with no server component.",
+  "FlyingCarpet is free (open source, licence in repo), Windows build FlyingCarpet_10.0.1_x64_en-US.msi (10.0.0, Windows 10/11 x64; macOS/Linux/Android too). Useful to move files/firmware/scripts between a PC and a phone/laptop with no USB stick and no internet (garage/on the road). Needs Wi-Fi on both devices (use the phone hotspot or the app's ad-hoc mode); run the app on both ends; allow it in Windows Firewall (private networks)."
+ ],
+ "eg": [
+  "Install FlyingCarpet on both devices (Windows: FlyingCarpet_10.0.1_x64_en-US.msi; Android from release/store; Linux/macOS per releases).",
+  "Connect the devices to the same Wi-Fi (or turn on the phone hotspot and connect the PC; or use the app's ad-hoc link mode).",
+  "On the receiving device press Receive — a QR code and/or address appears.",
+  "On the sender press Send, pick files/folders, then scan the QR code (camera) or pick the device/enter the address.",
+  "Confirm on the receiver — files move directly over the local network; watch progress/speed.",
+  "On first run allow network access in Windows Firewall (private networks) and on the phone allow local access/camera for QR.",
+  "If devices do not see each other: same subnet (not a guest network with client isolation), VPN off, enable LAN/Ad-hoc in app settings; archive big folders."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также macOS/Linux/Android)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "100 МБ",
+  "disk": "40 МБ свободного места + место под файлы",
+  "extra": "Wi-Fi-адаптер на обоих устройствах (общая сеть или точка доступа); приложение на обоих устройствах; разрешение в брандмауэре (частные сети); права администратора для установки",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "100 MB",
+  "diskEn": "40 MB free space + file space",
+  "extraEn": "Wi-Fi adapter on both devices (shared network or hotspot); app installed on both; firewall allowance (private networks); admin rights for setup"
+ },
+ "shot": {"action": "keep"}
+},
+"498": {
+ "s": "Yogurt: приватные AI-заметки со встреч — запись, расшифровка и конспект на вашем компьютере (без бота в звонке)",
+ "f": [
+  "Yogurt (FrigadeHQ/yogurt) — бесплатное приложение с открытым кодом для Windows/macOS/Linux: «Private AI meeting notes that stay on your computer. No meeting bot». Это дневник встреч с ИИ-обработкой: программа записывает звук встречи с вашего компьютера (микрофон и системный звук), расшифровывает речь и составляет конспект/резюме локально — без отправки на сервер и без участия бота-участника в звонке.",
+  "Возможности: запись встреч из Zoom/Google Meet/Teams/офлайн-разговоров через системный захват звука, локальная транскрибация (Whisper-подобные модели), автоматические резюме и выделение решений/задач, поиск по заметкам, шаблоны промптов для разных типов встреч, а также организация заметок по датам/проектам. Альтернатива Granola, Otter, Fireflies — с упором на приватность.",
+  "Yogurt бесплатен (открытый код, лицензия в репозитории), Windows-сборка Yogurt-windows-x64-setup.exe (Windows 10/11 x64; macOS/Linux). Полезен тем, кто много созванивается: конспект встречи остаётся на ПК, без загрузки чужих записей в облако. Требует разрешения на захват микрофона/звука системы, достаточно мощного CPU/GPU для локальной расшифровки (модели скачиваются при первом запуске — нужен интернет и несколько ГБ на диске), а для резюме могут понадобиться локальная LLM или API-ключ (по настройкам); соблюдайте законы о записи разговоров и предупреждайте собеседников."
+ ],
+ "g": [
+  "Скачайте Yogurt-windows-x64-setup.exe со страницы релизов GitHub (FrigadeHQ/yogurt) и установите; запустите Yogurt.",
+  "При первом старте следуйте онбордингу: выдайте разрешения на доступ к микрофону и захват системного звука (Windows), выберите папку хранения заметок.",
+  "Настройте модели: выберите модель транскрибации (локальная Whisper и др. — скачается при первом запуске) и модель для конспектов (локальная LLM или API-ключ) в Settings → Models/AI.",
+  "Перед встречей нажмите «Record/Новая запись» и выберите источник звука (микрофон + системный звук), затем подключитесь к звонку.",
+  "Во время встречи приложение показывает транскрипт в реальном времени; по окончании нажмите «Stop».",
+  "Откройте готовую заметку: резюме/решения/задачи и полный транскрипт; отредактируйте текст, если нужно, и добавьте название/проект.",
+  "Проверьте поиск по заметкам и экспорт (копирование/файл); держите актуальную версию и следите за объёмом диска (модели + записи)."
+ ],
+ "es": "Yogurt: private AI meeting notes — recording, transcription and summary on your computer (no meeting bot)",
+ "ef": [
+  "Yogurt (FrigadeHQ/yogurt) is a free open-source app for Windows/macOS/Linux: «Private AI meeting notes that stay on your computer. No meeting bot». It records meeting audio from your computer (microphone and system sound), transcribes speech and builds a summary/notes locally — nothing is uploaded and no bot joins the call.",
+  "Features: recording Zoom/Google Meet/Teams/offline conversations via system audio capture, local transcription (Whisper-like models), automatic summaries with decisions/action items, note search, prompt templates for meeting types and date/project organisation. An alternative to Granola, Otter, Fireflies focused on privacy.",
+  "Yogurt is free (open source, licence in repo), Windows build Yogurt-windows-x64-setup.exe (Windows 10/11 x64; macOS/Linux). Useful for people in many calls: the meeting notes stay on the PC. Needs mic/system-audio capture permissions and a decent CPU/GPU for local transcription (models download on first run — internet and several GB of disk), and a local LLM or API key for summaries; follow laws on recording conversations and inform participants."
+ ],
+ "eg": [
+  "Download Yogurt-windows-x64-setup.exe from GitHub releases (FrigadeHQ/yogurt), install and launch Yogurt.",
+  "Follow the onboarding: allow microphone and system audio capture, choose the notes folder.",
+  "Configure models: pick a transcription model (local Whisper etc. — downloaded on first run) and a summarisation model (local LLM or API key) in Settings → Models/AI.",
+  "Before the meeting press Record/New meeting, choose the audio source (mic + system sound), then join the call.",
+  "During the call the live transcript appears; press Stop at the end.",
+  "Open the note: summary/decisions/action items and the full transcript; edit text and add a title/project.",
+  "Check note search and export (copy/file); keep the app updated and watch disk usage (models + recordings)."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также macOS/Linux)",
+  "bit": "x64",
+  "cpu": "4-ядерный (для локальной расшифровки; GPU ускоряет)",
+  "ram": "8 ГБ (рекомендуется 16 ГБ)",
+  "disk": "3+ ГБ свободного места (модели, записи)",
+  "extra": "Микрофон и захват системного звука (разрешения Windows); локальная модель/API-ключ для резюме; интернет для загрузки моделей; права администратора для установки; соблюдение законов о записи разговоров",
+  "cpuEn": "Quad-core (local transcription; GPU speeds up)",
+  "ramEn": "8 GB (16 GB recommended)",
+  "diskEn": "3+ GB free space (models, recordings)",
+  "extraEn": "Microphone and system audio capture (Windows permissions); local model/API key for summaries; internet for models; admin rights for setup; recording laws apply"
+ },
+ "shot": {"action": "keep"}
+},
+"499": {
+ "s": "SophiApp: тонкая настройка Windows 10/11 — приватность, интерфейс, встроенные приложения (графический интерфейс)",
+ "f": [
+  "SophiApp (farag2/SophiApp-for-Windows) — бесплатная утилита с открытым кодом для настройки Windows 10/11: она предоставляет графический интерфейс к сотням твиков, которые обычно делают скриптами (родственный проект — Sophia Script): отключение телеметрии и рекламных функций, настройка конфиденциальности, очистка и оптимизация системы, изменение интерфейса.",
+  "Возможности: управление встроенными приложениями (удаление ненужных UWP-программ, отключение Cortana/Copilot/OneDrive), приватность (телеметрия, история действий, диагностика), проводник и панель задач (скрытие элементов, кнопки), обновления (отключение автоматических перезагрузок/драйверов), службы и задачи планировщика, а также «Простые/Расширенные» режимы, отчёты об изменениях и откат (Create Restore Point). Интерфейс на нескольких языках (включая русский).",
+  "SophiApp бесплатен (MIT), Windows-сборка SophiApp.zip (1.0.97, Windows 10/11 x64; портативно; требует .NET 6/8 Desktop Runtime). Полезен тем, кто хочет «причесать» свежую Windows без ручного редактирования реестра: отключить лишнее, убрать встроенные приложения, настроить приватность. Требует прав администратора, создания точки восстановления и понимания, что делают твики (перед применением читайте описания; часть изменений необратима без отката, а отключение обновлений/защиты снижает безопасность)."
+ ],
+ "g": [
+  "Создайте точку восстановления системы; убедитесь, что установлен .NET Desktop Runtime (см. README релиза).",
+  "Скачайте SophiApp.zip со страницы релизов GitHub (farag2/SophiApp-for-Windows) и распакуйте в папку; запустите SophiApp.exe от имени администратора.",
+  "При первом запуске выберите язык интерфейса (включая русский) и режим: «Simple» (основные) или «Advanced» (все настройки).",
+  "Пройдите разделы: «Privacy» (телеметрия, диагностика, история), «Explorer/Taskbar» (элементы интерфейса), «Applications» (удаление встроенных приложений), «System/Updates».",
+  "Включайте нужные твики (переключатели) — читайте описание каждого; отмеченные изменения применятся кнопкой «Apply/Применить».",
+  "Дождитесь выполнения; посмотрите отчёт/лог об изменениях; при необходимости перезагрузите ПК.",
+  "Проверьте работу системы (Store/обновления/печать/сеть) и при проблемах откатитесь к точке восстановления; обновляйте SophiApp через релизы."
+ ],
+ "es": "SophiApp: fine-tune Windows 10/11 — privacy, UI, built-in apps (graphical interface)",
+ "ef": [
+  "SophiApp (farag2/SophiApp-for-Windows) is a free open-source Windows 10/11 tweaker: a GUI for hundreds of tweaks usually done by scripts (its sibling is the Sophia Script): disabling telemetry and ads, privacy settings, cleanup/optimisation, UI changes.",
+  "Features: built-in apps management (remove unneeded UWP apps, disable Cortana/Copilot/OneDrive), privacy (telemetry, activity history, diagnostics), Explorer/taskbar options, updates (disable auto-restart/driver updates), services and scheduled tasks, plus Simple/Advanced modes, change reports and restore-point creation. Multi-language UI (Russian included).",
+  "SophiApp is free (MIT), Windows build SophiApp.zip (1.0.97, Windows 10/11 x64; portable; needs .NET 6/8 Desktop Runtime). Useful to tune a fresh Windows without manual registry edits. Needs admin rights, a restore point and understanding of the tweaks (read descriptions; some changes need a rollback, disabling updates/defences lowers security)."
+ ],
+ "eg": [
+  "Create a System Restore Point; make sure .NET Desktop Runtime is installed (see the release README).",
+  "Download SophiApp.zip from GitHub releases (farag2/SophiApp-for-Windows), unpack and run SophiApp.exe as administrator.",
+  "Pick the UI language and mode: Simple (basic) or Advanced (all settings).",
+  "Go through sections: Privacy (telemetry, diagnostics, history), Explorer/Taskbar, Applications (remove built-in apps), System/Updates.",
+  "Toggle the tweaks you need — read each description; press Apply to execute.",
+  "Wait for completion; review the change report/log; reboot if needed.",
+  "Check the system works (Store/updates/printing/network); revert from the restore point on problems; update SophiApp via releases."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (рекомендуется 512 МБ)",
+  "disk": "30 МБ свободного места",
+  "extra": ".NET Desktop Runtime (.NET 6/8 — по README); права администратора; точка восстановления (желательно); портативный запуск; интернет не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (512 MB recommended)",
+  "diskEn": "30 MB free space",
+  "extraEn": ".NET Desktop Runtime (.NET 6/8 per README); admin rights; restore point (recommended); portable run; no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"500": {
+ "s": "File Transfer Go: передача файлов, текста и демонстрация экрана между устройствами через WebRTC (без сервера хранения)",
+ "f": [
+  "File Transfer Go (MatrixSeven/file-transfer-go) — бесплатный инструмент с открытым кодом (Go/React): «сквозной WebRTC-обмен файлами и текстом и демонстрация экрана, безопасно, приватно, данные не проходят через сервер» — передача файлов и текста между устройствами напрямую через WebRTC, без загрузки на сервер.",
+  "Как работает: на ПК запускается file-transfer-server.exe — локальный сервер (координирующий узел) и веб-страница; откройте адрес в браузере (на ПК и телефоне/другом ПК), создайте/присоединитесь к комнате по коду (или отсканируйте QR) — браузеры соединяются по WebRTC (P2P), и файлы/текст идут напрямую между устройствами; поддерживается передача файлов и демонстрация экрана (screen share). Сервер только помогает «познакомить» устройства.",
+  "File Transfer Go бесплатен (открытый код, лицензия в репозитории), Windows-сборка file-transfer-server.exe 2.0.0 (Windows 10/11 x64; можно запустить и на Linux/в Docker). Полезен для быстрой передачи файлов/прошивок/текста между ПК и телефоном в одной сети или через интернет без мессенджеров и облака. Требует браузер с WebRTC (Chrome/Edge/Firefox/Safari), доступ к локальному адресу сервера (порт из лога/README) и, для соединения через интернет, доступа к STUN (внешний IP/NAT); при корпоративном NAT может потребоваться TURN; передавайте только легальные файлы и помните, что комнаты/коды — как пароль."
+ ],
+ "g": [
+  "Скачайте file-transfer-server.exe со страницы релизов GitHub (MatrixSeven/file-transfer-go); запустите его (например, file-transfer-server.exe) — в консоли появится адрес и порт (по умолчанию см. лог).",
+  "Откройте адрес в браузере на ПК (например, http://127.0.0.1:<порт>) — откроется веб-интерфейс File Transfer Go.",
+  "На первом устройстве нажмите «Отправить/Создать» — сгенерируется код/комната (и QR-код для телефона).",
+  "На втором устройстве (в той же сети — http://IP_ПК:<порт> или через тот же сервер в интернете) откройте страницу, нажмите «Присоединиться/Получить» и введите код (или отсканируйте QR).",
+  "После установления WebRTC-соединения перетащите файлы в окно или введите текст для отправки; на втором устройстве примите/скачайте файл — данные идут напрямую (P2P).",
+  "Для демонстрации экрана используйте кнопку Screen/Демонстрация (нужно разрешение браузера на захват окна) — изображение уходит второму участнику.",
+  "Если соединение не устанавливается: проверьте, что оба устройства видят сервер и брандмауэр разрешает порт; в разных сетях может понадобиться порт-форвардинг/TURN; не отправляйте чувствительные данные по открытым/общедоступным комнатам."
+ ],
+ "es": "File Transfer Go: send files, text and share screen via WebRTC (no storage server)",
+ "ef": [
+  "File Transfer Go (MatrixSeven/file-transfer-go) is a free open-source tool (Go/React): end-to-end WebRTC file/text transfer and screen sharing — secure and private, data does not pass through the server. Files and text move directly between devices via WebRTC with no upload.",
+  "How it works: run file-transfer-server.exe on a PC — a local server (signalling node) plus a web page; open the address in a browser (PC and phone/another PC), create/join a room by code (or scan the QR) — browsers connect over WebRTC (P2P) and files/text flow directly; screen sharing is supported. The server only introduces the devices.",
+  "File Transfer Go is free (open source, licence in repo), Windows build file-transfer-server.exe 2.0.0 (Windows 10/11 x64; Linux/Docker too). Useful to move files/firmware/text between a PC and phone on one LAN or over the internet without messengers/cloud. Needs a WebRTC browser, access to the local server address/port and STUN reachability for internet transfers (TURN may be needed behind strict NAT); send only legal data and treat room codes like passwords."
+ ],
+ "eg": [
+  "Download file-transfer-server.exe from GitHub releases (MatrixSeven/file-transfer-go) and run it — the console prints the listening address/port.",
+  "Open the address in a browser (e.g. http://127.0.0.1:<port>) — the File Transfer Go UI opens.",
+  "On the first device press Send/Create — a room code (and QR for the phone) is generated.",
+  "On the second device (same LAN — http://PC_IP:<port>, or through the same server on the internet) open the page, press Join/Receive and enter the code (or scan the QR).",
+  "Once the WebRTC connection is up, drop files into the window or type text; accept/download on the other side — data goes peer-to-peer.",
+  "Use the Screen button for screen sharing (browser capture permission required).",
+  "If no connection: check both devices reach the server and the firewall allows the port; across networks port forwarding/TURN may be required; do not send sensitive data in public rooms."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также Linux/Docker; клиенты — любой браузер с WebRTC)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ",
+  "disk": "30 МБ свободного места",
+  "extra": "Браузер с WebRTC (Chrome/Edge/Firefox/Safari); локальный порт сервера (открыть в брандмауэре); для передачи через интернет — доступ к STUN/TURN; права администратора не требуются; интернет (для STUN) — по желанию",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB",
+  "diskEn": "30 MB free space",
+  "extraEn": "WebRTC browser (Chrome/Edge/Firefox/Safari); local server port (open in firewall); STUN/TURN for internet transfers; no admin rights; internet (for STUN) optional"
+ },
+ "shot": {"action": "keep"}
+},
+"501": {
+ "s": "Bili.Copilot: неофициальный клиент Bilibili для Windows (WinUI 3) — видео, прямые эфиры, динамика",
+ "f": [
+  "Bili.Copilot (Richasy/Bili.Copilot) — бесплатный неофициальный клиент Bilibili с открытым кодом для Windows 10/11, написанный на WinUI 3 (Fluent Design): он позволяет смотреть видео и прямые трансляции Bilibili, следить за динамикой и авторами, не открывая браузер с тяжёлыми страницами.",
+  "Возможности: вход в аккаунт Bilibili (в т.ч. по QR-коду), лента рекомендаций и «горячее», поиск видео/пользователей/PGC-контента, подписки и «Динамика» (посты авторов), прямые эфиры (список и просмотр), страница видео с описанием/комментариями/частями, плеер с качеством/субтитрами/скоростью, история и избранное, а также загрузки (по возможностям версии) и настройки интерфейса (темы).",
+  "Bili.Copilot бесплатен (открытый код, лицензия в репозитории), Windows-сборка BiliCopilot_2.2505.2.0_x64.7z (Windows 10/11 x64, распаковать; WinUI 3/sideload). Полезен пользователям Bilibili на ПК: нативный интерфейс, меньше нагрузки, интеграция с Windows. Требует интернета и аккаунта для подписок; часть контента ограничена регионом Китая (для некоторых видео нужен китайский IP/аккаунт), интерфейс на китайском языке; проект неофициальный — при изменениях API обновляйтесь через релизы."
+ ],
+ "g": [
+  "Скачайте BiliCopilot_2.2505.2.0_x64.7z со страницы релизов GitHub (Richasy/Bili.Copilot), распакуйте 7-Zip и запустите приложение (установите сертификат/зависимости по README, если Windows предложит).",
+  "На стартовом экране войдите в аккаунт Bilibili (кнопка входа → QR-код — отсканируйте приложением Bilibili) или оставайтесь гостем.",
+  "Откройте раздел «Рекомендации/Популярное» — лента видео; кликните ролик для просмотра в плеере.",
+  "Используйте поиск (видео/пользователи/PGC) и подписки: раздел «Динамика» показывает новые посты авторов, «Прямые эфиры» — список стримов.",
+  "Настройте плеер (качество, скорость, субтитры, полный экран) и внешний вид (тема) в настройках приложения.",
+  "Добавляйте видео в избранное/смотрящее позже (требуется вход); при желании скачайте видео (функция загрузок — по версии).",
+  "Если часть разделов не грузится, проверьте сеть/регион (контент Bilibili может быть ограничен) и обновите приложение через релизы; соблюдайте условия Bilibili и авторские права."
+ ],
+ "es": "Bili.Copilot: unofficial Bilibili client for Windows (WinUI 3) — videos, live streams, feed",
+ "ef": [
+  "Bili.Copilot (Richasy/Bili.Copilot) is a free unofficial open-source Bilibili client for Windows 10/11 built with WinUI 3 (Fluent Design): watch Bilibili videos and live streams, follow creators and their feed without heavy browser pages.",
+  "Features: Bilibili account login (QR code), recommendations and trending, search for videos/users/PGC, subscriptions and the Dynamics feed, live streams, video pages with description/comments/parts, player with quality/subtitles/speed, history and favourites, downloads where available and UI settings (themes).",
+  "Bili.Copilot is free (open source, licence in repo), Windows build BiliCopilot_2.2505.2.0_x64.7z (Windows 10/11 x64, unpack; WinUI 3/sideload). Useful for Bilibili users on PC: native UI, less load, Windows integration. Needs internet and an account for subscriptions; some content is China-region-restricted; Chinese UI; unofficial — update via releases when the API changes."
+ ],
+ "eg": [
+  "Download BiliCopilot_2.2505.2.0_x64.7z from GitHub releases (Richasy/Bili.Copilot), unpack with 7-Zip and launch it (install the certificate/dependencies per README if Windows asks).",
+  "Sign in to Bilibili (QR code — scan with the Bilibili app) or stay a guest.",
+  "Open Recommendations/Trending — a video feed; click a video to play it.",
+  "Use search (videos/users/PGC) and subscriptions: Dynamics shows creators' new posts, Live lists streams.",
+  "Configure the player (quality, speed, subtitles, full screen) and theme in settings.",
+  "Add videos to favourites/watch later (login required); download videos where the version supports it.",
+  "If sections fail, check network/region (Bilibili content may be restricted) and update the app via releases; follow Bilibili terms and copyright."
+ ],
+ "spec": {
+  "os": "Windows 10 1809+ / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый (GPU-декодирование рекомендуется)",
+  "ram": "512 МБ (рекомендуется 1 ГБ)",
+  "disk": "400 МБ свободного места",
+  "extra": "Windows App Runtime (требуется WinUI 3; см. README/установщик зависимостей); 7-Zip для распаковки; аккаунт Bilibili (для подписок); интернет; права администратора при установке зависимостей",
+  "cpuEn": "Any x86-compatible (GPU decoding recommended)",
+  "ramEn": "512 MB (1 GB recommended)",
+  "diskEn": "400 MB free space",
+  "extraEn": "Windows App Runtime (WinUI 3; see README/dependency installer); 7-Zip to unpack; Bilibili account (for subscriptions); internet; admin rights when installing dependencies"
+ },
+ "shot": {"action": "keep"}
+},
+"502": {
+ "s": "SCSKiller: предварительная компиляция шейдеров игр в кэш драйвера GPU (убирает заикания при первых запусках)",
+ "f": [
+  "SCSKiller (BlueHeisenberg/SCSKiller) — бесплатная утилита с открытым кодом: «Kill shader compilation stutter before you play. Compiles your games' shaders into the GPU driver's cache ahead of time. Windows, NVIDIA and AMD». Она заранее прогоняет шейдеры игр через драйвер видеокарты, чтобы во время игры не возникало фризов на компиляции шейдеров (Shader Compilation Stutter).",
+  "Как работает: утилита находит установленные игры (или указанную папку), запускает игровые шейдеры/«вариации» в контролируемом режиме и даёт драйверу NVIDIA/AMD скомпилировать их в свой кэш (DXCache/GLCache и т.п.) ДО игры; когда вы запускаете игру, шейдеры уже в кэше — первые секунды/уровни не «дёргаются». Обычно это ускоряет загрузку первых сцен и снижает фризы в играх с большим количеством новых шейдеров (DX12/Vulkan/DX11).",
+  "SCSKiller бесплатен (открытый код, лицензия в репозитории), Windows-сборка SCSKiller-Setup.exe (1.4.11, Windows 10/11 x64). Полезен геймерам с фризами шейдеров (частая проблема DX12-игр на NVIDIA/AMD). Требует актуальных драйверов NVIDIA/AMD, свободного места под кэш (несколько ГБ) и времени на «прогрев»; может требовать прав администратора; перед использованием закройте игры и браузер (освободите GPU/память); не все античиты/игры дружелюбны к посторонним процессами — используйте на свой риск и проверяйте списки поддерживаемых игр в README."
+ ],
+ "g": [
+  "Обновите драйверы видеокарты (NVIDIA/AMD) до актуальной версии; закройте игры и тяжёлые программы.",
+  "Скачайте SCSKiller-Setup.exe со страницы релизов GitHub (BlueHeisenberg/SCSKiller) и установите; запустите от имени администратора при необходимости.",
+  "На главном экране выполните сканирование — утилита найдёт установленные игры/шейдерные кэши (или добавьте игру/папку вручную).",
+  "Выберите игру (или несколько) и запустите «Прогрев/Compile» — приложение прогонит шейдеры через драйвер; следите за прогрессом (может занять несколько минут, GPU/диск будут загружены).",
+  "После окончания запустите игру — проверьте, исчезли ли фризы в первых сценах; при необходимости повторите прогрев после обновления игры/драйвера.",
+  "Следите за свободным местом на диске (кэш шейдеров растёт) и очищайте кэш драйвера только штатными средствами/приложением; если игра с античитом не запускается — не используйте для неё прогрев.",
+  "Проверяйте README/релизы: список поддерживаемых GPU/API и известные ограничения; отключайте оверлеи/фоновые программы при проблемах."
+ ],
+ "es": "SCSKiller: precompile game shaders into the GPU driver cache (kills shader compilation stutter)",
+ "ef": [
+  "SCSKiller (BlueHeisenberg/SCSKiller) is a free open-source tool: «Kill shader compilation stutter before you play. Compiles your games' shaders into the GPU driver's cache ahead of time. Windows, NVIDIA and AMD». It pre-runs game shaders through the video driver so there is no in-game stutter from shader compilation.",
+  "How it works: the tool finds installed games (or a given folder), runs their shaders/variations in a controlled way and lets the NVIDIA/AMD driver compile them into its cache (DXCache/GLCache etc.) BEFORE you play; when the game starts the shaders are cached — first scenes/levels do not stutter. This speeds up early loading and reduces stutter in shader-heavy DX12/Vulkan/DX11 games.",
+  "SCSKiller is free (open source, licence in repo), Windows build SCSKiller-Setup.exe (1.4.11, Windows 10/11 x64). Useful for gamers with shader stutter (common in DX12 on NVIDIA/AMD). Needs current GPU drivers, several GB of cache space and warm-up time; may need admin rights; close games/browser first; anti-cheats may not like third-party processes — use at your own risk and check the supported games list in README."
+ ],
+ "eg": [
+  "Update GPU drivers (NVIDIA/AMD); close games and heavy apps.",
+  "Download SCSKiller-Setup.exe from GitHub releases (BlueHeisenberg/SCSKiller) and install it; run as administrator if needed.",
+  "Scan on the home screen — the tool finds installed games/shader caches (or add a game/folder manually).",
+  "Select a game (or several) and start Compile/Warm-up — shaders are run through the driver; watch progress (may take minutes, GPU/disk busy).",
+  "Run the game afterwards and check whether early-scene stutter is gone; re-run after a game/driver update if needed.",
+  "Watch free disk space (the shader cache grows); clear the driver cache only with standard tools/the app; skip games with anti-cheat if they fail to start.",
+  "Check README/releases: supported GPU/API list and known limits; disable overlays/background apps on problems."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "4 ГБ (рекомендуется 8 ГБ)",
+  "disk": "200 МБ (утилита) + несколько ГБ под кэш шейдеров",
+  "extra": "Видеокарта NVIDIA или AMD с актуальным драйвером; права администратора (желательно); свободное место под кэш; закрытые во время прогрева игры; интернет не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "4 GB (8 GB recommended)",
+  "diskEn": "200 MB (tool) + several GB of shader cache",
+  "extraEn": "NVIDIA or AMD GPU with current driver; admin rights (recommended); free space for cache; games closed during warm-up; no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"503": {
+ "s": "compressO: быстрый офлайн-компрессор видео, изображений и аудио (уменьшение размера без потери качества)",
+ "f": [
+  "compressO (codeforreal1/compressO) — бесплатное приложение с открытым кодом (Tauri/Rust + FFmpeg): «Convert any video/image/audio into a tiny size» — сжатие видео, картинок и аудио в несколько раз с настраиваемым качеством, полностью локально, на Windows, macOS и Linux.",
+  "Возможности: сжатие видео (MP4/WebM; выбор разрешения/битрейта/качества, кодека H.264/H.265/AV1 — по возможностям FFmpeg), изображений (JPG/PNG/WebP — качество/размер), аудио (MP3/OGG/AAC — битрейт), пакетная обработка нескольких файлов, сравнение «до/после» (размер и предпросмотр), цепочка/очередь задач, а также минималистичный интерфейс и уведомления о завершении. Без загрузки в облако, без ограничений размера.",
+  "compressO бесплатен (открытый код, лицензия в репозитории), Windows-сборка CompressO_4.3.0_x64.exe (4.3.0, Windows 10/11 x64). Полезен для подготовки видео к Telegram/мессенджерам, сжатия записей экрана/регистраторов/презентаций, уменьшения веса сайтов (картинки) без сложных инструментов вроде HandBrake. Требует FFmpeg (встроен) и ресурсов CPU/GPU для кодирования (на слабом ПК большие видео кодируются долго); права администратора для установки; для HEVC/AV1 на Windows может потребоваться поддержка (кодек/расширение) — при проблемах используйте H.264."
+ ],
+ "g": [
+  "Скачайте CompressO_4.3.0_x64.exe со страницы релизов GitHub (codeforreal1/compressO) и установите.",
+  "Запустите compressO; перетащите файл(ы) — видео, изображения или аудио — в окно (или «Добавить»).",
+  "Для видео выберите параметры: формат (MP4/WebM), разрешение, качество/битрейт и кодек (H.264 для совместимости); для картинок — формат и качество; для аудио — битрейт/формат.",
+  "Проверьте прогноз размера результата и предпросмотр; при необходимости замените «до/после».",
+  "Нажмите «Compress/Start» — файлы обрабатываются локально (FFmpeg); следите за прогрессом/скоростью (при большой очереди — запустите на ночь).",
+  "Готовые файлы сохраняются рядом/в выбранной папке (суффикс имени) — проверьте воспроизведение и размер.",
+  "Для пакета нескольких файлов используйте очередь; при ошибках кодирования смените кодек (H.264)/уменьшите разрешение или проверьте свободное место на диске."
+ ],
+ "es": "compressO: fast offline compressor for video, images and audio (shrink size, keep quality)",
+ "ef": [
+  "compressO (codeforreal1/compressO) is a free open-source app (Tauri/Rust + FFmpeg): «Convert any video/image/audio into a tiny size» — compress video, images and audio several times smaller with configurable quality, fully local, on Windows, macOS and Linux.",
+  "Features: video compression (MP4/WebM; resolution/bitrate/quality, H.264/H.265/AV1 per FFmpeg), image compression (JPG/PNG/WebP — quality/size), audio (MP3/OGG/AAC — bitrate), batch processing of several files, before/after comparison (size and preview), task queue and a clean UI with completion notifications. No cloud upload, no size limits.",
+  "compressO is free (open source, licence in repo), Windows build CompressO_4.3.0_x64.exe (4.3.0, Windows 10/11 x64). Useful for Telegram/messenger-friendly video, squeezing screen/dashcam recordings or presentations, reducing website image weight without complex tools like HandBrake. Needs FFmpeg (bundled) and CPU/GPU for encoding; admin rights for setup; HEVC/AV1 may need a codec extension on Windows — use H.264 if in doubt."
+ ],
+ "eg": [
+  "Download CompressO_4.3.0_x64.exe from GitHub releases (codeforreal1/compressO) and install it.",
+  "Launch compressO; drop files — video, images or audio — into the window (or Add).",
+  "For video choose the format (MP4/WebM), resolution, quality/bitrate and codec (H.264 for compatibility); for images — format/quality; for audio — bitrate/format.",
+  "Check the predicted output size and preview; adjust if needed.",
+  "Press Compress/Start — files are processed locally (FFmpeg); watch progress (run big queues overnight).",
+  "Output files are saved beside the originals/in the chosen folder (suffixed) — verify playback and size.",
+  "For batches use the queue; on encoding errors switch codec (H.264), lower resolution or check free disk space."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также macOS/Linux)",
+  "bit": "x64",
+  "cpu": "2-ядерный (для H.265/4K рекомендуется 4+ ядра)",
+  "ram": "4 ГБ (рекомендуется 8 ГБ)",
+  "disk": "300 МБ свободного места + место под результаты",
+  "extra": "FFmpeg встроен; WebView2 Runtime (Windows 10/11); права администратора для установки; GPU-кодеки (опционально); интернет не требуется",
+  "cpuEn": "Dual-core (4+ cores recommended for H.265/4K)",
+  "ramEn": "4 GB (8 GB recommended)",
+  "diskEn": "300 MB free space + output space",
+  "extraEn": "FFmpeg bundled; WebView2 Runtime (Windows 10/11); admin rights for setup; GPU codecs (optional); no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"504": {
+ "s": "Text Grab: OCR-буфер обмена — быстрое распознавание текста с экрана (область, окно, таблица) в буфер",
+ "f": [
+  "Text Grab (TheJoeFin/Text-Grab) — бесплатная утилита с открытым кодом (.NET/WPF) для Windows 10/11: она превращает любой текст на экране (в окне, картинке, PDF, видео, игре) в выделяемый текст — через технологию OCR Windows или Tesseract и мгновенное копирование в буфер обмена.",
+  "Возможности: режимы захвата — «Fullscreen» (весь экран), «Grab Frame» (окно/рамка), «Grab Region» (выделенная область), «Grab Table» (таблица из изображения в таблицу для Excel/буфера), а также «Edit Text» (окно с распознанным текстом для правки и копирования); история последних распознаваний с поиском; работа в системном трее по горячей клавише (например, Win+Shift+Z); поддержка языков OCR (включая русский — нужно добавить языковой пакет Windows/Tesseract), тёмная тема и настройки движка (Windows OCR/Tesseract).",
+  "Text Grab бесплатен (MIT), Windows-сборка Text-Grab.exe 4.17.1 (Windows 10/11 x64/x86, портативно/самодостаточный .NET). Полезен для быстрого копирования текста из картинок/скриншотов/видео/документов, перевода (скопировали → перевели), работы с таблицами и OCR без Photoshop/Acrobat. Требует установленных языковых пакетов OCR (Параметры → Язык → дополнительные языковые возможности/OCR — для русского установите язык и OCR-компонент) или Tesseract; для Tesseract-режима нужен установленный Tesseract и его языковые файлы."
+ ],
+ "g": [
+  "Скачайте Text-Grab.exe со страницы релизов GitHub (TheJoeFin/Text-Grab) и запустите (портативно; можно закрепить в трее).",
+  "Установите языковые OCR-компоненты Windows: Параметры → Время и язык → Язык → нужный язык (русский/английский) → «Язык → Параметры → OCR»; либо установите Tesseract (UB Mannheim) и укажите путь в настройках Text Grab.",
+  "Выберите движок и язык OCR в настройках (Settings → OCR: Windows OCR / Tesseract, язык).",
+  "Нажмите горячую клавишу захвата (по умолчанию Win+Shift+Z — «Grab Frame»; назначьте свои в Settings → Shortcuts) или выберите режим в контекстном меню трея: Region/Grab Frame/Fullscreen.",
+  "Выделите область/окно с текстом — через мгновение текст окажется в буфере обмена (вставьте его в любое поле Ctrl+V).",
+  "Для таблиц: «Grab Table» → выделите таблицу на изображении → в буфере/окне появится таблица для вставки в Excel; для правки — «Edit Text» (окно с текстом и поиском).",
+  "Проверьте историю (History в главном окне) — там хранятся последние распознавания; при неточном OCR увеличьте масштаб/качество изображения или смените язык/движок."
+ ],
+ "es": "Text Grab: OCR clipboard — grab text from anywhere on screen (region, window, table) to the clipboard",
+ "ef": [
+  "Text Grab (TheJoeFin/Text-Grab) is a free open-source (.NET/WPF) utility for Windows 10/11: it turns any text on screen (window, image, PDF, video, game) into selectable text via Windows OCR or Tesseract and copies it to the clipboard instantly.",
+  "Features: capture modes — Fullscreen, Grab Frame (window/frame), Grab Region (area), Grab Table (table from image to clipboard/Excel), plus Edit Text (editable text window); history of recent grabs with search; tray hotkey (e.g. Win+Shift+Z); OCR languages (Russian needs a Windows language/OCR pack or Tesseract), dark theme and engine settings (Windows OCR/Tesseract).",
+  "Text Grab is free (MIT), Windows build Text-Grab.exe 4.17.1 (Windows 10/11 x64/x86, portable/self-contained .NET). Useful to copy text from images/screenshots/videos/documents, translate (copied → translated), handle tables and OCR without Photoshop/Acrobat. Needs installed OCR language packs (Settings → Language → OCR; Russian: install language + OCR feature) or Tesseract with language files for the Tesseract engine."
+ ],
+ "eg": [
+  "Download Text-Grab.exe from GitHub releases (TheJoeFin/Text-Grab) and run it (portable; pin to the tray).",
+  "Install Windows OCR language features: Settings → Time & language → Language → your language (Russian/English) → Options → OCR; or install Tesseract (UB Mannheim) and set its path in Text Grab settings.",
+  "Pick the OCR engine and language in Settings → OCR (Windows OCR / Tesseract).",
+  "Press the capture hotkey (default Win+Shift+Z — Grab Frame; customise in Settings → Shortcuts) or pick a mode from the tray menu: Region/Grab Frame/Fullscreen.",
+  "Select the area/window with text — the text lands in the clipboard (paste with Ctrl+V).",
+  "For tables: Grab Table → select the table image → the table appears in the clipboard/editor for Excel; for editing use Edit Text with search.",
+  "Check History in the main window; if OCR is inaccurate zoom/enlarge the image or change language/engine."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "100 МБ (рекомендуется 256 МБ)",
+  "disk": "150 МБ свободного места",
+  "extra": "Языковые OCR-пакеты Windows (Параметры → Язык → OCR) и/или Tesseract с языковыми файлами; .NET (встроен в сборку); портативный exe; интернет не требуется (кроме установки языков)",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "100 MB (256 MB recommended)",
+  "diskEn": "150 MB free space",
+  "extraEn": "Windows OCR language features (Settings → Language → OCR) and/or Tesseract with language files; .NET bundled; portable exe; no internet needed (except installing languages)"
+ },
+ "shot": {"action": "keep"}
+},
+"505": {
+ "s": "WinDynamicDesktop: динамические обои — рабочий стол меняется в течение дня (как в macOS Mojave)",
+ "f": [
+  "WinDynamicDesktop (t1m0thyj/WinDynamicDesktop) — бесплатное приложение с открытым кодом для Windows 10/11, которое воспроизводит «динамические обои» macOS Mojave и других тем: изображение рабочего стола плавно меняется в течение суток в зависимости от времени (утро/день/вечер/ночь), а также с учётом восхода/заката в вашем городе.",
+  "Возможности: темы с несколькими изображениями по времени суток (Solar Gradients, Mojave-подобные и десятки тем сообщества — скачиваются из репозитория/интернета), определение местоположения для восхода/заката (геолокация Windows или выбор города вручную — можно без отслеживания), планировщик обновления (каждые N минут), значки в трее (включить/выключить, сменить тему, «обновить обои»), настройки для нескольких мониторов/режима «Закрепить», а также работа при любом разрешении/масштабе (подбирает нужное изображение, кэширует).",
+  "WinDynamicDesktop бесплатен (MIT), Windows-сборка WinDynamicDesktop_5.7.0_x64_Portable.exe (Windows 10/11 x64, портативно; также установщик). Полезен для «живого» рабочего стола без постоянного ручного выбора обоев: утром светлый, вечером тёмный фон. Требует .NET 8 Desktop Runtime (самостоятельная сборка/установщик — проверьте README), интернет для загрузки тем (или используйте локальный JSON темы в папке Themes), при выборе геолокации — разрешение Windows на определение местоположения."
+ ],
+ "g": [
+  "Скачайте WinDynamicDesktop_5.7.0_x64_Portable.exe со страницы релизов GitHub (t1m0thyj/WinDynamicDesktop) и запустите (при запросе установите .NET Desktop Runtime).",
+  "При первом старте выберите тему (например, Solar Gradients) — приложение скачает изображения; можно загрузить тему из папки (Import).",
+  "Укажите местоположение: введите город (например, Киев) или разрешите определение геолокации — нужен для расчёта восхода/заката.",
+  "Установите в настройках интервал обновления обоев (по умолчанию каждые 10–15 минут) и выберите «Только по времени»/«Восход-закат».",
+  "Включите автозапуск при входе в систему (Settings → Enable autostart) и отображение в трее.",
+  "Проверьте результат: правый клик по значку в трее → «Next wallpaper/Refresh» — фон должен смениться на текущий по времени суток.",
+  "Для нескольких мониторов: выберите монитор в настройках (или «Duplicate across monitors»); для оффлайн-тем импортируйте .ddw.json из README; обновляйте версию через релизы."
+ ],
+ "es": "WinDynamicDesktop: dynamic wallpapers — the desktop changes through the day (like macOS Mojave)",
+ "ef": [
+  "WinDynamicDesktop (t1m0thyj/WinDynamicDesktop) is a free open-source app for Windows 10/11 reproducing macOS Mojave-style dynamic wallpapers: the desktop image changes smoothly during the day (morning/day/evening/night) and according to sunrise/sunset in your city.",
+  "Features: themes with multiple time-of-day images (Solar Gradients, Mojave-like and dozens of community themes — downloaded from the repository/internet), location detection for sunrise/sunset (Windows geolocation or manual city — can be used without tracking), refresh schedule (every N minutes), tray icon (enable/disable, change theme, refresh), multi-monitor/pin options and automatic image selection/caching for any resolution.",
+  "WinDynamicDesktop is free (MIT), Windows build WinDynamicDesktop_5.7.0_x64_Portable.exe (Windows 10/11 x64, portable; installer too). Useful for a live desktop without manual wallpaper picking. Needs .NET 8 Desktop Runtime (check README), internet to download themes (or a local theme JSON in Themes) and location permission if you choose geolocation."
+ ],
+ "eg": [
+  "Download WinDynamicDesktop_5.7.0_x64_Portable.exe from GitHub releases (t1m0thyj/WinDynamicDesktop) and run it (install .NET Desktop Runtime if prompted).",
+  "On first start pick a theme (e.g. Solar Gradients) — images are downloaded; you can Import a theme from a folder.",
+  "Set the location: type a city (e.g. Kyiv) or allow geolocation — needed for sunrise/sunset.",
+  "Set the wallpaper refresh interval (default every 10–15 min) and choose time-based or sunrise-sunset mode.",
+  "Enable autostart (Settings → Enable autostart) and tray presence.",
+  "Verify: right-click the tray icon → Next wallpaper/Refresh — the background should match the current time of day.",
+  "For multiple monitors pick the monitor (or Duplicate across monitors); import offline .ddw.json themes per README; update via releases."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ",
+  "disk": "50 МБ + темы (сотни МБ)",
+  "extra": ".NET 8 Desktop Runtime (по README/установщику); интернет для загрузки тем (оффлайн — локальный JSON); разрешение геолокации (по желанию); права администратора не требуются (портативно)",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB",
+  "diskEn": "50 MB + themes (hundreds of MB)",
+  "extraEn": ".NET 8 Desktop Runtime (per README/installer); internet for themes (offline — local JSON); location permission (optional); no admin rights (portable)"
+ },
+ "shot": {"action": "keep"}
+},
+"506": {
+ "s": "DesktopNaotu: офлайн-редактор интеллект-карт (оболочка Baidu Naotu для Windows, китайский интерфейс)",
+ "f": [
+  "DesktopNaotu (NaoTu/DesktopNaotu) — бесплатное приложение с открытым кодом (Electron), представляющее собой настольную офлайн-версию сервиса Baidu Naotu: простой редактор интеллект-карт (mind map) с древовидной структурой, который работает без интернета и браузера.",
+  "Возможности: создание и редактирование интеллект-карт (узлы/ветви, добавление/удаление, перетаскивание, сворачивание ветвей), горячие клавиши (Tab/Enter — новый узел, Ctrl+Z/Y), несколько вариантов раскладки/стиля (логическая/правая/древовидная схема, цвета), экспорт изображения (PNG/SVG), сохранение файлов .km/.json и открытие локальных файлов, а также импорт/экспорт между ПК. Интерфейс на китайском языке.",
+  "DesktopNaotu бесплатен (открытый код, лицензия в репозитории), Windows-сборка DesktopNaotu-win32-ia32.zip (3.2.3, 32-бит; работает и на 64-битной Windows; версия давно не обновляется — последние релизы 2019–2020). Полезен для быстрых схем/планов/структуры (например, разделы каталога, план ремонта) без онлайн-сервисов. Интерфейс китайский (ориентируйтесь по кнопкам и иконкам; есть английский/другие языки в настройках — по версии), экспорт/сохранение — стабильные; для современных красивых карт (XMind-подобных) обратите внимание на актуальные альтернативы."
+ ],
+ "g": [
+  "Скачайте DesktopNaotu-win32-ia32.zip со страницы релизов GitHub (NaoTu/DesktopNaotu) и распакуйте в папку (например, C:\\Tools\\DesktopNaotu).",
+  "Запустите DesktopNaotu.exe; откроется главное окно с выбором «Новая карта» (новая вкладка) — интерфейс китайский.",
+  "Введите название центрального узла (двойной клик по узлу), затем Tab — добавить дочерний узел, Enter — добавить соседний; правый клик — меню операций (удалить/свернуть/цвет).",
+  "Настройте стиль/раскладку: панель справа/сверху — тема, направление ветвей (лог/древовидная), цветовая схема.",
+  "Перемещайте узлы мышью, сворачивайте ветви (кнопка +/-); сохраняйте карту: «Файл → Сохранить» (.km/.json) в выбранную папку.",
+  "Экспортируйте карту в изображение (PNG/SVG) через меню экспорта — файл появится в папке сохранения/загрузок.",
+  "Открывайте сохранённые .km/.json повторно (Файл → Открыть); для переноса скопируйте файл; при проблемах с отображением шрифтов/иконок проверьте версию приложения (проект давно не обновляется)."
+ ],
+ "es": "DesktopNaotu: offline mind map editor (Baidu Naotu shell for Windows, Chinese UI)",
+ "ef": [
+  "DesktopNaotu (NaoTu/DesktopNaotu) is a free open-source (Electron) app: an offline desktop version of Baidu Naotu — a simple mind map editor with a tree structure that works without internet or a browser.",
+  "Features: creating/editing mind maps (nodes/branches, add/remove, drag, collapse), hotkeys (Tab/Enter — new node, Ctrl+Z/Y), several layouts/styles (logic/right-hand/tree, colours), image export (PNG/SVG), saving .km/.json files and opening local files. Chinese UI.",
+  "DesktopNaotu is free (open source, licence in repo), Windows build DesktopNaotu-win32-ia32.zip (3.2.3, 32-bit; runs on 64-bit Windows too; not updated since ~2020). Useful for quick schemes/plans without online services. The UI is Chinese (use buttons/icons); saving/export is stable; for modern XMind-like maps consider current alternatives."
+ ],
+ "eg": [
+  "Download DesktopNaotu-win32-ia32.zip from GitHub releases (NaoTu/DesktopNaotu) and unpack it (e.g. C:\\Tools\\DesktopNaotu).",
+  "Run DesktopNaotu.exe; the main window opens with a new map tab — the UI is Chinese.",
+  "Type the central node title (double-click), Tab adds a child node, Enter a sibling; right-click for operations (delete/collapse/colour).",
+  "Pick style/layout in the side/top panel — theme, branch direction (logic/tree) and colour scheme.",
+  "Drag nodes, collapse branches (+/-); save the map (File → Save, .km/.json) to a chosen folder.",
+  "Export the map as an image (PNG/SVG) via the export menu — the file goes to the save/downloads folder.",
+  "Reopen saved .km/.json files (File → Open); copy the file to move it; on font/icon glitches check the version (project is old)."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x86 (32-бит; работает на x64)",
+  "cpu": "Любой x86-совместимый",
+  "ram": "200 МБ (рекомендуется 512 МБ)",
+  "disk": "150 МБ свободного места",
+  "extra": "Electron встроен; портативная распаковка; права администратора не требуются; интерфейс китайский; интернет не требуется; проект давно не обновляется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "200 MB (512 MB recommended)",
+  "diskEn": "150 MB free space",
+  "extraEn": "Electron bundled; portable unpack; no admin rights; Chinese UI; no internet needed; project not updated for long"
+ },
+ "shot": {"action": "keep"}
+},
+"507": {
+ "s": "W64DevKit: портативный C/C++-тулчейн для Windows (gcc, make, gdb, vim, busybox) без установки",
+ "f": [
+  "W64DevKit (skeeto/w64devkit) — бесплатный «портативный комплект разработчика» с открытым кодом для Windows: внутри — GCC (MinGW-w64), binutils, GNU make, GDB, busybox (sed/awk/grep/find и др.), vim, nasm, Universal Ctags и другие утилиты. Архив распаковывается в папку, и компилятор готов — без установки, регистрации в реестре и скачивания зависимостей.",
+  "Возможности: компиляция C/C++ под Windows (x64/x86), сборка проектов с Makefile/CMake (CMake ставится отдельно), отладка в GDB (включая TUI), сборка статических/динамических библиотек и DLL, а также POSIX-утилиты для скриптов (busybox sh, grep, sed, awk, tar, vim). Есть «консоль» w64devkit.exe (запускает busybox sh с настроенным PATH) — как Git Bash/msys, но компактнее.",
+  "W64DevKit бесплатен (лицензия open source — сборники GPL/BSD/MIT; см. репозиторий), Windows-сборка w64devkit-x64-2.12.1.7z.exe (самораспаковывающийся 7z, есть x86) для Windows 7–11 x64/x86. Полезен разработчикам C/C++ и энтузиастам системного ПО (драйверы/утилиты/консольные программы) для быстрой сборки из одного файла на любом ПК (в т.ч. «с флешки»). Требует свободного места ~500 МБ после распаковки; CMake/IDE (VS Code, CLion) — отдельно; антивирус может долго проверять первый запуск; интернет не требуется."
+ ],
+ "g": [
+  "Скачайте w64devkit-x64-2.12.1.7z.exe со страницы релизов GitHub (skeeto/w64devkit) и запустите — укажите папку распаковки (например, C:\\w64devkit).",
+  "Запустите w64devkit.exe (консоль busybox sh) или добавьте C:\\w64devkit\\bin в PATH и используйте PowerShell/cmd.",
+  "Проверьте инструменты: gcc --version, g++ --version, make --version, gdb --version, busybox --help.",
+  "Создайте тестовый файл hello.c: #include <stdio.h>; int main(){printf(\"Hello\\n\");return 0;} и соберите: gcc -O2 -o hello.exe hello.c; запустите .\\hello.exe.",
+  "Для проектов с Makefile запускайте make (или в консоли w64devkit.exe); для сборки DLL/статических библиотек используйте -shared/-static-libgcc/-static по необходимости.",
+  "Отладка: gdb .\\hello.exe (команды run, break, bt; или gdb -tui в консоли w64devkit).",
+  "Для работы из VS Code добавьте путь C:\\w64devkit\\bin в задачи/конфиг компилятора; при желании доп. инструментов поставьте CMake/LLDB (Android Clang) по README; папку можно носить на флешке."
+ ],
+ "es": "W64DevKit: a portable C/C++ toolchain for Windows (gcc, make, gdb, vim, busybox) with no install",
+ "ef": [
+  "W64DevKit (skeeto/w64devkit) is a free open-source «portable developer kit» for Windows: it contains GCC (MinGW-w64), binutils, GNU make, GDB, busybox (sed/awk/grep/find etc.), vim, nasm, Universal Ctags and more. Unpack the archive and the compiler is ready — no installation, no registry entries, no dependencies.",
+  "Features: C/C++ compilation for Windows (x64/x86), Makefile/CMake builds (CMake installed separately), GDB debugging (TUI included), static/shared libraries and DLLs, plus POSIX utilities for scripts (busybox sh, grep, sed, awk, tar, vim). A w64devkit.exe console starts busybox sh with a configured PATH — like Git Bash/msys but smaller.",
+  "W64DevKit is free (open-source licences — GPL/BSD/MIT; see repo), Windows build w64devkit-x64-2.12.1.7z.exe (self-extracting 7z, x86 too) for Windows 7–11 x64/x86. Useful for C/C++ developers and systems tinkerers to build from one file on any PC (even a USB stick). Needs ~500 MB after unpacking; CMake/IDEs (VS Code, CLion) separately; antivirus may scan the first run; no internet needed."
+ ],
+ "eg": [
+  "Download w64devkit-x64-2.12.1.7z.exe from GitHub releases (skeeto/w64devkit) and run it — choose the unpack folder (e.g. C:\\w64devkit).",
+  "Run w64devkit.exe (busybox sh console) or add C:\\w64devkit\\bin to PATH and use PowerShell/cmd.",
+  "Check tools: gcc --version, g++ --version, make --version, gdb --version, busybox --help.",
+  "Create hello.c (#include <stdio.h>; main prints Hello) and build: gcc -O2 -o hello.exe hello.c; run .\\hello.exe.",
+  "For Makefile projects run make; for DLLs/static libs use -shared/-static-libgcc/-static as needed.",
+  "Debug: gdb .\\hello.exe (run, break, bt; or gdb -tui in the w64devkit console).",
+  "For VS Code add C:\\w64devkit\\bin to tasks/compiler config; install CMake per README if needed; the folder runs from a USB stick."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "512 МБ (сборка — по проекту)",
+  "disk": "600 МБ свободного места (после распаковки)",
+  "extra": "Самораспаковывающийся 7z-архив (установка не нужна); CMake/IDE — отдельно (по желанию); права администратора не требуются; интернет не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "512 MB (builds per project)",
+  "diskEn": "600 MB free space (after unpack)",
+  "extraEn": "Self-extracting 7z (no install); CMake/IDE optional; no admin rights; no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"508": {
+ "s": "QTTabBar: вкладки и расширенные кнопки в Проводнике Windows (панель вкладок для облегчения навигации)",
+ "f": [
+  "QTTabBar (indiff/qttabbar) — бесплатная надстройка для Проводника Windows, добавляющая в него панель вкладок: можно открывать несколько папок во вкладках одного окна Проводника, переключаться между ними, закреплять вкладки и использовать дополнительные кнопки/панели инструментов.",
+  "Возможности: вкладки в Проводнике (новая вкладка, дублировать, закрыть, перетаскивание вкладок, «клонировать» путь), переключение вкладок колесом мыши/горячими клавишами, панель избранных папок, кнопки «вверх/назад/вперёд», предпросмотр и мини-копирование, а также настройки интерфейса (положение вкладок, тема) и плагины/скрипты. Встраивается в ленту/окно Проводника через расширение оболочки Windows.",
+  "QTTabBar бесплатен (открытый код, лицензия в репозитории), Windows-сборка QTTabBar.Setup.1.6.5.exe (Windows 7–11 x64/x86, классический Проводник). Полезен тем, кто много работает с папками и хочет вкладки как в браузере: вместо десятка окон — вкладки в одном. Требует .NET Framework (4.x, обычно уже есть) и включения надстройки в настройках Проводника («Вид → Параметры → QTTabBar»); в Windows 11 штатные вкладки уже есть, но QTTabBar даёт больше возможностей; после установки может потребоваться перезапуск Проводника, а для 64-бит Проводника — 64-битная версия (установщик подбирает)."
+ ],
+ "g": [
+  "Скачайте QTTabBar.Setup.1.6.5.exe со страницы релизов GitHub (indiff/qttabbar) и установите (закройте окна Проводника перед установкой).",
+  "Откройте Проводник; если панель вкладок не появилась — нажмите Alt (показать меню) → «Tools/Вид» → включите «QTTabBar» (или Параметры → включить надстройки QTTabBar).",
+  "Перезапустите Проводник (Диспетчер задач → перезапуск explorer.exe) или войдите заново, если панель не отображается.",
+  "Откройте несколько папок во вкладках: кнопка «+» на панели вкладок или Ctrl+T/Ctrl+Shift+T (по настройкам); переключайтесь Ctrl+Tab/колесом мыши по панели.",
+  "Настройте внешний вид: правый клик по панели вкладок → «QTTabBar Options» — положение вкладок, кнопки, тема, горячие клавиши, отображение пути и диска.",
+  "Проверьте кнопки панели (вверх/назад, копирование пути, избранное) и отключите ненужные в Options → Buttons/Plugins.",
+  "При сбоях Проводника (пустое окно/лагание): отключите/переустановите надстройку или удалите QTTabBar через Панель управления; для Windows 11 смотрите примечания совместимости в README."
+ ],
+ "es": "QTTabBar: tabs and extra buttons in Windows Explorer (a tab bar add-on)",
+ "ef": [
+  "QTTabBar (indiff/qttabbar) is a free add-on for Windows Explorer adding a tab bar: open multiple folders in tabs of one Explorer window, switch between them, pin tabs and use extra buttons/toolbars.",
+  "Features: Explorer tabs (new/duplicate/close, drag tabs, clone path), tab switching with the mouse wheel/hotkeys, a favourites folders bar, up/back/forward buttons, preview and mini-copy tools, UI settings (tab position, theme) and plugins/scripts. It integrates into the Explorer window via a shell extension.",
+  "QTTabBar is free (open source, licence in repo), Windows build QTTabBar.Setup.1.6.5.exe (Windows 7–11 x64/x86, classic Explorer). Useful for people working with many folders: tabs instead of a dozen windows. Needs .NET Framework 4.x and enabling the add-on in Explorer (View → Options → QTTabBar); Windows 11 has native tabs but QTTabBar adds more; an Explorer restart may be needed."
+ ],
+ "eg": [
+  "Download QTTabBar.Setup.1.6.5.exe from GitHub releases (indiff/qttabbar) and install it (close Explorer windows first).",
+  "Open Explorer; if the tab bar is missing press Alt → Tools/View → enable QTTabBar (or Options → enable QTTabBar add-ons).",
+  "Restart Explorer (Task Manager → restart explorer.exe) or sign in again if the bar does not show.",
+  "Open several folders in tabs: + on the tab bar or Ctrl+T (per settings); switch with Ctrl+Tab/mouse wheel over the bar.",
+  "Customise: right-click the tab bar → QTTabBar Options — tab position, buttons, theme, hotkeys, path/disk display.",
+  "Try the toolbar buttons (up/back, copy path, favourites) and disable unneeded ones in Options → Buttons/Plugins.",
+  "If Explorer misbehaves, disable/reinstall or uninstall QTTabBar; see README for Windows 11 notes."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "50 МБ",
+  "disk": "15 МБ свободного места",
+  "extra": ".NET Framework 4.x (обычно встроен); права администратора для установки; перезапуск Проводника; интернет не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "50 MB",
+  "diskEn": "15 MB free space",
+  "extraEn": ".NET Framework 4.x (usually built in); admin rights for setup; Explorer restart; no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"509": {
+  "s": "Video Srt Windows: автосубтитры из видео/аудио — извлечение звука, распознавание речи (API/Whisper), SRT",
+ "f": [
+  "Video Srt Windows (wxbool/video-srt-windows) — бесплатное приложение с открытым кодом (Go + GUI) для Windows: «VideoSrt» извлекает аудио из видео, распознаёт речь в текст с таймкодами и сохраняет субтитры в формате SRT (а также переводит их — по возможностям), работая с облачными STT-сервисами (Alibaba Cloud, Tencent Cloud) или локальным Whisper.",
+  "Возможности: пакетная обработка видео (mp4/mkv/avi и др. — FFmpeg в комплекте), автоматическое извлечение аудиодорожки, распознавание речи (настройки языка/акцента/модели), формирование SRT с сегментацией по паузам и таймкодам, перевод субтитров (через API перевода), а также предпросмотр и редактирование результата перед сохранением. Интерфейс на китайском языке.",
+  "Video Srt Windows бесплатен (лицензия открытый код — см. репозиторий), Windows-сборка video-srt-gui-ffmpeg-0.3.5-x64.zip (Windows 10/11 x64, портативно, с FFmpeg внутри; версия 0.3.5 давняя). Полезен для быстрого получения субтитров к роликам/лекциям/записям созвонов. Требует ключи API облачного STT (Alibaba/Tencent — регистрация и оплата по тарифу) или настройки локального Whisper-сервиса; проект давно не обновляется — облачные API могут требовать доработки, а для актуальных решений смотрите SmartSub/FunClip; интерфейс китайский."
+ ],
+ "g": [
+  "Скачайте video-srt-gui-ffmpeg-0.3.5-x64.zip со страницы релизов GitHub (wxbool/video-srt-windows) и распакуйте в папку (например, C:\\Tools\\VideoSrt).",
+  "Запустите VideoSrt.exe; откройте настройки (шестерёнка/«Настройки» — интерфейс китайский): вкладка распознавания — выберите движок (Alibaba/Tencent/Whisper-совместимый) и введите AccessKey/SecretKey (или адрес локального Whisper API).",
+  "Укажите папку вывода субтитров и язык распознавания (китайский/английский/русский — по движку).",
+  "Перетащите видеофайлы в окно (или добавьте через кнопку) — при необходимости укажите, что нужно только извлечение аудио.",
+  "Нажмите «Старт/Go» — приложение извлечёт аудио (FFmpeg) и отправит на распознавание; следите за прогрессом/журналом.",
+  "По завершении откройте готовый .srt в папке вывода (или через предпросмотр — проверьте таймкоды/текст); при желании включите перевод субтитров (API перевода) и повторите.",
+  "При ошибках проверяйте ключи API/баланс, сеть и версию API; проект старый — если облачные методы не работают, используйте локальный Whisper (например, готовый сервер whisper.cpp) или современные аналоги."
+ ],
+ "es": "Video Srt Windows: auto subtitles from video/audio — extract audio, speech recognition (API/Whisper), SRT",
+ "ef": [
+  "Video Srt Windows (wxbool/video-srt-windows) is a free open-source (Go + GUI) Windows app: «VideoSrt» extracts audio from video, recognises speech into timestamped text and saves SRT subtitles (and can translate them), working with cloud STT services (Alibaba Cloud, Tencent Cloud) or local Whisper.",
+  "Features: batch video processing (mp4/mkv/avi etc. — FFmpeg bundled), automatic audio extraction, speech recognition (language/accent/model settings), SRT generation with pause-based segmentation and timestamps, subtitle translation (translation API) and result preview/editing before saving. Chinese UI.",
+  "Video Srt Windows is free (open source licence — see repo), Windows build video-srt-gui-ffmpeg-0.3.5-x64.zip (Windows 10/11 x64, portable, FFmpeg inside; version 0.3.5 is old). Useful to get subtitles for videos/lectures/meeting recordings fast. Needs cloud STT API keys (Alibaba/Tencent) or a local Whisper service; the project is not updated — cloud APIs may need workarounds; for current solutions see SmartSub/FunClip; Chinese UI."
+ ],
+ "eg": [
+  "Download video-srt-gui-ffmpeg-0.3.5-x64.zip from GitHub releases (wxbool/video-srt-windows) and unpack it (e.g. C:\\Tools\\VideoSrt).",
+  "Run VideoSrt.exe; open settings (gear): recognition tab — choose the engine (Alibaba/Tencent/Whisper-compatible) and enter AccessKey/SecretKey (or your local Whisper API URL).",
+  "Set the output folder for subtitles and the recognition language.",
+  "Drop video files into the window (or add via the button).",
+  "Press Start/Go — audio is extracted (FFmpeg) and sent for recognition; watch progress/logs.",
+  "Open the resulting .srt in the output folder (or the preview) and check timings/text; optionally enable subtitle translation (translation API) and repeat.",
+  "On errors check API keys/balance, network and API version; the project is old — if cloud methods fail, use local Whisper (e.g. whisper.cpp server) or modern tools."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11",
+  "bit": "x64",
+  "cpu": "2-ядерный (распознавание — на облаке; локальный Whisper — GPU желателен)",
+  "ram": "512 МБ (рекомендуется 1 ГБ)",
+  "disk": "200 МБ свободного места + результаты",
+  "extra": "FFmpeg встроен; ключи API облачного STT (Alibaba/Tencent) или локальный Whisper-сервис; интернет; права администратора не требуются (портативно); интерфейс китайский; проект давно не обновляется",
+  "cpuEn": "Dual-core (recognition in the cloud; local Whisper prefers a GPU)",
+  "ramEn": "512 MB (1 GB recommended)",
+  "diskEn": "200 MB free space + outputs",
+  "extraEn": "FFmpeg bundled; cloud STT API keys (Alibaba/Tencent) or local Whisper service; internet; no admin rights (portable); Chinese UI; old project"
+ },
+ "shot": {"action": "keep"}
+},
+"510": {
+ "s": "MockServer: сервер-заглушка HTTP/HTTPS для тестирования и записи API (ожидания, прокси, задержки, проверки)",
+ "f": [
+  "MockServer (mock-server/mockserver-monorepo) — бесплатный инструмент с открытым кодом (Java/Netty), который «мокает» любые HTTP/HTTPS-сервисы: вы описываете ожидания (expectations) — какой запрос и какой ответ — и MockServer отвечает так, как нужно, позволяя тестировать клиентов, интеграции и API без реального бэкенда.",
+  "Возможности: сопоставление запросов (method, path, query, headers, body — точно/regex/JSON/JSONPath/XML), ответы с кодами/телами/заголовками/задержками, прокси-режим (запись и воспроизведение реального трафика, «record and replay»), проверка полученных запросов (verification), вставка ошибок/таймаутов, шаблоны ответов, а также Java API, REST API управления (порт 1080) и CLI-запуск. Есть dockers-образы и «standalone» jar.",
+  "MockServer бесплатен (Apache-2.0), Windows-сборка mockserver-9.4.1-windows-x86_64.zip (124 МБ — standalone-дистрибутив с JRE/скриптами запуска; Windows 10/11 x64). Полезен разработчикам/тестировщикам микросервисов и интеграций: изолированные тесты, воспроизведение ответов внешних API (оплата, OBD-сервисы и т.п.), эмуляция медленных/ошибочных ответов. Требует Java (входит в дистрибутив) и порт 1080 (по умолчанию; для HTTPS — прокси/TLS-настройки); права администратора не обязательны."
+ ],
+ "g": [
+  "Скачайте mockserver-9.4.1-windows-x86_64.zip со страницы релизов GitHub (mock-server/mockserver-monorepo) и распакуйте в папку (например, C:\\Tools\\MockServer).",
+  "Запустите сервер из папки bin (run.bat / start-MockServer.bat или java -jar mockserver-netty-*-shaded.jar -serverPort 1080) — в консоли будет «started on port: 1080».",
+  "Проверьте: curl.exe -X PUT http://localhost:1080/mockserver/status — сервер ответит 200.",
+  "Создайте ожидание через REST API: передайте JSON на /mockserver/expectation (или через клиент/дашборд) — например, на GET /hello отвечать 200 с телом «world» и задержкой 100 мс.",
+  "Проверьте мок: curl.exe http://localhost:1080/hello — должен вернуться заданный ответ.",
+  "Прокси-режим: перезапустите с -proxyPort 1090 (или настройте forward) — клиент ходит через порт 1090, трафик записывается и может проигрываться как ожидания; смотрите лог запросов в консоли/через /mockserver/retrieve.",
+  "Для тестов: направьте base URL вашего приложения на http://localhost:1080; проверки запросов — через /mockserver/verify; при конфликте портов/HTTPS настройте TLS (PKCS12 сертификат) по документации."
+ ],
+ "es": "MockServer: HTTP/HTTPS mock server for API testing and recording (expectations, proxy, delays, verification)",
+ "ef": [
+  "MockServer (mock-server/mockserver-monorepo) is a free open-source (Java/Netty) tool that mocks any HTTP/HTTPS service: you define expectations — which request and which response — and MockServer replies accordingly, letting you test clients, integrations and APIs without a real backend.",
+  "Features: request matching (method, path, query, headers, body — exact/regex/JSON/JSONPath/XML), responses with codes/bodies/headers/delays, proxy mode (record and replay real traffic), verification of received requests, error/timeout injection, response templates, plus a Java API, a REST control API (port 1080) and CLI launch. Docker images and a standalone jar exist.",
+  "MockServer is free (Apache-2.0), Windows build mockserver-9.4.1-windows-x86_64.zip (124 MB — standalone distribution with JRE/launch scripts; Windows 10/11 x64). Useful for developers/testers of microservices and integrations: isolated tests, replaying external API responses, simulating slow/error responses. Needs Java (included) and port 1080 (default; HTTPS via proxy/TLS settings); no admin rights required."
+ ],
+ "eg": [
+  "Download mockserver-9.4.1-windows-x86_64.zip from GitHub releases (mock-server/mockserver-monorepo) and unpack it (e.g. C:\\Tools\\MockServer).",
+  "Start the server from the bin folder (run.bat / start-MockServer.bat or java -jar mockserver-netty-*-shaded.jar -serverPort 1080) — the console shows started on port 1080.",
+  "Check: curl.exe -X PUT http://localhost:1080/mockserver/status — returns 200.",
+  "Create an expectation via the REST API: POST JSON to /mockserver/expectation — e.g. GET /hello returns 200 with body world and a 100 ms delay.",
+  "Test the mock: curl.exe http://localhost:1080/hello — the defined response comes back.",
+  "Proxy mode: restart with -proxyPort 1090 (or configure forwarding) — traffic is recorded and can be replayed as expectations; inspect requests in the console or via /mockserver/retrieve.",
+  "For tests point your app's base URL to http://localhost:1080; verify requests via /mockserver/verify; on port conflicts/HTTPS configure TLS (PKCS12 certificate) per docs."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (рекомендуется 512 МБ)",
+  "disk": "150 МБ свободного места",
+  "extra": "Java (входит в standalone-дистрибутив/JRE); локальные порты 1080 (API) и 1090 (прокси) — свободные; права администратора не требуются; интернет не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (512 MB recommended)",
+  "diskEn": "150 MB free space",
+  "extraEn": "Java (bundled in the standalone distribution/JRE); free local ports 1080 (API) and 1090 (proxy); no admin rights; no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"511": {
+ "s": "nanoMuse: открытый персональный ИИ-агент для всех устройств (имя, память, работа в фоне, подтверждение действий)",
+ "f": [
+  "nanoMuse (nano-muse/nanoMuse) — бесплатное приложение с открытым кодом: «an open-source personal agent for every device you own». Это персональный ИИ-агент с собственным именем и внешностью, который выполняет задачи за вас, продолжает работать в фоне (когда приложение закрыто), помнит вас и спрашивает подтверждение перед необратимыми действиями; доступен на Android, iPhone/iPad, Windows, macOS и Linux.",
+  "Возможности: чат/команды на естественном языке с выполнением действий (напоминания, заметки, запуск инструментов/интеграций — по подключённым «рукам»/скиллам), долгая память о пользователе и контексте, фоновые/плановые задачи, настраиваемый характер и внешность агента, подтверждения перед необратимыми операциями (защита от ошибок), синхронизация между устройствами (аккаунт) и подключение собственных моделей/ключей (BYOK).",
+  "nanoMuse бесплатен (открытый код, лицензия в репозитории), Windows-сборка nanoMuse-Desktop-1.0.12-win-x64.exe (Windows 10/11 x64; также мобильные/десктопные платформы). Полезен тем, кто хочет личного ИИ-помощника, который живёт на устройствах и работает в фоне, а не только в браузерной вкладке. Требует API-ключей LLM-провайдеров/локальных моделей (настройка при первом запуске), интернета и аккаунта для синхронизации; выдавайте агенту минимально нужные права на действия и проверяйте подтверждения; проект молодой — следите за релизами и приватностью данных."
+ ],
+ "g": [
+  "Скачайте nanoMuse-Desktop-1.0.12-win-x64.exe со страницы релизов GitHub (nano-muse/nanoMuse) и установите; запустите приложение.",
+  "Пройдите первичную настройку: имя и внешность агента, ваш профиль/интересы (для памяти), выберите провайдера модели и введите API-ключ (или локальный endpoint) в Settings → Models.",
+  "Войдите в аккаунт (для синхронизации между устройствами) — или работайте локально, если это устраивает.",
+  "Попробуйте команды: «напомни завтра в 10 позвонить...», «запиши заметку...», «найди...» — агент выполнит действие или попросит подтверждение для необратимого.",
+  "Настройте «инструменты/скиллы»: какие действия агенту разрешены (заметки, напоминания, файлы), а какие требуют подтверждения.",
+  "Проверьте фоновые задачи: напоминание должно сработать даже при закрытом окне (Windows-уведомление); посмотрите историю чатов/памяти.",
+  "Установите мобильное приложение с тем же аккаунтом (память/задачи синхронизируются); просматривайте/очищайте память о себе в настройках приватности периодически."
+ ],
+ "es": "nanoMuse: open-source personal AI agent for every device (name, memory, background work, action confirmations)",
+ "ef": [
+  "nanoMuse (nano-muse/nanoMuse) is a free open-source app: «an open-source personal agent for every device you own». It is a personal AI agent with its own name and look that does things for you, keeps working in the background when the app is closed, remembers you and asks before irreversible actions; on Android, iPhone/iPad, Windows, macOS and Linux.",
+  "Features: natural-language chat/commands that perform actions (reminders, notes, tools/integrations per connected skills), long-term memory about the user and context, background/scheduled tasks, custom agent personality and look, confirmations before irreversible operations, cross-device sync (account) and bring-your-own models/keys (BYOK).",
+  "nanoMuse is free (open source, licence in repo), Windows build nanoMuse-Desktop-1.0.12-win-x64.exe (Windows 10/11 x64; mobile/desktop platforms too). Useful for those wanting a personal AI assistant living on their devices and working in the background. Needs LLM API keys/local models (first-run setup), internet and an account for sync; grant minimal action permissions and review confirmations; young project — follow releases and mind data privacy."
+ ],
+ "eg": [
+  "Download nanoMuse-Desktop-1.0.12-win-x64.exe from GitHub releases (nano-muse/nanoMuse), install and launch it.",
+  "Complete onboarding: agent name and look, your profile/interests (for memory), pick a model provider and enter the API key (or local endpoint) in Settings → Models.",
+  "Sign in to your account (cross-device sync) — or work locally if you prefer.",
+  "Try commands: «remind me tomorrow at 10 to call...», «save a note...», «find...» — the agent acts or asks for confirmation on irreversible actions.",
+  "Configure tools/skills: which actions are allowed (notes, reminders, files) and which need confirmation.",
+  "Check background tasks: a reminder should fire with the window closed (Windows notification); review chat/memory history.",
+  "Install the mobile app with the same account (memory/tasks sync); periodically review/clear memory about yourself in privacy settings."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также macOS/Linux/Android/iOS)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "512 МБ (рекомендуется 1 ГБ+)",
+  "disk": "500 МБ свободного места",
+  "extra": "API-ключи LLM-провайдеров или локальные модели (BYOK); интернет; аккаунт для синхронизации (по желанию); права администратора для установки; проверяйте разрешения агента",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "512 MB (1 GB+ recommended)",
+  "diskEn": "500 MB free space",
+  "extraEn": "LLM API keys or local models (BYOK); internet; sync account (optional); admin rights for setup; review agent permissions"
+ },
+ "shot": {"action": "keep"}
+},
+"512": {
+ "s": "Cyberduck: клиент передачи файлов (FTP/SFTP/WebDAV/S3/облака) с синхронизацией и профилями",
+ "f": [
+  "Cyberduck (iterate-ch/cyberduck) — бесплатный файловый клиент с открытым кодом (GPL-3.0) для Windows и macOS: «передача и синхронизация файлов» между вашим ПК и десятками протоколов и облачных хранилищ — FTP, FTPS, SFTP, WebDAV, Amazon S3, Backblaze B2, Microsoft Azure, Google Cloud Storage, Google Drive, OneDrive, Dropbox, Box, OpenStack Swift и др.",
+  "Возможности: двухпанельное подключение к серверу, перетаскивание и очередь загрузок с докачкой, редактирование файлов на сервере во внешнем редакторе (с обратной загрузкой), синхронизация папок («Synchronize»), профили подключений и закладки, хранение паролей в связке ключей, шифрование Cryptomator (vault), управление правами/метаданными на S3/облаках, а также CLI-версия (duck) и файловый провайдер Windows (Cyberduck в Проводнике).",
+  "Cyberduck бесплатен (GPL-3.0), Windows-сборка duck-9.7.0.46636-x64.msi (release-9-7-0, Windows 10/11 x64; также macOS). Полезен для работы с хостингом/веб-сервером (SFTP), резервного копирования и загрузки в S3-совместимые хранилища/облака, переноса файлов между сервисами. Требует учётных данных/ключей подключения и интернета; для S3/облаков — Access Key/Secret и регион; при установке файлового провайдера потребуются права администратора."
+ ],
+ "g": [
+  "Скачайте duck-9.7.0.46636-x64.msi со страницы релизов GitHub (iterate-ch/cyberduck) и установите.",
+  "Запустите Cyberduck; нажмите «Open Connection» и выберите протокол (SFTP, FTP, WebDAV, Amazon S3, Google Drive и т.д.).",
+  "Введите данные подключения: сервер/хост, порт, логин/пароль (или ключ SSH); для S3 — Access Key, Secret Key, регион и bucket; для облаков — «Sign in with...» (OAuth).",
+  "Подключитесь — откроется удалённый каталог; перетащите файлы из Проводника в окно для загрузки, обратно — для скачивания.",
+  "Для правки на сервере: правый клик по файлу → «Edit» (откроет ваш редактор и загрузит изменения обратно при сохранении).",
+  "Синхронизация: правый клик по локальной папке → «Synchronize» → укажите удалённую папку и направление (upload/download/both) — Cyberduck сравнит и перенесёт различия.",
+  "Сохраняйте закладки (Bookmark) и группируйте в папки; для часто используемого — включите файловый провайдер Windows (в установщике/настройках), чтобы работать с сервером из Проводника."
+ ],
+ "es": "Cyberduck: file transfer client (FTP/SFTP/WebDAV/S3/clouds) with synchronisation and profiles",
+ "ef": [
+  "Cyberduck (iterate-ch/cyberduck) is a free open-source (GPL-3.0) file client for Windows and macOS: file transfer and synchronisation between your PC and dozens of protocols and cloud storages — FTP, FTPS, SFTP, WebDAV, Amazon S3, Backblaze B2, Microsoft Azure, Google Cloud Storage, Google Drive, OneDrive, Dropbox, Box, OpenStack Swift and more.",
+  "Features: two-pane server connection, drag-and-drop and download queue with resume, editing files on the server in an external editor (auto upload back), folder synchronisation (Synchronize), connection profiles and bookmarks, password storage, Cryptomator vault encryption, permissions/metadata on S3/clouds, a CLI (duck) and a Windows file provider (Cyberduck in Explorer).",
+  "Cyberduck is free (GPL-3.0), Windows build duck-9.7.0.46636-x64.msi (release-9-7-0, Windows 10/11 x64; macOS too). Useful for hosting/web servers (SFTP), backups to S3-compatible storage/clouds and moving files between services. Needs credentials/keys and internet; for S3/clouds — Access Key/Secret and region; the file provider needs admin rights."
+ ],
+ "eg": [
+  "Download duck-9.7.0.46636-x64.msi from GitHub releases (iterate-ch/cyberduck) and install it.",
+  "Launch Cyberduck; press Open Connection and choose the protocol (SFTP, FTP, WebDAV, Amazon S3, Google Drive etc.).",
+  "Enter the connection data: server/host, port, login/password (or SSH key); for S3 — Access Key, Secret Key, region and bucket; for clouds — Sign in with... (OAuth).",
+  "Connect — the remote directory opens; drag files from Explorer into the window to upload, back to download.",
+  "To edit on the server: right-click a file → Edit (opens your editor and uploads the changes on save).",
+  "Sync: right-click a local folder → Synchronize → choose the remote folder and direction (upload/download/both) — Cyberduck diffs and transfers.",
+  "Save bookmarks (grouped in folders); for frequent use enable the Windows file provider (installer/settings) to work in Explorer."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также macOS)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (рекомендуется 512 МБ)",
+  "disk": "200 МБ свободного места",
+  "extra": "Учётные данные/ключи сервера или облака (SSH-ключ/Access Key/OAuth); интернет; права администратора для установки; Java нет (нативная сборка); файловый провайдер — по желанию",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (512 MB recommended)",
+  "diskEn": "200 MB free space",
+  "extraEn": "Server/cloud credentials or keys (SSH key/Access Key/OAuth); internet; admin rights for setup; no Java (native build); file provider optional"
+ },
+ "shot": {"action": "keep"}
+},
+"513": {
+ "s": "Qui: быстрый веб-интерфейс для qBittorrent — управление несколькими инстансами, автоматизация и кросс-сидинг",
+ "f": [
+  "Qui (autobrr/qui) — бесплатное приложение с открытым кодом (Go, один бинарник) от команды autobrr: «A fast, single-binary qBittorrent web UI: manage multiple instances, automate torrent workflows, and cross-seed across trackers». Это современная замена/дополнение к стандартному WebUI qBittorrent — особенно для тех, у кого несколько qBittorrent-инстансов на серверах/NAS/сидах.",
+  "Возможности: единая панель для нескольких экземпляров qBittorrent (добавление инстансов по URL/логину), просмотр и управление торрентами с фильтрами/сортировкой, массовые действия, автоматические рабочие процессы (правила: авто-теги, перемещение, удаление по условиям), кросс-сидинг (поиск и добавление того же торрента с других трекеров), статистика/графики, тёмная тема и веб-доступ с любого устройства (в т.ч. телефона).",
+  "Qui бесплатен (открытый код, лицензия в репозитории), Windows-сборка qui_1.40.0_windows_x86_64.msi (Windows 10/11 x64; также Linux/Docker). После запуска `qui serve` веб-интерфейс доступен на http://localhost:7476. Полезен сидерам/хомякам и владельцам домашних серверов: один UI для всех клиентов и автоматизация сидинга/кросс-сида. Требует настроенных qBittorrent с включённым WebUI (и их доступности по сети), а также понимания, что вы управляете загрузками — соблюдайте авторские права и правила трекеров; для доступа извне настройте HTTPS/реверс-прокси."
+ ],
+ "g": [
+  "Скачайте qui_1.40.0_windows_x86_64.msi со страницы релизов GitHub (autobrr/qui) и установите; запустите в терминале: qui serve (или запустите службу/ярлык — см. документацию getqui.com).",
+  "Откройте в браузере http://localhost:7476 — появится экран входа/настройки (задайте пароль администратора при первом запуске, если предложено).",
+  "Добавьте инстанс qBittorrent: «Add instance» → URL http://IP:8080 (WebUI qBittorrent), логин/пароль из qBittorrent; повторите для других инстансов.",
+  "Проверьте список торрентов: фильтры по состоянию/трекеру/категории, поиск, сортировка; действия — пауза/старт/удалить/перехешировать.",
+  "Настройте автоматизации (Automations/Rules): условие (например, ratio > 2 или возраст > 14 дней) → действие (удалить+файлы, тег, переместить); включите правило.",
+  "Для кросс-сидинга добавьте трекеры/индексаторы и включите поиск кросс-сидов в настройках Cross-seed; проверьте найденные совпадения и добавьте вручную/автоматически.",
+  "Для доступа с других устройств/извне поставьте reverse proxy с HTTPS (Caddy/Nginx) перед портом 7476; обновляйте Qui через релизы."
+ ],
+ "es": "Qui: a fast web UI for qBittorrent — multiple instances, workflow automation and cross-seeding",
+ "ef": [
+  "Qui (autobrr/qui) is a free open-source (Go, single binary) app by the autobrr team: «A fast, single-binary qBittorrent web UI: manage multiple instances, automate torrent workflows, and cross-seed across trackers». A modern replacement/addition to the stock qBittorrent WebUI, especially with several qBittorrent instances on servers/NAS/seeds.",
+  "Features: one dashboard for multiple qBittorrent instances (URL/login), torrent list with filters/sorting, bulk actions, automated workflows (rules: auto-tag, move, delete by condition), cross-seeding (find and add the same torrent from other trackers), stats/charts, dark theme and web access from any device.",
+  "Qui is free (open source, licence in repo), Windows build qui_1.40.0_windows_x86_64.msi (Windows 10/11 x64; Linux/Docker too). After `qui serve` the UI is at http://localhost:7476. Useful for seeders and home-server owners: one UI for all clients plus seeding/cross-seed automation. Needs qBittorrent instances with WebUI enabled and reachable; respect copyright and tracker rules; put HTTPS/reverse proxy in front for remote access."
+ ],
+ "eg": [
+  "Download qui_1.40.0_windows_x86_64.msi from GitHub releases (autobrr/qui), install it and run: qui serve (or start the service/shortcut — see getqui.com docs).",
+  "Open http://localhost:7476 in a browser — the setup/login screen appears (set the admin password if prompted).",
+  "Add a qBittorrent instance: Add instance → URL http://IP:8080 (qBittorrent WebUI), login/password; repeat for other instances.",
+  "Check the torrent list: filters by state/tracker/category, search, sort; actions — pause/start/delete/recheck.",
+  "Set up automations (Automations/Rules): condition (e.g. ratio > 2 or age > 14 days) → action (delete+files, tag, move); enable the rule.",
+  "For cross-seeding add trackers/indexers and enable cross-seed search in Cross-seed settings; review matches and add manually/automatically.",
+  "For remote access put a reverse proxy with HTTPS (Caddy/Nginx) in front of port 7476; update Qui via releases."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также Linux/Docker)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ (рекомендуется 128 МБ)",
+  "disk": "50 МБ свободного места",
+  "extra": "Настроенные qBittorrent (WebUI/порт/логин) в сети; локальный порт 7476; браузер; права администратора для установки; интернет для доступа к трекерам/индексаторам; HTTPS-прокси для внешнего доступа",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB (128 MB recommended)",
+  "diskEn": "50 MB free space",
+  "extraEn": "Configured qBittorrent instances (WebUI/port/login) on the network; local port 7476; browser; admin rights for setup; internet for trackers/indexers; HTTPS proxy for remote access"
+ },
+ "shot": {"action": "keep"}
+},
+"514": {
+ "s": "clashN: графический клиент Clash для Windows — профили-подписки, правила, системный прокси, тест задержек",
+ "f": [
+  "clashN (2dust/clashN) — бесплатный GUI-клиент с открытым кодом (.NET/WPF) для ядра Clash: он управляет прокси-подключениями (профили YAML, импорт по ссылке-подписке), переключает узлы и режимы, настраивает системный прокси и правила маршрутизации — удобная «оболочка» для ядра Clash на Windows.",
+  "Возможности: импорт профилей/подписок (URL, локальный YAML, обновление по расписанию), выбор узлов и групп (Proxy/группы провайдеров), режимы Rule/Global/Direct, тест задержки узлов (ping/url-test), системный прокси Windows (и TUN-режим при установке службы/прав администратора), правила маршрутизации (по домену/IP/процессу), журнал подключений и трафика, автозапуск, а также встроенное ядро Clash (Clash.Meta/mihomo-совместимое — по версии).",
+  "clashN бесплатен (GPL-3.0), Windows-сборка clashN.zip (2.22, Windows 10/11 x64, портативно). Полезен пользователям, которым нужны прокси-профили и управление маршрутизацией в одном приложении. ВАЖНО: клиент не предоставляет серверы/подписки — нужны свои прокси-подписки или серверы, а использование прокси должно соответствовать законам вашей страны и условиям сервисов; скачивайте только из официального репозитория 2dust. Требует .NET Desktop Runtime (см. README), для TUN-режима — права администратора; при проблемах проверяйте версию ядра и конфиг YAML."
+ ],
+ "g": [
+  "Скачайте clashN.zip со страницы релизов GitHub (2dust/clashN), распакуйте в папку (например, C:\\Tools\\clashN); при необходимости установите .NET Desktop Runtime по README.",
+  "Запустите clashN.exe; откройте «Профили/Profiles» и импортируйте свой профиль: вставьте URL подписки (или добавьте локальный .yaml-файл) — приложение загрузит конфиг и узлы.",
+  "На вкладке «Прокси/Proxies» выберите группу и узел (или «Авто/Автовыбор»); протестируйте задержку (кнопка/пинг) — выберите быстрый узел.",
+  "Включите системный прокси («Системный прокси/System Proxy») — переключатель в главном окне; для TUN-режима (прозрачного проксирования всех приложений) включите «TUN» (потребуются права администратора).",
+  "Настройте режим маршрутизации: Rule (по правилам профиля) или Global (всё через выбранный узел); при необходимости отредактируйте правила в профиле.",
+  "Проверьте работу: откройте сайт/сервис — трафик идёт через выбранный узел; смотрите вкладку «Соединения/Логи» для отладки; включите автозапуск в настройках.",
+  "Обновляйте подписки по расписанию (кнопка «Обновить») и версию clashN через релизы; следите за сроком действия ваших серверов и соблюдайте законы/условия сервисов."
+ ],
+ "es": "clashN: Clash GUI client for Windows — subscription profiles, rules, system proxy, latency tests",
+ "ef": [
+  "clashN (2dust/clashN) is a free open-source (.NET/WPF) GUI client for the Clash core: it manages proxy connections (YAML profiles, subscription URL import), switches nodes and modes, sets the Windows system proxy and routing rules — a convenient shell for Clash on Windows.",
+  "Features: profile/subscription import (URL, local YAML, scheduled update), node and group selection, Rule/Global/Direct modes, node latency tests, Windows system proxy (and TUN mode with admin/service), routing rules (domain/IP/process), connections and traffic log, autostart and a bundled Clash core (Clash.Meta/mihomo-compatible per version).",
+  "clashN is free (GPL-3.0), Windows build clashN.zip (2.22, Windows 10/11 x64, portable). Useful for users needing proxy profiles and routing control in one app. IMPORTANT: it provides no servers/subscriptions — you need your own; proxy use must comply with your country's laws and service terms; download only from the official 2dust repository. Needs .NET Desktop Runtime (see README), admin rights for TUN; check core version/YAML on problems."
+ ],
+ "eg": [
+  "Download clashN.zip from GitHub releases (2dust/clashN), unpack it (e.g. C:\\Tools\\clashN); install .NET Desktop Runtime per README if needed.",
+  "Run clashN.exe; open Profiles and import your profile: paste the subscription URL (or add a local .yaml) — the config and nodes load.",
+  "On the Proxies tab choose a group and node (or Auto); test latency and pick the fastest node.",
+  "Enable System Proxy (toggle in the main window); for transparent proxying of all apps enable TUN (admin rights required).",
+  "Choose the routing mode: Rule (profile rules) or Global (everything via the selected node); edit rules in the profile if needed.",
+  "Verify: open a site/service — traffic goes through the node; use the Connections/Logs tab for debugging; enable autostart in settings.",
+  "Update subscriptions on schedule and clashN via releases; watch your server expiry and follow laws/service terms."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "100 МБ (рекомендуется 256 МБ)",
+  "disk": "60 МБ свободного места",
+  "extra": ".NET Desktop Runtime (см. README); собственные прокси-профили/подписки и серверы; права администратора для TUN-режима; интернет; портативный запуск",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "100 MB (256 MB recommended)",
+  "diskEn": "60 MB free space",
+  "extraEn": ".NET Desktop Runtime (see README); your own proxy profiles/subscriptions and servers; admin rights for TUN; internet; portable run"
+ },
+ "shot": {"action": "keep"}
+},
+"515": {
+ "s": "Cicada: живые субтитры, синхронный перевод и AI-конспект встреч/трансляций (Windows/Android/macOS/Linux)",
+ "f": [
+  "Cicada (wquguru/cicada) — бесплатное приложение с открытым кодом: живые субтитры, синхронный перевод и AI-конспект для любых встреч и прямых трансляций (Zoom, Teams, Meet, YouTube-стримы, офлайн-разговоры); доступное на Windows, macOS, Linux и Android.",
+  "Возможности: захват системного звука/микрофона и распознавание речи в реальном времени (локальные модели — Whisper и др.), наложение субтитров поверх окон (оверлей), синхронный перевод на выбранный язык (через локальные/облачные LLM-переводчики), сохранение транскрипта и автоматический AI-конспект (резюме, решения, задачи), а также настройки размера/прозрачности субтитров и горячие клавиши.",
+  "Cicada бесплатна (открытый код, лицензия в репозитории), Windows-сборка Cicada-1.11.0-Windows-x64.exe (Windows 10/11 x64; также Android/macOS/Linux). Полезен тем, кто смотрит лекции/созвоны на иностранном языке или ведёт записи встреч: субтитры и перевод видны поверх экрана, конспект остаётся в файле. Требует микрофон/захват звука и достаточно мощный CPU/GPU для локальной расшифровки (модели скачиваются — нужен интернет и место на диске); для перевода/конспекта могут понадобиться API-ключи LLM (или локальная модель); интерфейс китайский (с английскими элементами — по версии); соблюдайте законы о записи разговоров."
+ ],
+ "g": [
+  "Скачайте Cicada-1.11.0-Windows-x64.exe со страницы релизов GitHub (wquguru/cicada) и установите; запустите Cicada.",
+  "Пройдите первичную настройку: выберите язык распознавания (например, английский/китайский), модель ASR (локальная Whisper — скачается при первом запуске) и язык перевода (русский и др.).",
+  "В настройках перевода укажите способ: облачный/локальный LLM (API-ключ или локальный endpoint) — для синхронного перевода; при необходимости включите AI-конспект.",
+  "Выберите источник звука: системный звук (то, что играет на ПК — лекция/стрим/звонок) или микрофон; при первом запуске разрешите захват звука.",
+  "Нажмите «Старт» — над окнами появится оверлей с субтитрами и переводом; регулируйте размер/прозрачность/положение субтитров в настройках оверлея.",
+  "По окончании нажмите «Стоп» — сохраните транскрипт и AI-конспект (кнопка экспорта/папка сохранения); проверьте текст и при необходимости отредактируйте.",
+  "При проблемах проверяйте: выбран ли правильный источник звука, достаточно ли GPU/CPU (уменьшите модель), доступ к API/моделям; обновляйте Cicada через релизы."
+ ],
+ "es": "Cicada: live subtitles, simultaneous interpreting and AI meeting notes for any call/stream (Windows/Android/macOS/Linux)",
+ "ef": [
+  "Cicada (wquguru/cicada) is a free open-source app: live subtitles, simultaneous interpreting and AI meeting notes for any meeting and live stream (Zoom, Teams, Meet, YouTube streams, offline talk), available on Windows, macOS, Linux and Android.",
+  "Features: system/mic audio capture and real-time speech recognition (local Whisper-like models), subtitles overlaid on top of windows, live translation into a chosen language (local/cloud LLM translators), transcript saving and an automatic AI summary (decisions, tasks) plus subtitle size/opacity settings and hotkeys.",
+  "Cicada is free (open source, licence in repo), Windows build Cicada-1.11.0-Windows-x64.exe (Windows 10/11 x64; Android/macOS/Linux too). Useful for foreign-language lectures/calls or meeting notes: subtitles and translation on screen, summary saved to a file. Needs mic/audio capture and a decent CPU/GPU for local ASR (models download — internet and disk space); translation/summary may need LLM API keys or a local model; Chinese UI; recording laws apply."
+ ],
+ "eg": [
+  "Download Cicada-1.11.0-Windows-x64.exe from GitHub releases (wquguru/cicada), install and launch it.",
+  "Onboarding: choose the recognition language (e.g. English/Chinese), ASR model (local Whisper — downloaded on first run) and target translation language (Russian etc.).",
+  "In translation settings choose the provider: cloud/local LLM (API key or local endpoint) for live translation; optionally enable the AI summary.",
+  "Pick the audio source: system sound (what plays on the PC — lecture/stream/call) or microphone; allow audio capture on first run.",
+  "Press Start — a subtitle overlay with translation appears on top of windows; adjust size/opacity/position in overlay settings.",
+  "Press Stop at the end — save the transcript and AI summary (export button/save folder); review and edit text if needed.",
+  "On problems check the audio source, CPU/GPU load (smaller model), API/model access; update via releases."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также Android/macOS/Linux)",
+  "bit": "x64",
+  "cpu": "4-ядерный (локальная расшифровка; GPU ускоряет)",
+  "ram": "8 ГБ (рекомендуется 16 ГБ)",
+  "disk": "2+ ГБ свободного места (модели Whisper, конспекты)",
+  "extra": "Микрофон/захват системного звука (разрешения Windows); API-ключ LLM или локальная модель для перевода/конспекта; интернет для загрузки моделей; права администратора для установки; интерфейс китайский",
+  "cpuEn": "Quad-core (local transcription; GPU speeds up)",
+  "ramEn": "8 GB (16 GB recommended)",
+  "diskEn": "2+ GB free space (Whisper models, notes)",
+  "extraEn": "Mic/system audio capture (Windows permissions); LLM API key or local model for translation/summary; internet for models; admin rights for setup; Chinese UI"
+ },
+ "shot": {"action": "keep"}
+},
+"516": {
+ "s": "LLPlayer: медиаплеер для изучения языков — двойные субтитры, AI-субтитры (Whisper), перевод и словарь",
+ "f": [
+  "LLPlayer (umlx5h/LLPlayer) — бесплатный медиаплеер с открытым кодом для Windows «для изучения языков» (LL = Language Learning): «The media player for language learning, with dual subtitles, AI-generated subtitles, and real-time translation». Он построен на движке mpv/libass и добавляет функции для просмотра видео на иностранном языке с пониманием каждого слова.",
+  "Возможности: двойные субтитры (оригинал + перевод синхронно), автоматическая генерация субтитров из речи (Whisper — локально, без готовых субтитров), онлайн-перевод субтитров/выделенного текста, поиск слов по словарю (всплывающее окно со значением/произношением), «повтор фразы/замедление» как в языковых плеерах, боковая панель субтитров со списком слов, а также обычные функции mpv (форматы, аппаратное декодирование, скрипты).",
+  "LLPlayer бесплатен (открытый код, лицензия в репозитории), Windows-сборка LLPlayer-v0.3.0-x64.7z (Windows 10/11 x64, распаковать 7z; версия 0.3.0). Полезен изучающим английский/другие языки: смотрите фильмы/лекции с субтитрами, переводом и словарём в одном окне. Требует GPU для комфортного декодирования и (для AI-субтитров) локальную модель Whisper — нужен интернет при первом запуске и место на диске; для перевода/словаря — API-ключ (DeepL/Google/LLM — по настройкам) или локальный сервис; интерфейс на английском/китайском (см. настройки)."
+ ],
+ "g": [
+  "Скачайте LLPlayer-v0.3.0-x64.7z со страницы релизов GitHub (umlx5h/LLPlayer), распакуйте 7-Zip и запустите LLPlayer.exe (при необходимости установите зависимости по README).",
+  "Откройте видео (Файл → Открыть или перетащите) — начнётся воспроизведение в окне плеера.",
+  "Настройте субтитры: если у файла есть .srt/встроенные — включите их; при отсутствии включите AI-субтитры (Whisper): в настройках укажите модель (скачается при первом запуске) и язык, затем «Generate subtitles».",
+  "Включите двойные субтитры: выберите два языка (оригинал + перевод) в панели субтитров; при необходимости добавьте перевод (настройки → Translation: выберите сервис/API-ключ).",
+  "Наведите/кликните на слово в субтитрах — появится словарь со значением/произношением; добавьте слова в избранное/список для повторения.",
+  "Настройте воспроизведение: скорость/замедление, повтор фразы (клавиша/панель), шрифт и размер субтитров; используйте горячие клавиши mpv.",
+  "Проверьте настройки GPU-декодирования (video output hwdec) и обновляйтесь через релизы; при проблемах с Whisper уменьшите модель (tiny/base) или проверьте место на диске."
+ ],
+ "es": "LLPlayer: a media player for language learning — dual subtitles, AI subtitles (Whisper), translation and dictionary",
+ "ef": [
+  "LLPlayer (umlx5h/LLPlayer) is a free open-source media player for Windows «for language learning»: «The media player for language learning, with dual subtitles, AI-generated subtitles, and real-time translation». Built on mpv/libass, it adds features for watching foreign-language videos while understanding every word.",
+  "Features: dual subtitles (original + translation in sync), automatic speech-to-subtitle generation (local Whisper, no subtitle file needed), online translation of subtitles/selected text, a word lookup dictionary popup, phrase repeat/slow-down like language players, a subtitle sidebar with a word list and normal mpv features (formats, HW decoding, scripts).",
+  "LLPlayer is free (open source, licence in repo), Windows build LLPlayer-v0.3.0-x64.7z (Windows 10/11 x64, unpack 7z; version 0.3.0). Useful for learning English/other languages: watch films/lectures with subtitles, translation and dictionary in one window. Needs a GPU for smooth decoding and (for AI subtitles) a local Whisper model — internet on first run and disk space; translation/dictionary need API keys (DeepL/Google/LLM) or a local service; English/Chinese UI."
+ ],
+ "eg": [
+  "Download LLPlayer-v0.3.0-x64.7z from GitHub releases (umlx5h/LLPlayer), unpack with 7-Zip and run LLPlayer.exe (install dependencies per README if needed).",
+  "Open a video (File → Open or drag-and-drop) — playback starts.",
+  "Subtitles: enable external/embedded .srt if present; otherwise enable AI subtitles (Whisper): choose the model (downloads on first run) and language in settings, then Generate subtitles.",
+  "Enable dual subtitles: pick two languages (original + translation) in the subtitle panel; add a translation provider (Settings → Translation: service/API key).",
+  "Hover/click a word in subtitles — the dictionary popup shows the meaning/pronunciation; save words to your list.",
+  "Tune playback: speed/slow-down, repeat phrase (key/panel), subtitle font/size; use mpv hotkeys.",
+  "Check GPU decoding (hwdec video output) and update via releases; on Whisper problems use a smaller model (tiny/base) or check disk space."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11",
+  "bit": "x64",
+  "cpu": "2-ядерный (Whisper-субтитры — CPU/GPU; CUDA желателен)",
+  "ram": "1 ГБ (рекомендуется 2 ГБ)",
+  "disk": "500 МБ свободного места + модели Whisper (до нескольких ГБ)",
+  "extra": "GPU с актуальным драйвером (аппаратное декодирование); 7-Zip для распаковки; интернет для моделей/перевода (API-ключ сервиса перевода); права администратора не требуются",
+  "cpuEn": "Dual-core (Whisper subtitles — CPU/GPU; CUDA preferred)",
+  "ramEn": "1 GB (2 GB recommended)",
+  "diskEn": "500 MB free space + Whisper models (up to several GB)",
+  "extraEn": "GPU with current driver (HW decoding); 7-Zip to unpack; internet for models/translation (API key); no admin rights"
+ },
+ "shot": {"action": "keep"}
+},
+"517": {
+ "s": "Screenbox: современный медиаплеер для Windows на LibVLC (WinUI 3) — всё воспроизводит, с субтитрами и жестами",
+ "f": [
+  "Screenbox (huynhsontung/Screenbox) — бесплатный медиаплеер с открытым кодом (C#/WinUI 3, движок LibVLC): «a modern media player for Windows» с нативным интерфейсом Windows 10/11, поддержкой огромного числа форматов и удобным управлением (в т.ч. жестами на тачскринах).",
+  "Возможности: воспроизведение видео (MKV, MP4, AVI, WEBM, MOV, FLV и др.) и аудио (MP3, FLAC, WAV, AAC, OGG и др.), встроенные и внешние субтитры (SRT/ASS — автопоиск рядом с файлом), аудиодорожки и скорость воспроизведения, плейлисты и библиотека из папок, жесты (свайпы по экрану — перемотка/громкость/яркость, как в мобильных плеерах), режим «мини-плеер»/полный экран, тёмная/светлая тема, а также трансляция на устройства (DLNA/Cast — по возможностям версии).",
+  "Screenbox бесплатен (GPL-3.0), Windows-сборка Screenbox-sideload.zip (0.25.1, Windows 10 1809+/11 x64) — MSIX-пакет для ручной установки (sideload): распакуйте и установите через PowerShell Add-AppxPackage или «Установщик приложений». Полезен как замена «старого» медиаплеера: современный интерфейс, всёядность LibVLC, жесты и субтитры без кодек-паков. Требует Windows 10 1809+ и разрешения на установку пакетов из неизвестных источников (Режим разработчика/sideload); для HEVC/AV1 4K — аппаратное декодирование GPU; для установки может понадобиться установить сертификат пакета из архива."
+ ],
+ "g": [
+  "Скачайте Screenbox-sideload.zip со страницы релизов GitHub (huynhsontung/Screenbox) и распакуйте в папку (там MSIX/сертификат и скрипт).",
+  "Установите сертификат пакета: двойной клик по .cer из архива → «Установить сертификат» → «Локальный компьютер» → «Доверенные лица» (либо следуйте README).",
+  "Установите пакет: откройте .msixbundle двойным кликом (Установщик приложений) или в PowerShell: Add-AppxPackage -Path .\\Screenbox*.msixbundle (при блокировке — включите «Режим разработчика» в Параметры → Для разработчиков).",
+  "Запустите Screenbox; откройте видео/аудио через «Открыть» или перетащите файлы в окно; можно добавить папку в библиотеку (Music/Videos).",
+  "Управляйте воспроизведением: на тачскрине свайпы по краям/центру (перемотка/громкость/яркость); в окне — кнопки/горячие клавиши (пробел, стрелки, F — полный экран).",
+  "Субтитры: включите/выберите в меню «Субтитры» (автоматически подхватятся файлы с тем же именем); аудиодорожки/скорость — в меню плеера.",
+  "Проверьте воспроизведение 4K/HEVC (аппаратное декодирование GPU); найдите «Трансляция/Cast» для DLNA-устройств (если доступно); обновляйте через релизы."
+ ],
+ "es": "Screenbox: a modern media player for Windows on LibVLC (WinUI 3) — plays everything, subtitles and gestures",
+ "ef": [
+  "Screenbox (huynhsontung/Screenbox) is a free open-source media player (C#/WinUI 3, LibVLC engine): «a modern media player for Windows» with a native Windows 10/11 UI, a huge format range and convenient controls (including touch gestures).",
+  "Features: video playback (MKV, MP4, AVI, WEBM, MOV, FLV etc.) and audio (MP3, FLAC, WAV, AAC, OGG etc.), embedded/external subtitles (SRT/ASS auto-loaded), audio tracks and playback speed, playlists and folder library, gestures (swipes for seek/volume/brightness), mini-player/fullscreen, dark/light theme and casting to devices (DLNA/Cast where available).",
+  "Screenbox is free (GPL-3.0), Windows build Screenbox-sideload.zip (0.25.1, Windows 10 1809+/11 x64) — an MSIX package for manual sideloading: unpack and install via PowerShell Add-AppxPackage or App Installer. Useful as a replacement for old players: modern UI, LibVLC versatility, gestures and subtitles without codec packs. Needs Windows 10 1809+, sideloading/Developer mode and the package certificate trusted; a GPU with HW decoding helps for HEVC/AV1 4K."
+ ],
+ "eg": [
+  "Download Screenbox-sideload.zip from GitHub releases (huynhsontung/Screenbox) and unpack it (MSIX, certificate and script inside).",
+  "Trust the package certificate: double-click the .cer → Install Certificate → Local Machine → Trusted People (or follow README).",
+  "Install the package: double-click the .msixbundle (App Installer) or in PowerShell: Add-AppxPackage -Path .\\Screenbox*.msixbundle (enable Developer mode in Settings → For developers if blocked).",
+  "Launch Screenbox; open video/audio via Open or drag-and-drop; add folders to the library (Music/Videos).",
+  "Controls: on touch use edge/centre swipes (seek/volume/brightness); in the window — buttons/hotkeys (Space, arrows, F for fullscreen).",
+  "Subtitles: open the Subtitles menu (files with the same name load automatically); audio tracks/speed in the player menu.",
+  "Check 4K/HEVC playback (GPU HW decoding); try Cast for DLNA devices (where available); update via releases."
+ ],
+ "spec": {
+  "os": "Windows 10 1809+ / 11 (x64)",
+  "bit": "x64",
+  "cpu": "2-ядерный (4K/HEVC — аппаратное декодирование GPU)",
+  "ram": "512 МБ (рекомендуется 1 ГБ)",
+  "disk": "300 МБ свободного места",
+  "extra": "Режим разработчика/разрешение sideloading и доверие сертификату пакета (по README); LibVLC встроен; права администратора для установки сертификата/пакета; интернет не требуется",
+  "cpuEn": "Dual-core (4K/HEVC — GPU HW decoding)",
+  "ramEn": "512 MB (1 GB recommended)",
+  "diskEn": "300 MB free space",
+  "extraEn": "Developer mode/sideloading and trusting the package certificate (per README); LibVLC bundled; admin rights to install the cert/package; no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"518": {
+ "s": "Monitorian: регулировка яркости мониторов из трея Windows (DDC/CI, несколько мониторов, горячие клавиши)",
+ "f": [
+  "Monitorian (emoacht/Monitorian) — бесплатная утилита с открытым кодом (.NET) для Windows 10/11, которая регулирует яркость внешних мониторов через интерфейс DDC/CI (то же, что кнопки на самом мониторе): ползунок в трее меняет яркость сразу у одного или нескольких мониторов, без нажатия кнопок на корпусе.",
+  "Возможности: ползунки яркости для каждого монитора (и «All» — все сразу), горячие клавиши (Ctrl+Alt+Shift+стрелки/колесо — настраивается), значок в трее с быстрым доступом, работа с несколькими мониторами и DDC/CI-совместимыми панелями, а также настройки мониторов/обновление списка при подключении, поддержка «off/on» (выключатель дисплея), прозрачный фон окна и автозапуск.",
+  "Monitorian бесплатна (MIT), Windows-сборка MonitorianInstaller41617.zip (4.16.17, Windows 10/11 x64/x86; .NET Desktop Runtime — проверьте README). Полезна владельцам внешних мониторов без удобного управления яркостью с клавиатуры: особенно для нескольких экранов и работы вечером/ночью (снизить яркость одним ползунком). Работает только с мониторами, поддерживающими DDC/CI (включите DDC/CI в меню монитора; некоторые дешёвые/OLED-панели не поддерживают); ноутбучные встроенные экраны — через штатные средства Windows; права администратора для установки, при проблемах — переподключение HDMI/ DisplayPort и перезапуск."
+ ],
+ "g": [
+  "Скачайте MonitorianInstaller41617.zip со страницы релизов GitHub (emoacht/Monitorian), распакуйте и запустите установщик (нужен .NET Desktop Runtime — установите по README, если предложит).",
+  "Запустите Monitorian; в трее появится значок — нажмите на него, откроется панель с ползунками яркости для каждого найденного монитора.",
+  "Проверьте, что яркость меняется: подвигайте ползунок — дисплей должен плавно изменить яркость (если нет — включите DDC/CI в меню монитора: OSD → Others/Setup → DDC/CI → On).",
+  "Для нескольких мониторов: ползунок «All» меняет все сразу; отдельные ползунки — по именам (24\", 27\" — можно переименовать).",
+  "Настройте горячие клавиши: Settings → Hotkeys (например, Ctrl+Alt+Shift+↑/↓) — регулировка без клика в трей.",
+  "Включите «Start on sign in» (автозапуск) и при необходимости прозрачный фон/уведомления; в меню трея есть выключатель экранов (Off/On).",
+  "При проблемах: переподключите кабель/монитор, обновите драйвер GPU и список мониторов (Refresh); для HDMI/DP-переходники DDC/CI может не проходить."
+ ],
+ "es": "Monitorian: adjust monitor brightness from the Windows tray (DDC/CI, multiple monitors, hotkeys)",
+ "ef": [
+  "Monitorian (emoacht/Monitorian) is a free open-source (.NET) utility for Windows 10/11 that adjusts external monitor brightness via DDC/CI (same as the buttons on the monitor): a tray slider changes brightness for one or several monitors at once.",
+  "Features: a brightness slider per monitor (and All), hotkeys (Ctrl+Alt+Shift+arrows/wheel — configurable), tray icon for quick access, multiple monitors and DDC/CI panels, monitor settings/refresh on connection, a display off/on switch, transparent window background and autostart.",
+  "Monitorian is free (MIT), Windows build MonitorianInstaller41617.zip (4.16.17, Windows 10/11 x64/x86; .NET Desktop Runtime per README). Useful for external monitors without keyboard brightness control, especially multi-display setups and evening work. Works only with DDC/CI-capable monitors (enable DDC/CI in the OSD; some cheap/OLED panels do not support it); laptop built-in screens use Windows controls; admin rights for setup."
+ ],
+ "eg": [
+  "Download MonitorianInstaller41617.zip from GitHub releases (emoacht/Monitorian), unpack and run the installer (install .NET Desktop Runtime per README if prompted).",
+  "Launch Monitorian; a tray icon appears — click it to open the panel with a brightness slider per detected monitor.",
+  "Check brightness changes: drag the slider — the display should dim/brighten smoothly (if not, enable DDC/CI in the monitor OSD: Others/Setup → DDC/CI → On).",
+  "Multiple monitors: the All slider changes all; individual sliders per monitor name (renameable).",
+  "Set hotkeys: Settings → Hotkeys (e.g. Ctrl+Alt+Shift+Up/Down) to adjust without opening the tray.",
+  "Enable Start on sign in; optionally transparent background/notifications; the tray menu has a display Off/On switch.",
+  "On problems: reconnect the cable/monitor, update GPU drivers and Refresh the monitor list; HDMI/DP adapters may block DDC/CI."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ",
+  "disk": "10 МБ свободного места",
+  "extra": ".NET Desktop Runtime (см. README); внешний монитор с включённым DDC/CI; права администратора для установки; интернет не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB",
+  "diskEn": "10 MB free space",
+  "extraEn": ".NET Desktop Runtime (see README); external monitor with DDC/CI enabled; admin rights for setup; no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"519": {
+ "s": "Syncthing Windows Setup: установщик Syncthing для Windows — служба, автозапуск, брандмауэр, трей",
+ "f": [
+  "Syncthing Windows Setup (Bill-Stewart/SyncthingWindowsSetup) — бесплатный «полнофункциональный Windows-установщик» для Syncthing с открытым кодом: он автоматизирует установку Syncthing (открытая программа непрерывной P2P-синхронизации файлов между устройствами) как службы Windows и настраивает всё, что обычно делается вручную.",
+  "Что делает установщик: скачивает (или устанавливает оффлайн) официальный Syncthing, регистрирует его как службу Windows (автозапуск, работа без входа в систему, отдельная учётная запись), настраивает брандмауэр (правила для LAN/портов Syncthing), при необходимости — запуск в трее/при входе пользователя, а также обновление/смену типа установки и понятный журнал. После установки веб-интерфейс Syncthing доступен по адресу http://localhost:8384 (или указанному в настройках).",
+  "Syncthing Windows Setup бесплатен (открытая лицензия, open source), Windows-сборка syncthing-windows-setup-v2.1.1.exe (Windows 10/11 x64/x86). Полезен для настройки постоянной синхронизации папок между ПК/ноутбуком/сервером/телефоном (Syncthing Android) без облака: «своя папка на всех устройствах», синхронизация по LAN/интернету. Требует прав администратора (служба), доступа к внешним устройствам Syncthing (ввод Device ID в веб-интерфейсе/обмен QR) и открытых портов (22000 TCP/UDP, 8384 локально — по умолчанию); служба работает постоянно, учитывайте нагрузку/трафик и синхронизацию только своих данных."
+ ],
+ "g": [
+  "Скачайте syncthing-windows-setup-v2.1.1.exe со страницы релизов GitHub (Bill-Stewart/SyncthingWindowsSetup) и запустите от имени администратора; следуйте мастеру: выберите тип установки (служба для всех пользователей/только текущий), папку и параметры автозапуска.",
+  "Разрешите установщику скачать Syncthing (или укажите локальный zip в оффлайн-режиме); дождитесь регистрации службы и правил брандмауэра.",
+  "Откройте веб-интерфейс: http://localhost:8384 (если не открывается — проверьте службу Syncthing в services.msc и порт в настройках).",
+  "При первом запуске задайте пароль GUI (Settings → GUI) и имя устройства; скопируйте Device ID вашего ПК.",
+  "Добавьте папку для синхронизации: «Add Folder» → путь (например, C:\\Sync), Folder ID; затем добавьте удалённое устройство («Add Remote Device») → Device ID второго устройства (обменяйтесь ID/QR).",
+  "На втором устройстве примите запрос и укажите ту же папку/ID — начнётся синхронизация (следите за статусом/скоростью в веб-интерфейсе).",
+  "Проверьте: создайте файл в папке на одном ПК — он появится на другом; настройте версионирование (File Versioning — Staggered) для защиты от случайного удаления; обновляйте Syncthing через установщик/встроенно."
+ ],
+ "es": "Syncthing Windows Setup: a Windows installer for Syncthing — service, autostart, firewall, tray",
+ "ef": [
+  "Syncthing Windows Setup (Bill-Stewart/SyncthingWindowsSetup) is a free open-source «lightweight yet full-featured Windows installer» for Syncthing: it automates installing Syncthing (open continuous P2P file synchronisation between devices) as a Windows service and configures everything usually done manually.",
+  "What it does: downloads (or installs offline) the official Syncthing, registers it as a Windows service (autostart, works without user logon, dedicated account), configures the firewall (LAN/Syncthing port rules), optionally starts in the tray/at user logon, and supports upgrades/changing install type with clear logging. After install the Syncthing web UI is at http://localhost:8384 (or as configured).",
+  "Syncthing Windows Setup is free (open source, licence in repo), Windows build syncthing-windows-setup-v2.1.1.exe (Windows 10/11 x64/x86). Useful for continuous folder sync between PC/laptop/server/phone (Syncthing Android) without the cloud. Needs admin rights (service), other Syncthing devices (Device IDs via web UI/QR) and open ports (22000 TCP/UDP, 8384 local by default); the service runs constantly — mind load/traffic and sync only your own data."
+ ],
+ "eg": [
+  "Download syncthing-windows-setup-v2.1.1.exe from GitHub releases (Bill-Stewart/SyncthingWindowsSetup) and run it as administrator; follow the wizard: install type (service for all users/current user), folder and autostart options.",
+  "Let the installer download Syncthing (or point to a local zip in offline mode); wait for the service registration and firewall rules.",
+  "Open the web UI: http://localhost:8384 (if not — check the Syncthing service in services.msc and the port).",
+  "On first run set the GUI password (Settings → GUI) and the device name; copy your Device ID.",
+  "Add a folder: Add Folder → path (e.g. C:\\Sync), Folder ID; then Add Remote Device → the other device's ID (exchange IDs/QR).",
+  "On the second device accept the request and set the same folder/ID — sync starts (watch status/speed in the web UI).",
+  "Verify: create a file on one PC — it appears on the other; enable File Versioning (Staggered) against accidental deletion; update via the installer."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "128 МБ (рекомендуется 256 МБ)",
+  "disk": "50 МБ свободного места + синхронизируемые папки",
+  "extra": "Права администратора (установка службы и правил брандмауэра); второе устройство с Syncthing; порты 22000 TCP/UDP (и 8384/21027 для LAN); интернет (или LAN) для соединения с пирами; учётная запись/ID устройств",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "128 MB (256 MB recommended)",
+  "diskEn": "50 MB free space + synced folders",
+  "extraEn": "Admin rights (service and firewall rules); a second Syncthing device; ports 22000 TCP/UDP (8384/21027 for LAN); internet (or LAN) to reach peers; device IDs"
+ },
+ "shot": {"action": "keep"}
+},
+"520": {
+ "s": "Kudu: бесплатный очиститель системы и сканер безопасности для Windows (очистка мусора, проверка угроз)",
+ "f": [
+  "Kudu (AdventDevInc/kudu) — бесплатное приложение с открытым кодом: «Free, open-source system cleaner and security scanner for Windows, macOS, and Linux». Это «всё в одном»: очистка системы от мусора (кэши, временные файлы, следы браузеров, старые загрузки/установщики) и сканирование безопасности (подозрительные объекты/настройки) с понятным отчётом о найденном.",
+  "Возможности: категории очистки (системный мусор, кэш браузеров, журналы, корзина, остатки программ — по списку «Cleaners» на сайте/в приложении), подсчёт освобождаемого места до удаления, выборочная очистка, сканер безопасности (проверка потенциально опасных файлов/расширений/настроек — по версии) с рекомендациями, тёмная тема и настольный интерфейс, а также CLI-режим для автоматизации очистки (описан в CLI.md репозитория).",
+  "Kudu бесплатен (открытый код, лицензия в репозитории), Windows-сборка Kudu-Setup-3.17.0.exe (3.17.0, Windows 10/11 x64; также macOS/Linux). Полезен для регулярной уборки диска и быстрой проверки «нет ли лишнего» без тяжёлых комбайнов. Требует прав администратора для очистки системных областей и осторожности: как любой чистильщик, Kudu может удалять кэши/файлы, нужные для работы программ или восстановления — просматривайте категории перед применением, создайте точку восстановления и скачивайте только из официального репозитория; сканер безопасности — дополнение, а не замена антивирусу."
+ ],
+ "g": [
+  "Создайте точку восстановления; скачайте Kudu-Setup-3.17.0.exe со страницы релизов GitHub (AdventDevInc/kudu) и установите (запустите от имени администратора).",
+  "Запустите Kudu; на главном экране выберите раздел «Cleaner/Очистка» (или аналогичный) — приложение просканирует категории и покажет объём каждой.",
+  "Просмотрите категории (кэши браузеров, временные файлы, корзина, журналы, остатки) и снимите галочки с того, что нужно сохранить; нажмите «Clean/Очистить» для выбранного.",
+  "Перейдите в раздел «Scanner/Сканер безопасности»: запустите скан — изучите найденные предупреждения и рекомендации (подозрительные файлы/настройки).",
+  "Устраните то, что считаете нужным (удалите подозрительные объекты/примените рекомендации), либо оставьте и разберитесь вручную; при сомнениях используйте профессиональный антивирус.",
+  "Для автоматизации очистки по расписанию посмотрите CLI.md в репозитории (kudu cli-команды) и настройте задачу Планировщика Windows.",
+  "Проверьте работу системы после очистки; обновляйтесь через релизы; избегайте установки сборок со сторонних сайтов."
+ ],
+ "es": "Kudu: free system cleaner and security scanner for Windows (junk cleanup, threat scanning)",
+ "ef": [
+  "Kudu (AdventDevInc/kudu) is a free open-source app: «Free, open-source system cleaner and security scanner for Windows, macOS, and Linux». An all-in-one: cleaning system junk (caches, temp files, browser traces, old downloads/installers) and a security scan (suspicious objects/settings) with a clear report.",
+  "Features: cleaning categories (system junk, browser caches, logs, Recycle Bin, app leftovers — see the Cleaners list), freed-space estimate before deletion, selective cleaning, a security scanner (potentially dangerous files/settings per version) with recommendations, dark theme and a desktop UI, plus a CLI mode for scheduled cleanup (CLI.md in the repo).",
+  "Kudu is free (open source, licence in repo), Windows build Kudu-Setup-3.17.0.exe (3.17.0, Windows 10/11 x64; macOS/Linux too). Useful for regular disk cleanup and a quick «anything extra» check without heavy all-in-ones. Needs admin rights for system areas and care: like any cleaner it can remove caches/files needed by apps or recovery — review categories, make a restore point and download only from the official repo; the scanner complements, not replaces, an antivirus."
+ ],
+ "eg": [
+  "Create a restore point; download Kudu-Setup-3.17.0.exe from GitHub releases (AdventDevInc/kudu), install and run it as administrator.",
+  "Launch Kudu; open the Cleaner section — it scans categories and shows the size of each.",
+  "Review categories (browser caches, temp files, Recycle Bin, logs, leftovers) and untick what to keep; press Clean for the selection.",
+  "Go to the Scanner section: run a scan — review warnings and recommendations (suspicious files/settings).",
+  "Resolve what you consider needed (remove suspicious objects/apply recommendations) or investigate manually; when in doubt use a dedicated antivirus.",
+  "For scheduled cleanup see CLI.md in the repo (kudu CLI commands) and add a Windows Task Scheduler job.",
+  "Check the system after cleaning; update via releases; avoid third-party builds."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также macOS/Linux)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (рекомендуется 512 МБ)",
+  "disk": "300 МБ свободного места",
+  "extra": "Права администратора для очистки системных областей; точка восстановления (желательно); интернет не требуется; не заменяет антивирус",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (512 MB recommended)",
+  "diskEn": "300 MB free space",
+  "extraEn": "Admin rights to clean system areas; restore point (recommended); no internet needed; not a replacement for antivirus"
+ },
+ "shot": {"action": "keep"}
+}
+}

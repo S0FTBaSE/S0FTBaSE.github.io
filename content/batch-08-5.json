@@ -1,0 +1,354 @@
+{
+"803": {
+ "s": "Coriander Player: локальный музыкальный плеер с дизайном Material You и текстами песен — mp3/ogg/wav/wma/aac, горячие клавиши, компонент текстов; Windows-установщик",
+ "f": [
+  "Coriander Player (Ferry-200/coriander_player) — бесплатный локальный музыкальный плеер с открытым кодом (лицензия в репозитории) с оформлением в стиле Material You (динамические цвета): воспроизведение собственной музыкальной библиотеки без стриминга и аккаунтов.",
+  "Возможности (по README и релизу): локальная библиотека, современный интерфейс Material You, синхронизированные тексты (в релиз входит компонент отображения текстов на рабочем столе), горячие клавиши: Esc — назад, Space — плей/пауза, Ctrl+Left — предыдущий трек, Ctrl+Right — следующий; при вводе текста горячие клавиши игнорируются; форматы mp3/mp2/mp1, ogg, wav/wave, aif/aiff/aifc, asf/wma, aac/adts; установка через Scoop (bucket jin); есть форки для macOS и Linux.",
+  "Coriander.Player.1.5.1.exe (1.5.1, 29,5 МБ, Windows 10/11 x64; права администратора для установки). Интерфейс китайский; права администратора нужны только для установки; интернет не нужен; библиотека с метаданными и обложками должна быть доступна на диске."
+ ],
+ "g": [
+  "Скачайте Coriander.Player.1.5.1.exe со страницы релизов GitHub (Ferry-200/coriander_player) и установите (права администратора).",
+  "Запустите плеер и укажите папки с музыкой — он просканирует библиотеку и метаданные.",
+  "Включите воспроизведение; клавиши: Space — плей/пауза, Ctrl+Left и Ctrl+Right — переключение треков, Esc — назад.",
+  "Включите показ синхронизированных текстов (в релиз входит компонент для рабочего стола).",
+  "При желании настройте цвета Material You, шрифты и масштаб в параметрах приложения.",
+  "Для обновления скачайте новый установщик; при установке через Scoop используйте scoop update."
+ ],
+ "es": "Coriander Player: a local music player with Material You design and lyrics — mp3/ogg/wav/wma/aac, hotkeys, lyrics component; Windows installer",
+ "ef": [
+  "Coriander Player (Ferry-200/coriander_player) is a free open-source (licence in repo) local music player styled with Material You (dynamic colours): it plays your own music library with no streaming and no accounts.",
+  "Features (per README and release): local library, modern Material You interface, synced lyrics (the release bundles a desktop lyrics display component), hotkeys: Esc back, Space play/pause, Ctrl+Left previous track, Ctrl+Right next track; hotkeys are ignored while typing; formats mp3/mp2/mp1, ogg, wav/wave, aif/aiff/aifc, asf/wma, aac/adts; Scoop install (bucket jin); forks exist for macOS and Linux.",
+  "Coriander.Player.1.5.1.exe (1.5.1, 29.5 MB, Windows 10/11 x64; admin rights for the installer). Chinese UI; admin rights are only needed for installation; no internet; your library with metadata and covers must be available on disk."
+ ],
+ "eg": [
+  "Download Coriander.Player.1.5.1.exe from the GitHub releases page (Ferry-200/coriander_player) and install (admin rights).",
+  "Launch the player and point it at your music folders: it scans the library and metadata.",
+  "Start playback; keys: Space for play/pause, Ctrl+Left and Ctrl+Right for tracks, Esc to go back.",
+  "Enable synced lyrics display (the release bundles a desktop lyrics component).",
+  "Optionally tune Material You colours, fonts and scale in the app settings.",
+  "To update, download the new installer; when installed via Scoop use scoop update."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также macOS и Linux в форках)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (рекомендуется 512 МБ)",
+  "disk": "150 МБ + место под музыкальную библиотеку",
+  "extra": "Права администратора для установки; интерфейс китайский; интернет не нужен",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (512 MB recommended)",
+  "diskEn": "150 MB + room for the music library",
+  "extraEn": "Admin rights for the installer; Chinese UI; no internet"
+ },
+ "shot": {"action": "keep"}
+},
+"804": {
+ "s": "Beamer: общая клавиатура/мышь или трекпад между Mac, Windows и Linux по локальной сети в обе стороны — курсор через край экрана, обмен текстом, картинками и файлами; шифрование",
+ "f": [
+  "Beamer (kalkman-code/beamer) — бесплатное приложение (лицензия в репозитории): «Share one keyboard and mouse or trackpad between Mac, Windows and Linux on the same network, in both directions» — управление несколькими компьютерами одним комплектом ввода по локальной сети, без облака и аккаунта.",
+  "Возможности (по README): указатель переходит на другой экран при пересечении края или по двойному нажатию клавиши; на принимающей машине работают её горячие клавиши; текст и изображения передаются на принимающую машину; копирование и вставка файлов и папок — если разрешено; шифруются ввод, буфер обмена, файлы и звук; соединение напрямую между спаренными компьютерами; проверка обновлений на GitHub отдельно и отключаема; бесплатно, без аккаунта.",
+  "Beamer-Setup-1.6.5.exe (1.6.5, 110 МБ, Windows 10/11; отправка звука требует Windows 11; также macOS 13+ и Linux DEB/RPM/Flatpak). ВАЖНО: компьютеры должны быть в одной локальной сети, нужно спаривание и разрешение в брандмауэре; установщик подписан Certum, но SmartScreen может предупредить; права администратора для установки; спаривайте только доверенные компьютеры; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте Beamer-Setup-1.6.5.exe со страницы релизов GitHub (kalkman-code/beamer) и установите на все компьютеры (права администратора).",
+  "Убедитесь, что компьютеры в одной локальной сети и брандмауэр не блокирует приложение.",
+  "Запустите Beamer и выполните спаривание компьютеров (код или подтверждение по инструкции приложения).",
+  "Настройте переход курсора: через край экрана или по двойному нажатию клавиши.",
+  "Проверьте обмен текстом и картинками через буфер обмена и, если разрешите, файлами.",
+  "При необходимости отключите проверку обновлений в настройках; на Windows 11 можно также передавать звук.",
+  "Спаривайте только собственные и доверенные компьютеры; при проблемах проверьте сетевой профиль (частная сеть) и брандмауэр."
+ ],
+ "es": "Beamer: share one keyboard/mouse or trackpad between Mac, Windows and Linux on the same network in both directions — pointer crosses screen edges, text, images and files follow; encrypted",
+ "ef": [
+  "Beamer (kalkman-code/beamer) is a free app (licence in repo): Share one keyboard and mouse or trackpad between Mac, Windows and Linux on the same network, in both directions — control several computers with one input set over the LAN, with no cloud and no account.",
+  "Features (per README): the pointer moves to another screen when it crosses the edge or on a double key tap; the receiving machine's own shortcuts work; text and images are sent to the receiving machine; files and folders can be copied/pasted if allowed; input, clipboard, files and audio are encrypted; connections are direct between paired computers; GitHub update checks are separate and can be switched off; free, no account.",
+  "Beamer-Setup-1.6.5.exe (1.6.5, 110 MB, Windows 10/11; sending sound needs Windows 11; also macOS 13+ and Linux DEB/RPM/Flatpak). NOTE: computers must be on the same local network, pairing and a firewall rule are needed; the installer is signed by Certum but SmartScreen may warn; admin rights for the installer; pair trusted computers only; English UI."
+ ],
+ "eg": [
+  "Download Beamer-Setup-1.6.5.exe from the GitHub releases page (kalkman-code/beamer) and install it on all computers (admin rights).",
+  "Make sure the computers are on the same local network and the firewall is not blocking the app.",
+  "Launch Beamer and pair the computers (code or confirmation as described in the app).",
+  "Configure pointer transition: across the screen edge or on a double key tap.",
+  "Test text and image exchange via the clipboard and, if you allow it, files.",
+  "Optionally turn off update checks in the settings; on Windows 11 you can also send audio.",
+  "Pair only your own and trusted computers; if problems occur check the network profile (private network) and firewall."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (отправка звука требует Windows 11); также macOS 13+ и Linux",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый (2+ ядра)",
+  "ram": "512 МБ (рекомендуется 1 ГБ)",
+  "disk": "300 МБ свободного места",
+  "extra": "Вторая машина macOS/Windows/Linux в той же локальной сети; спаривание; правило брандмауэра; права администратора для установки; интерфейс английский",
+  "cpuEn": "Any x86-compatible (2+ cores)",
+  "ramEn": "512 MB (1 GB recommended)",
+  "diskEn": "300 MB free space",
+  "extraEn": "A second macOS/Windows/Linux machine on the same LAN; pairing; a firewall rule; admin rights for the installer; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"805": {
+ "s": "Terminals: многотерминальный клиент удалённых рабочих столов — RDP, VNC, VMRC, SSH, Telnet, RAS, Citrix ICA, HTTP/HTTPS; вкладки, сохранённые подключения, плагины; .NET, выпуск 4.0.1",
+ "f": [
+  "Terminals (Terminals-Origin/Terminals) — бесплатный клиент удалённых рабочих столов с открытым кодом (лицензия в репозитории): «Terminals is a secure, multi tab terminal services/remote desktop client» — один клиент для RDP, VNC, VMRC, SSH, Telnet, RAS, Citrix ICA, HTTP/HTTPS на базе Microsoft Terminal Services ActiveX Client (mstscax.dll).",
+  "Возможности (по README и User-documentation.md): вкладки, сохранённые подключения и избранное, хранилище учётных данных, плагины протоколов, интеграция с PuTTY для SSH; .NET Framework 4.x; проект «возрождён» в октябре 2022 года и ищет мейнтейнеров.",
+  "TerminalsSetup_4.0.1.msi (4.0.1, 4,73 МБ, Windows 10/11 x64; последний выпуск 4.0.1 — июнь 2017). ВАЖНО: Microsoft удалила Remote Desktop ActiveX (mstscax.dll) в Windows 11 24H2, поэтому RDP на новых сборках может не работать; обновления безопасности не выпускаются — не подключайтесь через интернет без VPN; права администратора для установки; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте TerminalsSetup_4.0.1.msi со страницы релизов GitHub (Terminals-Origin/Terminals) и установите (права администратора).",
+  "Запустите Terminals и создайте новое подключение: выберите протокол (RDP, VNC, SSH и др.), укажите адрес и учётные данные.",
+  "Сохраните подключение в избранное, чтобы открывать его в один клик во вкладках.",
+  "Для SSH при необходимости подключите PuTTY (укажите путь к putty.exe в настройках).",
+  "Проверьте размеры окна и клавиши в свойствах подключения; сохранение пароля в хранилище учётных данных — по желанию.",
+  "Учтите ограничение: на Windows 11 24H2 RDP может не работать (удалён mstscax.dll) — проверьте на своей версии; не подключайтесь через интернет без VPN."
+ ],
+ "es": "Terminals: a multi-tab remote desktop client — RDP, VNC, VMRC, SSH, Telnet, RAS, Citrix ICA, HTTP/HTTPS; tabs, saved connections, plugins; .NET, release 4.0.1",
+ "ef": [
+  "Terminals (Terminals-Origin/Terminals) is a free open-source (licence in repo) remote desktop client: Terminals is a secure, multi tab terminal services/remote desktop client — one client for RDP, VNC, VMRC, SSH, Telnet, RAS, Citrix ICA and HTTP/HTTPS built on Microsoft Terminal Services ActiveX Client (mstscax.dll).",
+  "Features (per README and User-documentation.md): tabs, saved connections and favourites, a credential store, protocol plugins, PuTTY integration for SSH; .NET Framework 4.x; the project was resurrected in October 2022 and is looking for maintainers.",
+  "TerminalsSetup_4.0.1.msi (4.0.1, 4.73 MB, Windows 10/11 x64; the last release, 4.0.1, is from June 2017). NOTE: Microsoft removed Remote Desktop ActiveX (mstscax.dll) in Windows 11 24H2, so RDP may not work on new builds; no security updates are shipped — do not connect over the internet without a VPN; admin rights for the installer; English UI."
+ ],
+ "eg": [
+  "Download TerminalsSetup_4.0.1.msi from the GitHub releases page (Terminals-Origin/Terminals) and install (admin rights).",
+  "Launch Terminals and create a new connection: pick the protocol (RDP, VNC, SSH etc.), enter the address and credentials.",
+  "Save the connection to favourites so it opens in one click in a tab.",
+  "For SSH, optionally hook up PuTTY (set the path to putty.exe in the settings).",
+  "Check window size and keys in the connection properties; saving the password in the credential store is optional.",
+  "Mind the limitation: on Windows 11 24H2 RDP may not work (mstscax.dll removed), test on your build; do not connect over the internet without a VPN."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64); RDP на Windows 11 24H2 может не работать",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "512 МБ (рекомендуется 1 ГБ)",
+  "disk": "100 МБ свободного места",
+  "extra": ".NET Framework 4.x (входит в Windows); права администратора для установки; интернет не нужен; для SSH — PuTTY; интерфейс английский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "512 MB (1 GB recommended)",
+  "diskEn": "100 MB free space",
+  "extraEn": ".NET Framework 4.x (bundled in Windows); admin rights for the installer; no internet; PuTTY for SSH; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"806": {
+ "s": "sist2: быстрый инкрементальный поиск по файлам — текст, метаданные, миниатюры, OCR, теги, распаковка архивов; веб-интерфейс и Elasticsearch; систематизация личных архивов",
+ "f": [
+  "sist2 (sist2app/sist2) — бесплатный инструмент с открытым кодом (лицензия в репозитории): «Simple incremental search tool» — быстрый поиск по файлам с низким потреблением памяти и многопоточной обработкой; в README указано, что проект в ранней разработке.",
+  "Возможности (по README): извлечение текста и метаданных, генерация миниатюр, инкрементальное сканирование, ручные теги в веб-интерфейсе и автоматические по атрибутам (пользовательские скрипты), рекурсивный просмотр архивов, OCR с помощью tesseract, страница статистики и визуализация дискового пространства, удобный веб-интерфейс для мобильных, управление задачами сканирования и расписание через веб-интерфейс (только в Docker); бэкенд Elasticsearch в Docker Compose; демо-сайт.",
+  "sist2-x64-windows.exe (4.2.1, 76,4 МБ, Windows 10/11 x64). Типичный сценарий: индексация (sist2 scan) и отдача веб-интерфейса (sist2 serve). ВАЖНО: ранняя разработка — формат индекса может меняться; для расписаний и полного стека удобнее Docker с Elasticsearch; права администратора не нужны; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте sist2-x64-windows.exe со страницы релизов GitHub (sist2app/sist2) и переименуйте в sist2.exe в отдельной папке.",
+  "Проиндексируйте папку: sist2.exe scan -o index папка_с_файлами (все параметры — в sist2 scan --help).",
+  "Запустите веб-интерфейс: sist2.exe serve index (адрес и порт показываются в консоли).",
+  "Откройте веб-интерфейс в браузере и проверьте поиск по тексту, миниатюрам и тегам.",
+  "Для автоматических тегов и OCR настройте пользовательские скрипты и установите tesseract (по README).",
+  "Для расписания сканирований и полного стека с Elasticsearch разверните Docker Compose из репозитория.",
+  "Повторяйте scan при изменениях папки — индексация инкрементальная; не выкладывайте индекс в открытый доступ."
+ ],
+ "es": "sist2: fast incremental file search — text, metadata, thumbnails, OCR, tags, archive scanning; web UI and Elasticsearch; for organising personal archives",
+ "ef": [
+  "sist2 (sist2app/sist2) is a free open-source (licence in repo) tool: Simple incremental search tool — fast file search with low memory use and multithreaded processing; the README notes the project is in early development.",
+  "Features (per README): text and metadata extraction, thumbnail generation, incremental scanning, manual tags in the web UI and automatic tags by attributes (user scripts), recursive scanning inside archives, OCR via tesseract, a stats page with disk usage visualisation, a mobile-friendly web UI, scan job management and scheduling via the web UI (Docker only); Elasticsearch backend in Docker Compose; a demo site.",
+  "sist2-x64-windows.exe (4.2.1, 76.4 MB, Windows 10/11 x64). Typical flow: index (sist2 scan) and serve the web UI (sist2 serve). NOTE: early development — the index format may change; Docker with Elasticsearch is handier for scheduling and the full stack; no admin rights; English UI."
+ ],
+ "eg": [
+  "Download sist2-x64-windows.exe from the GitHub releases page (sist2app/sist2) and rename it to sist2.exe in a dedicated folder.",
+  "Index a folder: sist2.exe scan -o index path_to_files (all options are in sist2 scan --help).",
+  "Start the web UI: sist2.exe serve index (the address and port are printed in the console).",
+  "Open the web UI in a browser and check search across text, thumbnails and tags.",
+  "For automatic tags and OCR configure user scripts and install tesseract (per README).",
+  "For scheduled scans and the full stack with Elasticsearch deploy the Docker Compose from the repository.",
+  "Re-run scan when the folder changes: indexing is incremental; do not expose the index publicly."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64); Docker для полного стека с Elasticsearch",
+  "bit": "x64",
+  "cpu": "2+ ядра (многопоточная индексация)",
+  "ram": "1 ГБ (рекомендуется 2 ГБ; Elasticsearch в Docker — больше)",
+  "disk": "500 МБ + место под индекс и миниатюры",
+  "extra": "Tesseract для OCR (опционально); Docker/Compose для расписаний и Elasticsearch; права администратора не нужны; интерфейс английский",
+  "cpuEn": "2+ cores (multithreaded indexing)",
+  "ramEn": "1 GB (2 GB recommended; more with Elasticsearch in Docker)",
+  "diskEn": "500 MB + room for the index and thumbnails",
+  "extraEn": "Tesseract for OCR (optional); Docker/Compose for scheduling and Elasticsearch; no admin rights; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"807": {
+ "s": "ColaMD: бесплатный WYSIWYG-редактор Markdown без панелей инструментов — 12 тем, копирование с форматированием, экспорт PDF/HTML/Word, «Always in Sync» с файлом на диске; MIT",
+ "f": [
+  "ColaMD (marswaveai/ColaMD) — бесплатный элегантный редактор Markdown с открытым кодом (MIT) для macOS, Windows и Linux: без панелей инструментов и строки состояния — файл на диске всегда тот же, что виден на экране; настоящий WYSIWYG.",
+  "Возможности (по README): 12 тем (6 светлых и 6 тёмных, вдохновлённые Bear, Notion, iA Writer, Kindle, Solarized, Nord, Gruvbox, Dracula; отдельные CSS-файлы в папке themes/); копирование с сохранением форматирования (rich-text), умные переносы строк, поиск и замена, структура документа, интерактивные списки задач; экспорт в PDF, HTML и Word; функция «Always in Sync» — документ обновляется, когда файл на диске изменяет ИИ-агент (Claude Code, Codex), скрипт или другой редактор.",
+  "ColaMD-Setup-2.8.5.exe (2.8.5, 109 МБ, Windows 10/11 x64; права администратора для установки). Интернет не нужен; для «Always in Sync» следите, чтобы ИИ-агент и редактор не перезаписывали файл одновременно без необходимости; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте ColaMD-Setup-2.8.5.exe со страницы релизов GitHub (marswaveai/ColaMD) и установите (права администратора).",
+  "Создайте или откройте существующий файл .md — редактор покажет его в режиме WYSIWYG.",
+  "Выберите тему в настройках (6 светлых и 6 тёмных); при желании добавьте свою CSS в папку themes/.",
+  "Воспользуйтесь поиском и заменой, структурой документа и интерактивными списками задач.",
+  "Экспортируйте документ в PDF, HTML или Word; копируйте фрагменты как rich-text.",
+  "Измените файл извне (скриптом или ИИ-агентом, например Claude Code) — «Always in Sync» подхватит изменения на лету."
+ ],
+ "es": "ColaMD: a free WYSIWYG Markdown editor with no toolbars — 12 themes, rich-text copy, PDF/HTML/Word export, Always in Sync with the file on disk; MIT",
+ "ef": [
+  "ColaMD (marswaveai/ColaMD) is a free elegant open-source (MIT) Markdown editor for macOS, Windows and Linux: no toolbars and no status bar — the file on disk is always exactly what you see on screen; true WYSIWYG.",
+  "Features (per README): 12 themes (6 light and 6 dark, inspired by Bear, Notion, iA Writer, Kindle, Solarized, Nord, Gruvbox, Dracula; standalone CSS files in the themes/ folder); rich-text copy, smart line breaks, search and replace, document outline, interactive task lists; export to PDF, HTML and Word; the Always in Sync feature updates the document when the file on disk is changed by an AI agent (Claude Code, Codex), a script or another editor.",
+  "ColaMD-Setup-2.8.5.exe (2.8.5, 109 MB, Windows 10/11 x64; admin rights for the installer). No internet needed; with Always in Sync make sure the AI agent and the editor do not overwrite the file at the same time; English UI."
+ ],
+ "eg": [
+  "Download ColaMD-Setup-2.8.5.exe from the GitHub releases page (marswaveai/ColaMD) and install (admin rights).",
+  "Create a new .md file or open an existing one: the editor shows it in WYSIWYG mode.",
+  "Pick a theme in the settings (6 light and 6 dark); optionally add your own CSS to the themes/ folder.",
+  "Use search and replace, the document outline and interactive task lists.",
+  "Export the document to PDF, HTML or Word; copy fragments as rich text.",
+  "Change the file from outside (a script or an AI agent such as Claude Code): Always in Sync picks up the edits on the fly."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64); также macOS и Linux",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "512 МБ (рекомендуется 1 ГБ)",
+  "disk": "250 МБ свободного места",
+  "extra": "Права администратора для установки; интернет не нужен; интерфейс английский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "512 MB (1 GB recommended)",
+  "diskEn": "250 MB free space",
+  "extraEn": "Admin rights for the installer; no internet; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"808": {
+ "s": "SocksOverRDP: SOCKS-прокси поверх RDP/Citrix через Dynamic Virtual Channel — без новых портов и правил брандмауэра; плагин DLL на клиенте и exe на сервере; тестирование и пентест",
+ "f": [
+  "SocksOverRDP (nccgroup/SocksOverRDP) — бесплатный инструмент NCC Group с открытым кодом (лицензия в репозитории): «SocksOverRDP adds SOCKS proxy capability to Windows Terminal Services and Citrix» — проксирование через уже открытое RDP/Citrix-подключение по Dynamic Virtual Channel, без новых сокетов, портов и правил брандмауэра.",
+  "Состав: DLL-плагин на клиенте (regsvr32.exe SocksOverRDP-Plugin.dll или импорт SocksOverRDP-Plugin.reg без прав администратора) и exe на сервере, который создаёт канал; поддерживаются Windows Vista SP1 / Server 2008 и новее; mstsc.exe; аналогичный модуль есть для FreeRDP; Citrix использует тот же API; удаление — regsvr32 /u.",
+  "SocksOverRDP-x64.zip (+ SocksOverRDP-x86.zip) (1.0, 43,1 КБ, Windows 10/11 x64/x86). ВАЖНО: только для законного тестирования, администрирования и пентеста с разрешения; держите прокси на 127.0.0.1; антивирусы могут реагировать на регистрацию плагина; для регистрации DLL нужны права администратора; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте SocksOverRDP-x64.zip со страницы релизов GitHub (nccgroup/SocksOverRDP) и распакуйте на клиентскую и серверную машины.",
+  "На клиенте зарегистрируйте плагин: regsvr32.exe SocksOverRDP-Plugin.dll от администратора (или импортируйте SocksOverRDP-Plugin.reg без повышения прав).",
+  "На сервере запустите SocksOverRDP-Server.exe (при необходимости с параметрами из README).",
+  "Подключитесь к серверу через mstsc.exe — при подключении плагин создаст виртуальный канал.",
+  "Убедитесь, что прокси слушает 127.0.0.1 (порт по умолчанию см. в README), и направьте браузер или инструмент через SOCKS.",
+  "По завершении остановите сервер и удалите плагин: regsvr32 /u SocksOverRDP-Plugin.dll.",
+  "Используйте только на своих или разрешённых системах; не публикуйте прокси в сеть."
+ ],
+ "es": "SocksOverRDP: a SOCKS proxy over RDP/Citrix via Dynamic Virtual Channel — no new ports or firewall rules; DLL plugin on the client and exe on the server; testing and pentesting",
+ "ef": [
+  "SocksOverRDP (nccgroup/SocksOverRDP) is a free open-source (licence in repo) NCC Group tool: SocksOverRDP adds SOCKS proxy capability to Windows Terminal Services and Citrix — it tunnels through an existing RDP/Citrix connection over Dynamic Virtual Channel, with no new sockets, ports or firewall rules.",
+  "Components: a DLL plugin on the client (regsvr32.exe SocksOverRDP-Plugin.dll or importing SocksOverRDP-Plugin.reg without admin rights) and an exe on the server that creates the channel; Windows Vista SP1 / Server 2008 and newer; mstsc.exe; a similar module exists for FreeRDP; Citrix uses the same API; removal via regsvr32 /u.",
+  "SocksOverRDP-x64.zip (+ SocksOverRDP-x86.zip) (1.0, 43.1 KB, Windows 10/11 x64/x86). NOTE: for lawful testing, administration and authorised pentesting only; keep the proxy on 127.0.0.1; antivirus may react to plugin registration; admin rights are needed to register the DLL; English UI."
+ ],
+ "eg": [
+  "Download SocksOverRDP-x64.zip from the GitHub releases page (nccgroup/SocksOverRDP) and unpack it on the client and server machines.",
+  "On the client register the plugin: regsvr32.exe SocksOverRDP-Plugin.dll as administrator (or import SocksOverRDP-Plugin.reg without elevation).",
+  "On the server start SocksOverRDP-Server.exe (with options from the README if needed).",
+  "Connect to the server with mstsc.exe: the plugin creates the virtual channel during the connection.",
+  "Verify the proxy listens on 127.0.0.1 (default port is in the README) and point your browser or tool through SOCKS.",
+  "When done stop the server and remove the plugin: regsvr32 /u SocksOverRDP-Plugin.dll.",
+  "Use only on your own or authorised systems; never expose the proxy to the network."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64/x86); сервер — Windows Vista SP1 / Server 2008 и новее",
+  "bit": "x64 / x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "128 МБ (рекомендуется 256 МБ)",
+  "disk": "10 МБ свободного места",
+  "extra": "Права администратора для regsvr32 (или импорт .reg без повышения); RDP/Citrix-подключение к серверу; только законное тестирование и администрирование; интерфейс английский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "128 MB (256 MB recommended)",
+  "diskEn": "10 MB free space",
+  "extraEn": "Admin rights for regsvr32 (or a .reg import without elevation); an RDP/Citrix connection to the server; lawful testing and administration only; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"809": {
+ "s": "VcXsrv: X-сервер для Windows на исходниках xorg (Visual Studio) — запуск GUI-приложений Linux через SSH X11-форвардинг или WSL; XLaunch, OpenGL, буфер обмена; установщик noadmin",
+ "f": [
+  "VcXsrv (marchaesen/vcxsrv) — бесплатный X-сервер для Windows с открытым кодом (лицензия в репозитории): «VcXsrv is a X server for Windows based on the Xorg source code, compiled with Visual Studio» — позволяет отображать графические приложения Linux на рабочем столе Windows.",
+  "Возможности: мастер XLaunch с вариантами «Multiple windows», «One large window», «Fullscreen», «One window without title bar»; выбор размера экрана, буфера обмена, OpenGL, автозапуска, контроля доступа (xhost); отображение GUI-приложений Linux через SSH X11-форвардинг (ssh -X/-Y) или из WSL; установщик noadmin (без прав администратора).",
+  "vcxsrv-64.21.1.16.1.installer.noadmin.exe (21.1.16.1, 41 МБ, Windows 10/11 x64). ВАЖНО: в общедоступных сетях настройте контроль доступа (не «No Access Control»), иначе любой в сети сможет отображать окна и читать буфер; для WSL укажите DISPLAY (например, export DISPLAY=:0); интерфейс мастеров английский."
+ ],
+ "g": [
+  "Скачайте vcxsrv-64.21.1.16.1.installer.noadmin.exe со страницы релизов GitHub (marchaesen/vcxsrv) и установите (без прав администратора).",
+  "Запустите XLaunch и выберите режим отображения: Multiple windows, One large window, Fullscreen или One window without title bar.",
+  "Задайте размер экрана, включите буфер обмена, при необходимости OpenGL и автозапуск; настройте контроль доступа (xhost).",
+  "Завершите мастер — X-сервер запустится и появится в трее.",
+  "Для Linux-сервера подключитесь с X11-форвардингом: ssh -X (или -Y) пользователь@хост.",
+  "Для WSL задайте переменную DISPLAY (например, export DISPLAY=:0) и запускайте GUI-приложения.",
+  "Для остановки выберите Exit в трее; на публичных сетях не отключайте контроль доступа."
+ ],
+ "es": "VcXsrv: an X server for Windows built from xorg sources (Visual Studio) — run Linux GUI apps via SSH X11 forwarding or WSL; XLaunch, OpenGL, clipboard; noadmin installer",
+ "ef": [
+  "VcXsrv (marchaesen/vcxsrv) is a free open-source (licence in repo) X server for Windows: VcXsrv is a X server for Windows based on the Xorg source code, compiled with Visual Studio — it lets you display Linux GUI applications on the Windows desktop.",
+  "Features: the XLaunch wizard with Multiple windows, One large window, Fullscreen and One window without title bar modes; screen size, clipboard, OpenGL, autostart and access control (xhost) options; Linux GUI apps over SSH X11 forwarding (ssh -X/-Y) or from WSL; a noadmin installer (no admin rights required).",
+  "vcxsrv-64.21.1.16.1.installer.noadmin.exe (21.1.16.1, 41 MB, Windows 10/11 x64). NOTE: on public networks enable access control (not No Access Control), otherwise anyone on the network can display windows and read the clipboard; for WSL set DISPLAY (e.g. export DISPLAY=:0); wizards are in English."
+ ],
+ "eg": [
+  "Download vcxsrv-64.21.1.16.1.installer.noadmin.exe from the GitHub releases page (marchaesen/vcxsrv) and install (no admin rights needed).",
+  "Run XLaunch and choose the display mode: Multiple windows, One large window, Fullscreen or One window without title bar.",
+  "Set the screen size, enable the clipboard, OpenGL and autostart if needed; configure access control (xhost).",
+  "Finish the wizard: the X server starts and shows a tray icon.",
+  "For a Linux server connect with X11 forwarding: ssh -X (or -Y) user@host.",
+  "For WSL set the DISPLAY variable (e.g. export DISPLAY=:0) and launch GUI apps.",
+  "To stop, choose Exit in the tray; never disable access control on public networks."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (рекомендуется 512 МБ)",
+  "disk": "100 МБ свободного места",
+  "extra": "Linux-сервер с SSH X11-форвардингом или WSL; права администратора не нужны (noadmin-установщик); контроль доступа на публичных сетях; интерфейс английский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (512 MB recommended)",
+  "diskEn": "100 MB free space",
+  "extraEn": "A Linux server with SSH X11 forwarding or WSL; no admin rights (noadmin installer); access control on public networks; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"810": {
+ "s": "Zed Windows Builds: неофициальные сборки редактора Zed для Windows (OpenGL — для систем без Vulkan/DX11, nightly Vulkan и OpenGL); официальные сборки — на zed.dev/download",
+ "f": [
+  "Zed Windows Builds (deevus/zed-windows-builds) — сообщественные сборки бесплатного редактора Zed с открытым кодом (лицензия в репозитории): неофициальный канал для Windows; официальные сборки теперь доступны на zed.dev/download.",
+  "Что в репозитории (по README): стабильные OpenGL-сборки — для систем без Vulkan/Direct3D 11; ночные сборки Vulkan и OpenGL; стабильные Vulkan/DX11 здесь больше не собираются (Scoop extras/zed тянет сборки из zed-industries/zed); это не канал поддержки; ночные сборки нестабильны, OpenGL-рендеринг может быть медленнее.",
+  "zed-opengl.zip (2026-12-26, 127 МБ, Windows 10/11 x64 — распаковать и запустить; может потребоваться WebView2 и установленный Git). Если у вас работает официальный Zed (Vulkan/DX11), используйте его; эти сборки нужны владельцам старых GPU и виртуальных машин; права администратора не требуются; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте zed-opengl.zip (или ночную сборку) со страницы релизов GitHub (deevus/zed-windows-builds) и распакуйте в отдельную папку.",
+  "Запустите Zed.exe из распакованной папки; при необходимости установите Microsoft Edge WebView2 Runtime.",
+  "Откройте проект (File → Open) и проверьте отзывчивость интерфейса — OpenGL-рендер может быть медленнее Vulkan/DX11.",
+  "Убедитесь, что Git доступен в PATH (Zed использует его для панели изменений).",
+  "Если ваша видеокарта поддерживает Vulkan/DX11, переходите на официальные сборки с zed.dev/download.",
+  "Помните, что ночные сборки нестабильны, а репозиторий — не канал поддержки."
+ ],
+ "es": "Zed Windows Builds: unofficial Windows builds of the Zed editor (OpenGL for systems without Vulkan/DX11, nightly Vulkan and OpenGL); official builds at zed.dev/download",
+ "ef": [
+  "Zed Windows Builds (deevus/zed-windows-builds) are community builds of the free open-source Zed editor (licence in repo): an unofficial Windows channel; official builds are now available at zed.dev/download.",
+  "Repository contents (per README): stable OpenGL builds for systems without Vulkan/Direct3D 11; nightly Vulkan and OpenGL builds; stable Vulkan/DX11 builds are no longer produced here (Scoop extras/zed pulls from zed-industries/zed); this is not a support channel; nightly builds are unstable and OpenGL rendering may be slower.",
+  "zed-opengl.zip (2026-12-26, 127 MB, Windows 10/11 x64 — unpack and run; WebView2 and Git may be required). If the official Zed (Vulkan/DX11) works for you, use it; these builds are for older GPUs and virtual machines; no admin rights; English UI."
+ ],
+ "eg": [
+  "Download zed-opengl.zip (or a nightly build) from the GitHub releases page (deevus/zed-windows-builds) and unpack it into a separate folder.",
+  "Run Zed.exe from the unpacked folder; install Microsoft Edge WebView2 Runtime if needed.",
+  "Open a project (File, Open) and check UI responsiveness: OpenGL rendering may be slower than Vulkan/DX11.",
+  "Make sure Git is available in PATH (Zed uses it for the changes panel).",
+  "If your GPU supports Vulkan/DX11, switch to the official builds from zed.dev/download.",
+  "Remember that nightly builds are unstable and the repository is not a support channel."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый (рекомендуется 2+ ядра)",
+  "ram": "2 ГБ (рекомендуется 4 ГБ)",
+  "disk": "500 МБ свободного места",
+  "extra": "GPU с OpenGL (Vulkan/DX11 — для ночных сборок); Git в PATH; WebView2; права администратора не нужны; интерфейс английский",
+  "cpuEn": "Any x86-compatible (2+ cores recommended)",
+  "ramEn": "2 GB (4 GB recommended)",
+  "diskEn": "500 MB free space",
+  "extraEn": "A GPU with OpenGL (Vulkan/DX11 for nightly builds); Git in PATH; WebView2; no admin rights; English UI"
+ },
+ "shot": {"action": "keep"}
+}
+}

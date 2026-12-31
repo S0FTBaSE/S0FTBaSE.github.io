@@ -1,0 +1,346 @@
+{
+"919": {
+ "s": "AppleWin: полнофункциональный эмулятор Apple II для Windows (GPL-2.0) — модели II, II Plus, //e и клоны (Pravets, TK3000, Base 64), звуковые карты Mockingboard/Phasor/SAM, Disk II, контроллер винчестера, Super Serial Card, мышь, RamWorks III и RGB-карты; видеорежимы NTSC и RGB",
+ "f": [
+  "AppleWin (AppleWin/AppleWin) — бесплатный эмулятор с открытым кодом (GPL-2.0): «Apple II emulator for Windows» — полнофункциональный эмулятор разных моделей Apple II и клонов.",
+  "Модели и периферия (по README): поддерживаются II (оригинал), II Plus, //e (оригинальная), //e (enhanced) и клоны Pravets, TK3000, Base 64; //c, //c+, Laser 128 и Apple IIgs не поддерживаются. Периферийные карты: звуковые Mockingboard, Phasor и SAM; интерфейс Disk II; контроллер жёсткого диска; Super Serial Card; карта параллельного принтера; интерфейс мыши; Extended 80-Column Text Card и RamWorks III (16 МБ); RGB-карты Apple Extended 80-Column Text/AppleColor Adaptor и Le Chat Mauve Féline; видеорежимы NTSC и RGB.",
+  "AppleWin1.32.1.0.zip (1.32.1.0, 4,27 МБ, Windows 10/11 x64). Портативный: распаковать и запустить AppleWin.exe; образы дискет и винчестеров подключаются через меню; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте AppleWin1.32.1.0.zip со страницы релизов GitHub (AppleWin/AppleWin) и распакуйте в отдельную папку.",
+  "Запустите AppleWin.exe — установка не нужна.",
+  "В меню выберите модель Apple II (II, II Plus, //e или клон).",
+  "Смонтируйте образ дискеты в дисковод Disk II — файл .dsk, .do, .po или .nib.",
+  "При необходимости включите периферию: Mockingboard, Super Serial Card, мышь, RamWorks III, RGB-карту.",
+  "Сохраните конфигурацию и запустите программу; подсказки по управлению и горячим клавишам — в README."
+ ],
+ "es": "AppleWin: a full-featured Apple II emulator for Windows (GPL-2.0) — II, II Plus, //e and clones (Pravets, TK3000, Base 64), Mockingboard/Phasor/SAM sound cards, Disk II, hard disk controller, Super Serial Card, mouse, RamWorks III and RGB cards; NTSC and RGB video modes",
+ "ef": [
+  "AppleWin (AppleWin/AppleWin) is a free open-source (GPL-2.0) emulator: Apple II emulator for Windows — a fully-featured emulator supporting different Apple II models and clones.",
+  "Models and peripherals (per README): II (original), II Plus, //e (original), //e (enhanced) and clones Pravets, TK3000, Base 64; //c, //c+, Laser 128 and Apple IIgs are not supported. Peripheral cards: Mockingboard, Phasor and SAM sound cards; Disk II interface; hard disk controller; Super Serial Card; parallel printer card; mouse interface; Extended 80-Column Text Card and RamWorks III (16 MB); RGB cards Apple Extended 80-Column Text/AppleColor Adaptor and Le Chat Mauve Féline; NTSC and RGB video modes.",
+  "AppleWin1.32.1.0.zip (1.32.1.0, 4.27 MB, Windows 10/11 x64). Portable: unpack and run AppleWin.exe; disk and hard disk images are mounted from the menus; English UI."
+ ],
+ "eg": [
+  "Download AppleWin1.32.1.0.zip from the GitHub releases page (AppleWin/AppleWin) and unpack it into a separate folder.",
+  "Run AppleWin.exe: no installation needed.",
+  "Choose the Apple II model in the menu (II, II Plus, //e or a clone).",
+  "Mount a floppy image in the Disk II drive: a .dsk, .do, .po or .nib file.",
+  "Enable the peripherals you need: Mockingboard, Super Serial Card, mouse, RamWorks III, RGB card.",
+  "Save the configuration and start the software; control keys and hotkeys are described in the README."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "100 МБ (рекомендуется 256 МБ)",
+  "disk": "30 МБ свободного места",
+  "extra": "Образы дискет и дисков Apple II; установка не требуется; интерфейс английский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "100 MB (256 MB recommended)",
+  "diskEn": "30 MB free space",
+  "extraEn": "Apple II disk images; no installation; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"920": {
+ "s": "GameScrcpy: играйте в Android-игры на Windows с клавиатурой, мышью и геймпадом — трансляция с низкой задержкой (аппаратное декодирование H.264/H.265/AV1), привязка клавиш прямо поверх экрана телефона, макросы на блоках-«блюпринтах» и TypeScript, распознавание картинки, несколько телефонов сразу; интерфейс китайский",
+ "f": [
+  "GameScrcpy (NuoRan/GameScrcpy) — бесплатная программа с открытым кодом (лицензия в репозитории) с китайским интерфейсом и английским README (README.en.md): низколатентно транслирует экран Android-телефона на ПК и превращает нажатия клавиатуры, мыши и геймпада в касания на телефоне.",
+  "Возможности (по README): быстрая и чёткая картинка — аппаратное декодирование H.264, H.265 и AV1, синхронный звук, замер задержки прямо в окне трансляции; привязка клавиш — перетащите элемент на кнопку игры и нажмите клавишу, своя схема для каждой игры; «думающие» клавиши — автоповтор, комбо, поиск картинки и клик на блоках-блюпринтах или на TypeScript (взаимный вызов, отладка с точками останова); расширения — темы, фильтры, блоки, поддержка устройств; ИИ-помощник пишет логику, локальный MCP-сервер даёт Claude и Cursor доступ к проектам; подключение по USB, беспроводной отладке (QR-код или код сопряжения) и по сети со списком ближайших телефонов; панель из примерно трёх десятков виджетов (скриншот, запись, звук, поворот, выключить экран, тест задержки и др.); несколько телефонов в сетке с синхронным управлением.",
+  "GameScrcpy-2.3.0-setup.exe (2.3.0, 59,4 МБ, Windows 10/11 x64). На телефоне нужно включить отладку по USB или беспроводную отладку; справка — в docs/README.md; интерфейс китайский."
+ ],
+ "g": [
+  "Установите GameScrcpy-2.3.0-setup.exe со страницы релизов GitHub (NuoRan/GameScrcpy).",
+  "На Android включите «Отладка по USB» (или беспроводную отладку) и подключите телефон по USB.",
+  "Запустите GameScrcpy и дождитесь подключения — появится окно трансляции экрана.",
+  "Откройте игру на телефоне, включите режим привязки клавиш и перетащите элементы на кнопки игры, назначив клавиши.",
+  "Для сложных действий соберите макрос на блоках или напишите скрипт на TypeScript и отладьте его с точками останова.",
+  "Для второго телефона подключите его так же; в сетке можно управлять несколькими устройствами синхронно."
+ ],
+ "es": "GameScrcpy: play Android games on Windows with keyboard, mouse and gamepad — low-latency mirroring (hardware H.264/H.265/AV1 decoding), key mapping right over the phone screen, blueprint and TypeScript macros, image recognition, several phones at once; Chinese UI",
+ "ef": [
+  "GameScrcpy (NuoRan/GameScrcpy) is a free open-source (licence in repo) app with a Chinese UI and an English README (README.en.md): it mirrors an Android phone screen to a PC with low latency and turns keyboard, mouse and gamepad input into phone touches.",
+  "Features (per README): fast, clear video — hardware decoding of H.264, H.265 and AV1, synced audio, end-to-end latency measured right in the mirror window; key mapping — drag a widget onto a game button and press a key, one scheme per game; smart keys — auto-repeat, combos, find-image-and-click via visual blueprint blocks or TypeScript (mutual calls, breakpoint debugging); extensions — themes, filters, blocks, device support; an AI assistant helps write logic, and a local MCP server lets Claude and Cursor read and write projects; connections over USB, wireless debugging (QR code or pairing code) and network, with a Nearby phones list; a toolbar of about thirty widgets (screenshot, record, volume, rotate, screen off, latency test and more); several phones mirrored in a grid with synced control.",
+  "GameScrcpy-2.3.0-setup.exe (2.3.0, 59.4 MB, Windows 10/11 x64). Enable USB debugging or wireless debugging on the phone; help is in docs/README.md; Chinese UI."
+ ],
+ "eg": [
+  "Install GameScrcpy-2.3.0-setup.exe from the GitHub releases page (NuoRan/GameScrcpy).",
+  "On Android enable USB debugging (or wireless debugging) and connect the phone over USB.",
+  "Launch GameScrcpy and wait for the connection: the screen mirror window appears.",
+  "Open a game on the phone, turn on key mapping mode and drag widgets onto the game buttons, assigning keys.",
+  "For advanced actions build a macro from blocks or write a TypeScript script and debug it with breakpoints.",
+  "To add a second phone connect it the same way; in the grid you can control several devices in sync."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый x64",
+  "ram": "512 МБ (рекомендуется 1 ГБ)",
+  "disk": "300 МБ свободного места",
+  "extra": "Android-телефон с отладкой по USB или беспроводной отладкой; права администратора для установки; интерфейс китайский",
+  "cpuEn": "Any x86-64 compatible",
+  "ramEn": "512 MB (1 GB recommended)",
+  "diskEn": "300 MB free space",
+  "extraEn": "An Android phone with USB or wireless debugging; admin rights for installation; Chinese UI"
+ },
+ "shot": {"action": "keep"}
+},
+"921": {
+ "s": "Flyleaf: медиаплеер для Windows и .NET-движок воспроизведения на FFmpeg и DirectX — аппаратное ускорение, стилизованные SRT/ASS-субтитры через LibAss, плагины для веб-медиа (yt-dlp) и потоковой загрузки из торрентов (BitSwarm); библиотеки доступны в NuGet для WPF, WinForms и WinUI",
+ "f": [
+  "Flyleaf (SuRGeoNix/Flyleaf) — бесплатный медиаплеер и медиадвижок с открытым кодом (лицензия в репозитории): «Windows media player & .NET media engine powered by FFmpeg and DirectX».",
+  "Состав (по README): FlyleafLib — ядро .NET для быстрого и гибкого воспроизведения аудио и видео через FFmpeg и DirectX; элементы управления — FlyleafHost для WPF и WinForms, отдельный пакет FlyleafLib.Controls.WinUI и современный элемент FlyleafME для WPF (.NET 10); плагины в NuGet — YTDLP (веб-медиа через yt-dlp с cookies браузера), BitSwarm (воспроизведение из торрентов по мере загрузки) и LibAss (стилизованные субтитры SRT и ASS/SSA, включая встроенные дорожки). Документация — в вики репозитория, есть примеры.",
+  "Flyleaf_v1.0.11.zip (flyleaf-v1.0.11, 46,9 МБ, Windows 10/11 x64 — распаковать и запустить без установки). Если сборка не запускается, установите нужную .NET Desktop Runtime (см. README); интерфейс английский."
+ ],
+ "g": [
+  "Скачайте Flyleaf_v1.0.11.zip со страницы релизов GitHub (SuRGeoNix/Flyleaf) и распакуйте в отдельную папку.",
+  "Запустите плеер из архива; если не стартует — установите .NET Desktop Runtime, указанную в README.",
+  "Откройте видеофайл; проверьте, что работает аппаратное ускорение через DirectX.",
+  "Подключите субтитры SRT или ASS — при желании установите плагин LibAss из NuGet для стилизованных надписей.",
+  "Для веб-медиа или потоковой загрузки торрентов используйте плагины YTDLP и BitSwarm (см. вики).",
+  "Для своих приложений установите FlyleafLib через NuGet — примеры есть в репозитории."
+ ],
+ "es": "Flyleaf: a Windows media player and .NET media engine on FFmpeg and DirectX — hardware acceleration, styled SRT/ASS subtitles via LibAss, plugins for web media (yt-dlp) and torrent streaming (BitSwarm); libraries available on NuGet for WPF, WinForms and WinUI",
+ "ef": [
+  "Flyleaf (SuRGeoNix/Flyleaf) is a free open-source (licence in repo) media player and media engine: Windows media player & .NET media engine powered by FFmpeg and DirectX.",
+  "Components (per README): FlyleafLib — the core .NET library for fast, flexible audio and video playback through FFmpeg and DirectX; UI controls — FlyleafHost for WPF and WinForms, a separate FlyleafLib.Controls.WinUI package and the modern FlyleafME WPF media element (.NET 10); NuGet plugins — YTDLP (web media via yt-dlp with optional browser cookies), BitSwarm (stream media from torrents while they download) and LibAss (styled SRT and ASS/SSA subtitles including embedded tracks). Documentation is in the repository wiki, with samples.",
+  "Flyleaf_v1.0.11.zip (flyleaf-v1.0.11, 46.9 MB, Windows 10/11 x64 — unpack and run, no installation). If the build does not start, install the required .NET Desktop Runtime (see README); English UI."
+ ],
+ "eg": [
+  "Download Flyleaf_v1.0.11.zip from the GitHub releases page (SuRGeoNix/Flyleaf) and unpack it into a separate folder.",
+  "Run the player from the archive; if it fails to start, install the .NET Desktop Runtime named in the README.",
+  "Open a video file and check that DirectX hardware acceleration is active.",
+  "Attach SRT or ASS subtitles; install the LibAss plugin from NuGet for styled subtitles if needed.",
+  "For web media or torrent streaming use the YTDLP and BitSwarm plugins (see the wiki).",
+  "For your own apps install FlyleafLib from NuGet: samples are in the repository."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "300 МБ (рекомендуется 512 МБ)",
+  "disk": "150 МБ свободного места",
+  "extra": ".NET Desktop Runtime, если сборка не запускается; права администратора не нужны; интерфейс английский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "300 MB (512 MB recommended)",
+  "diskEn": "150 MB free space",
+  "extraEn": ".NET Desktop Runtime if the build does not start; no admin rights; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"922": {
+ "s": "Mousemaster: управляйте мышью с клавиатуры и переназначайте клавиши (открытый код) — сетки-подсказки и UI-подсказки, рекурсивные сетки для точного наведения, непрерывное движение курсора, стили оверлеев; вдохновлён warpd, mouseable, neru и kanata",
+ "f": [
+  "Mousemaster (petoncle/mousemaster) — бесплатная программа с открытым кодом (лицензия в репозитории) для Windows и macOS: «Control your mouse from the keyboard and remap your keys» — вдохновлена warpd, mouseable, neru и kanata.",
+  "Возможности (по README): сетка-подсказка, где области экрана подписаны символами; UI-подсказки по элементам интерфейса; рекурсивная сетка-подсказка и рекурсивная сетка для точного наведения на цель; непрерывное движение курсора (аналоговое перемещение); настройка стиля оверлеев; переназначение клавиш клавиатуры в духе kanata; один исполняемый файл mousemaster.exe.",
+  "mousemaster.exe (сборка 96, 59,6 МБ, Windows 10/11 x64 — один exe). Настройка — через конфигурацию и страницу стилей оверлеев (см. README); для перехвата ввода в приложениях с повышенными правами может понадобиться запуск от администратора; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте mousemaster.exe со страницы релизов GitHub (petoncle/mousemaster) и положите в постоянную папку.",
+  "Запустите mousemaster.exe — программа перехватывает клавиатуру и мышь согласно конфигурации.",
+  "Нажмите клавишу вызова сетки-подсказки (по умолчанию — из конфигурации) и выберите область экрана символами.",
+  "Для точного наведения используйте рекурсивную сетку, для элементов интерфейса — UI-подсказки.",
+  "При необходимости включите непрерывное движение курсора и настройте стиль оверлея по README.",
+  "Для приложений, запущенных от администратора, перезапустите mousemaster от имени администратора."
+ ],
+ "es": "Mousemaster: control the mouse from the keyboard and remap keys (open source) — hint grids and UI hints, recursive grids for precise pointing, continuous mouse movement, overlay styling; inspired by warpd, mouseable, neru and kanata",
+ "ef": [
+  "Mousemaster (petoncle/mousemaster) is a free open-source (licence in repo) program for Windows and macOS: Control your mouse from the keyboard and remap your keys — heavily inspired by warpd, mouseable, neru and kanata.",
+  "Features (per README): a hint grid whose screen regions are labelled with characters; UI hints for interface elements; recursive hint grid and recursive grid for precise pointing; continuous mouse movement (analog-style motion); overlay styling; key remapping in the spirit of kanata; a single executable, mousemaster.exe.",
+  "mousemaster.exe (build 96, 59.6 MB, Windows 10/11 x64 — a single exe). Configuration lives in a config file and an overlay styling page (see README); to capture input in elevated apps you may need to run it as administrator; English UI."
+ ],
+ "eg": [
+  "Download mousemaster.exe from the GitHub releases page (petoncle/mousemaster) and put it into a permanent folder.",
+  "Run mousemaster.exe: the program hooks keyboard and mouse input according to its configuration.",
+  "Press the hint grid key (default from the configuration) and pick a screen region by its characters.",
+  "For precise pointing use the recursive grid; for interface elements use UI hints.",
+  "Turn on continuous mouse movement if needed and style the overlay per the README.",
+  "For apps running as administrator, restart mousemaster as administrator."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "150 МБ (рекомендуется 256 МБ)",
+  "disk": "100 МБ свободного места",
+  "extra": "Для перехвата ввода в приложениях с правами администратора — запуск от администратора; интерфейс английский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "150 MB (256 MB recommended)",
+  "diskEn": "100 MB free space",
+  "extraEn": "Run as administrator to capture input in elevated apps; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"923": {
+ "s": "WpfHexEditor IDE: открытая среда для анализа бинарных файлов в духе Visual Studio на WPF и .NET 8 — стыкуемые панели как в VS, система проектов, редакторы и панели для hex, структур и дизассемблирования, 16 встроенных тем; честный учебный проект в активной разработке",
+ "f": [
+  "WpfHexEditor IDE (abbaye/WpfHexEditorIDE) — бесплатная среда с открытым кодом (лицензия в репозитории): «A full-featured open-source IDE for .NET — Binary analysis, reverse engineering & build tooling». Авторы честно пишут, что проект сделан с помощью Claude Code для изучения LLM: он не идеален, но делается для удовольствия и активно развивается.",
+  "Возможности (по README): полноценная бинарная IDE для Windows на WPF и .NET 8 — «Visual Studio для бинарных файлов»; собственный стыкуемый движок в стиле VS — плавающие и док-панели, автоскрытие, закрепление, цветные полосы вкладок; 16 встроенных тем (тёмные, светлые, в духе VS); система проектов; редакторы, элементы управления и панели, которые регулярно пополняются.",
+  "WpfHexEditor-IDE-0.6.5.8-win-x64.zip (0.6.5.8, 112 МБ, Windows 10/11 x64 — распаковать и запустить; если сборка не стартует, установите .NET 8 Desktop Runtime). Проект в активной разработке — возможны шероховатости; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте WpfHexEditor-IDE-0.6.5.8-win-x64.zip со страницы релизов GitHub (abbaye/WpfHexEditorIDE) и распакуйте в отдельную папку.",
+  "Если приложение не запускается, установите .NET 8 Desktop Runtime, затем запустите exe.",
+  "Откройте бинарный файл через File → Open или создайте проект.",
+  "Переключайте редакторы и панели: hex-редактор, разбор структур, дизассемблер и другие — по списку в README.",
+  "Настройте раскладку: перетаскивайте панели, закрепляйте и скрывайте их, выбирайте тему из 16 встроенных.",
+  "Сверяйтесь с документацией и списком изменений в репозитории; о проблемах сообщайте в issues."
+ ],
+ "es": "WpfHexEditor IDE: an open Visual Studio-style binary analysis environment on WPF and .NET 8 — VS-style docking, a project system, hex, structure and disassembly editors and panels, 16 built-in themes; an honest learning project under active development",
+ "ef": [
+  "WpfHexEditor IDE (abbaye/WpfHexEditorIDE) is a free open-source (licence in repo) IDE: A full-featured open-source IDE for .NET — Binary analysis, reverse engineering & build tooling. The authors are upfront that it is made with Claude Code to learn about LLMs: not perfect, made for fun and in active development.",
+  "Features (per README): a full-featured binary analysis IDE for Windows built with WPF and .NET 8 — Think Visual Studio for binary files; a fully custom VS-style docking engine — float, dock, auto-hide, pin, coloured tab strips; 16 built-in themes (dark, light, VS-like); a project system; editors, controls and panels that are added regularly.",
+  "WpfHexEditor-IDE-0.6.5.8-win-x64.zip (0.6.5.8, 112 MB, Windows 10/11 x64 — unpack and run; if it does not start install the .NET 8 Desktop Runtime). Under active development, expect rough edges; English UI."
+ ],
+ "eg": [
+  "Download WpfHexEditor-IDE-0.6.5.8-win-x64.zip from the GitHub releases page (abbaye/WpfHexEditorIDE) and unpack it into a separate folder.",
+  "If the app does not start, install the .NET 8 Desktop Runtime and run the exe again.",
+  "Open a binary file via File, Open or create a project.",
+  "Switch between editors and panels: hex editor, structure parsing, disassembler and others listed in the README.",
+  "Tune the layout: drag, pin and auto-hide panels and pick one of the 16 built-in themes.",
+  "Check the docs and changelog in the repository; report problems in issues."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый x64",
+  "ram": "512 МБ (рекомендуется 1 ГБ)",
+  "disk": "400 МБ свободного места",
+  "extra": ".NET 8 Desktop Runtime, если сборка не запускается; установка не требуется; интерфейс английский",
+  "cpuEn": "Any x86-64 compatible",
+  "ramEn": "512 MB (1 GB recommended)",
+  "diskEn": "400 MB free space",
+  "extraEn": ".NET 8 Desktop Runtime if the build does not start; no installation; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"924": {
+ "s": "Stremio Enhanced: комьюнити-клиент Stremio на Electron с плагинами и темами (не связан с разработчиками Stremio) — встроенный mpv вместо HTML5-плеера, апскейл-шейдеры Anime4K/FSRCNNX/ArtCNN/CAS, интерполяция кадров, превью при перемотке, оверлей статистики, поддержка геймпада, Discord Rich Presence",
+ "f": [
+  "Stremio Enhanced (REVENGE977/stremio-enhanced) — бесплатный клиент с открытым кодом (лицензия в репозитории): «an Electron-based Stremio desktop client with support for plugins and themes». Это комьюнити-проект, никак не связанный со Stremio.",
+  "Как устроен (по README): сам запускает потоковый сервер Stremio в фоне, загружает веб-версию Stremio в окружении Electron и встраивает mpv вместо HTML5-плеера. Возможности: апскейл-шейдеры GLSL — Anime4K, FSRCNNX, ArtCNN и AMD FidelityFX CAS Sharpen с переключением на лету; интерполяция кадров (Smooth Motion) для плавности на высокогерцовых экранах; превью кадров при наведении и перемотке (ThumbFast; лучше всего работает на HTTP/debrid-потоках); оверлей Stats for Nerds по клавише I — кодек, HDR, аппаратное декодирование, телеметрия кэша; вариант HTML5-плеера в настройках; темы и JavaScript-плагины (пропуск интро TheIntroDB, двойные субтитры, совместный просмотр StremioSync); расширенная поддержка геймпадов с глифами Xbox/PlayStation/Nintendo; переключаемый Discord Rich Presence.",
+  "Stremio.Enhanced.Setup.1.3.2-x64.exe (1.3.2, 197 МБ, Windows 10/11 x64; есть портативная и ARM64-сборки). Права администратора для установки; источники контента задаются аддонами внутри Stremio — клиент их не содержит; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте Stremio.Enhanced.Setup.1.3.2-x64.exe со страницы релизов GitHub (REVENGE977/stremio-enhanced) и установите (или возьмите портативную сборку).",
+  "Запустите Stremio Enhanced и войдите в свой аккаунт Stremio или пропустите вход.",
+  "Установите нужные аддоны-источники, как в обычном Stremio.",
+  "В настройках плеера выберите встроенный mpv; во время просмотра переключайте шейдеры апскейла и интерполяцию кадров.",
+  "Нажмите I во время воспроизведения, чтобы открыть оверлей статистики, и включите превью при перемотке.",
+  "Установите темы и плагины по README (например, TheIntroDB или StremioSync); при желании включите Discord Rich Presence."
+ ],
+ "es": "Stremio Enhanced: a community Stremio client on Electron with plugins and themes (not affiliated with Stremio) — embedded mpv instead of the HTML5 player, Anime4K/FSRCNNX/ArtCNN/CAS upscale shaders, frame interpolation, seek previews, stats overlay, gamepad support, Discord Rich Presence",
+ "ef": [
+  "Stremio Enhanced (REVENGE977/stremio-enhanced) is a free open-source (licence in repo) client: an Electron-based Stremio desktop client with support for plugins and themes. This is a community project and is NOT affiliated with Stremio in any way.",
+  "How it works (per README): it runs the Stremio streaming server automatically in the background, loads the web version of Stremio in an Electron environment and embeds mpv in place of the HTML5 player. Features: GLSL upscale shaders — Anime4K, FSRCNNX, ArtCNN and AMD FidelityFX CAS Sharpen, switchable live during playback; frame interpolation (Smooth Motion) for smoother playback on high-refresh displays; seeking thumbnail previews (ThumbFast, best with HTTP/debrid streams); the Stats for Nerds overlay on the I key — codec, HDR, hardware decoding, cache telemetry; an HTML5 player option in settings; themes and JavaScript plugins (TheIntroDB intro skipping, Dual Subtitles, StremioSync watch together); advanced gamepad support with Xbox/PlayStation/Nintendo glyphs; a toggleable Discord Rich Presence.",
+  "Stremio.Enhanced.Setup.1.3.2-x64.exe (1.3.2, 197 MB, Windows 10/11 x64; portable and ARM64 builds exist). Admin rights for installation; content sources come from addons inside Stremio — the client bundles none; English UI."
+ ],
+ "eg": [
+  "Download Stremio.Enhanced.Setup.1.3.2-x64.exe from the GitHub releases page (REVENGE977/stremio-enhanced) and install it (or take the portable build).",
+  "Launch Stremio Enhanced and sign in to your Stremio account or skip.",
+  "Install the addon sources you need, as in regular Stremio.",
+  "In the player settings select the embedded mpv; while watching switch upscale shaders and frame interpolation.",
+  "Press I during playback to open the stats overlay and enable seek previews.",
+  "Install themes and plugins per the README (for example TheIntroDB or StremioSync); enable Discord Rich Presence if you like."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; есть ARM64-сборка)",
+  "bit": "x64 / ARM64",
+  "cpu": "Любой x86-совместимый x64",
+  "ram": "1 ГБ (рекомендуется 2 ГБ)",
+  "disk": "500 МБ свободного места",
+  "extra": "Права администратора для установки; аккаунт и аддоны-источники Stremio; интерфейс английский",
+  "cpuEn": "Any x86-64 compatible",
+  "ramEn": "1 GB (2 GB recommended)",
+  "diskEn": "500 MB free space",
+  "extraEn": "Admin rights for installation; a Stremio account and source addons; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"925": {
+ "s": "ARAMGG Assistant: компаньон для League of Legends (ARAM и ARAM Mayhem) — в выборе чемпиона сравнивает со скамейкой, в игре показывает винрейты и сборки под аугменты (усиления), после матча разбирает ваши решения; оверлей поверх игры, данные ARAMGG Data API",
+ "f": [
+  "ARAMGG Assistant for ARAM Mayhem (valkia/aramgg_client) — бесплатный компаньон с открытым кодом (лицензия в репозитории) для League of Legends: «A League of Legends desktop companion for comparing bench picks, checking Augment win rates and builds, and reviewing your match».",
+  "Возможности (по README): до матча — раздел Champions с тирами, винрейтами, пикрейтами и сборками (после загрузки данных работает без запуска игры); в выборе чемпиона — сравнение вашего героя со всеми доступными на скамейке, рекомендации только для чтения, выбор и обмен делаете вы; в игре — статистика над каждой картой аугмента (поддерживаются 3 и 4 карты в экранном порядке) и боковая панель с другими аугментами и сборками, быстрый гайд по предметам; после матча — история с результатами, KDA, аугментами и финальными предметами и разбор прошлого матча; автоматическое определение запущенного клиента League (LCU). Данные: публичная статистика Tencent для китайских серверов и агрегация ARAMGG, локальное распознавание названий карт через PaddleOCR на вашем ПК; необязательный Live Match Advisor по личному API-ключу.",
+  "aramgg_client.Setup.0.2.30.exe (0.2.30, 144 МБ, Windows 10/11 x64). Нужен установленный клиент League of Legends; для просмотра статистики и локального распознавания аугментов API-ключ не требуется; интерфейс английский и китайский."
+ ],
+ "g": [
+  "Установите aramgg_client.Setup.0.2.30.exe со страницы релизов GitHub (valkia/aramgg_client).",
+  "Запустите ARAMGG и клиент League of Legends — помощник сам определит клиент через LCU (если нет — укажите папку игры в настройках).",
+  "До матча изучите раздел Champions: тиры, винрейты, пикрейты и сборки.",
+  "В выборе чемпиона откройте окно деталей героя и сравните его с доступными на скамейке.",
+  "В игре смотрите статистику над картами аугментов и боковую панель; при желании включите автоматическую настройку предметов.",
+  "После матча откройте History и разбор прошлого матча, чтобы сравнить советы с вашими реальными выборами."
+ ],
+ "es": "ARAMGG Assistant: a League of Legends companion (ARAM and ARAM Mayhem) — compares bench picks in champion select, shows augment win rates and builds in game, reviews your decisions after the match; an in-game overlay powered by the ARAMGG Data API",
+ "ef": [
+  "ARAMGG Assistant for ARAM Mayhem (valkia/aramgg_client) is a free open-source (licence in repo) companion for League of Legends: A League of Legends desktop companion for comparing bench picks, checking Augment win rates and builds, and reviewing your match.",
+  "Features (per README): before a match — the Champions section with tiers, win rates, pick rates and builds (browsable offline once data is local); in champion select — compare your champion with every available bench option, recommendations are read-only and you control picks and swaps; in game — stats above each Augment card (supports three and four cards in on-screen order) and a side panel with other Augments and builds, plus an in-game quick guide; after the match — History with results, KDA, Augments and final items, and a last match review comparing advice with your actual choices; automatic detection of the running League client (LCU). Data: Tencent public stats for Chinese servers and ARAMGG aggregation, with local PaddleOCR recognition of card titles on your PC; an optional Live Match Advisor with a personal API key.",
+  "aramgg_client.Setup.0.2.30.exe (0.2.30, 144 MB, Windows 10/11 x64). The League of Legends client must be installed; no API key is needed to view stats or recognise Augments locally; English and Chinese UI."
+ ],
+ "eg": [
+  "Install aramgg_client.Setup.0.2.30.exe from the GitHub releases page (valkia/aramgg_client).",
+  "Start ARAMGG and the League of Legends client: the assistant detects it via LCU (if not, set the game directory in Settings).",
+  "Before a match browse the Champions section: tiers, win rates, pick rates and builds.",
+  "In champion select open the champion detail window and compare your pick with the available bench options.",
+  "In game read the stats above each Augment card and the side panel; enable automatic item configuration if you like.",
+  "After the match open History and the last match review to compare advice with your actual choices."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый x64",
+  "ram": "1 ГБ (рекомендуется 2 ГБ)",
+  "disk": "400 МБ свободного места",
+  "extra": "Установленный клиент League of Legends; права администратора для установки; интерфейс английский и китайский",
+  "cpuEn": "Any x86-64 compatible",
+  "ramEn": "1 GB (2 GB recommended)",
+  "diskEn": "400 MB free space",
+  "extraEn": "An installed League of Legends client; admin rights for installation; English and Chinese UI"
+ },
+ "shot": {"action": "keep"}
+},
+"926": {
+ "s": "Jev Chat Windows: помощник ответов рядом с окном чата — локальный OCR читает переписку на экране, модель оценивает намерение и эмоцию и предлагает 3 варианта ответа, которые вставляются в поле ввода одним кликом; отправка всегда вручную",
+ "f": [
+  "Jev Chat Windows (jev-chat/jev-chat-windows) — бесплатное приложение с открытым кодом (лицензия в репозитории, README на китайском): чат-помощник рядом с окном переписки. Локальный OCR читает диалог с экрана, ядро Jev определяет намерение и эмоцию собеседника и даёт три кандидата ответа, а вы вставляете понравившийся в поле ввода одним кликом. Программа никогда не нажимает «Отправить» за вас.",
+  "Как устроено (по README): это Windows-порт ядра Android-версии — сбор здесь заменён на снимок окна Windows и офлайн-OCR; репозиторий поддерживает только один конкретный тип окна чата, адаптация под другие окна авторами не поддерживается; нужны два API-ключа (один для оценки намерения, второй для черновика ответа), они вводятся в окне настроек при первом запуске и хранятся в пользовательских переменных среды Windows (реестр HKCU\\Environment) под именами JEV_API_KEY и LLM_API_KEY; остальные настройки лежат в config.json рядом с exe.",
+  "jev-chat-windows-v0.1.12.zip (0.1.12, 177 МБ, Windows 10 1903+ / 11 x64). Распакуйте весь архив в постоянную папку и запустите jev-chat-windows.exe — Python устанавливать не нужно; exe не подписан, SmartScreen предупредит: «Подробнее → Выполнить в любом случае»; интерфейс китайский."
+ ],
+ "g": [
+  "Скачайте jev-chat-windows-v0.1.12.zip со страницы релизов GitHub (jev-chat/jev-chat-windows) и распакуйте весь архив в постоянную папку.",
+  "Получите два API-ключа (для оценки намерения и для черновика ответа — по README проекта).",
+  "Запустите jev-chat-windows.exe; при предупреждении SmartScreen нажмите «Подробнее → Выполнить в любом случае».",
+  "В окне настроек первого запуска введите оба ключа — они сохранятся в переменных среды пользователя (JEV_API_KEY и LLM_API_KEY).",
+  "Откройте окно чата поддерживаемого типа и ведите переписку; помощник снимет экран, распознает текст и предложит три варианта ответа.",
+  "Выберите подходящий вариант — он вставится в поле ввода; нажмите «Отправить» сами."
+ ],
+ "es": "Jev Chat Windows: a reply assistant beside the chat window — local OCR reads the conversation on screen, a model judges intent and emotion and suggests 3 candidate replies that fill the input box in one click; sending is always manual",
+ "ef": [
+  "Jev Chat Windows (jev-chat/jev-chat-windows) is a free open-source (licence in repo, README in Chinese) app: a reply assistant hanging beside the chat window. Local OCR reads the conversation from the screen, the Jev kernel judges intent and emotion and offers three candidate replies, and you insert the one you like into the input box in one click. The program never presses Send for you.",
+  "How it works (per README): this is a Windows port of the Android kernel — capture is replaced by a Windows window screenshot plus offline OCR; the repository maintains only one specific type of chat window and the authors do not support adapting it to others; two API keys are needed (one for judging intent, one for drafting the reply), entered on the first-launch settings page and stored in Windows user environment variables (registry HKCU\\Environment) as JEV_API_KEY and LLM_API_KEY; other settings live in config.json next to the exe.",
+  "jev-chat-windows-v0.1.12.zip (0.1.12, 177 MB, Windows 10 1903+ / 11 x64). Unpack the whole archive into a permanent folder and run jev-chat-windows.exe — no Python installation needed; the exe is unsigned and SmartScreen will warn: More info, Run anyway; Chinese UI."
+ ],
+ "eg": [
+  "Download jev-chat-windows-v0.1.12.zip from the GitHub releases page (jev-chat/jev-chat-windows) and unpack the whole archive into a permanent folder.",
+  "Obtain two API keys (one for intent judging and one for drafting replies, per the project README).",
+  "Run jev-chat-windows.exe; on a SmartScreen warning click More info, Run anyway.",
+  "Enter both keys on the first-launch settings page: they are saved in user environment variables (JEV_API_KEY and LLM_API_KEY).",
+  "Open a supported chat window and chat as usual: the assistant captures the screen, reads the text and suggests three replies.",
+  "Pick a reply: it fills the input box; press Send yourself."
+ ],
+ "spec": {
+  "os": "Windows 10 1903+ / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый x64",
+  "ram": "2 ГБ (рекомендуется 4 ГБ)",
+  "disk": "1 ГБ свободного места",
+  "extra": "Два API-ключа (JEV_API_KEY и LLM_API_KEY); открытое окно чата поддерживаемого типа; интернет; интерфейс китайский",
+  "cpuEn": "Any x86-64 compatible",
+  "ramEn": "2 GB (4 GB recommended)",
+  "diskEn": "1 GB free space",
+  "extraEn": "Two API keys (JEV_API_KEY and LLM_API_KEY); an open chat window of the supported type; internet; Chinese UI"
+ },
+ "shot": {"action": "keep"}
+}
+}

@@ -1,0 +1,346 @@
+{
+"843": {
+ "s": "SoftGPU: программный и аппаратный 3D-драйвер для Windows 95/98/Me в виртуальных машинах — сборка из VMDisp9x, Mesa3D, WineD3D, OpenGlide, VMHAL9x и ICD-форка qemu-3dfx",
+ "f": [
+  "SoftGPU (JHRobotics/softgpu) — бесплатный проект с открытым кодом (лицензия в репозитории): «Software and hardware accelerated driver for Windows 9x VMs» — сборка из шести проектов: VMDisp9x, Mesa3D для 9x, WineD3D для 9x, OpenGlide, VMHAL9x и ICD-форк qemu-3dfx.",
+  "Что даёт: программное и аппаратно-ускоренное 3D в Windows 95/98/Me внутри виртуальной машины (Bochs, VirtualBox, QEMU, VMware, 86Box и подобных); это гостевые драйверы, а не программа для хоста.",
+  "softgpu-0.8.2025.53.zip (0.8.2025.53, 252 МБ — ставится в гостевую Windows 95/98/Me; хост — любая современная ОС). Требования: видеокарта ВМ с поддержкой Bochs VBE, VMware SVGA-II или минимум VESA VBE 2.0; перед установкой сделайте снапшот ВМ; интерфейс английский (README)."
+ ],
+ "g": [
+  "Скачайте softgpu-0.8.2025.53.zip со страницы релизов GitHub (JHRobotics/softgpu) и распакуйте на хосте.",
+  "Сделайте снапшот виртуальной машины с Windows 95/98/Me перед любыми изменениями.",
+  "Убедитесь, что видеокарта ВМ поддерживает Bochs VBE, VMware SVGA-II или VESA VBE 2.0.",
+  "Внутри гостевой Windows установите драйвер из архива по инструкции README (через «Установку оборудования» или диспетчер устройств).",
+  "Перезагрузите гостевую ОС, проверьте разрешение и 3D (DxDiag, тест Direct3D).",
+  "При проблемах откатитесь на снапшот ВМ; предпочитайте программный рендер, если аппаратный недоступен."
+ ],
+ "es": "SoftGPU: software and hardware accelerated 3D driver for Windows 95/98/Me virtual machines — a bundle of VMDisp9x, Mesa3D, WineD3D, OpenGlide, VMHAL9x and the qemu-3dfx ICD fork",
+ "ef": [
+  "SoftGPU (JHRobotics/softgpu) is a free open-source (licence in repo) project: Software and hardware accelerated driver for Windows 9x VMs — a bundle of six projects: VMDisp9x, Mesa3D for 9x, WineD3D for 9x, OpenGlide, VMHAL9x and the qemu-3dfx ICD fork.",
+  "What it gives you: software and hardware-accelerated 3D in Windows 95/98/Me inside a virtual machine (Bochs, VirtualBox, QEMU, VMware, 86Box and similar); these are guest drivers, not a host program.",
+  "softgpu-0.8.2025.53.zip (0.8.2025.53, 252 MB, installed into the guest Windows 95/98/Me; the host can be any modern OS). Requirements: a VM video adapter supporting Bochs VBE, VMware SVGA-II or at least VESA VBE 2.0; snapshot the VM before installing; English UI (README)."
+ ],
+ "eg": [
+  "Download softgpu-0.8.2025.53.zip from the GitHub releases page (JHRobotics/softgpu) and unpack it on the host.",
+  "Take a snapshot of the Windows 95/98/Me virtual machine before making any changes.",
+  "Make sure the VM video adapter supports Bochs VBE, VMware SVGA-II or VESA VBE 2.0.",
+  "Inside the guest Windows install the driver from the archive as described in the README (via Add Hardware or Device Manager).",
+  "Reboot the guest OS and check the resolution and 3D (DxDiag, Direct3D test).",
+  "If anything goes wrong revert to the VM snapshot; prefer software rendering when hardware acceleration is unavailable."
+ ],
+ "spec": {
+  "os": "Гостевая Windows 95/98/Me в ВМ (хост — любая современная ОС)",
+  "bit": "x86 (гостевая ОС)",
+  "cpu": "Любой x86-совместимый",
+  "ram": "32 МБ для гостевой ОС (рекомендуется 64 МБ и больше)",
+  "disk": "300 МБ в гостевой ВМ",
+  "extra": "Видеокарта ВМ: Bochs VBE, VMware SVGA-II или минимум VESA VBE 2.0; снапшот ВМ перед установкой; интерфейс английский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "32 MB for the guest OS (64 MB+ recommended)",
+  "diskEn": "300 MB in the guest VM",
+  "extraEn": "VM video adapter: Bochs VBE, VMware SVGA-II or at least VESA VBE 2.0; VM snapshot before installing; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"844": {
+ "s": "csvtotable: превращает CSV, TSV и Excel (.xlsx) в интерактивную HTML-таблицу — один нативный бинарник, автономный офлайн HTML, поиск, фильтры, сортировка, пагинация, экспорт в CSV/JSON, пять тем, свои CSS и JS",
+ "f": [
+  "csvtotable (vividvilla/csvtotable) — бесплатный инструмент с открытым кодом (лицензия в репозитории): «Convert CSV files into a searchable, sortable, and paginated HTML table» — один нативный бинарник со встроенными фронтенд-ассетами.",
+  "Возможности (по README): автономный офлайн HTML (данные, стили и скрипты встроены); gzip-архивы на входе; локальные файлы, URL, stdin, несколько файлов объединяются; автоопределение BOM/UTF-16, ключи --encoding, --delimiter, --quotechar; поиск, фильтры по колонкам с чипами, сортировка, пагинация, виртуальный скролл; копирование, экспорт CSV и JSON, печать, скрытие колонок; заголовок и описание Markdown или HTML; пять цветовых тем и --theme; свои CSS-переменные через --css; --js со своим скриптом и живым API таблицы.",
+  "csvtotable-3.2.0-win32-x64.zip (3.2.0, 6,11 МБ, Windows 10/11 x64 — один exe без установки). Права администратора не нужны, интернет не нужен; интерфейс сгенерированной таблицы английский."
+ ],
+ "g": [
+  "Скачайте csvtotable-3.2.0-win32-x64.zip со страницы релизов GitHub (vividvilla/csvtotable) и распакуйте.",
+  "Откройте терминал в папке с csvtotable.exe и выполните: csvtotable data.csv -o report.html.",
+  "Откройте report.html в браузере — таблица работает офлайн (данные и скрипты внутри).",
+  "Настройте разделитель, кодировку и объединение файлов: --delimiter, --encoding, --quotechar, несколько файлов в одной команде (по README).",
+  "Используйте поиск, фильтры по колонкам, сортировку и экспорт CSV/JSON прямо в таблице.",
+  "При желании выберите тему (--theme), добавьте свои CSS (--css) или скрипт (--js), задайте заголовок и описание (Markdown или HTML)."
+ ],
+ "es": "csvtotable: turns CSV, TSV and Excel (.xlsx) into an interactive HTML table — one native binary, self-contained offline HTML, search, filters, sorting, pagination, CSV/JSON export, five themes, custom CSS and JS",
+ "ef": [
+  "csvtotable (vividvilla/csvtotable) is a free open-source (licence in repo) tool: Convert CSV files into a searchable, sortable, and paginated HTML table — a single native binary with embedded frontend assets.",
+  "Features (per README): a self-contained offline HTML (data, styles and scripts inlined); gzip archives on input; local files, URLs, stdin, several files combined; BOM/UTF-16 auto-detection, --encoding, --delimiter, --quotechar flags; search, per-column filters with chips, sorting, pagination, virtual scrolling; copy, CSV and JSON export, print, column show/hide; Markdown or HTML title and description; five colour themes and --theme; custom CSS variables via --css; --js with your own script and a live table API.",
+  "csvtotable-3.2.0-win32-x64.zip (3.2.0, 6.11 MB, Windows 10/11 x64, single exe, no install). No admin rights, no internet needed; the generated table UI is English."
+ ],
+ "eg": [
+  "Download csvtotable-3.2.0-win32-x64.zip from the GitHub releases page (vividvilla/csvtotable) and unpack it.",
+  "Open a terminal in the csvtotable.exe folder and run: csvtotable data.csv -o report.html.",
+  "Open report.html in a browser: the table works offline (data and scripts are inside).",
+  "Set delimiter, encoding and file merging: --delimiter, --encoding, --quotechar, several files in one command (per README).",
+  "Use search, column filters, sorting and CSV/JSON export right in the table.",
+  "Optionally pick a theme (--theme), add your CSS (--css) or script (--js), and set the title and description (Markdown or HTML)."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "200 МБ (рекомендуется 512 МБ)",
+  "disk": "50 МБ + место под HTML-отчёты",
+  "extra": "Права администратора не нужны; интернет не нужен; Excel-файлы — в формате .xlsx; интерфейс сгенерированной таблицы английский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "200 MB (512 MB recommended)",
+  "diskEn": "50 MB + room for HTML reports",
+  "extraEn": "No admin rights; no internet needed; Excel input in .xlsx format; the generated table UI is English"
+ },
+ "shot": {"action": "keep"}
+},
+"845": {
+ "s": "DJV: бесплатный медиаплеер для профессионального просмотра изображений — воспроизведение EXR с высокой битностью в реальном времени, A/B-сравнение (шторка, наложение, разница), таймлайн OpenTimelineIO, цвет OpenColorIO",
+ "f": [
+  "DJV (grizzlypeak3d/DJV) — бесплатный медиаплеер с открытым кодом (BSD-3-Clause): «Free open source media player for professional image review» — для просмотра изображений и секвенций с высоким разрешением и битностью.",
+  "Возможности (по README): воспроизведение EXR в реальном времени с высокой битностью; A/B-сравнение — шторка, наложение, разница; таймлайн с OpenTimelineIO; управление цветом OpenColorIO; коммерческая DJV Studio добавляет воспроизведение H.264, HEVC, ProRes, AAC и вывод на видеооборудование Blackmagic Design; есть Python-пакет DJV-viewer на PyPI.",
+  "djv-3.8.0-windows-amd64.exe (3.8.0, 65,1 МБ, Windows 10/11 x64). Права администратора не нужны; для максимальной производительности нужна современная видеокарта; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте djv-3.8.0-windows-amd64.exe со страницы релизов GitHub (grizzlypeak3d/DJV).",
+  "Запустите приложение и откройте ваши EXR или секвенцию кадров (File → Open).",
+  "Настройте воспроизведение (кадры в секунду, диапазон) и проверьте качество изображения в реальном времени.",
+  "Используйте A/B-сравнение: шторка, наложение или разница (горячие клавиши — в README).",
+  "При необходимости загрузите таймлайн OpenTimelineIO и настройте цвет (OpenColorIO) в параметрах.",
+  "Для форматов H.264, HEVC, ProRes, AAC и вывода на Blackmagic Design используйте коммерческую DJV Studio."
+ ],
+ "es": "DJV: a free media player for professional image review — real-time high-bit-depth EXR playback, A/B comparison (wipe, overlay, difference), OpenTimelineIO timeline, OpenColorIO colour management",
+ "ef": [
+  "DJV (grizzlypeak3d/DJV) is a free open-source (BSD-3-Clause) media player: Free open source media player for professional image review — for viewing high-resolution, high-bit-depth images and sequences.",
+  "Features (per README): real-time high-bit-depth EXR playback; A/B comparison with wipe, overlay and difference; a timeline with OpenTimelineIO; OpenColorIO colour management; the commercial DJV Studio adds H.264, HEVC, ProRes and AAC playback and Blackmagic Design video output; a Python DJV-viewer package exists on PyPI.",
+  "djv-3.8.0-windows-amd64.exe (3.8.0, 65.1 MB, Windows 10/11 x64). No admin rights; a modern GPU is recommended for top performance; English UI."
+ ],
+ "eg": [
+  "Download djv-3.8.0-windows-amd64.exe from the GitHub releases page (grizzlypeak3d/DJV).",
+  "Launch the app and open your EXR files or an image sequence (File, Open).",
+  "Set playback (fps, range) and check the real-time image quality.",
+  "Use A/B comparison: wipe, overlay or difference (hotkeys are in the README).",
+  "Load an OpenTimelineIO timeline and configure colour (OpenColorIO) in the settings if needed.",
+  "For H.264, HEVC, ProRes, AAC and Blackmagic Design output use the commercial DJV Studio."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый (2+ ядра)",
+  "ram": "1 ГБ (рекомендуется 2 ГБ)",
+  "disk": "200 МБ свободного места",
+  "extra": "Современная видеокарта для воспроизведения EXR в реальном времени; права администратора не нужны; интерфейс английский",
+  "cpuEn": "Any x86-compatible (2+ cores)",
+  "ramEn": "1 GB (2 GB recommended)",
+  "diskEn": "200 MB free space",
+  "extraEn": "A modern GPU for real-time EXR playback; no admin rights; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"846": {
+ "s": "MPC-QT (Media Player Classic Qute Theater): Media Player Classic на Qt и libmpv — повторяет интерфейс и функции MPC-HC на движке libmpv вместо DirectShow; открытый код",
+ "f": [
+  "MPC-QT (mpc-qt/mpc-qt) — бесплатный медиаплеер с открытым кодом (лицензия в репозитории): «Media Player Classic Qute Theater» — MPC-HC, переписанный на Qt и libmpv.",
+  "Возможности (по README): воспроизводит большую часть интерфейса и функций MPC-HC, используя libmpv вместо DirectShow; список улучшений и отличий — в разделе README; галерея скриншотов на mpc-qt.github.io/gallery; переводы сообщества.",
+  "mpc-qt-win-x64-26.07-installer.exe (26.07, 119 МБ, Windows 10/11 x64). Права администратора нужны для установки; интернет не нужен; интерфейс многоязычный (по README)."
+ ],
+ "g": [
+  "Скачайте mpc-qt-win-x64-26.07-installer.exe со страницы релизов GitHub (mpc-qt/mpc-qt) и запустите установщик.",
+  "Завершите установку и запустите MPC-QT.",
+  "Настройте видео- и аудиовыход, горячие клавиши и поведение в разделах настроек (Style, Playlist и др.).",
+  "Откройте видеофайл (Ctrl+O) или перетащите его в окно.",
+  "При желании загрузите внешние субтитры (горячая клавиша по README) и синхронизируйте их.",
+  "Список отличий от MPC-HC смотрите в README; обновляйтесь вручную со страницы релизов."
+ ],
+ "es": "MPC-QT (Media Player Classic Qute Theater): Media Player Classic rebuilt on Qt and libmpv — reproduces the MPC-HC interface and features on libmpv instead of DirectShow; open source",
+ "ef": [
+  "MPC-QT (mpc-qt/mpc-qt) is a free open-source (licence in repo) media player: Media Player Classic Qute Theater — MPC-HC reimplemented with Qt and libmpv.",
+  "Features (per README): reproduces most of the MPC-HC interface and functionality using libmpv instead of DirectShow; the list of improvements and differences is in the README; screenshot gallery at mpc-qt.github.io/gallery; community translations.",
+  "mpc-qt-win-x64-26.07-installer.exe (26.07, 119 MB, Windows 10/11 x64). Admin rights are needed for installation; no internet needed; multilingual UI (per README)."
+ ],
+ "eg": [
+  "Download mpc-qt-win-x64-26.07-installer.exe from the GitHub releases page (mpc-qt/mpc-qt) and run the installer.",
+  "Finish the installation and launch MPC-QT.",
+  "Configure video and audio output, hotkeys and behaviour in the settings sections (Style, Playlist etc.).",
+  "Open a video file (Ctrl+O) or drag it into the window.",
+  "Optionally load external subtitles (hotkey per README) and sync them.",
+  "See the README for differences from MPC-HC; update manually from the releases page."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый (2+ ядра)",
+  "ram": "512 МБ (рекомендуется 1 ГБ)",
+  "disk": "200 МБ свободного места",
+  "extra": "Права администратора для установки; интернет не нужен; интерфейс многоязычный (по README)",
+  "cpuEn": "Any x86-compatible (2+ cores)",
+  "ramEn": "512 MB (1 GB recommended)",
+  "diskEn": "200 MB free space",
+  "extraEn": "Admin rights for installation; no internet needed; multilingual UI (per README)"
+ },
+ "shot": {"action": "keep"}
+},
+"847": {
+ "s": "QtPass: графический интерфейс для pass, стандартного Unix-менеджера паролей — хранилище GPG-зашифрованных файлов в дереве папок, синхронизация через git, профили, интеграция с браузерными расширениями",
+ "f": [
+  "QtPass (IJHack/QtPass) — бесплатный GUI с открытым кодом (лицензия в репозитории) для pass, стандартного Unix-менеджера паролей: работает на Windows, macOS и Linux.",
+  "Что нужно (по README): gpg и git; хранилище — GPG-зашифрованные файлы в дереве каталогов, синхронизация через git; настройки профилей; интеграция с браузерными расширениями; в репозитории бейджи REUSE и OpenSSF — лицензии уточняйте в репозитории.",
+  "qtpass-1.8.5.exe (1.8.5, 39,5 МБ, Windows 10/11 x64). Сделайте резервную копию вашего GPG-ключа — без него пароли не расшифровать; интерфейс многоязычный (по README)."
+ ],
+ "g": [
+  "Установите Gpg4win (gpg) и Git для Windows — они нужны QtPass для шифрования и синхронизации.",
+  "Скачайте qtpass-1.8.5.exe со страницы релизов GitHub (IJHack/QtPass) и установите.",
+  "При первом запуске выберите или создайте каталог хранилища паролей (.password-store) и укажите ваш GPG-ключ.",
+  "Сделайте резервную копию GPG-ключа (экспорт) — без него пароли не восстановить.",
+  "Добавляйте записи в QtPass (пароль, логин, URL, заметки); файлы шифруются GPG и лежат в дереве папок.",
+  "Для синхронизации настройте git-remote в настройках; для браузера подключите совместимое расширение (по README)."
+ ],
+ "es": "QtPass: a GUI for pass, the standard Unix password manager — a store of GPG-encrypted files in a directory tree, git sync, profiles, browser extension integration",
+ "ef": [
+  "QtPass (IJHack/QtPass) is a free open-source (licence in repo) GUI for pass, the standard Unix password manager: runs on Windows, macOS and Linux.",
+  "Requirements (per README): gpg and git; the store is GPG-encrypted files in a directory tree with git sync; profile settings; browser extension integration; the repo carries REUSE and OpenSSF badges — check the licence in the repository.",
+  "qtpass-1.8.5.exe (1.8.5, 39.5 MB, Windows 10/11 x64). Back up your GPG key — without it your passwords cannot be decrypted; multilingual UI (per README)."
+ ],
+ "eg": [
+  "Install Gpg4win (gpg) and Git for Windows: QtPass needs them for encryption and sync.",
+  "Download qtpass-1.8.5.exe from the GitHub releases page (IJHack/QtPass) and install it.",
+  "On first launch pick or create the password store folder (.password-store) and select your GPG key.",
+  "Back up your GPG key (export) — without it the passwords cannot be recovered.",
+  "Add entries in QtPass (password, login, URL, notes): files are GPG-encrypted and kept in a folder tree.",
+  "For sync configure a git remote in the settings; for the browser connect a compatible extension (per README)."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "200 МБ (рекомендуется 512 МБ)",
+  "disk": "150 МБ свободного места",
+  "extra": "Gpg4win (gpg) и Git для Windows; резервная копия GPG-ключа; права администратора для установки; интерфейс многоязычный",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "200 MB (512 MB recommended)",
+  "diskEn": "150 MB free space",
+  "extraEn": "Gpg4win (gpg) and Git for Windows; a GPG key backup; admin rights for installation; multilingual UI"
+ },
+ "shot": {"action": "keep"}
+},
+"848": {
+ "s": "Whale Girl: локальный AI-компаньон для WeChat, живущий на компьютере, — отвечает в групповых чатах, помнит разговоры, отправляет стикеры и голос, ведёт дневник, учится тому, чему его учат; установщик несёт Node.js, Python и Flutter",
+ "f": [
+  "Whale Girl (Banan1cee/whale_girl) — бесплатный проект с открытым кодом (лицензия в репозитории): локальный AI-компаньон для WeChat, который работает на вашем компьютере.",
+  "Возможности (по README): общается в групповых чатах, помнит разговоры, отправляет стикеры, голосовые сообщения и ежедневный дневник, усваивает знания, которым его учат, меняет внешность и характер; установщик включает Node.js, Python 3.12 и Flutter; Linux-версия в разработке (runtime supervisor, CLI whale-linux, Xvfb/systemd, Docker); README на нескольких языках, включая английский.",
+  "whale-girl-4.6.4-setup.exe (windows-v4.6.4, 109 МБ, Windows 10/11 x64). Нужен установленный WeChat и аккаунт; автоматизация WeChat может нарушать правила сервиса и грозить блокировкой аккаунта; интерфейс китайский; нужен доступ к выбранной ИИ-модели (по README)."
+ ],
+ "g": [
+  "Подготовьте отдельный аккаунт WeChat для компаньона и установите WeChat на ПК (основной аккаунт лучше не использовать).",
+  "Скачайте whale-girl-4.6.4-setup.exe со страницы релизов GitHub (Banan1cee/whale_girl) и запустите установку.",
+  "Установщик сам развернёт Node.js, Python 3.12 и Flutter — дождитесь завершения.",
+  "Запустите Whale Girl и пройдите первичную настройку: подключение к WeChat, выбор ИИ-модели и параметры характера (по README).",
+  "Зайдите в тестовый групповой чат — компаньон начнёт отвечать, запоминать разговоры и отправлять стикеры и голос.",
+  "Обучайте его и настраивайте внешность и характер; следите за правилами WeChat, чтобы не получить блокировку."
+ ],
+ "es": "Whale Girl: a local AI companion for WeChat that lives on your PC — replies in group chats, remembers conversations, sends stickers and voice, keeps a diary, learns what you teach it; the installer bundles Node.js, Python and Flutter",
+ "ef": [
+  "Whale Girl (Banan1cee/whale_girl) is a free open-source (licence in repo) project: a local AI companion for WeChat that runs on your computer.",
+  "Features (per README): chats in group chats, remembers conversations, sends stickers, voice messages and a daily diary, absorbs the knowledge taught to it, changes appearance and character; the installer bundles Node.js, Python 3.12 and Flutter; the Linux version is a work in progress (runtime supervisor, whale-linux CLI, Xvfb/systemd, Docker); the README comes in several languages including English.",
+  "whale-girl-4.6.4-setup.exe (windows-v4.6.4, 109 MB, Windows 10/11 x64). Requires an installed WeChat and an account; WeChat automation may break the service terms and risk an account ban; Chinese UI; access to a chosen AI model is required (per README)."
+ ],
+ "eg": [
+  "Prepare a separate WeChat account for the companion and install WeChat on the PC (do not use your main account).",
+  "Download whale-girl-4.6.4-setup.exe from the GitHub releases page (Banan1cee/whale_girl) and run the installer.",
+  "The installer deploys Node.js, Python 3.12 and Flutter by itself: wait for it to finish.",
+  "Launch Whale Girl and complete the initial setup: WeChat connection, AI model choice and character options (per README).",
+  "Join a test group chat: the companion starts replying, remembering conversations and sending stickers and voice.",
+  "Teach it and tune its appearance and character; mind the WeChat rules to avoid a ban."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый (2+ ядра)",
+  "ram": "2 ГБ (рекомендуется 4 ГБ)",
+  "disk": "1 ГБ (Node.js, Python 3.12, Flutter)",
+  "extra": "Установленный WeChat и аккаунт; доступ к ИИ-модели (по README); риск блокировки аккаунта при автоматизации; интерфейс китайский",
+  "cpuEn": "Any x86-compatible (2+ cores)",
+  "ramEn": "2 GB (4 GB recommended)",
+  "diskEn": "1 GB (Node.js, Python 3.12, Flutter)",
+  "extraEn": "Installed WeChat and an account; access to an AI model (per README); account ban risk from automation; Chinese UI"
+ },
+ "shot": {"action": "keep"}
+},
+"849": {
+ "s": "Transparent Twitch Chat Overlay: прозрачный оверлей чата Twitch поверх оконной или безрамочной игры — для стримеров с одним монитором; установщик ставит WebView2, вход в аккаунт не нужен",
+ "f": [
+  "Transparent Twitch Chat Overlay (baffler/Transparent-Twitch-Chat-Overlay) — бесплатное приложение с открытым кодом (лицензия в репозитории) для Windows: показывает чат Twitch поверх игры в оконном или безрамочном режиме.",
+  "Возможности (по README и вики): оверлей прозрачного чата для стримеров с одним монитором; установщик ставит WebView2 Runtime; при первом запуске возможен запрос SmartScreen; вход не нужен — при первом запуске спрашивает имя канала; меню слева сверху: настройки, масштаб, виджеты, «How to Use».",
+  "TransparentTwitchChat-win-Setup.exe (1.2.0, 84,8 МБ, Windows 10/11 x64). Права администратора нужны для установки; интернет нужен для загрузки чата; вики объясняет добавление разных типов чатов (Twitch, YouTube); интерфейс английский."
+ ],
+ "g": [
+  "Скачайте TransparentTwitchChat-win-Setup.exe со страницы релизов GitHub (baffler/Transparent-Twitch-Chat-Overlay) и запустите.",
+  "Пройдите установщик; при предупреждении SmartScreen выберите «Подробнее → Выполнить в любом случае».",
+  "Запустите приложение и введите имя канала Twitch (логин не нужен).",
+  "Перетащите окно чата на нужное место поверх игры; размер и прозрачность настраиваются в меню слева сверху.",
+  "В меню откройте Settings, Zoom, Widgets или How to Use, чтобы настроить шрифт, прозрачность и виджеты.",
+  "Для других источников (YouTube и др.) следуйте вики: добавление чатов разных типов описано в How to Use."
+ ],
+ "es": "Transparent Twitch Chat Overlay: a transparent Twitch chat overlay on top of a windowed or borderless game — for single-monitor streamers; the installer adds WebView2, no login needed",
+ "ef": [
+  "Transparent Twitch Chat Overlay (baffler/Transparent-Twitch-Chat-Overlay) is a free open-source (licence in repo) Windows app: it shows Twitch chat on top of a windowed or borderless game.",
+  "Features (per README and wiki): a transparent chat overlay for single-monitor streamers; the installer installs the WebView2 Runtime; SmartScreen may warn on first launch; no login is needed — it asks for the channel name on first run; the top-left menu has settings, zoom, widgets and How to Use.",
+  "TransparentTwitchChat-win-Setup.exe (1.2.0, 84.8 MB, Windows 10/11 x64). Admin rights are needed for installation; internet is needed to load the chat; the wiki explains adding different chat types (Twitch, YouTube); English UI."
+ ],
+ "eg": [
+  "Download TransparentTwitchChat-win-Setup.exe from the GitHub releases page (baffler/Transparent-Twitch-Chat-Overlay) and run it.",
+  "Complete the installer; if SmartScreen warns, choose More info, Run anyway.",
+  "Launch the app and type your Twitch channel name (no login needed).",
+  "Drag the chat window over the game where you want it; size and transparency are set in the top-left menu.",
+  "Open Settings, Zoom, Widgets or How to Use from the menu to tune font, transparency and widgets.",
+  "For other sources (YouTube etc.) follow the wiki: adding chat types is described in How to Use."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (рекомендуется 512 МБ)",
+  "disk": "300 МБ (с WebView2)",
+  "extra": "WebView2 Runtime (ставит установщик); интернет для чата; права администратора для установки; интерфейс английский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (512 MB recommended)",
+  "diskEn": "300 MB (with WebView2)",
+  "extraEn": "WebView2 Runtime (installed by the setup); internet for the chat; admin rights for installation; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"850": {
+ "s": "VILauncher: бесплатный лаунчер для мультиплеера, модов и сообществ GTA VI — единый список серверов, проверки совместимости сборки и клиентов, разбор ошибок подключения, свой сервер; файлы игры не входят",
+ "f": [
+  "VILauncher (dazacode/vilauncher) — бесплатный лаунчер с открытым кодом (лицензия в репозитории) для Windows, macOS и Linux: мультиплеер, моды и community-сборки GTA VI. Файлы игры не поставляются и не скачиваются; проект не связан с Rockstar и Take-Two (LEGAL.md).",
+  "Возможности (по README): вкладка Multiplayer объединяет публичные списки серверов VI-MP, FasterMP, AmericasM, GotTwoApples, LeonidaMP (поиск, число игроков, официальные и закрытые); подключение с выбранной сборкой: проверки соединения, сборки, клиента, версии и конфликтов модов, установка недостающего; после закрытия игры читает логи клиента и объясняет причину (неверная версия, сервер полон, бан, пароль, аккаунт, таймаут, краш); запуск своего сервера (VI-MP, FasterMP, AmericasM): порты, проверка фаервола, лог сервера; приватность: имя выбирается или случайное, никогда не берётся из имени ПК или пользователя Windows, статус Discord/Steam и загрузка логов выключены по умолчанию.",
+  "VILauncher_2.5.5_x64-setup.exe (2.5.5, 41 МБ, Windows 10/11 x64). Требуется установленная GTA VI; права администратора нужны для установки; интернет обязателен; интерфейс английский (по README)."
+ ],
+ "g": [
+  "Скачайте VILauncher_2.5.5_x64-setup.exe со страницы релизов GitHub (dazacode/vilauncher) и установите.",
+  "Запустите лаунчер; убедитесь, что GTA VI установлена (файлы игры не входят).",
+  "Откройте вкладку Multiplayer и найдите сервер: фильтры по имени, игрокам, официальным или закрытым.",
+  "Выберите сервер и свою сборку — лаунчер проверит соединение, клиент, версии и конфликты модов и поставит недостающее.",
+  "Подключитесь; если игра закрылась, лаунчер прочитает логи клиента и объяснит причину ошибки.",
+  "Для своего сервера (VI-MP, FasterMP, AmericasM) настройте порты и проверьте фаервол; по умолчанию сервер приватный и не попадает в публичные списки."
+ ],
+ "es": "VILauncher: a free launcher for GTA VI multiplayer, mods and community builds — one server list, build and client compatibility checks, connection error explanations, your own server; game files not included",
+ "ef": [
+  "VILauncher (dazacode/vilauncher) is a free open-source (licence in repo) launcher for Windows, macOS and Linux: GTA VI multiplayer, mods and community builds. Game files are neither shipped nor downloaded; the project is not affiliated with Rockstar or Take-Two (LEGAL.md).",
+  "Features (per README): the Multiplayer tab unifies the public server lists of VI-MP, FasterMP, AmericasM, GotTwoApples and LeonidaMP (search, player counts, official and locked); joining with a selected build checks the connection, build, client, version and mod conflicts and installs what is missing; after the game closes it reads client logs and explains the failure (wrong version, server full, ban, password, account, timeout, crash); hosting your own server (VI-MP, FasterMP, AmericasM): ports, firewall check, server log; privacy: the name is chosen or random, never taken from the PC or Windows user name, Discord/Steam status and log uploads are off by default.",
+  "VILauncher_2.5.5_x64-setup.exe (2.5.5, 41 MB, Windows 10/11 x64). GTA VI must be installed; admin rights are needed for installation; internet is mandatory; English UI (per README)."
+ ],
+ "eg": [
+  "Download VILauncher_2.5.5_x64-setup.exe from the GitHub releases page (dazacode/vilauncher) and install it.",
+  "Launch the launcher; make sure GTA VI is installed (game files are not included).",
+  "Open the Multiplayer tab and find a server: filters by name, players, official or locked.",
+  "Pick a server and your build: the launcher checks the connection, client, versions and mod conflicts and installs what is missing.",
+  "Connect; if the game closed, the launcher reads the client logs and explains the error.",
+  "For your own server (VI-MP, FasterMP, AmericasM) configure ports and check the firewall; by default it is private and not listed publicly."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый (2+ ядра)",
+  "ram": "4 ГБ (рекомендуется 8 ГБ)",
+  "disk": "300 МБ (плюс место под GTA VI)",
+  "extra": "Установленная GTA VI; интернет; права администратора для установки; интерфейс английский",
+  "cpuEn": "Any x86-compatible (2+ cores)",
+  "ramEn": "4 GB (8 GB recommended)",
+  "diskEn": "300 MB (plus room for GTA VI)",
+  "extraEn": "Installed GTA VI; internet; admin rights for installation; English UI"
+ },
+ "shot": {"action": "keep"}
+}
+}

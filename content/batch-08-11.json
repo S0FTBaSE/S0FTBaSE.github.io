@@ -1,0 +1,346 @@
+{
+"851": {
+ "s": "OpenHantek6022: бесплатное ПО для осциллографов Hantek DSO6022BE/BL и совместимых (Voltcraft, Darkwire, Protek, Acetech) — осциллограф, спектр, измерения, генератор; Windows-архив MSVC x64 (распаковать и запустить)",
+ "f": [
+  "OpenHantek6022 (OpenHantek/OpenHantek6022) — бесплатное ПО с открытым кодом (лицензия в репозитории) для USB-осциллографов Hantek DSO6022BE/BL и совместимых моделей (Voltcraft, Darkwire, Protek, Acetech); предшественник openhantek больше не поддерживается.",
+  "Возможности: режимы осциллографа, спектра и измерений, управление генератором (по README и вики); в релизах сборки для Linux Ubuntu, macOS и Windows (*_msvc_x64.zip и *_mingw_x64.zip); архив для Windows самодостаточный — распаковать и запустить OpenHantek.exe; сборка MinGW дополнительно несёт файлы драйвера WinUSB (папка driver/) и логический анализатор через sigrok/PulseView.",
+  "openhantek_3.4.1-rc2_msvc_x64.zip (3.4.1-rc2, 33 МБ, Windows 10/11 x64). Сборка для Windows в основном не тестировалась; на некоторых системах с MinGW-бинарником возможны проблемы с отображением; это кандидат в релизы (rc); интерфейс английский."
+ ],
+ "g": [
+  "Скачайте openhantek_3.4.1-rc2_msvc_x64.zip со страницы релизов GitHub (OpenHantek/OpenHantek6022) и распакуйте в отдельную папку.",
+  "Подключите осциллограф Hantek DSO6022BE/BL (или совместимый) к USB-порту.",
+  "Запустите OpenHantek.exe; если устройство не найдено — установите драйвер WinUSB (Zadig или файлы из папки driver/ в MinGW-сборке).",
+  "Выберите режим (осциллограф, спектр, генератор), настройте канал, развёртку и синхронизацию.",
+  "Пользуйтесь измерениями и сохранением сигнала; для логического анализатора подключите sigrok/PulseView (по README).",
+  "Проверяйте обновления на странице релизов — сборка для Windows тестируется ограниченно."
+ ],
+ "es": "OpenHantek6022: free software for Hantek DSO6022BE/BL and compatible scopes (Voltcraft, Darkwire, Protek, Acetech) — scope, spectrum, measurements, generator; Windows MSVC x64 archive (unpack and run)",
+ "ef": [
+  "OpenHantek6022 (OpenHantek/OpenHantek6022) is free open-source (licence in repo) software for Hantek DSO6022BE/BL USB oscilloscopes and compatible models (Voltcraft, Darkwire, Protek, Acetech); the predecessor openhantek is unmaintained.",
+  "Features: scope, spectrum and measurements modes, generator control (per README and wiki); releases for Linux Ubuntu, macOS and Windows (*_msvc_x64.zip and *_mingw_x64.zip); the Windows archive is self-contained — unzip and start OpenHantek.exe; the MinGW build also ships WinUSB driver files (driver/ folder) and the logic analyzer part via sigrok/PulseView.",
+  "openhantek_3.4.1-rc2_msvc_x64.zip (3.4.1-rc2, 33 MB, Windows 10/11 x64). The Windows build is mostly untested; some Windows systems show display issues with the MinGW binary; this is a release candidate (rc); English UI."
+ ],
+ "eg": [
+  "Download openhantek_3.4.1-rc2_msvc_x64.zip from the GitHub releases page (OpenHantek/OpenHantek6022) and unpack it into a separate folder.",
+  "Connect the Hantek DSO6022BE/BL scope (or a compatible one) to a USB port.",
+  "Run OpenHantek.exe; if the device is not found, install the WinUSB driver (Zadig or the driver/ files from the MinGW build).",
+  "Pick a mode (scope, spectrum, generator) and set the channel, time base and trigger.",
+  "Use measurements and signal saving; for the logic analyzer connect sigrok/PulseView (per README).",
+  "Check for updates on the releases page: the Windows build is tested only lightly."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также Linux, macOS в релизах)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (рекомендуется 512 МБ)",
+  "disk": "100 МБ свободного места",
+  "extra": "Осциллограф Hantek DSO6022BE/BL или совместимый; драйвер WinUSB (Zadig или папка driver в MinGW-сборке); права администратора не нужны; интерфейс английский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (512 MB recommended)",
+  "diskEn": "100 MB free space",
+  "extraEn": "Hantek DSO6022BE/BL or a compatible scope; WinUSB driver (Zadig or the driver folder in the MinGW build); no admin rights; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"852": {
+ "s": "USBPcap: перехват USB-трафика в Windows — драйвер-фильтр и консоль USBPcapCMD.exe, пишущие pcap для Wireshark; входит в установщик Wireshark как опция",
+ "f": [
+  "USBPcap (desowin/usbpcap) — бесплатный инструмент с открытым кодом (лицензия в репозитории): «USB packet capture for Windows» — драйвер-фильтр и консольная утилита USBPcapCMD.exe для перехвата USB-пакетов.",
+  "Возможности: запись трафика в pcap для анализа в Wireshark; входит в установщик Wireshark как опциональный компонент; захват на интерфейсах USBPcap1, USBPcap2 и т.д.; нужны права администратора для установки драйвера.",
+  "USBPcapSetup-1.5.4.0.exe (1.5.4.0, 190 КБ, Windows 10/11 x64). Установка драйвера в стек USB может вызвать проблемы с USB-устройствами — будьте осторожны; в дампах могут оказаться чувствительные данные; USBPcapCMD консольный, интерфейс английский."
+ ],
+ "g": [
+  "Скачайте USBPcapSetup-1.5.4.0.exe со страницы релизов GitHub (desowin/usbpcap) или отметьте USBPcap в установщике Wireshark.",
+  "Установите драйвер от имени администратора и при необходимости перезагрузите систему.",
+  "Подключите устройство и запустите Wireshark — интерфейсы USBPcap1, USBPcap2 и т.д. появятся в списке.",
+  "Начните захват на нужном интерфейсе или выполните USBPcapCMD.exe с параметрами из справки (-h).",
+  "Остановите запись и сохраните pcap; анализируйте USB-пакеты в Wireshark.",
+  "Помните: перехват может содержать чувствительные данные; при проблемах с USB удалите фильтр через диспетчер устройств или установщик."
+ ],
+ "es": "USBPcap: USB traffic capture for Windows — a filter driver and the USBPcapCMD.exe console tool writing pcap for Wireshark; included as an option in the Wireshark installer",
+ "ef": [
+  "USBPcap (desowin/usbpcap) is a free open-source (licence in repo) tool: USB packet capture for Windows — a filter driver and the USBPcapCMD.exe console utility for capturing USB packets.",
+  "Features: records traffic into pcap for analysis in Wireshark; included in the Wireshark installer as an optional component; capture on USBPcap1, USBPcap2 etc. interfaces; admin rights are needed to install the driver.",
+  "USBPcapSetup-1.5.4.0.exe (1.5.4.0, 190 KB, Windows 10/11 x64). Changing the USB stack can cause issues with USB devices, so be careful; captures may contain sensitive data; USBPcapCMD is a console tool with an English interface."
+ ],
+ "eg": [
+  "Download USBPcapSetup-1.5.4.0.exe from the GitHub releases page (desowin/usbpcap) or tick USBPcap in the Wireshark installer.",
+  "Install the driver as administrator and reboot if needed.",
+  "Plug in the device and start Wireshark: USBPcap1, USBPcap2 etc. appear in the interface list.",
+  "Start capturing on the right interface or run USBPcapCMD.exe with the options from its help (-h).",
+  "Stop the capture and save the pcap; analyse the USB packets in Wireshark.",
+  "Remember: captures may contain sensitive data; if USB devices misbehave remove the filter via Device Manager or the installer."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ (рекомендуется 128 МБ)",
+  "disk": "10 МБ свободного места",
+  "extra": "Права администратора для установки драйвера; Wireshark для анализа; USB-устройство для теста; интерфейс консольный, английский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB (128 MB recommended)",
+  "diskEn": "10 MB free space",
+  "extraEn": "Admin rights to install the driver; Wireshark for analysis; a USB device to test; console UI, English"
+ },
+ "shot": {"action": "keep"}
+},
+"853": {
+ "s": "Skykeep: iPhone iCloud на Windows, Linux и Android — Apple Notes, Reminders, Calendar, Contacts, iCloud Drive и Photos как нативные приложения на устройстве с двусторонней синхронизацией с iPhone",
+ "f": [
+  "Skykeep (YashwanthKamireddi/Skykeep) — бесплатное приложение с открытым кодом (лицензия в репозитории): «iPhone iCloud on Windows, Linux and Android» — заметки, напоминания, календарь, контакты, диск и фото iCloud как нативные приложения с двусторонней синхронизацией с iPhone.",
+  "Возможности (по README): шесть приложений с собственным окном и иконкой; чтение локальной библиотеки (мгновенно и офлайн); Notes: папки, теги, чек-листы, таблицы, картинки, заблокированные заметки; Reminders: списки, разделы, подзадачи, флаги, теги, умные списки; Calendar: от дня до года, напоминания, CalDAV-аккаунты; Contacts; Drive; Photos; README на английском, испанском, немецком, упрощённом и традиционном китайском.",
+  "Skykeep-windows-x64-setup.exe (0.4.0, 14,8 МБ, Windows 10/11 x64). Нужны Apple ID и двухфакторная аутентификация или пароль приложения; проект молодой (0.4.0) — делайте резервные копии; интерфейс многоязычный (по README)."
+ ],
+ "g": [
+  "Скачайте Skykeep-windows-x64-setup.exe со страницы релизов GitHub (YashwanthKamireddi/Skykeep) и установите.",
+  "Запустите приложение и войдите по Apple ID (нужны 2FA или пароль приложения; по README).",
+  "Дождитесь первичной синхронизации Notes, Reminders, Calendar, Contacts, Drive и Photos.",
+  "Откройте нужное приложение (у каждого своё окно и иконка) — данные читаются из локальной библиотеки мгновенно.",
+  "Создавайте заметки, напоминания и события; изменения синхронизируются с iPhone в обе стороны.",
+  "Для CalDAV-аккаунтов добавьте их в Calendar; делайте резервные копии, проект молодой."
+ ],
+ "es": "Skykeep: iPhone iCloud on Windows, Linux and Android — Apple Notes, Reminders, Calendar, Contacts, iCloud Drive and Photos as native on-device apps with two-way sync to iPhone",
+ "ef": [
+  "Skykeep (YashwanthKamireddi/Skykeep) is a free open-source (licence in repo) app: iPhone iCloud on Windows, Linux and Android — Notes, Reminders, Calendar, Contacts, Drive and Photos as native on-device apps with two-way sync to the iPhone.",
+  "Features (per README): six apps, each with its own window and launcher icon; reads the local library (instant, offline); Notes: folders, tags, checklists, tables, pictures, locked notes; Reminders: lists, sections, subtasks, flags, tags, smart lists; Calendar: day to year views, reminders, CalDAV accounts; Contacts; Drive; Photos; README in English, Spanish, German, Simplified and Traditional Chinese.",
+  "Skykeep-windows-x64-setup.exe (0.4.0, 14.8 MB, Windows 10/11 x64). An Apple ID with two-factor authentication or an app-specific password is required; the project is young (0.4.0), so keep backups; multilingual UI (per README)."
+ ],
+ "eg": [
+  "Download Skykeep-windows-x64-setup.exe from the GitHub releases page (YashwanthKamireddi/Skykeep) and install it.",
+  "Launch the app and sign in with your Apple ID (2FA or an app-specific password is needed; per README).",
+  "Wait for the first sync of Notes, Reminders, Calendar, Contacts, Drive and Photos.",
+  "Open the app you need (each has its own window and icon): data is read from the local library instantly.",
+  "Create notes, reminders and events; changes sync both ways with the iPhone.",
+  "Add CalDAV accounts in Calendar if needed; keep backups, the project is young."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также Linux, Android)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "512 МБ (рекомендуется 1 ГБ)",
+  "disk": "300 МБ + место под кэш",
+  "extra": "Apple ID с 2FA или паролем приложения; интернет; права администратора не нужны; интерфейс многоязычный (по README)",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "512 MB (1 GB recommended)",
+  "diskEn": "300 MB + room for cache",
+  "extraEn": "Apple ID with 2FA or an app-specific password; internet; no admin rights; multilingual UI (per README)"
+ },
+ "shot": {"action": "keep"}
+},
+"854": {
+ "s": "Cultivation: игровой лаунчер для подключения к приватным серверам аниме-игры Grasscutters — патчинг клиента, загрузка, настройка, устранение неполадок, темы оформления; файлы игры не входят",
+ "f": [
+  "Cultivation (Grasscutters/Cultivation) — бесплатный лаунчер с открытым кодом (лицензия в репозитории) от проекта Grasscutters: «A game launcher designed to easily proxy traffic from an anime game to private servers» — проксирует трафик аниме-игры на приватные серверы.",
+  "Возможности (по README): разделы Client Patching Notice, Download, Setup, Troubleshooting, Theming и quick-start для разработчиков; профили и подключение к серверам (по README); README на английском, китайском и японском языках.",
+  "Cultivation_1.7.2_x64_en-US.msi (1.7.2, 9,07 МБ, Windows 10/11 x64). Нужна установленная игра; использование приватных серверов может нарушать условия обслуживания игры — учитывайте риски; права администратора для установки; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте Cultivation_1.7.2_x64_en-US.msi со страницы релизов GitHub (Grasscutters/Cultivation) и установите.",
+  "Убедитесь, что аниме-игра установлена и работает локально (файлы игры в лаунчер не входят).",
+  "Запустите Cultivation и прочитайте раздел Client Patching Notice в настройках и справке.",
+  "Укажите путь к установленной игре и настройте профиль сервера по разделам Setup и Download.",
+  "Запустите игру через лаунчер; при проблемах следуйте разделу Troubleshooting.",
+  "При желании смените тему оформления (Theming); помните о рисках нарушения условий обслуживания игры."
+ ],
+ "es": "Cultivation: a game launcher for connecting an anime game to Grasscutters private servers — client patching, download, setup, troubleshooting, theming; game files not included",
+ "ef": [
+  "Cultivation (Grasscutters/Cultivation) is a free open-source (licence in repo) launcher by the Grasscutters project: A game launcher designed to easily proxy traffic from an anime game to private servers.",
+  "Features (per README): Client Patching Notice, Download, Setup, Troubleshooting, Theming sections and a developer quick-start; profiles and server connection (per README); README in English, Chinese and Japanese.",
+  "Cultivation_1.7.2_x64_en-US.msi (1.7.2, 9.07 MB, Windows 10/11 x64). The game must be installed; private servers may violate the game terms of service, so consider the risks; admin rights are needed for installation; English UI."
+ ],
+ "eg": [
+  "Download Cultivation_1.7.2_x64_en-US.msi from the GitHub releases page (Grasscutters/Cultivation) and install it.",
+  "Make sure the anime game is installed and runs locally (game files are not included in the launcher).",
+  "Launch Cultivation and read the Client Patching Notice in the settings and help.",
+  "Point it to the installed game and configure a server profile following the Setup and Download sections.",
+  "Start the game through the launcher; if something fails follow the Troubleshooting section.",
+  "Optionally change the theme (Theming); keep in mind the risk of violating the game terms of service."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "512 МБ (рекомендуется 1 ГБ)",
+  "disk": "100 МБ + место под игру",
+  "extra": "Установленная аниме-игра; интернет; права администратора для установки; интерфейс английский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "512 MB (1 GB recommended)",
+  "diskEn": "100 MB + room for the game",
+  "extraEn": "Installed anime game; internet; admin rights for installation; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"855": {
+ "s": "SimpleBLE: всё-в-одном Bluetooth Low Energy библиотека для macOS, iOS, Windows, Linux и Android — C API (заголовки, DLL/lib, примеры) и обёртка для Delphi; для разработчиков, не приложение",
+ "f": [
+  "SimpleBLE (simpleble/simpleble) — бесплатная библиотека с открытым кодом (лицензия в репозитории; SPDX там указан как NOASSERTION): «SimpleBLE — the all-in-one Bluetooth library for MacOS, iOS, Windows, Linux and Android».",
+  "Что внутри (по README и релизам): C API — заголовки, dll/lib и примеры; обёртка simpledelphible-lib-win32.zip для Delphi; для работы нужен BLE-адаптер и служба Bluetooth (в Windows — через WinRT).",
+  "libsimplecble_windows-x64.zip (1.5.1, 8,28 МБ, Windows 10/11 x64). Это архив для разработчиков (C-библиотека), а не готовая программа; права администратора и интернет не нужны; документация и примеры — в репозитории."
+ ],
+ "g": [
+  "Скачайте libsimplecble_windows-x64.zip со страницы релизов GitHub (simpleble/simpleble) и распакуйте.",
+  "Подключите BLE-адаптер и убедитесь, что служба Bluetooth в Windows запущена.",
+  "Подключите заголовки и библиотеку к своему C/C++ проекту (по примерам из репозитория).",
+  "Напишите код сканирования периферийных устройств, подключения, чтения и записи характеристик, уведомлений.",
+  "Для Delphi возьмите simpledelphible-lib-win32.zip из того же релиза.",
+  "Сверяйтесь с документацией и примерами репозитория; лицензия — в репозитории."
+ ],
+ "es": "SimpleBLE: the all-in-one Bluetooth Low Energy library for macOS, iOS, Windows, Linux and Android — C API (headers, DLL/lib, examples) and a Delphi wrapper; for developers, not an app",
+ "ef": [
+  "SimpleBLE (simpleble/simpleble) is a free open-source library (licence in the repository; its SPDX is listed as NOASSERTION): SimpleBLE — the all-in-one Bluetooth library for MacOS, iOS, Windows, Linux and Android.",
+  "What is inside (per README and releases): the C API — headers, dll/lib and examples; a Delphi wrapper in simpledelphible-lib-win32.zip; a BLE adapter and the Bluetooth service are required (WinRT on Windows).",
+  "libsimplecble_windows-x64.zip (1.5.1, 8.28 MB, Windows 10/11 x64). This is a developer archive (a C library), not an app; no admin rights and no internet needed; docs and examples are in the repository."
+ ],
+ "eg": [
+  "Download libsimplecble_windows-x64.zip from the GitHub releases page (simpleble/simpleble) and unpack it.",
+  "Plug in a BLE adapter and make sure the Bluetooth service is running in Windows.",
+  "Add the headers and library to your C/C++ project (see the examples in the repository).",
+  "Write code to scan for peripherals, connect, read and write characteristics and subscribe to notifications.",
+  "For Delphi take simpledelphible-lib-win32.zip from the same release.",
+  "Refer to the repository documentation and examples; the licence is in the repository."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также macOS, iOS, Linux, Android)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ свободной памяти",
+  "disk": "20 МБ свободного места",
+  "extra": "BLE-адаптер и служба Bluetooth; компилятор C/C++ или Delphi для использования библиотеки; интерфейс — API",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB of free memory",
+  "diskEn": "20 MB free space",
+  "extraEn": "BLE adapter and Bluetooth service; a C/C++ or Delphi compiler to use the library; interface is the API"
+ },
+ "shot": {"action": "keep"}
+},
+"856": {
+ "s": "Nota: бесплатная открытая DAW для macOS, Windows и Linux — запись группы, биты, живое выступление, микширование; без подписки, аккаунтов и ограничений; клипы сессий и модульные патчи-кабели",
+ "f": [
+  "Nota (nota-daw/nota) — бесплатная цифровая аудиостанция с открытым кодом (лицензия в репозитории) для macOS, Windows и Linux: записать группу, делать биты, выступать живьём и сводить миксы — без подписки, аккаунта и ограничений функций.",
+  "Возможности (по README): зачем Nota — запуск клипов и сцен сессии, при этом запись ложится на таймлайн Arrangement; модульность — патч-студия с кабелями (например, кик в компрессор на сайдчейн, модуляция фильтра); демонстрация версии 0.60 на YouTube.",
+  "Nota-Setup-0.64.1-x64.exe (0.64.1, 52,9 МБ, Windows 10/11 x64). Права администратора для установки; для низкой задержки желателен ASIO-аудиоинтерфейс; проект молодой (0.64.x) — сохраняйте проекты; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте Nota-Setup-0.64.1-x64.exe со страницы релизов GitHub (nota-daw/nota) и установите.",
+  "Запустите Nota и в настройках аудио выберите ASIO-драйвер вашего интерфейса.",
+  "Создайте проект: добавьте аудиодорожки и MIDI-треки.",
+  "Записывайте звук и пишите биты на таймлайне Arrangement; для идей используйте клипы и сцены сессии.",
+  "Откройте патч-студию и соедините кабели модулей (например, кик в сайдчейн компрессора, модуляцию фильтра).",
+  "Сохраняйте проект и экспортируйте микс; список возможностей смотрите в README и демо 0.60 на YouTube."
+ ],
+ "es": "Nota: a free open-source DAW for macOS, Windows and Linux — record a band, build beats, perform live, mix; no subscription, account or feature limits; session clips and modular patch cables",
+ "ef": [
+  "Nota (nota-daw/nota) is a free open-source (licence in repo) digital audio workstation for macOS, Windows and Linux: record a band, build beats, perform live and mix — with no subscription, no account and no feature limits.",
+  "Features (per README): why Nota — session clip and scene launching while recording lands on the Arrangement timeline; modularity — a patch studio with cables (for example a kick into a compressor sidechain, filter modulation); a 0.60 showcase on YouTube.",
+  "Nota-Setup-0.64.1-x64.exe (0.64.1, 52.9 MB, Windows 10/11 x64). Admin rights are needed for installation; an ASIO audio interface is recommended for low latency; the project is young (0.64.x), so save your projects; English UI."
+ ],
+ "eg": [
+  "Download Nota-Setup-0.64.1-x64.exe from the GitHub releases page (nota-daw/nota) and install it.",
+  "Launch Nota and select your interface's ASIO driver in the audio settings.",
+  "Create a project: add audio tracks and MIDI tracks.",
+  "Record audio and build beats on the Arrangement timeline; use session clips and scenes for ideas.",
+  "Open the patch studio and connect module cables (for example a kick into a compressor sidechain, filter modulation).",
+  "Save the project and export the mix; see the README and the 0.60 YouTube demo for the feature list."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также macOS, Linux)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый (2+ ядра)",
+  "ram": "2 ГБ (рекомендуется 4 ГБ)",
+  "disk": "300 МБ + место под проекты",
+  "extra": "Аудиоинтерфейс (желательно ASIO); права администратора для установки; интерфейс английский",
+  "cpuEn": "Any x86-compatible (2+ cores)",
+  "ramEn": "2 GB (4 GB recommended)",
+  "diskEn": "300 MB + room for projects",
+  "extraEn": "Audio interface (ASIO preferred); admin rights for installation; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"857": {
+ "s": "PortProxyGUI: графический менеджер правил netsh interface portproxy (проброс TCP/IP-портов в Windows) — создание, редактирование и список правил; .NET 8; фаервол настраивается отдельно",
+ "f": [
+  "PortProxyGUI (zmjack/PortProxyGUI) — бесплатная утилита с открытым кодом (лицензия в репозитории): менеджер netsh interface portproxy — проброса TCP/IP-портов в Windows.",
+  "Возможности (по README): GUI для создания и редактирования правил и списка; состояние правил (локальный и удалённый адрес); программа не настраивает брандмауэр — настройте его вручную; сборки под .NET 8 и .NET 6 в релизах.",
+  "ppgui-net8-x64-1.4.2.zip (1.4.2, 2,15 МБ, Windows 10/11 x64; в релизе есть x86 и варианты под .NET 6). Нужен .NET 8.0 Runtime для сборки net8; права администратора для netsh; правила portproxy не сохраняются после перезагрузки — восстанавливайте их из программы (по README); интерфейс английский."
+ ],
+ "g": [
+  "Установите .NET 8.0 Runtime (для сборки net8) или возьмите вариант под .NET 6 из релиза.",
+  "Скачайте ppgui-net8-x64-1.4.2.zip со страницы релизов GitHub (zmjack/PortProxyGUI) и распакуйте.",
+  "Запустите PortProxyGUI от имени администратора (netsh требует прав).",
+  "Создайте правило: прослушиваемый адрес и порт, целевой адрес и порт; при необходимости включите правило.",
+  "Проверьте список правил; откройте порт в брандмауэре Windows вручную (программа его не настраивает).",
+  "После перезагрузки восстановите правила из программы; проверяйте результат командой netsh interface portproxy show all."
+ ],
+ "es": "PortProxyGUI: a GUI manager for netsh interface portproxy rules (TCP/IP port forwarding on Windows) — create, edit and list rules; .NET 8; firewall configured separately",
+ "ef": [
+  "PortProxyGUI (zmjack/PortProxyGUI) is a free open-source (licence in repo) tool: a manager for netsh interface portproxy — TCP/IP port forwarding on Windows.",
+  "Features (per README): a GUI to create and edit rules and view the list; rule state (local and remote address); the program does not configure the firewall, so do it manually; .NET 8 and .NET 6 builds in the releases.",
+  "ppgui-net8-x64-1.4.2.zip (1.4.2, 2.15 MB, Windows 10/11 x64; x86 and .NET 6 variants exist in the release). The .NET 8.0 Runtime is needed for the net8 build; admin rights for netsh; portproxy rules do not survive a reboot, so restore them from the program (per README); English UI."
+ ],
+ "eg": [
+  "Install the .NET 8.0 Runtime (for the net8 build) or take the .NET 6 variant from the release.",
+  "Download ppgui-net8-x64-1.4.2.zip from the GitHub releases page (zmjack/PortProxyGUI) and unpack it.",
+  "Run PortProxyGUI as administrator (netsh needs rights).",
+  "Create a rule: listen address and port, target address and port; enable the rule if needed.",
+  "Check the rule list; open the port in Windows Firewall manually (the program does not configure it).",
+  "After a reboot restore the rules from the program; verify with the command netsh interface portproxy show all."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; x86 и .NET 6 в релизе)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "100 МБ (рекомендуется 256 МБ)",
+  "disk": "50 МБ свободного места",
+  "extra": ".NET 8.0 Runtime (или сборка под .NET 6); права администратора для netsh; фаервол настраивается вручную; интерфейс английский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "100 MB (256 MB recommended)",
+  "diskEn": "50 MB free space",
+  "extraEn": ".NET 8.0 Runtime (or the .NET 6 build); admin rights for netsh; the firewall is configured manually; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"858": {
+ "s": "Steam Deck Tools: набор утилит для Windows на Steam Deck — управление вентилятором, оверлей производительности (FPS), управление питанием (TDP или частота обновления), Steam Controller для Game Pass; проект best-effort",
+ "f": [
+  "Steam Deck Tools (ayufan/steam-deck-tools) — бесплатный набор инструментов с открытым кодом (лицензия в репозитории) для запуска Windows на Steam Deck; предоставляется как есть и может сломать ваш Steam Deck.",
+  "Что входит (по README): Fan Control, Performance Overlay (FPS и другие показатели), Power Control (TDP или частота обновления), Steam Controller (использование Steam Deck с Game Pass); горячие клавиши контроллера; документация на steam-deck-tools.ayufan.dev (установка, риски, приватность: приложение может обращаться к удалённому серверу для автообновлений и сбора ошибок, устранение неполадок).",
+  "SteamDeckTools-0.7.4-setup.exe (0.7.4, 11,1 МБ, Windows 10/11 на Steam Deck x64). Работа с ядром может дестабилизировать систему; есть раздел про античиты и антивирусы; права администратора; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте SteamDeckTools-0.7.4-setup.exe со страницы релизов GitHub (ayufan/steam-deck-tools) и запустите от имени администратора.",
+  "Завершите установку и перезагрузите Steam Deck (по документации steam-deck-tools.ayufan.dev).",
+  "Запустите нужные инструменты из трея: Fan Control, Performance Overlay, Power Control, Steam Controller.",
+  "Настройте TDP или частоту обновления в Power Control и пороги вентилятора в Fan Control.",
+  "Включите Performance Overlay, чтобы видеть FPS и другие показатели в играх.",
+  "Проверьте разделы рисков, античитов и приватности в документации; помните, что проект best-effort и может нарушить стабильность Windows."
+ ],
+ "es": "Steam Deck Tools: a set of tools for running Windows on the Steam Deck — fan control, performance overlay (FPS), power control (TDP or refresh rate), Steam Controller for Game Pass; a best-effort project",
+ "ef": [
+  "Steam Deck Tools (ayufan/steam-deck-tools) is a free open-source (licence in repo) toolset for running Windows on the Steam Deck; it is provided on a best-effort basis and can break your Steam Deck.",
+  "What is included (per README): Fan Control, Performance Overlay (FPS and other stats), Power Control (TDP or refresh rate), Steam Controller (using the Steam Deck with Game Pass); controller shortcuts; docs at steam-deck-tools.ayufan.dev (install, risks, privacy: the app may contact a remote server for auto-updates and error reports, troubleshooting).",
+  "SteamDeckTools-0.7.4-setup.exe (0.7.4, 11.1 MB, Windows 10/11 on a Steam Deck x64). Kernel-level tweaks can destabilise the system; there is a section on anti-cheat and antivirus; admin rights are needed; English UI."
+ ],
+ "eg": [
+  "Download SteamDeckTools-0.7.4-setup.exe from the GitHub releases page (ayufan/steam-deck-tools) and run it as administrator.",
+  "Finish the installation and reboot the Steam Deck (per the steam-deck-tools.ayufan.dev docs).",
+  "Start the tools you need from the tray: Fan Control, Performance Overlay, Power Control, Steam Controller.",
+  "Set TDP or refresh rate in Power Control and fan curves in Fan Control.",
+  "Enable the Performance Overlay to see FPS and other stats in games.",
+  "Read the risks, anti-cheat and privacy sections in the docs; remember the project is best-effort and may affect Windows stability."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 на Steam Deck (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "512 МБ (рекомендуется 1 ГБ)",
+  "disk": "100 МБ свободного места",
+  "extra": "Steam Deck с Windows; права администратора; проект best-effort — возможна нестабильность системы; интерфейс английский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "512 MB (1 GB recommended)",
+  "diskEn": "100 MB free space",
+  "extraEn": "Steam Deck running Windows; admin rights; a best-effort project, instability is possible; English UI"
+ },
+ "shot": {"action": "keep"}
+}
+}

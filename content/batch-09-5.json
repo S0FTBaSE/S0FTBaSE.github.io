@@ -1,0 +1,346 @@
+{
+"903": {
+ "s": "Discord CustomRP: менеджер собственного Rich Presence для Discord (MIT) — настраиваемый статус с заголовком, описанием, картинками, кнопками и таймерами; автозапуск и сворачивание в трей; интерфейс на десятки языков",
+ "f": [
+  "Discord CustomRP (maximmax42/Discord-CustomRP) — бесплатная программа с открытым кодом (MIT): «Custom Discord Rich Presence Manager for Windows 7+» — позволяет вручную выставить любой статус в Discord через собственное приложение Rich Presence (ID приложения из Discord Developer Portal).",
+  "Возможности (по README и описанию проекта): настройка полей статуса — заголовок, описание, большие и малые изображения, кнопки-ссылки, метки времени и другие параметры Rich Presence; автозапуск с Windows и сворачивание в системный трей; интерфейс переведён на десятки языков (список — в README; переводы на POEditor); справка и FAQ — на docs.customrp.xyz; для работы используется библиотека Lachee's DiscordRPC for C#.",
+  "CustomRP.1.19.4.1.exe (1.19.4.1, 7,14 МБ, Windows 7–11, x64). Нужен запущенный Discord и зарегистрированное приложение Discord с ID; при желании доступна портативная версия — тогда при обновлении нужно распаковывать новый архив; права администратора для установки; интерфейс многоязычный."
+ ],
+ "g": [
+  "Создайте приложение в Discord Developer Portal и скопируйте его Application ID.",
+  "Скачайте CustomRP.1.19.4.1.exe со страницы релизов GitHub (maximmax42/Discord-CustomRP) и установите (или возьмите портативную версию).",
+  "Запустите программу и вставьте Application ID в поле настроек приложения.",
+  "Заполните поля статуса: заголовок, описание, изображения (загрузите их в Rich Presence → Art Assets приложения), кнопки и метки времени.",
+  "Нажмите «Update status» — статус появится в вашем профиле Discord, пока программа запущена.",
+  "Включите автозапуск и сворачивание в трей, при проблемах смотрите FAQ на docs.customrp.xyz."
+ ],
+ "es": "Discord CustomRP: a custom Rich Presence manager for Discord (MIT) — a configurable status with title, description, images, buttons and timers; run at startup and tray minimisation; UI in dozens of languages",
+ "ef": [
+  "Discord CustomRP (maximmax42/Discord-CustomRP) is a free open-source (MIT) program: Custom Discord Rich Presence Manager for Windows 7+ — it lets you set any status in Discord by hand through your own Rich Presence application (an application ID from the Discord Developer Portal).",
+  "Features (per README and project description): configure the status fields — title, description, large and small images, link buttons, timestamps and other Rich Presence parameters; run at startup and minimise to the system tray; the interface is translated into dozens of languages (list in README, translations on POEditor); help and FAQ at docs.customrp.xyz; built on Lachee's DiscordRPC for C#.",
+  "CustomRP.1.19.4.1.exe (1.19.4.1, 7.14 MB, Windows 7–11, x64). Needs a running Discord and a registered Discord application with an ID; a portable version is available too — with it you need to unpack the new archive to update; admin rights for installation; multilingual UI."
+ ],
+ "eg": [
+  "Create an application in the Discord Developer Portal and copy its Application ID.",
+  "Download CustomRP.1.19.4.1.exe from the GitHub releases page (maximmax42/Discord-CustomRP) and install it (or grab the portable build).",
+  "Run the program and paste the Application ID into the application settings field.",
+  "Fill in the status fields: title, description, images (upload them under Rich Presence, Art Assets of your app), buttons and timestamps.",
+  "Click Update status: the status appears on your Discord profile while the program is running.",
+  "Enable autostart and tray minimisation; if something goes wrong see the FAQ at docs.customrp.xyz."
+ ],
+ "spec": {
+  "os": "Windows 7–11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "150 МБ (рекомендуется 256 МБ)",
+  "disk": "50 МБ свободного места",
+  "extra": "Запущенный Discord и ID зарегистрированного приложения Discord; права администратора для установки; интерфейс многоязычный",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "150 MB (256 MB recommended)",
+  "diskEn": "50 MB free space",
+  "extraEn": "A running Discord and an ID of a registered Discord application; admin rights for installation; multilingual UI"
+ },
+ "shot": {"action": "keep"}
+},
+"904": {
+ "s": "Clapper: современный видеоплеер на GStreamer с интерфейсом GTK4 — очередью воспроизведения с перетаскиванием, поддержкой аппаратного ускорения и субтитров; минималистичный и лёгкий, часть библиотек доступна для своих проектов (LGPL-2.1+)",
+ "f": [
+  "Clapper (Rafostar/clapper) — бесплатный медиаплеер с открытым кодом: «Clapper is a modern media player designed for simplicity and ease of use», работает на GStreamer и инструментарии GTK4 (GNOME) и даёт чистый интерфейс без лишнего.",
+  "Возможности (по README): очередь воспроизведения, куда добавляются несколько медиафайлов — как плейлист, который собираешь сам; элементы легко переставлять и удалять перетаскиванием; цель — все основные функции видеоплеера в простой форме. Код состоит из двух библиотек — Clapper (воспроизведение) и ClapperGtk (интеграция с GTK), обе под LGPL-2.1-or-later и доступны через GObject Introspection (есть привязки для Vala и Rust).",
+  "clapper-win-x86_64.zip (0.10.0, 70,2 МБ, Windows 10/11 x64 — распаковать и запустить без установки). Для воспроизведения экзотических форматов GStreamer может запросить дополнительные плагины; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте clapper-win-x86_64.zip со страницы релизов GitHub (Rafostar/clapper) и распакуйте в отдельную папку.",
+  "Запустите clapper.exe.",
+  "Откройте видео или аудио и добавьте файлы в очередь воспроизведения.",
+  "Перетаскивайте элементы очереди, чтобы изменить порядок, или удаляйте ненужные.",
+  "Включите полноэкранный режим и при необходимости выберите аудиодорожку и субтитры.",
+  "Если формат не воспроизводится, установите дополнительные плагины GStreamer по подсказке плеера."
+ ],
+ "es": "Clapper: a modern GStreamer video player with a GTK4 interface — a drag-and-drop playback queue, hardware acceleration and subtitles; minimal and lightweight, with libraries reusable under LGPL-2.1+",
+ "ef": [
+  "Clapper (Rafostar/clapper) is a free open-source media player: Clapper is a modern media player designed for simplicity and ease of use, powered by GStreamer and built with GTK4 (GNOME), offering a clean interface without clutter.",
+  "Features (per README): a playback queue where you add multiple media files — like a playlist you build yourself; items are easily reordered or removed with drag and drop; the goal is all the essential video player features in a simple form. The codebase consists of two libraries — Clapper (playback) and ClapperGtk (GTK integration), both under LGPL-2.1-or-later and exposing GObject Introspection bindings (Vala and Rust bindings exist).",
+  "clapper-win-x86_64.zip (0.10.0, 70.2 MB, Windows 10/11 x64 — unpack and run, no installation). For exotic formats GStreamer may ask for extra plugins; English UI."
+ ],
+ "eg": [
+  "Download clapper-win-x86_64.zip from the GitHub releases page (Rafostar/clapper) and unpack it into a separate folder.",
+  "Run clapper.exe.",
+  "Open a video or audio file and add files to the playback queue.",
+  "Drag queue items to reorder them or remove the ones you do not need.",
+  "Toggle fullscreen and pick the audio track and subtitles if needed.",
+  "If a format does not play, install the extra GStreamer plugins suggested by the player."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый x64",
+  "ram": "300 МБ (рекомендуется 512 МБ)",
+  "disk": "250 МБ свободного места",
+  "extra": "Права администратора не нужны; дополнительные плагины GStreamer для редких форматов; интерфейс английский",
+  "cpuEn": "Any x86-64 compatible",
+  "ramEn": "300 MB (512 MB recommended)",
+  "diskEn": "250 MB free space",
+  "extraEn": "No admin rights; extra GStreamer plugins for rare formats; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"905": {
+ "s": "Swell: среда разработки и тестирования API — HTTP/2 с мультиплексированием, Server-Sent Events, WebSockets, GraphQL (запросы, мутации, подписки, интроспекция), WebRTC, стресс-тесты, свой HTTP/2 mock-сервер и тест-сьюты на JavaScript",
+ "f": [
+  "Swell (open-source-labs/Swell) — бесплатный инструмент разработки API с открытым кодом (лицензия в репозитории): «an API development tool that enables developers to test HTTP2, GraphQL endpoints, as well as ones served over streaming technologies including Server-Sent Events».",
+  "Возможности (по README): отправка и мониторинг потоков по HTTP/2 (включая Server-Sent Events) и WebSockets; создание GraphQL-запросов, интроспекций, мутаций и подписок; тестирование WebRTC-приложений по видео-, аудио- и текстовым каналам; стресс-тестирование HTTP/2 и GraphQL-эндпоинтов; собственный HTTP/2 mock-сервер; рабочие пространства из нескольких запросов с локальным импортом и экспортом; тест-сьюты на JavaScript с синтаксисом ассертов в стиле Chai (TDD/BDD); полное мультиплексирование запросов и ответов HTTP/2 по одному соединению с хостом.",
+  "Swell-Setup-1.19.0.exe (1.19.0, 201 МБ, Windows 10/11 x64). Права администратора для установки; для проверки реальных API нужен интернет или локальный сервер; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте Swell-Setup-1.19.0.exe со страницы релизов GitHub (open-source-labs/Swell) и установите.",
+  "Запустите Swell и создайте рабочее пространство для вашего проекта.",
+  "Введите URL и метод запроса; для GraphQL откройте редактор запросов и выполните интроспекцию схемы.",
+  "Для потоковых API выберите HTTP/2, Server-Sent Events или WebSockets и наблюдайте входящие сообщения в реальном времени.",
+  "Проверьте WebRTC-каналы (видео, аудио, текст) или запустите стресс-тест эндпоинта.",
+  "Сохраните рабочее пространство локально или настройте HTTP/2 mock-сервер и тест-сьюты на JavaScript."
+ ],
+ "es": "Swell: an API development and testing environment — HTTP/2 multiplexing, Server-Sent Events, WebSockets, GraphQL (queries, mutations, subscriptions, introspection), WebRTC, stress tests, its own HTTP/2 mock server and JavaScript test suites",
+ "ef": [
+  "Swell (open-source-labs/Swell) is a free open-source (licence in repo) API development tool: an API development tool that enables developers to test HTTP2, GraphQL endpoints, as well as ones served over streaming technologies including Server-Sent Events.",
+  "Features (per README): send and monitor streams over HTTP/2 (including SSEs) and WebSockets; create GraphQL queries, introspections, mutations and subscriptions; test WebRTC applications over video, audio and text channels; stress test HTTP/2 and GraphQL endpoints; build your own HTTP/2 mock server; store workspaces of multiple requests with local import and export; compose test suites in JavaScript with Chai-style TDD/BDD assertions; full HTTP/2 multiplexing sends requests to the same host over one connection.",
+  "Swell-Setup-1.19.0.exe (1.19.0, 201 MB, Windows 10/11 x64). Admin rights for installation; internet or a local server to test real APIs; English UI."
+ ],
+ "eg": [
+  "Download Swell-Setup-1.19.0.exe from the GitHub releases page (open-source-labs/Swell) and install it.",
+  "Launch Swell and create a workspace for your project.",
+  "Enter the URL and method; for GraphQL open the query editor and run a schema introspection.",
+  "For streaming APIs choose HTTP/2, Server-Sent Events or WebSockets and watch incoming messages in real time.",
+  "Test WebRTC channels (video, audio, text) or run a stress test against an endpoint.",
+  "Save the workspace locally or set up an HTTP/2 mock server and JavaScript test suites."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый x64",
+  "ram": "1 ГБ (рекомендуется 2 ГБ)",
+  "disk": "600 МБ свободного места",
+  "extra": "Права администратора для установки; интернет или локальный сервер для тестирования API; интерфейс английский",
+  "cpuEn": "Any x86-64 compatible",
+  "ramEn": "1 GB (2 GB recommended)",
+  "diskEn": "600 MB free space",
+  "extraEn": "Admin rights for installation; internet or a local server to test APIs; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"906": {
+ "s": "Arroxy: бесплатный загрузчик с YouTube и тысяч других сайтов (AGPL-3.0) — видео, музыка, галереи; встроенный браузер, командная строка и интеграция с ИИ-агентами (Claude, Codex, VS Code, LM Studio); без рекламы, аккаунтов и лимитов",
+ "f": [
+  "Arroxy (Arroxy/Arroxy) — бесплатный загрузчик с открытым кодом (AGPL-3.0) для Windows, macOS и Linux: «Free and open-source downloader for YouTube and thousands of other sites, with a built-in browser and a command line. No ads, no account, no paid tier and no usage limits».",
+  "Возможности (по README): вставьте ссылку — видео, музыку и многое другое с сайтов, которые поддерживают движки yt-dlp и gallery-dl; встроенный браузер для поиска контента; командная строка для автоматизации; можно попросить ИИ-агента (Claude, Codex, VS Code, LM Studio и др.) — подключение за минуту; раздел о приватности и контрольные суммы для проверки загрузки — в README; README переведён на многие языки.",
+  "Arroxy-win-x64-Portable.exe (1.3.0, 110 МБ, Windows 10/11 x64 — портативный запуск без установки). Может потребоваться интернет и доступ к сайту-источнику; при первом запуске SmartScreen может предупредить о неподписанном файле — нажмите «Подробнее → Выполнить в любом случае»; скачивайте только то, на что у вас есть право; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте Arroxy-win-x64-Portable.exe со страницы релизов GitHub (Arroxy/Arroxy) и запустите; при предупреждении SmartScreen нажмите «Подробнее → Выполнить в любом случае».",
+  "Скопируйте ссылку на видео, плейлист или страницу с галереей и вставьте её в Arroxy.",
+  "Выберите качество, формат и папку сохранения (или воспользуйтесь встроенным браузером для поиска).",
+  "Нажмите «Скачать» и следите за прогрессом — допустимы пакетные очереди.",
+  "Для автоматизации используйте командную строку Arroxy или подключите ИИ-агента по инструкции из README.",
+  "Проверяйте загруженные файлы и помните: скачивайте только контент, который вам разрешено копировать."
+ ],
+ "es": "Arroxy: a free downloader for YouTube and thousands of other sites (AGPL-3.0) — video, music, galleries; a built-in browser, command line and AI agent integration (Claude, Codex, VS Code, LM Studio); no ads, accounts or limits",
+ "ef": [
+  "Arroxy (Arroxy/Arroxy) is a free open-source (AGPL-3.0) downloader for Windows, macOS and Linux: Free and open-source downloader for YouTube and thousands of other sites, with a built-in browser and a command line. No ads, no account, no paid tier and no usage limits.",
+  "Features (per README): paste a link — videos, music and more from every site supported by the yt-dlp and gallery-dl engines; a built-in browser to find content; a command line for automation; or ask an AI agent (Claude, Codex, VS Code, LM Studio and others) — connect yours in a minute; a privacy section and download checks are in the README; the README is translated into many languages.",
+  "Arroxy-win-x64-Portable.exe (1.3.0, 110 MB, Windows 10/11 x64 — portable, no installation). Internet access and reachability of the source site are required; on first launch SmartScreen may warn about the unsigned file — click More info, Run anyway; download only what you are allowed to copy; English UI."
+ ],
+ "eg": [
+  "Download Arroxy-win-x64-Portable.exe from the GitHub releases page (Arroxy/Arroxy) and run it; on a SmartScreen warning click More info, Run anyway.",
+  "Copy the link to a video, playlist or gallery page and paste it into Arroxy.",
+  "Pick the quality, format and destination folder (or use the built-in browser to search).",
+  "Click Download and watch the progress: batch queues are supported.",
+  "For automation use the Arroxy command line or connect an AI agent following the README.",
+  "Check the downloaded files and remember: download only content you are allowed to copy."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый x64",
+  "ram": "512 МБ (рекомендуется 1 ГБ)",
+  "disk": "400 МБ + место под загрузки",
+  "extra": "Интернет; права администратора не нужны; SmartScreen может предупредить о неподписанном exe; интерфейс английский",
+  "cpuEn": "Any x86-64 compatible",
+  "ramEn": "512 MB (1 GB recommended)",
+  "diskEn": "400 MB + room for downloads",
+  "extraEn": "Internet; no admin rights; SmartScreen may warn about the unsigned exe; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"907": {
+ "s": "No Free Vpn: сторонний репозиторий-обёртка, публикующий сборку Clash Verge 2.4.7 (клиент для прокси-подписок на ядре Clash/Mihomo) — профили, правила, системный прокси и TUN; README на китайском рекламирует платный сервис Shadowsocks",
+ "f": [
+  "No Free Vpn (carolcoral/no-free_vpn) — сторонний репозиторий-обёртка (не официальный проект Clash Verge Rev): в релизе ClashVergeREV публикуется установщик Clash.Verge_2.4.7_x64-setup.exe (36,9 МБ) — сборка графического клиента Clash Verge на Tauri для ядра Clash/Mihomo.",
+  "Что умеет Clash Verge (по возможностям этого клиента): импорт и переключение профилей и подписок, выбор режима правил, системный прокси и TUN-режим, просмотр активных соединений, трафика и логов, настройки ядра и DNS. README самого репозитория — на китайском и по сути является рекламой платного сервиса Shadowsocks с партнёрской ссылкой и тарифами (оплата Alipay, WeChat Pay, PayPal, картами и биткоином, от года).",
+  "Clash.Verge_2.4.7_x64-setup.exe (сборка 2.4.7, 36,9 МБ, Windows 10/11 x64). Важно: это неофициальная переупаковка из стороннего репозитория — официальный проект называется clash-verge-rev/clash-verge-rev; для работы нужны собственные прокси-подписка или серверы; интерфейс китайский (Clash Verge поддерживает несколько языков)."
+ ],
+ "g": [
+  "Поймите, что это сторонний репозиторий: при желании возьмите официальный Clash Verge Rev из репозитория clash-verge-rev/clash-verge-rev.",
+  "Скачайте Clash.Verge_2.4.7_x64-setup.exe со страницы релизов GitHub (carolcoral/no-free_vpn) и при необходимости проверьте файл антивирусом.",
+  "Установите программу и запустите её.",
+  "На вкладке «Profiles» импортируйте свою подписку или конфигурационный файл (URL или локальный YAML).",
+  "Выберите нужный профиль и режим правил; при необходимости включите системный прокси или TUN-режим.",
+  "Проверьте соединения и трафик на вкладке «Connections»; помните, что рекламируемый в README сервис — платный и не входит в программу."
+ ],
+ "es": "No Free Vpn: a third-party wrapper repository publishing a Clash Verge 2.4.7 build (a proxy subscription client on the Clash/Mihomo core) — profiles, rules, system proxy and TUN; the Chinese README promotes a paid Shadowsocks service",
+ "ef": [
+  "No Free Vpn (carolcoral/no-free_vpn) is a third-party wrapper repository (not the official Clash Verge Rev project): its ClashVergeREV release publishes Clash.Verge_2.4.7_x64-setup.exe (36.9 MB), a build of the Tauri-based Clash Verge GUI for the Clash/Mihomo core.",
+  "What Clash Verge can do (as this client): import and switch profiles and subscriptions, choose a rules mode, system proxy and TUN mode, inspect active connections, traffic and logs, tune the core and DNS. The repository README itself is in Chinese and is essentially an advertisement for a paid Shadowsocks service with an affiliate link and plans (Alipay, WeChat Pay, PayPal, cards and bitcoin, yearly billing).",
+  "Clash.Verge_2.4.7_x64-setup.exe (build 2.4.7, 36.9 MB, Windows 10/11 x64). Important: this is an unofficial repack from a third-party repository — the official project is clash-verge-rev/clash-verge-rev; you need your own proxy subscription or servers; the UI is Chinese (Clash Verge supports several languages)."
+ ],
+ "eg": [
+  "Understand this is a third-party repo: if in doubt, take the official Clash Verge Rev from clash-verge-rev/clash-verge-rev.",
+  "Download Clash.Verge_2.4.7_x64-setup.exe from the GitHub releases page (carolcoral/no-free_vpn) and scan it with an antivirus if you wish.",
+  "Install and launch the program.",
+  "On the Profiles tab import your subscription or config file (URL or local YAML).",
+  "Select the profile and rules mode; turn on the system proxy or TUN mode if needed.",
+  "Check connections and traffic on the Connections tab; remember the service promoted in the README is paid and is not part of the program."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый x64",
+  "ram": "300 МБ (рекомендуется 512 МБ)",
+  "disk": "150 МБ свободного места",
+  "extra": "Собственная прокси-подписка или серверы; сторонняя переупаковка из неофициального репозитория; права администратора для установки; интерфейс китайский",
+  "cpuEn": "Any x86-64 compatible",
+  "ramEn": "300 MB (512 MB recommended)",
+  "diskEn": "150 MB free space",
+  "extraEn": "Your own proxy subscription or servers; unofficial third-party repack; admin rights for installation; Chinese UI"
+ },
+ "shot": {"action": "keep"}
+},
+"908": {
+ "s": "UrBackup Server: серверная часть открытой системы резервного копирования UrBackup — образы дисков и файловые бэкапы Windows- и Linux-клиентов, дедупликация, веб-интерфейс управления, восстановление по сети; клиентам нужен только UrBackup Client",
+ "f": [
+  "UrBackup Server (uroni/urbackup_backend) — серверная часть бесплатной системы резервного копирования с открытым кодом (лицензия в репозитории): клиент-серверный бэкап образов и файлов для Windows и Linux с веб-интерфейсом управления.",
+  "Возможности UrBackup (по проекту): образы дисков (полные и инкрементальные, с использованием VSS на Windows) и файловые бэкапы; бэкап по локальной сети и через интернет; дедупликация данных; веб-интерфейс для мониторинга, настройки расписаний и восстановления файлов; быстрое восстановление образа. На клиентских машинах ставится UrBackup Client, сервер сам выдаёт им задания.",
+  "UrBackup.Server.2.5.39.x64.msi (2.5.39, 10,2 МБ, Windows 10/11 x64). Права администратора; после установки сервер управляется через браузер (по умолчанию порт 55414 — см. документацию); для хранения бэкапов отведите достаточно места; интерфейс веб-консоли английский."
+ ],
+ "g": [
+  "Скачайте UrBackup.Server.2.5.39.x64.msi со страницы релизов GitHub (uroni/urbackup_backend) и установите.",
+  "Откройте веб-интерфейс сервера в браузере (по умолчанию http://адрес-сервера:55414) и задайте пароль администратора.",
+  "Настройте папку хранения бэкапов и расписание на вкладке настроек.",
+  "Установите UrBackup Client на клиентские ПК и укажите им адрес сервера.",
+  "В веб-интерфейсе подтвердите клиентов и выберите, что бэкапить: файлы или образы дисков.",
+  "Запустите первый бэкап и следите за статусом; при необходимости восстановите файлы или образ из веб-интерфейса."
+ ],
+ "es": "UrBackup Server: the server side of the open-source UrBackup backup system — disk image and file backups of Windows and Linux clients, deduplication, a web management UI, network restore; clients only need UrBackup Client",
+ "ef": [
+  "UrBackup Server (uroni/urbackup_backend) is the server part of a free open-source (licence in repo) backup system: client-server image and file backups for Windows and Linux with a web management interface.",
+  "UrBackup capabilities (per the project): disk image backups (full and incremental, using VSS on Windows) and file backups; backup over LAN and the internet; data deduplication; a web interface for monitoring, scheduling and file restore; fast image restore. Client machines run UrBackup Client, and the server hands out their tasks.",
+  "UrBackup.Server.2.5.39.x64.msi (2.5.39, 10.2 MB, Windows 10/11 x64). Admin rights; after installation the server is managed in a browser (default port 55414 — see the documentation); allocate enough space for backups; the web console UI is English."
+ ],
+ "eg": [
+  "Download UrBackup.Server.2.5.39.x64.msi from the GitHub releases page (uroni/urbackup_backend) and install it.",
+  "Open the server web interface in a browser (by default http://server-address:55414) and set the admin password.",
+  "Configure the backup storage folder and schedules in the settings tab.",
+  "Install UrBackup Client on client PCs and point them to the server address.",
+  "Confirm the clients in the web UI and choose what to back up: files or disk images.",
+  "Start the first backup and watch the status; restore files or an image from the web UI when needed."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "300 МБ (рекомендуется 512 МБ)",
+  "disk": "50 МБ + место под хранение бэкапов",
+  "extra": "Права администратора; порт 55414 для веб-интерфейса; клиентам — UrBackup Client; интерфейс веб-консоли английский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "300 MB (512 MB recommended)",
+  "diskEn": "50 MB + storage for backups",
+  "extraEn": "Admin rights; port 55414 for the web UI; UrBackup Client on client PCs; English web console"
+ },
+ "shot": {"action": "keep"}
+},
+"909": {
+ "s": "XMachOViewer: просмотр и анализ Mach-O-файлов (macOS/iOS) на Windows (открытый код) — заголовки и секции, таблица символов и зависимые библиотеки, дизассемблер x86/ARM/PPC/m68k, эвристический скан, энтропия, хеши, поиск криптосигнатур",
+ "f": [
+  "XMachOViewer (horsicq/XMachOViewer) — бесплатный инструмент с открытым кодом (лицензия в репозитории): «XMachOViewer is a Mach-O viewer for Windows, Linux, and macOS» — анализ исполняемых файлов и библиотек формата Mach-O (macOS, iOS).",
+  "Возможности (по README): эвристический скан — автопоиск характеристик и аномалий в Mach-O; просмотр строк, hex-содержимого, энтропии (поиск упакованных и зашифрованных секций), хешей MD5/SHA1/SHA256; дизассемблер для архитектур x86/x64, ARM, PPC и m68k; поиск распространённых криптографических сигнатур; демаглинг имён символов; просмотр секций, заголовка и загрузочных команд, таблицы символов, списка динамических библиотек; автоматическое определение формата файла.",
+  "xmachoviewer_win64_portable_0.04.zip (0.04, 16,2 МБ, Windows 10/11 x64; есть и 32-битная портативная сборка). Установка не требуется — распаковать и запустить; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте xmachoviewer_win64_portable_0.04.zip (или win32-вариант) со страницы релизов GitHub (horsicq/XMachOViewer) и распакуйте.",
+  "Запустите XMachOViewer.exe и откройте Mach-O-файл через File → Open.",
+  "Изучите заголовок, загрузочные команды и секции на вкладках просмотра.",
+  "Посмотрите таблицу символов, список динамических библиотек и выполните демаглинг имён.",
+  "Запустите эвристический скан, анализ энтропии и поиск криптосигнатур.",
+  "При необходимости откройте дизассемблер для нужной архитектуры (x86/x64, ARM, PPC, m68k)."
+ ],
+ "es": "XMachOViewer: view and analyse Mach-O files (macOS/iOS) on Windows (open source) — headers and sections, symbol table and linked libraries, x86/ARM/PPC/m68k disassembler, heuristic scan, entropy, hashes, crypto signature search",
+ "ef": [
+  "XMachOViewer (horsicq/XMachOViewer) is a free open-source (licence in repo) tool: XMachOViewer is a Mach-O viewer for Windows, Linux, and macOS — analysis of Mach-O executables and libraries (macOS, iOS).",
+  "Features (per README): heuristic scan — automatically detect characteristics and anomalies in Mach-O files; string, hex, entropy (to spot packed or encrypted sections) and MD5/SHA1/SHA256 hash viewers; disassembler for x86/x64, ARM, PPC and m68k; search for common cryptographic signatures; name demangling; section, header and load command, symbol table and dynamic library viewers; automatic file format detection.",
+  "xmachoviewer_win64_portable_0.04.zip (0.04, 16.2 MB, Windows 10/11 x64; a 32-bit portable build exists too). No installation: unpack and run; English UI."
+ ],
+ "eg": [
+  "Download xmachoviewer_win64_portable_0.04.zip (or the win32 variant) from the GitHub releases page (horsicq/XMachOViewer) and unpack it.",
+  "Run XMachOViewer.exe and open a Mach-O file via File, Open.",
+  "Inspect the header, load commands and sections in the viewer tabs.",
+  "Look at the symbol table and linked libraries and run name demangling.",
+  "Run the heuristic scan, entropy analysis and crypto signature search.",
+  "Open the disassembler for the architecture you need (x86/x64, ARM, PPC, m68k)."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; есть win32-сборка)",
+  "bit": "x64 / x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "200 МБ (рекомендуется 512 МБ)",
+  "disk": "60 МБ свободного места",
+  "extra": "Установка и права администратора не нужны; интерфейс английский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "200 MB (512 MB recommended)",
+  "diskEn": "60 MB free space",
+  "extraEn": "No installation or admin rights; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"910": {
+ "s": "Chromecast Audio Stream: захватывает звук Windows и транслирует его на Chromecast (MIT) — всё, что играет на компьютере, звучит на колонках или телевизоре; выбор устройства из значка в трее и запуск одним exe",
+ "f": [
+  "Chromecast Audio Stream (matbeedotcom/chromecast-audio-stream) — бесплатное приложение с открытым кодом (MIT): «Capture your system audio and stream everything directly to your Chromecast» — звук с ПК транслируется на любое устройство Chromecast в сети.",
+  "Как работает (по README): приложение захватывает системный звук Windows и отправляет его на выбранный Chromecast; после запуска нужно правой кнопкой по значку в трее выбрать устройство трансляции; приложение старое (версия 0.3, 2016 год), поэтому для проблемных случаев в README есть раздел с исправлениями — например, установка Microsoft Visual C++ 2010 Redistributable, если программа не запускается.",
+  "audio-cast-win32-ia32.zip (0.3, 94,9 МБ, Windows 10/11 — 32-битная сборка Electron, распаковать и запустить audio-cast.exe). ПК и Chromecast должны быть в одной сети; установка не требуется; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте audio-cast-win32-ia32.zip со страницы релизов GitHub (matbeedotcom/chromecast-audio-stream) и распакуйте в отдельную папку.",
+  "Если приложение не запускается, установите Microsoft Visual C++ 2010 Redistributable (см. README).",
+  "Убедитесь, что компьютер и Chromecast подключены к одной сети Wi-Fi.",
+  "Запустите audio-cast.exe — приложение появится в системном трее.",
+  "Правой кнопкой по значку в трее выберите ваше устройство Chromecast и дождитесь короткого звукового сигнала подключения.",
+  "Включите любую музыку или видео на компьютере — звук пойдёт на колонки или телевизор; если звука нет, сверьтесь с разделом Troubleshooting в README."
+ ],
+ "es": "Chromecast Audio Stream: captures Windows audio and streams it to a Chromecast (MIT) — everything playing on the PC comes out of the speakers or TV; pick the device from the tray icon and run a single exe",
+ "ef": [
+  "Chromecast Audio Stream (matbeedotcom/chromecast-audio-stream) is a free open-source (MIT) app: Capture your system audio and stream everything directly to your Chromecast — PC sound is streamed to any Chromecast device on the network.",
+  "How it works (per README): the app captures Windows system audio and sends it to the selected Chromecast; after launch, right-click the tray icon and pick the cast device. The project is old (version 0.3, 2016), so the README has a bug fixes and troubleshooting section — for example installing Microsoft Visual C++ 2010 Redistributable if the app does not start.",
+  "audio-cast-win32-ia32.zip (0.3, 94.9 MB, Windows 10/11 — a 32-bit Electron build; unpack and run audio-cast.exe). The PC and the Chromecast must be on the same network; no installation; English UI."
+ ],
+ "eg": [
+  "Download audio-cast-win32-ia32.zip from the GitHub releases page (matbeedotcom/chromecast-audio-stream) and unpack it into a separate folder.",
+  "If the app does not start, install Microsoft Visual C++ 2010 Redistributable (see README).",
+  "Make sure the computer and the Chromecast are on the same Wi-Fi network.",
+  "Run audio-cast.exe: the app appears in the system tray.",
+  "Right-click the tray icon, pick your Chromecast device and wait for the short connection chime.",
+  "Play any music or video on the PC: the sound goes to the speakers or TV; if there is no sound, check the Troubleshooting section of the README."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (32-битная сборка Electron)",
+  "bit": "x86 (win32-ia32)",
+  "cpu": "Любой x86-совместимый",
+  "ram": "300 МБ (рекомендуется 512 МБ)",
+  "disk": "250 МБ свободного места",
+  "extra": "Устройство Chromecast в той же сети; при проблемах с запуском — Visual C++ 2010 Redistributable; установка не требуется; интерфейс английский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "300 MB (512 MB recommended)",
+  "diskEn": "250 MB free space",
+  "extraEn": "A Chromecast device on the same network; Visual C++ 2010 Redistributable if launch fails; no installation; English UI"
+ },
+ "shot": {"action": "keep"}
+}
+}

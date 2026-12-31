@@ -1,0 +1,1128 @@
+{
+"371": {
+ "s": "Electerm: терминал, SSH/SFTP-клиент и файловый менеджер в одном приложении",
+ "f": [
+  "Electerm (electerm/electerm) — бесплатный кроссплатформенный терминал с открытым кодом (Electron), объединяющий SSH/SFTP/ Telnet/Serial-подключения, локальный терминал (cmd/PowerShell/Bash) и файловый менеджер. Он хранит закладки серверов с папками/группами, ключами, паролями (шифрование), поддерживает вкладки, сплиты, поиск по выводу, копирование файлов перетаскиванием (SFTP), порт-форвардинг и синхронизацию настроек через GitHub Gist/облако.",
+  "В одном окне можно открыть SSH-сессию и рядом SFTP-панель с файлами сервера, редактировать конфиги во встроенном редакторе, выполнять скрипты, подключаться к COM-портам (Serial) для отладки оборудования, работать с несколькими профилями и темами (включая светлую/тёмную), настраивать шрифты/прозрачность и горячие клавиши.",
+  "Electerm бесплатен (MIT), работает на Windows 7–11 x64 (electerm-6.8.6-win-x64-installer.exe), macOS и Linux. Полезен администраторам/разработчикам и специалистам по диагностике: удобно держать SSH-доступы к серверам/VPS, загружать прошивки/логи по SFTP, работать с COM-портами адаптеров (если используется Serial-плагин/поддержка) и локальной консолью в одном окне."
+ ],
+ "g": [
+  "Скачайте electerm-6.8.6-win-x64-installer.exe со страницы релизов GitHub (electerm/electerm) и установите.",
+  "Запустите Electerm; при первом запуске нажмите «Bookmarks» → «+» (новая закладка подключения).",
+  "Заполните: Type (ssh/sftp/telnet/serial/local), Host/IP, Port (22), Username, пароль или Private Key (путь к .pem/.ppk).",
+  "Сохраните и нажмите на закладку — откроется терминал в новой вкладке; справа доступна панель файлов (SFTP).",
+  "Загружайте/скачивайте файлы перетаскиванием или двойным кликом в SFTP-панели; для EDGE-случая задайте права/путь.",
+  "Для локального терминала создайте закладку Type=local и выберите профиль PowerShell/cmd/Bash.",
+  "Настройте внешний вид/синхронизацию: Settings → Theme/Font, и «Sync → GitHub Gist/WebDAV» для резервной копии закладок."
+ ],
+ "es": "Electerm: terminal, SSH/SFTP client and file manager in one app",
+ "ef": [
+  "Electerm (electerm/electerm) is a free open-source cross-platform terminal (Electron) combining SSH/SFTP/Telnet/Serial connections, a local terminal (cmd/PowerShell/Bash) and a file manager. It stores server bookmarks in folders/groups, keys and passwords (encrypted), supports tabs, splits, output search, drag-and-drop SFTP transfers, port forwarding and settings sync via GitHub Gist/cloud.",
+  "In one window you open an SSH session with an SFTP panel, edit configs in a built-in editor, run scripts, connect to COM ports (Serial) for hardware debugging, use multiple profiles/themes (light/dark), custom fonts/transparency and hotkeys.",
+  "Electerm is free (MIT), runs on Windows 7–11 x64 (electerm-6.8.6-win-x64-installer.exe), macOS and Linux. Useful for admins/developers and diagnostics: SSH to servers/VPS, upload firmware/logs over SFTP, work with COM ports and a local console in one window."
+ ],
+ "eg": [
+  "Download electerm-6.8.6-win-x64-installer.exe from GitHub releases (electerm/electerm) and install it.",
+  "Launch Electerm; press Bookmarks → + (new connection bookmark).",
+  "Fill in: Type (ssh/sftp/telnet/serial/local), Host/IP, Port (22), Username, password or Private Key (.pem/.ppk).",
+  "Save and click the bookmark — the terminal opens in a tab; the file panel (SFTP) is on the right.",
+  "Upload/download files by drag-and-drop or double-click in the SFTP panel.",
+  "For a local shell create a Type=local bookmark and choose PowerShell/cmd/Bash.",
+  "Tune appearance and sync: Settings → Theme/Font; Sync → GitHub Gist/WebDAV to back up bookmarks."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11 (также macOS/Linux)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (рекомендуется 512 МБ)",
+  "disk": "300 МБ свободного места",
+  "extra": "Electron встроен; права администратора для установки; сетевой доступ к SSH/SFTP (TCP 22); интернет только для синхронизации/обновлений",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (512 MB recommended)",
+  "diskEn": "300 MB free space",
+  "extraEn": "Electron bundled; admin rights for setup; network access to SSH/SFTP (TCP 22); internet only for sync/updates"
+ },
+ "shot": {"action": "keep"}
+},
+"372": {
+ "s": "Claude Code Haha: локальная рабочая среда для ИИ-агентов (мульти-агент, worktree, диффы)",
+ "f": [
+  "Claude Code Haha (NanmiCoder/cc-haha) — бесплатная настольная рабочая среда с открытым кодом (TypeScript) для Claude Code и других ИИ-агентов: локальный-first подход, одновременная работа нескольких агентов (мульти-агентные команды), интеграция с Git Worktree, просмотр Diff изменений кода, маркетплейс навыков (Skills), подключение разных моделей (multi-model), Computer Use и даже «task-aware» питомцы на рабочем столе.",
+  "Приложение позволяет вести над одной задачей несколько агентов параллельно в изолированных рабочих копиях (worktree), следить за изменениями кода и принимать/отклонять их по диффам, устанавливать готовые «скиллы» из магазина и удалённо управлять сеансами через мессенджеры (WeChat, Feishu, DingTalk, Telegram, WhatsApp) и веб-интерфейс (H5).",
+  "Claude Code Haha бесплатен (открытый код), работает на Windows 10/11 x64 (Claude-Code-Haha-0.9.6-Windows-x64-Setup.exe), macOS/Linux. Полезен разработчикам, которые используют ИИ-агентов для кодинга: удобно запускать несколько агентов на разные ветки/задачи и контролировать результат через git-diff. Требуются API-ключи/подписки моделей, Git и интернет."
+ ],
+ "g": [
+  "Установите Git и (при необходимости) Claude Code CLI / API-ключи выбранных моделей.",
+  "Скачайте Claude-Code-Haha-0.9.6-Windows-x64-Setup.exe со страницы релизов GitHub (NanmiCoder/cc-haha) и установите.",
+  "Запустите приложение, откройте папку вашего репозитория (Workspace/Open Folder).",
+  "Настройте провайдеров/модели (Settings → Models/API Keys) — OpenAI/Anthropic/локальные и др.",
+  "Создайте агента/задачу: опишите цель, выберите модель и режим (обычный/мульти-агент); агент создаст ветку/worktree.",
+  "Просмотрите Diff изменений в окне агента и примените/отклоните правки (Apply/Reject), при необходимости запустите второго агента на другую задачу.",
+  "Подключите «Skills» из маркетплейса (навыки) и при желании удалённый доступ (мессенджеры/H5) в настройках интеграций; проверьте результат в Git-клиенте/терминале."
+ ],
+ "es": "Claude Code Haha: local-first workspace for AI agents (multi-agent, worktrees, diffs)",
+ "ef": [
+  "Claude Code Haha (NanmiCoder/cc-haha) is a free open-source desktop workspace (TypeScript) for Claude Code and other AI agents: local-first, several agents at once (multi-agent teams), Git Worktree integration, code Diff review, a skills marketplace, multi-model support, Computer Use and task-aware desktop pets.",
+  "It lets several agents work on one task in parallel in isolated worktrees, review changes via diffs and accept/reject them, install ready skills from the marketplace and control sessions remotely via messengers (WeChat, Feishu, DingTalk, Telegram, WhatsApp) and web (H5).",
+  "Claude Code Haha is free, runs on Windows 10/11 x64 (Claude-Code-Haha-0.9.6-Windows-x64-Setup.exe), macOS/Linux. Useful for developers using AI coding agents: run several agents on different branches/tasks and review results via git diff. Needs model API keys/subscriptions, Git and internet."
+ ],
+ "eg": [
+  "Install Git and (if needed) Claude Code CLI / API keys for chosen models.",
+  "Download Claude-Code-Haha-0.9.6-Windows-x64-Setup.exe from GitHub releases (NanmiCoder/cc-haha) and install it.",
+  "Launch it and open your repository folder (Workspace/Open Folder).",
+  "Configure providers/models (Settings → Models/API Keys) — OpenAI/Anthropic/local etc.",
+  "Create an agent/task: describe the goal, pick the model and mode (single/multi-agent); the agent creates a branch/worktree.",
+  "Review the Diff in the agent window and Apply/Reject changes; optionally start a second agent on another task.",
+  "Install Skills from the marketplace and optionally enable remote access (messengers/H5); verify the result in Git/terminal."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также macOS/Linux)",
+  "bit": "x64",
+  "cpu": "4-ядерный 2 ГГц+",
+  "ram": "8 ГБ (рекомендуется 16 ГБ при нескольких агентах)",
+  "disk": "1 ГБ свободного места + репозитории",
+  "extra": "Git; API-ключи/подписки LLM-моделей; интернет; права администратора для установки; Claude Code CLI (опционально)",
+  "cpuEn": "Quad-core 2 GHz+",
+  "ramEn": "8 GB (16 GB recommended with several agents)",
+  "diskEn": "1 GB free space + repositories",
+  "extraEn": "Git; LLM API keys/subscriptions; internet; admin rights for setup; Claude Code CLI (optional)"
+ },
+ "shot": {"action": "keep"}
+},
+"373": {
+ "s": "Transfer.sh: обмен файлами из командной строки (загрузка и мгновенная ссылка)",
+ "f": [
+  "Transfer.sh (dutchcoders/transfer.sh) — бесплатный инструмент с открытым кодом (Go): CLI и сервер для быстрого обмена файлами из терминала. Утилита загружает файл (или несколько, архив, stdin) и печатает короткую ссылку, по которой файл можно скачать; срок хранения и размер можно задать.",
+  "CLI поддерживает: загрузку с шифрованием (gpg -c перед отправкой или --encrypt для OpenSSL/AES-256-CTR с паролем), скачивание по ссылке (--download), ограничение скачиваний (--max-downloads), срок жизни (--max-days, --expire), загрузку из pipe (echo \"text\" | transfersh --stdin), а также использование собственного/публичного сервера (--provider). Сервер (transfersh) можно поднять у себя.",
+  "Transfer.sh бесплатен (MIT), работает на Windows 7–11 x64/x86 (transfersh-v1.7.0-windows-amd64.exe), Linux/macOS. Полезен в мастерской/офисе для быстрой передачи логов, скриншотов, прошивок или отчётов коллеге/клиенту: одна команда — одна ссылка без мессенджеров и почты. Публичные сервисы transfer.sh видны по ссылке — для чувствительных файлов используйте шифрование (-e) или свой сервер."
+ ],
+ "g": [
+  "Скачайте transfersh-v1.7.0-windows-amd64.exe со страницы релизов GitHub (dutchcoders/transfer.sh) и положите в PATH (например, C:\\Tools\\transfer.sh\\transfersh.exe).",
+  "Откройте терминал и проверьте: transfersh --version.",
+  "Загрузите файл: transfersh up myfile.zip — появится ссылка вида https://.../myfile.zip (скопируйте её).",
+  "Скачайте по ссылке: transfersh --download https://.../myfile.zip или curl -L -o myfile.zip <ссылка>.",
+  "Для шифрования: transfersh --encrypt --encrypt-key mypass up myfile.zip — ссылка и пароль передайте отдельно; получатель: transfersh --encrypt --encrypt-key mypass --download <ссылка>.",
+  "Ограничьте доступ: transfersh --max-downloads 1 --max-days 1 --expire 24h up myfile.zip.",
+  "Для собственного сервера: transfersh up --provider http://ваш-сервер:8080 файл (сервер поднимается командой transfersh server --listener 0.0.0.0:8080)."
+ ],
+ "es": "Transfer.sh: file sharing from the command line (upload and instant link)",
+ "ef": [
+  "Transfer.sh (dutchcoders/transfer.sh) is a free open-source Go tool: CLI and server for quick file sharing from the terminal. It uploads a file (or several, archive, stdin) and prints a short download link; retention and size can be set.",
+  "The CLI supports encryption (gpg -c or --encrypt with OpenSSL/AES-256-CTR), download by link (--download), download limits (--max-downloads), lifetime (--max-days, --expire), stdin (--stdin) and your own/public servers (--provider). The server (transfersh) can be self-hosted.",
+  "Transfer.sh is free (MIT), runs on Windows 7–11 x64/x86 (transfersh-v1.7.0-windows-amd64.exe), Linux/macOS. Useful in a workshop/office to send logs, screenshots, firmware or reports: one command — one link. Public links are visible — encrypt (-e) or self-host for sensitive files."
+ ],
+ "eg": [
+  "Download transfersh-v1.7.0-windows-amd64.exe from GitHub releases (dutchcoders/transfer.sh) and put it in PATH as transfersh.exe.",
+  "In a terminal check: transfersh --version.",
+  "Upload: transfersh up myfile.zip — a link like https://.../myfile.zip appears.",
+  "Download: transfersh --download https://.../myfile.zip or curl -L -o myfile.zip <link>.",
+  "Encrypt: transfersh --encrypt --encrypt-key mypass up myfile.zip — send link and password separately; receiver: transfersh --encrypt --encrypt-key mypass --download <link>.",
+  "Limit: transfersh --max-downloads 1 --max-days 1 --expire 24h up myfile.zip.",
+  "Own server: transfersh up --provider http://your-server:8080 file (serve with transfersh server --listener 0.0.0.0:8080)."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11 (также Linux/macOS)",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "32 МБ",
+  "disk": "15 МБ свободного места",
+  "extra": "Интернет и доступ к curl/transfer.sh или собственный сервер (HTTP); не требует установки; консоль Windows/PowerShell; не храните чувствительные данные без шифрования",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "32 MB",
+  "diskEn": "15 MB free space",
+  "extraEn": "Internet and curl/transfer.sh access or your own HTTP server; no installation; Windows console/PowerShell; encrypt sensitive data"
+ },
+ "shot": {"action": "keep"}
+},
+"374": {
+ "s": "Xournal++: рукописные заметки, аннотации PDF и рисование пером на Windows",
+ "f": [
+  "Xournal++ (xournalpp/xournalpp) — бесплатная программа с открытым кодом для рукописных заметок, аннотаций PDF и рисования стилусом/пером. Она позволяет открывать PDF как фон и подписывать/выделять его пером, писать конспекты на клетчатых/линованных страницах, вставлять изображения и текст, используя графический планшет (Wacom и др.) с давлением и наклоном пера.",
+  "Возможности: слои, ластик/исправление штрихов, выбор и перемещение объектов, бесконечная вертикальная прокрутка, несколько вкладок (документы), закладки, сетка/линейки, пользовательские палитры и шаблоны страниц, экспорт в PDF, PNG и Xournal (.xopp), а также плагины (Lua) для доп. функций.",
+  "Xournal++ бесплатен (GPL-2.0), работает на Windows 7–11 x64 (xournalpp-1.3.8-windows-setup-AMD64.exe), Linux/macOS. Полезен студентам, инженерам и специалистам для ведения конспектов, подписей и правок PDF-документов/схем от руки (например, отметить неисправности на схеме, подписать акты) без сканирования; поддерживает мышь и планшеты.",
+  "В программе можно открывать несколько PDF одновременно, annotate/подписывать страницы, сохранять в .xopp и экспортировать PDF; поддерживается восстановление сессии и автосохранение."
+ ],
+ "g": [
+  "Скачайте xournalpp-1.3.8-windows-setup-AMD64.exe со страницы релизов GitHub (xournalpp/xournalpp) и установите.",
+  "Запустите Xournal++ и создайте документ: «File → New» (Ctrl+N) или откройте PDF: «File → Open» (Ctrl+O).",
+  "Выберите инструмент перо (Pen, F) и цвет/толщину в панели сверху; при наличии планшета проверьте давление (Edit → Preferences → Drawing Area).",
+  "Для подписи PDF выберите «Annotate PDF» (при открытии PDF) — страницы станут фоном, рисуйте поверх пером/текстом.",
+  "Добавьте страницы/слои: «Edit → Add Page/Layer»; вставьте изображение: «File → Insert Image».",
+  "Сохраните проект: «File → Save As» → .xopp (редактируемый) и экспортируйте в PDF: «File → Export as PDF».",
+  "Настройте шаблон страницы и сетку в «View → Page Format/Layout»; для быстрых действий используйте горячие клавиши (Pen/Laser/Eraser)."
+ ],
+ "es": "Xournal++: handwritten notes, PDF annotation and pen drawing on Windows",
+ "ef": [
+  "Xournal++ (xournalpp/xournalpp) is a free open-source app for handwriting notes, PDF annotation and pen drawing. Open a PDF as a background and sign/highlight it, write notes on lined/gridded pages, insert images and text, using a graphics tablet (Wacom etc.) with pressure and tilt.",
+  "Features: layers, eraser/stroke editing, object selection/moving, infinite vertical scrolling, multiple tabs, bookmarks, grid/rulers, custom palettes and page templates, export to PDF/PNG/.xopp, Lua plugins.",
+  "Xournal++ is free (GPL-2.0), runs on Windows 7–11 x64 (xournalpp-1.3.8-windows-setup-AMD64.exe), Linux/macOS. Useful for students, engineers and technicians: notes, signatures and hand edits on PDF documents/diagrams (mark faults on a scheme, sign acts) without scanning; supports mouse and tablets."
+ ],
+ "eg": [
+  "Download xournalpp-1.3.8-windows-setup-AMD64.exe from GitHub releases (xournalpp/xournalpp) and install it.",
+  "Launch Xournal++ and create a document: File → New (Ctrl+N) or open a PDF: File → Open (Ctrl+O).",
+  "Pick the Pen tool (F) and colour/width in the top bar; with a tablet check pressure (Edit → Preferences → Drawing Area).",
+  "To annotate a PDF choose Annotate PDF when opening — pages become the background; draw/type over them.",
+  "Add pages/layers: Edit → Add Page/Layer; insert an image: File → Insert Image.",
+  "Save: File → Save As → .xopp (editable) and export: File → Export as PDF.",
+  "Set page format/grid in View → Page Format/Layout; use hotkeys (Pen/Laser/Eraser)."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11 (также Linux/macOS)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (рекомендуется 512 МБ для больших PDF)",
+  "disk": "150 МБ свободного места",
+  "extra": "GTK3 (в установщике); графический планшет/стилус (опционально, для рукописного ввода); права администратора для установки; интернет не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (512 MB recommended for large PDFs)",
+  "diskEn": "150 MB free space",
+  "extraEn": "GTK3 (bundled); graphics tablet/stylus (optional); admin rights for setup; no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"375": {
+ "s": "Komorebi: тайлинг-менеджер окон для Windows (раскладка как в i3/bspwm)",
+ "f": [
+  "komorebi (LGUG2Z/komorebi) — бесплатный тайлинг-менеджер окон для Windows с открытым кодом (Rust). Он автоматически раскладывает окна по экрану (по «стеклянной» или «спиральной» схеме/BSP), превращая обычный рабочий стол в тайловый как в i3/Hyprland: окна занимают экран без перекрытий, переключение — клавиатурой, поддерживаются несколько рабочих столов/мониторов и «плавающие» окна.",
+  "komorebi работает поверх штатного Проводника (без замены оболочки) и управляется конфигурацией (JSON) и CLI (komorebic): привязки клавиш, правила для отдельных приложений (плавающие, игнорируемые, закреплённые), темы/скругления углов (с help от komorebi-bar/whkd), поддержка скрытой панели задач, автозапуск и совместная работа с ahk/whkd для горячих клавиш.",
+  "komorebi бесплатен (MIT), работает на Windows 10/11 x64 (komorebi-0.1.41-x86_64.msi + komorebic/whkd). Полезен разработчикам и пользователям с большими/несколькими мониторами, которым нужен эффективный тайлинг без замены Windows; требует настройки конфига и понимания синтаксиса команд (это «конструктор» для опытных пользователей), а для удобства обычно ставят связку с whkd (горячие клавиши) и komorebi-bar (панель)."
+ ],
+ "g": [
+  "Скачайте komorebi-0.1.41-x86_64.msi, а также архивы whkd и komorebi-bar со страницы релизов GitHub (LGUG2Z/komorebi) и установите/распакуйте в PATH.",
+  "Создайте конфигурацию: скопируйте пример komorebi.json в %USERPROFILE%\\komorebi.json (см. README) и отредактируйте под себя.",
+  "Запустите komorebi от имени администратора (или от пользователя, если настроено): komorebi.exe (или через «Автозагрузка»).",
+  "Запустите whkd с файлом горячих клавиш (whkdrc) для управления окнами (Alt+H/J/K/L и др. — по настройке).",
+  "Проверьте тайлинг: откройте 2–3 окна — они выстроятся в сетку; переключайтесь клавишами (Focus/Stack/Swap).",
+  "Добавьте исключения для игр/приложений в komorebi.json (ignore_rules/float_rules) и перезапустите komorebi (komorebic start/stop/restart).",
+  "Для панели задач/трея запустите komorebi-bar (по желанию) и настройте внешний вид; справка по командам: komorebic --help."
+ ],
+ "es": "Komorebi: tiling window manager for Windows (i3/bspwm-style layouts)",
+ "ef": [
+  "komorebi (LGUG2Z/komorebi) is a free open-source tiling window manager for Windows (Rust). It arranges windows automatically (BSP/spiral layouts) turning the desktop into an i3/Hyprland-like tiled workspace: no overlaps, keyboard switching, multiple workspaces/monitors and floating windows.",
+  "komorebi works on top of the stock Explorer (no shell replacement) and is driven by a JSON config and CLI (komorebic): keybindings, per-app rules (float/ignore/manage), themes/corner rounding (with komorebi-bar/whkd), hidden taskbar, autostart and hotkeys via whkd.",
+  "komorebi is free (MIT), runs on Windows 10/11 x64 (komorebi-0.1.41-x86_64.msi + komorebic/whkd). Useful for developers and multi-monitor users who want efficient tiling without replacing Windows; needs config knowledge (power-user tool) and is usually paired with whkd (hotkeys) and komorebi-bar (bar)."
+ ],
+ "eg": [
+  "Download komorebi-0.1.41-x86_64.msi plus whkd and komorebi-bar archives from GitHub releases (LGUG2Z/komorebi) and install/unpack them to PATH.",
+  "Create a config: copy example komorebi.json to %USERPROFILE%\\komorebi.json (see README) and edit.",
+  "Start komorebi as administrator (or as configured): komorebi.exe (or via autostart).",
+  "Start whkd with a whkdrc file for window hotkeys (Alt+H/J/K/L etc.).",
+  "Check tiling: open 2–3 windows — they snap into a grid; switch with Focus/Stack/Swap keys.",
+  "Add exceptions for games/apps in komorebi.json (ignore_rules/float_rules) and restart (komorebic start/stop/restart).",
+  "Optionally run komorebi-bar for a taskbar/tray; help: komorebic --help."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ",
+  "disk": "30 МБ свободного места",
+  "extra": "Права администратора для установки/управления окнами; whkd и komorebi-bar (из релизов) для горячих клавиш/панели; знание JSON-конфига; интернет не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB",
+  "diskEn": "30 MB free space",
+  "extraEn": "Admin rights for setup/window management; whkd and komorebi-bar (from releases) for hotkeys/bar; JSON config knowledge; no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"376": {
+ "s": "ImageGlass: быстрый просмотрщик изображений для Windows с поддержкой 80+ форматов",
+ "f": [
+  "ImageGlass (d2phap/ImageGlass) — бесплатный быстрый просмотрщик изображений с открытым кодом для Windows (WinUI 3 / .NET 8). Он открывает 80+ форматов (JPG, PNG, WebP, AVIF, HEIC, GIF, TIFF, BMP, RAW/PSD/SVG и др. — через расширения/нативные декодеры), поддерживает анимацию GIF/WebP, прозрачность, большие изображения и масштабирование без потери качества.",
+  "Возможности: листание папки (стрелки), миниатюры/панель превью, кадрирование, поворот/отражение, изменение размера, конвертация в другие форматы, редактирование метаданных EXIF, цветовые профили, палитра/пипетка, «always on top», слайдшоу, пользовательские плагины/темы и интеграция с Проводником («Открыть с помощью»), а также сравнение/просмотр в полноэкранном режиме.",
+  "ImageGlass бесплатен (GPL-3.0), работает на Windows 10 (1903+) / 11 x64 (ImageGlass_10.1.0.1221_win-x64.msi; для Windows 7/8 — версия 8.x). Полезен для быстрого просмотра фото/скриншотов/схем и базовой конвертации (JPG/WebP/PNG) без Photoshop; удобен при работе с большими папками изображений и скриншотами для сайта."
+ ],
+ "g": [
+  "Скачайте ImageGlass_10.1.0.1221_win-x64.msi со страницы релизов GitHub (d2phap/ImageGlass) и установите.",
+  "Запустите ImageGlass; откройте изображение: «File → Open» (Ctrl+O) или перетащите файл в окно.",
+  "Листайте изображения папки стрелками ← → или колесом мыши (с Ctrl — масштаб).",
+  "Для конвертации: «File → Save as» (Ctrl+S) → выберите формат (JPG/PNG/WebP/BMP/...) и качество.",
+  "Быстрая правка: «Edit → Rotate/Crop/Resize» в меню или панели инструментов; EXIF — «View → Image information».",
+  "Настройте: «Settings → Appearance/Viewer» — тема, прозрачность, «always on top», поведение при открытии; назначьте ImageGlass программой по умолчанию для изображений.",
+  "Для GIF/WebP-анимации используйте паузу/шаг кадров в нижней панели; при необходимости включите дополнительные форматы (RAW/PSD) в настройках/плагинах."
+ ],
+ "es": "ImageGlass: fast Windows image viewer supporting 80+ formats",
+ "ef": [
+  "ImageGlass (d2phap/ImageGlass) is a free fast open-source image viewer for Windows (WinUI 3 / .NET 8). It opens 80+ formats (JPG, PNG, WebP, AVIF, HEIC, GIF, TIFF, BMP, RAW/PSD/SVG etc. via extensions/decoders), supports GIF/WebP animation, transparency, large images and zoom without quality loss.",
+  "Features: folder browsing (arrows), thumbnails/preview, crop, rotate/flip, resize, convert formats, EXIF metadata editing, colour profiles, colour picker, always on top, slideshow, plugins/themes and Explorer integration («Open with»).",
+  "ImageGlass is free (GPL-3.0), runs on Windows 10 (1903+)/11 x64 (ImageGlass_10.1.0.1221_win-x64.msi; v8.x for Windows 7/8). Useful for fast viewing of photos/screenshots/diagrams and basic conversion (JPG/WebP/PNG) without Photoshop; handy for big image folders and site screenshots."
+ ],
+ "eg": [
+  "Download ImageGlass_10.1.0.1221_win-x64.msi from GitHub releases (d2phap/ImageGlass) and install it.",
+  "Launch ImageGlass; open an image: File → Open (Ctrl+O) or drag it in.",
+  "Browse the folder with ← → or the mouse wheel (Ctrl + wheel — zoom).",
+  "Convert: File → Save as (Ctrl+S) → choose format (JPG/PNG/WebP/BMP...) and quality.",
+  "Quick edits: Edit → Rotate/Crop/Resize; EXIF — View → Image information.",
+  "Configure: Settings → Appearance/Viewer — theme, transparency, always on top; set ImageGlass as the default image app.",
+  "For GIF/WebP animation use pause/frame stepping in the bottom bar; enable extra formats (RAW/PSD) in settings/plugins if needed."
+ ],
+ "spec": {
+  "os": "Windows 10 (1903+) / 11 (для Windows 7/8.1 — ImageGlass 8.x)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (рекомендуется 512 МБ для больших изображений)",
+  "disk": "150 МБ свободного места",
+  "extra": ".NET Desktop Runtime 8 / Windows App Runtime (в установщике); права администратора для установки; GPU/Direct2D для быстрого рендеринга; интернет не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (512 MB recommended for large images)",
+  "diskEn": "150 MB free space",
+  "extraEn": ".NET Desktop Runtime 8 / Windows App Runtime (bundled); admin rights for setup; GPU/Direct2D for fast rendering; no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"377": {
+ "s": "Subtitle Edit: редактор субтитров для Windows (SRT/ASS/VTT, синхронизация и перевод)",
+ "f": [
+  "Subtitle Edit (SubtitleEdit/subtitleedit) — бесплатный мощный редактор субтитров для Windows с открытым кодом (.NET/WinForms). Он работает с форматами SRT, ASS/SSA, VTT, SUB, SUP (Blu-ray/PGS), SAMI, TTML, EBU STL и др. (200+ форматов импорта/экспорта), поддерживает визуальный редактор строк с таймкодами, встроенный видеоплеер (LibVLC) с предпросмотром синхронизации и волновой формой аудиодорожки.",
+  "Функции: автоматическая синхронизация по волновой форме/речи, сдвиг/масштабирование таймингов, исправление ошибок OCR/пунктуации, автоматический перевод (Google/Bing/DeepL/LibreTranslate и др.), проверка орфографии (Hunspell), поиск/замена и регулярные выражения, объединение/разбиение строк, работа с ASS-стилями и тегами, менеджер словарей, пакетный режим командной строки.",
+  "Subtitle Edit бесплатен (GPL-3.0), работает на Windows 7–11 x64 (SubtitleEdit-Windows-x64-Setup.exe), .NET Framework 4.8+. Полезен переводчикам, видеомейкерам и при подготовке учебных видео: быстро создать/поправить/синхронизировать субтитры, перевести и вшить их в видео. Для OCR Blu-ray (SUP) и перевода нужны интернет/доп. компоненты (Tesseract/VLC), которые устанавливаются по запросу."
+ ],
+ "g": [
+  "Скачайте SubtitleEdit-Windows-x64-Setup.exe со страницы релизов GitHub (SubtitleEdit/subtitleedit) и установите (.NET Framework 4.8+ требуется).",
+  "Запустите Subtitle Edit; откройте видео: «Video → Open video file» (Ctrl+O) — появится предпросмотр и аудиодорожка.",
+  "Откройте/создайте субтитры: «File → Open» (.srt/.ass/.vtt) или «File → New» и добавляйте строки кнопкой «Insert».",
+  "Синхронизируйте: «Synchronization → Adjust times» (сдвиг/масштаб) или «Synchronization → Visual sync/Adjust audio» — для автосинхронизации по волновой форме.",
+  "Исправьте текст: «Tools → Fix common errors» (пунктуация/пробелы), «Spell check»; для перевода: «Auto-translate» (выберите сервис).",
+  "Сохраните: «File → Save as» (выберите формат SRT/ASS/VTT); проверьте предпросмотр в плеере (Play).",
+  "Для встраивания используйте обработку видеоконвертером (Subtitle Edit может вызвать FFmpeg: «Video → Generate video» / «Burn-in») или оставьте внешний .srt рядом с видео."
+ ],
+ "es": "Subtitle Edit: subtitle editor for Windows (SRT/ASS/VTT, sync and translation)",
+ "ef": [
+  "Subtitle Edit (SubtitleEdit/subtitleedit) is a free powerful open-source subtitle editor for Windows (.NET/WinForms). It handles SRT, ASS/SSA, VTT, SUB, SUP (Blu-ray/PGS), SAMI, TTML, EBU STL and 200+ import/export formats, with a visual line editor, integrated video player (LibVLC) preview and audio waveform.",
+  "Features: auto-sync by waveform/speech, time shift/scale, OCR fixes, auto-translation (Google/Bing/DeepL/LibreTranslate etc.), spell check (Hunspell), find/replace with regex, merge/split lines, ASS styles/tags, dictionaries and CLI batch mode.",
+  "Subtitle Edit is free (GPL-3.0), runs on Windows 7–11 x64 (SubtitleEdit-Windows-x64-Setup.exe), .NET Framework 4.8+. Useful for translators, video makers and training videos: create/fix/sync subtitles, translate and burn in. SUP OCR and translation need internet/extra components (Tesseract/VLC) installed on request."
+ ],
+ "eg": [
+  "Download SubtitleEdit-Windows-x64-Setup.exe from GitHub releases (SubtitleEdit/subtitleedit) and install it (.NET Framework 4.8+ required).",
+  "Launch Subtitle Edit; open video: Video → Open video file (Ctrl+O) — preview and audio track appear.",
+  "Open/create subtitles: File → Open (.srt/.ass/.vtt) or File → New, add lines with Insert.",
+  "Sync: Synchronization → Adjust times (shift/scale) or Visual sync/Adjust audio for waveform auto-sync.",
+  "Fix text: Tools → Fix common errors, Spell check; translate: Auto-translate (pick a service).",
+  "Save: File → Save as (SRT/ASS/VTT); check preview in the player (Play).",
+  "To burn in use Video → Generate video (FFmpeg) or keep the .srt next to the video."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый (OCR/перевод нагружают CPU/сеть)",
+  "ram": "512 МБ (рекомендуется 1 ГБ с видео)",
+  "disk": "200 МБ свободного места",
+  "extra": ".NET Framework 4.8+ (в Windows 10/11); LibVLC (в комплекте/по запросу) для предпросмотра; Tesseract (опционально, для OCR); интернет для автоперевода; права администратора для установки",
+  "cpuEn": "Any x86-compatible (OCR/translation load CPU/network)",
+  "ramEn": "512 MB (1 GB recommended with video)",
+  "diskEn": "200 MB free space",
+  "extraEn": ".NET Framework 4.8+ (Win10/11); LibVLC (bundled/on request) for preview; Tesseract (optional, OCR); internet for translation; admin rights for setup"
+ },
+ "shot": {"action": "keep"}
+},
+"378": {
+ "s": "PPSSPP: быстрый эмулятор PSP для Windows, Android и других платформ",
+ "f": [
+  "PPSSPP (hrydgard/ppsspp) — бесплатный эмулятор портативной консоли Sony PSP с открытым кодом (C++). Он запускает игры PSP (ISO/CSO и домашние программы) на Windows, Android, iOS, macOS и Linux, поддерживая высокое внутреннее разрешение (апскейлинг HD/4K), сглаживание, шейдеры, сохранения состояния (save states), читы, геймпады и клавиатуру.",
+  "Эмулятор имеет подробные настройки графики (бэкенды Vulkan/Direct3D 11/OpenGL, масштаб разрешения, пост-обработка), звука (декодирование Atrac3/AT3/AAC/MP3), управления (переназначение кнопок, аналоговые стики), а также поддержку сетевой игры/инфраструктуры (Ad-hoc через локальную сеть/интернет). Большинство игр PSP идут на полной скорости даже на среднем ПК.",
+  "PPSSPP бесплатен (GPL-2.0), работает на Windows 7–11 x64 (PPSSPP-v2.0.2-Windows-x64.zip — портативная сборка), Android/iOS/macOS. Полезен для ретро-игр PSP на ПК и в дороге (смартфон + геймпад); образы игр (ISO/CSO) берите только с ваших собственных дисков UMD — распространение игр защищено авторским правом."
+ ],
+ "g": [
+  "Скачайте PPSSPP-v2.0.2-Windows-x64.zip со страницы релизов GitHub (hrydgard/ppsspp) или с ppsspp.org и распакуйте (например, C:\\Games\\PPSSPP).",
+  "Запустите PPSSPPWindows64.exe; при первом запуске мастер предложит язык/настройки — пройдите его.",
+  "Скопируйте ваш образ игры (ISO/CSO) на ПК; в PPSSPP нажмите «Browse» и укажите файл (или перетащите его в окно).",
+  "Играйте: управление по умолчанию — стрелки/WASD, кнопки Z/X/A/S (крест/круг/квадрат/треугольник), Enter (Start); переназначьте в «Settings → Controls → Control mapping».",
+  "Настройте графику: «Settings → Graphics» — Backend (Vulkan/D3D11), Rendering resolution (×2–×4), Postprocessing shader (FXAA/CRT), Frame skipping.",
+  "Подключите геймпад (XInput): «Settings → Controls → Control mapping» → выберите Gamepad; при желании сохраняйте/загружайте состояния (Save/Load state, F2/F4).",
+  "Для сетевой игры включите «Settings → Networking → Enable networking»; обновите сборку, скачивая новые релизы (настройки в memstick/PSP)."
+ ],
+ "es": "PPSSPP: fast PSP emulator for Windows, Android and other platforms",
+ "ef": [
+  "PPSSPP (hrydgard/ppsspp) is a free open-source (C++) emulator of the Sony PSP handheld. It runs PSP games (ISO/CSO and homebrew) on Windows, Android, iOS, macOS and Linux with internal resolution upscaling (HD/4K), anti-aliasing, shaders, save states, cheats, gamepads and keyboard.",
+  "Detailed graphics (Vulkan/Direct3D 11/OpenGL backends, resolution scale, post-processing), audio and control mapping (buttons, analog sticks) settings, plus ad-hoc network play over LAN/internet. Most PSP titles run at full speed even on average PCs.",
+  "PPSSPP is free (GPL-2.0), runs on Windows 7–11 x64 (PPSSPP-v2.0.2-Windows-x64.zip — portable), Android/iOS/macOS. Great for PSP retro gaming on PC and on the go (phone + gamepad); use game images (ISO/CSO) only from your own UMD discs — game distribution is copyrighted."
+ ],
+ "eg": [
+  "Download PPSSPP-v2.0.2-Windows-x64.zip from GitHub releases (hrydgard/ppsspp) or ppsspp.org and unpack it (e.g. C:\\Games\\PPSSPP).",
+  "Run PPSSPPWindows64.exe; the first-run wizard asks for language/settings.",
+  "Copy your game image (ISO/CSO) to the PC; press Browse and pick the file (or drag it into the window).",
+  "Play: default keys — arrows/WASD, Z/X/A/S (cross/circle/square/triangle), Enter (Start); remap in Settings → Controls → Control mapping.",
+  "Tune graphics: Settings → Graphics — Backend (Vulkan/D3D11), Rendering resolution (×2–×4), Postprocessing shader (FXAA/CRT), Frame skipping.",
+  "Connect a gamepad (XInput) via Control mapping; save/load states (F2/F4).",
+  "For ad-hoc play enable Settings → Networking → Enable networking; update by downloading new releases (settings in memstick/PSP)."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11 (также Android/iOS/macOS/Linux)",
+  "bit": "x64",
+  "cpu": "2-ядерный 2 ГГц+ (рекомендуется 4 ядра)",
+  "ram": "1 ГБ (рекомендуется 2 ГБ)",
+  "disk": "100 МБ + место под образы игр (0.5–1.8 ГБ на игру)",
+  "extra": "GPU с Direct3D 11/Vulkan/OpenGL 3; VC++ runtime (в комплекте); геймпад XInput (желательно); портативная сборка; образы игр — только свои UMD (авторские права)",
+  "cpuEn": "Dual-core 2 GHz+ (4 cores recommended)",
+  "ramEn": "1 GB (2 GB recommended)",
+  "diskEn": "100 MB + game images (0.5–1.8 GB per game)",
+  "extraEn": "GPU with Direct3D 11/Vulkan/OpenGL 3; VC++ runtime (bundled); XInput gamepad (recommended); portable build; use only your own UMD images (copyright)"
+ },
+ "shot": {"action": "keep"}
+},
+"379": {
+ "s": "HGhub: плагинный медиаплеер на Rust для Windows",
+ "f": [
+  "HGhub (Minireel/HGhub) — бесплатный медиаплеер с открытым кодом (Rust, Tauri/ui), построенный вокруг плагинов: встроенный плеер и подключаемые расширения-источники/скраперы добавляют каталоги и онлайн-ресурсы для просмотра видео.",
+  "Приложение лёгкое (≈4 МБ установщик), имеет современный интерфейс (тёмная/светлая тема), библиотеку/поиск и настройки плагинов (установка из магазина/локально). Оно подходит для просмотра локальных и онлайн-видеоматериалов через единый интерфейс с расширяемой функциональностью.",
+  "HGhub бесплатен (открытый код), работает на Windows 10/11 x64 (HGhub_0.0.11_x64-setup.exe; требует WebView2). Проект молодой (0.0.x), поэтому стабильность/набор плагинов могут меняться; подходит тем, кто любит расширяемые плееры и хочет попробовать что-то легче VLC/PotPlayer. Для онлайн-плагинов нужен интернет, и проверяйте источник на легальность контента."
+ ],
+ "g": [
+  "Скачайте HGhub_0.0.11_x64-setup.exe со страницы релизов GitHub (Minireel/HGhub) и установите.",
+  "Запустите HGhub; при первом старте пройдите приветствие и откройте раздел «Plugins/Extensions».",
+  "Добавьте/включите нужные плагины (установка из репозитория/локальная папка — по интерфейсу); проверьте статус «enabled».",
+  "Откройте локальный файл: «Open file» или перетащите видео в окно (MP4/MKV/AVI и т.п.).",
+  "Для онлайн-источников перейдите в соответствующий раздел плагина/каталог и выберите видео для воспроизведения.",
+  "Настройте внешний вид/плеер: «Settings → Appearance/Player» (тема, аппаратное декодирование, субтитры).",
+  "Обновляйте приложение и плагины через раздел «About/Updates»; при проблемах со стримом проверьте сеть/прокси."
+ ],
+ "es": "HGhub: a plugin-based media player in Rust for Windows",
+ "ef": [
+  "HGhub (Minireel/HGhub) is a free open-source media player (Rust, Tauri/UI) built around plugins: a built-in player plus pluggable extensions/scrapers that add catalogs and online sources for video playback.",
+  "The app is light (~4 MB installer), has a modern UI (dark/light), library/search and plugin settings (install from the store/locally). It is suitable for watching local and online video through a single extensible interface.",
+  "HGhub is free (open source), runs on Windows 10/11 x64 (HGhub_0.0.11_x64-setup.exe; needs WebView2). A young project (0.0.x), so stability/plugins may change; for users who like extensible players and want something lighter than VLC/PotPlayer. Online plugins need internet; check content legality."
+ ],
+ "eg": [
+  "Download HGhub_0.0.11_x64-setup.exe from GitHub releases (Minireel/HGhub) and install it.",
+  "Launch HGhub; complete the welcome and open Plugins/Extensions.",
+  "Add/enable needed plugins (install from the repo/local folder); check the enabled status.",
+  "Open a local file: Open file or drag a video (MP4/MKV/AVI etc.) into the window.",
+  "For online sources open the plugin's section/catalog and pick a video.",
+  "Tune appearance/player: Settings → Appearance/Player (theme, hardware decoding, subtitles).",
+  "Update the app and plugins via About/Updates; on streaming issues check network/proxy."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый (GPU-декодирование рекомендуется)",
+  "ram": "256 МБ (рекомендуется 512 МБ)",
+  "disk": "50 МБ свободного места",
+  "extra": "WebView2 Runtime (в Windows 11/установщике); интернет для онлайн-плагинов; GPU/DirectX для видео; права администратора для установки",
+  "cpuEn": "Any x86-compatible (GPU decoding recommended)",
+  "ramEn": "256 MB (512 MB recommended)",
+  "diskEn": "50 MB free space",
+  "extraEn": "WebView2 Runtime (Win11/installer); internet for online plugins; GPU/DirectX for video; admin rights for setup"
+ },
+ "shot": {"action": "keep"}
+},
+"380": {
+ "s": "EverythingToolbar: поиск Everything прямо с панели задач Windows",
+ "f": [
+  "EverythingToolbar (srwi/EverythingToolbar) — бесплатное расширение с открытым кодом (.NET), которое встраивает поиск утилиты Everything (мгновенный поиск файлов по индексу NTFS) прямо в панель задач Windows 10/11. Оно добавляет поле/кнопку поиска в панель задач: вводите имя файла — результаты всплывают в выпадающем списке, как в меню «Пуск».",
+  "Toolbar поддерживает интеграцию с поиском Windows (замена штатного поиска в панели задач), горячие клавиши (Win+S или настраиваемые), быстрое открытие папки/файла, контекстное меню Проводника, фильтры (по расширению/типу), настройки внешнего вида (тема/иконка/ширина), а также работу с Everything-сервисом (требуется установленный Everything 1.4+ и запущенный сервис/индекс).",
+  "EverythingToolbar бесплатен (MIT), работает на Windows 10/11 x64/x86 (EverythingToolbar-3.6.0-x64.exe). Полезен всем, кто ищет файлы часто: поиск по миллионам файлов мгновенно с панели задач без открытия окна Everything — удобно при работе с большими архивами прошивок/дистрибутивов/документов. Требует установленного и проиндексированного Everything."
+ ],
+ "g": [
+  "Установите Everything (voidtools.com) и убедитесь, что индекс построен и служба Everything запущена (окно Everything открывается и ищет файлы).",
+  "Скачайте EverythingToolbar-3.6.0-x64.exe со страницы релизов GitHub (srwi/EverythingToolbar) и установите.",
+  "Запустите настройщик EverythingToolbar (мастер при установке или из меню «Пуск»): выберите «Enable toolbar» / режим замены поиска панели задач (зависит от версии Windows).",
+  "Нажмите на поле/иконку поиска на панели задач и введите запрос (например, *proshivka*.bin) — результаты появятся мгновенно.",
+  "Настройте горячую клавишу: Settings → Shortcuts → задайте Win+S (или другую) для открытия поиска.",
+  "Откройте контекстное меню результата (правый клик): «Open file location», «Copy path», «Open with».",
+  "Настройте внешний вид: Settings → Appearance (тема, компактный режим, ширина списка); при обновлении Everything 1.5 проверьте совместимость версии."
+ ],
+ "es": "EverythingToolbar: Everything search right on the Windows taskbar",
+ "ef": [
+  "EverythingToolbar (srwi/EverythingToolbar) is a free open-source .NET extension that embeds the Everything search (instant NTFS-indexed file search) into the Windows 10/11 taskbar. A search field/button appears on the taskbar: type a file name — results pop up like the Start menu.",
+  "The toolbar integrates with Windows search (replacing the taskbar search), supports hotkeys (Win+S or custom), quick open/copy path, Explorer context menu, filters (by extension/type), appearance settings (theme/icon/width) and works with the Everything service (Everything 1.4+ installed and indexed).",
+  "EverythingToolbar is free (MIT), runs on Windows 10/11 x64/x86 (EverythingToolbar-3.6.0-x64.exe). Useful for frequent file search: instant search over millions of files from the taskbar without opening Everything — handy with big archives of firmware/installers/documents. Requires Everything installed."
+ ],
+ "eg": [
+  "Install Everything (voidtools.com) and make sure the index is built and the service is running.",
+  "Download EverythingToolbar-3.6.0-x64.exe from GitHub releases (srwi/EverythingToolbar) and install it.",
+  "Run the EverythingToolbar setup wizard (during install or from Start): choose Enable toolbar / taskbar search replacement mode (depends on the Windows version).",
+  "Click the search field/icon on the taskbar and type a query (e.g. *firmware*.bin) — results appear instantly.",
+  "Set a hotkey: Settings → Shortcuts → assign Win+S (or another).",
+  "Right-click a result: Open file location, Copy path, Open with.",
+  "Tune appearance: Settings → Appearance (theme, compact mode, list width); after upgrading to Everything 1.5 check compatibility."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ (без учёта Everything)",
+  "disk": "50 МБ свободного места",
+  "extra": "Установленный Everything 1.4+ (или 1.5 — проверьте совместимость) с запущенной службой/индексом; права администратора для установки; .NET (в установщике)",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB (besides Everything)",
+  "diskEn": "50 MB free space",
+  "extraEn": "Installed Everything 1.4+ (or 1.5 — check compatibility) with running service/index; admin rights for setup; .NET (bundled)"
+ },
+ "shot": {"action": "keep"}
+},
+"381": {
+ "s": "Kopia: быстрый дедуплицирующий бэкап с шифрованием (локально, S3, SFTP, WebDAV и др.)",
+ "f": [
+  "Kopia (kopia/kopia) — бесплатный инструмент резервного копирования с открытым кодом (Go), с дедупликацией, сжатием, шифрованием (AES-256-GCM/ChaCha20) и версионированием. Он делает снимки (snapshots) папок/дисков с политиками хранения, восстановлением отдельных файлов и проверкой целостности.",
+  "Репозиторий бэкапов хранится локально (внешний диск/сеть), на S3/MinIO, Backblaze B2, Azure, Google Cloud, WebDAV, SFTP, rclone и др. Есть два интерфейса: KopiaUI (удобное настольное приложение для Windows/macOS/Linux) и CLI (kopia snapshot create/restore/list/mount, kopia mount — виртуальный диск с историей версий). Дедупликация (контент-адресуемые блоки) экономит место при частых бэкапах.",
+  "Kopia бесплатен (Apache-2.0), работает на Windows 7–11 x64 (KopiaUI-Setup-0.23.1.exe — настольное приложение), macOS/Linux. Полезен как простое и надёжное решение бэкапа документов/проектов/рабочих папок в облако или на внешний диск с шифрованием и историей версий; перед началом задайте пароль репозитория (храните надёжно — без него восстановление невозможно) и расписание снимков."
+ ],
+ "g": [
+  "Скачайте KopiaUI-Setup-0.23.1.exe со страницы релизов GitHub (kopia/kopia) и установите.",
+  "Запустите KopiaUI; нажмите «New Repository» → выберите хранилище (Filesystem — диск/папка, S3, WebDAV, SFTP...) и заполните параметры.",
+  "Задайте пароль шифрования репозитория (надёжно сохраните); выберите алгоритм (например, AES-256-GCM/ChaCha20) и создайте репозиторий.",
+  "Создайте политику/расписание снимков: «Snapshots → New Policy/Source» → укажите папки (C:\\Docs, проекты), интервал (часы/дни) и хранение (keep latest/hourly/daily).",
+  "Запустите первый снимок: «Snapshot Now» — дождитесь завершения (Kopia дедуплицирует данные).",
+  "Проверьте восстановление: «Snapshots → Browse/Restore» — выберите файл и восстановите в другую папку (Mount — как виртуальный диск).",
+  "Для CLI сервера/автоматизации: kopia repository connect/ create, kopia snapshot create <path>, kopia snapshot list; проверка: kopia repository verify."
+ ],
+ "es": "Kopia: fast deduplicating encrypted backups (local, S3, SFTP, WebDAV etc.)",
+ "ef": [
+  "Kopia (kopia/kopia) is a free open-source Go backup tool with deduplication, compression, encryption (AES-256-GCM/ChaCha20) and versioning. It snapshots folders/drives with retention policies, restores single files and verifies integrity.",
+  "Repositories can be local (external disk/network), S3/MinIO, Backblaze B2, Azure, Google Cloud, WebDAV, SFTP, rclone and more. Two frontends: KopiaUI (desktop app for Windows/macOS/Linux) and CLI (kopia snapshot create/restore/list/mount; kopia mount — virtual drive with version history). Content-addressed deduplication saves space on frequent backups.",
+  "Kopia is free (Apache-2.0), runs on Windows 7–11 x64 (KopiaUI-Setup-0.23.1.exe), macOS/Linux. A simple reliable backup for docs/projects to cloud or external disk with encryption and history; set a repository password (store it safely — without it restore is impossible) and a snapshot schedule."
+ ],
+ "eg": [
+  "Download KopiaUI-Setup-0.23.1.exe from GitHub releases (kopia/kopia) and install it.",
+  "Launch KopiaUI; press New Repository → pick storage (Filesystem — disk/folder, S3, WebDAV, SFTP...) and fill in parameters.",
+  "Set a repository encryption password (store it safely); choose the algorithm (AES-256-GCM/ChaCha20) and create.",
+  "Create a snapshot policy/schedule: Snapshots → New Policy/Source → folders (C:\\Docs, projects), interval (hours/days) and retention (keep latest/hourly/daily).",
+  "Run the first snapshot: Snapshot Now — wait until done (Kopia deduplicates).",
+  "Test restore: Snapshots → Browse/Restore — pick a file and restore to another folder (Mount gives a virtual drive).",
+  "CLI/server automation: kopia repository connect/create, kopia snapshot create <path>, kopia snapshot list; verify: kopia repository verify."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11 (также macOS/Linux)",
+  "bit": "x64",
+  "cpu": "2-ядерный (дедупликация/шифрование используют CPU)",
+  "ram": "512 МБ (рекомендуется 1 ГБ)",
+  "disk": "300 МБ свободного места + место под репозиторий",
+  "extra": "Права администратора для установки; хранилище (диск/сеть/S3/WebDAV/SFTP); интернет для облачных репозиториев; пароль репозитория храните надёжно",
+  "cpuEn": "Dual-core (dedup/encryption use CPU)",
+  "ramEn": "512 MB (1 GB recommended)",
+  "diskEn": "300 MB free space + repository space",
+  "extraEn": "Admin rights for setup; storage (disk/network/S3/WebDAV/SFTP); internet for cloud repos; keep the repository password safe"
+ },
+ "shot": {"action": "keep"}
+},
+"382": {
+ "s": "OmniGet: бесплатный загрузчик видео, музыки и купленных курсов + MCP-сервер",
+ "f": [
+  "OmniGet (tonhowtf/omniget) — бесплатный загрузчик с открытым кодом (Rust), который скачивает видео с YouTube, музыку и курсы, купленные на Hotmart, Udemy, Kiwify, а также работает как локальный MCP-сервер, позволяющий Claude Code, Codex и Cursor использовать ваши авторизованные аккаунты, встроенный браузер и файлы.",
+  "Приложение поддерживает выбор качества/формата видео, извлечение аудио (MP3/M4A), загрузку плейлистов/курсов с встроенным браузером для входа в аккаунты (сессия сохраняется), а также MCP-интеграцию для автоматизации: агент может запросить загрузку/поиск через локальный сервер. Интерфейс нативный, лёгкий.",
+  "OmniGet бесплатен (открытый код), работает на Windows 10/11 x64 (omniget-fullcontrol_1.0.5_x64.exe), macOS/Linux. Требует интернета; для платных курсов — ваши собственные купленные аккаунты (соблюдайте лицензии/авторские права и условия сервисов). Полезен для офлайн-сохранения обучающих материалов и музыкальных треков; для YouTube и подобных сервисов возможны ограничения по изменению их API."
+ ],
+ "g": [
+  "Скачайте omniget-fullcontrol_1.0.5_x64.exe со страницы релизов GitHub (tonhowtf/omniget) и установите.",
+  "Запустите OmniGet; откройте раздел загрузок и вставьте ссылку на видео/плейлист/курс.",
+  "При необходимости войдите в аккаунт курса во встроенном браузере (сессия сохранится локально).",
+  "Выберите формат/качество (видео MP4/аудио MP3/M4A) и папку сохранения в настройках.",
+  "Нажмите «Download» и следите за прогрессом; для курса выберите модули/уроки, которые нужно скачать.",
+  "Для MCP-режима: включите локальный MCP-сервер в настройках (On) и укажите его в конфиге Claude Code/Codex/Cursor (см. README — команда/порт).",
+  "Проверьте файлы в папке загрузок; обновляйтесь через релизы — API сервисов меняются, старые версии могут перестать работать."
+ ],
+ "es": "OmniGet: free downloader for video, music and purchased courses + MCP server",
+ "ef": [
+  "OmniGet (tonhowtf/omniget) is a free open-source downloader (Rust) for YouTube video, music and courses purchased on Hotmart, Udemy, Kiwify; it also runs a local MCP server letting Claude Code, Codex and Cursor use your authorised accounts, built-in browser and files.",
+  "It supports quality/format selection, audio extraction (MP3/M4A), playlists/course downloads with a built-in browser for logins (session kept) and MCP integration for automation. Native lightweight UI.",
+  "OmniGet is free (open source), runs on Windows 10/11 x64 (omniget-fullcontrol_1.0.5_x64.exe), macOS/Linux. Needs internet; for paid courses use your own purchased accounts (respect licences/terms). Useful for offline learning materials and music; YouTube and similar services may change APIs."
+ ],
+ "eg": [
+  "Download omniget-fullcontrol_1.0.5_x64.exe from GitHub releases (tonhowtf/omniget) and install it.",
+  "Launch OmniGet and paste a video/playlist/course link into the downloads section.",
+  "If needed sign in to the course account in the built-in browser (session stays local).",
+  "Choose format/quality (MP4 video / MP3/M4A audio) and the output folder in settings.",
+  "Press Download and watch progress; for a course pick items to download.",
+  "For MCP: enable the local MCP server in settings and add it to Claude Code/Codex/Cursor config (see README for command/port).",
+  "Check the output folder; update via releases — service APIs change."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также macOS/Linux)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ",
+  "disk": "100 МБ + место под загрузки",
+  "extra": "WebView2 (для встроенного браузера); интернет; аккаунты для курсов — ваши собственные; FFmpeg (в комплекте/по запросу); права администратора для установки",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB",
+  "diskEn": "100 MB + download space",
+  "extraEn": "WebView2 (built-in browser); internet; your own accounts for courses; FFmpeg (bundled/on request); admin rights for setup"
+ },
+ "shot": {"action": "keep"}
+},
+"383": {
+ "s": "Radarr: менеджер коллекции фильмов с автоматическим поиском и загрузкой",
+ "f": [
+  "Radarr (Radarr/Radarr) — бесплатное приложение с открытым кодом (.NET) для управления коллекцией фильмов: отслеживает список фильмов, ищет доступные релизы через индексаторы (Torznab/Newznab, интегрируется с Prowlarr/Jackett), скачивает их через торрент/Usenet-клиенты (qBittorrent, Transmission, Deluge, SABnzbd и др.), переименовывает и раскладывает файлы по папкам, обновляет метаданные (постеры, описания) и отслеживает качество (1080p/4K, HDR, аудио).",
+  "Веб-интерфейс (по умолчанию http://localhost:7878) содержит: «Movies» (библиотека/желаемое), «Activity» (очередь загрузок/импорт), «Calendar» (премьеры), «Settings» (качество, размеры, клиенты, индексаторы, уведомления в Telegram/Discord/почту), а также систему проверки качества и повторного поиска (upgrades).",
+  "Radarr бесплатен (GPL-3.0), работает на Windows 7–11 x64/x86 (Radarr.master.7.1.2.11103.windows-core-x64-installer.exe), Linux/macOS/Docker. Полезен для автоматизации медиатеки (Plex/Emby/Jellyfin/Kodi); соблюдайте законодательство своего региона и используйте только разрешённые источники/контент. Требует настроенных индексаторов и торрент/Usenet-клиента."
+ ],
+ "g": [
+  "Скачайте Radarr.master.7.1.2.11103.windows-core-x64-installer.exe со страницы релизов GitHub (Radarr/Radarr) и установите (ставится как служба/трей).",
+  "Откройте http://localhost:7878; при первом запуске задайте пароль (Settings → General → Security) и язык интерфейса.",
+  "Настройте папки: Settings → Media Management (корневая папка фильмов, переименование по шаблону, перемещение/переименование).",
+  "Добавьте торрент-клиент: Settings → Download Clients → + (qBittorrent/Transmission и др.; host/port/логин).",
+  "Добавьте индексаторы: Settings → Indexers → + → Torznab (URL Prowlarr/Jackett + API Key).",
+  "Настройте качество/профили: Settings → Quality (HD-1080p/Ultra-HD), Custom Formats; затем «Movies → Add New Movie» и добавьте фильмы в библиотеку.",
+  "Проверьте «Activity → Queue»: Radarr найдёт релизы (при необходимости нажмите «Search/Movie search»), скачает и импортирует; следите за логами (System → Events)."
+ ],
+ "es": "Radarr: movie collection manager with automated search and download",
+ "ef": [
+  "Radarr (Radarr/Radarr) is a free open-source .NET app to manage your movie collection: it tracks a movie list, searches releases via indexers (Torznab/Newznab, integrates with Prowlarr/Jackett), downloads with torrent/Usenet clients (qBittorrent, Transmission, Deluge, SABnzbd etc.), renames/organises files, enriches metadata (posters, descriptions) and monitors quality (1080p/4K, HDR, audio).",
+  "The web UI (http://localhost:7878) includes Movies, Activity (queue/import), Calendar (premieres), Settings (quality sizes, clients, indexers, Telegram/Discord/email notifications) and a quality-upgrade system.",
+  "Radarr is free (GPL-3.0), runs on Windows 7–11 x64/x86 (Radarr.master.7.1.2.11103.windows-core-x64-installer.exe), Linux/macOS/Docker. Useful for automating a media library (Plex/Emby/Jellyfin/Kodi); obey your local laws and use only allowed sources/content. Needs configured indexers and a download client."
+ ],
+ "eg": [
+  "Download Radarr.master.7.1.2.11103.windows-core-x64-installer.exe from GitHub releases (Radarr/Radarr) and install it (service/tray).",
+  "Open http://localhost:7878; on first run set a password (Settings → General → Security) and UI language.",
+  "Set folders: Settings → Media Management (movies root folder, rename template, move/rename).",
+  "Add a torrent client: Settings → Download Clients → + (qBittorrent/Transmission; host/port/login).",
+  "Add indexers: Settings → Indexers → + → Torznab (Prowlarr/Jackett URL + API Key).",
+  "Set quality/profiles: Settings → Quality (HD-1080p/Ultra-HD), Custom Formats; then Movies → Add New Movie.",
+  "Check Activity → Queue: Radarr finds releases (Search if needed), downloads and imports; follow System → Events."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11 (также Linux/macOS/Docker)",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (рекомендуется 512 МБ)",
+  "disk": "200 МБ свободного места + место под медиатеку",
+  "extra": ".NET (в установщике); локальный порт 7878; индексаторы (Prowlarr/Jackett/Torznab) и торрент/Usenet-клиент; права администратора для службы; соблюдайте законодательство",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (512 MB recommended)",
+  "diskEn": "200 MB free space + media library space",
+  "extraEn": ".NET (bundled); local port 7878; indexers (Prowlarr/Jackett/Torznab) and a torrent/Usenet client; admin rights for the service; obey local laws"
+ },
+ "shot": {"action": "keep"}
+},
+"384": {
+ "s": "optimizerDuck: бесплатный оптимизатор Windows (производительность, приватность, простота)",
+ "f": [
+  "optimizerDuck (itsfatduck/optimizerDuck) — бесплатный открытый оптимизатор Windows для повышения производительности, приватности и удобства. Он предлагает набор твиков/настроек в аккуратном интерфейсе: отключение телеметрии и рекламы, управление службами и задачами, очистка временных файлов/кэшей, настройки Проводника/панели задач, энергосбережения и отзывчивости системы.",
+  "Приложение группирует функции по категориям (Performance, Privacy, System, Cleanup, Network и т.п.), показывает описание каждого изменения и позволяет включать/выключать его; изменения применяются к реестру/службам, а для отката рекомендуется точка восстановления (в программе предусмотрена возможность отмены).",
+  "optimizerDuck бесплатен (открытый код), работает на Windows 10/11 x64 (optimizerDuck-Windows-x64-2.30.0.exe). Полезен для быстрой первичной настройки ПК после установки Windows: убрать лишние фоновые службы и рекламу, освободить место и уменьшить нагрузку. Перед применением создайте точку восстановления и читайте описания твиков; на рабочем ПК не отключайте нужные вам службы."
+ ],
+ "g": [
+  "Создайте точку восстановления системы (Create a Restore Point).",
+  "Скачайте optimizerDuck-Windows-x64-2.30.0.exe со страницы релизов GitHub (itsfatduck/optimizerDuck) и установите/запустите от имени администратора.",
+  "Откройте раздел «Performance» (или аналог): просмотрите список твиков, прочитайте описания и включите нужные (например, отключение анимаций/фоновых служб).",
+  "Перейдите в «Privacy»: отключите телеметрию, рекламные идентификаторы, рекомендации/рекламу в Windows.",
+  "В «Cleanup» запустите очистку временных файлов/кэшей (проверьте, что отмечено).",
+  "Примените изменения (Apply) — приложение сообщит о результате; перезагрузка может понадобиться.",
+  "Проверьте работу системы; при проблемах восстановите точку или откатите конкретный твик в программе (Revert/Undo)."
+ ],
+ "es": "optimizerDuck: free Windows optimizer (performance, privacy, simplicity)",
+ "ef": [
+  "optimizerDuck (itsfatduck/optimizerDuck) is a free open-source Windows optimizer for performance, privacy and simplicity. It offers tweaks in a clean UI: disabling telemetry/ads, managing services and tasks, cleaning temp files/caches, Explorer/taskbar options, power and responsiveness settings.",
+  "Tweaks are grouped (Performance, Privacy, System, Cleanup, Network...), each with a description and a toggle; changes apply to the registry/services and a restore point is recommended (the app offers revert).",
+  "optimizerDuck is free (open source), runs on Windows 10/11 x64 (optimizerDuck-Windows-x64-2.30.0.exe). Useful for initial PC tuning after Windows setup: cut background services/ads, free space, reduce load. Create a restore point first and read tweak descriptions; do not disable services you need."
+ ],
+ "eg": [
+  "Create a System Restore Point.",
+  "Download optimizerDuck-Windows-x64-2.30.0.exe from GitHub releases (itsfatduck/optimizerDuck) and run it as administrator.",
+  "Open Performance: read descriptions and enable needed tweaks (disable animations/background services).",
+  "Go to Privacy: disable telemetry, ad IDs, Windows recommendations/ads.",
+  "In Cleanup run temp/cache cleanup (check what is selected).",
+  "Apply — the app reports results; a reboot may be needed.",
+  "Verify the system; on issues restore the point or revert the tweak."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ",
+  "disk": "50 МБ свободного места",
+  "extra": "Права администратора; точка восстановления перед изменениями; .NET (в установщике); интернет не требуется (кроме проверки обновлений)",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB",
+  "diskEn": "50 MB free space",
+  "extraEn": "Administrator rights; restore point before changes; .NET (bundled); no internet needed (except updates)"
+ },
+ "shot": {"action": "keep"}
+},
+"385": {
+ "s": "CrossDesk: лёгкий кроссплатформенный удалённый рабочий стол с веб-клиентом",
+ "f": [
+  "CrossDesk (kunkundi/crossdesk) — бесплатная программа удалённого доступа с открытым кодом (C++/Qt + WebRTC), лёгкая и кроссплатформенная: Windows, macOS, Linux, а также веб-клиент для подключения из браузера. Она передаёт экран с низкой задержкой, ввод мыши/клавиатуры, буфер обмена и поддерживает работу через прямое соединение или собственный сервер.",
+  "CrossDesk ориентирован на самостоятельный хостинг: можно поднять собственный сигнальный/ретрансляционный сервер (Docker) для подключений через интернет без посредников, а в локальной сети — работать напрямую. Настройки: коды/пароли подключения, разрешения, качество/битрейт, несколько мониторов.",
+  "CrossDesk бесплатен (открытый код), работает на Windows 7–11 x64/x86 (есть отдельные exe для x64 и x86), macOS/Linux. Полезен для техподдержки и удалённой работы: управление ПК клиента/стенда из браузера или с другого ПК, администрирование серверов с графикой. Для подключений из интернета нужен собственный сервер CrossDesk или проброс портов; соблюдайте политики безопасности (сильные пароли, ограничение доступа)."
+ ],
+ "g": [
+  "На удаляемом ПК скачайте crossdesk-win-x64-v1.7.13-4-20261221.exe (или x86) со страницы релизов GitHub (kunkundi/crossdesk) и установите.",
+  "Запустите CrossDesk — он покажет ID/код вашего устройства для подключения (в локальной сети достаточно этих данных).",
+  "Для подключений через интернет разверните собственный сервер CrossDesk (Docker, см. README репозитория) и укажите его адрес в настройках обоих клиентов.",
+  "На вашем ПК запустите CrossDesk (или откройте Web-клиент в браузере) и введите ID/код удалённого ПК.",
+  "Подтвердите подключение на удалённой стороне (если включено подтверждение) и дождитесь соединения.",
+  "Настройте качество/разрешение/мониторы в меню сессии; проверьте ввод, буфер обмена и звук (если поддерживается).",
+  "Для безопасности задайте постоянный/сложный пароль, отключите лишние разрешения и обновляйте приложение; для доступа только из своей сети используйте VPN/Tailscale."
+ ],
+ "es": "CrossDesk: lightweight cross-platform remote desktop with a web client",
+ "ef": [
+  "CrossDesk (kunkundi/crossdesk) is a free open-source remote access app (C++/Qt + WebRTC), lightweight and cross-platform: Windows, macOS, Linux and a web client for browser access. It streams the screen with low latency, mouse/keyboard input and clipboard, over a direct connection or your own server.",
+  "CrossDesk favours self-hosting: run your own signal/relay server (Docker) for internet connections without third parties, or work directly on a LAN. Settings: connection ID/password, permissions, quality/bitrate, multiple monitors.",
+  "CrossDesk is free, runs on Windows 7–11 x64/x86 (separate exe), macOS/Linux. Useful for support and remote work: control a client's PC/bench from a browser or another PC, manage GUI servers. Internet connections need your own CrossDesk server or port forwarding; keep security strong (complex passwords, access limits)."
+ ],
+ "eg": [
+  "On the remote PC download crossdesk-win-x64-v1.7.13-4-20261221.exe (or x86) from GitHub releases (kunkundi/crossdesk) and install it.",
+  "Launch CrossDesk — it shows the device ID/code (enough for LAN connections).",
+  "For internet access deploy your own CrossDesk server (Docker, see README) and set its address in both clients.",
+  "On your PC start CrossDesk (or the web client) and enter the remote ID/code.",
+  "Confirm the connection on the remote side if confirmation is enabled; wait for the session.",
+  "Tune quality/resolution/monitors in the session menu; check input, clipboard and sound (if supported).",
+  "Set a strong password, disable unneeded permissions and update; for private-only access use VPN/Tailscale."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11 (также macOS/Linux, веб-клиент)",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый (видеокодирование нагружает CPU без аппаратного ускорения)",
+  "ram": "256 МБ (рекомендуется 512 МБ)",
+  "disk": "50 МБ свободного места",
+  "extra": "Права администратора для установки; сетевой доступ (LAN или собственный сервер/Docker для интернета); порт для подключений в брандмауэре; интернет для внешних подключений",
+  "cpuEn": "Any x86-compatible (video encoding loads CPU without HW acceleration)",
+  "ramEn": "256 MB (512 MB recommended)",
+  "diskEn": "50 MB free space",
+  "extraEn": "Admin rights for setup; network access (LAN or own server/Docker for internet); firewall port; internet for external connections"
+ },
+ "shot": {"action": "keep"}
+},
+"386": {
+ "s": "ProxyPin: бесплатный прокси для перехвата и анализа HTTP(S)-трафика",
+ "f": [
+  "ProxyPin (wanghongenpin/proxypin) — бесплатный прокси-анализатор трафика с открытым кодом (Flutter/Dart) для всех платформ (Windows, macOS, Linux, Android, iOS). Он работает как MITM-прокси: перехватывает HTTP/HTTPS-запросы и ответы приложений, браузеров и мобильных устройств, показывает заголовки/тело/JSON/изображения, позволяет переписывать запросы (Breakpoint/rewrite), подменять ответы, блокировать домены и повторять запросы.",
+  "Возможности: установка корневого сертификата (свой CA) для расшифровки HTTPS, фильтры по домену/методу/статусу, поиск по содержимому, отображение WebSocket-трафика, экспорт сессий (хар/дамп), перехват с телефона через Wi-Fi (настройте прокси на IP:порт), а также тёмная тема и лёгкий интерфейс.",
+  "ProxyPin бесплатен (Apache-2.0), работает на Windows 10/11 x64 (proxypin-windows-1.4.2.exe), Android/iOS/macOS/Linux. Полезен разработчикам и администраторам для отладки API, мобильных приложений и веб-сайтов (посмотреть запросы регистрации/оплаты, найти ошибку), а также для анализа, куда «стучится» программа. Перехват HTTPS требует установленных сертификатов на устройствах; используйте только на своих устройствах/с согласия."
+ ],
+ "g": [
+  "Скачайте proxypin-windows-1.4.2.exe со страницы релизов GitHub (wanghongenpin/proxypin) и установите/запустите.",
+  "Запустите ProxyPin и нажмите «Start» (кнопка записи/Play) — прокси поднимется на локальном порту (например, 127.0.0.1:9099; точный порт показан в настройках/интерфейсе).",
+  "Установите корневой сертификат ProxyPin: «Certificate → Install» (Windows: в «Доверенные корневые центры»; или скачайте .crt и импортируйте вручную через certmgr.msc).",
+  "Настройте приложение/браузер на прокси 127.0.0.1:ПОРТ (или включите системный прокси в ProxyPin).",
+  "Повторите действие в приложении — запросы появятся в списке; выберите запрос, чтобы увидеть URL/заголовки/тело/ответ (вкладки Request/Response).",
+  "Для перехвата/подмены включите «Breakpoint/Intercept» или «Rewrite» (правило) — измените заголовок/ответ и продолжите.",
+  "Сохраните сессию (экспорт HAR) и отключите прокси после отладки; для мобильного устройства укажите прокси на IP ПК:ПОРТ и установите сертификат на телефоне."
+ ],
+ "es": "ProxyPin: free proxy for capturing and analysing HTTP(S) traffic",
+ "ef": [
+  "ProxyPin (wanghongenpin/proxypin) is a free open-source traffic capture proxy (Flutter/Dart) for all platforms (Windows, macOS, Linux, Android, iOS). It works as an MITM proxy: intercepts HTTP/HTTPS requests and responses from apps, browsers and mobile devices, shows headers/body/JSON/images, rewrites requests (Breakpoint/rewrite), replaces responses, blocks domains and repeats requests.",
+  "Features: install a root certificate (own CA) to decrypt HTTPS, filters by domain/method/status, content search, WebSocket traffic, session export (HAR/dump), mobile capture over Wi-Fi (set proxy to IP:port), dark theme and a light UI.",
+  "ProxyPin is free (Apache-2.0), runs on Windows 10/11 x64 (proxypin-windows-1.4.2.exe), Android/iOS/macOS/Linux. Useful for debugging APIs, mobile apps and websites (see sign-up/payment requests, find bugs) and checking what an app connects to. HTTPS capture needs certificates installed on devices; use only on your own devices."
+ ],
+ "eg": [
+  "Download proxypin-windows-1.4.2.exe from GitHub releases (wanghongenpin/proxypin) and install/run it.",
+  "Launch ProxyPin and press Start (record button) — the proxy listens on a local port (e.g. 127.0.0.1:9099; the port is shown in settings/UI).",
+  "Install the ProxyPin root certificate: Certificate → Install (Windows Trusted Root CAs; or download the .crt and import via certmgr.msc).",
+  "Set the app/browser proxy to 127.0.0.1:PORT (or enable the system proxy in ProxyPin).",
+  "Repeat the action in the app — requests appear in the list; click one to see URL/headers/body/response (Request/Response tabs).",
+  "For interception/rewrite enable Breakpoint/Intercept or Rewrite rules — edit header/response and continue.",
+  "Export the session (HAR) and disable the proxy after debugging; for a phone set the proxy to PC IP:PORT and install the certificate on the phone."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также macOS/Linux/Android/iOS)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (рекомендуется 512 МБ)",
+  "disk": "100 МБ свободного места",
+  "extra": "Права администратора для установки корневого сертификата (опционально); локальный порт прокси; интернет; права администратора для установки приложения",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (512 MB recommended)",
+  "diskEn": "100 MB free space",
+  "extraEn": "Admin rights for the root certificate (optional); local proxy port; internet; admin rights for app setup"
+ },
+ "shot": {"action": "keep"}
+},
+"387": {
+ "s": "Rathole: быстрый и лёгкий туннель NAT-through на Rust (аналог frp)",
+ "f": [
+  "Rathole (rathole-org/rathole) — бесплатный инструмент с открытым кодом (Rust) для проброса сервисов из внутренней сети через публичный сервер (NAT traversal). Он похож на frp «из коробки удобным конфигом», но очень лёгкий (бинарник ~1.5 МБ): клиент rathole и сервер rathole (на VPS) с TCP/UDP-туннелями, мультиплексированием (yamux), шифрованием (Noise Protocol), аутентификацией (token/handshake), сжатием (zstd) и горячей перезагрузкой конфига.",
+  "Конфигурация в TOML: на сервере — [server] bind_addr и [server.services.<name>] token/type (tcp/udp), на клиенте — [client] remote_addr и [client.services.<name>] local_addr/remote_addr. Настройка простая: один сервер на публичном IP и клиенты на внутренних ПК открывают SSH/RDP/HTTP/игровые порты наружу.",
+  "Rathole бесплатен (Apache-2.0), работает на Windows 7–11 x64/x86 (rathole-x86_64-pc-windows-msvc.zip), Linux/macOS. Полезен для удалённого доступа к рабочему/домашнему ПК или диагностическому стенду за NAT (RDP 3389, SSH, веб-интерфейсы), требует собственного VPS и соблюдения безопасности (сильные token, TLS/Noise, ограничение портов). Соблюдайте законы и правила провайдера."
+ ],
+ "g": [
+  "Подготовьте VPS с публичным IP; скачайте серверный бинарник rathole-x86_64-unknown-linux-musl (с релизов GitHub rathole-org/rathole).",
+  "Создайте server.toml: [server] bind_addr = \"0.0.0.0:2333\"; [server.services.rdp] token = \"СЕКРЕТ\", bind_addr = \"0.0.0.0:3389\". Запустите: ./rathole server.toml (как systemd-службу).",
+  "Откройте на VPS порты 2333 (control) и 3389 (сервис) в брандмауэре/security group.",
+  "На внутреннем ПК скачайте rathole-x86_64-pc-windows-msvc.zip и создайте client.toml: [client] remote_addr = \"IP_VPS:2333\"; [client.services.rdp] token = \"СЕКРЕТ\", local_addr = \"127.0.0.1:3389\".",
+  "Запустите: rathole.exe client.toml (для автозапуска — задача/NSSM-служба).",
+  "Проверьте: подключитесь снаружи к IP_VPS:3389 (RDP) — попадаете на внутренний ПК; данные туннеля зашифрованы Noise.",
+  "Для других сервисов добавьте блоки [server.services.web]/[client.services.web] (HTTP 8080, SSH 22, UDP) и перезапустите rathole (горячая перезагрузка: SIGHUP/перезапуск)."
+ ],
+ "es": "Rathole: fast lightweight NAT-traversal tunnel in Rust (frp alternative)",
+ "ef": [
+  "Rathole (rathole-org/rathole) is a free open-source Rust tool to expose internal services through a public server (NAT traversal). It is similar to frp with a simple config but very light (~1.5 MB binary): client and server (on a VPS) with TCP/UDP tunnels, multiplexing (yamux), Noise Protocol encryption, token auth, zstd compression and hot config reload.",
+  "TOML config: on the server [server] bind_addr and [server.services.<name>] token/type; on the client [client] remote_addr and [client.services.<name>] local_addr/remote_addr. One public server plus clients on internal PCs publish SSH/RDP/HTTP/game ports.",
+  "Rathole is free (Apache-2.0), runs on Windows 7–11 x64/x86 (rathole-x86_64-pc-windows-msvc.zip), Linux/macOS. Useful for remote access to a work/home PC or diagnostic bench behind NAT (RDP 3389, SSH, web UIs); needs your own VPS and strong security (tokens, Noise, port limits). Obey laws and provider rules."
+ ],
+ "eg": [
+  "Prepare a VPS with a public IP; download the Linux server binary from GitHub releases (rathole-org/rathole).",
+  "Create server.toml: [server] bind_addr = \"0.0.0.0:2333\"; [server.services.rdp] token = \"SECRET\", bind_addr = \"0.0.0.0:3389\". Run ./rathole server.toml (as a systemd service).",
+  "Open ports 2333 (control) and 3389 (service) on the VPS firewall/security group.",
+  "On the internal PC download rathole-x86_64-pc-windows-msvc.zip and create client.toml: [client] remote_addr = \"VPS_IP:2333\"; [client.services.rdp] token = \"SECRET\", local_addr = \"127.0.0.1:3389\".",
+  "Run rathole.exe client.toml (autostart via Task/NSSM service).",
+  "Test: connect from outside to VPS_IP:3389 (RDP) — it reaches the internal PC; traffic is Noise-encrypted.",
+  "Add [server.services.web]/[client.services.web] blocks for more services (HTTP 8080, SSH 22, UDP) and restart rathole."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11 (также Linux/macOS); сервер — VPS на Linux/Windows",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "32 МБ",
+  "disk": "10 МБ свободного места",
+  "extra": "Публичный сервер/VPS для серверной части (rathole server); открытые порты 2333 и публикуемых сервисов; права администратора для службы; сильный token; соблюдайте законодательство",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "32 MB",
+  "diskEn": "10 MB free space",
+  "extraEn": "Public server/VPS for the server side (rathole server); open ports 2333 and published services; admin rights for service; strong token; obey laws"
+ },
+ "shot": {"action": "keep"}
+},
+"388": {
+ "s": "Video Subtitle Remover: удаление «вшитых» субтитров из видео с помощью ИИ",
+ "f": [
+  "Video Subtitle Remover (YaoFANGUK/video-subtitle-remover, VSR) — бесплатный инструмент с открытым кодом на Python/AI, который удаляет жестко вшитые в изображение субтитры (hardsub) и заменяет их восстановленным фоном. Он использует нейросетевые алгоритмы (inpainting и detection моделей — LAMA/Stable Diffusion/ProPainter и др.) для создания маски субтитров и заполнения области под ними.",
+  "Возможности: автоматическое обнаружение субтитров (OCR-детектор или маски), несколько режимов (fast — inpainting на OpenCV/LaMa, SD — Stable Diffusion для более качественного восстановления, ProPainter для видео), пакетная обработка, работа на CPU (медленно) или GPU (NVIDIA CUDA — значительно быстрее), а также интерфейс/CLI с выбором области и параметров. Может экспортировать видео без субтитров и отдельно маски/субтитры.",
+  "VSR бесплатен (MIT), работает на Windows 10/11 x64 (VSR_v1.4.0_windows_x64_cpu_Setup.exe — CPU-сборка; есть GPU-сборки/CUDA для NVIDIA), Linux. Требует мощного железа: GPU NVIDIA с CUDA рекомендуется (8+ ГБ VRAM), а CPU-режим крайне медленный; дистрибутив большой (≈700 МБ) из-за моделей. Полезен для перевода/дубляжа видео с «вшитыми» субтитрами и очистки кадров для последующей вставки своих субтитров; обрабатывайте только свои/разрешённые материалы."
+ ],
+ "g": [
+  "Скачайте VSR_v1.4.0_windows_x64_cpu_Setup.exe (или GPU-сборку для вашей карты) со страницы релизов GitHub (YaoFANGUK/video-subtitle-remover) и установите.",
+  "Запустите VSR; в главном окне выберите видеофайл кнопкой «Select Video» (или перетащите файл).",
+  "Выберите режим обработки: «Fast» (inpainting быстрее, для простого фона) или «SD/Stable Diffusion» (качественнее, требует GPU), при доступности — «ProPainter» для видео.",
+  "Настройте область субтитров/порог детекции (если субтитры внизу — ограничьте зону по высоте, чтобы ускорить).",
+  "Нажмите «Start» — VSR покажет превью (удалённые субтитры видны красным/маской) и начнёт обработку (с GPU — минуты/часы в зависимости от длины).",
+  "После завершения найдите выходной файл в папке output/ (рядом с приложением или в указанной папке) — видео без субтитров.",
+  "Если фон «плывёт» — попробуйте другой режим (SD/ProPainter) или уменьшите зону; для длинных видео режьте на части (например, ФФмпег/Shutter Encoder) и обрабатывайте пакетно."
+ ],
+ "es": "Video Subtitle Remover: AI removal of hardcoded subtitles from video",
+ "ef": [
+  "Video Subtitle Remover (YaoFANGUK/video-subtitle-remover, VSR) is a free open-source Python/AI tool that removes hardcoded subtitles (hardsub) burned into the picture and restores the background. It uses neural algorithms (inpainting and detection models — LAMA/Stable Diffusion/ProPainter etc.) to mask subtitles and fill the area.",
+  "Features: automatic subtitle detection (OCR detector or masks), several modes (Fast — inpainting with OpenCV/LaMa, SD — Stable Diffusion for better restoration, ProPainter for video), batch processing, CPU (slow) or NVIDIA CUDA GPU (much faster), a UI/CLI with area and parameter choices.",
+  "VSR is free (MIT), runs on Windows 10/11 x64 (VSR_v1.4.0_windows_x64_cpu_Setup.exe — CPU build; GPU builds/CUDA for NVIDIA), Linux. Needs strong hardware: NVIDIA CUDA GPU recommended (8+ GB VRAM), CPU mode is very slow; the package is large (~700 MB models). Useful for translating/dubbing subtitled videos; process only your own/allowed content."
+ ],
+ "eg": [
+  "Download VSR_v1.4.0_windows_x64_cpu_Setup.exe (or a GPU build) from GitHub releases (YaoFANGUK/video-subtitle-remover) and install it.",
+  "Launch VSR and pick the video with Select Video (or drag it in).",
+  "Choose the mode: Fast (quicker inpainting for simple backgrounds) or SD/Stable Diffusion (better, needs GPU); ProPainter for video if available.",
+  "Set the subtitle area/detection threshold (limit the bottom zone to speed up).",
+  "Press Start — a preview (mask) is shown and processing begins (minutes/hours depending on length and GPU).",
+  "Find the result in the output folder — video without subtitles.",
+  "If the background smears, try another mode (SD/ProPainter) or tighten the zone; split long videos and process in batches."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также Linux)",
+  "bit": "x64",
+  "cpu": "4-ядерный 2,5 ГГц+ (CPU-режим крайне медленный; рекомендуется NVIDIA GPU + CUDA)",
+  "ram": "8 ГБ (рекомендуется 16 ГБ)",
+  "disk": "5 ГБ свободного места (модели + временные файлы)",
+  "extra": "GPU NVIDIA с CUDA 8+ ГБ VRAM (настоятельно рекомендуется); VC++ runtime; права администратора для установки; для SD-режима — интернет для загрузки моделей",
+  "cpuEn": "Quad-core 2.5 GHz+ (CPU mode is very slow; NVIDIA GPU + CUDA recommended)",
+  "ramEn": "8 GB (16 GB recommended)",
+  "diskEn": "5 GB free space (models + temp files)",
+  "extraEn": "NVIDIA CUDA GPU with 8+ GB VRAM (strongly recommended); VC++ runtime; admin rights for setup; internet for SD models"
+ },
+ "shot": {"action": "keep"}
+},
+"389": {
+ "s": "FreeRDP: открытый клиент и библиотека протокола RDP для Windows и других ОС",
+ "f": [
+  "FreeRDP (FreeRDP/FreeRDP) — бесплатная реализация протокола Microsoft Remote Desktop Protocol (RDP) с открытым кодом (C). Она включает консольный клиент xfreerdp/wfreerdp (GUI), а также библиотеку libfreerdp для встраивания RDP в приложения. Поддерживается удалённый рабочий стол Windows Server/Windows 10/11, RemoteApp, переадресация дисков/принтеров/буфера обмена/звука/USB, несколько мониторов, динамическое изменение разрешения, Network Level Authentication (NLA), TLS и Gateway.",
+  "Клиент wfreerdp (Windows GUI) позволяет подключаться по адресу сервера, логину/паролю/домену, выбирать разрешение, включать общие папки (/drive), звук (/sound), буфер (/clipboard), принтер (/printer), мультимонитор (/multimon) и менять параметры командной строкой. Поддерживаются также Gateway (RDG) и макросы/прокси.",
+  "FreeRDP бесплатен (Apache-2.0), работает на Windows 7–11 x64/x86 (freerdp-3.35.0.zip — сборка с wfreerdp.exe и sdl-freerdp.exe), Linux/macOS. Полезен для удалённого доступа к серверам/рабочим станциям из «тонких» клиентов, автоматизации подключений в скриптах, а также для диагностики и тестирования RDP-серверов; соблюдайте политики безопасности и используйте сильные пароли/NLA."
+ ],
+ "g": [
+  "Скачайте freerdp-3.35.0.zip со страницы релизов GitHub (FreeRDP/FreeRDP) и распакуйте в папку (например, C:\\Tools\\FreeRDP).",
+  "Запустите wfreerdp.exe (GUI) или откройте терминал в папке для CLI-версии.",
+  "GUI: введите Computer (IP/имя сервера), Username, Domain (если нужно), Password и нажмите «Connect».",
+  "CLI-вариант: wfreerdp /v:IP /u:User /d:DOMAIN /p:Password /cert:tofu /size:1920x1080.",
+  "Добавьте переадресацию: /drive:shared,C:\\Shared (папка), /clipboard, /sound, /microphone, /multimon — для нескольких мониторов.",
+  "Для самоподписанного сертификата используйте /cert:ignore (небезопасно, только для тестов) или /cert:tofu; для NLA — /sec:nla.",
+  "Сохраните часто используемые подключения в .bat/.lnk (wfreerdp /v:... >) и проверяйте журнал/консоль при ошибках (TLS/учётные данные)."
+ ],
+ "es": "FreeRDP: open-source RDP protocol client and library for Windows and other OSes",
+ "ef": [
+  "FreeRDP (FreeRDP/FreeRDP) is a free open-source (C) implementation of the Microsoft Remote Desktop Protocol (RDP): a console client xfreerdp/wfreerdp (GUI) and the libfreerdp library. Supports Windows Server/10/11 remote desktop, RemoteApp, drive/printer/clipboard/sound/USB redirection, multiple monitors, dynamic resolution, Network Level Authentication (NLA), TLS and Gateway.",
+  "The wfreerdp Windows GUI connects by server address, login/password/domain, resolution, shared folders (/drive), sound (/sound), clipboard (/clipboard), printer (/printer), multimon (/multimon) and accepts command-line options. Gateway (RDG), macros and proxy are supported.",
+  "FreeRDP is free (Apache-2.0), runs on Windows 7–11 x64/x86 (freerdp-3.35.0.zip with wfreerdp.exe and sdl-freerdp.exe), Linux/macOS. Useful for remote access from thin clients, scripted connections and RDP diagnostics; keep security strong (NLA, strong passwords)."
+ ],
+ "eg": [
+  "Download freerdp-3.35.0.zip from GitHub releases (FreeRDP/FreeRDP) and unpack it (e.g. C:\\Tools\\FreeRDP).",
+  "Run wfreerdp.exe (GUI) or open a terminal in the folder for the CLI.",
+  "GUI: enter Computer (IP/host), Username, Domain (if any), Password and press Connect.",
+  "CLI: wfreerdp /v:IP /u:User /d:DOMAIN /p:Password /cert:tofu /size:1920x1080.",
+  "Add redirection: /drive:shared,C:\\Shared, /clipboard, /sound, /microphone, /multimon.",
+  "For self-signed certs use /cert:ignore (insecure, tests only) or /cert:tofu; NLA — /sec:nla.",
+  "Save frequent connections in .bat/.lnk files and check the console on TLS/credential errors."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11 (также Linux/macOS)",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "128 МБ",
+  "disk": "50 МБ свободного места",
+  "extra": "Сетевой доступ к RDP-серверу (TCP 3389, при Gateway — 443); учётные данные; права администратора не требуются (портативная сборка); интернет не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "128 MB",
+  "diskEn": "50 MB free space",
+  "extraEn": "Network access to the RDP server (TCP 3389; 443 for Gateway); credentials; no admin rights (portable build); no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"390": {
+ "s": "DNSCrypt-proxy: шифрованный DNS-клиент с блокировкой рекламы и DoH/DoT",
+ "f": [
+  "dnscrypt-proxy (DNSCrypt/dnscrypt-proxy) — бесплатный DNS-прокси с открытым кодом (Go), который шифрует DNS-запросы (DNSCrypt v2, DNS-over-HTTPS, DNS-over-TLS) и перенаправляет их на выбранные шифрованные резолверы. Он запускается локально (127.0.0.1:53) и защищает от перехвата/подмены DNS провайдером, утечек и слежки.",
+  "Возможности: фильтрация доменов по спискам блокировки (реклама, трекеры, вредоносные сайты — blocklists), «cloaking» (свой маппинг домен→IP), кэширование, выбор/автотест резолверов (sources), обфускация, DoH через прокси/HTTP/2, а также режим «static» и переадресация по шаблонам. Конфигурация — один файл dnscrypt-proxy.toml (listen_addresses, server_names, sources, blocklist с URL-списками).",
+  "dnscrypt-proxy бесплатен (ISC), работает на Windows 7–11 x64/x86 (dnscrypt-proxy-x64-2.1.22.msi — ставится как служба), Linux/macOS/роутеры. Полезен для приватности DNS и блокировки рекламы на уровне системы/роутера: задайте в сетевых настройках Windows DNS 127.0.0.1, а конфиг укажите нужные резолверы и блок-листы. Требует аккуратности (неверный конфиг = нет DNS) и доверия к выбранным резолверам."
+ ],
+ "g": [
+  "Скачайте dnscrypt-proxy-x64-2.1.22.msi со страницы релизов GitHub (DNSCrypt/dnscrypt-proxy) и установите (служба создаётся автоматически, папка установки — C:\\Program Files\\dnscrypt-proxy).",
+  "Отредактируйте dnscrypt-proxy.toml: listen_addresses = ['127.0.0.1:53'], server_names = ['cloudflare', 'quad9-doh-ip4-port443-filter-pri'] (выберите нужные).",
+  "Включите блок-листы: в [blocked_names]/[blocked_ips] или через sources с blocklist (например, URL-списки hosts), раскомментируйте блок blocklist и укажите файлы.",
+  "Перезапустите службу: services.msc → dnscrypt-proxy → Restart (или «Restart-Service dnscrypt-proxy» в PowerShell от администратора).",
+  "Проверьте логи: C:\\Program Files\\dnscrypt-proxy\\dnscrypt-proxy.log (строка «dnscrypt-proxy is ready» и выбранные серверы).",
+  "В сетевых настройках адаптера (IPv4/IPv6 → Свойства → DNS) пропишите 127.0.0.1 (или 127.0.0.1 и 127.0.0.2); проверьте: nslookup example.com и откройте сайт с рекламой — трекеры должны блокироваться.",
+  "Если интернет пропал — остановите службу/верните прежний DNS; при блокировке порта 53 провайдером используйте listen на 127.0.0.1:5353 и прокси-приложение или DoH-режим."
+ ],
+ "es": "DNSCrypt-proxy: encrypted DNS client with ad blocking and DoH/DoT",
+ "ef": [
+  "dnscrypt-proxy (DNSCrypt/dnscrypt-proxy) is a free open-source Go DNS proxy that encrypts DNS queries (DNSCrypt v2, DNS-over-HTTPS, DNS-over-TLS) and forwards them to chosen encrypted resolvers. It runs locally (127.0.0.1:53) protecting against DNS interception/hijacking and leaks.",
+  "Features: domain filtering via blocklists (ads, trackers, malware), cloaking (custom domain→IP), caching, resolver selection/speed tests, obfuscation, DoH over proxy/HTTP/2, static mode and templates. Config is one dnscrypt-proxy.toml (listen_addresses, server_names, sources, blocklists).",
+  "dnscrypt-proxy is free (ISC), runs on Windows 7–11 x64/x86 (dnscrypt-proxy-x64-2.1.22.msi — installs a service), Linux/macOS/routers. Useful for DNS privacy and system-wide ad blocking: set Windows DNS to 127.0.0.1. Be careful (a bad config = no DNS) and trust your chosen resolvers."
+ ],
+ "eg": [
+  "Download dnscrypt-proxy-x64-2.1.22.msi from GitHub releases (DNSCrypt/dnscrypt-proxy) and install it (service is created, folder C:\\Program Files\\dnscrypt-proxy).",
+  "Edit dnscrypt-proxy.toml: listen_addresses = ['127.0.0.1:53'], server_names = ['cloudflare', 'quad9-doh-ip4-port443-filter-pri'].",
+  "Enable blocklists via [blocked_names]/[blocked_ips] or sources with a blocklist URL; uncomment the blocklist block and point to files.",
+  "Restart the service: services.msc → dnscrypt-proxy → Restart (or Restart-Service dnscrypt-proxy as admin).",
+  "Check the log: C:\\Program Files\\dnscrypt-proxy\\dnscrypt-proxy.log («dnscrypt-proxy is ready» and chosen servers).",
+  "Set adapter DNS (IPv4/IPv6 properties) to 127.0.0.1 (or 127.0.0.1 and 127.0.0.2); test nslookup example.com and open an ad-heavy site.",
+  "If internet breaks, stop the service/restore DNS; if port 53 is blocked listen on 127.0.0.1:5353 and use a proxy app or DoH mode."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11 (также Linux/macOS/роутеры)",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "32 МБ",
+  "disk": "20 МБ свободного места + блок-листы",
+  "extra": "Права администратора для установки/службы; интернет (UDP/TCP 443 для DoH); локальный порт 53 (или 5353); знание TOML-конфига",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "32 MB",
+  "diskEn": "20 MB free space + blocklists",
+  "extraEn": "Admin rights for setup/service; internet (UDP/TCP 443 for DoH); local port 53 (or 5353); TOML config knowledge"
+ },
+ "shot": {"action": "keep"}
+},
+"391": {
+ "s": "FluidVoice: быстрая диктовка голосом на устройстве (STT + ИИ-очистка текста)",
+ "f": [
+  "FluidVoice (altic-dev/FluidVoice) — бесплатное приложение с открытым кодом для голосового ввода (диктовки), позиционируемое как «самая быстрая и точная диктовка на устройстве» и локальная альтернатива Wispr Flow. Оно распознаёт речь на устройстве (локальные модели on-device STT — Whisper/Parakeet и др.) и прогоняет текст через специальную ИИ-модель очистки, которая убирает слова-паразиты, расставляет пунктуацию и приводит к нормальному виду.",
+  "Работает как система: нажимаете горячую клавишу/кнопку, говорите — текст вставляется в активное поле (любое приложение/браузер). Поддерживаются модели распознавания (выбор размера/языка) и модели очистки, настройки микрофона, истории, языков и горячих клавиш. Всё обрабатывается локально — аудио не отправляется в облако.",
+  "FluidVoice бесплатен (открытый код), изначально для macOS; Windows-версия вышла как бета (Fluid-oss-1.6.16.zip — распаковать и запустить). Требует микрофона и скачивания моделей (несколько сотен МБ); для быстрой работы желательно 8+ ГБ RAM (большие модели) и GPU (опционально). Полезен для набора текстов/описаний/кода голосом без клавиатуры и без передачи речи в интернет."
+ ],
+ "g": [
+  "Скачайте Fluid-oss-1.6.16.zip со страницы релизов GitHub (altic-dev/FluidVoice) и распакуйте в папку (например, C:\\Tools\\FluidVoice).",
+  "Запустите приложение (exe из папки); разрешите доступ к микрофону и (если попросит) «специальные возможности»/ввод.",
+  "При первом запуске скачайте/выберите модели: STT (например, Whisper/Parakeet) и модель очистки; укажите язык (русский/английский).",
+  "Назначьте горячую клавишу диктовки (нажми и говори / нажми и удерживай) в настройках Shortcuts.",
+  "Проверьте ввод: откройте Блокнот, нажмите клавишу, скажите пару фраз, снова нажмите — текст должен появиться и очиститься.",
+  "Настройте микрофон/устройство ввода и уровень чувствительности в Settings → Audio; при «сыром» тексте смените модель очистки.",
+  "Держите приложение в трее/автозагрузке; обновляйтесь через релизы (Windows-версия в бете — сообщайте о проблемах в Issues)."
+ ],
+ "es": "FluidVoice: fast on-device voice dictation (STT + AI text cleanup)",
+ "ef": [
+  "FluidVoice (altic-dev/FluidVoice) is a free open-source voice dictation app, positioned as the fastest and most accurate on-device dictation and a local Wispr Flow alternative. It transcribes speech on-device (local Whisper/Parakeet etc. models) and passes the text through a custom AI cleanup model that removes filler words, adds punctuation and normalises the result.",
+  "It is system-wide: press a hotkey/button, speak — text is typed into the active field in any app/browser. Recognition models (size/language) and cleanup models are selectable, with microphone, history, language and hotkey settings. Everything is processed locally — audio is not sent to the cloud.",
+  "FluidVoice is free (open source), originally macOS; the Windows version is in beta (Fluid-oss-1.6.16.zip — unpack and run). Needs a microphone and model downloads (several hundred MB); 8+ GB RAM (large models) and GPU (optional) help. Useful for typing texts/code by voice without sending speech to the internet."
+ ],
+ "eg": [
+  "Download Fluid-oss-1.6.16.zip from GitHub releases (altic-dev/FluidVoice) and unpack it (e.g. C:\\Tools\\FluidVoice).",
+  "Run the app; allow microphone access and (if asked) accessibility/input permissions.",
+  "On first run download/pick models: STT (Whisper/Parakeet) and the cleanup model; set the language (Russian/English).",
+  "Assign the dictation hotkey (press-and-talk / push-to-talk) in Shortcuts settings.",
+  "Test: open Notepad, press the key, say a couple of phrases, press again — the cleaned text appears.",
+  "Set microphone/input device and sensitivity in Settings → Audio; if the text is raw, switch the cleanup model.",
+  "Keep it in the tray/autostart; update via releases (Windows build is beta — report issues)."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (бета; также macOS)",
+  "bit": "x64",
+  "cpu": "4-ядерный 2 ГГц+ (для локального STT рекомендуется 6+ ядер)",
+  "ram": "8 ГБ (рекомендуется 16 ГБ для больших моделей)",
+  "disk": "2–4 ГБ свободного места (модели STT и очистки)",
+  "extra": "Микрофон; GPU (опционально, для ускорения); интернет только для скачивания моделей; права администратора не требуются",
+  "cpuEn": "Quad-core 2 GHz+ (6+ cores recommended for local STT)",
+  "ramEn": "8 GB (16 GB recommended for large models)",
+  "diskEn": "2–4 GB free space (STT and cleanup models)",
+  "extraEn": "Microphone; GPU (optional, for speed); internet only for model downloads; no admin rights needed"
+ },
+ "shot": {"action": "keep"}
+},
+"392": {
+ "s": "Tiny RDM: лёгкий современный GUI-клиент для Redis (Windows/macOS/Linux)",
+ "f": [
+  "Tiny RDM (tiny-craft/tiny-rdm) — бесплатный менеджер Redis с открытым кодом, написанный на Go + Wails (нативный WebView вместо Electron), поэтому лёгкий и быстрый. Он подключается к Redis (Standalone/Cluster/Sentinel, SSL/TLS, SSH-туннель), показывает дерево ключей с поиском и фильтрами и поддерживает все типы данных: String, List, Set, ZSet, Hash, Stream, Bitmap, HyperLogLog, Geo.",
+  "Возможности: редактирование значений в удобных редакторах (JSON/Hex/MessagePack/форматированный текст), консоль команд (CLI), монитор, массовые операции с ключами (удаление/переименование/TTL/копирование), импорт/экспорт, статистика памяти, тёмная/светлая тема и интерфейс на нескольких языках (выбор в Settings → Language).",
+  "Tiny RDM бесплатен (Apache-2.0), работает на Windows 7–11 x64 (TinyRDM_Setup_1.2.7_windows_x64.exe), macOS, Linux. Полезен разработчикам и администраторам для отладки кэшей/очередей Redis, инспекции ключей и очистки данных; лёгкость (≈13 МБ) позволяет держать его открытым наряду с IDE/терминалом; поддерживает SSH-туннель к закрытым серверам."
+ ],
+ "g": [
+  "Скачайте TinyRDM_Setup_1.2.7_windows_x64.exe со страницы релизов GitHub (tiny-craft/tiny-rdm) и установите.",
+  "Запустите Tiny RDM и нажмите «New Connection»: имя, Host (127.0.0.1), Port (6379), Username/Password, DB (0..15).",
+  "Для удалённого сервера включите SSH Tunnel (хост/порт/пользователь/ключ или пароль) или SSL/TLS.",
+  "Нажмите «Test Connection» → «OK»; слева откроется список ключей с поиском и фильтром по типу.",
+  "Кликните ключ — справа значение: переключите формат (JSON/Hex/MessagePack), при необходимости отредактируйте и сохраните (Save).",
+  "Откройте «CLI» для команд (SET/GET/INFO) и «Monitor» для потока; используйте массовые действия (правый клик по выделенным ключам — Delete/Rename/TTL/Copy).",
+  "Настройте тему/язык в Settings; для больших баз увеличьте «Scan count»/используйте фильтры, чтобы не блокировать Redis."
+ ],
+ "es": "Tiny RDM: lightweight modern Redis GUI (Windows/macOS/Linux)",
+ "ef": [
+  "Tiny RDM (tiny-craft/tiny-rdm) is a free open-source Redis manager built with Go + Wails (native WebView instead of Electron), so it is light and fast. It connects to Redis (Standalone/Cluster/Sentinel, SSL/TLS, SSH tunnel), shows a key tree with search/filters and supports all data types: String, List, Set, ZSet, Hash, Stream, Bitmap, HyperLogLog, Geo.",
+  "Features: value editing with smart editors (JSON/Hex/MessagePack/formatted), CLI console, monitor, bulk key operations (delete/rename/TTL/copy), import/export, memory stats, dark/light themes and multiple UI languages.",
+  "Tiny RDM is free (Apache-2.0), runs on Windows 7–11 x64 (TinyRDM_Setup_1.2.7_windows_x64.exe), macOS, Linux. Useful for debugging Redis caches/queues, inspecting keys and cleaning data; its lightness (~13 MB) lets you keep it open next to your IDE; SSH tunnel for private servers."
+ ],
+ "eg": [
+  "Download TinyRDM_Setup_1.2.7_windows_x64.exe from GitHub releases (tiny-craft/tiny-rdm) and install it.",
+  "Launch Tiny RDM and press New Connection: name, Host (127.0.0.1), Port (6379), Username/Password, DB (0..15).",
+  "For remote servers enable SSH Tunnel (host/port/user/key or password) or SSL/TLS.",
+  "Press Test Connection → OK; the key list opens on the left with search and type filters.",
+  "Click a key to view the value on the right (switch JSON/Hex/MessagePack); edit and Save if needed.",
+  "Open CLI for commands (SET/GET/INFO) and Monitor for the stream; use bulk actions (right-click selected keys — Delete/Rename/TTL/Copy).",
+  "Set theme/language in Settings; increase Scan count/use filters on big databases to avoid blocking Redis."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11 (также macOS/Linux)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "128 МБ",
+  "disk": "60 МБ свободного места",
+  "extra": "WebView2 Runtime (в Windows 10/11); доступ к серверу Redis (TCP 6379 или SSH/TLS); права администратора для установки",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "128 MB",
+  "diskEn": "60 MB free space",
+  "extraEn": "WebView2 Runtime (Win10/11); access to a Redis server (TCP 6379 or SSH/TLS); admin rights for setup"
+ },
+ "shot": {"action": "keep"}
+},
+"393": {
+ "s": "GlazeWM: тайлинг-менеджер окон для Windows с YAML-конфигом (в стиле i3)",
+ "f": [
+  "GlazeWM (glzr-io/glazewm) — бесплатный тайлинг-менеджер окон для Windows с открытым кодом (Rust), вдохновлённый i3/sway. Он автоматически выстраивает окна в тайловую раскладку (горизонтально/вертикально), поддерживает рабочие пространства (несколько виртуальных столов), контейнерные группы/стек, плавающие окна, несколько мониторов и управление полностью с клавиатуры.",
+  "Конфигурация — YAML-файл (config.yaml): привязки клавиш (bindings), правила для окон (window rules: float/ignore/workspace), рабочие пространства с названиями, отступы/gaps, цвета рамок, а также интеграция с панелью статуса (Zebar от glzr.io). Команды: focus, resize, move, workspace, focus-monitor и др. — всё настраивается под себя.",
+  "GlazeWM бесплатен (GPL-3.0), работает на Windows 10/11 x64 (standalone-glazewm-v3.10.1-x64.msi). Полезен продвинутым пользователям, которые хотят тайлинг как в Linux без замены Windows: окна всегда аккуратно разложены, переключение — горячими клавишами. Требует настройки YAML и привыкания; для панели задач/статуса можно дополнительно установить Zebar."
+ ],
+ "g": [
+  "Скачайте standalone-glazewm-v3.10.1-x64.msi со страницы релизов GitHub (glzr-io/glazewm) и установите.",
+  "Запустите GlazeWM (значок в трее); при первом запуске он создаст config.yaml в %USERPROFILE%\\.glzr\\glazewm\\ (или укажет путь в логах).",
+  "Откройте config.yaml и проверьте/настройте привязки: например, alt+h/j/k/l — focus, alt+shift+h/j/k/l — move, alt+1..9 — workspace.",
+  "Настройте правила для окон (window_rules): исключения для игр/плавающих окон (matching: process/class; commands: [\"set-floating\"]).",
+  "Нажмите «Reload config» (или перезапустите GlazeWM) — откройте 2–3 окна: они автоматически выстроятся в тайл.",
+  "Используйте горячие клавиши: переключение фокуса, изменение размера (resize), перенос окна, переключение рабочих пространств (alt+1/2/3).",
+  "Для панели статуса установите Zebar (glzr-io/zebar) и укажите его в настройках GlazeWM; при проблемах с окнами проверьте логи в %USERPROFILE%\\.glzr\\glazewm\\."
+ ],
+ "es": "GlazeWM: tiling window manager for Windows with a YAML config (i3-style)",
+ "ef": [
+  "GlazeWM (glzr-io/glazewm) is a free open-source tiling window manager for Windows (Rust), inspired by i3/sway. It tiles windows automatically (horizontal/vertical), supports workspaces (virtual desks), container groups/stacks, floating windows, multiple monitors and full keyboard control.",
+  "Config is a YAML file (config.yaml): keybindings, window rules (float/ignore/workspace), named workspaces, gaps, border colours and status bar integration (Zebar by glzr.io). Commands: focus, resize, move, workspace, focus-monitor etc. are all customisable.",
+  "GlazeWM is free (GPL-3.0), runs on Windows 10/11 x64 (standalone-glazewm-v3.10.1-x64.msi). For power users who want Linux-style tiling without replacing Windows: windows stay neatly arranged, switching is via hotkeys. Requires YAML setup; Zebar can add a status bar."
+ ],
+ "eg": [
+  "Download standalone-glazewm-v3.10.1-x64.msi from GitHub releases (glzr-io/glazewm) and install it.",
+  "Run GlazeWM (tray icon); on first run it creates config.yaml in %USERPROFILE%\\.glzr\\glazewm\\ (path is shown in logs).",
+  "Open config.yaml and check/edit bindings: e.g. alt+h/j/k/l — focus, alt+shift+h/j/k/l — move, alt+1..9 — workspace.",
+  "Configure window_rules for exceptions (games/floating windows): matching process/class; commands [\"set-floating\"].",
+  "Press Reload config (or restart GlazeWM) — open 2–3 windows: they tile automatically.",
+  "Use hotkeys: focus, resize, move, workspace switching (alt+1/2/3).",
+  "For a status bar install Zebar (glzr-io/zebar) and reference it; check logs under %USERPROFILE%\\.glzr\\glazewm\\ on issues."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ",
+  "disk": "30 МБ свободного места",
+  "extra": "Права администратора для установки/управления окнами; знание YAML-конфига; Zebar (опционально, для панели статуса); интернет не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB",
+  "diskEn": "30 MB free space",
+  "extraEn": "Admin rights for setup/window management; YAML config knowledge; Zebar (optional, status bar); no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"394": {
+ "s": "KeeWeb: кроссплатформенный менеджер паролей для файлов KeePass (KDBX)",
+ "f": [
+  "KeeWeb (keeweb/keeweb) — бесплатный менеджер паролей с открытым кодом (Electron/веб), который работает с базами KeePass (.kdbx). Он открывает файл базы в облаке (Google Drive, OneDrive, Dropbox, WebDAV) или локально, расшифровывает его паролем/ключ-файлом и показывает пароли, логины, URL, заметки, TOTP-коды и историю.",
+  "Возможности: генератор паролей, автозаполнение форм через браузерное расширение, копирование логина/пароля/OTP двумя кликами, автоблокировка, поиск и теги, вложения, ярлыки/группы, сравнение баз и конфликты слияния при облачной синхронизации, экспорт, темы, настройки безопасности (KDF Argon2, память/итерации) и горячие клавиши.",
+  "KeeWeb бесплатен (MIT), работает на Windows 7–11 x64/x86 (KeeWeb-1.18.7.win.x64.exe), macOS, Linux, а также как веб-приложение (keeweb.info) в браузере. Полезен тем, кто хранит пароли в формате KeePass: единый .kdbx можно держать в облаке и открывать на разных ОС через KeeWeb, не завися от проприетарных сервисов. Используйте сильный мастер-пароль и надёжное резервное копирование файла."
+ ],
+ "g": [
+  "Скачайте KeeWeb-1.18.7.win.x64.exe со страницы релизов GitHub (keeweb/keeweb) и установите (или откройте веб-версию keeweb.info в браузере).",
+  "Запустите KeeWeb; создайте новую базу («Create new file») или откройте существующую («Open file» → локальный .kdbx / облако).",
+  "Установите мастер-пароль (и при желании ключ-файл); для новой базы выберите KDF (Argon2id) и сохраните файл в облачную папку.",
+  "Добавьте запись: «+» → укажите название, логин, пароль (кнопка генератора), URL, заметки; сохраните (Ctrl+S).",
+  "Для удобства настройте копирование: клик по полю — копировать; включите автоблокировку по таймауту в Settings → Security.",
+  "Подключите облако: на главном экране выберите провайдера (Google Drive/OneDrive/Dropbox/WebDAV) и авторизуйтесь — база синхронизируется.",
+  "Делайте резервную копию .kdbx отдельно; при открытии новой версии KeePass-клиентом проверьте совместимость KDF/пароля."
+ ],
+ "es": "KeeWeb: cross-platform password manager for KeePass files (KDBX)",
+ "ef": [
+  "KeeWeb (keeweb/keeweb) is a free open-source password manager (Electron/web) working with KeePass databases (.kdbx). It opens a database file in the cloud (Google Drive, OneDrive, Dropbox, WebDAV) or locally, decrypts it with a password/key file and shows passwords, logins, URLs, notes, TOTP codes and history.",
+  "Features: password generator, browser auto-fill (extension), two-click copy of login/password/OTP, auto-lock, search and tags, attachments, groups/shortcuts, database comparison and merge on cloud sync, export, themes, security settings (Argon2 KDF, memory/iterations) and hotkeys.",
+  "KeeWeb is free (MIT), runs on Windows 7–11 x64/x86 (KeeWeb-1.18.7.win.x64.exe), macOS, Linux and as a web app (keeweb.info). Useful for KeePass users: one .kdbx in the cloud, opened on any OS via KeeWeb without proprietary lock-in. Use a strong master password and reliable file backups."
+ ],
+ "eg": [
+  "Download KeeWeb-1.18.7.win.x64.exe from GitHub releases (keeweb/keeweb) and install it (or open keeweb.info in a browser).",
+  "Launch KeeWeb; create a new database (Create new file) or open an existing one (Open file → local .kdbx/cloud).",
+  "Set the master password (and optionally a key file); for new databases pick KDF (Argon2id) and save to a cloud folder.",
+  "Add an entry: + → title, login, password (generator), URL, notes; save (Ctrl+S).",
+  "For convenience click fields to copy; enable auto-lock timeout in Settings → Security.",
+  "Connect cloud storage: pick the provider (Google Drive/OneDrive/Dropbox/WebDAV) and sign in — the database syncs.",
+  "Keep a separate backup of the .kdbx; when opening in another KeePass client check KDF/password compatibility."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11 (также macOS/Linux/веб)",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "128 МБ",
+  "disk": "150 МБ свободного места + база .kdbx",
+  "extra": "Electron встроен; права администратора для установки; интернет для облачной синхронизации; надёжный мастер-пароль; храните резервную копию базы",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "128 MB",
+  "diskEn": "150 MB free space + .kdbx database",
+  "extraEn": "Electron bundled; admin rights for setup; internet for cloud sync; strong master password; keep a backup of the database"
+ },
+ "shot": {"action": "keep"}
+},
+"395": {
+ "s": "Heroic Games Launcher: открытый лаунчер Epic Games, GOG и Amazon Games для ПК",
+ "f": [
+  "Heroic Games Launcher (Heroic-Games-Launcher/HeroicGamesLauncher) — бесплатный игровой лаунчер с открытым кодом (Electron/TypeScript) для Epic Games Store, GOG и Amazon Games на Windows, macOS и Linux. Он позволяет авторизоваться в этих магазинах, просматривать и запускать купленные игры (без магазина Epic), управлять установкой/обновлением/удалением и настраивать параметры запуска.",
+  "Heroic поддерживает автоматический выбор Wine/Proton на Linux (и нативных Windows-версий), установку игры в выбранную папку, сохранение облачных сейвов (Epic/GOG), скачивание бесплатных игр по расписанию, импорт игр, настраиваемые пресеты запуска (аргументы, переменные окружения), а также тёмную тему и несколько учётных записей.",
+  "Heroic Games Launcher бесплатен (GPL-3.0), работает на Windows 7–11 x64 (Heroic-2.22.4-Setup-x64.exe), macOS и Linux. Полезен для библиотеки Epic/GOG/Amazon без постоянных уведомлений и тяжёлого клиента, а также на Linux — как основной лаунчер для игр Windows; требует интернета и обычного игрового аккаунта (Epic/GOG/Amazon), сами игры загружаются из ваших купленных библиотек."
+ ],
+ "g": [
+  "Скачайте Heroic-2.22.4-Setup-x64.exe со страницы релизов GitHub (Heroic-Games-Launcher/HeroicGamesLauncher) и установите.",
+  "Запустите Heroic; нажмите «Log in» у нужного магазина (Epic/GOG/Amazon) — авторизация откроется в браузере/окне; войдите.",
+  "Откройте «Library»: видны ваши купленные игры; найдите игру и нажмите «Install» — выберите папку установки и параметры (при необходимости).",
+  "Дождитесь загрузки/установки (Epic/GOG-лаунчер не требуется — Heroic скачивает напрямую; для Epic могут быть автоматические зависимости).",
+  "Запускайте игру кнопкой «Play»; параметры запуска — «Settings»: аргументы, переменные окружения, для Windows-игры на Linux — версия Wine/Proton.",
+  "Включите облачные сейвы (GOG/Epic), автозагрузку/скачивание бесплатных игр — в разделе «Settings/Store».",
+  "При проблемах с входом проверьте «Settings → Advanced → Clear cache/Logs»; обновляйте Heroic через релизы."
+ ],
+ "es": "Heroic Games Launcher: open-source launcher for Epic Games, GOG and Amazon Games on PC",
+ "ef": [
+  "Heroic Games Launcher (Heroic-Games-Launcher/HeroicGamesLauncher) is a free open-source game launcher (Electron/TypeScript) for Epic Games Store, GOG and Amazon Games on Windows, macOS and Linux. It lets you sign in, browse and launch purchased games without the Epic store client, manage install/update/uninstall and set launch options.",
+  "Heroic supports automatic Wine/Proton selection on Linux (plus native Windows builds), custom install folders, cloud saves (Epic/GOG), scheduled free-game downloads, game import, configurable launch presets (arguments, env vars), dark theme and multiple accounts.",
+  "Heroic is free (GPL-3.0), runs on Windows 7–11 x64 (Heroic-2.22.4-Setup-x64.exe), macOS and Linux. Useful for an Epic/GOG/Amazon library without the heavy store clients and as a primary launcher for Windows games on Linux; needs internet and your store accounts — games come from your purchased library."
+ ],
+ "eg": [
+  "Download Heroic-2.22.4-Setup-x64.exe from GitHub releases (Heroic-Games-Launcher/HeroicGamesLauncher) and install it.",
+  "Launch Heroic; press Log in for a store (Epic/GOG/Amazon) — sign in via the browser/window.",
+  "Open Library: your purchased games are listed; pick one and press Install — choose the install folder/options.",
+  "Wait for download/install (no Epic/GOG client needed — Heroic downloads directly).",
+  "Launch with Play; configure launch options: arguments, environment variables, Wine/Proton on Linux.",
+  "Enable cloud saves (GOG/Epic), autostart/free-game grabbing in Settings/Store.",
+  "On sign-in issues use Settings → Advanced → Clear cache/Logs; update Heroic via releases."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11 (также macOS/Linux)",
+  "bit": "x64",
+  "cpu": "4-ядерный 2 ГГц+ (для Windows-игр через Wine — больше)",
+  "ram": "4 ГБ (рекомендуется 8 ГБ)",
+  "disk": "500 МБ свободного места + место под игры",
+  "extra": "Electron встроен; интернет и аккаунты Epic/GOG/Amazon; права администратора для установки; на Linux — Wine/Proton (ставятся Heroic); игровые кредиты/библиотека — ваши",
+  "cpuEn": "Quad-core 2 GHz+ (more for Windows games via Wine)",
+  "ramEn": "4 GB (8 GB recommended)",
+  "diskEn": "500 MB free space + games space",
+  "extraEn": "Electron bundled; internet and Epic/GOG/Amazon accounts; admin rights for setup; on Linux — Wine/Proton (managed by Heroic); your own game library"
+ },
+ "shot": {"action": "keep"}
+}
+}

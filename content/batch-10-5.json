@@ -1,0 +1,362 @@
+{
+"1003": {
+ "s": "AnyDesk: быстрый удалённый рабочий стол от AnyDesk Software GmbH (Германия) с собственным кодеком DeskRT — подключение к ПК и серверам, передача файлов и буфера обмена, приватный режим, Wake-on-LAN, адресная книга и запись сессий; бесплатно только для личного использования, для коммерческой работы нужна лицензия; установщик 8,3 МБ",
+ "f": [
+  "AnyDesk — программа удалённого доступа: помогает другому человеку с его компьютером, подключаться к домашнему ПК из поездки, администрировать серверы и парк машин. Софтина проприетарная; бесплатная версия разрешена только для личного, некоммерческого использования — для работы по бизнесу нужна платная лицензия (Solo, Standard, Advanced, Enterprise). Скачивайте установщик только с официального сайта anydesk.com: в сети много поддельных сборок «AnyDesk Full» с вредоносным кодом.",
+  "Что умеет (по описанию вендора): собственный кодек DeskRT для работы через медленные каналы с отзывчивым управлением, передача файлов и печать на удалённый принтер, синхронизация буфера обмена и звука, несколько мониторов, приватный режим (удалённый экран гаснет, пользователь видит заглушку), перезагрузка и Wake-on-LAN, неконтролируемый доступ по паролю, адресная книга, запись сессий, разграничение прав (управление, просмотр, файлы, звук), генератор персональных клиентов, REST API и двухфакторная аутентификация в платных тарифах.",
+  "Платформы и нюансы: по документации AnyDesk работают Windows XP SP2 и новее (включая 7, 8.1, 10 и 11), macOS 11+, Linux, Android, iOS, ChromeOS и Raspberry Pi; версия в каталоге — 9.8.6. Для установки службы и неконтролируемого доступа нужны права администратора, для сценария «показать свой экран» хватает запуска без установки. Отдельно предупреждаем о мошенниках: никогда не сообщайте код сессии и пароль звонящим «из банка» или «из поддержки» — это классическая схема обмана через программы удалённого доступа."
+ ],
+ "g": [
+  "Скачайте AnyDesk.exe по кнопке выше или с официального сайта anydesk.com и запустите файл.",
+  "В окне установки отметьте «Установить AnyDesk на этот компьютер», примите лицензию и нажмите «Принять и продолжить» (для запуска без установки выберите соответствующий пункт).",
+  "Задайте пароль для неконтролируемого доступа в разделе «Настройки → Безопасность», если к вашему ПК будут подключаться без вашего подтверждения.",
+  "Чтобы подключиться к другому компьютеру, введите его 9-значный адрес (7 цифр и точка) в поле «Адрес для подключения» и нажмите «Подключиться».",
+  "После принятия запроса на удалённой стороне откроется окно сеанса: в верхней панели доступны вкладка «Файлы», передача буфера, запись сессии и настройки прав.",
+  "Для регулярной работы добавьте машины в избранное (адресная книга) и включите двухфакторную аутентификацию в своём тарифе.",
+  "Если AnyDesk нужен только для разовой помощи, после сеанса просто закройте окно; для полного удаления используйте «Панель управления → Программы и компоненты»."
+ ],
+ "es": "AnyDesk: a fast remote desktop app from AnyDesk Software GmbH (Germany) built on its own DeskRT codec — connect to PCs and servers, transfer files and clipboard, privacy mode, Wake-on-LAN, address book and session recording; free for personal use only, a licence is required for commercial work; 8.3 MB installer",
+ "ef": [
+  "AnyDesk is a remote access program: it lets you help someone with their computer, reach your home PC while travelling, or administer servers and a fleet of machines. The software is proprietary; the free edition is licensed for personal, non-commercial use only, so business use needs a paid licence (Solo, Standard, Advanced, Enterprise). Download the installer from the official anydesk.com site only: the web is full of fake “AnyDesk Full” builds carrying malware.",
+  "What it can do (per the vendor): its own DeskRT codec for responsive control over slow links, file transfer and printing to a remote printer, clipboard and sound sync, multiple monitors, privacy mode (the remote screen goes dark and the local user sees a curtain), reboot and Wake-on-LAN, unattended access with a password, an address book, session recording, permission profiles (control, view, files, sound), a custom client generator, a REST API and two-factor authentication on paid plans.",
+  "Platforms and caveats: per AnyDesk documentation it runs on Windows XP SP2 and later (including 7, 8.1, 10 and 11), macOS 11+, Linux, Android, iOS, ChromeOS and Raspberry Pi; the catalog version is 9.8.6. Installing the service and enabling unattended access requires administrator rights, while the “show my screen” scenario works from a portable launch. A warning about scammers: never share your session code and password with callers claiming to be from a bank or a support service — it is a classic social-engineering scheme built on remote access tools."
+ ],
+ "eg": [
+  "Download AnyDesk.exe using the button above or from the official anydesk.com site and run the file.",
+  "In the setup window tick “Install AnyDesk on this computer”, accept the licence and click “Accept & Continue” (or pick the run-without-installation option).",
+  "Set an unattended access password under Settings → Security if people will connect to your PC without confirmation.",
+  "To connect to another computer, type its 9-digit address (seven digits and a dot) into the “Remote Address” field and click “Connect”.",
+  "Once the remote side accepts the request, the session window opens: the top bar gives access to the Files tab, clipboard transfer, session recording and permission settings.",
+  "For regular work add machines to Favorites (address book) and enable two-factor authentication on your plan.",
+  "If AnyDesk is only needed for one-time help, just close the window after the session; to remove it completely use Control Panel → Programs and Features."
+ ],
+ "spec": {
+  "os": "Windows XP SP2 и новее, включая Windows 7, 8.1, 10 и 11 (по документации AnyDesk)",
+  "bit": "x86 и x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "Минимум 2 ГБ",
+  "disk": "Около 100 МБ",
+  "extra": "Доступ в интернет (рекомендуется от 1 Мбит/с); права администратора для установки службы; бесплатно только для личного использования, для коммерческого нужна платная лицензия",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "2 GB minimum",
+  "diskEn": "About 100 MB",
+  "extraEn": "Internet access (1 Mbit/s or faster recommended); administrator rights to install the service; free for personal use only, commercial use requires a paid licence"
+ },
+ "shot": {"action": "keep"}
+},
+"1004": {
+ "s": "Bandicam: рекордер экрана, игр и веб-камеры от Bandicam Company (Южная Корея) — запись в высоком качестве до 4K, режимы «Экран», «Игра» (DirectX/Vulkan/OpenGL) и «Устройство», наложение веб-камеры, эффекты мыши, AI-расшифровка речи в текст и встроенная обрезка; бесплатная версия ограничена 5 минутами на одну запись; установщик 60,5 МБ (Bandicam 2027, версия 27.0.7.2687)",
+ "f": [
+  "Bandicam — инструмент для записи всего, что происходит на экране: обучающих видео, лекций, онлайн-созвонов, стримов, прохождений игр. Три основных режима — «Запись экрана» (прямоугольная область или весь монитор), «Запись игры» (захват кадра из DirectX/Vulkan/OpenGL-игр без потери производительности) и «Запись устройства» (веб-камера, HDMI-карты захвата, IP-камеры). Сайт вендора перечисляет возможности так: запись экрана, игр, веб-камеры и звука, обрезка клипов, Smart Zoom, удаление фона веб-камеры и AI-транскрибация.",
+  "Возможности: кодирование H.264, HEVC и AV1 с аппаратным ускорением NVIDIA NVENC, AMD и Intel Quick Sync; запись звука из системы и с микрофона одновременно; наложение веб-камеры поверх геймплея, подсветка курсора, рисование на экране, счётчик FPS, запись по расписанию (удобно для онлайн-встреч), автозапуск и автоостановка, мультимониторный захват, снимки экрана, встроенный редактор с обрезкой ролика и Smart Zoom, а в версии 2027 — AI-расшифровка видео и аудио в текст и удаление фона веб-камеры.",
+  "Бесплатная и полная версия: бесплатная ограничена длиной записи (около 5 минут на ролик), а при экспорте отредактированного видео с субтитрами появляется водяной знак; лицензия (пожизненная, на 1 ПК стоит около 33 долларов) снимает лимит и водяные знаки. У вендора есть и прошлые ветки Bandicam 2024/2025 — владельцы старых пожизненных лицензий могут скачать их с сайта. Актуальная версия в каталоге — 27.0.7.2687 (Bandicam 2027, октябрь 2026); заявлены Windows 10 и 11, интерфейс переведён на многие языки, включая русский и немецкий."
+ ],
+ "g": [
+  "Запустите скачанный bdcamsetup.exe, выберите язык установки, примите условия и нажмите «Установить»; права администратора нужны для установки виртуального аудиодрайвера.",
+  "После запуска в верхнем меню выберите режим: «Экран» — весь экран или область, «Игра» — захват DirectX/Vulkan-игры, «Устройство» — веб-камеру или карту захвата.",
+  "В режиме «Экран» нажмите «Выбрать регион» и обведите нужную область или выберите монитор в списке форматов (HD, Full HD, 4K).",
+  "Откройте вкладку «Видео» и задайте формат, частоту кадров и кодек (H.264, HEVC или AV1 с аппаратным ускорением); во вкладке «Изображение» включите или отключите веб-камеру, подсветку курсора и эффекты мыши.",
+  "На вкладке «Общие» укажите папку сохранения записей и настройте горячие клавиши (по умолчанию F12 — старт и стоп).",
+  "Нажмите «● Запись» (или F12) — после остановки клип попадёт в список, где его можно обрезать, добавить Smart Zoom или экспортировать.",
+  "Для записи по расписанию откройте «Основные → Автозапись» и задайте время запуска и остановки — удобно для онлайн-встреч; для снятия лимита и водяных знаков зарегистрируйте лицензию в «Главная → Регистрация»."
+ ],
+ "es": "Bandicam: a screen, game and webcam recorder from Bandicam Company (South Korea) — high-quality capture up to 4K, Screen, Game (DirectX/Vulkan/OpenGL) and Device modes, webcam overlay, mouse effects, AI speech-to-text and a built-in trimmer; the free version is limited to 5 minutes per recording; 60.5 MB installer (Bandicam 2027, version 27.0.7.2687)",
+ "ef": [
+  "Bandicam records everything that happens on screen: tutorials, lectures, online meetings, streams and gameplay. There are three main modes — Screen Recording (a rectangular region or the whole monitor), Game Recording (frame capture from DirectX/Vulkan/OpenGL games with minimal performance hit) and Device Recording (webcam, HDMI capture cards, IP cameras). The vendor site lists screen, game, webcam and audio recording, clip trimming, Smart Zoom, webcam background removal and AI transcription.",
+  "Capabilities: H.264, HEVC and AV1 encoding with hardware acceleration via NVIDIA NVENC, AMD and Intel Quick Sync; simultaneous system sound and microphone recording; webcam overlay on top of gameplay, cursor highlighting, drawing on screen, FPS counter, scheduled recording (handy for online meetings), auto start and stop, multi-monitor capture, screenshots, a built-in editor with trimming and Smart Zoom, and in the 2027 release AI video/audio transcription and webcam background removal.",
+  "Free vs full version: the free edition limits recording length (about 5 minutes per clip), and exporting edited videos with subtitles adds a watermark; a perpetual licence for one PC (about 33 dollars) removes the limit and watermarks. The vendor also keeps older Bandicam 2024/2025 branches for holders of old perpetual licences. The catalog version is 27.0.7.2687 (Bandicam 2027, October 2026); Windows 10 and 11 are supported, and the interface is translated into many languages including Russian and German."
+ ],
+ "eg": [
+  "Run the downloaded bdcamsetup.exe, choose the setup language, accept the terms and click “Install”; administrator rights are needed to install the virtual audio driver.",
+  "After launch pick a mode in the top menu: Screen — the whole screen or a region, Game — capture of a DirectX/Vulkan game, Device — a webcam or capture card.",
+  "In Screen mode click “Select region” and drag over the area you need, or pick a monitor size from the list (HD, Full HD, 4K).",
+  "Open the Video tab and set format, frame rate and codec (H.264, HEVC or AV1 with hardware acceleration); on the Image tab toggle the webcam, cursor highlight and mouse effects.",
+  "On the General tab choose the output folder and configure hotkeys (F12 starts and stops by default).",
+  "Click “● Record” (or press F12) — when you stop, the clip appears in the list where you can trim it, add Smart Zoom or export.",
+  "For scheduled capture open General → Auto Recording and set the start and stop time — handy for online meetings; to lift the limit and watermarks register a licence under Home → Registration."
+ ],
+ "spec": {
+  "os": "Windows 10 и Windows 11 (актуальная Bandicam 2027)",
+  "bit": "x64 (для 32-битных ОС нужны старые версии Bandicam)",
+  "cpu": "Двухъядерный x86-64 (для аппаратного кодирования — GPU NVIDIA/AMD/Intel с NVENC/VCE/Quick Sync)",
+  "ram": "Минимум 2 ГБ (рекомендуется 4 ГБ и больше для 4K)",
+  "disk": "Около 200 МБ плюс место под записанные файлы",
+  "extra": "Права администратора для установки; виртуальный аудиодрайвер для системного звука ставится установщиком; бесплатная версия — до 5 минут на запись",
+  "cpuEn": "Dual-core x86-64 CPU (for hardware encoding — an NVIDIA/AMD/Intel GPU with NVENC/VCE/Quick Sync)",
+  "ramEn": "2 GB minimum (4 GB or more recommended for 4K)",
+  "diskEn": "About 200 MB plus space for recorded files",
+  "extraEn": "Administrator rights for installation; the virtual audio driver for system sound is installed by the setup; free edition is limited to 5 minutes per recording"
+ },
+ "shot": {"action": "keep"}
+},
+"1005": {
+ "s": "Internet Download Manager (IDM): ускоритель загрузок от Tonec, разрабатываемый с 1999 года, — динамическая сегментация файла ускоряет скачивание до 8 раз, докачка после обрывов, перехват загрузок и видео из браузеров, планировщик, очереди и категории; 30 дней бесплатно, затем пожизненная платная лицензия; установщик 12 МБ",
+ "f": [
+  "Internet Download Manager — менеджер загрузок для Windows, который перехватывает скачивание из браузера и качает файл напрямую, ускоряя процесс за счёт динамической сегментации: файл делится на потоки, а освободившиеся соединения переиспользуются без повторного логина. IDM докачивает файлы после обрыва связи, перезагрузки ПК или отключения питания и восстанавливает битые загрузки. Разработчик — компания Tonec (IDM развивается с 1999 года).",
+  "Интеграция с браузерами: расширение IDM Integration Module ставится для Chrome, Firefox, Edge, Opera, Safari и других, даёт панель «Скачать это видео» на страницах с медиаплеерами, кнопку «Скачать с IDM» при выделении нескольких ссылок и пункты контекстного меню. Встроенный планировщик умеет подключаться к интернету в заданное время, скачивать очередь и выключать компьютер; поддерживаются очереди, категории по типам файлов, ограничение скорости, возобновление по расписанию, сайт-граббер, скины и тёмная тема.",
+  "Лицензия и ограничения: 30 дней бесплатного пробного периода без почты и банковской карты, дальше — платная пожизненная лицензия на 1 ПК. Поддерживаются Windows 7, 8, 8.1, 10 и 11; интерфейс переведён на многие языки, включая русский. Учтите: ускорение зависит от сервера — если сайт ограничивает число соединений с одного IP, прирост скорости будет скромным; скачивание видео с некоторых платформ (в первую очередь YouTube) ограничено их правилами, и IDM этого не обходит."
+ ],
+ "g": [
+  "Запустите idman643build21.exe, примите лицензионное соглашение и завершите установку, оставив отмеченными предложенные браузеры для интеграции.",
+  "При первом запуске IDM предложит поставить расширение IDM Integration Module — согласитесь и подтвердите установку дополнения в каждом браузере.",
+  "Проверьте перехват: откройте в браузере ссылку на файл или страницу с видео — над файлом или на плеере появится кнопка «Скачать это видео».",
+  "В «Параметры → Файлы» задайте папку загрузок и категории, в «Параметры → Соединение» при необходимости измените число потоков и тип соединения.",
+  "Для массовой загрузки выделите мышью несколько ссылок — над ними появится кнопка «Скачать с IDM»; в «Задачи → Добавить пакетную загрузку» можно вставить список адресов.",
+  "Расписание настраивается в «Задачи → Планировщик»: выберите очередь, время старта и действие после завершения (выход из системы, выключение ПК).",
+  "Через 30 дней пробного периода введите серийный номер в «Регистрация», чтобы продолжить работу без напоминаний."
+ ],
+ "es": "Internet Download Manager (IDM): a download accelerator by Tonec, in development since 1999 — dynamic file segmentation speeds downloads up to 8 times, resumes broken transfers, grabs downloads and videos from browsers, with a scheduler, queues and categories; 30 days free, then a lifetime paid licence; 12 MB installer",
+ "ef": [
+  "Internet Download Manager is a Windows download manager that intercepts browser downloads and fetches the file directly, accelerating it through dynamic segmentation: the file is split into streams and freed connections are reused without logging in again. IDM resumes files after a lost connection, a reboot or a power cut and repairs corrupted downloads. The developer is Tonec (IDM has been around since 1999).",
+  "Browser integration: the IDM Integration Module extension is available for Chrome, Firefox, Edge, Opera, Safari and others; it adds a “Download this video” panel on pages with media players, a “Download with IDM” button when several links are selected and context-menu entries. The built-in scheduler can dial in at a set time, download the queue and shut the PC down; queues, file-type categories, speed limits, periodic synchronisation, a site grabber, skins and a dark theme are included.",
+  "Licence and limits: a 30-day free trial with no email or card required, then a lifetime paid licence for one PC. Windows 7, 8, 8.1, 10 and 11 are supported; the UI is translated into many languages including Russian. Keep in mind that acceleration depends on the server — if a site limits connections per IP the gain is modest; video downloads from some platforms (YouTube first of all) are restricted by their rules, and IDM does not bypass them."
+ ],
+ "eg": [
+  "Run idman643build21.exe, accept the licence agreement and finish setup keeping the suggested browsers ticked for integration.",
+  "On first launch IDM offers to install the IDM Integration Module — agree and confirm the add-on installation in each browser.",
+  "Test the grabber: open a file link or a page with a video in your browser — a “Download this video” button appears over the file or player.",
+  "In Options → File Types set the download folder and categories; in Options → Connection adjust the stream count and connection type if needed.",
+  "For bulk downloads drag-select several links — a “Download with IDM” button appears; use Tasks → Add batch download to paste a list of URLs.",
+  "Configure the schedule in Tasks → Scheduler: pick a queue, the start time and the action on completion (log off, shut down the PC).",
+  "After the 30-day trial enter your serial number under Registration to keep working without reminders."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x86 и x64",
+  "cpu": "Любой современный x86-совместимый процессор",
+  "ram": "От 512 МБ",
+  "disk": "Около 50 МБ",
+  "extra": "Доступ в интернет; права администратора для установки; в браузерах нужно установить и включить расширение IDM Integration Module; 30-дневный пробный период, затем платная лицензия",
+  "cpuEn": "Any modern x86-compatible CPU",
+  "ramEn": "512 MB or more",
+  "diskEn": "About 50 MB",
+  "extraEn": "Internet access; administrator rights for installation; the IDM Integration Module extension must be installed and enabled in browsers; 30-day trial, then a paid licence"
+ },
+ "shot": {"action": "keep"}
+},
+"1006": {
+ "s": "Driver Booster 13 (IObit): автоматический поиск и установка устаревших и отсутствующих драйверов по многомиллионной базе, резервное копирование и откат, Game Boost и восстановление игровых компонентов; бесплатная версия работает с рекламой и ограничениями, Pro — по подписке; установщик 31,9 МБ",
+ "f": [
+  "Driver Booster — драйвер-менеджер от IObit (Китай), который сканирует оборудование ПК и находит устаревшие, отсутствующие или сломанные драйверы: чипсет, видеокарта, звук, сеть, USB, принтеры, устройства HID. Обновление ставится в один клик из проверенной базы (вендор заявляет более 18 млн драйверов в версии 13 и около 23 млн в актуальной версии 14) с поддержкой тихой установки и перезагрузки.",
+  "Помимо драйверов: Game Boost временно отключает фоновые службы и процессы для игр, «Проверка системы» восстанавливает отсутствующие компоненты (DirectX, Visual C++, .NET и медиакодеки), часто нужные играм и программам; перед обновлением делается резервная копия драйверов, к которой можно откатиться, в Pro добавляются офлайн-обновление (скачанный пакет можно перенести на ПК без интернета), ускоренная загрузка, автообновление и приоритетная поддержка.",
+  "Честно о лицензии и минусах: бесплатная версия рабочая, но показывает рекламу IObit и медленнее качает, а часть функций (офлайн-обновление, автообновление, расширенный бэкап) открыта только в Pro-подписке; установщик нередко предлагает дополнительные продукты IObit и партнёров — снимайте галочки. Если производитель устройства выпустил более свежий драйвер, лучше взять его, а перед массовым обновлением создайте точку восстановления. В каталоге — версия 13; на сайте IObit уже вышла версия 14. Поддерживаются Windows 7, 8.1, 10 и 11, интерфейс на русском."
+ ],
+ "g": [
+  "Запустите driver_booster_setup_v13.exe, примите соглашение и на этапе предложений снимите галочки с дополнительных продуктов IObit и партнёров.",
+  "Запустите Driver Booster и нажмите «Сканировать» — программа перечислит устаревшие и отсутствующие драйверы.",
+  "Перед обновлением откройте «Резервное копирование» и сохраните текущие драйверы (или создайте точку восстановления Windows).",
+  "Нажмите «Обновить все» или обновляйте нужные устройства по одному; при установке видеодрайвера экран может на секунду мигнуть.",
+  "После установки перезагрузите ПК, если программа попросит, и повторите сканирование для контроля.",
+  "Перед игрой откройте вкладку «Game Boost» и включите его — лишние службы будут отключены до перезагрузки.",
+  "Если после обновления появились проблемы, откройте «Исправление → Восстановление» и откатитесь к резервной копии; для снятия рекламы и ограничений активируйте Pro в «Активировать сейчас»."
+ ],
+ "es": "Driver Booster 13 (IObit): finds and installs outdated or missing device drivers from a database of millions of verified packages, with backups and rollback, Game Boost and game component repair; the free version is ad-supported and limited, Pro is a subscription; 31.9 MB installer",
+ "ef": [
+  "Driver Booster is a driver manager from IObit (China) that scans PC hardware and finds outdated, missing or broken drivers: chipset, graphics, sound, network, USB, printers, HID devices. Updates are installed in one click from a verified database (the vendor claims over 18 million drivers in version 13 and about 23 million in the current version 14) with silent installation and reboot support.",
+  "Beyond drivers: Game Boost temporarily stops background services and processes for gaming, the System Scan fixes missing components (DirectX, Visual C++, .NET and media codecs) that games and applications often need; drivers are backed up before updating so you can roll back, and Pro adds offline driver updating (download the package and install it on a PC with no internet), faster downloads, auto-update and priority support.",
+  "Honest notes on licensing and drawbacks: the free version works but shows IObit ads and downloads slower, and several features (offline update, auto-update, extended backup) are Pro-only; the installer often offers extra IObit and partner products — untick them. If the device vendor has a newer driver, prefer it, and create a restore point before a mass update. The catalog holds version 13 while IObit already ships version 14. Windows 7, 8.1, 10 and 11 are supported, and the UI has a Russian translation."
+ ],
+ "eg": [
+  "Run driver_booster_setup_v13.exe, accept the agreement and untick any extra IObit or partner products offered during setup.",
+  "Launch Driver Booster and click “Scan” — the program lists outdated and missing drivers.",
+  "Before updating open “Backup” and save the current drivers (or create a Windows restore point).",
+  "Click “Update All” or update devices one by one; the screen may flicker for a second while a graphics driver installs.",
+  "Reboot when prompted and run the scan again to verify everything is up to date.",
+  "Before gaming open the “Game Boost” tab and switch it on — unnecessary services are stopped until reboot.",
+  "If problems appear after an update, open “Fix → Restore” and roll back to the backup; to remove ads and limits activate Pro via “Activate Now”."
+ ],
+ "spec": {
+  "os": "Windows 11, 10, 8.1, 7",
+  "bit": "x86 и x64",
+  "cpu": "Любой x86-совместимый процессор (от 1 ГГц)",
+  "ram": "Минимум 2 ГБ",
+  "disk": "Около 500 МБ плюс место под резервные копии драйверов",
+  "extra": "Доступ в интернет; права администратора; бесплатная версия с рекламой и ограничениями, Pro — по подписке",
+  "cpuEn": "Any x86-compatible CPU (1 GHz or faster)",
+  "ramEn": "2 GB minimum",
+  "diskEn": "About 500 MB plus space for driver backups",
+  "extraEn": "Internet access; administrator rights; free version is ad-supported and limited, Pro is a subscription"
+ },
+ "shot": {"action": "keep"}
+},
+"1007": {
+ "s": "Glary Utilities 6: бесплатный комбайн из 20+ системных утилит от Glarysoft — очистка реестра и диска, менеджер автозагрузки, дефрагментация, уничтожение и восстановление файлов, поиск дубликатов, оптимизация памяти и контекстного меню, обслуживание в один клик; часть функций открыта только в Pro; установщик 20,9 МБ",
+ "f": [
+  "Glary Utilities — набор утилит для обслуживания Windows в одном окне. Внутри больше двадцати модулей: Disk Cleaner (очистка диска от временных файлов), Registry Cleaner (чистка и исправление реестра), Shortcut Fixer (битые ярлыки), Tracks Eraser (следы браузеров и Windows), File Shredder (безвозвратное уничтожение), File Undelete (восстановление удалённого), Driver Backup, Startup Manager (автозагрузка), Memory Optimizer, Context Menu Manager (пункты правого клика), Disk Defrag, Duplicate File Finder, Empty Folder Finder, Uninstall Manager, Process Manager и «Информация о системе».",
+  "Главная фишка — «Обслуживание в один клик» (1-Click Maintenance): выбранные модули (чистка реестра, диска, исправление ярлыков, следы, автозагрузка) запускаются одной кнопкой, в том числе по расписанию. Модули сгруппированы по разделам: «Очистка и восстановление», «Оптимизация», «Конфиденциальность и безопасность», «Файлы и папки», «Системные инструменты». Интерфейс переведён на многие языки, включая русский; у программы есть портативная версия.",
+  "Лицензия и нюансы: бесплатная версия доступна для личного использования и включает все основные модули, но часть функций (автоматическое обслуживание по расписанию, расширенная очистка, приоритетная поддержка, отсутствие рекламы) открыта в Pro-подписке. Установщик Glarysoft нередко предлагает дополнительные программы партнёров — снимайте галочки. Перед чисткой реестра утилита делает резервную копию, но перед глубокой оптимизацией всё равно стоит создать точку восстановления Windows. Версия в каталоге — Glary Utilities 6."
+ ],
+ "g": [
+  "Запустите gu5setup.exe, на этапе предложений снимите галочки с дополнительных программ и завершите установку.",
+  "Откройте главное окно Glary Utilities, перейдите на вкладку «Обслуживание в один клик» и нажмите «Сканировать» — программа проверит выбранные модули.",
+  "Просмотрите найденные проблемы и нажмите «Исправить»; при первом запуске согласитесь на резервную копию изменений реестра.",
+  "Для точечной чистки откройте вкладку «Очистка и восстановление» и выберите нужный модуль (Registry Cleaner, Disk Cleaner, Shortcut Fixer и другие).",
+  "В разделе «Оптимизация» настройте автозагрузку (Startup Manager) и меню правого клика (Context Menu Manager).",
+  "В разделе «Инструменты» можно разбить, объединить или восстановить удалённые файлы, а также сделать резервную копию драйверов.",
+  "Для автоматического обслуживания включите расписание (в Pro) или запускайте 1-Click вручную из трея; для активации Pro введите ключ в меню «Активировать»."
+ ],
+ "es": "Glary Utilities 6: a free all-in-one toolbox of 20+ system utilities from Glarysoft — registry and disk cleaning, startup manager, defragmentation, file shredding and recovery, duplicate search, memory and context-menu optimisation, one-click maintenance; some features are Pro-only; 20.9 MB installer",
+ "ef": [
+  "Glary Utilities is a suite of Windows maintenance tools inside a single window. It bundles more than twenty modules: Disk Cleaner, Registry Cleaner, Shortcut Fixer, Tracks Eraser, File Shredder, File Undelete, Driver Backup, Startup Manager, Memory Optimizer, Context Menu Manager, Disk Defrag, Duplicate File Finder, Empty Folder Finder, Uninstall Manager, Process Manager and System Information.",
+  "The highlight is 1-Click Maintenance: selected modules (registry cleaning, disk cleaning, shortcut fixing, traces, startup) run from a single button, optionally on a schedule. Modules are grouped into Clean Up & Repair, Optimize & Improve, Privacy & Security, Files & Folders and System Tools. The UI is translated into many languages including Russian, and a portable edition is available.",
+  "Licence and caveats: the free edition is for personal use and includes all core modules, but some features (scheduled automatic maintenance, advanced cleaning, priority support, no ads) require a Pro subscription. The Glarysoft installer often offers partner programs — untick them. The registry cleaner makes a backup before changes, yet creating a Windows restore point before deep optimisation is still wise. The catalog version is Glary Utilities 6."
+ ],
+ "eg": [
+  "Run gu5setup.exe, untick any extra programs offered during setup and finish the installation.",
+  "Open the main Glary Utilities window, switch to the 1-Click Maintenance tab and click “Scan” — the selected modules are checked.",
+  "Review the problems found and click “Repair”; on the first run agree to back up registry changes.",
+  "For targeted cleaning open the Clean Up & Repair tab and pick a module (Registry Cleaner, Disk Cleaner, Shortcut Fixer and so on).",
+  "Under Optimize & Improve configure startup entries (Startup Manager) and the right-click menu (Context Menu Manager).",
+  "Under Tools you can split, merge or recover deleted files and back up drivers.",
+  "For automatic maintenance enable the schedule (Pro) or run 1-Click manually from the tray; to activate Pro enter your key under the Activate menu."
+ ],
+ "spec": {
+  "os": "Windows 11, 10, 8.1, 8, 7",
+  "bit": "x86 и x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "Минимум 1 ГБ",
+  "disk": "Около 150 МБ",
+  "extra": "Доступ в интернет для активации и обновлений; права администратора для чистки системных областей; бесплатная версия с рекламой, Pro — по подписке",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "1 GB minimum",
+  "diskEn": "About 150 MB",
+  "extraEn": "Internet access for activation and updates; administrator rights for cleaning system areas; free version with ads, Pro is a subscription"
+ },
+ "shot": {"action": "keep"}
+},
+"1008": {
+ "s": "Malwarebytes 5: антивирус и антишпион, известный лечением заражённых ПК (adware, PUP, трояны, шифровальщики) — бесплатная версия только сканирует и лечит вручную, Premium добавляет постоянную защиту в реальном времени, ransomware-защиту и блокировку сайтов; подписка от 59,99 доллара в год; установщик 2,8 МБ",
+ "f": [
+  "Malwarebytes — антивирусное решение, прославившееся тем, что «поднимает» компьютеры, забитые рекламным ПО, панелями и тулбарами, нежелательными программами (PUP) и троянами, которые пропускают классические антивирусы. Сканер сочетает сигнатуры, эвристику и поведенческий анализ; есть режимы Threat Scan (проверка ключевых областей), Hyper Scan (самые опасные зоны за секунды), Custom Scan и проверка отдельных файлов.",
+  "Бесплатная версия (Malwarebytes Free) — это сканер и «скорая помощь»: ручная проверка и удаление найденного без постоянного мониторинга. Premium (подписка) включает защиту в реальном времени от malware, ransomware и эксплойтов, блокировку вредоносных сайтов (Browser Guard), защиту от подбора паролей (Brute Force Protection), проверки по расписанию и автоматические обновления баз; в тарифах Plus и Ultimate добавляются VPN и защита личности.",
+  "Требования и нюансы: по справке Malwarebytes нужны Windows 11 или Windows 10, минимум 4 ГБ ОЗУ (рекомендуется 8 ГБ), 1 ГБ свободного места и отключённый режим S. Бесплатную версию часто держат как вторую линию рядом с Защитником Windows; после пробного периода Premium переходит в ручной режим, пока не оплачена подписка. Интерфейс переведён на многие языки, включая русский; установщик маленький (2,8 МБ), потому что базы и модули докачиваются при первом запуске."
+ ],
+ "g": [
+  "Запустите скачанный установочный файл Malwarebytes 5, подтвердите запрос UAC и дождитесь загрузки основных модулей.",
+  "На последнем экране установщика при желании включите пробный период Premium; для бесплатного использования выберите «Пропустить» или «Не сейчас».",
+  "Откройте вкладку «Сканер» и выберите Threat Scan (проверка ключевых областей) или Custom Scan (с указанием дисков и папок).",
+  "После проверки просмотрите список находок и нажмите «Поместить в карантин» — сканирование и лечение бесплатны и не требуют подписки.",
+  "Для постоянной защиты активируйте Premium: в «Настройки → Учётная запись» введите лицензионный ключ.",
+  "В «Настройки → Защита» проверьте расписание проверок и исключения; в Premium включите реальную защиту и Browser Guard.",
+  "Если после удаления угрозы система ведёт себя нестабильно, перезагрузитесь и запустите повторное сканирование."
+ ],
+ "es": "Malwarebytes 5: an antivirus and anti-malware suite known for cleaning infected PCs (adware, PUP, trojans, ransomware) — the free edition only scans and cleans manually, Premium adds always-on real-time protection, ransomware protection and web blocking; subscription from 59.99 dollars a year; 2.8 MB installer",
+ "ef": [
+  "Malwarebytes is an antivirus solution famous for reviving PCs clogged with adware, toolbars, potentially unwanted programs (PUP) and trojans that classic antivirus engines miss. Its scanner combines signatures, heuristics and behaviour analysis; modes include Threat Scan (key areas), Hyper Scan (the riskiest spots in seconds), Custom Scan and single-file checks.",
+  "The free edition (Malwarebytes Free) is a scanner and first-aid kit: manual scans and removal with no continuous monitoring. Premium (a subscription) adds real-time protection against malware, ransomware and exploits, malicious website blocking (Browser Guard), Brute Force Protection, scheduled scans and automatic database updates; the Plus and Ultimate plans add a VPN and identity protection.",
+  "Requirements and caveats: per Malwarebytes help, you need Windows 11 or Windows 10, at least 4 GB of RAM (8 GB recommended), 1 GB of free disk space and S mode disabled. Many people keep the free edition as a second line next to Windows Defender; after the trial Premium drops back to manual mode until the subscription is paid. The UI is translated into many languages including Russian; the installer is small (2.8 MB) because databases and modules are downloaded on first launch."
+ ],
+ "eg": [
+  "Run the downloaded Malwarebytes 5 installer, confirm the UAC prompt and wait for the core modules to download.",
+  "On the final setup screen optionally start the Premium trial; for free use pick “Skip” or “Not now”.",
+  "Open the Scanner tab and choose Threat Scan (key areas) or Custom Scan (pick drives and folders).",
+  "After the scan review the detected items and click “Quarantine” — scanning and remediation are free and need no subscription.",
+  "For always-on protection activate Premium: enter your licence key under Settings → Account.",
+  "Under Settings → Protection review the scan schedule and exclusions; in Premium enable real-time protection and Browser Guard.",
+  "If the system feels unstable after removing a threat, reboot and run the scan again."
+ ],
+ "spec": {
+  "os": "Windows 11, Windows 10",
+  "bit": "x86 и x64",
+  "cpu": "x86-совместимый процессор",
+  "ram": "Минимум 4 ГБ (рекомендуется 8 ГБ)",
+  "disk": "1 ГБ свободного места",
+  "extra": "Доступ в интернет для загрузки баз; режим S в Windows должен быть отключён; права администратора для установки; Premium — по подписке (от 59,99 доллара в год)",
+  "cpuEn": "x86-compatible CPU",
+  "ramEn": "4 GB minimum (8 GB recommended)",
+  "diskEn": "1 GB free disk space",
+  "extraEn": "Internet access to download databases; Windows S mode must be disabled; administrator rights for installation; Premium is a subscription (from 59.99 dollars a year)"
+ },
+ "shot": {"action": "keep"}
+},
+"1009": {
+ "s": "AdwCleaner (Malwarebytes): бесплатная портативная утилита для очистки браузера и Windows от adware, тулбаров, блоатвари, нежелательных программ и захватчиков поисковой выдачи — один EXE без установки, со сканированием, карантином, отчётом и восстановлением изменений; 9,3 МБ",
+ "f": [
+  "AdwCleaner — узкоспециализированный «вышибала» рекламного мусора: проверяет службы, реестр, папки и файлы, задачи планировщика, WMI, расширения браузеров, ярлыки браузеров и файл hosts на следы adware, панелей и тулбаров, предустановленного блоатвари (особенно на б/у ноутбуках) и программ, насильно меняющих стартовую страницу и поиск. Изначально независимый проект, с 2016 года поддерживается Malwarebytes.",
+  "Как работает: портативный EXE не требует установки, запускается и сканирует систему за минуты; найденное помещается в карантин с отчётом (доступен как текстовый файл), после лечения — перезагрузка. Карантин можно восстановить, если утилита удалила что-то нужное; настройки и логи складываются в папку рядом с программой или в ProgramData. Базы и движок регулярно обновляются разработчиком.",
+  "Честно об ограничениях: AdwCleaner — не полноценный антивирус, он заточен под adware и PUP и не заменяет Защитник Windows или Malwarebytes Premium; перед чисткой просмотрите отчёт — иногда под подозрение попадают компоненты программ, которые вы ставили сами. Интерфейс простой, переведён на многие языки, включая русский; нужны права администратора, а для обновления базы — доступ в интернет. Версия в каталоге — 8.8.2."
+ ],
+ "g": [
+  "Скачайте AdwCleaner по кнопке выше (файл adwcleaner.exe) и запустите его от имени администратора.",
+  "Нажмите «Сканировать» (Scan Now) — утилита проверит реестр, службы, папки, задачи, расширения браузеров и hosts.",
+  "Просмотрите вкладки с находками (службы, реестр, файлы, папки, расширения); при желании снимите галочки с того, что хотите оставить.",
+  "Нажмите «Карантин» (Clean Now) и подтвердите — утилита сделает резервную копию и предложит закрыть браузеры.",
+  "После чистки перезагрузите компьютер: часть изменений реестра и удаление файлов применяются только после перезагрузки.",
+  "Сохраните отчёт о лечении (кнопка «Отчёт») на случай разбора проблем.",
+  "Если что-то удалено ошибочно, откройте вкладку «Карантин» (Quarantine) и восстановите нужные объекты; для повторной проверки снова запустите сканирование."
+ ],
+ "es": "AdwCleaner (Malwarebytes): a free portable tool that cleans browsers and Windows from adware, toolbars, bloatware, unwanted programs and search hijackers — a single EXE with no installation, offering scanning, quarantine, a report and restore; 9.3 MB",
+ "ef": [
+  "AdwCleaner is a specialised bouncer for advertising junk: it inspects services, the registry, folders and files, scheduled tasks, WMI, browser extensions, browser shortcuts and the hosts file for traces of adware, toolbars, preinstalled bloatware (common on used laptops) and programs that forcefully change the start page and search engine. It began as an independent project and has been maintained by Malwarebytes since 2016.",
+  "How it works: a portable EXE with no installation that scans the system in minutes; findings are moved to quarantine with a report (available as a text file) and a reboot follows the cleanup. Quarantined items can be restored if the tool removed something you need; settings and logs live next to the program or in ProgramData. The engine and definitions are updated regularly by the developer.",
+  "Honest limits: AdwCleaner is not a full antivirus — it targets adware and PUP and does not replace Windows Defender or Malwarebytes Premium; review the report before cleaning, as components of programs you installed yourself occasionally get flagged. The UI is simple and translated into many languages including Russian; administrator rights are required, and internet access is needed to refresh the database. The catalog version is 8.8.2."
+ ],
+ "eg": [
+  "Download AdwCleaner using the button above (adwcleaner.exe) and run it as administrator.",
+  "Click “Scan Now” — the tool checks the registry, services, folders, tasks, browser extensions and the hosts file.",
+  "Review the findings tabs (services, registry, files, folders, extensions) and untick anything you want to keep.",
+  "Click “Clean Now” and confirm — the tool backs up changes and offers to close your browsers.",
+  "Reboot after cleaning: some registry changes and file removals only take effect after a restart.",
+  "Save the cleaning report (the Report button) in case you need to investigate later.",
+  "If something was removed by mistake, open the Quarantine tab and restore the items; run the scan again whenever you need a re-check."
+ ],
+ "spec": {
+  "os": "Windows 11, 10, 8.1, 8, 7",
+  "bit": "x86 и x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "Минимум 1 ГБ",
+  "disk": "Около 50 МБ",
+  "extra": "Права администратора для сканирования и чистки; доступ в интернет для обновления базы; перезагрузка после лечения",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "1 GB minimum",
+  "diskEn": "About 50 MB",
+  "extraEn": "Administrator rights for scanning and cleaning; internet access to update the database; a reboot after cleaning"
+ },
+ "shot": {"action": "keep"}
+},
+"1010": {
+ "s": "Opera One: браузер на Chromium с бесплатным встроенным VPN без логов, нативным блокировщиком рекламы и трекеров, AI-помощником Opera AI, вкладками-островами Tab Islands, боковой панелью с мессенджерами и Workspaces; один из самых насыщенных «из коробки» браузеров, бесплатный; установщик около 100 МБ",
+ "f": [
+  "Opera One — флагманский браузер норвежской Opera (движок Chromium, поэтому совместим с расширениями Chrome и Edge). Главные отличия от «голого» Chromium: встроенный бесплатный VPN без ведения логов (шифрует трафик и скрывает IP), собственный блокировщик рекламы и трекеров, не требующий расширений, и переработанный интерфейс с вкладками-островами Tab Islands — группы вкладок сворачиваются в цветные «острова» и помогают не теряться среди десятков открытых страниц.",
+  "Дополнительно: Opera AI (ассистент, отвечающий на вопросы и анализирующий содержимое вкладок), боковая панель с быстрым доступом к мессенджерам и сервисам, Workspaces — несколько рабочих пространств с разными наборами вкладок, Pinboard (заметки-доски прямо в браузере), блокировка всплывающих окон и криптомайнеров, снимок экрана, конвертер единиц, встроенные плееры, Lucid Mode для «чёткости» видео. Для геймеров есть отдельная ветка Opera GX.",
+  "Лицензия и нюансы: браузер бесплатный и проприетарный, доход — партнёрские ссылки и рекламные интеграции; Opera контролируется преимущественно китайским холдингом Kunlun Tech, поэтому часть пользователей выбирает её именно из-за VPN и встроенных блокировщиков, а часть — критикует за закрытость и навязчивые промо. Встроенный VPN — это прокси Opera на её серверах (не заменяет полноценный VPN-клиент, в некоторых регионах ограничен). Версия в каталоге — 142.0.6098.63; поддерживаются Windows 10 и 11 (64-бит); интерфейс на русском."
+ ],
+ "g": [
+  "Запустите скачанный установщик Opera, выберите «Установить для всех пользователей» (или «Только для меня») и дождитесь установки.",
+  "При первом запуске импортируйте закладки и пароли из другого браузера или пропустите этот шаг.",
+  "Откройте «Настройки → VPN» и включите встроенный VPN, выберите регион (Оптимальный или конкретную страну).",
+  "Для блокировки рекламы откройте «Настройки → Конфиденциальность» и убедитесь, что блокировка рекламы и трекеров включена.",
+  "Сгруппируйте вкладки: перетащите одну вкладку на другую, чтобы создать Tab Island, и дайте острову имя.",
+  "Создайте Workspace в боковой панели слева и перетащите туда вкладки для отдельного рабочего пространства.",
+  "AI-помощник открывается кнопкой в боковой панели или сочетанием Ctrl+/; в «Настройки → Поиск» при желании смените поисковик по умолчанию."
+ ],
+ "es": "Opera One: a Chromium browser with a free built-in no-log VPN, a native ad and tracker blocker, the Opera AI assistant, Tab Islands, a sidebar with messengers and Workspaces; one of the most feature-packed browsers out of the box, free; about 100 MB installer",
+ "ef": [
+  "Opera One is the flagship browser from Norway's Opera (Chromium engine, so Chrome and Edge extensions work). Its main differences from bare Chromium: a free built-in no-log VPN (encrypts traffic and hides your IP), its own ad and tracker blocker that needs no extensions, and a redesigned interface with Tab Islands — tab groups collapse into coloured islands so you do not get lost among dozens of open pages.",
+  "Extras: Opera AI (an assistant that answers questions and analyses tab content), a sidebar with quick access to messengers and services, Workspaces — several workspaces with different tab sets, Pinboard (a notes board right in the browser), pop-up and crypto-miner blocking, screen capture, a unit converter, built-in players and Lucid Mode for sharper video. Gamers have a separate branch, Opera GX.",
+  "Licence and caveats: the browser is free and proprietary, monetised through partner links and advertising integrations; Opera is mostly controlled by the Chinese holding Kunlun Tech, so some users pick it for the VPN and built-in blockers while others criticise its closed nature and pushy promos. The built-in VPN is Opera's own proxy on Opera servers (it does not replace a full VPN client and is limited in some regions). The catalog version is 142.0.6098.63; Windows 10 and 11 (64-bit) are supported; the UI is in Russian."
+ ],
+ "eg": [
+  "Run the downloaded Opera installer, choose “Install for all users” (or “Install for me only”) and wait for it to finish.",
+  "On first launch import bookmarks and passwords from another browser or skip this step.",
+  "Open Settings → VPN, switch the built-in VPN on and choose a region (Optimal or a specific country).",
+  "For ad blocking open Settings → Privacy and make sure the ad and tracker blocker is enabled.",
+  "Group tabs: drag one tab onto another to create a Tab Island and give the island a name.",
+  "Create a Workspace in the left sidebar and drag tabs into it to keep a separate workspace.",
+  "The AI assistant opens from the sidebar button or with Ctrl+/; under Settings → Search you can change the default search engine if you wish."
+ ],
+ "spec": {
+  "os": "Windows 10 и Windows 11",
+  "bit": "x64",
+  "cpu": "x86-64",
+  "ram": "Минимум 4 ГБ",
+  "disk": "Около 600 МБ",
+  "extra": "Доступ в интернет; права администратора при установке для всех пользователей; бесплатно, с рекламными интеграциями",
+  "cpuEn": "x86-64",
+  "ramEn": "4 GB minimum",
+  "diskEn": "About 600 MB",
+  "extraEn": "Internet access; administrator rights when installing for all users; free, with advertising integrations"
+ },
+ "shot": {"action": "keep"}
+}
+}

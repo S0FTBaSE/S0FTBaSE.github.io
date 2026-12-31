@@ -1,0 +1,1127 @@
+{
+"521": {
+ "s": "Auto Subs: автосубтитры на устройстве (Whisper) и вставка прямо на таймлайн DaVinci Resolve / Premiere Pro / After Effects",
+ "f": [
+  "Auto Subs (tmoroney/auto-subs) — бесплатное приложение с открытым кодом (Tauri/Rust + WebView) для Windows и macOS: «on-device subtitles into DaVinci Resolve, Premiere Pro and After Effects». Оно расшифровывает речь из видео локально (модели Whisper на вашем компьютере) и добавляет готовые субтитры прямо на таймлайн монтажной программы — без ручного набора текста и без загрузки видео в облако.",
+  "Как работает: приложение подключается к открытому проекту DaVinci Resolve/Premiere/After Effects (через их API/расширения), берёт аудио с таймлайна или выбранный файл, распознаёт речь (выбор модели Whisper — от tiny до large, язык/автоопределение) и создаёт субтитры/слои с текстом, синхронизированные по времени; также можно экспортировать SRT/ASS или вставлять субтитры в выделенный клип. Есть настройки разбивки на строки, максимальной длины строки, языка и формата.",
+  "Auto Subs бесплатен (открытый код, лицензия в репозитории), Windows-сборка AutoSubs-windows-x86_64.exe (3.11.0, Windows 10/11 x64; macOS тоже). Полезен монтажёрам/блогерам: субтитры к ролику на русском/английском за минуты, сразу в проекте. Требует установленной монтажной программы с поддержкой интеграции (Resolve/Premiere/After Effects — актуальные версии; для Premiere/After Effects могут понадобиться расширения/разрешения — см. README), достаточно мощного CPU/GPU для Whisper (модели скачиваются при первом запуске — нужен интернет и место на диске); точность зависит от модели и качества звука — проверяйте текст перед публикацией."
+ ],
+ "g": [
+  "Скачайте AutoSubs-windows-x86_64.exe со страницы релизов GitHub (tmoroney/auto-subs) и установите; запустите приложение.",
+  "Откройте DaVinci Resolve (или Premiere Pro / After Effects) с вашим проектом и таймлайном — Auto Subs подключается к открытой программе (для Premiere/After Effects установите расширение/CEF-панель по README).",
+  "В Auto Subs выберите модель Whisper (например, small/medium для баланса; large — точнее, но медленнее) и язык (русский/английский или авто) — модель скачается при первом запуске.",
+  "Укажите источник: аудио с таймлайна/выделенного клипа или файл видео/аудио; нажмите «Generate/Транскрибировать».",
+  "Дождитесь расшифровки (прогресс в приложении); просмотрите текст и при необходимости поправьте ошибки в окне редактора.",
+  "Настройте вид субтитров: формат (текст-слой/титры), шрифт, размер, положение, максимальная длина строки и разбивка — и нажмите «Add to timeline/Добавить».",
+  "Проверьте результат на таймлайне монтажной программы (синхронность/читаемость) и при желании экспортируйте SRT/ASS; обновляйте Auto Subs через релизы."
+ ],
+ "es": "Auto Subs: on-device subtitles (Whisper) inserted straight onto the DaVinci Resolve / Premiere Pro / After Effects timeline",
+ "ef": [
+  "Auto Subs (tmoroney/auto-subs) is a free open-source app (Tauri/Rust + WebView) for Windows and macOS: «on-device subtitles into DaVinci Resolve, Premiere Pro and After Effects». It transcribes speech locally (Whisper models on your computer) and places the subtitles right on the timeline of the editing program — no manual typing and no cloud upload.",
+  "How it works: the app connects to the open Resolve/Premiere/After Effects project (via their APIs/extensions), takes audio from the timeline or a file, runs speech recognition (Whisper model choice from tiny to large, language/auto-detect) and creates time-synced subtitle layers/clips; it can also export SRT/ASS or insert subtitles into the selected clip. Settings include line splitting, max line length, language and format.",
+  "Auto Subs is free (open source, licence in repo), Windows build AutoSubs-windows-x86_64.exe (3.11.0, Windows 10/11 x64; macOS too). Useful for editors/bloggers: Russian/English subtitles in minutes, right in the project. Needs a supported editing app (Resolve/Premiere/After Effects — current versions; Premiere/After Effects may need extensions/permissions per README) and a decent CPU/GPU for Whisper (models download on first run — internet and disk space); accuracy depends on model and audio — proofread before publishing."
+ ],
+ "eg": [
+  "Download AutoSubs-windows-x86_64.exe from GitHub releases (tmoroney/auto-subs), install and launch it.",
+  "Open DaVinci Resolve (or Premiere Pro / After Effects) with your project and timeline — Auto Subs connects to the running app (for Premiere/After Effects install the extension/CEP panel per README).",
+  "In Auto Subs pick a Whisper model (small/medium for balance; large is more accurate but slower) and the language (Russian/English or auto) — the model downloads on first run.",
+  "Choose the source: timeline/selected clip audio or a video/audio file; press Generate/Transcribe.",
+  "Wait for transcription (progress in the app); review the text and fix errors in the editor window if needed.",
+  "Style the subtitles: format (text layer/titles), font, size, position, max line length and splitting — then press Add to timeline.",
+  "Check the result on the NLE timeline (sync/readability) and export SRT/ASS if needed; update Auto Subs via releases."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также macOS)",
+  "bit": "x64",
+  "cpu": "4-ядерный (Whisper; GPU CUDA/ускорение желательно)",
+  "ram": "8 ГБ (рекомендуется 16 ГБ)",
+  "disk": "500 МБ + модели Whisper (до нескольких ГБ)",
+  "extra": "Установленная DaVinci Resolve / Premiere Pro / After Effects (актуальных версий); WebView2 Runtime (Windows); интернет для загрузки моделей; права администратора для установки",
+  "cpuEn": "Quad-core (Whisper; CUDA/GPU acceleration preferred)",
+  "ramEn": "8 GB (16 GB recommended)",
+  "diskEn": "500 MB + Whisper models (up to several GB)",
+  "extraEn": "Installed DaVinci Resolve / Premiere Pro / After Effects (current versions); WebView2 Runtime (Windows); internet for models; admin rights for setup"
+ },
+ "shot": {"action": "keep"}
+},
+"522": {
+ "s": "KillerPDF: бесплатный PDF-редактор с собственным движком — просмотр, правка текста, OCR, подпись, формы, сравнение, экспорт в Word",
+ "f": [
+  "KillerPDF (SteveTheKiller/KillerPDF) — бесплатный редактор PDF с открытым кодом для Windows: «Free and open source PDF editor with the KillerPDF 2.0 engine». В отличие от большинства «бесплатных» просмотрщиков, это полноценный редактор с собственным движком, который умеет менять сам PDF, а не только рисовать поверх.",
+  "Возможности: просмотр и навигация (закладки, миниатюры, поиск), правка текста прямо в PDF (редактирование абзацев/шрифтов), аннотации и комментарии (выделение, пометки, штампы), OCR (распознавание сканов в текстовый слой — Tesseract), редактирование изображений, вычёркивание/закрашивание конфиденциальных данных (Redaction), подпись (рисованная/изображение/сертификат — по версии), заполнение форм, сравнение двух PDF, объединение/разделение/поворот/удаление страниц, а также экспорт в Word/Excel/PowerPoint и чтение EPUB/DjVu.",
+  "KillerPDF бесплатен (открытый код, лицензия в репозитории), Windows-сборка KillerPDF-Portable.exe (2.0.1, Windows 10/11 x64, портативно). Полезен для работы с договорами/счетами/сканами без платных Acrobat/Foxit: поправить текст, поставить подпись, убрать лишние страницы, распознать скан, перевести таблицу в Excel. Требует Windows 10/11; OCR-языки (включая русский) могут понадобиться отдельно (языковые данные Tesseract — по README); для очень больших/сложных PDF (сотни МБ, криптозащита) возможны ограничения — держите копию оригинала; права администратора не требуются (портативно)."
+ ],
+ "g": [
+  "Скачайте KillerPDF-Portable.exe со страницы релизов GitHub (SteveTheKiller/KillerPDF) и запустите (можно с флешки; при желании создайте ярлык).",
+  "Откройте PDF через «File → Open» или перетащите файл в окно; для сканов запустите OCR: «OCR/Recognize» — выберите язык (русский/английский; языковые данные см. README) и дождитесь текстового слоя.",
+  "Для правки текста выберите инструмент «Edit Text», кликните по абзацу, исправьте текст и сохраните («Save/Save As» — лучше в новый файл).",
+  "Аннотации/пометки: инструменты комментариев и выделения слева/на панели; для скрытия данных используйте «Redact» (закрашивание с удалением содержимого).",
+  "Подпись: «Sign» → нарисуйте/вставьте изображение подписи и разместите на странице; формы: режим «Form» — заполните поля и сохраните.",
+  "Организация: «Merge/Split» — объедините/разделите файлы, поверните/удалите страницы; «Compare» — сравните две версии документа и посмотрите различия.",
+  "Экспорт: «Export → Word/Excel/PowerPoint» для конвертации; открытие EPUB/DjVu — через «Open»; сохраняйте результат в новую папку, чтобы не потерять оригинал."
+ ],
+ "es": "KillerPDF: a free PDF editor with its own engine — view, edit text, OCR, sign, forms, compare, export to Word",
+ "ef": [
+  "KillerPDF (SteveTheKiller/KillerPDF) is a free open-source PDF editor for Windows: «Free and open source PDF editor with the KillerPDF 2.0 engine». Unlike most free viewers it is a real editor with its own engine that modifies the PDF itself, not just draws over it.",
+  "Features: viewing/navigation (bookmarks, thumbnails, search), editing text inside the PDF (paragraphs/fonts), annotations and comments (highlight, notes, stamps), OCR (scanned pages into a text layer — Tesseract), image editing, redaction of confidential data, signing (drawn/image/certificate per version), form filling, comparing two PDFs, merging/splitting/rotating/deleting pages, export to Word/Excel/PowerPoint and reading EPUB/DjVu.",
+  "KillerPDF is free (open source, licence in repo), Windows build KillerPDF-Portable.exe (2.0.1, Windows 10/11 x64, portable). Useful for contracts/invoices/scans without paid Acrobat/Foxit: fix text, sign, drop pages, OCR a scan, export tables to Excel. Needs Windows 10/11; OCR languages (Russian included) may need Tesseract data per README; very large/complex or protected PDFs may hit limits — keep a copy of the original; no admin rights."
+ ],
+ "eg": [
+  "Download KillerPDF-Portable.exe from GitHub releases (SteveTheKiller/KillerPDF) and run it (USB-friendly; create a shortcut if needed).",
+  "Open a PDF via File → Open or drag-and-drop; for scans run OCR/Recognize — choose the language (Russian/English; data per README) and wait for the text layer.",
+  "To edit text pick the Edit Text tool, click a paragraph, change the text and Save/Save As to a new file.",
+  "Annotations/highlights via the comment tools; to hide data use Redact (removes content, not just covers).",
+  "Sign: Sign → draw/insert a signature image and place it; forms: Form mode — fill the fields and save.",
+  "Organise: Merge/Split to combine/split files, rotate/delete pages; Compare to diff two versions of a document.",
+  "Export: Export → Word/Excel/PowerPoint; open EPUB/DjVu via Open; save results to a new folder to keep the original."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый (OCR — 2+ ядра)",
+  "ram": "512 МБ (рекомендуется 1 ГБ; OCR 2 ГБ)",
+  "disk": "150 МБ свободного места + OCR-языки",
+  "extra": "Языковые данные OCR (Tesseract, включая русский) — по README; портативный запуск без установки; права администратора не требуются; интернет не требуется",
+  "cpuEn": "Any x86-compatible (OCR — 2+ cores)",
+  "ramEn": "512 MB (1 GB recommended; OCR 2 GB)",
+  "diskEn": "150 MB free space + OCR languages",
+  "extraEn": "OCR language data (Tesseract, Russian included) per README; portable, no install; no admin rights; no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"523": {
+ "s": "Quiet (quiet-md): локальные заметки в Markdown на Rust (GPUI) — быстрый редактор, файлы у вас, опциональная синхронизация",
+ "f": [
+  "Quiet (s1dashu/quiet-md) — бесплатное приложение для заметок с открытым кодом, написанное на Rust с интерфейсом GPUI (тот же стек, что у редактора Zed): «local-first notes» — заметки хранятся обычными Markdown-файлами на вашем диске, а не в закрытом облаке, и работают максимально быстро и без лишнего.",
+  "Возможности: редактор Markdown с подсветкой синтаксиса и предпросмотром, древовидная структура папок/заметок (файлы и каталоги на диске), поиск по всем заметкам, вики-ссылки [[...]] и граф связей (по версии), теги, тёмная/светлая тема, клавиатурные сокращения и быстрый запуск; опциональная синхронизация через собственный сервер (self-hosted sync — по настройкам, с аккаунтом/сервером) и обычная синхронизация папки любым способом (Syncthing/облачный диск).",
+  "Quiet бесплатен (открытый код, лицензия в репозитории), Windows-сборка quiet-md-0.2.17-windows-x64-setup.exe (0.2.17, Windows 10/11 x64; также macOS/Linux). Полезен тем, кто ведёт личную базу знаний/дневник/планы и хочет держать файлы у себя: .md читаются любым редактором, нет привязки к облаку. Требует папку для хранения заметок (например, Documents\\Quiet или папка-Syncthing); версия 0.2.x молодая — делайте резервные копии папки заметок; синхронизация — по желанию; права администратора для установки."
+ ],
+ "g": [
+  "Скачайте quiet-md-0.2.17-windows-x64-setup.exe со страницы релизов GitHub (s1dashu/quiet-md) и установите; запустите Quiet.",
+  "При первом запуске выберите папку для заметок (или создайте новую, например D:\\Notes) — все заметки будут обычными .md-файлами внутри.",
+  "Создайте заметку (Ctrl+N/кнопка «+»), введите заголовок и текст в Markdown; проверьте предпросмотр (переключатель режима).",
+  "Организуйте структуру: папки/подпапки в дереве слева, перетаскивание заметок; используйте [[имя-заметки]] для связей между заметками.",
+  "Проверьте поиск (Ctrl+P/Ctrl+K — по названию и тексту) и клавиатурные сокращения в настройках.",
+  "Для бэкапа/синхронизации скопируйте папку заметок в облако/через Syncthing — или подключите self-hosted синхронизацию в настройках (если используете).",
+  "Иногда делайте резервную копию папки целиком (zip); обновляйте Quiet через релизы — проект молодой, проверяйте список изменений."
+ ],
+ "es": "Quiet (quiet-md): local Markdown notes in Rust (GPUI) — a fast editor, your files, optional sync",
+ "ef": [
+  "Quiet (s1dashu/quiet-md) is a free open-source notes app written in Rust with a GPUI interface (the same stack as the Zed editor): local-first notes — notes live as plain Markdown files on your disk, not in a closed cloud, and the app is very fast and minimal.",
+  "Features: Markdown editor with syntax highlighting and preview, tree of folders/notes (real files on disk), full-text search, wiki links [[...]] and a link graph (per version), tags, dark/light theme, keyboard shortcuts and quick launch; optional self-hosted sync (server/account in settings) and regular folder sync by any means (Syncthing/cloud drive).",
+  "Quiet is free (open source, licence in repo), Windows build quiet-md-0.2.17-windows-x64-setup.exe (0.2.17, Windows 10/11 x64; macOS/Linux too). Useful for a personal knowledge base/diary/plans with your files kept by you: .md opens in any editor, no cloud lock-in. Needs a notes folder; version 0.2.x is young — back up the notes folder; sync optional; admin rights for setup."
+ ],
+ "eg": [
+  "Download quiet-md-0.2.17-windows-x64-setup.exe from GitHub releases (s1dashu/quiet-md), install and launch Quiet.",
+  "On first run choose the notes folder (or create one, e.g. D:\\Notes) — notes are plain .md files inside.",
+  "Create a note (Ctrl+N/+ button), enter a title and Markdown text; check the preview toggle.",
+  "Organise: folders/subfolders in the left tree, drag notes; use [[note-name]] for links between notes.",
+  "Check search (Ctrl+P/Ctrl+K by title and text) and keyboard shortcuts in settings.",
+  "For backup/sync copy the notes folder to a cloud drive/use Syncthing — or enable self-hosted sync in settings if you run it.",
+  "Back up the whole folder occasionally (zip); update Quiet via releases — the project is young, read the changelog."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также macOS/Linux)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ (рекомендуется 128 МБ)",
+  "disk": "50 МБ свободного места + папка заметок",
+  "extra": "Папка для заметок на диске (обычные .md); права администратора для установки; сервер синхронизации — по желанию; интернет не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB (128 MB recommended)",
+  "diskEn": "50 MB free space + notes folder",
+  "extraEn": "A notes folder on disk (plain .md); admin rights for setup; sync server optional; no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"524": {
+ "s": "Zen Desktop: системный блокировщик рекламы и защиты приватности для всего ПК (Windows, macOS, Linux)",
+ "f": [
+  "Zen Desktop (irbis-sh/zen-desktop) — бесплатное приложение с открытым кодом (Go + Tauri): «system-wide ad-blocker and privacy guard» — блокирует рекламу, трекеры и нежелательные домены не только в браузере, а на уровне всей системы (все приложения, игры, лаунчеры, приложения с рекламой, DNS-запросы).",
+  "Как работает: Zen поднимает локальный DNS-прокси (на 127.0.0.1) и при необходимости настраивает системный DNS/TUN-режим, фильтруя запросы по спискам блокировки (реклама, трекеры, вредоносные домены — можно выбрать/добавить списки), с журналом заблокированных запросов и статистикой. В отличие от браузерных расширений, работает для всего трафика устройства — включая приложения, где расширения невозможны.",
+  "Zen Desktop бесплатен (открытый код, лицензия в репозитории), Windows-сборка Zen-amd64-installer.exe (0.32.0, Windows 10/11 x64; также macOS/Linux). Полезен для «тихого» интернета на ПК: меньше рекламы в приложениях/играх, защита от трекеров, видно, кто куда стучится. Требует прав администратора (изменение DNS/сетевых настроек), внимания к совместимости (некоторые сайты/сервисы могут ломаться из-за блокировки — добавляйте в исключения/белый список), при использовании VPN/прокси возможно конфликт DNS — проверяйте настройки; проект молодой (0.32), скачивайте только из официального репозитория."
+ ],
+ "g": [
+  "Скачайте Zen-amd64-installer.exe со страницы релизов GitHub (irbis-sh/zen-desktop) и установите; запустите от имени администратора (нужно для сетевых настроек).",
+  "На старте приложение предложит настроить DNS/сетевой режим — согласитесь (запомните текущие DNS-настройки/сделайте скриншот, чтобы вернуть при удалении).",
+  "В разделе блок-листов (Blocklists/Filters) выберите наборы: реклама, трекеры, вредоносные домены; при желании добавьте свои списки/правила.",
+  "Включите защиту (Start/Enable) — в статусе появится, что DNS-прокси активен; проверьте счётчик заблокированных запросов.",
+  "Проверьте работу: откройте сайт с рекламой/приложение — в журнале (Logs/Activity) должны появиться заблокированные домены.",
+  "Если сайт/сервис перестал работать — добавьте домен в исключения (Allowlist) или отключите соответствующий список; при конфликтах с VPN/прокси проверьте настройки DNS.",
+  "Перед удалением верните системные настройки (приложение должно это делать при деинсталляции; проверьте DNS адаптеров — должны быть «Автоматически»); обновляйтесь через релизы."
+ ],
+ "es": "Zen Desktop: a system-wide ad-blocker and privacy guard for the whole PC (Windows, macOS, Linux)",
+ "ef": [
+  "Zen Desktop (irbis-sh/zen-desktop) is a free open-source app (Go + Tauri): a system-wide ad-blocker and privacy guard — blocks ads, trackers and unwanted domains not just in a browser but at the whole-system level (all apps, games, launchers, ad-supported programs, DNS queries).",
+  "How it works: Zen runs a local DNS proxy (on 127.0.0.1) and configures the system DNS/TUN mode, filtering requests by blocklists (ads, trackers, malicious domains — choose/add lists), with a blocked-request log and statistics. Unlike browser extensions it covers the whole device traffic, including apps where extensions are impossible.",
+  "Zen Desktop is free (open source, licence in repo), Windows build Zen-amd64-installer.exe (0.32.0, Windows 10/11 x64; macOS/Linux too). Useful for a quiet PC internet: less in-app ads, tracker protection, visibility of who is calling out. Needs admin rights (DNS/network settings), care about breakage (some sites/services break — allowlist them), possible VPN/proxy DNS conflicts; a young project (0.32) — download only from the official repo."
+ ],
+ "eg": [
+  "Download Zen-amd64-installer.exe from GitHub releases (irbis-sh/zen-desktop), install and run as administrator (needed for network settings).",
+  "On start accept the DNS/network mode setup (note your previous DNS settings/screenshot them to restore on uninstall).",
+  "In Blocklists/Filters select sets: ads, trackers, malicious domains; add your own lists/rules if needed.",
+  "Enable protection (Start/Enable) — the status shows the DNS proxy is active; check the blocked counter.",
+  "Verify: open an ad-heavy site/app — blocked domains appear in Logs/Activity.",
+  "If a site/service breaks — add the domain to the Allowlist or disable the list; on VPN/proxy conflicts check DNS settings.",
+  "Before uninstalling restore system settings (uninstall should do it; check adapter DNS is Automatic); update via releases."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также macOS/Linux)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ (рекомендуется 128 МБ)",
+  "disk": "80 МБ свободного места",
+  "extra": "Права администратора (DNS/сетевые настройки); WebView2 (Windows 10/11); интернет для обновления списков; при использовании VPN — проверка конфликтов DNS",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB (128 MB recommended)",
+  "diskEn": "80 MB free space",
+  "extraEn": "Admin rights (DNS/network settings); WebView2 (Windows 10/11); internet for list updates; check DNS conflicts when using a VPN"
+ },
+ "shot": {"action": "keep"}
+},
+"525": {
+ "s": "Starward: лаунчер игр miHoYo/HoYoverse для Windows — Genshin Impact, Honkai: Star Rail, Zenless Zone Zero, Honkai Impact 3rd",
+ "f": [
+  "Starward (Scighost/Starward) — бесплатный неофициальный лаунчер с открытым кодом для игр miHoYo/HoYoverse на Windows: Genshin Impact, Honkai: Star Rail, Zenless Zone Zero, Honkai Impact 3rd и других (в т.ч. облачных/бета-версий). Он заменяет официальный HoYoPlay/лаунчеры, объединяет все игры в одном интерфейсе и даёт дополнительные удобства.",
+  "Возможности: запуск/установка/обновление игр, переключение серверов и аккаунтов (несколько учётных записей miHoYo с быстрым переключением), встроенная авторизация, новости/объявления и таймер смолы/энергии по всем играм, «заморозка» времени (не трогать файлы игры), управление фоном/обоями/видео-заставками, отображение времени и прогресса загрузок, а также настройки (язык, тема) и плагины. Все функции — локально на вашем ПК.",
+  "Starward бесплатен (GPL/MIT — открытый код, лицензия в репозитории), Windows-сборка Starward_Setup_0.19.6_x64.exe (Windows 10 1809+/11 x64). Полезен игрокам miHoYo: один лаунчер вместо нескольких, быстрый вход в аккаунты, сводка по ежедневным активностям. Требует установленных игр (или места под них — 100+ ГБ на каждую), аккаунт HoYoverse и интернета; проект неофициальный — не связан с miHoYo, при обновлениях игр возможны задержки/переподключения, соблюдайте правила игр (использование сторонних лаунчеров может нарушать ToS — на свой риск); права администратора для установки."
+ ],
+ "g": [
+  "Скачайте Starward_Setup_0.19.6_x64.exe со страницы релизов GitHub (Scighost/Starward) и установите; запустите Starward.",
+  "В настройках выберите папку(и) с установленными играми (или установите новые через лаунчер) — Starward определит Genshin/Star Rail/ZZZ/HI3 автоматически или укажите путь вручную.",
+  "Войдите в аккаунт miHoYo/HoYoverse (встроенное окно авторизации) — при необходимости добавьте несколько аккаунтов и переключайтесь между ними.",
+  "Перейдите в карточку игры и нажмите «Запуск/Start» — игра стартует без официального лаунчера; при обновлении нажмите «Обновить/Update».",
+  "Настройте виджеты: таймер ежедневных активностей/энергии, новости и баннеры; включите напоминания (по желанию).",
+  "В настройках оформите внешний вид (фон, тема, язык), автозапуск и поведение окна; при желании включите плагины.",
+  "Если игра не запускается/требует обновления — проверьте путь к exe и целостность файлов; после обновлений игры обновляйте Starward через релизы; не используйте сторонний софт, нарушающий правила игр."
+ ],
+ "es": "Starward: a launcher for miHoYo/HoYoverse games on Windows — Genshin Impact, Honkai: Star Rail, Zenless Zone Zero, Honkai Impact 3rd",
+ "ef": [
+  "Starward (Scighost/Starward) is a free unofficial open-source launcher for miHoYo/HoYoverse games on Windows: Genshin Impact, Honkai: Star Rail, Zenless Zone Zero, Honkai Impact 3rd and others (cloud/beta versions included). It replaces the official HoYoPlay/launchers, unites all games in one UI and adds conveniences.",
+  "Features: launch/install/update games, switch servers and accounts (multiple miHoYo accounts with fast switching), built-in authorisation, news/announcements and a resin/energy timer across games, background/wallpaper/video splash management, download time/progress display, settings (language, theme) and plugins. Everything runs locally on your PC.",
+  "Starward is free (open source, licence in repo), Windows build Starward_Setup_0.19.6_x64.exe (Windows 10 1809+/11 x64). Useful for miHoYo players: one launcher instead of several, quick account switching, daily activity summary. Needs installed games (or 100+ GB per game), a HoYoverse account and internet; unofficial — not affiliated with miHoYo; game updates may lag; using third-party launchers may violate the games' ToS — use at your own risk; admin rights for setup."
+ ],
+ "eg": [
+  "Download Starward_Setup_0.19.6_x64.exe from GitHub releases (Scighost/Starward), install and launch Starward.",
+  "In settings choose the folder(s) with installed games (or install new ones via the launcher) — Starward detects Genshin/Star Rail/ZZZ/HI3 or set the path manually.",
+  "Sign in to your miHoYo/HoYoverse account (built-in auth window); add more accounts and switch between them if needed.",
+  "Open the game card and press Start — the game launches without the official launcher; on updates press Update.",
+  "Set up widgets: daily activity/resin timers, news and banners; enable reminders if wanted.",
+  "Customise the look (background, theme, language), autostart and window behaviour; enable plugins if needed.",
+  "If a game fails to start/asks for an update — check the exe path and files; update Starward via releases after game updates; avoid third-party tools that break game rules."
+ ],
+ "spec": {
+  "os": "Windows 10 1809+ / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "512 МБ (рекомендуется 1 ГБ; игры — по своим требованиям)",
+  "disk": "200 МБ свободного места + установленные игры (100+ ГБ каждая)",
+  "extra": "Аккаунт HoYoverse/miHoYo; интернет; .NET 8 Desktop Runtime/Windows App Runtime (по README, обычно в установщике); права администратора для установки; неофициальный проект — на свой риск",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "512 MB (1 GB recommended; games per their own specs)",
+  "diskEn": "200 MB free space + installed games (100+ GB each)",
+  "extraEn": "HoYoverse/miHoYo account; internet; .NET 8 Desktop Runtime/Windows App Runtime (per README, usually bundled); admin rights for setup; unofficial — use at your own risk"
+ },
+ "shot": {"action": "keep"}
+},
+"526": {
+ "s": "opentrace: наглядная трассировка маршрута до сайта/сервера — карта, узлы, задержки (визуальный traceroute)",
+ "f": [
+  "opentrace (Archeb/opentrace) — бесплатный инструмент с открытым кодом (Go/Web UI): «visualized route tracing tool» — наглядная трассировка маршрута до хоста/сайта в виде карты и списка узлов (аналог NextTrace/LookingGlass в одном приложении): показывает, через какие сети/города/операторов проходит трафик и где теряются пакеты или растёт задержка.",
+  "Возможности: traceroute с выбором протокола (ICMP/TCP/UDP/SYN), визуализация на карте мира (узлы, географические координаты ASN/GeoIP), список хопов с IP, ASN/провайдером, RTT по каждому хопу и статистикой потерь, история/сравнение запусков, «копировать результат» и экспорт, тёмная тема, а также веб-интерфейс (запуск локально в браузере — страница с картой). Полезно для диагностики сети: почему медленно/не работает сайт, где проблема — у провайдера, на магистрали или у сервера.",
+  "opentrace бесплатен (открытый код, лицензия в репозитории), Windows-сборка win-x64.zip (1.5.2 — распаковать и запустить exe; Windows 10/11 x64). Полезен админам, геймерам, пользователям VPN/прокси и всем, кто хочет понять маршрут до сервера. Требует доступа к сети и прав на отправку ICMP (для ICMP-режима — запуск от администратора; TCP/UDP работают без), доступа к базам GeoIP/ASN (скачиваются при старте — нужен интернет); результаты трассировки зависят от провайдеров/маршрутизаторов (многие не отвечают на traceroute — это нормально)."
+ ],
+ "g": [
+  "Скачайте win-x64.zip со страницы релизов GitHub (Archeb/opentrace) и распакуйте в папку; запустите exe (от имени администратора — для ICMP-трассировки).",
+  "Приложение откроет локальный веб-интерфейс в браузере (адрес с портом появится в консоли/окне — откройте его, если не открылось автоматически).",
+  "Введите домен или IP (например, example.com) и выберите протокол (ICMP/TCP/UDP, порт — для TCP) и ограничение хопов.",
+  "Нажмите «Trace/Запуск» — появятся список хопов и карта с узлами; следите за процессом (несколько секунд).",
+  "Изучите результаты: RTT по хопам (резкий рост — узкое место), потери (звёздочки/* — узел не отвечает, это нормально), ASN/провайдер/город каждого хопа.",
+  "Сравните маршруты до разных серверов/при включённом VPN, скопируйте/сохраните результат для обращения к провайдеру.",
+  "При пустых GeoIP-данных проверьте интернет/обновление баз в настройках; для ICMP-режима убедитесь, что запущено от администратора и брандмауэр не блокирует."
+ ],
+ "es": "opentrace: visual route tracing to a site/server — map, hops, latency (visual traceroute)",
+ "ef": [
+  "opentrace (Archeb/opentrace) is a free open-source tool (Go/Web UI): a visualised route tracing tool — a map and hop list showing the path to a host/site (a NextTrace/LookingGlass-style app): which networks/cities/operators traffic crosses and where packets are lost or latency grows.",
+  "Features: traceroute with protocol choice (ICMP/TCP/UDP/SYN), world map visualisation (nodes, GeoIP/ASN coordinates), hop list with IP, ASN/provider, per-hop RTT and loss stats, run history/comparison, copy/export, dark theme and a web interface (runs locally in the browser). Useful for network diagnostics: why a site is slow/down and where the problem is — ISP, backbone or server.",
+  "opentrace is free (open source, licence in repo), Windows build win-x64.zip (1.5.2 — unpack and run the exe; Windows 10/11 x64). Useful for admins, gamers, VPN/proxy users and anyone wanting to see the route. Needs network access and ICMP rights (run as admin for ICMP; TCP/UDP work without), GeoIP/ASN databases (downloaded at start — internet); results depend on routers (many do not reply to traceroute — normal)."
+ ],
+ "eg": [
+  "Download win-x64.zip from GitHub releases (Archeb/opentrace), unpack and run the exe (as administrator for ICMP tracing).",
+  "The app opens a local web UI in the browser (the address appears in the console/window — open it if not opened automatically).",
+  "Enter a domain or IP (e.g. example.com), pick the protocol (ICMP/TCP/UDP, port for TCP) and max hops.",
+  "Press Trace — the hop list and map appear; watch the progress (a few seconds).",
+  "Review the results: RTT per hop (a sharp jump is a bottleneck), loss (asterisks/* — the node does not reply, normal), ASN/provider/city of each hop.",
+  "Compare routes to different servers/with VPN on; copy/save the result for your ISP.",
+  "On missing GeoIP data check internet/database updates in settings; for ICMP make sure the app runs as administrator and the firewall allows it."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также Linux/macOS — по релизам)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ",
+  "disk": "40 МБ свободного места + базы GeoIP/ASN",
+  "extra": "Интернет (доступ к целевым хостам, загрузка GeoIP/ASN); права администратора для ICMP-режима; браузер для веб-интерфейса; брандмауэр не должен блокировать exe",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB",
+  "diskEn": "40 MB free space + GeoIP/ASN databases",
+  "extraEn": "Internet (target hosts, GeoIP/ASN download); admin rights for ICMP; a browser for the UI; firewall must allow the exe"
+ },
+ "shot": {"action": "keep"}
+},
+"527": {
+ "s": "SubsCheck Win GUI: проверка прокси-подписок из ссылок — доступность, задержка, статус узлов (графическая оболочка)",
+ "f": [
+  "SubsCheck Win GUI (cmliu) — бесплатная графическая оболочка для открытого инструмента Subs-Check (проверка прокси-подписок): «проверка подписок» — вы вставляете ссылку на подписку (или список ссылок), а утилита загружает список узлов и проверяет каждый из них: жив ли, какая задержка, где находится сервер, какой протокол/транспорт (по возможностям парсера).",
+  "Возможности: проверка подписок по ссылке (VLESS/VMess/Trojan/Hysteria/Shadowsocks и др. — в пределах ядра), отображение результатов по узлам (пинг/задержка, статус, IP/регион), фильтрация и сортировка (живые/быстрые), настройки потока/параллельности и таймаутов, тёмная тема, а также запуск как GUI-обёртки, которая автоматически подставляет/запускает нужный бинарник проверки. Цель — быстро отобрать рабочие и быстрые серверы из подписки.",
+  "SubsCheck Win GUI бесплатна (открытый код, лицензия в репозитории), Windows-сборка SubsCheck_Win_GUI.zip (2.0.1.7, Windows 10/11 x64/x86, распаковать). Полезна тем, у кого есть свои прокси-подписки и нужно выбрать рабочие узлы. ВАЖНО: программа не предоставляет серверы/подписки — их даёт ваш провайдер; использование прокси должно соответствовать законам вашей страны и условиям сервисов; вывод о «доступности» узла — только проверка соединения, а не гарантия чего-либо. Требует .NET Framework (4.x, обычно есть) и интернета; права администратора не обязательны."
+ ],
+ "g": [
+  "Скачайте SubsCheck_Win_GUI.zip со страницы релизов GitHub (cmliu/SubsCheck-Win-GUI) и распакуйте в папку; запустите exe (при необходимости установите .NET Framework 4.8).",
+  "Вставьте ссылку на вашу подписку (или несколько — по одной на строку) в поле ввода; при необходимости укажите имя/заголовок.",
+  "В настройках проверки задайте таймаут, число потоков и метод проверки (URL для теста задержки); сохраните.",
+  "Нажмите «Проверить/Start» — утилита скачает список узлов из подписки и прогонит проверку каждого.",
+  "Дождитесь окончания; изучите таблицу: рабочие/нерабочие узлы, задержка (мс), регион/IP; отсортируйте по задержке/статусу.",
+  "Скопируйте/экспортируйте рабочие узлы (четыре действия: копировать, отфильтровать) и импортируйте их в свой клиент (например, clashN/v2rayN — если поддерживается формат).",
+  "Не запускайте проверку слишком агрессивно (параллельность/частота) — это может блокировать подписку; соблюдайте законы и условия вашего сервиса."
+ ],
+ "es": "SubsCheck Win GUI: check proxy subscription links — availability, latency, node status (graphical shell)",
+ "ef": [
+  "SubsCheck Win GUI (cmliu) is a free graphical shell for the open Subs-Check tool (proxy subscription checking): paste a subscription link (or a list), the tool downloads the node list and tests each node — alive or not, latency, server location, protocol/transport where parsed.",
+  "Features: subscription checks by URL (VLESS/VMess/Trojan/Hysteria/Shadowsocks etc. within the core), per-node results (ping/latency, status, IP/region), filtering and sorting (alive/fast), stream/parallelism/timeout settings, dark theme and automatic launch of the needed checking binary. The goal is to pick working, fast servers from a subscription.",
+  "SubsCheck Win GUI is free (open source, licence in repo), Windows build SubsCheck_Win_GUI.zip (2.0.1.7, Windows 10/11 x64/x86, unpack). Useful for people with their own proxy subscriptions. IMPORTANT: it provides no servers — they come from your provider; proxy use must comply with your country's laws and service terms; «available» means only a connection test. Needs .NET Framework 4.x and internet; no admin rights."
+ ],
+ "eg": [
+  "Download SubsCheck_Win_GUI.zip from GitHub releases (cmliu/SubsCheck-Win-GUI), unpack and run the exe (install .NET Framework 4.8 if needed).",
+  "Paste your subscription URL (or several, one per line) into the input field; set a name/header if needed.",
+  "In check settings set the timeout, thread count and test URL for latency; save.",
+  "Press Start/Check — the tool downloads the node list from the subscription and tests every node.",
+  "Wait; review the table: alive/dead nodes, latency (ms), region/IP; sort by latency/status.",
+  "Copy/export the working nodes and import them into your client (e.g. clashN/v2rayN if the format is supported).",
+  "Do not hammer the check (parallelism/frequency) — your subscription may get blocked; follow laws and your service terms."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "128 МБ (рекомендуется 256 МБ)",
+  "disk": "50 МБ свободного места",
+  "extra": ".NET Framework 4.x (обычно встроен); собственные ссылки на прокси-подписки (серверы не входят); интернет; права администратора не требуются; соблюдение законов/условий сервиса",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "128 MB (256 MB recommended)",
+  "diskEn": "50 MB free space",
+  "extraEn": ".NET Framework 4.x (usually built in); your own proxy subscription links (servers not included); internet; no admin rights; follow laws/service terms"
+ },
+ "shot": {"action": "keep"}
+},
+"528": {
+ "s": "bitmagnet: самостоятельный BitTorrent DHT-индексатор и поисковик (Go, PostgreSQL, веб-интерфейс)",
+ "f": [
+  "bitmagnet (bitmagnet-io/bitmagnet) — бесплатный сервер с открытым кодом (Go): «a self-hosted BitTorrent DHT indexer, crawler and search engine». Он подключается к публичной сети BitTorrent DHT, собирает имена/метаданные торрентов и строит по ним собственную поисковую базу с веб-интерфейсом — как «свой мини-индексатор» вместо публичных трекеров.",
+  "Как работает: после запуска bitmagnet поднимает DHT-узел (порт UDP 3334 по умолчанию), очередь обработки, классификатор контента (фильтры/категории/языки — по названиям/жанрам), GraphQL API и веб-интерфейс для поиска (по названию, категории, размеру, дате) и хранения метаданных (PostgreSQL — встроенный или внешний). Настраивается YAML-конфигом/переменными окружения; есть Docker-образ и нативная Windows-сборка.",
+  "bitmagnet бесплатен (MIT), Windows-сборка bitmagnet_0.10.0_windows_x86_64.zip (Windows 10/11 x64; также Linux/Docker/macOS). Полезен энтузиастам домашних серверов/NAS, которым нужен собственный каталог торрентов и API. Требует PostgreSQL (встроенный запускается автоматически или укажите свой DSN), открытый UDP-порт для DHT и интернета; индексирование — это сбор чужих метаданных, поэтому соблюдайте авторские права и законы (сам инструмент не хранит файлы, только метаданные/магниты), не делайте публичный доступ без надобности; для веб-интерфейса по умолчанию используется http://localhost:3333 (проверьте README/конфиг)."
+ ],
+ "g": [
+  "Скачайте bitmagnet_0.10.0_windows_x86_64.zip со страницы релизов GitHub (bitmagnet-io/bitmagnet) и распакуйте в папку (например, C:\\Tools\\bitmagnet).",
+  "Откройте config.yml (или создайте по примеру из README): проверьте порты (DHT UDP 3334, HTTP/GraphQL 3333), настройте PostgreSQL (встроенный/внешний DSN) и при необходимости лимиты/фильтры.",
+  "Запустите bitmagnet.exe из папки; в логах появится запуск DHT-узла, миграции БД и веб-сервер на http://localhost:3333.",
+  "Откройте http://localhost:3333 в браузере — веб-интерфейс поиска; он постепенно наполнится по мере индексирования (поначалу пусто/мало).",
+  "Проверьте поток: импортируйте/подключите торренты (seed/extra), чтобы ускорить наполнение; смотрите веб-интерфейс — новые записи и категории появляются со временем.",
+  "Используйте поиск: фильтруйте по названию/категории/языку/размеру; проверьте GraphQL API (/graphql) для своих клиентов.",
+  "Откройте UDP-порт 3334 в брандмауэре/роутере (только если понимаете риски); делайте бэкап БД; обновляйте версию через релизы; помните про законы об авторских правах."
+ ],
+ "es": "bitmagnet: self-hosted BitTorrent DHT indexer and search engine (Go, PostgreSQL, web UI)",
+ "ef": [
+  "bitmagnet (bitmagnet-io/bitmagnet) is a free open-source server (Go): a self-hosted BitTorrent DHT indexer, crawler and search engine. It joins the public BitTorrent DHT, collects torrent names/metadata and builds its own searchable database with a web UI — your own mini-indexer instead of public trackers.",
+  "How it works: bitmagnet starts a DHT node (UDP 3334 by default), a processing queue, a content classifier (filters/categories/languages by name/genre), a GraphQL API and a web UI for searching (by name, category, size, date) and storing metadata (PostgreSQL — embedded or external). Configured via YAML/env; Docker image and native Windows build available.",
+  "bitmagnet is free (MIT), Windows build bitmagnet_0.10.0_windows_x86_64.zip (Windows 10/11 x64; Linux/Docker/macOS too). Useful for home-server/NAS enthusiasts wanting their own torrent catalogue and API. Needs PostgreSQL (embedded auto-starts or use your own DSN), an open UDP port for DHT and internet; indexing collects other people's metadata, so respect copyright and laws (it stores metadata/magnets only), avoid public exposure; web UI default http://localhost:3333."
+ ],
+ "eg": [
+  "Download bitmagnet_0.10.0_windows_x86_64.zip from GitHub releases (bitmagnet-io/bitmagnet) and unpack it (e.g. C:\\Tools\\bitmagnet).",
+  "Open config.yml (or create per README): check ports (DHT UDP 3334, HTTP/GraphQL 3333), PostgreSQL (embedded/external DSN) and limits/filters.",
+  "Run bitmagnet.exe; logs show the DHT node start, DB migrations and the web server at http://localhost:3333.",
+  "Open http://localhost:3333 — the search UI; it fills up gradually as indexing proceeds (empty at first).",
+  "Feed the queue: import/seed torrents to speed up filling; watch new records and categories appear over time.",
+  "Search: filter by name/category/language/size; use the GraphQL API (/graphql) from your clients.",
+  "Open UDP 3334 in the firewall/router (only if you understand the risks); back up the DB; update via releases; mind copyright laws."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также Linux/Docker/macOS)",
+  "bit": "x64",
+  "cpu": "2-ядерный (индексирование — по нагрузке)",
+  "ram": "512 МБ (рекомендуется 1–2 ГБ)",
+  "disk": "500 МБ + база данных (растёт со временем)",
+  "extra": "PostgreSQL (встроенный или внешний); UDP-порт 3334 для DHT (открыть в брандмауэре/роутере); HTTP-порт 3333; права администратора не требуются; интернет",
+  "cpuEn": "Dual-core (indexing scales with load)",
+  "ramEn": "512 MB (1–2 GB recommended)",
+  "diskEn": "500 MB + database (grows over time)",
+  "extraEn": "PostgreSQL (embedded or external); UDP port 3334 for DHT (open in firewall/router); HTTP port 3333; no admin rights; internet"
+ },
+ "shot": {"action": "keep"}
+},
+"529": {
+ "s": "MROffice: офисный пакет с открытым кодом — документы, таблицы, презентации, PDF, код и AI-рабочая область MRNote",
+ "f": [
+  "MROffice (XinaTian/MROffice; развитие продолжено как mrnote-ai/MRNote) — бесплатный офисный пакет с открытым кодом для Windows: редакторы документов (текст), таблиц (spreadsheets), презентаций, PDF, а также редактор кода и «AI-рабочая область» MRNote — единое приложение вместо нескольких программ с собственным форматом и совместимостью с офисными файлами.",
+  "Возможности: текстовый документ с оформлением/таблицами/списками/колонтитулами, электронные таблицы с формулами/диаграммами/условным форматированием, презентации со слайдами/темами/анимацией, просмотр и правка PDF, редактор кода (подсветка, файловое дерево), а также MRNote — заметки/AI-помощник для работы с контентом (подключение LLM-ключей/локальных моделей — по настройкам), общий интерфейс в стиле офисных лент, тёмная/светлая темы, открытие/сохранение OOXML/ODF/PDF (по версии).",
+  "MROffice бесплатен (открытый код, лицензия в репозитории), Windows-сборка MR-Office-Setup-0.1.13.exe (786 МБ — большой установщик со встроенными компонентами/движком; Windows 10/11 x64; активная ветка — mrnote-ai/MRNote). Полезен тем, кто ищет бесплатную альтернативу Microsoft Office с интегрированным AI-помощником для заметок/черновиков. Требует достаточно места на диске (установка 1,5+ ГБ), для AI-функций — API-ключ или локальная модель; проект ранний (0.1.x) — сложное форматирование/макросы могут отличаться от MS Office, поэтому проверяйте документы и держите копии; права администратора для установки."
+ ],
+ "g": [
+  "Скачайте MR-Office-Setup-0.1.13.exe со страницы релизов GitHub (XinaTian/MROffice или перейти к mrnote-ai/MRNote — актуальные релизы) и установите (проверьте свободное место на диске — 1,5–2 ГБ).",
+  "Запустите MROffice; на стартовом экране выберите тип документа: текстовый документ, таблица, презентация, PDF или редактор кода.",
+  "Создайте/откройте файл: в документе наберите текст, примените стили/таблицы; в таблице введите формулы/постройте диаграмму; в презентации добавьте слайды/темы.",
+  "Сохраните файл в нужном формате (DOCX/XLSX/PPTX/ODF/PDF — по доступным в меню) и проверьте открытие результата в MS Office/другом просмотрщике.",
+  "Для AI-функций MRNote откройте рабочую область/заметки и в настройках укажите провайдера модели и API-ключ (или локальную модель); попробуйте сгенерировать план/черновик/сводку текста.",
+  "Настройте тему/язык интерфейса и папку по умолчанию; попробуйте экспорт в PDF из документов/таблиц.",
+  "После обновлений проверяйте свои документы на совместимость; держите резервные копии; следите за новыми релизами в mrnote-ai/MRNote."
+ ],
+ "es": "MROffice: open-source office suite — documents, sheets, slides, PDF, code and the MRNote AI workspace",
+ "ef": [
+  "MROffice (XinaTian/MROffice; continued as mrnote-ai/MRNote) is a free open-source office suite for Windows: editors for documents (text), spreadsheets, presentations, PDF, plus a code editor and the MRNote AI workspace — one app instead of several, with its own format and office-file compatibility.",
+  "Features: text documents with styles/tables/lists/headers, spreadsheets with formulas/charts/conditional formatting, slides with themes/animation, PDF viewing/editing, a code editor (highlighting, file tree) and MRNote — notes/AI assistant working with content (LLM keys/local models in settings), office ribbon-style UI, dark/light themes, OOXML/ODF/PDF open/save per version.",
+  "MROffice is free (open source, licence in repo), Windows build MR-Office-Setup-0.1.13.exe (786 MB — large installer with bundled components/engine; Windows 10/11 x64; active branch mrnote-ai/MRNote). Useful as a free Microsoft Office alternative with an integrated AI assistant for notes/drafts. Needs disk space (1.5+ GB install), API key/local model for AI; early project (0.1.x) — complex formatting/macros may differ from MS Office, so verify documents and keep copies; admin rights for setup."
+ ],
+ "eg": [
+  "Download MR-Office-Setup-0.1.13.exe from GitHub releases (XinaTian/MROffice or move to mrnote-ai/MRNote for current releases) and install (reserve 1.5–2 GB of disk).",
+  "Launch MROffice; on the start screen pick a document type: text document, spreadsheet, presentation, PDF or code editor.",
+  "Create/open a file: type text and apply styles/tables; enter formulas/build a chart in the spreadsheet; add slides/themes in the presentation.",
+  "Save in the needed format (DOCX/XLSX/PPTX/ODF/PDF as offered) and verify the result in MS Office/another viewer.",
+  "For AI features open the MRNote workspace/notes and set the model provider and API key (or local model) in settings; try generating a plan/draft/summary.",
+  "Set the theme/UI language and default folder; try PDF export from documents/spreadsheets.",
+  "After updates check your documents for compatibility; keep backups; follow new releases in mrnote-ai/MRNote."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "2-ядерный (4+ ядра рекомендуется)",
+  "ram": "4 ГБ (рекомендуется 8 ГБ)",
+  "disk": "2 ГБ свободного места (установка ~1,5 ГБ)",
+  "extra": "API-ключ LLM или локальная модель для AI-функций MRNote (по желанию); права администратора для установки; интернет для AI (и обновлений); проект ранний (0.1.x) — проверяйте совместимость документов",
+  "cpuEn": "Dual-core (4+ cores recommended)",
+  "ramEn": "4 GB (8 GB recommended)",
+  "diskEn": "2 GB free space (~1.5 GB install)",
+  "extraEn": "LLM API key or local model for MRNote AI features (optional); admin rights for setup; internet for AI (and updates); early project (0.1.x) — verify document compatibility"
+ },
+ "shot": {"action": "keep"}
+},
+"530": {
+ "s": "Dash To Panel: панель задач для GNOME Shell (Linux) — объединение Dash и верхней панели; НЕ для Windows",
+ "f": [
+  "Dash To Panel (home-sweet-gnome/dash-to-panel) — бесплатное расширение с открытым кодом (GPL-2.0) для оболочки GNOME Shell в Linux: оно объединяет верхнюю панель GNOME и док (Dash) в одну настраиваемую панель задач, похожую на панель Windows/KDE — с меню приложений, закреплёнными иконками, списком окон, системным треем и часами.",
+  "Возможности: расположение панели (верх/низ), настройка размера/прозрачности/цвета, кнопки запущенных приложений с группировкой и индикаторами, системный трей (AppIndicator/KStatusNotifier), меню «Пуск» с приложениями и избранным, разделение на зоны (левая/центральная/правая), виджеты (часы, погода, батарея — по расширениям), профили настроек и импорт/экспорт конфигурации, а также множество тонких опций внешнего вида.",
+  "ВАЖНО: Dash To Panel — расширение GNOME Shell для LINUX-дистрибутивов (Ubuntu, Fedora, Debian, Arch и др.) и на Windows НЕ запускается. В каталоге оно появилось как «кроссплатформенная» позиция; если вам нужна панель/трей для Windows, смотрите другие инструменты (например, WinDynamicDesktop, Rainmeter и др.), а установить Dash To Panel имеет смысл только на Linux с GNOME. Для установки на Linux: расширение из extensions.gnome.org/релиза, GNOME Shell 42+; конфликтует с Dash to Dock и подобными (включайте одно); после обновлений GNOME расширение может требовать обновления версии. Лицензия GPL-2.0, архив dash-to-panel v74."
+ ],
+ "g": [
+  "Убедитесь, что вы работаете в Linux с GNOME Shell (Ubuntu/Fedora и т.п.): команда gnome-shell --version; на Windows это расширение не устанавливается.",
+  "Скачайте архив расширения (dash-to-panel v74) со страницы релизов GitHub (home-sweet-gnome/dash-to-panel) или установите из extensions.gnome.org.",
+  "Если ставите вручную: распакуйте архив в ~/.local/share/gnome-shell/extensions/dash-to-panel@jderose9.github.com/ (имя папки — id из metadata.json).",
+  "Перезапустите GNOME Shell (X11: Alt+F2 → r → Enter; Wayland: выйдите и войдите заново) или выполните gnome-extensions enable dash-to-panel@jderose9.github.com.",
+  "Откройте настройки расширения (Extensions → Dash to Panel → Settings): положение панели (Top/Bottom), размер, прозрачность, зоны (Left/Center/Right), поведение приложений.",
+  "Отключите конфликтующие расширения (Dash to Dock, Ubuntu Dock) и настройте трей/часы/меню приложений; сохраните профиль настроек (Import/Export).",
+  "После обновлений GNOME Shell проверяйте совместимость версии расширения на странице релизов; для возврата — отключите расширение в Extensions."
+ ],
+ "es": "Dash To Panel: a taskbar for GNOME Shell (Linux) — merges Dash and the top bar; NOT for Windows",
+ "ef": [
+  "Dash To Panel (home-sweet-gnome/dash-to-panel) is a free open-source (GPL-2.0) extension for the GNOME Shell desktop environment on Linux: it merges the GNOME top bar and the Dash dock into one configurable taskbar similar to Windows/KDE — app menu, pinned icons, window list, system tray and clock.",
+  "Features: panel position (top/bottom), size/opacity/colour, running-app buttons with grouping and indicators, system tray (AppIndicator/KStatusNotifier), a Start-style apps menu with favourites, left/centre/right zones, widgets (clock, weather, battery via extensions), settings profiles with import/export and many fine appearance options.",
+  "IMPORTANT: Dash To Panel is a GNOME Shell extension for LINUX distributions (Ubuntu, Fedora, Debian, Arch etc.) and does NOT run on Windows. If you need a Windows tray/panel, look at other tools; installing Dash To Panel only makes sense on Linux with GNOME. Install via extensions.gnome.org/release, GNOME Shell 42+; conflicts with Dash to Dock and similar (enable one); after GNOME updates the extension may need a newer version. GPL-2.0, archive dash-to-panel v74."
+ ],
+ "eg": [
+  "Make sure you are on Linux with GNOME Shell (Ubuntu/Fedora etc.): gnome-shell --version; on Windows this extension cannot be installed.",
+  "Download the extension archive (dash-to-panel v74) from GitHub releases (home-sweet-gnome/dash-to-panel) or install from extensions.gnome.org.",
+  "Manual install: unpack into ~/.local/share/gnome-shell/extensions/dash-to-panel@jderose9.github.com/ (folder name = id from metadata.json).",
+  "Restart GNOME Shell (X11: Alt+F2 → r → Enter; Wayland: log out and back in) or run gnome-extensions enable dash-to-panel@jderose9.github.com.",
+  "Open the extension settings (Extensions → Dash to Panel → Settings): panel position (Top/Bottom), size, opacity, zones (Left/Centre/Right), app behaviour.",
+  "Disable conflicting extensions (Dash to Dock, Ubuntu Dock) and configure tray/clock/app menu; save a settings profile (Import/Export).",
+  "After GNOME Shell updates check extension compatibility on the releases page; to revert — disable the extension in Extensions."
+ ],
+ "spec": {
+  "os": "Linux с GNOME Shell 42+ (Ubuntu, Fedora, Debian, Arch и др.); НЕ Windows",
+  "bit": "Любая (архитектура не важна — расширение GNOME Shell)",
+  "cpu": "Любой",
+  "ram": "Незначительно (расширение оболочки)",
+  "disk": "1 МБ (архив расширения)",
+  "extra": "GNOME Shell и менеджер расширений (GNOME Extensions/gnome-extensions-cli); на Windows не запускается; Dash to Dock/Ubuntu Dock должны быть отключены",
+  "cpuEn": "Any",
+  "ramEn": "Negligible (shell extension)",
+  "diskEn": "1 MB (extension archive)",
+  "extraEn": "GNOME Shell and an extensions manager (GNOME Extensions/gnome-extensions-cli); does not run on Windows; Dash to Dock/Ubuntu Dock must be disabled"
+ },
+ "shot": {"action": "keep"}
+},
+"531": {
+ "s": "Imgo (IMGo): оптимизатор изображений — пакетное сжатие и конвертация (WebP/AVIF/PNG/JPG) без загрузки в облако",
+ "f": [
+  "Imgo (meowtec/imgo) — бесплатный оптимизатор изображений с открытым кодом (переписанная на Tauri версия популярного Imagine): «IMGo — image optimizer» — быстрый и локальный инструмент для уменьшения размера картинок и конвертации форматов без потери качества, без облака и регистрации.",
+  "Возможности: пакетная обработка папок/файлов (перетаскивание), форматы PNG/JPEG/WebP/AVIF/GIF/APNG, настройки сжатия (качество/ lossless, уровень PNG-сжатия), изменение размера (resize), удаление или сохранение метаданных (EXIF), конвертация в WebP/AVIF/JPG, сравнение «до/после» с ползунком и предпросмотром, сохранение рядом/в выходную папку с возможностью перезаписи и рекурсивной обработки вложенных папок.",
+  "Imgo бесплатен (MIT/открытый код — см. репозиторий), Windows-сборка imgo_1.1.0_x64-setup.exe (Windows 10/11 x64; также macOS/Linux). Полезен владельцам сайтов/блогерам/дизайнерам для оптимизации картинок под веб (меньше вес страниц, конвертация в WebP/AVIF), фото/скриншотов для мессенджеров и подготовки изображений без Photoshop. Требует WebView2 Runtime (Windows 10/11) и прав администратора для установки; обработка локальная (интернет не нужен); очень большие папки/4K-изображения обрабатываются по очереди — время зависит от CPU."
+ ],
+ "g": [
+  "Скачайте imgo_1.1.0_x64-setup.exe со страницы релизов GitHub (meowtec/imgo) и установите; запустите Imgo.",
+  "Перетащите файлы изображений или папку в окно (или «Add files/folder»); при необходимости включите рекурсивный обход подпапок.",
+  "Настройте параметры: формат вывода (WebP/AVIF/JPG/PNG), качество (для WebP/JPG — 75–85), lossless или с потерей, изменение размера (ширина/высота/проценты), сохранять ли метаданные.",
+  "Укажите папку вывода (рядом с исходными или отдельная) и поведение при совпадении имён (перезапись/суффикс).",
+  "Нажмите «Start/Оптимизировать» — пойдёт очередь; следите за прогрессом и экономией размера (итог показывается после завершения).",
+  "Просмотрите результат: сравните «до/после» (ползунок/предпросмотр), проверьте, что качество подходит; при желании повторите с другими настройками.",
+  "Для сайта: конвертируйте в WebP/AVIF и замените файлы (сделайте резервную копию оригинала); обновляйте Imgo через релизы."
+ ],
+ "es": "Imgo (IMGo): image optimizer — batch compression and conversion (WebP/AVIF/PNG/JPG) with no cloud",
+ "ef": [
+  "Imgo (meowtec/imgo) is a free open-source image optimizer (a Tauri rewrite of the popular Imagine): «IMGo — image optimizer» — a fast local tool to shrink images and convert formats without quality loss, no cloud, no sign-up.",
+  "Features: batch processing of files/folders (drag-and-drop), formats PNG/JPEG/WebP/AVIF/GIF/APNG, compression settings (quality/lossless, PNG level), resizing, removing or keeping metadata (EXIF), conversion to WebP/AVIF/JPG, before/after comparison with a slider, saving in place/to an output folder with overwrite and recursive subfolders.",
+  "Imgo is free (MIT/open source — see repo), Windows build imgo_1.1.0_x64-setup.exe (Windows 10/11 x64; macOS/Linux too). Useful for site owners/bloggers/designers to optimise web images (smaller pages, WebP/AVIF), photos/screenshots for messengers and image prep without Photoshop. Needs WebView2 Runtime (Windows 10/11) and admin rights for setup; processing is local (no internet); big folders/4K images are queued — time depends on CPU."
+ ],
+ "eg": [
+  "Download imgo_1.1.0_x64-setup.exe from GitHub releases (meowtec/imgo), install and launch Imgo.",
+  "Drop image files or a folder into the window (or Add files/folder); enable recursive subfolders if needed.",
+  "Set options: output format (WebP/AVIF/JPG/PNG), quality (WebP/JPG 75–85), lossless or lossy, resize (width/height/percent), keep metadata or not.",
+  "Choose the output folder (beside originals or separate) and name-conflict behaviour (overwrite/suffix).",
+  "Press Start — the queue runs; watch progress and size savings (total shown at the end).",
+  "Review results: before/after comparison (slider/preview), check that quality suits you; repeat with other settings if needed.",
+  "For a website: convert to WebP/AVIF and replace files (keep backups of originals); update Imgo via releases."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также macOS/Linux)",
+  "bit": "x64",
+  "cpu": "2-ядерный (пакетная обработка — по количеству файлов)",
+  "ram": "256 МБ (рекомендуется 512 МБ)",
+  "disk": "60 МБ свободного места + место под результаты",
+  "extra": "WebView2 Runtime (Windows 10/11); права администратора для установки; интернет не требуется",
+  "cpuEn": "Dual-core (batching scales with file count)",
+  "ramEn": "256 MB (512 MB recommended)",
+  "diskEn": "60 MB free space + output space",
+  "extraEn": "WebView2 Runtime (Windows 10/11); admin rights for setup; no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"532": {
+ "s": "ShaderGlass: наложение ретро-шейдеров (CRT, скан-линии, пиксели) на любое окно/экран/эмулятор Windows",
+ "f": [
+  "ShaderGlass (mausimus/ShaderGlass) — бесплатное приложение с открытым кодом для Windows: «overlay applying shaders to any Windows screen/window/emulator» — оно захватывает выбранное окно или экран и показывает поверх него результат работы шейдера (ретро-CRT, скан-линии, изогнутый экран, «пиксельный» фильтр, свечение и др. из коллекции RetroArch/Slang-шейдеров).",
+  "Возможности: выбор источника — конкретное окно, весь экран или регион (в т.ч. эмуляторы, ретро-игры, видео), выбор шейдера из встроенного набора/папки пользовательских .slangp-шейдеров, настройка параметров (яркость, маска, изгиб, шум), горячие клавиши (вкл/выкл, смена шейдера, полноэкранный режим, «пауза»), прозрачность/режим «в окне» и сохранение настроек.",
+  "ShaderGlass бесплатен (открытый код, лицензия в репозитории), Windows-сборка ShaderGlass-1.3.2-win-x64.zip (Windows 10/11 x64, распаковать). Полезен любителям ретро-игр/эмуляторов и видео, которые хотят эффект «старого монитора» без настройки шейдеров в каждом эмуляторе: одно окно-наложение с нужным шейдером. Требует DirectX 11/12-совместимый GPU (интегрированного обычно достаточно) и работающих драйверов; для захвата некоторых окон/игр (exclusive fullscreen/защищённый вывод) может потребоваться оконный/безрамочный режим игры; права администратора не требуются; интернет не нужен (шейдеры в комплекте)."
+ ],
+ "g": [
+  "Скачайте ShaderGlass-1.3.2-win-x64.zip со страницы релизов GitHub (mausimus/ShaderGlass) и распакуйте в папку; запустите ShaderGlass.exe.",
+  "В окне приложения выберите источник (Source): «Window» — кликните по нужному окну/игре/эмулятору, или «Screen» — весь экран/монитор.",
+  "Выберите шейдер (Shader) из списка (например, CRT/scanlines/sharpen); при необходимости откройте папку с пользовательскими .slangp-шейдерами (Settings → Shader path).",
+  "Настройте параметры шейдера ползунками/в окне предпросмотра (яркость, маска, изгиб, шум) и размер/прозрачность окна-оверлея.",
+  "Включите «Always on top»/полноэкранный режим наложения и при необходимости прокликайте окно насквозь (click-through/Transparent mode — по настройкам).",
+  "Играйте/смотрите: оверлей показывает обработанное изображение; горячими клавишами можно включить/выключить эффект или сменить шейдер (см. README).",
+  "Если окно чёрное/не захватывается — переключите игру в оконный/безрамочный режим, обновите драйвер GPU или выберите «Screen»; настройки сохраняются в профиль."
+ ],
+ "es": "ShaderGlass: overlay retro shaders (CRT, scanlines, pixels) on any Windows window/screen/emulator",
+ "ef": [
+  "ShaderGlass (mausimus/ShaderGlass) is a free open-source app for Windows: an overlay applying shaders to any Windows screen/window/emulator — it captures the chosen window or screen and shows the result of a shader over it (retro CRT, scanlines, curved screen, pixel filter, glow and more from the RetroArch/Slang shader collection).",
+  "Features: source choice — a specific window, the whole screen or a region (emulators, retro games, video), shader choice from the built-in set/user .slangp folder, parameter tweaks (brightness, mask, curvature, noise), hotkeys (on/off, next shader, fullscreen, pause), transparency/windowed mode and saved settings.",
+  "ShaderGlass is free (open source, licence in repo), Windows build ShaderGlass-1.3.2-win-x64.zip (Windows 10/11 x64, unpack). Useful for retro gamers/emulator fans and video wanting an old-monitor effect without tuning shaders in every emulator. Needs a DirectX 11/12 GPU and working drivers; for some windows/games use windowed/borderless mode; no admin rights; no internet (shaders bundled)."
+ ],
+ "eg": [
+  "Download ShaderGlass-1.3.2-win-x64.zip from GitHub releases (mausimus/ShaderGlass), unpack and run ShaderGlass.exe.",
+  "Pick the source: Window — click the target window/game/emulator, or Screen — the whole monitor.",
+  "Choose a shader from the list (e.g. CRT/scanlines/sharpen); add your own .slangp shaders via Settings → Shader path if needed.",
+  "Adjust shader parameters with the sliders/preview (brightness, mask, curvature, noise) and the overlay window size/transparency.",
+  "Enable Always on top/fullscreen overlay and click-through/Transparent mode in settings if needed.",
+  "Play/watch: the overlay shows the processed image; hotkeys toggle the effect or switch shaders (see README).",
+  "If the window is black/not captured — switch the game to windowed/borderless, update GPU drivers or pick Screen; settings are saved."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "128 МБ (рекомендуется 256 МБ)",
+  "disk": "50 МБ свободного места",
+  "extra": "GPU с DirectX 11/12 и актуальным драйвером; для игр — оконный/безрамочный режим (для захвата); права администратора не требуются; интернет не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "128 MB (256 MB recommended)",
+  "diskEn": "50 MB free space",
+  "extraEn": "GPU with DirectX 11/12 and current drivers; windowed/borderless mode for games (capture); no admin rights; no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"533": {
+ "s": "Dash To Dock: док для GNOME Shell (Linux) — панель запуска/переключения окон; НЕ для Windows",
+ "f": [
+  "Dash To Dock (ubuntu/dash-to-dock) — бесплатное расширение с открытым кодом (GPL-2.0) для оболочки GNOME Shell в Linux: «A dock for the Gnome Shell» — оно превращает стандартный Dash (панель избранных приложений в обзоре) в постоянный док на рабочем столе, как в macOS или Ubuntu Dock, с настраиваемым поведением и внешним видом.",
+  "Возможности: док на экране (слева/снизу/справа/сверху), автоскрытие и «интеллектуальное» скрытие (показ при наведении/соприкосновении), иконки приложений и запущенных окон с индикаторами, избранное (закрепление), миниатюры/меню правым кликом, счётчики уведомлений, настройки размера/прозрачности/цвета, несколько мониторов, а также профили настроек и интеграция с AppIndicator. В Ubuntu встроен вариант Ubuntu Dock на базе Dash to Dock.",
+  "ВАЖНО: Dash To Dock — расширение GNOME Shell для LINUX-дистрибутивов (Ubuntu, Fedora, Debian, Arch и др.) и на Windows НЕ запускается. В каталоге оно присутствует как кроссплатформенная позиция; для Windows используйте панели/доки для Windows (например, отдельные утилиты трея), а ставить Dash To Dock имеет смысл только на Linux с GNOME. Для установки на Linux: расширение из extensions.gnome.org или архив релиза; GNOME Shell 42+; конфликтует с Dash to Panel и другими доками (включайте одно); после обновлений GNOME может потребоваться новая версия. Лицензия GPL-2.0, архив dash-to-dock."
+ ],
+ "g": [
+  "Убедитесь, что вы в Linux с GNOME Shell (Ubuntu/Fedora и т.п.): gnome-shell --version; на Windows расширение не устанавливается.",
+  "Скачайте zip-архив расширения со страницы релизов GitHub (ubuntu/dash-to-dock) или установите из extensions.gnome.org.",
+  "При ручной установке распакуйте архив в ~/.local/share/gnome-shell/extensions/dash-to-dock@micxgx.gmail.com/ (id из metadata.json).",
+  "Перезапустите GNOME Shell (X11: Alt+F2 → r; Wayland: выйти/войти) или выполните gnome-extensions enable dash-to-dock@micxgx.gmail.com.",
+  "Откройте настройки расширения (Extensions → Dash to Dock → Settings): положение дока, автоскрытие, размер иконок, прозрачность, поведение клика.",
+  "Отключите конфликтующие расширения (Ubuntu Dock, Dash to Panel) — оставьте один док; при необходимости закрепите приложения в избранное.",
+  "После обновлений GNOME проверяйте совместимость на странице релизов; для возврата — отключите расширение в Extensions."
+ ],
+ "es": "Dash To Dock: a dock for GNOME Shell (Linux) — app launcher/window switcher panel; NOT for Windows",
+ "ef": [
+  "Dash To Dock (ubuntu/dash-to-dock) is a free open-source (GPL-2.0) extension for the GNOME Shell desktop environment on Linux: a dock for the Gnome Shell — it turns the default Dash (favourite apps panel in the overview) into a persistent on-screen dock like macOS or Ubuntu Dock, with configurable behaviour and look.",
+  "Features: dock on screen (left/bottom/right/top), auto-hide and intelligent hiding (show on hover/touch), app and running-window icons with indicators, favourites (pinning), thumbnails/right-click menus, notification counters, size/opacity/colour settings, multi-monitor support, settings profiles and AppIndicator integration. Ubuntu ships its own Ubuntu Dock based on Dash to Dock.",
+  "IMPORTANT: Dash To Dock is a GNOME Shell extension for LINUX distributions (Ubuntu, Fedora, Debian, Arch etc.) and does NOT run on Windows. For Windows use Windows dock/tray tools; Dash To Dock only makes sense on Linux with GNOME. Install from extensions.gnome.org or the release archive; GNOME Shell 42+; conflicts with Dash to Panel and other docks (enable one); after GNOME updates a newer version may be needed. GPL-2.0, archive dash-to-dock."
+ ],
+ "eg": [
+  "Make sure you are on Linux with GNOME Shell (Ubuntu/Fedora etc.): gnome-shell --version; on Windows the extension cannot be installed.",
+  "Download the zip archive from GitHub releases (ubuntu/dash-to-dock) or install from extensions.gnome.org.",
+  "Manual install: unpack into ~/.local/share/gnome-shell/extensions/dash-to-dock@micxgx.gmail.com/ (id from metadata.json).",
+  "Restart GNOME Shell (X11: Alt+F2 → r; Wayland: log out/in) or run gnome-extensions enable dash-to-dock@micxgx.gmail.com.",
+  "Open the settings (Extensions → Dash to Dock → Settings): dock position, auto-hide, icon size, opacity, click behaviour.",
+  "Disable conflicting extensions (Ubuntu Dock, Dash to Panel) — keep one dock; pin apps to favourites as needed.",
+  "After GNOME updates check compatibility on the releases page; to revert — disable the extension in Extensions."
+ ],
+ "spec": {
+  "os": "Linux с GNOME Shell 42+ (Ubuntu, Fedora, Debian, Arch и др.); НЕ Windows",
+  "bit": "Любая (архитектура не важна — расширение GNOME Shell)",
+  "cpu": "Любой",
+  "ram": "Незначительно (расширение оболочки)",
+  "disk": "1 МБ (архив расширения)",
+  "extra": "GNOME Shell и менеджер расширений; на Windows не запускается; Ubuntu Dock/Dash to Panel должны быть отключены",
+  "cpuEn": "Any",
+  "ramEn": "Negligible (shell extension)",
+  "diskEn": "1 MB (extension archive)",
+  "extraEn": "GNOME Shell and an extensions manager; does not run on Windows; Ubuntu Dock/Dash to Panel must be disabled"
+ },
+ "shot": {"action": "keep"}
+},
+"534": {
+ "s": "Openless: голосовой ввод в любое приложение — зажмите горячую клавишу, говорите, отпустите: ИИ-отредактированный текст",
+ "f": [
+  "Openless (Open-Less/openless) — бесплатное приложение с открытым кодом для Windows и macOS: «hold right ⌘, speak, release — polished text appears in any app». Вы зажимаете горячую клавишу (по умолчанию правая Command на macOS; на Windows — назначаемая, например Right Ctrl/Alt), говорите, отпускаете — и в активное поле любого приложения вставляется аккуратно отредактированный текст (исправлены оговорки, пунктуация, абзацы).",
+  "Возможности: диктовка в любое приложение (браузер, мессенджер, IDE, почта, документы), локальная/облачная расшифровка (Whisper и др. — по настройкам), ИИ-«полировка» текста (LLM: убрать слова-паразиты, добавить пунктуацию, переформатировать список — через выбранный провайдер/ключ), несколько языков (включая русский), история диктовок, настраиваемые горячие клавиши и режимы (вставить/скопировать/оставить как есть), а также приватный режим без сохранения аудио.",
+  "Openless бесплатен (открытый код, лицензия в репозитории), Windows-сборка OpenLess_2.0.4_x64-setup.exe (Windows 10/11 x64; macOS тоже). Полезен тем, кто много печатает: письма, сообщения, код-комментарии, заметки — быстрее говорить, чем набирать, а ИИ уберёт «эээ» и поправит стиль. Требует микрофон и разрешение на доступ; для расшифровки/полировки нужны интернет и API-ключи (OpenAI/др. — в настройках) или локальная модель (зависит от версии); права администратора для установки; аудио/тексты уходят выбранному провайдеру — учитывайте конфиденциальность и корпоративные политики."
+ ],
+ "g": [
+  "Скачайте OpenLess_2.0.4_x64-setup.exe со страницы релизов GitHub (Open-Less/openless) и установите; запустите Openless.",
+  "Пройдите первичную настройку: разрешите доступ к микрофону/вспомогательным функциям (Windows — приложение должно работать в фоне/трее), выберите язык диктовки (русский/английский/авто).",
+  "В настройках (Settings → Models/Providers) укажите способ расшифровки (Whisper API/локальная модель) и «полировки» (LLM-провайдер и API-ключ) — проверьте кнопкой «Test/Проверить».",
+  "Назначьте горячую клавишу диктовки (Settings → Hotkey; на Windows, например, Right Ctrl или удобная вам) и режим вставки (в активное поле/буфер).",
+  "Откройте любое приложение (Блокнот/браузер/Telegram) и поставьте курсор в поле ввода; зажмите горячую клавишу, говорите, отпустите.",
+  "Через секунду-две текст вставится отредактированным; проверьте результат и при необходимости поправьте; историю диктовок и настройки — в окне приложения.",
+  "Если текст не вставляется: проверьте права приложения (запуск от администратора для игр/программ с повышенными правами), выбранный микрофон и баланс API-ключа; следите за обновлениями через релизы."
+ ],
+ "es": "Openless: voice input into any app — hold a hotkey, speak, release: AI-polished text",
+ "ef": [
+  "Openless (Open-Less/openless) is a free open-source app for Windows and macOS: hold the hotkey (Right Command on macOS by default; on Windows assignable, e.g. Right Ctrl/Alt), speak, release — and an AI-polished text (filler words removed, punctuation and paragraphs fixed) is typed into the focused field of any app.",
+  "Features: dictation into any app (browser, messenger, IDE, email, documents), local/cloud transcription (Whisper etc. per settings), AI text polishing (LLM: remove filler words, add punctuation, reformat lists — via the chosen provider/key), multiple languages including Russian, dictation history, configurable hotkeys and modes (type/copy/keep raw) and a private mode that does not keep audio.",
+  "Openless is free (open source, licence in repo), Windows build OpenLess_2.0.4_x64-setup.exe (Windows 10/11 x64; macOS too). Useful for people who type a lot: emails, messages, code comments, notes — speaking is faster, and the AI cleans up style. Needs a microphone and access permissions; transcription/polishing need internet and API keys (OpenAI etc. in settings) or a local model; admin rights for setup; audio/text go to the chosen provider — mind confidentiality."
+ ],
+ "eg": [
+  "Download OpenLess_2.0.4_x64-setup.exe from GitHub releases (Open-Less/openless), install and launch Openless.",
+  "Onboarding: allow microphone/accessibility (on Windows keep it running in the background/tray), choose the dictation language (Russian/English/auto).",
+  "In Settings → Models/Providers pick transcription (Whisper API/local model) and polishing (LLM provider and API key) — verify with Test.",
+  "Assign the dictation hotkey (Settings → Hotkey; e.g. Right Ctrl on Windows) and the insert mode (type into the field/clipboard).",
+  "Open any app (Notepad/browser/Telegram), put the cursor in an input field; hold the hotkey, speak, release.",
+  "In a second or two the polished text appears; review and fix if needed; history and settings live in the app window.",
+  "If nothing is typed: check app permissions (run as admin for elevated apps), the microphone and API key balance; update via releases."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также macOS)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (рекомендуется 512 МБ)",
+  "disk": "200 МБ свободного места",
+  "extra": "Микрофон; интернет и API-ключи (Whisper/LLM) или локальная модель; права администратора для установки; работа в трее/фоне; следите за конфиденциальностью",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (512 MB recommended)",
+  "diskEn": "200 MB free space",
+  "extraEn": "Microphone; internet and API keys (Whisper/LLM) or a local model; admin rights for setup; tray/background operation; mind confidentiality"
+ },
+ "shot": {"action": "keep"}
+},
+"535": {
+ "s": "Android-Dex: универсальная альтернатива Samsung DeX — Android-приложения на Windows в окнах (ADB, беспроводное подключение)",
+ "f": [
+  "Android-Dex (Shrey113/Android-Dex) — бесплатное приложение с открытым кодом: «universal Samsung DeX alternative» — оно выводит экран Android-устройства (или отдельных приложений) на Windows в виде окон рабочего стола: запущенные Android-приложения открываются в отдельных перетаскиваемых окнах с изменяемыми размерами, FPS-управлением для игр и беспроводным подключением через ADB.",
+  "Как работает: на Android-устройстве (телефон/планшет/ТВ-бокс — не только Samsung) включается отладка по USB (ADB), приложение автоматически находит устройство (по USB или Wi-Fi ADB — после сопряжения) и создаёт «виртуальный дисплей»/потоки окон приложений; на ПК запускается AndroidDex_Receiver — приёмник, который показывает окна, принимает мышь/клавиатуру и поддерживает управление для игр (WASD/мышь/FPS-режим).",
+  "Android-Dex бесплатен (открытый код, лицензия в репозитории), Windows-сборка AndroidDex_Receiver_windows_x64.zip (Windows 10/11 x64; APK для Android — в релизах). Полезен владельцам Android-устройств (Xiaomi, Pixel, OnePlus и др.), которые хотят работать с приложениями на большом экране как в DeX: мессенджеры, видео, игры. Требует Android 9+ (обычно 11+ для нескольких окон), включённой отладки USB/ADB (и «Отладка по Wi-Fi» для беспроводного режима), одинаковой сети для Wi-Fi, а также разрешений/драйверов ADB (устанавливаются вместе с приёмником); производительность зависит от устройства/сети; некоторые приложения/игры не поддерживают многоконный режим."
+ ],
+ "g": [
+  "Скачайте AndroidDex_Receiver_windows_x64.zip (ПК) и APK с той же страницы релизов GitHub (Shrey113/Android-Dex); распакуйте Receiver и установите APK на Android-устройство (разрешите установку из неизвестных источников).",
+  "На Android включите «Для разработчиков» (7 нажатий на номер сборки) → «Отладка по USB» (и «Отладка по Wi-Fi» — если нужен беспроводной режим).",
+  "На ПК запустите AndroidDex_Receiver; подключите устройство по USB (разрешите отладку на телефоне — отметьте «Всегда разрешать»).",
+  "Для беспроводного режима: на Android включите «Отладка по Wi-Fi» и сопряжение (код/порт), на ПК в Receiver введите адрес/порт или отсканируйте код.",
+  "Выберите приложение/режим: «Запустить приложение в окне» — на ПК откроется окно Android-приложения; перетаскивайте и меняйте размер, используйте мышь/клавиатуру.",
+  "Для игр включите FPS-режим (управление WASD/мышь → касания) в настройках окна/Receiver.",
+  "При обрыве/не найдено устройство: проверьте драйвер ADB, одинаковую сеть Wi-Fi, разрешение отладки на телефоне; выключайте экран-блокировку на Android; обновляйтесь через релизы."
+ ],
+ "es": "Android-Dex: a universal Samsung DeX alternative — Android apps on Windows in windows (ADB, wireless)",
+ "ef": [
+  "Android-Dex (Shrey113/Android-Dex) is a free open-source app: a universal Samsung DeX alternative — it projects an Android device (or individual apps) onto Windows desktop as resizable, draggable windows with FPS gaming controls and wireless ADB mirroring.",
+  "How it works: enable USB debugging (ADB) on the Android device (phone/tablet/TV box — not only Samsung), the app finds the device (USB or Wi-Fi ADB after pairing) and creates a virtual display/app window streams; on the PC AndroidDex_Receiver shows the windows, passes mouse/keyboard and supports game controls (WASD/mouse/FPS mode).",
+  "Android-Dex is free (open source, licence in repo), Windows build AndroidDex_Receiver_windows_x64.zip (Windows 10/11 x64; Android APK in releases). Useful for Android owners (Xiaomi, Pixel, OnePlus etc.) wanting DeX-like big-screen apps: messengers, video, games. Needs Android 9+ (usually 11+ for multiple windows), USB/Wi-Fi debugging enabled, the same network for Wi-Fi and ADB drivers/permissions; performance depends on the device/network; some apps do not support multi-window."
+ ],
+ "eg": [
+  "Download AndroidDex_Receiver_windows_x64.zip (PC) and the APK from the same GitHub releases page (Shrey113/Android-Dex); unpack Receiver and install the APK on Android (allow unknown sources).",
+  "On Android enable Developer options (tap build number 7 times) → USB debugging (and Wireless debugging for Wi-Fi mode).",
+  "Run AndroidDex_Receiver on the PC; connect the device over USB and allow debugging on the phone (Always allow).",
+  "Wireless: enable Wireless debugging and pairing on Android (code/port); enter the address/port in Receiver or scan the code.",
+  "Pick an app/mode: launch the app in a window — an Android app window opens on the PC; drag, resize, use mouse/keyboard.",
+  "For games enable FPS mode (WASD/mouse → touch) in the window/Receiver settings.",
+  "On disconnects: check ADB drivers, the same Wi-Fi network and the debugging authorisation on the phone; keep the phone unlocked; update via releases."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64) + Android 9+ (рекомендуется 11+)",
+  "bit": "x64",
+  "cpu": "2-ядерный",
+  "ram": "512 МБ (рекомендуется 1 ГБ)",
+  "disk": "100 МБ свободного места",
+  "extra": "Android-устройство с включённой отладкой USB/Wi-Fi (ADB); драйверы ADB (в комплекте/по README); USB-кабель или общая Wi-Fi-сеть; права администратора для установки драйверов",
+  "cpuEn": "Dual-core",
+  "ramEn": "512 MB (1 GB recommended)",
+  "diskEn": "100 MB free space",
+  "extraEn": "Android device with USB/Wi-Fi debugging (ADB) enabled; ADB drivers (bundled/per README); USB cable or shared Wi-Fi; admin rights for drivers"
+ },
+ "shot": {"action": "keep"}
+},
+"536": {
+ "s": "LiveCaptions Translator: перевод живых субтитров Windows (Live Captions) на русский/другие языки в реальном времени",
+ "f": [
+  "LiveCaptions Translator (SakiRinn/LiveCaptionsTranslator) — бесплатное приложение с открытым кодом для Windows 11: оно перехватывает текст встроенных «Живых субтитров» (Live Captions, Win+Ctrl+L) и переводит его в реальном времени на выбранный язык (русский, английский, японский и др.) — так любые видео, звонки, голосовые чаты и игры с англоязычной речью становятся понятными без ручного копирования.",
+  "Как работает: Windows Live Captions распознают речь в текст (на экране/в окне субтитров), LiveCaptions Translator читает этот текст (через UI Automation/API Live Captions) и отправляет в переводчик: встроенный бесплатный (онлайн-сервисы типа Google/Edge Translate — по версии), LLM (OpenAI-совместимый API — ключ) или локальный сервис (например, Ollama), а результат показывает в отдельном окне/оверлее поверх всех окон, с историей и настройками шрифта/размера/прозрачности.",
+  "LiveCaptions Translator бесплатен (открытый код, лицензия в репозитории), Windows-сборка LiveCaptionsTranslator-win-x64-withruntime.exe (1.7.1300.1822 — с .NET-рантаймом; Windows 11 x64, Live Captions доступны только в Windows 11 22H2+). Полезен для просмотра англоязычных стримов/лекций/созвонов и общения с иностранцами. Требует Windows 11 22H2+ и включённых «Живых субтитров» (Параметры → Универсальный доступ → Живые субтитры; нужен английский язык субтитров), интернета для онлайн-перевода или API-ключа/локальной LLM; для китайского/русского распознавания Live Captions может отсутствовать — перевод идёт с английского; права администратора для установки."
+ ],
+ "g": [
+  "Включите «Живые субтитры» в Windows 11: Параметры → Универсальный доступ → Слух → Живые субтитры (или Win+Ctrl+L); при первом запуске скачается языковая модель субтитров (английский).",
+  "Скачайте LiveCaptionsTranslator-win-x64-withruntime.exe со страницы релизов GitHub (SakiRinn/LiveCaptionsTranslator) и установите/запустите.",
+  "В окне переводчика выберите языки: исходный (обычно English — как в Live Captions) и целевой (Russian); при необходимости переключите «Окно всегда сверху».",
+  "Выберите движок перевода в настройках: бесплатный онлайн (Google/Edge Translate) или LLM (введите API-ключ/endpoint, например OpenAI-совместимый/Ollama) — проверьте кнопкой теста.",
+  "Запустите воспроизведение видео/звонок с английской речью — Live Captions распознают, а в окне переводчика появится перевод; разместите окно рядом/поверх.",
+  "Настройте шрифт, размер, прозрачность и количество строк; включайте/выключайте перевод горячей клавишей/кнопкой (см. настройки).",
+  "Если текст не появляется — убедитесь, что Live Captions активны и распознают речь (включён звук/микрофон), а язык субтитров — английский; при лимитах онлайн-перевода используйте LLM-ключ/локальную модель."
+ ],
+ "es": "LiveCaptions Translator: translates Windows Live Captions into Russian/other languages in real time",
+ "ef": [
+  "LiveCaptions Translator (SakiRinn/LiveCaptionsTranslator) is a free open-source app for Windows 11: it captures the text of the built-in Live Captions (Win+Ctrl+L) and translates it in real time into a chosen language (Russian, English, Japanese etc.) — so any English speech in videos, calls, voice chats and games becomes understandable without manual copying.",
+  "How it works: Windows Live Captions recognise speech into text; LiveCaptions Translator reads that text (UI Automation/Live Captions API) and sends it to a translator: a built-in free online one (Google/Edge Translate per version), an LLM (OpenAI-compatible API key) or a local service (e.g. Ollama), showing the result in a separate topmost window/overlay with history and font/size/opacity settings.",
+  "LiveCaptions Translator is free (open source, licence in repo), Windows build LiveCaptionsTranslator-win-x64-withruntime.exe (1.7.1300.1822 — runtime included; Windows 11 x64, Live Captions only on Windows 11 22H2+). Useful for English streams/lectures/calls. Needs Windows 11 22H2+, Live Captions enabled (Accessibility → Live captions; English caption language), internet for online translation or an API key/local LLM; admin rights for setup."
+ ],
+ "eg": [
+  "Enable Live Captions in Windows 11: Settings → Accessibility → Hearing → Live captions (or Win+Ctrl+L); the English caption model downloads on first use.",
+  "Download LiveCaptionsTranslator-win-x64-withruntime.exe from GitHub releases (SakiRinn/LiveCaptionsTranslator), install and run it.",
+  "In the translator window choose languages: source (usually English — as in Live Captions) and target (Russian); toggle Always on top if needed.",
+  "Pick the translation engine in settings: free online (Google/Edge Translate) or LLM (enter API key/endpoint, e.g. OpenAI-compatible/Ollama) — test it.",
+  "Play a video/call with English speech — Live Captions recognise and the translation appears in the window; place it beside/over the content.",
+  "Tune font, size, opacity and line count; toggle translation with the hotkey/button (see settings).",
+  "If no text appears — ensure Live Captions are active and hearing speech, the caption language is English; on online limits use an LLM key/local model."
+ ],
+ "spec": {
+  "os": "Windows 11 22H2+ (x64; Live Captions)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (рекомендуется 512 МБ)",
+  "disk": "150 МБ свободного места",
+  "extra": "Включённые «Живые субтитры» Windows (языковая модель английского); интернет для онлайн-перевода или API-ключ LLM/локальная модель; .NET Runtime (в сборке withruntime); права администратора для установки",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (512 MB recommended)",
+  "diskEn": "150 MB free space",
+  "extraEn": "Windows Live Captions enabled (English language model); internet for online translation or an LLM API key/local model; .NET Runtime (in the withruntime build); admin rights for setup"
+ },
+ "shot": {"action": "keep"}
+},
+"537": {
+ "s": "ZTools: открытая реализация uTools — лаунчер приложений и платформа плагинов (поиск, калькулятор, перевод, OCR)",
+ "f": [
+  "ZTools (ZToolsCenter/ZTools) — бесплатное приложение с открытым кодом: «open-source uTools implementation» — лаунчер и платформа плагинов для Windows и macOS в духе uTools: по одной горячей клавише открывается строка поиска, куда можно вводить команды, искать приложения/файлы, запускать плагины (калькулятор, перевод, конвертер единиц, OCR, генератор QR, заметки, буфер обмена и др.).",
+  "Возможности: быстрый запуск приложений/файлов/папок (индексация), поиск по умолчанию и через плагины, «суперпанель» с командами (математика, цвет, JSON, время, хеш), магазин/установка плагинов из репозитория (в т.ч. совместимых с uTools — по версии), настраиваемые горячие клавиши и темы, а также расширяемость: плагины пишутся на JS/HTML с API хост-приложения. Интерфейс на китайском (есть английский в настройках — по версии).",
+  "ZTools бесплатен (MIT/открытый код — см. репозиторий), Windows-сборка ZTools-3.3.0-win-x64-setup.exe (Windows 10/11 x64; также macOS). Полезен тем, кто хочет «ускоритель работы» на ПК: всё через одну строку, без мышиных «путешествий» по меню. Требует WebView2/Electron-подобную среду (в комплекте), прав администратора для установки; плагины могут требовать интернет/API-ключи (перевод/OCR); устанавливайте плагины только из проверенных источников (сторонний код получает доступ к возможностям лаунчера)."
+ ],
+ "g": [
+  "Скачайте ZTools-3.3.0-win-x64-setup.exe со страницы релизов GitHub (ZToolsCenter/ZTools) и установите; запустите ZTools (при необходимости выберите язык интерфейса в настройках).",
+  "Нажмите горячую клавишу вызова (по умолчанию — Alt+Space/настраивается) — появится строка поиска ZTools.",
+  "Введите имя приложения (например, «блокнот», «калькулятор») — ZTools найдёт его; введите «2+2*3»/«100 usd in rub» — сработает встроенная команда.",
+  "Откройте раздел плагинов («Плагины/Plugin Store»): установите нужные — перевод, OCR, генератор QR, буфер обмена, конвертер и др.; проверяйте автора/источник.",
+  "Настройте плагин: при необходимости введите API-ключ (перевод/OCR) в его настройках; проверьте вызов по команде/горячей клавише.",
+  "В настройках задайте горячие клавиши, тему, автозапуск и папки индексации файлов (для быстрого поиска).",
+  "Периодически обновляйте ZTools и плагины; удаляйте ненужные плагины, чтобы не замедлять запуск; скачивайте только из официального репозитория."
+ ],
+ "es": "ZTools: an open-source uTools implementation — app launcher and plugin platform (search, calculator, translate, OCR)",
+ "ef": [
+  "ZTools (ZToolsCenter/ZTools) is a free open-source app: an open-source uTools implementation — a launcher and plugin platform for Windows and macOS: one hotkey opens a search bar where you type commands, find apps/files and run plugins (calculator, translation, unit converter, OCR, QR generator, notes, clipboard etc.).",
+  "Features: fast app/file/folder launch (indexing), default and plugin-powered search, a super-panel with commands (math, colour, JSON, time, hash), a plugin store/repository with installation (uTools-compatible plugins per version), configurable hotkeys and themes, and extensibility: plugins are JS/HTML with the host API. Chinese UI (English in settings per version).",
+  "ZTools is free (open source, licence in repo), Windows build ZTools-3.3.0-win-x64-setup.exe (Windows 10/11 x64; macOS too). Useful as a PC productivity booster: everything via one bar. Needs WebView2/Electron-like runtime (bundled) and admin rights for setup; plugins may need internet/API keys (translation/OCR); install plugins only from trusted sources (third-party code gets launcher access)."
+ ],
+ "eg": [
+  "Download ZTools-3.3.0-win-x64-setup.exe from GitHub releases (ZToolsCenter/ZTools), install and launch ZTools (pick the UI language in settings if needed).",
+  "Press the summon hotkey (default Alt+Space/configurable) — the ZTools search bar appears.",
+  "Type an app name (Notepad, Calculator) — ZTools finds it; type 2+2*3 or 100 usd in rub — the built-in command runs.",
+  "Open the Plugins/Plugin Store section: install what you need — translation, OCR, QR generator, clipboard, converter etc.; check author/source.",
+  "Configure a plugin: enter an API key (translation/OCR) in its settings if needed; test the command/hotkey.",
+  "In settings set hotkeys, theme, autostart and file indexing folders (for fast file search).",
+  "Update ZTools and plugins regularly; remove unneeded plugins to keep startup fast; download only from the official repo."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также macOS)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "200 МБ (рекомендуется 512 МБ)",
+  "disk": "300 МБ свободного места",
+  "extra": "WebView2/Electron-подобная среда (в комплекте); интернет для магазина плагинов/API-плагинов; права администратора для установки; плагины — из проверенных источников",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "200 MB (512 MB recommended)",
+  "diskEn": "300 MB free space",
+  "extraEn": "WebView2/Electron-like runtime (bundled); internet for the plugin store/API plugins; admin rights for setup; plugins from trusted sources"
+ },
+ "shot": {"action": "keep"}
+},
+"538": {
+ "s": "LxRunOffline: менеджер WSL-дистрибутивов — установка из любого архива, перенос, экспорт, клонирование, запуск от разных пользователей",
+ "f": [
+  "LxRunOffline (DDoSolitary/LxRunOffline) — бесплатная консольная утилита с открытым кодом для Windows 10/11: «a full-featured utility for managing Windows Subsystem for Linux (WSL)» — она позволяет ставить WSL-дистрибутивы из локального архива (без Microsoft Store и интернета), переносить их на другой диск/в другую папку, экспортировать/дублировать, задавать пользователя по умолчанию, менять версию WSL, запускать команды и многое другое.",
+  "Возможности: `lxrunoffline i -n <имя> -f <архив.tar.gz> -d <папка>` — установка дистрибутива из rootfs-архива, `move` — перенос в другую папку/диск, `m`/`export` — создание резервной копии (tar), `duplicate` — клонирование, `s` — настройка пользователя по умолчанию, `run` — выполнение команд в дистрибутиве, `list`/`get`/`set` — просмотр и изменение параметров (версия, флаги, терминал), а также поддержка старых и новых WSL-дистрибутивов (реестровые записи WSL).",
+  "LxRunOffline бесплатна (MIT), Windows-сборка LxRunOffline-v3.5.0-mingw.zip (3.5.0, Windows 10/11 x64/x86, распаковать; есть и установщик MSI). Полезна тем, кто ставит Linux (Ubuntu/Debian/Alpine/Arch) в WSL из офлайн-архива, переносит систему с системного диска на другой (освободить C:), делает бэкапы/клоны окружений и управляет версиями WSL. Требует включённого компонента WSL (Windows 10 1607+/Windows 11), прав администратора для многих операций (install/move) и образа rootfs (.tar.gz — например, с официального сайта дистрибутива или из Docker-экспорта); для новых версий WSL (Store/WSL2) команды работают с дистрибутивами WSL1, для WSL2 используйте `wsl --import/--export` — утилита ориентирована на WSL1/реестровое управление."
+ ],
+ "g": [
+  "Включите WSL: PowerShell (администратор) → wsl --install --no-distribution (или «Компоненты Windows → Подсистема Windows для Linux» + перезагрузка).",
+  "Скачайте LxRunOffline-v3.5.0-mingw.zip со страницы релизов GitHub (DDoSolitary/LxRunOffline) и распакуйте в папку (например, C:\\Tools\\LxRunOffline); добавьте её в PATH по желанию.",
+  "Скачайте rootfs-архив дистрибутива (например, ubuntu-base-*.tar.gz с официальных образов/cloud-images.ubuntu.com или alpine-minirootfs-*.tar.gz с alpine.org).",
+  "Откройте PowerShell/cmd от администратора и установите: lxrunoffline.exe i -n Ubuntu -f C:\\Downloads\\ubuntu-base.tar.gz -d D:\\WSL\\Ubuntu (папка назначения не должна существовать).",
+  "Проверьте список: lxrunoffline.exe l; запустите: lxrunoffline.exe r -n Ubuntu -c /bin/bash (или wsl -d Ubuntu).",
+  "Создайте пользователя внутри дистрибутива (adduser) и задайте его по умолчанию: lxrunoffline.exe su -n Ubuntu <username>; при желании перенесите дистрибутив: lxrunoffline.exe m -n Ubuntu -d E:\\WSL\\Ubuntu.",
+  "Чтобы обновить/сохранить дубликат: lxrunoffline.exe m -n Ubuntu -f D:\\backup\\ubuntu.tar.gz (создать архив) или duplicate; при ошибке установки проверьте права администратора и свободное место."
+ ],
+ "es": "LxRunOffline: a WSL distribution manager — install from any archive, move, export, clone, run as different users",
+ "ef": [
+  "LxRunOffline (DDoSolitary/LxRunOffline) is a free open-source console utility for Windows 10/11: a full-featured utility for managing Windows Subsystem for Linux (WSL) — install WSL distros from a local archive (no Microsoft Store, no internet), move them to another disk/folder, export/duplicate, set the default user, change WSL version, run commands and more.",
+  "Features: `lxrunoffline i -n <name> -f <archive.tar.gz> -d <folder>` — install from a rootfs archive; `move` — relocate to another folder/disk; `m`/`export` — make a backup tar; `duplicate` — clone; `s` — set the default user; `run` — execute commands; `list`/`get`/`set` — inspect/change parameters (version, flags, terminal); supports old and new registry-based WSL distributions.",
+  "LxRunOffline is free (MIT), Windows build LxRunOffline-v3.5.0-mingw.zip (3.5.0, Windows 10/11 x64/x86, unpack; MSI installer also available). Useful for installing Linux (Ubuntu/Debian/Alpine/Arch) in WSL from an offline archive, moving a distro off the system drive, backing up/cloning environments and managing WSL versions. Needs the WSL feature enabled (Windows 10 1607+/Windows 11), admin rights for many operations (install/move) and a rootfs image (.tar.gz); for WSL2 use `wsl --import/--export` — the tool targets registry-based WSL1 management."
+ ],
+ "eg": [
+  "Enable WSL: PowerShell (admin) → wsl --install --no-distribution (or Windows Features → Windows Subsystem for Linux + reboot).",
+  "Download LxRunOffline-v3.5.0-mingw.zip from GitHub releases (DDoSolitary/LxRunOffline), unpack (e.g. C:\\Tools\\LxRunOffline); add it to PATH if you like.",
+  "Download a rootfs archive (e.g. ubuntu-base-*.tar.gz from cloud-images.ubuntu.com or alpine-minirootfs-*.tar.gz from alpine.org).",
+  "Open PowerShell/cmd as administrator and install: lxrunoffline.exe i -n Ubuntu -f C:\\Downloads\\ubuntu-base.tar.gz -d D:\\WSL\\Ubuntu (the target folder must not exist).",
+  "List: lxrunoffline.exe l; run: lxrunoffline.exe r -n Ubuntu -c /bin/bash (or wsl -d Ubuntu).",
+  "Create a user inside the distro (adduser) and set it default: lxrunoffline.exe su -n Ubuntu <username>; move the distro if needed: lxrunoffline.exe m -n Ubuntu -d E:\\WSL\\Ubuntu.",
+  "Backup/clone: lxrunoffline.exe m -n Ubuntu -f D:\\backup\\ubuntu.tar.gz (archive) or duplicate; on install errors check admin rights and free space."
+ ],
+ "spec": {
+  "os": "Windows 10 (1607+) / 11 (x64/x86)",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ (WSL потребляет больше по мере работы)",
+  "disk": "5 МБ (утилита) + место под дистрибутив (1–5+ ГБ)",
+  "extra": "Включённый компонент WSL; права администратора (install/move); rootfs-архив .tar.gz (скачать отдельно); интернет не нужен после загрузки образа",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB (WSL uses more as it runs)",
+  "diskEn": "5 MB (tool) + distro space (1–5+ GB)",
+  "extraEn": "WSL feature enabled; admin rights (install/move); rootfs .tar.gz archive (download separately); no internet after grabbing the image"
+ },
+ "shot": {"action": "keep"}
+},
+"539": {
+ "s": "GpuTaskman: диспетчер задач для GPU — VRAM по процессам, активность GPU, модели LLM и KV-кэш (NVIDIA/AMD/Intel)",
+ "f": [
+  "GpuTaskman (shanselman/gputaskman) — бесплатная утилита с открытым кодом (Скотт Хансельман и сообщество) для Windows: «GPU task manager» — «диспетчер задач» для видеокарты: показывает, какие процессы используют GPU и сколько видеопамяти (VRAM) занимают, активность GPU, а также — для запущенных LLM — какая модель/сколько KV-кэша/контекста занято (NVIDIA, AMD, Intel).",
+  "Возможности: список процессов с VRAM/GPU-загрузкой (аналог «Диспетчера задач» Windows, но по GPU), графики загрузки и температуры/памяти, суммарное потребление VRAM, а также инсайты для локальных LLM (Ollama/llama.cpp/vLLM-подобные — распознавание модели, размера KV-кэша, контекста по процессу), быстрый поиск/сортировка и освобождение памяти завершением процесса (осторожно!).",
+  "GpuTaskman бесплатен (MIT/открытый код — см. репозиторий), Windows-сборка gputaskman-0.8.0-windows-x64.zip (0.8.0, Windows 10/11 x64, распаковать). Полезен владельцам GPU для локальных LLM (видно, кто ест VRAM, почему не влезает модель), а также геймерам/разработчикам (CUDA/ROCm/oneAPI-нагрузки). Требует драйвер GPU с поддержкой счётчиков (NVML для NVIDIA, ADLX/драйвер AMD, драйвер Intel — по возможностям; часть данных может быть недоступна на старых драйверах/встройке); для сброса процессов — права администратора; интерфейс на английском."
+ ],
+ "g": [
+  "Скачайте gputaskman-0.8.0-windows-x64.zip со страницы релизов GitHub (shanselman/gputaskman) и распакуйте в папку; запустите gputaskman.exe.",
+  "Дождитесь опроса GPU: на главном экране появятся список процессов с VRAM/активностью и сводка по адаптерам (NVIDIA/AMD/Intel).",
+  "Отсортируйте по VRAM — видно, кто занимает память; наведите/откройте процесс для подробностей (имя, PID, память).",
+  "Для локальных LLM: найдите процесс (ollama/llama-server/python и т.п.) — приложение покажет модель/размер KV-кэша/контекст (если распознано).",
+  "Проверьте графики памяти/загрузки; при нехватке VRAM закройте ненужный процесс (кнопка/контекстное меню — с подтверждением; осторожно, это завершает процесс).",
+  "Запустите от администратора (правый клик → «Запуск от имени администратора»), если часть процессов/счётчиков не отображается; обновите драйвер GPU.",
+  "Обновляйте утилиту через релизы; на встроенных GPU/старых драйверах часть счётчиков (KV-кэш/температура) может быть недоступна — это нормально."
+ ],
+ "es": "GpuTaskman: a GPU task manager — per-process VRAM, GPU activity, LLM models and KV cache (NVIDIA/AMD/Intel)",
+ "ef": [
+  "GpuTaskman (shanselman/gputaskman) is a free open-source (Scott Hanselman and community) utility for Windows: a GPU task manager — it shows which processes use the GPU and how much VRAM they take, GPU activity and, for running LLMs, the model/ KV cache/context in use (NVIDIA, AMD, Intel).",
+  "Features: process list with VRAM/GPU load (like Windows Task Manager but for GPU), load/temperature/memory graphs, total VRAM usage and LLM insights for local models (Ollama/llama.cpp/vLLM-like — model, KV cache size, context per process), quick search/sort and freeing memory by ending a process (careful!).",
+  "GpuTaskman is free (open source, licence in repo), Windows build gputaskman-0.8.0-windows-x64.zip (0.8.0, Windows 10/11 x64, unpack). Useful for GPU owners running local LLMs (see who eats VRAM, why a model does not fit) and for gamers/developers (CUDA/ROCm/oneAPI loads). Needs GPU drivers with counters (NVML for NVIDIA, ADLX/AMD driver, Intel driver — where supported; some data may be missing on old drivers/integrated GPUs); admin rights for process actions; English UI."
+ ],
+ "eg": [
+  "Download gputaskman-0.8.0-windows-x64.zip from GitHub releases (shanselman/gputaskman), unpack and run gputaskman.exe.",
+  "Wait for GPU polling: the process list with VRAM/activity and an adapter summary (NVIDIA/AMD/Intel) appears.",
+  "Sort by VRAM to see who holds memory; open a process for details (name, PID, memory).",
+  "For local LLMs find the process (ollama/llama-server/python etc.) — the app shows the model/KV cache/context if recognised.",
+  "Check memory/load graphs; on VRAM shortage close an unneeded process (with confirmation; careful — it terminates the process).",
+  "Run as administrator if some processes/counters are missing; update GPU drivers.",
+  "Update via releases; on integrated GPUs/old drivers some counters (KV cache/temperature) may be unavailable — normal."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "100 МБ (рекомендуется 256 МБ)",
+  "disk": "40 МБ свободного места",
+  "extra": "GPU NVIDIA/AMD/Intel с актуальным драйвером (NVML/ADLX); права администратора для завершения процессов/части счётчиков; интернет не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "100 MB (256 MB recommended)",
+  "diskEn": "40 MB free space",
+  "extraEn": "NVIDIA/AMD/Intel GPU with current drivers (NVML/ADLX); admin rights for process actions/some counters; no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"540": {
+ "s": "Levyra: бесплатный музыкальный плеер без рекламы и трекинга (Android и Windows) — синхронные тексты, радио, открытия",
+ "f": [
+  "Levyra (LUC4N3X/Levyra) — бесплатный музыкальный плеер с открытым кодом для Android и Windows: «discover music, synced lyrics, radio — no ads, no tracking». Это лёгкий плеер, ориентированный на приватность: без рекламы, аналитики и слежки, с аккуратным интерфейсом и современными функциями прослушивания.",
+  "Возможности: воспроизведение локальных файлов (MP3/FLAC/OPUS/AAC/M4A и др.), плейлисты и очередь, синхронные тексты песен (LRC/онлайн-источники — по настройкам), потоковое радио (интернет-станции), раздел открытий/рекомендаций (онлайн-каталог/поиск — по версии), эквалайзер/настройки звука, тёмная/светлая темы, обложки и теги (правка/загрузка), а также виджет/уведомления и управление с гарнитуры.",
+  "Levyra бесплатна (открытый код, лицензия в репозитории), Windows-сборка LEVYRA-Windows-3.2.13-x64.msi (3.2.13, Windows 10/11 x64; также Android). Полезна тем, кто слушает музыку со своей коллекции и хочет плеер без рекламы и без сбора данных: тексты песен синхронно, радио и приятный дизайн. Требует папку с музыкой (локальные файлы) и, для текстов/радио/рекомендаций, интернета; права администратора для установки; на Windows плеер работает как отдельное приложение (фоновый режим/трей — по версии); некоторые онлайн-разделы могут зависеть от сторонних сервисов — при сбоях обновляйтесь через релизы."
+ ],
+ "g": [
+  "Скачайте LEVYRA-Windows-3.2.13-x64.msi со страницы релизов GitHub (LUC4N3X/Levyra) и установите; запустите Levyra.",
+  "При первом запуске укажите папку(и) с музыкой — плеер просканирует файлы и построит библиотеку (исполнители/альбомы/треки).",
+  "Включите воспроизведение: выберите трек/альбом, проверьте звук и переключение; настройте эквалайзер/звуковые эффекты в настройках.",
+  "Откройте плеер для трека: включите синхронные тексты (кнопка Lyrics) — подтянутся из файла .lrc/онлайн-источника; при необходимости выберите язык/источник.",
+  "Добавьте любимые треки в плейлисты/избранное; проверьте раздел радио — выберите станцию (интернет) и включите.",
+  "В настройках оформите тему, скрытие/показ обложек, поведение в трее/фоне и горячие клавиши (если доступны).",
+  "Проверьте конфиденциальность: плеер не требует аккаунта и не показывает рекламу; обновляйтесь через релизы; для синхронных текстов без интернета кладите .lrc рядом с треком."
+ ],
+ "es": "Levyra: a free music player without ads or tracking (Android and Windows) — synced lyrics, radio, discovery",
+ "ef": [
+  "Levyra (LUC4N3X/Levyra) is a free open-source music player for Android and Windows: discover music, synced lyrics, radio — no ads, no tracking. A lightweight player focused on privacy: no ads, analytics or tracking, with a clean UI and modern listening features.",
+  "Features: local playback (MP3/FLAC/OPUS/AAC/M4A etc.), playlists and queue, synced lyrics (LRC/online sources per settings), internet radio (stations), a discovery/recommendations section (online catalogue/search per version), equalizer/sound settings, dark/light themes, covers and tags (edit/load), widget/notifications and headset controls.",
+  "Levyra is free (open source, licence in repo), Windows build LEVYRA-Windows-3.2.13-x64.msi (3.2.13, Windows 10/11 x64; Android too). Useful for people listening to their own music collection who want a player with no ads and no data collection: synced lyrics, radio and a nice design. Needs a music folder (local files) and, for lyrics/radio/discovery, internet; admin rights for setup; online sections may depend on third-party services — update via releases on failures."
+ ],
+ "eg": [
+  "Download LEVYRA-Windows-3.2.13-x64.msi from GitHub releases (LUC4N3X/Levyra), install and launch Levyra.",
+  "On first run point to your music folder(s) — the player scans files and builds a library (artists/albums/tracks).",
+  "Start playback: pick a track/album, check the output and switching; tune the equalizer/sound effects in settings.",
+  "Open the now-playing view: enable synced lyrics (Lyrics button) — they load from .lrc files/online sources; choose the language/source if needed.",
+  "Add favourites to playlists/favourites; check the radio section — pick a station (internet) and play.",
+  "In settings customise the theme, cover display, tray/background behaviour and hotkeys where available.",
+  "Privacy check: no account and no ads; update via releases; for offline lyrics put .lrc next to the track."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также Android)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "128 МБ (рекомендуется 256 МБ)",
+  "disk": "100 МБ свободного места + музыкальная коллекция",
+  "extra": "Папка с музыкой (локальные файлы); интернет для текстов/радио/рекомендаций (по желанию); права администратора для установки; аккаунт не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "128 MB (256 MB recommended)",
+  "diskEn": "100 MB free space + music collection",
+  "extraEn": "A music folder (local files); internet for lyrics/radio/discovery (optional); admin rights for setup; no account needed"
+ },
+ "shot": {"action": "keep"}
+},
+"541": {
+ "s": "JdBuyer: GUI-помощник для заказов на JD.com (китайский маркетплейс) — автоматизация оформления по расписанию",
+ "f": [
+  "JdBuyer (zas023/JdBuyer) — бесплатное приложение с открытым кодом (GUI для Windows и macOS) — помощник для автоматического оформления заказов на JD.com (китайский маркетплейс): он отслеживает время старта продажи/скидки, заранее подставляет данные и в нужный момент отправляет запрос на заказ быстрее, чем это получится вручную.",
+  "Возможности: графический интерфейс (логин по QR-коду/куки аккаунта JD), список товаров (по ссылке/SKU), установка времени старта («flash sale»), выбор адреса/карты/количества, автоматическое обновление страницы/нажатие «Купить» в заданный момент, журнал попыток и уведомления о результате — а также настройки задержек/повторов (по версии).",
+  "JdBuyer бесплатен (открытый код, лицензия в репозитории), Windows-сборка JdBuyerApp-forWin.zip (0.1.1, Windows 10/11 x64, распаковать; также macOS). Полезен покупателям JD.com, которые хотят успеть на распродажи/лимитированные товары (в т.ч. электронику/аксессуары). Требует аккаунт JD.com, доступ к JD (может нуждаться в китайском IP/сети — из-за границы сервисы JD могут ограничивать заказы), а также соблюдение правил JD: автоматизация заказов может нарушать пользовательское соглашение (риск ограничений аккаунта) и законы о покупках/ввозе — используйте на свой риск; версия ранняя (0.1.x), интерфейс частично на китайском; при изменении API JD инструмент может перестать работать — обновляйтесь через релизы."
+ ],
+ "g": [
+  "Скачайте JdBuyerApp-forWin.zip со страницы релизов GitHub (zas023/JdBuyer) и распакуйте в папку; запустите приложение.",
+  "Войдите в аккаунт JD.com: отсканируйте QR-код приложением JD (или вставьте куки — по интерфейсу); убедитесь, что вход успешен.",
+  "В настройках укажите адрес доставки (из аккаунта JD), способ оплаты и контактные данные — они подставятся при заказе.",
+  "Добавьте товар: вставьте ссылку/SKU товара и количество; при необходимости выберите характеристики (цвет/размер).",
+  "Задайте время старта (по пекинскому времени UTC+8 — проверьте часовой пояс) и задержки; сохраните задачу.",
+  "Перед стартом убедитесь, что интернет стабилен, а аккаунт залогинен; включите задачу — приложение будет ждать и отправит заказ в нужный момент.",
+  "Следите за журналом: при успехе проверьте заказ в приложении JD и оплатите; при ошибке (нет товара/капча/изменение API) повторите позже или обновите JdBuyer; соблюдайте правила JD и законы."
+ ],
+ "es": "JdBuyer: a GUI helper for JD.com orders (Chinese marketplace) — scheduled checkout automation",
+ "ef": [
+  "JdBuyer (zas023/JdBuyer) is a free open-source app (GUI for Windows and macOS) — a helper for automatic order placement on JD.com (Chinese marketplace): it tracks the sale/discount start time, pre-fills your data and submits the order at the right moment faster than by hand.",
+  "Features: graphical UI (login by QR code/JD account cookies), product list (by link/SKU), start time setting (flash sale), address/card/quantity selection, automatic page refresh/buy click at the chosen moment, attempt log and result notifications plus delay/retry settings per version.",
+  "JdBuyer is free (open source, licence in repo), Windows build JdBuyerApp-forWin.zip (0.1.1, Windows 10/11 x64, unpack; macOS too). Useful for JD.com shoppers catching sales/limited items. Needs a JD.com account and JD access (may need a Chinese IP/network — JD may restrict orders from abroad) and compliance with JD rules: order automation may violate the user agreement (account restriction risk) and customs/shopping laws — use at your own risk; early version (0.1.x), partly Chinese UI; JD API changes may break it — update via releases."
+ ],
+ "eg": [
+  "Download JdBuyerApp-forWin.zip from GitHub releases (zas023/JdBuyer), unpack and launch the app.",
+  "Sign in to JD.com: scan the QR code with the JD app (or paste cookies per the UI); make sure login succeeded.",
+  "In settings set the delivery address (from the JD account), payment method and contact data — they are used at checkout.",
+  "Add a product: paste the link/SKU and quantity; pick variants (colour/size) if needed.",
+  "Set the start time (Beijing time UTC+8 — check the timezone) and delays; save the task.",
+  "Before the start make sure the internet is stable and the account is logged in; enable the task — the app waits and submits at the right moment.",
+  "Watch the log: on success check the order in the JD app and pay; on errors (out of stock/captcha/API change) retry later or update JdBuyer; follow JD rules and laws."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также macOS)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ",
+  "disk": "100 МБ свободного места",
+  "extra": "Аккаунт JD.com и доступ к JD (из-за границы возможны ограничения); права администратора не требуются; интерфейс частично китайский; автоматизация — на свой риск (правила JD)",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB",
+  "diskEn": "100 MB free space",
+  "extraEn": "JD.com account and JD access (restrictions possible from abroad); no admin rights; partly Chinese UI; automation at your own risk (JD rules)"
+ },
+ "shot": {"action": "keep"}
+},
+"542": {
+ "s": "WSL2 Distro Manager: графический менеджер WSL-дистрибутивов — скачать, установить, запустить, открыть терминал/VS Code",
+ "f": [
+  "WSL2 Distro Manager (bostrot/wslmanager) — бесплатное приложение с открытым кодом (Electron) для Windows 10/11: «manage your WSL distros» — графическая оболочка для работы с WSL: просмотр установленных дистрибутивов, установка новых из официального каталога (Ubuntu, Debian, Alpine, Fedora, Kali и др.) в один клик, запуск, открытие терминала/проводника/VS Code и удаление.",
+  "Возможности: список дистрибутивов (версия WSL1/WSL2, состояние, размер), установка из каталога (с прогрессом загрузки) и обновление, запуск/остановка, открытие терминала Windows Terminal/PowerShell, доступ к файлам дистрибутива в Проводнике (\\\\wsl$\\...), настройка пользователя по умолчанию и WSL-версии, удаление с подтверждением, а также настройки приложения и тёмная тема.",
+  "WSL2 Distro Manager бесплатен (MIT/открытый код — см. репозиторий), Windows-сборка wsl2-distro-manager-v2.8.3-setup.exe (2.8.3, Windows 10/11 x64). Полезен новичкам и тем, кто хочет быстро ставить/переключать Linux-дистрибутивы в WSL без командной строки: наглядно видно, что установлено, и всё в одном окне. Требует включённого компонента WSL (Windows 10 2004+/Windows 11; для WSL2 — виртуализация в BIOS и платформа виртуальных машин), прав администратора (для установки дистрибутивов/изменений), интернета для скачивания образов; для установки некоторых дистрибутивов может понадобиться Windows Terminal/обновление WSL."
+ ],
+ "g": [
+  "Убедитесь, что WSL включён: PowerShell (администратор) → wsl --install --no-distribution (и при необходимости wsl --update); перезагрузите ПК.",
+  "Скачайте wsl2-distro-manager-v2.8.3-setup.exe со страницы релизов GitHub (bostrot/wslmanager) и установите; запустите приложение.",
+  "На главном экране посмотрите список установленных дистрибутивов (имя, WSL-версия, состояние).",
+  "Установите новый: раздел «Install/Каталог» → выберите Ubuntu/Debian/Alpine и т.п. → «Install»; дождитесь загрузки и распаковки (progress bar).",
+  "Запустите дистрибутив: кнопка «Launch/Terminal» — откроется терминал (Windows Terminal/cmd) с shell внутри; для первого входа задайте имя пользователя/пароль Linux.",
+  "Используйте быстрые действия: открыть папку в Проводнике (\\\\wsl$\\Distro), VS Code (Remote-WSL — если установлен), сменить пользователя по умолчанию/WSL-версию (WSL1↔WSL2), переименовать или удалить.",
+  "При ошибках установки проверьте виртуализацию (Диспетчер задач → Производительность → Виртуализация: включено), обновите WSL (wsl --update) и запустите приложение от администратора."
+ ],
+ "es": "WSL2 Distro Manager: a graphical WSL distro manager — download, install, launch, open terminal/VS Code",
+ "ef": [
+  "WSL2 Distro Manager (bostrot/wslmanager) is a free open-source (Electron) app for Windows 10/11: manage your WSL distros — a GUI for WSL: view installed distributions, install new ones from the official catalogue (Ubuntu, Debian, Alpine, Fedora, Kali etc.) in one click, launch, open terminal/Explorer/VS Code and uninstall.",
+  "Features: distro list (WSL1/WSL2, state, size), catalogue install (with download progress) and updates, launch/stop, opening a terminal (Windows Terminal/PowerShell), browsing distro files in Explorer (\\\\wsl$\\...), default user and WSL version settings, uninstall with confirmation, app settings and dark theme.",
+  "WSL2 Distro Manager is free (open source, licence in repo), Windows build wsl2-distro-manager-v2.8.3-setup.exe (2.8.3, Windows 10/11 x64). Useful for newcomers and anyone switching Linux distros in WSL without the command line. Needs the WSL feature (Windows 10 2004+/Windows 11; for WSL2 — BIOS virtualisation and Virtual Machine Platform), admin rights (installing distros/changes), internet for images; some distros may need Windows Terminal/an updated WSL."
+ ],
+ "eg": [
+  "Ensure WSL is enabled: PowerShell (admin) → wsl --install --no-distribution (and wsl --update if needed); reboot.",
+  "Download wsl2-distro-manager-v2.8.3-setup.exe from GitHub releases (bostrot/wslmanager), install and launch it.",
+  "On the home screen review installed distros (name, WSL version, state).",
+  "Install a new one: Install/Catalogue → choose Ubuntu/Debian/Alpine etc. → Install; wait for download and unpack (progress bar).",
+  "Launch: the Launch/Terminal button opens a terminal (Windows Terminal/cmd) inside the distro; set the Linux username/password on first entry.",
+  "Use quick actions: open the folder in Explorer (\\\\wsl$\\Distro), VS Code (Remote-WSL if installed), change default user/WSL version (WSL1↔WSL2), rename or delete.",
+  "On install errors check virtualisation (Task Manager → Performance → Virtualization: Enabled), update WSL (wsl --update) and run the app as administrator."
+ ],
+ "spec": {
+  "os": "Windows 10 2004+ / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый (для WSL2 — VT-x/AMD-V в BIOS)",
+  "ram": "512 МБ (рекомендуется 1 ГБ+; WSL2 резервирует память)",
+  "disk": "300 МБ + образы дистрибутивов (1–5 ГБ каждый)",
+  "extra": "Включённый WSL (и «Платформа виртуальных машин» для WSL2); виртуализация в BIOS; права администратора; интернет для загрузки дистрибутивов; Windows Terminal (желательно)",
+  "cpuEn": "Any x86-compatible (WSL2 needs VT-x/AMD-V in BIOS)",
+  "ramEn": "512 MB (1 GB+ recommended; WSL2 reserves memory)",
+  "diskEn": "300 MB + distro images (1–5 GB each)",
+  "extraEn": "WSL enabled (and Virtual Machine Platform for WSL2); BIOS virtualisation; admin rights; internet for distro downloads; Windows Terminal (recommended)"
+ },
+ "shot": {"action": "keep"}
+},
+"543": {
+ "s": "P2P Remote Desktop: портативное удалённое управление ПК напрямую (P2P, протокол UDT, обход брандмауэров, без настройки портов)",
+ "f": [
+  "P2P Remote Desktop (miroslavpejic85/p2p) — бесплатная портативная программа с открытым кодом для удалённого рабочего стола и обмена сообщениями: «P2P Remote Desktop + chat» — соединение устанавливается напрямую между компьютерами (peer-to-peer) через rendezvous-сервер, без проброса портов и без настройки роутера — «bypasses most firewall rules».",
+  "Как работает: обе стороны запускают p2p.exe (портативно, без установки), одна сторона нажимает «Create/Listen» (генерируется ID/пароль), другая — «Connect» и вводит ID/пароль; для установления связи используется rendezvous-сервер (координатор), а данные (экран, ввод, чат) идут напрямую по протоколу UDT (UDP-based Data Transfer — быстрый и терпимый к потере пакетов). Есть чат, управление мышью/клавиатурой, выбор монитора/качества и режим «только просмотр».",
+  "P2P Remote Desktop бесплатна (открытый код, лицензия в репозитории), Windows-сборка p2p-portable.zip (1.0.0, Windows 10/11 x64/x86, распаковать). Полезна для быстрой помощи коллегам/родственникам/себе: подключиться к домашнему ПК без VPN и проброса портов, показать экран. ВАЖНО: программа без цифровой подписи, и антивирусы/Windows SmartScreen могут ругаться (ложные срабатывания) — скачивайте только из официального репозитория и проверяйте; для работы нужен доступ к rendezvous-серверу (интернет); при строгом NAT соединение P2P может не установиться; передавайте ID/пароль только доверенным лицам (кто знает пароль — получает полный доступ к экрану/управлению); проект неофициальный/не для критичных систем."
+ ],
+ "g": [
+  "Скачайте p2p-portable.zip со страницы релизов GitHub (miroslavpejic85/p2p) и распакуйте в папку (установка не нужна).",
+  "Запустите p2p.exe на обоих ПК (при предупреждении SmartScreen/антивируса — «Подробнее → Выполнить всё равно», если вы уверены в источнике).",
+  "На управляемом ПК (том, к которому подключаются) нажмите «Create/Listen/Host» — появится ID и пароль (или сгенерируется).",
+  "Передайте ID/пароль помощнику (не публично); на втором ПК нажмите «Connect», введите ID и пароль — начнётся установление соединения через rendezvous.",
+  "После подключения управляйте мышью/клавиатурой (или включите «только просмотр»), используйте чат для общения; при необходимости выберите монитор/качество.",
+  "По окончании нажмите «Disconnect/Stop» на обеих сторонах; следите, что принимающая сторона подтверждает подключение.",
+  "Если соединение не устанавливается: проверьте, что оба ПК в интернете, брандмауэр не блокирует p2p.exe, попробуйте другую сеть (мобильный интернет/разные NAT); обновляйтесь через релизы; не оставляйте «Host» включённым на долго."
+ ],
+ "es": "P2P Remote Desktop: portable direct remote control (P2P, UDT protocol, bypasses most firewalls, no port setup)",
+ "ef": [
+  "P2P Remote Desktop (miroslavpejic85/p2p) is a free portable open-source program for remote desktop and messaging: P2P Remote Desktop + chat — computers connect directly (peer-to-peer) via a rendezvous server, with no port forwarding or router setup — it bypasses most firewall rules.",
+  "How it works: both sides run p2p.exe (portable); one presses Create/Listen (an ID/password is generated), the other presses Connect and enters the ID/password; a rendezvous server coordinates the handshake, while screen, input and chat flow directly over the UDT protocol (UDP-based Data Transfer — fast, loss-tolerant). Chat, mouse/keyboard control, monitor/quality choice and a view-only mode are included.",
+  "P2P Remote Desktop is free (open source, licence in repo), Windows build p2p-portable.zip (1.0.0, Windows 10/11 x64/x86, unpack). Useful for quick help to colleagues/family/yourself: connect to a home PC without VPN or port forwarding. IMPORTANT: the binary is unsigned — antivirus/SmartScreen may flag it (false positives); download only from the official repo; the rendezvous server needs internet; strict NAT may block P2P; share the ID/password only with trusted people (they get full screen/control access); not for critical systems."
+ ],
+ "eg": [
+  "Download p2p-portable.zip from GitHub releases (miroslavpejic85/p2p) and unpack it (no install).",
+  "Run p2p.exe on both PCs (on a SmartScreen/antivirus warning choose More info → Run anyway if you trust the source).",
+  "On the controlled PC press Create/Listen/Host — an ID and password appear.",
+  "Share the ID/password with the helper privately; on the second PC press Connect, enter the ID/password — the rendezvous handshake starts.",
+  "Once connected control the mouse/keyboard (or enable view-only) and use chat; pick the monitor/quality if needed.",
+  "Press Disconnect/Stop on both sides when done; make sure the receiving side confirms connections.",
+  "If it does not connect: both PCs online, firewall allows p2p.exe, try another network (mobile/different NAT); update via releases; do not leave Host running for long."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64/x86; также Linux/macOS — по README)",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "128 МБ (рекомендуется 256 МБ)",
+  "disk": "30 МБ свободного места",
+  "extra": "Интернет и доступ к rendezvous-серверу; портативно, без установки; антивирус/SmartScreen могут ругаться (нет подписи); NAT не должен блокировать UDP P2P; идёт видео трафика — безлимитный канал желателен",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "128 MB (256 MB recommended)",
+  "diskEn": "30 MB free space",
+  "extraEn": "Internet and rendezvous server access; portable, no install; antivirus/SmartScreen may flag it (unsigned); NAT must allow UDP P2P; screen traffic — unlimited data preferred"
+ },
+ "shot": {"action": "keep"}
+},
+"544": {
+ "s": "HatchZip: быстрый распаковщик архивов (ZIP, 7z, RAR, tar) — на месте, с разделением на папки и CLI",
+ "f": [
+  "HatchZip (xevrion/hatchzip) — бесплатный распаковщик архивов с открытым кодом для Windows: «archive extractor — ZIP/7z/RAR/tar extracted in place» — встроен в Проводник (контекстное меню) и командную строку, распаковывает архивы быстро и «на месте», раскладывая содержимое в папку с именем архива, без лишних вопросов и мусора.",
+  "Возможности: поддержка ZIP (в т.ч. ZIP64), 7z, RAR, TAR (tar.gz/tar.xz), распаковка «in place» (рядом с архивом в папку по имени), обработка многотомных/разделённых архивов, контекстное меню Проводника («Extract here», «Extract to...»), а также CLI (hatchzip.exe <архив>) для скриптов/автоматизации; безопасная распаковка (защита от path traversal, сохранение дат/атрибутов), минималистичный дизайн без рекламы.",
+  "HatchZip бесплатен (открытый код, лицензия в репозитории), Windows-сборка HatchZip-x64-setup.exe (0.2.0, Windows 10/11 x64; установщик добавляет интеграцию в контекстное меню и CLI). Полезен как замена WinRAR/7-Zip для распаковки «в один клик»: архив → та же папка готова; удобно для скриптов/CI (CLI). Требует прав администратора для установки (интеграция в Проводник); версия ранняя (0.2.0) — создание/добавление архивов (упаковка) может быть ограничено (утилита ориентирована на распаковку; для упаковки используйте 7-Zip); при нестандартных форматах/шифровании проверяйте результат."
+ ],
+ "g": [
+  "Скачайте HatchZip-x64-setup.exe со страницы релизов GitHub (xevrion/hatchzip) и установите (запустите от администратора, чтобы добавить пункты в меню Проводника).",
+  "В Проводнике нажмите правой кнопкой на архив (ZIP/7z/RAR/tar) и выберите «HatchZip → Extract here» (или аналогичный пункт) — содержимое появится в папке с именем архива рядом.",
+  "Для выбора места: «Extract to...» → укажите папку назначения в диалоге.",
+  "Для автоматизации: откройте cmd/PowerShell и выполните «hatchzip.exe путь\\к\\архиву.zip» (или укажите папку назначения — см. hatchzip --help) — проверьте код выхода.",
+  "Убедитесь, что вложенные папки/файлы появились и кодировка имён (для кириллицы/китайских имён) отображается корректно; при проблеме используйте 7-Zip для сравнения.",
+  "В настройках контекстного меню (если есть) отключите ненужные пункты; удалить интеграцию можно через «Программы и компоненты».",
+  "Обновляйтесь через релизы — проект молодой; для запакованных/зашифрованных архивов может потребоваться пароль/другой инструмент."
+ ],
+ "es": "HatchZip: a fast archive extractor (ZIP, 7z, RAR, tar) — in place, into folders, with CLI",
+ "ef": [
+  "HatchZip (xevrion/hatchzip) is a free open-source archive extractor for Windows: archive extractor — ZIP/7z/RAR/tar extracted in place — integrated into Explorer (context menu) and the command line, it extracts archives fast, «in place», into a folder named after the archive, with no extra prompts or junk.",
+  "Features: ZIP (incl. ZIP64), 7z, RAR, TAR (tar.gz/tar.xz) support, in-place extraction (beside the archive in a same-named folder), split/volume archives handling, Explorer context menu (Extract here, Extract to...), a CLI (hatchzip.exe <archive>) for scripts/automation, safe extraction (path traversal protection, dates/attributes kept) and a minimal ad-free design.",
+  "HatchZip is free (open source, licence in repo), Windows build HatchZip-x64-setup.exe (0.2.0, Windows 10/11 x64; installer adds context-menu and CLI integration). Useful as a one-click extraction replacement for WinRAR/7-Zip and for scripts/CI (CLI). Needs admin rights for setup (Explorer integration); an early version (0.2.0) — packing/creating archives may be limited (focused on extraction; use 7-Zip for packing); check results on exotic formats/encryption."
+ ],
+ "eg": [
+  "Download HatchZip-x64-setup.exe from GitHub releases (xevrion/hatchzip) and install (run as admin to add Explorer menu entries).",
+  "In Explorer right-click an archive (ZIP/7z/RAR/tar) → HatchZip → Extract here — the contents appear in a same-named folder beside it.",
+  "To choose the destination: Extract to... → pick the target folder in the dialog.",
+  "For automation: in cmd/PowerShell run hatchzip.exe path\\to\\archive.zip (or pass the destination — see hatchzip --help) and check the exit code.",
+  "Verify nested folders/files and name encoding (Cyrillic/Chinese names); if anything is off compare with 7-Zip.",
+  "Disable unneeded context-menu entries in settings (if any); remove the integration via Programs and Features.",
+  "Update via releases — the project is young; encrypted/exotic archives may need a password or another tool."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ",
+  "disk": "30 МБ свободного места + место под распакованные файлы",
+  "extra": "Права администратора для установки (интеграция в Проводник); распаковка локальная; интернет не требуется; упаковка архивов — ограничена (используйте 7-Zip)",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB",
+  "diskEn": "30 MB free space + extracted files space",
+  "extraEn": "Admin rights for setup (Explorer integration); local extraction; no internet needed; archive creation limited (use 7-Zip)"
+ },
+ "shot": {"action": "keep"}
+},
+"545": {
+ "s": "Claude Devtools: DevTools для Claude Code — журналы сессий, вызовы инструментов, расход токенов, субагенты, контекст",
+ "f": [
+  "Claude Devtools (matt1398/claude-devtools) — бесплатное приложение с открытым кодом (Electron): «DevTools for Claude Code» — наглядная панель для разработчиков, работающих с Claude Code (CLI-агентом Anthropic): оно показывает, что именно происходит в ваших сессиях Claude Code — какие файлы читались/правились, какие команды и инструменты вызывались, сколько токенов ушло, какие субагенты работали и как заполнен контекст.",
+  "Возможности: список сессий/проектов (из логов Claude Code ~/.claude/projects), просмотр сообщений и вызовов инструментов (Read/Edit/Bash/Grep/Task и др.) с аргументами и результатами, таймлайн и статистика токенов (input/output/cache, стоимость по модели), визуализация контекстного окна (сколько занято и что добавило больше всего), дерево субагентов (Task) и их расхода, поиск по истории, а также настройка путей/отображения.",
+  "Claude Devtools бесплатен (MIT/открытый код — см. репозиторий), Windows-сборка claude-devtools-Setup-0.6.0-x64.exe (0.6.0, Windows 10/11 x64; macOS/Linux — по релизам). Полезен активным пользователям Claude Code: понять, почему контекст «кончается», какие MCP/инструменты дорого стоят, как субагенты влияют на бюджет и где ошиблись. Требует наличия локальных сессий Claude Code (~/.claude) и доступа на чтение к ним; сеть не требуется (читает локальные логи); права администратора для установки; приложение неофициальное (не связано с Anthropic) — не передавайте логи третьим лицам и помните, что в них могут быть ваши код/секреты, поэтому не публикуйте скриншоты без проверки."
+ ],
+ "g": [
+  "Скачайте claude-devtools-Setup-0.6.0-x64.exe со страницы релизов GitHub (matt1398/claude-devtools) и установите; запустите Claude Devtools.",
+  "Убедитесь, что Claude Code установлен и есть сессии (папки ~/.claude/projects/<проект>/*.jsonl); при необходимости укажите свой путь к ~/.claude в настройках приложения.",
+  "Выберите проект/сессию в списке слева — откроется лента сообщений с вызовами инструментов (Read/Edit/Bash/Grep/Task…).",
+  "Откройте инспектор вызова: аргументы, результат, длительность и размер токенов; проверьте, какие файлы/команды были реально выполнены.",
+  "Посмотрите статистику сессии: токены (input/output/cache), стоимость, заполнение контекстного окна и что занимает больше всего места.",
+  "Для субагентов раскройте дерево Task: какие подзадачи запускались и сколько токенов потратили.",
+  "Используйте поиск по истории для разбора ошибок/повторяющихся действий; обновляйте приложение через релизы; помните, что логи содержат ваш код — не делитесь скриншотами с секретами."
+ ],
+ "es": "Claude Devtools: DevTools for Claude Code — session logs, tool calls, token usage, subagents, context",
+ "ef": [
+  "Claude Devtools (matt1398/claude-devtools) is a free open-source (Electron) app: DevTools for Claude Code — a visual panel for developers using the Claude Code CLI agent (Anthropic): it shows what actually happens in your Claude Code sessions — files read/edited, commands and tools invoked, tokens spent, subagents run and context window occupancy.",
+  "Features: session/project list (from Claude Code logs in ~/.claude/projects), message and tool-call inspector (Read/Edit/Bash/Grep/Task etc.) with args and results, timeline and token stats (input/output/cache, cost per model), context window visualisation (fill and biggest contributors), subagent (Task) tree with their spend, history search and path/display settings.",
+  "Claude Devtools is free (open source, licence in repo), Windows build claude-devtools-Setup-0.6.0-x64.exe (0.6.0, Windows 10/11 x64; macOS/Linux per releases). Useful for active Claude Code users: see why context fills up, which MCP/tools are expensive, how subagents affect the budget and where things went wrong. Needs local Claude Code sessions (~/.claude) readable; no network (local logs); admin rights for setup; unofficial (not affiliated with Anthropic) — logs contain your code/secrets, do not share screenshots unchecked."
+ ],
+ "eg": [
+  "Download claude-devtools-Setup-0.6.0-x64.exe from GitHub releases (matt1398/claude-devtools), install and launch Claude Devtools.",
+  "Ensure Claude Code is installed and has sessions (~/.claude/projects/<project>/*.jsonl); set a custom ~/.claude path in settings if needed.",
+  "Pick a project/session on the left — the message feed with tool calls (Read/Edit/Bash/Grep/Task...) opens.",
+  "Open a call inspector: arguments, result, duration and token size; check which files/commands actually ran.",
+  "Review session stats: tokens (input/output/cache), cost, context window fill and top consumers.",
+  "For subagents expand the Task tree: which subtasks ran and how many tokens they spent.",
+  "Use history search to debug failures/repeated actions; update via releases; logs contain your code — do not share screenshots with secrets."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также macOS/Linux — по релизам)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (рекомендуется 512 МБ)",
+  "disk": "200 МБ свободного места",
+  "extra": "Установленный Claude Code с локальными сессиями (~/.claude/projects); права администратора для установки; интернет не требуется; приложение неофициальное",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (512 MB recommended)",
+  "diskEn": "200 MB free space",
+  "extraEn": "Installed Claude Code with local sessions (~/.claude/projects); admin rights for setup; no internet needed; unofficial app"
+ },
+ "shot": {"action": "keep"}
+}
+}

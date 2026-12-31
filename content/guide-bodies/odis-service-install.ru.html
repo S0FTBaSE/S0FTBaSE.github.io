@@ -1,0 +1,40 @@
+<h2>Что понадобится</h2>
+<ul>
+<li>Windows 10/11 x64, ОЗУ от 8 ГБ, свободно от 60 ГБ на диске C:.</li>
+<li>Java 8 x64: ODIS собран на платформе Eclipse и без Java просто не стартует.</li>
+<li>Диагностический интерфейс: VAS5054A (USB/Bluetooth) или любой J2534-адаптер с поддержкой D-PDU API.</li>
+<li>Дистрибутив ODIS Service с папками 01.Setup, папкой с файлом лицензии и launcher-ом и образом PostSetup.</li>
+</ul>
+<div class="warn">Ставьте ODIS на чистую систему или хотя бы без другого диагностического софта VAG рядом. Путь установки не меняйте: PostSetup и база марок прописаны на каталог по умолчанию, с другим путём обновление ломается.</div>
+<h2>Установка по шагам</h2>
+<div class="gsteps">
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">1</span><b>Запустите установщик из папки 01.Setup</b></div>
+<p>Запускайте <code>OffboardDiagSetup-Service_*.exe</code> от имени администратора и не меняйте предложенный путь — программа встанет в <code>C:\Program Files (x86)\Offboard_Diagnostic_Information_System_Service</code>. Когда установщик попросит файл лицензии, укажите <code>license.dat</code> из папки дистрибутива и продолжайте установку до конца.</p></div>
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">2</span><b>Замените OffboardDiagLauncher.exe в папке программы</b></div>
+<p>После завершения установки скопируйте с заменой файл <code>OffboardDiagLauncher.exe</code> из папки дистрибутива с лицензией в <code>C:\Program Files (x86)\Offboard_Diagnostic_Information_System_Service</code>. Без этой замены ODIS при старте упирается в ошибку лицензии и не пускает дальше заставки.</p></div>
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">3</span><b>Смонтируйте образ PostSetup и укажите локальный каталог</b></div>
+<p>В Windows 10/11 ISO монтируется правым кликом → «Подключить» (иначе понадобится виртуальный диск Alcohol 120%). Запустите ODIS с ярлыка на рабочем столе — появится окно PostSetup «Ввод данных конфигурации». Нажмите «Выбор локального каталога…» и укажите папку <code>postsetup\update</code> на смонтированном диске: в поле URL должен появиться путь вида <code>file:///G:/postsetup/update</code>. Имя пользователя и пароль оставляйте пустыми.</p>
+<figure class="gfig"><img src="img/guides/odis-service-install/postsetup-folder.jpg" alt="ODIS PostSetup: окно ввода данных конфигурации, URL file:///G:/postsetup/update и кнопка Выбор локального каталога"><figcaption><b>PostSetup, ввод данных конфигурации:</b> в поле URL указан смонтированный диск с папкой postsetup\update. Если путь с update не принимается — укажите папку postsetup или корень диска.</figcaption></figure></div>
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">4</span><b>Отметьте четыре языка: DE, GB, US, RU</b></div>
+<p>В списке языков инсталляции поставьте галки Deutsch (de_DE), English (GB), English (US) и русский — именно этот набор гарантирует, что база марок встанет полностью, включая русские описания блоков. Нажмите стрелку «далее».</p>
+<figure class="gfig"><img src="img/guides/odis-service-install/postsetup-langs.jpg" alt="ODIS PostSetup: выбор языка инсталляции, отмечены Deutsch, English GB и English US"><figcaption><b>PostSetup, выбор языка:</b> отмечены Deutsch, English (GB) и English (US); к ним добавьте русский и продолжайте.</figcaption></figure></div>
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">5</span><b>Дождитесь обновления базы и проверьте версии</b></div>
+<p>Обновление идёт 20–40 минут, после него ODIS перезапустится сам. Проверьте результат: справа раскройте «Информация о программе» → «Версии». Должны появиться версия продукта, сервер MCD (VW-MCD) и список проектов ODX по маркам — значит база встала.</p>
+<figure class="gfig"><img src="img/guides/odis-service-install/versions-info.jpg" alt="ODIS Service: окно Информация о версии с версией продукта, сервером MCD и списком проектов ODX"><figcaption><b>«Информация о версии»:</b> продукт, диагностические данные didb по языкам, сервер MCD и проекты ODX (AU21X, AU24x, …). Пустой список ODX означает, что PostSetup не прошёл.</figcaption></figure></div>
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">6</span><b>Подключите адаптер VAS5054A или J2534</b></div>
+<p>Порядок такой: адаптер в разъём OBD авто → зажигание включено → USB или Bluetooth-сопряжение с ноутбуком → запуск ODIS. В Диспетчере устройств должен появиться VAS5054 (драйвер Windows обычно ставит сам). Для J2534-адаптеров сначала поставьте драйвер из комплекта адаптера, затем выберите его в ODIS как диагностический интерфейс.</p>
+<figure class="gfig"><img src="img/guides/odis-service-install/vas5054a.jpg" alt="Заставка ODIS Service с логотипами марок концерна и значками Java и Eclipse"><figcaption><b>Заставка ODIS Service:</b> логотипы Java и Eclipse внизу не для красоты — без Java 8 x64 программа не запустится вовсе.</figcaption></figure></div>
+<div class="gstep"><div class="gstep-h"><span class="gstep-n">7</span><b>Включите офлайн-режим, чтобы не спрашивал логин</b></div>
+<p>После подключения к машине ODIS может требовать онлайн-доступ. В комплекте дистрибутива лежит файл офлайн-конфигурации — скопируйте его в папку программы согласно readme комплекта, и запросы онлайн-логина прекратятся. Дополнительно в Admin → Connections оставьте активным локальный профиль соединения.</p></div>
+</div>
+<h2 id="trouble">Частые ошибки и что с ними делать</h2>
+<table>
+<tr><th>Симптом</th><th>Причина</th><th>Решение</th></tr>
+<tr><td>PostSetup: источник обновления не найден</td><td>указан неверный путь на смонтированном диске</td><td>попробовать папку без \update или корень диска (шаг 3)</td></tr>
+<tr><td>Ошибка лицензии при запуске</td><td>не заменён OffboardDiagLauncher.exe</td><td>скопировать launcher из дистрибутива с заменой (шаг 2)</td></tr>
+<tr><td>ODIS требует онлайн-логин после подключения</td><td>не применён офлайн-конфиг</td><td>шаг 7 + локальный профиль в Admin → Connections</td></tr>
+<tr><td>VAS5054A не определяется</td><td>нет сопряжения Bluetooth или драйвера USB</td><td>переподключить USB, заново сопрячь BT, драйвер Softing из комплекта</td></tr>
+<tr><td>Обновление PostSetup обрывается</td><td>антивирус блокирует запись в Program Files</td><td>запуск от администратора, AV на паузу до конца обновления</td></tr>
+<tr><td>Список проектов ODX пустой</td><td>PostSetup прошёл без языков/базы марок</td><td>повторить шаги 3–5, отметив DE/GB/US/RU</td></tr>
+</table>
+<div class="note">Дистрибутив ODIS Service с PostSetup и базой марок берите в <a href="../prog/5-odis-service-postsetup.html">каталоге SOFTBASE</a>. Не завелось с первого раза — пишите в Telegram <a href="https://t.me/Igorjan29">@Igorjan29</a>, подскажем по шагам.</div>

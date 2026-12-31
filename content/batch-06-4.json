@@ -1,0 +1,1127 @@
+{
+"646": {
+ "s": "Tools3000: нативный C++/Rust-комбайн для Windows — мгновенный поиск NTFS и полнотекстовый поиск, OCR, буфер обмена, QuickLook, заметки и Lua-воркфлоу",
+ "f": [
+  "Tools3000 (yuan278501381/Tools3000) — бесплатный набор инструментов «всё в одном» с открытым кодом для Windows: «Pure-native C++20/Rust all-in-one Windows suite (GPUI/Slint, 0 Electron/WebView2): instant NTFS & full-text search (+ MCP), clipboard, 50-lang offline OCR & translate, capture/pins/Studio, QuickLook, To Do, Workflows/Lua, SnapZones & <2 MB viewer» — нативный комбайн без Electron/WebView2: поиск, буфер обмена, распознавание текста, скриншоты, просмотр файлов и воркфлоу в одном окне.",
+  "Возможности: мгновенный поиск по NTFS и полнотекстовый поиск (плюс MCP-инструменты для ИИ-агентов), история буфера обмена, офлайн-OCR и перевод на 50 языков (локальные модели), захват экрана/скриншоты с закреплением поверх окон (pins) и студия записи, быстрый просмотр (QuickLook — Space по файлу), список дел (To Do), автоматизации на Lua (Workflows), SnapZones — раскладка окон по зонам, а также встроенный лёгкий просмотрщик изображений (менее 2 МБ) и горячие клавиши.",
+  "Tools3000 бесплатен (открытый код, лицензия в репозитории), Windows-сборка Tools3000-v1.7.25-Setup.exe (1.7.25, 53,1 МБ, Windows 10/11 x64). Полезен пользователям, которым нужна замена куче мелких утилит (поиск, буфер, скриншоты, OCR, QuickLook) в одном лёгком приложении. Требует Windows 10/11 x64, прав администратора для установки; часть функций (OCR/перевод) при первом использовании загружает модели — нужен интернет и диск; интерфейс преимущественно на китайском (ориентируйтесь на README/иконки/горячие клавиши); версия 1.7.25 молодая — возможны недочёты; ПРИВАТНОСТЬ: буфер обмена и история хранятся локально — очищайте перед передачей ПК; OCR локальный — данные не уходят в облако (по описанию)."
+ ],
+ "g": [
+  "Скачайте Tools3000-v1.7.25-Setup.exe со страницы релизов GitHub (yuan278501381/Tools3000) и установите; запустите Tools3000.",
+  "Вызовите панель поиска горячей клавишей (см. настройки/README) и введите имя файла — проверьте мгновенный поиск по индексу NTFS; попробуйте полнотекстовый запрос.",
+  "Включите историю буфера обмена и проверьте: скопируйте несколько фрагментов текста и вставьте нужный из истории (по горячей клавише/панели).",
+  "Проверьте QuickLook: выделите файл в Проводнике и нажмите Space (или горячую клавишу Tools3000) — появится быстрый предпросмотр без открытия программы.",
+  "Попробуйте скриншот/захват: выделите область, закрепите картинку поверх окон (pin) и проверьте инструменты аннотации/студии.",
+  "OCR/перевод: нажмите соответствующую горячую клавишу на изображении/тексте, дождитесь загрузки модели (первый раз — интернет) и проверьте распознанный текст/перевод.",
+  "Настройте SnapZones (зоны окон) и при желании воркфлоу на Lua; очищайте историю буфера; обновляйтесь через релизы (интерфейс может быть на китайском — сверяйтесь с README)."
+ ],
+ "es": "Tools3000: a native C++/Rust all-in-one Windows suite — instant NTFS and full-text search, OCR, clipboard, QuickLook, to-dos and Lua workflows",
+ "ef": [
+  "Tools3000 (yuan278501381/Tools3000) is a free open-source all-in-one Windows suite: a pure-native C++20/Rust all-in-one Windows suite (GPUI/Slint, no Electron/WebView2): instant NTFS & full-text search (+ MCP), clipboard, 50-language offline OCR & translate, capture/pins/Studio, QuickLook, To Do, Workflows/Lua, SnapZones & a <2 MB viewer — search, clipboard, OCR, screenshots, file preview and workflows in one window.",
+  "Features: instant NTFS search and full-text search (plus MCP tools for AI agents), clipboard history, offline OCR and translation into 50 languages (local models), screen capture/pins and a recording studio, QuickLook preview (Space on a file), To Do, Lua workflows, SnapZones window tiling, a tiny (<2 MB) image viewer and hotkeys.",
+  "Tools3000 is free (open source, licence in repo), Windows build Tools3000-v1.7.25-Setup.exe (1.7.25, 53.1 MB, Windows 10/11 x64). Useful as a replacement for many small utilities (search, clipboard, screenshots, OCR, QuickLook). Needs Windows 10/11 x64, admin rights for setup; OCR/translation models download on first use (internet + disk); UI mostly Chinese (rely on README/icons/hotkeys); 1.7.25 is young; PRIVACY: clipboard/history are local — clear before sharing the PC; OCR is local per description."
+ ],
+ "eg": [
+  "Download Tools3000-v1.7.25-Setup.exe from GitHub releases (yuan278501381/Tools3000), install and launch Tools3000.",
+  "Open the search panel with its hotkey (see settings/README) and type a file name — check the instant NTFS index search; try a full-text query.",
+  "Enable clipboard history: copy several text snippets and paste the needed one from history (hotkey/panel).",
+  "Test QuickLook: select a file in Explorer and press Space (or the Tools3000 hotkey) for an instant preview.",
+  "Try capture: select a region, pin the image on top (pin) and check annotation/studio tools.",
+  "OCR/translate: press the hotkey on an image/text, wait for the model download (first time — internet) and check the recognised text/translation.",
+  "Set up SnapZones and optional Lua workflows; clear clipboard history; update via releases (UI may be Chinese — follow the README)."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "x86-64 (для офлайн-OCR/перевода — AVX2 рекомендуется)",
+  "ram": "300 МБ (рекомендуется 512 МБ; с моделями OCR — больше)",
+  "disk": "200 МБ + модели OCR/перевода (по загрузке)",
+  "extra": "Права администратора для установки; интернет для первой загрузки моделей; интерфейс преимущественно китайский; версия 1.7.25 молодая",
+  "cpuEn": "x86-64 (AVX2 recommended for offline OCR/translate)",
+  "ramEn": "300 MB (512 MB recommended; more with OCR models)",
+  "diskEn": "200 MB + OCR/translate models (as downloaded)",
+  "extraEn": "Admin rights for setup; internet for first model download; UI mostly Chinese; 1.7.25 is young"
+ },
+ "shot": {"action": "keep"}
+},
+"647": {
+ "s": "TTKMusicPlayer: музыкальный плеер на Qt (qmmp) в стиле популярного китайского плеера — локальная музыка, тексты песен, онлайн-источники, плагины",
+ "f": [
+  "TTKMusicPlayer (Greedysky/TTKMusicPlayer) — бесплатный музыкальный плеер с открытым кодом (GPL-3.0) для Windows (сборки для Win7+ и XP) и Linux: «TTKMusicPlayer imitates Kugou UI, the music player uses of qmmp core library based on Qt for windows and linux» — плеер на движке qmmp (Qt) с интерфейсом в духе Kugou: симпатичный скин, плейлисты, тексты песен и онлайн-поиск.",
+  "Возможности: воспроизведение локальных файлов (MP3/FLAC/APE/WAV/OGG/M4A и др. — по поддержке qmmp/плагинов), плейлисты и медиатека, отображение и поиск текстов песен (синхронизированные — по версии), обложки/альбомы, эквалайзер и звуковые эффекты (через плагины qmmp), онлайн-поиск и загрузка музыки с китайских музыкальных источников (по настройкам/версии — доступность источников зависит от сети), скины/темы, мини-режим, горячие клавиши и настройки вывода звука.",
+  "TTKMusicPlayer бесплатен (GPL-3.0), Windows-сборка TTKMusicPlayer-4.3.1.0-win7-mingw-x64.exe (4.3.1.0, 48,2 МБ, Windows 7/10/11 x64; есть XP-сборка x86 в релизах). Полезен тем, кто слушает локальную коллекцию музыки и любит «плеер в стиле Kugou» с текстами песен. Требует Windows 7+ x64, прав администратора для установки; интерфейс преимущественно китайский (английский — по README/настройкам); онлайн-функции требуют интернета и могут быть ограничены (китайские сервисы, региональные ограничения — проверяйте доступность); используйте только легальные источники музыки (при онлайн-загрузке соблюдайте авторские права); собирается из исходников при желании (Qt/MinGW — по README)."
+ ],
+ "g": [
+  "Скачайте TTKMusicPlayer-4.3.1.0-win7-mingw-x64.exe со страницы релизов GitHub (Greedysky/TTKMusicPlayer) и установите; запустите плеер.",
+  "Добавьте локальную музыку: перетащите файлы/папку в окно или укажите папку в настройках — сформируйте плейлист.",
+  "Включите воспроизведение; проверьте звук (выбор устройства вывода в настройках), громкость/эквалайзер и переключение треков клавишами.",
+  "Откройте окно «тексты песен» (lyrics): проверьте подгрузку текста/синхронизации; при желании задайте поиск текстов онлайн (нужен интернет).",
+  "Для онлайн-поиска введите название/исполнителя в поиске и проверьте, доступны ли источники в вашем регионе (китайские сервисы могут не работать без сети/доступа).",
+  "Настройте внешний вид (скин/тема), мини-режим, горячие клавиши и автозапуск в настройках; при проблемах с форматами проверьте плагины/декодеры.",
+  "Обновляйтесь через релизы; онлайн-источники нестабильны — основной сценарий: локальная коллекция; соблюдайте авторские права при загрузке музыки."
+ ],
+ "es": "TTKMusicPlayer: a Qt (qmmp) music player styled after a popular Chinese player — local music, lyrics, online sources, plugins",
+ "ef": [
+  "TTKMusicPlayer (Greedysky/TTKMusicPlayer) is a free open-source (GPL-3.0) music player for Windows (Win7+ and XP builds) and Linux: TTKMusicPlayer imitates Kugou UI, the music player uses of qmmp core library based on Qt for windows and linux — a Qt/qmmp-based player styled after Kugou: skins, playlists, lyrics and online search.",
+  "Features: local file playback (MP3/FLAC/APE/WAV/OGG/M4A per qmmp/plugins), playlists and library, lyrics display/search (synced per version), album art, equalizer and sound effects (via qmmp plugins), online search/download from Chinese music sources (per settings/version — availability depends on the network), skins/themes, mini mode, hotkeys and audio output settings.",
+  "TTKMusicPlayer is free (GPL-3.0), Windows build TTKMusicPlayer-4.3.1.0-win7-mingw-x64.exe (4.3.1.0, 48.2 MB, Windows 7/10/11 x64; XP x86 build in releases). Useful for local music collections with a Kugou-like player and lyrics. Needs Windows 7+ x64, admin rights for setup; UI mostly Chinese (English per README/settings); online features need internet and may be limited (Chinese services, regional blocks); use legal music sources only; can be built from source (Qt/MinGW per README)."
+ ],
+ "eg": [
+  "Download TTKMusicPlayer-4.3.1.0-win7-mingw-x64.exe from GitHub releases (Greedysky/TTKMusicPlayer), install and launch the player.",
+  "Add local music: drag files/folder into the window or set the folder in settings — build a playlist.",
+  "Start playback; check audio (output device in settings), volume/equalizer and track switching with keys.",
+  "Open the lyrics window: check text/sync loading; enable online lyrics search if desired (internet).",
+  "For online search type a title/artist and check source availability in your region (Chinese services may not work without network/access).",
+  "Tune appearance (skin/theme), mini mode, hotkeys and autostart in settings; on format issues check plugins/decoders.",
+  "Update via releases; online sources are unstable — the main scenario is local music; respect copyright when downloading."
+ ],
+ "spec": {
+  "os": "Windows 7 / 10 / 11 (x64; есть x86-сборка для XP); также Linux",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "150 МБ (рекомендуется 300 МБ)",
+  "disk": "150 МБ свободного места",
+  "extra": "Права администратора для установки; интерфейс преимущественно китайский; интернет для онлайн-поиска/текстов (онлайн-источники могут быть недоступны); соблюдение авторских прав",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "150 MB (300 MB recommended)",
+  "diskEn": "150 MB free space",
+  "extraEn": "Admin rights for setup; UI mostly Chinese; internet for online search/lyrics (sources may be unavailable); respect copyright"
+ },
+ "shot": {"action": "keep"}
+},
+"648": {
+ "s": "Libwdi (Zadig): установка драйверов WinUSB/libusbK/CDC для USB-устройств — сделать любое устройство доступным для libusb-приложений",
+ "f": [
+  "Libwdi (pbatard/libwdi) — бесплатная библиотека и утилита с открытым кодом для Windows: «Windows Driver Installer library for USB devices» — она устанавливает стандартные драйверы (WinUSB, libusbK, libusb-win32, USB Serial CDC) для произвольных USB-устройств, чтобы они были доступны приложениям через libusb, а не только через фирменный драйвер. В релизе к библиотеке прилагается Zadig — графическая утилита для установки драйверов в пару кликов.",
+  "Возможности: Zadig показывает список USB-устройств и их VID/PID, позволяет выбрать устройство, тип драйвера (WinUSB/libusbK/libusb-win32/USBSer CDC), установить/переустановить драйвер, создать файлы .inf/.cat для ручной установки, а также список уже установленных драйверов (некоторые — только через опции). Библиотека libwdi используется разработчиками (API) для встраивания установки драйверов в свои программы (SDF/DFU, Arduino/FPGA-отладчики, SDR, кастомные устройства и т.п.).",
+  "Libwdi/Zadig бесплатны (открытый код, GPL/LGPL — см. репозиторий), Windows-файл zadig-2.9.exe (Zadig 2.9, 5,09 МБ, portable, Windows 10/11 x64/x86; библиотека libwdi 1.5.1). Полезны разработчикам и продвинутым пользователям, которым нужно «переключить» устройство на WinUSB для работы с libusb-программами (SDR, прошивка, отладка). Требует прав администратора (установка драйвера) и понимания: драйвер ЗАМЕНЯЕТ текущий драйвер устройства — устройство перестанет работать с фирменным ПО, пока вы не откатите драйвер (Device Manager → Roll Back Driver); НЕ меняйте драйвер на системных устройствах (клавиатура/мышь/USB-контроллер/накопители с ОС) — можно потерять управление ПК; для устройства с интерфейсом HID/CDC может потребоваться отключить автопереустановку драйвера Windows (см. README); подписывание драйверов должно проходить штатно (Zadig создаёт подписанные файлы); интерфейс англоязычный."
+ ],
+ "g": [
+  "Скачайте zadig-2.9.exe со страницы релизов GitHub (pbatard/libwdi) и запустите от имени администратора (Options → List All Devices — если нужно показать все устройства).",
+  "В выпадающем списке выберите своё USB-устройство (проверьте VID/PID и имя; НЕ выбирайте системные устройства — клавиатуры/мыши/контроллеры).",
+  "В поле целевого драйвера (Target driver) выберите WinUSB (или libusbK/libusb-win32/USBSer CDC — что требует ваша программа) и нажмите Install Driver (Reinstall Driver при замене).",
+  "Дождитесь завершения (подпись/установка); при запросе подтвердите — Windows установит выбранный драйвер для устройства.",
+  "Проверьте устройство в Диспетчере устройств (оно должно отображаться с выбранным драйвером) и запустите вашу программу (SDR/отладчик/libуsb-приложение) — убедитесь, что она видит устройство.",
+  "Для отката: Диспетчер устройств → выберите устройство → Свойства → Драйвер → Откатить (или удалите устройство и подключите заново — Windows ставит штатный драйвер).",
+  "Не используйте на устройствах, нужных для загрузки/ввода; при проблемах читайте README libwdi (особенности Windows 10/11, драйверы HID/CDC); обновляйтесь через релизы."
+ ],
+ "es": "Libwdi (Zadig): install WinUSB/libusbK/CDC drivers for USB devices — make any device usable by libusb apps",
+ "ef": [
+  "Libwdi (pbatard/libwdi) is a free open-source library and tool for Windows: Windows Driver Installer library for USB devices — it installs standard drivers (WinUSB, libusbK, libusb-win32, USB Serial CDC) for arbitrary USB devices so that libusb applications can use them instead of a vendor driver. Releases bundle Zadig — a GUI to install drivers in a couple of clicks.",
+  "Features: Zadig lists USB devices with VID/PID, lets you choose a device and driver type (WinUSB/libusbK/libusb-win32/USBSer CDC), install/reinstall a driver, create .inf/.cat files for manual install, and shows installed drivers (some via options). Developers embed libwdi APIs into their apps (SDF/DFU, Arduino/FPGA debuggers, SDR, custom devices).",
+  "Libwdi/Zadig are free (open source, GPL/LGPL per repo), Windows file zadig-2.9.exe (Zadig 2.9, 5.09 MB, portable, Windows 10/11 x64/x86; libwdi 1.5.1). Useful for developers/power users switching a device to WinUSB for libusb programs (SDR, flashing, debugging). Needs admin rights and understanding: the driver REPLACES the current one — the device stops working with vendor software until you roll back (Device Manager → Roll Back Driver); NEVER change drivers of system devices (keyboard/mouse/USB controller/system disks) — you may lose control of the PC; for HID/CDC devices disable automatic driver reinstall (see README); English UI."
+ ],
+ "eg": [
+  "Download zadig-2.9.exe from GitHub releases (pbatard/libwdi) and run as administrator (Options → List All Devices if needed).",
+  "Pick your USB device in the list (check VID/PID and name; NEVER select system devices — keyboards/mice/controllers).",
+  "Choose the target driver (WinUSB or libusbK/libusb-win32/USBSer CDC as your app requires) and press Install Driver (Reinstall Driver when replacing).",
+  "Wait for signing/install to finish; confirm when prompted — Windows installs the chosen driver for the device.",
+  "Verify in Device Manager (the device shows with the chosen driver) and start your app (SDR/debugger/libusb program) — it should see the device.",
+  "To roll back: Device Manager → device → Properties → Driver → Roll Back (or uninstall the device and replug — Windows re-installs the stock driver).",
+  "Do not use on devices needed for boot/input; on problems read the libwdi README (Windows 10/11, HID/CDC specifics); update via releases."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64/x86)",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "32 МБ",
+  "disk": "20 МБ свободного места",
+  "extra": "Права администратора (установка драйвера); понимание, что драйвер заменяет текущий (нужен откат); не менять драйверы системных устройств; интерфейс англоязычный; интернет не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "32 MB",
+  "diskEn": "20 MB free space",
+  "extraEn": "Admin rights (driver install); understand the driver replaces the current one (rollback needed); never touch system devices; English UI; no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"649": {
+ "s": "jsmpeg-vnc: совместный доступ к экрану Windows через браузер — низкая задержка, высокий FPS, WebSocket/JS (устаревший, только для LAN)",
+ "f": [
+  "jsmpeg-vnc (phoboslab/jsmpeg-vnc) — бесплатный инструмент с открытым кодом (MIT): «A low latency, high framerate screen sharing server for Windows and client for browsers» — сервер для Windows, который транслирует изображение рабочего стола/экрана в любой браузер (клиент — на JavaScript/WebSocket без установки), с низкой задержкой и высоким FPS благодаря видеокодеке MPEG1/JS-декодеру jsmpeg.",
+  "Как работает: на Windows запускается сервер (jsmpeg-vnc.exe — в архиве релиза) с параметрами FPS, качеством, размером экрана/окна и портом WebSocket; браузер по ссылке http://IP:порт открывает веб-страницу с плеером и показывает экран в реальном времени. Режим «только просмотр» (просмотр экрана/демонстрация); передача ввода/управление мышью в этой версии не предусмотрены (или ограничены).",
+  "jsmpeg-vnc бесплатен (MIT), Windows-сборка jsmpeg-vnc-v0.2.zip (0.2, 9,32 МБ, Windows x86/x64 — сервер + веб-клиент; утилита старая, около 2015 г.; также macOS/Linux-сборки в репозитории). Полезен для быстрого «показать экран» коллеге в той же сети или просмотра состояния ПК через браузер телефона. ТРЕБУЕТСЯ ОСТОРОЖНОСТЬ: в версии 0.2 нет аутентификации — любой, кто знает адрес и порт, увидит ваш экран; НЕ открывайте порт в интернет, используйте только в доверенной локальной сети или за VPN/SSH-туннелем; Windows Firewall запрос — разрешайте только для частной сети; интерфейс/параметры — через командную строку (см. README); права администратора не требуются; совместимость со свежими Windows/браузерами не гарантируется (старый проект); для полноценного удалённого доступа с вводом/шифрованием используйте RDP/Airhand/rustdesk и др."
+ ],
+ "g": [
+  "Скачайте jsmpeg-vnc-v0.2.zip со страницы релизов GitHub (phoboslab/jsmpeg-vnc) и распакуйте; найдите jsmpeg-vnc.exe (и папку с веб-клиентом, если есть).",
+  "Запустите сервер из командной строки с параметрами (справка по параметрам — в README): например, jsmpeg-vnc.exe --fps 30 --port 8080 (точные флаги уточните в README).",
+  "При запросе брандмауэра разрешите доступ только для частной сети; убедитесь, что ПК и устройство просмотра в одной доверенной LAN.",
+  "Откройте в браузере адрес http://IP_вашего_ПК:порт (порт из запуска) — должна появиться страница с изображением экрана.",
+  "Оцените задержку/FPS; при необходимости измените FPS/качество/масштаб параметрами запуска и перезапустите сервер.",
+  "После окончания просмотра остановите сервер (Ctrl+C); не используйте на публичных сетях и не публикуйте порт в интернет — аутентификации нет.",
+  "Если на новых Windows/браузерах не работает — проект устаревший: для демонстрации экрана используйте штатные средства (Meet/Zoom/Teams), а для управления — RDP или специализированные инструменты; интернет не требуется (LAN)."
+ ],
+ "es": "jsmpeg-vnc: share a Windows screen through a browser — low latency, high FPS, WebSocket/JS (legacy, LAN only)",
+ "ef": [
+  "jsmpeg-vnc (phoboslab/jsmpeg-vnc) is a free open-source (MIT) tool: a low latency, high framerate screen sharing server for Windows and client for browsers — a Windows server streaming the desktop/screen to any browser (a JavaScript/WebSocket client, nothing to install) with low latency and high FPS thanks to MPEG1 video and the jsmpeg JS decoder.",
+  "How it works: start the server on Windows (jsmpeg-vnc.exe in the release archive) with FPS, quality, screen/window size and WebSocket port parameters; a browser opens http://IP:port and shows the screen in real time. View-only mode (screen viewing/demo); input/mouse control is not provided in this version (or is limited).",
+  "jsmpeg-vnc is free (MIT), Windows build jsmpeg-vnc-v0.2.zip (0.2, 9.32 MB, Windows x86/x64 — server + web client; old, around 2015; macOS/Linux builds in the repo). Useful for quickly showing a screen to a colleague on the same network or peeking at a PC from a phone browser. CAUTION: version 0.2 has NO authentication — anyone knowing the address:port sees your screen; NEVER expose it to the internet, use only in a trusted LAN or behind a VPN/SSH tunnel; allow the firewall for Private networks only; CLI parameters per README; no admin rights; compatibility with modern Windows/browsers is not guaranteed; for full remote control with input use RDP/Airhand/rustdesk."
+ ],
+ "eg": [
+  "Download jsmpeg-vnc-v0.2.zip from GitHub releases (phoboslab/jsmpeg-vnc) and unpack; find jsmpeg-vnc.exe (and the web client folder if present).",
+  "Start the server from the command line with parameters (see README): e.g. jsmpeg-vnc.exe --fps 30 --port 8080 (exact flags per README).",
+  "When the firewall prompts allow Private networks only; make sure the viewing device is on the same trusted LAN.",
+  "Open http://YOUR_PC_IP:port in a browser — the page with the screen image appears.",
+  "Judge latency/FPS; change FPS/quality/scale launch parameters and restart the server if needed.",
+  "Stop the server (Ctrl+C) after viewing; never use it on public networks or expose the port to the internet — there is no auth.",
+  "If it fails on modern Windows/browsers the project is legacy: use built-in screen sharing (Meet/Zoom/Teams) for demos and RDP or specialised tools for control; no internet needed (LAN)."
+ ],
+ "spec": {
+  "os": "Windows (x86/x64; проект старый ~2015 — совместимость с Windows 10/11 не гарантируется)",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "50 МБ (рекомендуется 128 МБ)",
+  "disk": "20 МБ свободного места",
+  "extra": "Доверенная локальная сеть (аутентификации нет — только LAN/VPN); разрешение в брандмауэре для частной сети; современный браузер; права администратора не требуются; интернет не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "50 MB (128 MB recommended)",
+  "diskEn": "20 MB free space",
+  "extraEn": "A trusted LAN (no authentication — LAN/VPN only); firewall allowance for Private network; a modern browser; no admin rights; no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"650": {
+ "s": "GlobalProtect-openconnect (GPConnect): открытый VPN-клиент для порталов Palo Alto GlobalProtect — SAML SSO, MFA, YubiKey, сертификаты, SOCKS5-режим",
+ "f": [
+  "GlobalProtect-openconnect (yuezk/GlobalProtect-openconnect, приложение GPConnect) — бесплатный VPN-клиент с открытым кодом (GPL-3.0) для Windows/macOS/Linux/BSD: «GlobalProtect VPN client for Windows, macOS, Linux, FreeBSD, and OpenBSD. Built in Rust with SAML SSO, MFA, YubiKey, client certificates, and local SOCKS5 proxy mode» — он подключается к корпоративным VPN-порталам Palo Alto Networks GlobalProtect (там, где официальный клиент неудобен или недоступен).",
+  "Возможности: авторизация через SAML SSO (вход в браузере, включая MFA/двухфакторку), аппаратные ключи YubiKey, клиентские сертификаты, сохранение профилей порталов (несколько подключений), выбор шлюзов/маршрутов (по настройкам портала), режим глобального туннеля (TUN) и режим локального SOCKS5-прокси (приложение поднимает прокси на localhost — трафик приложений пускается через него), графический интерфейс и CLI (gpconnect/gpservice), автопереподключение и логи.",
+  "GlobalProtect-openconnect бесплатен (GPL-3.0), Windows-сборка GPConnect_3.8.0_windows-x64-setup.exe (3.8.0, 23,6 МБ, Windows 10/11 x64). Полезен сотрудникам организаций, использующих GlobalProtect, и системным администраторам: открытый код, SSO/MFA, скриптовая автоматизация. Требует адрес портала GlobalProtect и учётные данные вашей организации (действующий аккаунт VPN), интернет, права администратора для установки/службы/сетевого адаптера (TUN-режим); в SOCKS5-режиме ADMIN не требуется, но приложения нужно настроить на прокси; проект неофициальный (не связан с Palo Alto Networks) — соблюдайте политику организации и условия использования сервиса; НЕ используйте для обхода корпоративных правил; при сертификатах со стороны портала проверяйте их (не отключайте проверку без необходимости); обновляйтесь через релизы (порталы обновляются)."
+ ],
+ "g": [
+  "Скачайте GPConnect_3.8.0_windows-x64-setup.exe со страницы релизов GitHub (yuezk/GlobalProtect-openconnect) и установите (права администратора); запустите GPConnect.",
+  "Создайте профиль: укажите имя, адрес портала GlobalProtect (например, vpn.company.com), при необходимости — метод входа (SAML SSO/сертификат) и параметры (шлюз/маршруты — опционально).",
+  "Нажмите Connect: откроется окно браузера для SSO-входа (логин/пароль/MFA или YubiKey) — подтвердите вход; вернитесь в GPConnect и дождитесь статуса Connected.",
+  "Проверьте подключение: индикатор VPN активен (TUN-режим), проверьте локальные ресурсы/сайт; при сбоях смотрите логи (доступ к логам — в окне/настройках).",
+  "Для режима SOCKS5: включите Local Proxy (порт прокси — в настройках) и укажите его в приложениях (браузер/терминал) — удобно, когда не нужен системный туннель.",
+  "Настройте автопереподключение/автозапуск и профили при необходимости; при истечении сессии переподключитесь (MFA).",
+  "Отключайтесь по завершении работы (Disconnect); обновляйтесь через релизы; соблюдайте политику организации; не отключайте проверку сертификатов без причины."
+ ],
+ "es": "GlobalProtect-openconnect (GPConnect): an open VPN client for Palo Alto GlobalProtect portals — SAML SSO, MFA, YubiKey, certificates, SOCKS5 mode",
+ "ef": [
+  "GlobalProtect-openconnect (yuezk/GlobalProtect-openconnect, the GPConnect app) is a free open-source (GPL-3.0) VPN client for Windows/macOS/Linux/BSD: a GlobalProtect VPN client for Windows, macOS, Linux, FreeBSD, and OpenBSD. Built in Rust with SAML SSO, MFA, YubiKey, client certificates, and local SOCKS5 proxy mode — it connects to corporate Palo Alto Networks GlobalProtect VPN portals where the official client is inconvenient or unavailable.",
+  "Features: SAML SSO login (browser, including MFA), YubiKey hardware keys, client certificates, saved portal profiles, gateway/route choice per portal settings, global tunnel (TUN) mode and a local SOCKS5 proxy mode (an app proxy on localhost that applications can use), a GUI and a CLI (gpconnect/gpservice), auto-reconnect and logs.",
+  "It is free (GPL-3.0), Windows build GPConnect_3.8.0_windows-x64-setup.exe (3.8.0, 23.6 MB, Windows 10/11 x64). Useful for employees of organisations using GlobalProtect and sysadmins: open code, SSO/MFA, scripting. Needs your portal address and organisation credentials, internet, admin rights for setup/service/TUN adapter (SOCKS5 mode needs no admin but apps must use the proxy); unofficial (not affiliated with Palo Alto Networks) — follow your organisation policy and terms; never use to bypass corporate rules; verify portal certificates; update via releases."
+ ],
+ "eg": [
+  "Download GPConnect_3.8.0_windows-x64-setup.exe from GitHub releases (yuezk/GlobalProtect-openconnect), install (admin rights) and launch GPConnect.",
+  "Create a profile: name, GlobalProtect portal address (e.g. vpn.company.com), login method (SAML SSO/certificate) and optional gateway/route settings.",
+  "Press Connect: a browser window opens for SSO (login/password/MFA or YubiKey) — confirm; return to GPConnect and wait for Connected.",
+  "Verify: VPN indicator is active (TUN), check local resources/site; on failure check logs (in the UI/settings).",
+  "For SOCKS5 mode enable Local Proxy (port in settings) and point apps (browser/terminal) at it — handy without a system tunnel.",
+  "Set up auto-reconnect/autostart and profiles if needed; on session expiry reconnect (MFA).",
+  "Disconnect when done; update via releases; follow organisation policy; do not disable certificate checks without reason."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также macOS/Linux/BSD)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "100 МБ (рекомендуется 256 МБ)",
+  "disk": "80 МБ свободного места",
+  "extra": "Адрес портала GlobalProtect и учётные данные организации (SAML SSO/MFA или сертификат); интернет; права администратора для установки/службы/TUN-адаптера; проект неофициальный — соблюдайте политику организации",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "100 MB (256 MB recommended)",
+  "diskEn": "80 MB free space",
+  "extraEn": "GlobalProtect portal address and organisation credentials (SAML SSO/MFA or certificate); internet; admin rights for setup/service/TUN adapter; unofficial project — follow organisation policy"
+ },
+ "shot": {"action": "keep"}
+},
+"651": {
+ "s": "Eclipse Paho MQTT C: клиентская библиотека MQTT на C для Windows/Linux/macOS — DLL, заголовки и консольные примеры pub/sub для разработчиков",
+ "f": [
+  "Paho.mqtt.c (eclipse-paho/paho.mqtt.c) — бесплатная клиентская библиотека MQTT с открытым кодом (Eclipse Public License 2.0): «An Eclipse Paho C client library for MQTT for Windows, Linux and MacOS» — официальная C-реализация клиента протокола MQTT от Eclipse Paho: подключение к MQTT-брокерам (Mosquitto, EMQX, HiveMQ и др.), публикация и подписка на топики, QoS 0/1/2, работа с TLS/SSL и WebSocket (по сборке).",
+  "Что в архиве: заголовки (.h), импорт-библиотеки и DLL (paho-mqtt3c/a, включая SSL-варианты — по сборке), а также готовые консольные примеры: paho_c_pub (публикация), paho_c_sub (подписка), paho_c_pubasync/paho_c_subasync (асинхронные версии) — их можно сразу запустить для проверки связи с брокером. Библиотека используется для встраивания MQTT в C/C++ приложения (IoT-устройства, промышленные шлюзы, телеметрия, логистика) и для обучения протоколу.",
+  "Paho.mqtt.c бесплатна (EPL-2.0), Windows-сборка eclipse-paho-mqtt-c-win64-1.3.17.zip (1.3.17, 1,35 МБ, Windows x64; есть win32-сборка в релизах; также Linux/macOS). Это НЕ программа с интерфейсом для обычных пользователей, а компонент для разработчиков: требует компилятора/среды (Visual Studio/MinGW) или использования DLL из готовых примеров, понимания MQTT (брокер, топики, клиентский ID), доступа к брокеру (локальный Mosquitto или удалённый) и сети; права администратора не требуются (кроме установки в системные папки); для TLS нужны сертификаты/настройка; документация и примеры в репозитории (doxygen/README)."
+ ],
+ "g": [
+  "Скачайте eclipse-paho-mqtt-c-win64-1.3.17.zip со страницы релизов GitHub (eclipse-paho/paho.mqtt.c) и распакуйте; изучите содержимое (bin/lib/include — dll, .lib, заголовки, примеры).",
+  "Подготовьте брокер MQTT для теста: установите Mosquitto (или используйте тестовый брокер); запустите его локально на порту 1883 (по умолчанию).",
+  "Проверьте примеры из bin: запустите paho_c_sub -h localhost -t test/topic (подписка на топик) в одном окне терминала.",
+  "Во втором окне запустите публикацию: paho_c_pub -h localhost -t test/topic -m \"hello\" — в окне подписчика должно появиться сообщение.",
+  "Для использования в проекте: добавьте include-пути к .h, слинкуйте библиотеку (.lib/DLL) в вашем C/C++ проекте (Visual Studio: Properties → Linker → Input) и используйте API (MQTTClient_create/connect/publish/subscribe — см. примеры).",
+  "Настройте QoS (0/1/2), retain, логин/пароль, TLS (MQTTClient_SSLOptions) по задачам; при подключении к удалённому брокеру проверяйте порт/файрвол.",
+  "Ошибки диагностируйте по кодам возврата (см. документацию); обновляйтесь через релизы; примеры асинхронного API — paho_c_pubasync/paho_c_subasync."
+ ],
+ "es": "Eclipse Paho MQTT C: an MQTT client library in C for Windows/Linux/macOS — DLLs, headers and console pub/sub samples for developers",
+ "ef": [
+  "Paho.mqtt.c (eclipse-paho/paho.mqtt.c) is a free open-source (Eclipse Public License 2.0) MQTT client library: an Eclipse Paho C client library for MQTT for Windows, Linux and MacOS — the official C MQTT client from Eclipse Paho: connect to MQTT brokers (Mosquitto, EMQX, HiveMQ etc.), publish/subscribe to topics, QoS 0/1/2, TLS/SSL and WebSocket per build.",
+  "Archive contents: headers (.h), import libraries and DLLs (paho-mqtt3c/a incl. SSL variants per build) plus ready console samples: paho_c_pub (publish), paho_c_sub (subscribe), async versions — runnable right away to test a broker. Used to embed MQTT into C/C++ apps (IoT devices, industrial gateways, telemetry) and to learn the protocol.",
+  "Paho.mqtt.c is free (EPL-2.0), Windows build eclipse-paho-mqtt-c-win64-1.3.17.zip (1.3.17, 1.35 MB, Windows x64; win32 build in releases; Linux/macOS too). It is NOT an end-user GUI app but a developer component: needs a compiler/IDE (Visual Studio/MinGW) or the bundled DLL samples, MQTT knowledge (broker, topics, client ID), a broker (local Mosquitto or remote) and network; no admin rights (except system folders); TLS needs certificates; docs and examples in the repo."
+ ],
+ "eg": [
+  "Download eclipse-paho-mqtt-c-win64-1.3.17.zip from GitHub releases (eclipse-paho/paho.mqtt.c) and unpack; explore the layout (bin/lib/include — DLLs, .lib, headers, samples).",
+  "Prepare an MQTT broker for testing: install Mosquitto (or use a test broker) and run it locally on port 1883 (default).",
+  "Test the samples from bin: run paho_c_sub -h localhost -t test/topic (subscribe) in one terminal.",
+  "In a second terminal publish: paho_c_pub -h localhost -t test/topic -m \"hello\" — the subscriber window should print the message.",
+  "To use in your project: add include paths to the .h files, link the library (.lib/DLL) in your C/C++ project (Visual Studio: Properties → Linker → Input) and call the API (MQTTClient_create/connect/publish/subscribe — see samples).",
+  "Configure QoS (0/1/2), retain, login/password, TLS (MQTTClient_SSLOptions); check port/firewall for remote brokers.",
+  "Diagnose errors by return codes (see docs); update via releases; async API samples: paho_c_pubasync/paho_c_subasync."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64/x86; также Linux/macOS)",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "16 МБ",
+  "disk": "20 МБ свободного места",
+  "extra": "Компилятор/среда разработки (Visual Studio/MinGW) для своих программ; брокер MQTT (Mosquitto и др.) и сеть до него; права администратора не требуются; документация в репозитории",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "16 MB",
+  "diskEn": "20 MB free space",
+  "extraEn": "A compiler/IDE (Visual Studio/MinGW) for your own apps; an MQTT broker (Mosquitto etc.) and network to it; no admin rights; docs in the repo"
+ },
+ "shot": {"action": "keep"}
+},
+"652": {
+ "s": "Intelligent Terminal: экспериментальный форк Windows Terminal от Microsoft со встроенной интеграцией ИИ-агентов — в релизе только шаблоны групповых политик (ADMX)",
+ "f": [
+  "Intelligent Terminal (microsoft/intelligent-terminal) — экспериментальный проект Microsoft с открытым кодом: «A fork of Windows Terminal with native agent integration, right in your command line» — форк терминала Windows Terminal, в который встроена нативная интеграция с ИИ-агентами прямо в командной строке (агент понимает контекст терминала, может помогать с командами/ошибками — по описанию проекта).",
+  "ВАЖНО о файле: в карточке указан архив GroupPolicyTemplates_0.3.3491.0.zip (3,21 КБ) — это НЕ сама программа, а только шаблоны групповых политик (ADMX/ADML) для настройки Intelligent Terminal в домене Active Directory (администраторы задают политики через редактор групповых политик). Само приложение (предварительная сборка) устанавливается отдельно — через Microsoft Store/MSIX-пакет или сборку из исходников (см. README репозитория); проект находится в статусе экспериментального предварительного просмотра (preview) и может быть нестабильным.",
+  "Intelligent Terminal распространяется бесплатно (открытый код, лицензия MIT — см. репозиторий; архив политик 0.3.3491, 3,21 КБ). Полезен системным администраторам, которые разворачивают предпросмотр терминала с политиками, и разработчикам, интересующимся интеграцией ИИ-агентов в терминал. Требует Windows 11 (Windows Terminal требуется компонент App Installer/MSIX; для Store-версии — учётная запись Microsoft/Store, права администратора для установки политик), агенту нужны настройки/ключи (по документации); для офисных ПК — только после тестирования (предпросмотр, возможны баги/изменения API); источники: репозиторий microsoft/intelligent-terminal и документация Microsoft (Windows Terminal)."
+ ],
+ "g": [
+  "Откройте страницу репозитория microsoft/intelligent-terminal и README: прочитайте, как установить приложение Intelligent Terminal (Microsoft Store/MSIX/сборка) — архив политик сам по себе терминал не устанавливает.",
+  "Установите приложение способом из README (на тестовом ПК с Windows 11); запустите терминал и убедитесь, что он работает как Windows Terminal.",
+  "Проверьте функции агента (по документации/интерфейсу): вызов ИИ-агента в командной строке, контекстная помощь; при необходимости укажите настройки/ключи (как описано в README).",
+  "Для домена: скачайте GroupPolicyTemplates_0.3.3491.0.zip со страницы релизов GitHub (microsoft/intelligent-terminal), распакуйте; скопируйте .admx в папку PolicyDefinitions центрального хранилища (\\\\domain\\SYSVOL\\domain\\Policies\\PolicyDefinitions) и .adml — в подпапку языка (en-US).",
+  "Откройте «Управление групповыми политиками» (gpmc.msc) → создайте/измените GPO → Administrative Templates → добавьте категорию Intelligent Terminal (политики появятся после копирования).",
+  "Настройте нужные политики терминала, примените GPO (gpupdate /force) и проверьте на целевом ПК (gpresult /h) — параметры терминала должны примениться.",
+  "Тестируйте предпросмотр на пилотной группе (возможны нестабильность/изменения); для отката удалите GPO и приложение; обновляйтесь через релизы/README."
+ ],
+ "es": "Intelligent Terminal: an experimental Microsoft fork of Windows Terminal with native AI agent integration — the release holds group policy templates (ADMX) only",
+ "ef": [
+  "Intelligent Terminal (microsoft/intelligent-terminal) is an experimental Microsoft open-source project: a fork of Windows Terminal with native agent integration, right in your command line — a Windows Terminal fork with built-in AI agent integration in the command line (the agent understands terminal context and helps with commands/errors per the project description).",
+  "IMPORTANT about the file: the card lists GroupPolicyTemplates_0.3.3491.0.zip (3.21 KB) — that is NOT the app, only group policy templates (ADMX/ADML) to configure Intelligent Terminal in an Active Directory domain (admins set policies in Group Policy Management). The app (preview build) is installed separately — via Microsoft Store/MSIX or a source build (see the repo README); the project is an experimental preview and may be unstable.",
+  "Intelligent Terminal is free (open source, MIT licence per repo; policy archive 0.3.3491, 3.21 KB). Useful for sysadmins deploying the terminal preview with policies and developers curious about agent integration in a terminal. Requires Windows 11 (Windows Terminal needs App Installer/MSIX; Store version needs a Microsoft account/Store, admin rights to deploy policies); the agent needs settings/keys per docs; for office PCs — only after testing (preview, possible bugs/API changes); sources: microsoft/intelligent-terminal repo and Microsoft Windows Terminal docs."
+ ],
+ "eg": [
+  "Open the microsoft/intelligent-terminal repo and README: learn how to install the Intelligent Terminal app (Microsoft Store/MSIX/source build) — the policy archive itself does not install the terminal.",
+  "Install the app as described in the README (on a Windows 11 test PC); launch the terminal and check it works like Windows Terminal.",
+  "Check the agent features (per docs/UI): calling the AI agent in the command line, contextual help; enter settings/keys if needed (as the README says).",
+  "For a domain: download GroupPolicyTemplates_0.3.3491.0.zip from GitHub releases (microsoft/intelligent-terminal), unpack; copy .admx to the central store (\\\\domain\\SYSVOL\\domain\\Policies\\PolicyDefinitions) and .adml to the language subfolder (en-US).",
+  "Open Group Policy Management (gpmc.msc) → edit a GPO → Administrative Templates → add the Intelligent Terminal category (policies appear after copying).",
+  "Configure the terminal policies, apply the GPO (gpupdate /force) and verify on a target PC (gpresult /h) — the terminal settings apply.",
+  "Test the preview on a pilot group (instability/API changes possible); to roll back remove the GPO and the app; update via releases/README."
+ ],
+ "spec": {
+  "os": "Windows 11 (для приложения; архив политик — для доменов Active Directory)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ (для политик); приложение — как Windows Terminal",
+  "disk": "10 КБ (архив политик); приложение — по способу установки",
+  "extra": "В архиве ТОЛЬКО шаблоны групповых политик (ADMX/ADML); само приложение ставится отдельно (Store/MSIX/сборка — см. README); права администратора для политик; экспериментальный предпросмотр",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB (policies); the app — like Windows Terminal",
+  "diskEn": "10 KB (policy archive); app per install method",
+  "extraEn": "The archive holds ONLY group policy templates (ADMX/ADML); install the app separately (Store/MSIX/build per README); admin rights for policies; experimental preview"
+ },
+ "shot": {"action": "keep"}
+},
+"653": {
+ "s": "Hyperbox: быстрый почтовый клиент на Rust — IMAP/SMTP, локальное хранение, современный минималистичный интерфейс (ранняя версия)",
+ "f": [
+  "Hyperbox (daedlock/hyperbox) — бесплатный почтовый клиент с открытым кодом (на Rust) для Windows/macOS/Linux: «Hyper fast email client for the modern human, written in Rust» — лёгкий быстрый клиент электронной почты с локальным хранением почты и современным минималистичным интерфейсом; проект молодой и активно развивается.",
+  "Возможности: настройка почтовых аккаунтов по IMAP/SMTP (с SSL/TLS, пароль приложения для Gmail/Яндекс и др. — по настройкам), список папок и писем, чтение писем (HTML/текст — по версии), написание и отправка (черновики/ответы/пересылка — по возможностям версии), поиск по локальной базе, вложения, а также локальное хранилище (почта скачивается на диск — быстрый поиск и работа). Набор функций меняется от версии к версии — актуальный список в README/релизах.",
+  "Hyperbox бесплатен (открытый код, лицензия в репозитории), Windows-сборка Hyperbox-0.1.82-windows-x86_64-Setup.exe (0.1.82, 84,5 МБ, Windows 10/11 x64). Полезен тем, кто хочет лёгкий почтовый клиент с локальной базой (альтернатива Thunderbird) и готов мириться с ранним статусом. Требует почтовый аккаунт с IMAP/SMTP (для Gmail — пароль приложения и включённый IMAP), интернет; права администратора для установки; ВАЖНО: версия 0.1.x — самая ранняя: возможны недочёты, часть функций может отсутствовать, формат локальной базы может меняться — НЕ используйте как единственное хранилище важной почты без резервных копий (на сервере IMAP почта остаётся); проверяйте, что письма действительно отправляются; для Gmail/корпоративных ящиков не отключайте проверку сертификатов; обновляйтесь через релизы."
+ ],
+ "g": [
+  "Скачайте Hyperbox-0.1.82-windows-x86_64-Setup.exe со страницы релизов GitHub (daedlock/hyperbox) и установите; запустите Hyperbox.",
+  "Добавьте почтовый аккаунт: введите email и пароль (для Gmail/яндекса — пароль приложения: включите 2FA и создайте app-password; IMAP должен быть включён в настройках почты).",
+  "Проверьте настройки серверов IMAP/SMTP (адрес, порт 993/465/587, SSL/TLS) — при необходимости введите вручную по инструкции провайдера; сохраните аккаунт.",
+  "Дождитесь синхронизации: папки/входящие должны загрузиться в локальное хранилище; проверьте чтение и поиск по письмам.",
+  "Напишите тестовое письмо себе: потренируйтесь с ответом/пересылкой/вложением — убедитесь, что письмо уходит и приходит (проверьте папку «Отправленные» и на веб-почте).",
+  "Не удаляйте важную почту на сервере, пока не убедитесь в стабильности; делайте резервные копии (данные хранятся локально — найдите папку данных в настройках/README).",
+  "Обновляйтесь через релизы (0.1.x — ранняя версия, функции добавляются); при проблемах входа проверяйте пароли приложений/IMAP и логи."
+ ],
+ "es": "Hyperbox: a fast Rust email client — IMAP/SMTP, local storage, a modern minimal UI (early version)",
+ "ef": [
+  "Hyperbox (daedlock/hyperbox) is a free open-source (Rust) email client for Windows/macOS/Linux: a hyper fast email client for the modern human, written in Rust — a light fast mail client with local mail storage and a modern minimal UI; an active young project.",
+  "Features: IMAP/SMTP account setup (SSL/TLS, app passwords for Gmail/Yandex etc. per settings), folder and message lists, reading (HTML/text per version), compose/send (drafts/reply/forward per version), local search over the local database, attachments and local storage (mail is downloaded to disk for fast search). The feature set changes per release — see README/releases.",
+  "Hyperbox is free (open source, licence in repo), Windows build Hyperbox-0.1.82-windows-x86_64-Setup.exe (0.1.82, 84.5 MB, Windows 10/11 x64). Useful as a light mail client with a local database (a Thunderbird alternative) if you accept its early status. Needs an IMAP/SMTP account (Gmail — app password and IMAP enabled), internet; admin rights for setup; IMPORTANT: 0.1.x is very early — bugs possible, some features may be missing, local DB format may change — do not rely on it as the only copy of important mail (IMAP keeps mail on the server); verify messages actually send; do not disable certificate checks; update via releases."
+ ],
+ "eg": [
+  "Download Hyperbox-0.1.82-windows-x86_64-Setup.exe from GitHub releases (daedlock/hyperbox), install and launch Hyperbox.",
+  "Add an account: email and password (for Gmail/Yandex — an app password: enable 2FA and create one; IMAP must be enabled in your mail settings).",
+  "Check IMAP/SMTP server settings (host, ports 993/465/587, SSL/TLS) — enter manually per your provider if needed; save.",
+  "Wait for sync: folders/inbox should load into local storage; test reading and search.",
+  "Send a test mail to yourself: try reply/forward/attachment — verify it sends and arrives (check Sent and webmail).",
+  "Do not delete important mail on the server until you trust it; keep backups (local data folder — found in settings/README).",
+  "Update via releases (0.1.x is early); on login failures check app passwords/IMAP and logs."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также macOS/Linux)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "200 МБ (рекомендуется 512 МБ)",
+  "disk": "200 МБ + место под локальную почту",
+  "extra": "Почтовый аккаунт с IMAP/SMTP (для Gmail — пароль приложения и IMAP); интернет; права администратора для установки; ранняя версия 0.1.x — нужны резервные копии",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "200 MB (512 MB recommended)",
+  "diskEn": "200 MB + local mail space",
+  "extraEn": "An IMAP/SMTP account (Gmail — app password and IMAP); internet; admin rights for setup; early 0.1.x — backups needed"
+ },
+ "shot": {"action": "keep"}
+},
+"654": {
+ "s": "Address: генератор реалистичных адресов и тестовых профилей для 27 стран из открытых данных — мультиязычный вывод, IP-nearby, карты, API",
+ "f": [
+  "Address (daimon3332/address) — бесплатный инструмент с открытым кодом (self-hosted): «A self-hosted address and synthetic test-profile generator for 27 countries and regions, built from real open-data streets, administrative areas, coordinates, and postcodes. Supports multilingual output, IP-nearby generation, map previews, and API access» — генератор синтетических адресов и тестовых профилей для 27 стран/регионов на основе реальных открытых данных: улицы, административные районы, координаты, почтовые индексы.",
+  "Возможности: генерация реалистичных адресов (страна → регион → город → улица → дом → индекс), синтетические тестовые профили (имя/фамилия/телефон/дата рождения — по версии), мультиязычный вывод (названия на местном языке/латинице), режим «рядом с IP» (генерация адреса вблизи геолокации IP), предпросмотр на карте, а также API-доступ (REST — по README) и веб-интерфейс; данные — из открытых источников (OpenStreetMap/GeoNames и т.п.).",
+  "Address бесплатен (открытый код, лицензия в репозитории), Windows-архив address-v2.6.1.zip (2.6.1, 14,5 МБ, Windows x64 — серверное приложение/бинарник с веб-интерфейсом; запуск и порт — по README; также Linux/macOS/Docker). Полезен разработчикам и тестировщикам: наполнение тестовых баз реалистичными адресами для QA, проверки форм/валидаторов, демо-данные — без использования персональных данных реальных людей. Требует запуск локально/на сервере, открытый порт (по README) и, для карт, интернет; права администратора не требуются; ЭТИКА И ЗАКОН: данные синтетические (не крадите и не используйте реальные персональные данные) — НЕ применяйте для регистрации на чужих сервисах, обхода KYC, мошенничества или подделки личности: это незаконно; используйте только для тестов/разработки/обучения; точность и покрытие данных зависят от открытых источников (проверяйте результат)."
+ ],
+ "g": [
+  "Скачайте address-v2.6.1.zip со страницы релизов GitHub (daimon3332/address) и распакуйте; изучите README (запуск сервера, порт, параметры).",
+  "Запустите приложение из терминала (бинарник/скрипт по README); проверьте в консоли адрес веб-интерфейса (обычно http://localhost:порт).",
+  "Откройте веб-интерфейс в браузере: выберите страну из 27 поддерживаемых, язык вывода (местный/латиница) и при необходимости режим «рядом с IP».",
+  "Сгенерируйте адрес/профиль: проверьте поля (регион, город, улица, дом, индекс, координаты) и предпросмотр на карте.",
+  "Для пакетной генерации используйте API (curl/Postman): отправьте запрос к эндпоинту по документации README и сохраните JSON с тестовыми данными для QA.",
+  "Настройте объём/формат вывода (JSON/CSV — по версии) и импортируйте в тестовую базу через ваш скрипт; убедитесь, что данные не пересекаются с реальными людьми.",
+  "Используйте только для тестирования/разработки (не для регистрации/мошенничества); обновляйтесь через релизы (открытые данные и страны расширяются)."
+ ],
+ "es": "Address: a generator of realistic addresses and synthetic test profiles for 27 countries from open data — multilingual output, IP-nearby, maps, API",
+ "ef": [
+  "Address (daimon3332/address) is a free open-source (self-hosted) tool: a self-hosted address and synthetic test-profile generator for 27 countries and regions, built from real open-data streets, administrative areas, coordinates, and postcodes. Supports multilingual output, IP-nearby generation, map previews, and API access — synthetic addresses/test profiles for 27 countries/regions from real open data: streets, administrative areas, coordinates, postcodes.",
+  "Features: realistic address generation (country → region → city → street → building → postcode), synthetic test profiles (name/phone/date of birth per version), multilingual output, an «IP-nearby» mode (an address near the IP geolocation), map preview and API access (REST per README) plus a web UI; data from open sources (OpenStreetMap/GeoNames etc.).",
+  "Address is free (open source, licence in repo), Windows archive address-v2.6.1.zip (2.6.1, 14.5 MB, Windows x64 — a server app/binary with a web UI; run/port per README; Linux/macOS/Docker too). Useful for developers/testers seeding test databases with realistic addresses for QA, form/validator checks, demo data — without real people's personal data. Needs a local/server run, an open port (per README) and internet for maps; no admin rights; ETHICS AND LAW: the data is synthetic — NEVER use it to register on third-party services, bypass KYC, commit fraud or impersonate: that is illegal; use for testing/development/training only; accuracy depends on open sources."
+ ],
+ "eg": [
+  "Download address-v2.6.1.zip from GitHub releases (daimon3332/address) and unpack; read the README (server run, port, options).",
+  "Start the app from a terminal (binary/script per README); note the web UI address printed in the console (usually http://localhost:port).",
+  "Open the web UI: pick a country out of the 27 supported, the output language (local/Latin) and optionally the IP-nearby mode.",
+  "Generate an address/profile: check fields (region, city, street, building, postcode, coordinates) and the map preview.",
+  "For batch generation use the API (curl/Postman): call the endpoint per README and save the JSON test data for QA.",
+  "Set volume/output format (JSON/CSV per version) and import into the test DB with your script; make sure the data does not collide with real people.",
+  "Use for testing/development only (never for registration/fraud); update via releases (open data and countries grow)."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также Linux/macOS/Docker)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "200 МБ (рекомендуется 512 МБ)",
+  "disk": "100 МБ + данные",
+  "extra": "Локальный запуск/сервер и открытый порт (по README); интернет для карт; права администратора не требуются; только тестовые/синтетические данные — не для мошенничества/KYC",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "200 MB (512 MB recommended)",
+  "diskEn": "100 MB + data",
+  "extraEn": "Local/server run and an open port (per README); internet for maps; no admin rights; synthetic test data only — never for fraud/KYC"
+ },
+ "shot": {"action": "keep"}
+},
+"655": {
+ "s": "OneGet (PackageManagement): устаревший менеджер пакетов Windows от Microsoft — история проекта и чем его заменить (winget/PowerShellGet)",
+ "f": [
+  "Oneget (OneGet/oneget) — исторический менеджер пакетов Windows с открытым кодом (MIT) от Microsoft: «PackageManagement (aka OneGet) is a package manager for Windows» — OneGet (позже PackageManagement) задумывался как единый интерфейс управления программами для Windows: PowerShell-командлеты (Find-Package, Install-Package, Get-Package, Uninstall-Package) с «провайдерами» пакетов (Chocolatey, NuGet, PowerShellGet, MSI и др.).",
+  "Статус и важное: проект УСТАРЕЛ и не развивается — последний релиз 1.4 (PackageManagement.zip, 1,21 МБ, 2015 г.); модуль PackageManagement встроен в Windows PowerShell 5.1 (поставляется с Windows 10/11) и используется в связке с PowerShellGet для модулей PowerShell, но как «магазин программ» OneGet заменён современным winget (Windows Package Manager) и Microsoft Store. Этот zip — старый релиз модуля (исходники/модуль 2015 г.), а не графическое приложение; для установки программ на Windows 10/11 используйте winget (команды winget install/search), Chocolatey или официальные установщики.",
+  "OneGet бесплатен (MIT), файл PackageManagement.zip (1.4, 1,21 МБ, модуль PowerShell). Полезен для изучения истории пакетных менеджеров Windows/разработки провайдеров (OneGet API) и в учебных целях. Требует PowerShell (Windows PowerShell 5.1 уже содержит актуальную версию PackageManagement — отдельная установка не нужна; модуль можно импортировать: Import-Module PackageManagement); права администратора — для установки пакетов в системные расположения; интернет — для провайдеров/репозиториев; НЕ рекомендуется для практического управления программами: репозитории Chocolatey/PowerShellGet через старый модуль могут работать нестабильно, а для обычной установки ПО используйте winget/Store; при установке из интернета проверяйте источник пакетов (риск подмены/вредоносных пакетов)."
+ ],
+ "g": [
+  "Поймите статус: OneGet/PackageManagement — устаревший проект; в Windows PowerShell 5.1 модуль PackageManagement уже встроен, отдельно ставить этот релиз 2015 года не нужно.",
+  "Для просмотра возможностей откройте PowerShell и выполните Get-Module -ListAvailable PackageManagement и Get-Command -Module PackageManagement (список командлетов Find-Package, Install-Package и др.).",
+  "Если хотите установить именно старый модуль из архива (учебная цель): скачайте PackageManagement.zip со страницы релизов GitHub (OneGet/oneget), распакуйте в папку и импортируйте модуль: Import-Module путь\\PackageManagement.psd1 (для системной установки — скопировать в папку модулей PowerShell, права администратора).",
+  "Посмотрите провайдеры: Get-PackageProvider -ListAvailable и Find-Package -ProviderName Chocolatey/NuGet/PowerShellGet -Name <пакет> (провайдеры требуют интернет; для Chocolatey — установленный шоколад/провайдер).",
+  "Для реальных задач установки ПО используйте современные средства: winget search <имя> / winget install <id>, Microsoft Store или официальные установщики; для модулей PowerShell — Install-Module (PowerShellGet).",
+  "Не выполняйте установку пакетов через устаревший OneGet на рабочих машинах (нестабильность/безопасность); проверяйте источники пакетов.",
+  "Для разработчиков провайдеров изучите документацию OneGet API в репозитории (историческая справка); обновления проекта не ожидаются."
+ ],
+ "es": "OneGet (PackageManagement): Microsoft's legacy Windows package manager — project history and what to use instead (winget/PowerShellGet)",
+ "ef": [
+  "Oneget (OneGet/oneget) is a historical Microsoft open-source (MIT) Windows package manager: PackageManagement (aka OneGet) is a package manager for Windows — OneGet (later PackageManagement) aimed at a unified package interface for Windows: PowerShell cmdlets (Find-Package, Install-Package, Get-Package, Uninstall-Package) with package «providers» (Chocolatey, NuGet, PowerShellGet, MSI etc.).",
+  "Status and note: the project is DEPRECATED — the last release is 1.4 (PackageManagement.zip, 1.21 MB, 2015); the PackageManagement module is built into Windows PowerShell 5.1 (shipped with Windows 10/11) and used with PowerShellGet for PowerShell modules, but as an app store OneGet was superseded by winget (Windows Package Manager) and Microsoft Store. This zip is an old module release (2015), not a GUI app; use winget (winget install/search), Chocolatey or official installers instead.",
+  "OneGet is free (MIT), file PackageManagement.zip (1.4, 1.21 MB, PowerShell module). Useful for studying Windows package manager history/providing OneGet API providers and for training. Needs PowerShell (Windows PowerShell 5.1 already includes the current PackageManagement; Import-Module PackageManagement); admin rights to install to system locations; internet for providers/repos; NOT recommended for real app management: old-module Chocolatey/PowerShellGet flows may be unreliable — use winget/Store; verify package sources (supply-chain risk)."
+ ],
+ "eg": [
+  "Understand the status: OneGet/PackageManagement is deprecated; Windows PowerShell 5.1 already includes PackageManagement — this 2015 release is not needed separately.",
+  "To see the capabilities open PowerShell and run Get-Module -ListAvailable PackageManagement and Get-Command -Module PackageManagement (Find-Package, Install-Package etc.).",
+  "If you want the old module from the archive (training): download PackageManagement.zip from GitHub releases (OneGet/oneget), unpack and import: Import-Module path\\PackageManagement.psd1 (system install — copy to the PowerShell modules folder, admin rights).",
+  "Inspect providers: Get-PackageProvider -ListAvailable and Find-Package -ProviderName Chocolatey/NuGet/PowerShellGet -Name <package> (providers need internet; Chocolatey needs its provider/install).",
+  "For real software installs use modern tools: winget search <name> / winget install <id>, Microsoft Store or official installers; for PowerShell modules — Install-Module (PowerShellGet).",
+  "Do not install packages via legacy OneGet on work machines (stability/security); verify package sources.",
+  "For provider developers read the OneGet API docs in the repo (historical reference); no project updates expected."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (модуль встроен в Windows PowerShell 5.1; архив — релиз 2015 г.)",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "32 МБ",
+  "disk": "5 МБ свободного места",
+  "extra": "Windows PowerShell 5.1 (уже содержит PackageManagement); права администратора для системной установки пакетов; интернет для провайдеров; проект УСТАРЕЛ — вместо него winget/Store/Chocolatey",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "32 MB",
+  "diskEn": "5 MB free space",
+  "extraEn": "Windows PowerShell 5.1 (PackageManagement included); admin rights for system installs; internet for providers; project is DEPRECATED — use winget/Store/Chocolatey"
+ },
+ "shot": {"action": "keep"}
+},
+"656": {
+ "s": "SyncTrayzor: значок в трее и оболочка для Syncthing на Windows — служба/автозапуск, встроенный веб-интерфейс, разрешение конфликтов, уведомления",
+ "f": [
+  "SyncTrayzor (GermanCoding/SyncTrayzor) — бесплатная утилита с открытым кодом (MIT) для Windows: «Windows tray utility / launcher for Syncthing (v2 continued)» — обёртка и лаунчер для Syncthing (программы синхронизации файлов между устройствами): она прячет Syncthing в системный трей, запускает его при входе в систему, открывает веб-интерфейс Syncthing в отдельном окне встроенного браузера и добавляет удобные функции, которых нет в «голом» Syncthing.",
+  "Возможности: управление Syncthing из трея (статус, запуск/остановка, перезапуск), автозапуск при входе в систему, встроенное окно веб-интерфейса Syncthing (как отдельное приложение), уведомления о событиях/ошибках, разрешение конфликтов (просмотр и выбор версии конфликтующего файла), значок состояния/скорости в трее, режим портативного запуска и установка Syncthing как службы (по настройкам), а также настройка прокси/аргументов запуска; в комплект входит актуальный Syncthing 2.x.",
+  "SyncTrayzor бесплатен (MIT), Windows-сборка SyncTrayzorSetup-x64.exe (2.2.0, 192 МБ, Windows 10/11 x64). Полезен всем, кто синхронизирует папки между компьютерами/телефонами через Syncthing и хочет «настольное приложение» с автозапуском и треем вместо ручного запуска консольного Syncthing. Требует .NET Desktop Runtime (версия — по установщику/README; современные сборки на .NET 8 — установщик обычно ставит зависимости), открытые порты Syncthing (8384 — веб-интерфейс, 22000 — обмен данными) в локальной сети/брандмауэре, интернет для обнаружения устройств/ретрансляции; права администратора для установки (или портативно); ПРИВАТНОСТЬ/БЕЗОПАСНОСТЬ: задайте пароль в веб-интерфейсе Syncthing, не открывайте 8384 в интернет; синхронизируемые папки — только нужные (Syncthing не замена резервной копии — для бэкапов используйте отдельное хранилище); при конфликтах файлов выбирайте версию осознанно."
+ ],
+ "g": [
+  "Скачайте SyncTrayzorSetup-x64.exe со страницы релизов GitHub (GermanCoding/SyncTrayzor) и установите (права администратора); запустите SyncTrayzor — появится значок в трее.",
+  "При первом запуске откроется окно Syncthing (веб-интерфейс): пройдите мастер — задайте имя устройства; в Настройках (Settings → GUI) установите логин/пароль на веб-интерфейс.",
+  "Разрешите SyncTrayzor/Syncthing в брандмауэре Windows (частная сеть) для портов 8384/22000 (или своих из настроек).",
+  "Добавьте папку для синхронизации (Add Folder): путь на диске, ID папки и метка; выберите общие устройства-участников после подключения.",
+  "Подключите второе устройство: на другом ПК установите Syncthing/SyncTrayzor, введите его ID (Add Remote Device) на обоих устройствах и примите запрос; отметьте папку для обмена.",
+  "Проверьте синхронизацию: создайте тестовый файл — он должен появиться на втором устройстве; при конфликтах откройте окно Resolution в SyncTrayzor и выберите нужную версию файла.",
+  "Настройте автозапуск (SyncTrayzor в трее → Options: Start on login, как служба — по желанию), уведомления и поведение при закрытии окна; не открывайте веб-интерфейс в интернет; обновляйтесь через релизы."
+ ],
+ "es": "SyncTrayzor: a Windows tray utility and launcher for Syncthing — service/autostart, embedded web UI, conflict resolution, notifications",
+ "ef": [
+  "SyncTrayzor (GermanCoding/SyncTrayzor) is a free open-source (MIT) Windows utility: a Windows tray utility/launcher for Syncthing (v2 continued) — a wrapper and launcher for Syncthing (file sync between devices): it keeps Syncthing in the system tray, starts it at login, opens the Syncthing web UI in an embedded browser window and adds conveniences absent from bare Syncthing.",
+  "Features: tray control (status, start/stop/restart), start at login, an embedded Syncthing web UI window, event/error notifications, conflict resolution (view and pick the winning file version), a tray status/speed icon, portable mode, installing Syncthing as a service per settings, proxy/launch arguments; a current Syncthing 2.x is bundled.",
+  "SyncTrayzor is free (MIT), Windows build SyncTrayzorSetup-x64.exe (2.2.0, 192 MB, Windows 10/11 x64). Useful for anyone syncing folders between PCs/phones via Syncthing and wanting a desktop app with autostart and tray instead of running console Syncthing manually. Needs .NET Desktop Runtime (version per installer/README; the installer usually bundles it), open Syncthing ports (8384 web UI, 22000 data) in the LAN/firewall, internet for discovery/relay; admin rights for setup (or portable); PRIVACY/SECURITY: set a web UI password, never expose 8384 to the internet; sync only needed folders (Syncthing is not a backup — keep a separate backup); resolve conflicts consciously."
+ ],
+ "eg": [
+  "Download SyncTrayzorSetup-x64.exe from GitHub releases (GermanCoding/SyncTrayzor), install (admin rights) and run SyncTrayzor — a tray icon appears.",
+  "On first launch the Syncthing window opens: run the wizard and set the device name; in Settings → GUI set a login/password for the web UI.",
+  "Allow SyncTrayzor/Syncthing in Windows Firewall (Private network) for ports 8384/22000 (or yours from settings).",
+  "Add a folder to sync (Add Folder): path, folder ID and label; pick shared devices after connecting.",
+  "Connect a second device: install Syncthing/SyncTrayzor there, add its device ID (Add Remote Device) on both sides and accept the request; share the folder.",
+  "Verify sync: create a test file — it must appear on the other device; on conflicts open the Resolution window in SyncTrayzor and choose the version you need.",
+  "Configure autostart (tray → Options: Start on login, run as a service if desired), notifications and close behaviour; never expose the web UI to the internet; update via releases."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "200 МБ (рекомендуется 512 МБ; синхронизация больших папок — больше)",
+  "disk": "250 МБ + синхронизируемые папки",
+  "extra": ".NET Desktop Runtime (ставится установщиком/по README); порты 8384/22000 в брандмауэре; интернет для обнаружения/ретрансляции; права администратора для установки (или портативно); пароль на веб-интерфейс Syncthing",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "200 MB (512 MB recommended; more for large folders)",
+  "diskEn": "250 MB + synced folders",
+  "extraEn": ".NET Desktop Runtime (by installer/README); ports 8384/22000 in the firewall; internet for discovery/relay; admin rights for setup (or portable); a password on the Syncthing web UI"
+ },
+ "shot": {"action": "keep"}
+},
+"657": {
+ "s": "B0pass (B0Pass): быстрая передача больших файлов и обмен по локальной сети — телефон ↔ компьютер через браузер, Go-сервер, один exe",
+ "f": [
+  "B0pass (nearthink/b0pass, также известен как B0Pass / «Байлин куайчуань» — по-китайски «сверхбыстрая передача») — бесплатный инструмент с открытым кодом на Go: высокопроизводительный инструмент передачи больших файлов телефон-компьютер и файловый сервер локальной сети: один exe поднимает локальный веб-сервер, и любые устройства в той же сети (телефоны, ПК, планшеты) заходят к нему через браузер по адресу или QR-коду, скачивают и загружают файлы на полной скорости Wi-Fi/LAN.",
+  "Возможности: запуск сервера без установки (один бинарник), веб-интерфейс для просмотра/скачивания файлов из указанной папки и загрузки файлов с устройств прямо в браузере (без кабелей и мессенджеров), передача файлов большого размера на скорости локальной сети, QR-код/ссылка для быстрого входа с телефона, а также простой консольный вывод с адресом и портом (по умолчанию — см. консоль/README) и работа в фоновом режиме.",
+  "B0pass бесплатен (открытый код, лицензия в репозитории), Windows-архив b0pass-win.zip (2.0.2, 11 МБ, Windows x64 — один exe + веб-файлы; распаковать). Полезен для быстрой переброски фото/видео/документов с телефона на ПК и обратно, обмена файлами с коллегами в одной сети Wi-Fi — без проводов и интернета. Требует: ПК и телефон/устройство в одной локальной сети (один роутер; для гостевого Wi-Fi — отдельная сеть — не увидит), разрешения в брандмауэре Windows (частная сеть) на порт сервера, открытого в браузере адреса; права администратора не требуются (кроме правила брандмауэра); интерфейс преимущественно на китайском (ориентируйтесь на QR/ссылку/список файлов); БЕЗОПАСНОСТЬ: у сервера может не быть пароля — не запускайте в публичных/открытых сетях и не выставляйте порт в интернет; останавливайте сервер после передачи; проверяйте скачанные файлы (целостность); проект на китайском — читайте README."
+ ],
+ "g": [
+  "Скачайте b0pass-win.zip со страницы релизов GitHub (nearthink/b0pass) и распакуйте в папку (например, C:\\Tools\\b0pass); запустите exe (можно из консоли, чтобы видеть адрес/порт).",
+  "В окне консоли/приложения посмотрите адрес вида http://IP_ПК:порт (порт по умолчанию — см. вывод/README) и QR-код; при запросе брандмауэра разрешите доступ для частной сети.",
+  "На телефоне (тот же Wi-Fi) отсканируйте QR-код или откройте ссылку в браузере — откроется веб-страница B0pass со списком файлов и формой загрузки.",
+  "Отправка с ПК на телефон: укажите папку с файлами (или загрузите их в интерфейс) и в браузере телефона нажмите «Скачать» у нужного файла — файл скачается на скорости LAN.",
+  "Отправка с телефона на ПК: на странице в браузере телефона выберите файлы (кнопка загрузки/область) — они появятся в папке приёма на ПК (указанной в выводе/настройках).",
+  "Проверьте, что файлы дошли целиком (размер/открытие); для больших объёмов (несколько ГБ) держите устройства рядом с роутером и не выключайте экран/браузер телефона.",
+  "После передачи остановите сервер (Ctrl+C/закрыть окно); не используйте в открытых Wi-Fi; обновляйтесь через релизы (интерфейс может быть на китайском — опирайтесь на QR и список файлов)."
+ ],
+ "es": "B0pass: fast large-file transfer and LAN sharing — phone ↔ PC through a browser, a Go server, a single exe",
+ "ef": [
+  "B0pass (nearthink/b0pass, also known as B0Pass) is a free open-source Go tool: a high-performance «phone-to-PC huge file transfer» and «LAN file server» — one exe starts a local web server, and any device on the same network (phones, PCs, tablets) opens it in a browser by address or QR code to download and upload files at full Wi-Fi/LAN speed.",
+  "Features: run the server without installation (one binary), a web UI to browse/download files from the chosen folder and upload files from devices in the browser (no cables or messengers), large-file transfer at LAN speed, a QR code/link for quick phone access, simple console output with the address/port (default per console/README) and background operation.",
+  "B0pass is free (open source, licence in repo), Windows archive b0pass-win.zip (2.0.2, 11 MB, Windows x64 — one exe + web files; unpack). Useful for quickly moving photos/videos/documents phone ↔ PC and sharing files with colleagues on one Wi-Fi — no cables, no internet. Needs PC and phone on the same LAN, a Windows Firewall allowance (Private network) for the server port, the address opened in a browser; no admin rights (except the firewall rule); UI mostly Chinese (rely on QR/URL/file list); SECURITY: the server may have no password — never run it on public/open networks or expose the port to the internet; stop the server after transfer; verify files; read the README."
+ ],
+ "eg": [
+  "Download b0pass-win.zip from GitHub releases (nearthink/b0pass) and unpack (e.g. C:\\Tools\\b0pass); run the exe (from a console to see the address/port).",
+  "In the console/app find the address like http://PC_IP:port (default port per output/README) and the QR code; allow the firewall prompt for Private network.",
+  "On your phone (same Wi-Fi) scan the QR code or open the link in a browser — the B0pass page with the file list and upload form opens.",
+  "PC → phone: pick the folder with files (or upload them in the UI) and tap Download on the needed file in the phone browser — it downloads at LAN speed.",
+  "Phone → PC: in the phone browser pick files (upload button/area) — they appear in the receive folder on the PC (per output/settings).",
+  "Verify files arrived intact (size/open); for multi-GB transfers stay close to the router and keep the phone screen/browser awake.",
+  "Stop the server after transfer (Ctrl+C/close); never use on open Wi-Fi; update via releases (UI may be Chinese — rely on the QR and file list)."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также Linux/macOS)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "32 МБ (рекомендуется 64 МБ)",
+  "disk": "20 МБ + передаваемые файлы",
+  "extra": "Общая локальная сеть (один Wi-Fi/роутер) для ПК и телефона; разрешение порта в брандмауэре (частная сеть); права администратора не требуются; современный браузер на телефоне; интерфейс преимущественно китайский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "32 MB (64 MB recommended)",
+  "diskEn": "20 MB + transferred files",
+  "extraEn": "A shared LAN (one Wi-Fi/router) for PC and phone; firewall allowance for the port (Private network); no admin rights; a modern phone browser; UI mostly Chinese"
+ },
+ "shot": {"action": "keep"}
+},
+"658": {
+ "s": "Webcam Capture: Java-библиотека для доступа к веб-камерам (встроенным и USB) — захват кадров, обнаружение движения, примеры приложений в архиве",
+ "f": [
+  "Webcam Capture (sarxos/webcam-capture) — бесплатная Java-библиотека с открытым кодом (MIT): «The goal of this project is to allow integrated or USB-connected webcams to be accessed directly from Java. Using provided libraries users are able to read camera images and detect motion» — она даёт Java-программам прямой доступ к веб-камерам (встроенным и USB): чтение кадров, настройка параметров камеры, обнаружение движения и обработка изображений.",
+  "Возможности (для разработчиков): перечисление доступных камер по имени/подключению, захват изображений в реальном времени (BufferedImage) через разные драйверы (LTI-CIVIL, OpenIMAJ, Sarxos и др.), настройка разрешения/яркости/контраста/экспозиции (по драйверу), обнаружение движения (MotionDetector) и реагирование на него, преобразования изображений (поворот/отражение/масштаб — по API), запись/сохранение кадров, а также идущие в комплекте примеры/демо-приложения (WebcamPanel — компонент Swing для показа камеры, WebcamViewer и др.).",
+  "Webcam Capture бесплатна (MIT), Windows-архив webcam-capture-0.3.12-dist.zip (0.3.12, 1,65 МБ — JAR-библиотека + зависимости + примеры; 2017 г.). Это НЕ готовая программа для обычных пользователей, а библиотека дляJava-разработчиков (сборка/запуск примеров — Java SE 8+, команда java -cp ... — по README). Требует Java JRE/JDK 8+ (32/64-бит в соответствии с драйверами), подключённую веб-камеру (встроенную/USB), права администратора не требуются; проект давно не обновлялся (0.3.12 — 2017 г.) — на новых ОС/камерах некоторые драйверы (LTI-CIVIL и др.) могут не работать: пробуйте разные драйверы (sarxos/openimaj), проверьте 32/64-бит Java; для современных проектов присмотритесь к актуальным альтернативам — WebRTC/форкам Sarxos/OpenCV-обёрткам; интерфейс камерами — только в рамках закона/согласия (не ведите скрытую съёмку)."
+ ],
+ "g": [
+  "Установите Java SE 8 (JRE/JDK) и убедитесь, что команда java работает в терминале (java -version); скачайте webcam-capture-0.3.12-dist.zip со страницы релизов GitHub (sarxos/webcam-capture) и распакуйте.",
+  "Посмотрите содержимое архива (jar-файлы библиотеки, зависимости, примеры/демо); при необходимости изучите README (как запускать примеры).",
+  "Запустите демо-приложение: java -cp \"webcam-capture-0.3.12.jar;webcam-capture-driver-...jar;...\" com.github.sarxos.webcam.WebcamPanel в Windows (разделитель ;); либо соберите/запустите пример из архива по README.",
+  "Убедитесь, что камера найдена: в примере перечислите устройства (Webcam.getWebcams) и откройте изображение с камеры; при пустом списке попробуйте другой драйвер (sarxos/openimaj/lti-civil) и проверьте 32/64-бит Java.",
+  "В своём Java-проекте подключите JAR-библиотеку (Maven/Gradle или вручную в classpath) и используйте API: Webcam.getDefault().open(); webcam.getImage() — кадр как BufferedImage; при необходимости MotionDetector.",
+  "Протестируйте обнаружение движения: добавьте листенер и проверьте срабатывание при движении перед камерой; сохраняйте кадры по событию.",
+  "Учитывайте конфиденциальность и согласие людей на съёмку; для новых проектов проверяйте актуальность драйверов/форков (проект 2017 г.); интернет не требуется (кроме загрузки)."
+ ],
+ "es": "Webcam Capture: a Java library to access webcams (built-in and USB) — frame capture, motion detection, sample apps in the archive",
+ "ef": [
+  "Webcam Capture (sarxos/webcam-capture) is a free open-source (MIT) Java library: the goal of this project is to allow integrated or USB-connected webcams to be accessed directly from Java. Using provided libraries users are able to read camera images and detect motion — it gives Java programs direct access to webcams: reading frames, camera settings, motion detection and image processing.",
+  "Features (for developers): listing available cameras, real-time frame capture (BufferedImage) via drivers (LTI-CIVIL, OpenIMAJ, Sarxos etc.), resolution/brightness/contrast/exposure settings per driver, motion detection (MotionDetector) with reactions, image transforms (rotate/mirror/scale per API), frame saving, and bundled samples/demo apps (WebcamPanel Swing component, WebcamViewer etc.).",
+  "Webcam Capture is free (MIT), Windows archive webcam-capture-0.3.12-dist.zip (0.3.12, 1.65 MB — JAR library + dependencies + samples; 2017). It is NOT an end-user app but a library for Java developers (samples: Java SE 8+, java -cp ... per README). Needs Java JRE/JDK 8+ (32/64-bit matching drivers), a connected webcam, no admin rights; the project is old (0.3.12 — 2017) — some drivers (LTI-CIVIL etc.) may fail on new OSes/cameras: try other drivers, check 32/64-bit Java; for new projects consider current alternatives (WebRTC forks/OpenCV wrappers); use webcams lawfully and with consent."
+ ],
+ "eg": [
+  "Install Java SE 8 (JRE/JDK) and make sure java works (java -version); download webcam-capture-0.3.12-dist.zip from GitHub releases (sarxos/webcam-capture) and unpack.",
+  "Inspect the archive (library jars, dependencies, samples); read the README for how to run samples.",
+  "Run a demo: java -cp \"webcam-capture-0.3.12.jar;webcam-capture-driver-...jar;...\" com.github.sarxos.webcam.WebcamPanel on Windows (; separator), or build/run a sample per README.",
+  "Confirm the camera is found: list devices (Webcam.getWebcams) and open the feed; on an empty list try another driver (sarxos/openimaj/lti-civil) and check 32/64-bit Java.",
+  "In your Java project add the JAR (Maven/Gradle or classpath) and use the API: Webcam.getDefault().open(); webcam.getImage() — a BufferedImage; MotionDetector if needed.",
+  "Test motion detection: add a listener and check it fires on movement; save frames on the event.",
+  "Mind privacy and consent for recording; for new projects check driver/forks freshness (2017 project); no internet (except download)."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64/x86; также Linux/macOS — Java)",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (рекомендуется 512 МБ)",
+  "disk": "50 МБ свободного места",
+  "extra": "Java JRE/JDK 8+ (разрядность под драйверы); веб-камера (встроенная/USB); права администратора не требуются; для разработчиков (библиотека, не GUI-программа); проект 2017 г. — часть драйверов может не работать",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (512 MB recommended)",
+  "diskEn": "50 MB free space",
+  "extraEn": "Java JRE/JDK 8+ (bitness matching drivers); a webcam (built-in/USB); no admin rights; for developers (a library, not a GUI app); 2017 project — some drivers may fail"
+ },
+ "shot": {"action": "keep"}
+},
+"659": {
+ "s": "EnergyStar: применение режима эффективности SV2 (EcoQoS) к неактивным и фоновым приложениям Windows 11 — драйвер и служба, снижение энергопотребления",
+ "f": [
+  "EnergyStar (imbushuo/EnergyStar) — бесплатный экспериментальный проект с открытым кодом (MIT): «A terrible application setting SV2 Efficiency Mode for inactive Windows apps and user background apps» — он автоматически включает «режим эффективности SV2» (EcoQoS, Energy Efficiency) для неактивных и фоновых приложений в Windows 11 (22H2+): система следит за активным окном и переводит фоновые процессы в энергоэффективный режим, снижая нагрузку на CPU и энергопотребление/нагрев.",
+  "Как работает: в комплект входят подписанный драйвер и служба (Release.amd64.zip, 26,7 МБ): служба отслеживает активное (foreground) приложение и через драйвер выставляет для остальных пользовательских процессов политику EcoQoS/SV2 (энергоэффективное ядро/частота), а при возврате фокуса снимает её; есть настройки исключений/белого списка (по README/версии), чтобы не «душить» нужные фоновые программы. Механизм опирается на возможности планировщика и управления питанием Windows 11.",
+  "EnergyStar бесплатен (MIT), Windows-архив Release.amd64.zip (1.0.0-signed, 26,7 МБ, Windows 11 x64 — подписанные драйвер+служба; установка — по README, от администратора; также есть простой PowerShell-скрипт в репозитории). Полезен владельцам ноутбуков с Windows 11, желающим снизить энергопотребление/нагрев фоновых приложений (браузеры, мессенджеры) и продлить работу от батареи. Требует Windows 11 22H2+ (на Windows 10 не работает), прав администратора (драйвер/служба), перезагрузки/установки службы; предупреждение: перевод фоновых приложений в EcoQoS может замедлить их — музыка/видео/загрузки/стримы в фоне могут «подтормаживать»: добавляйте такие приложения в исключения; это экспериментальный проект — тестируйте на своей машине, делайте точку восстановления, при проблемах удалите службу/драйвер; антивирус может предупредить о драйвере (нужна подпись — сборка signed); интернет не требуется."
+ ],
+ "g": [
+  "Проверьте систему: Windows 11 22H2 или новее (winver); создайте точку восстановления. Скачайте Release.amd64.zip со страницы релизов GitHub (imbushuo/EnergyStar) и распакуйте.",
+  "Установите драйвер и службу по инструкции README (от имени администратора: pnputil/service install или скрипт из архива); при появлении запроса безопасности подтвердите установку подписанного драйвера.",
+  "Перезагрузите ПК при необходимости; проверьте, что служба запущена (services.msc — найдёте службу EnergyStar/по README).",
+  "Проверьте эффект: откройте Диспетчер задач → Подробности → столбец «Режим эффективности» (Efficiency mode) у фоновых процессов должен стать «Да» (или CPU-время/частоты снизятся), а у активного приложения — нет.",
+  "Протестируйте фоновые сценарии: музыка/видео/загрузка/стрим в фоне — если появились подтормаживания, добавьте приложение в исключения (список/настройки — по README/версии).",
+  "Оцените энергопотребление/нагрев (батарея/температуры) до и после; при негативном эффекте остановите и удалите службу/драйвер (по README) и откатите точку восстановления.",
+  "Используйте только на Windows 11 22H2+; обновляйтесь через релизы; проект экспериментальный — не ставьте на критичные рабочие ПК без теста."
+ ],
+ "es": "EnergyStar: applies the SV2 Efficiency Mode (EcoQoS) to inactive and background Windows 11 apps — driver and service, lower energy use",
+ "ef": [
+  "EnergyStar (imbushuo/EnergyStar) is a free experimental open-source (MIT) project: a terrible application setting SV2 Efficiency Mode for inactive Windows apps and user background apps — it automatically enables SV2 Efficiency Mode (EcoQoS) for inactive and background apps on Windows 11 (22H2+): it watches the foreground window and moves background processes into the energy-efficient mode, lowering CPU load, power draw and heat.",
+  "How it works: a signed driver plus a service are included (Release.amd64.zip, 26.7 MB): the service tracks the foreground app and, via the driver, sets EcoQoS/SV2 policy for other user processes, clearing it when focus returns; exclusions/whitelist settings exist (per README/version) so needed background programs are not throttled. It relies on Windows 11 scheduler and power management features.",
+  "EnergyStar is free (MIT), Windows archive Release.amd64.zip (1.0.0-signed, 26.7 MB, Windows 11 x64 — signed driver+service; install per README as administrator; a PowerShell script also exists in the repo). Useful for Windows 11 laptop owners cutting background power/heat (browsers, messengers) and extending battery life. Needs Windows 11 22H2+ (not Windows 10), admin rights (driver/service), a reboot; warning: EcoQoS may slow background apps — music/video/downloads/streams in background may stutter: add them to exclusions; experimental — test on your PC, make a restore point, remove the service/driver on problems; antivirus may warn about the driver (signed build); no internet needed."
+ ],
+ "eg": [
+  "Check the OS: Windows 11 22H2 or newer (winver); create a restore point. Download Release.amd64.zip from GitHub releases (imbushuo/EnergyStar) and unpack.",
+  "Install the driver and service per the README (as administrator: pnputil/service install or the bundled script); confirm the signed driver prompt.",
+  "Reboot if needed; verify the service is running (services.msc — EnergyStar service per README).",
+  "Verify the effect: Task Manager → Details → the Efficiency mode column of background processes should show Yes (or CPU time/frequencies drop), while the active app stays normal.",
+  "Test background scenarios: background music/video/downloads/streaming — if they stutter, add the app to exclusions (list/settings per README/version).",
+  "Compare battery/heat before and after; on a negative effect stop and remove the service/driver (per README) and roll back the restore point.",
+  "Use only on Windows 11 22H2+; update via releases; experimental — do not deploy on critical work PCs without testing."
+ ],
+ "spec": {
+  "os": "Windows 11 22H2+ (x64); на Windows 10 не работает",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "32 МБ",
+  "disk": "50 МБ свободного места",
+  "extra": "Права администратора (установка подписанного драйвера/службы); перезагрузка; точка восстановления; экспериментальный проект — фоновые приложения могут замедлиться (исключения); интернет не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "32 MB",
+  "diskEn": "50 MB free space",
+  "extraEn": "Admin rights (signed driver/service install); a reboot; restore point; experimental — background apps may slow down (exclusions); no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"660": {
+ "s": "Open Cowork: открытое десктоп-приложение для ИИ-агентов — установка Claude Code, MCP-инструментов и Skills в один клик, песочница, мультимодельность, интеграции Slack/Feishu",
+ "f": [
+  "Open Cowork (OpenCoworkAI/open-cowork) — бесплатное приложение с открытым кодом для Windows/macOS: «Open-source AI agent desktop app for Windows & macOS. One-click install Claude Code, MCP tools, and Skills — with sandbox isolation, multi-model support, and Feishu/Slack integration» — рабочий стол для ИИ-агентов: в один клик ставит Claude Code, MCP-инструменты и навыки (Skills), изолирует выполнение задач в песочнице и поддерживает разные модели.",
+  "Возможности: установка и управление Claude Code/MCP-серверами/Skills из интерфейса (без ручной возни с консолью), работа с задачами агента (чат, инструменты, файлы — по версии), песочница/изоляция исполнения (защита основной системы от действий агента), поддержка нескольких моделей/провайдеров (по настройкам — свои API-ключи), интеграции с мессенджерами Feishu/Slack (уведомления/задачи с телефона — по версии), история сессий/настройки рабочей папки.",
+  "Open Cowork бесплатен (открытый код, лицензия в репозитории), Windows-сборка Open.Cowork-3.3.1-win-x64.exe (3.3.1, 123 МБ, Windows 10/11 x64). Полезен пользователям, которые хотят пользоваться ИИ-агентами (Claude Code и др.) через удобный интерфейс с песочницей, не собирая окружение вручную. Требует API-ключи/подписки используемых моделей (Claude/OpenAI и др. — по настройкам), интернет для моделей/загрузки MCP-инструментов, прав администратора для установки; песочница может требовать WSL2/виртуализацию или контейнеры (по версии/ОС — проверьте README); БЕЗОПАСНОСТЬ: агент выполняет команды и правит файлы — давайте ему только нужные папки, проверяйте действия, не подключайте чужие MCP-серверы и не вставляйте секреты в задачи; интеграции Slack/Feishu получают доступ к каналам — настраивайте права осознанно; проект молодой (3.3.1) — обновляйтесь через релизы."
+ ],
+ "g": [
+  "Скачайте Open.Cowork-3.3.1-win-x64.exe со страницы релизов GitHub (OpenCoworkAI/open-cowork) и установите; запустите Open Cowork.",
+  "Пройдите первичную настройку: укажите рабочую папку/проект и добавьте API-ключи провайдеров моделей (Claude/OpenAI и др. — по настройкам); проверьте подключение.",
+  "В разделе установки компонентов (Claude Code/MCP/Skills) нажмите установку в один клик — приложение само скачает и настроит CLI-агента и инструменты; проверьте статус «установлено».",
+  "Создайте задачу для агента (например, «разбери структуру проекта и опиши его»); включите режим песочницы/изоляции, если доступен, и проверьте выполнение и вывод инструментов.",
+  "Попробуйте подключение MCP-инструментов из каталога (файлы/поиск/браузер — по списку) и Skills; проверьте, что агент их использует; доверенные инструменты только.",
+  "При необходимости настройте интеграцию Slack/Feishu (токены/бот — по README) и проверьте уведомления/задачи; ограничьте права бота.",
+  "Проверяйте действия агента (правки файлов/команды) и сохраняйте важное в Git; не давайте агенту лишние папки/секреты; обновляйтесь через релизы (3.3.x — молодая версия)."
+ ],
+ "es": "Open Cowork: an open desktop app for AI agents — one-click install of Claude Code, MCP tools and Skills, sandboxing, multi-model, Slack/Feishu integrations",
+ "ef": [
+  "Open Cowork (OpenCoworkAI/open-cowork) is a free open-source app for Windows/macOS: an open-source AI agent desktop app for Windows & macOS. One-click install Claude Code, MCP tools, and Skills — with sandbox isolation, multi-model support, and Feishu/Slack integration — a desktop for AI agents: installs Claude Code, MCP tools and Skills in one click, isolates execution in a sandbox and supports multiple models.",
+  "Features: installing/managing Claude Code/MCP servers/Skills from the UI, agent tasks (chat, tools, files per version), sandbox/isolation of execution, multiple models/providers (own API keys per settings), Feishu/Slack integrations (notifications/tasks from a phone per version), session history and workspace settings.",
+  "Open Cowork is free (open source, licence in repo), Windows build Open.Cowork-3.3.1-win-x64.exe (3.3.1, 123 MB, Windows 10/11 x64). Useful for people wanting AI agents (Claude Code etc.) via a convenient sandboxed UI without manual setup. Needs API keys/subscriptions of the models (Claude/OpenAI per settings), internet for models/MCP downloads, admin rights for setup; the sandbox may need WSL2/virtualization or containers (per version/OS — see README); SECURITY: the agent runs commands and edits files — expose only the needed folders, review actions, no untrusted MCP servers, no secrets in tasks; Slack/Feishu integrations get channel access — configure rights consciously; young project (3.3.1) — update via releases."
+ ],
+ "eg": [
+  "Download Open.Cowork-3.3.1-win-x64.exe from GitHub releases (OpenCoworkAI/open-cowork), install and launch Open Cowork.",
+  "Complete onboarding: choose the workspace/project and add model provider API keys (Claude/OpenAI per settings); verify the connection.",
+  "In the components section (Claude Code/MCP/Skills) press one-click install — the app downloads and configures the CLI agent and tools; check the Installed status.",
+  "Create an agent task (e.g. «inspect the project structure and describe it»); enable sandbox/isolation if available and check execution and tool output.",
+  "Try connecting MCP tools from the catalogue (files/search/browser per list) and Skills; verify the agent uses them; trusted tools only.",
+  "Optionally set up Slack/Feishu integration (token/bot per README) and test notifications/tasks; limit bot rights.",
+  "Review agent actions (file edits/commands) and keep important work in Git; do not expose extra folders/secrets; update via releases (3.3.x is young)."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также macOS)",
+  "bit": "x64",
+  "cpu": "x86-64 (4+ ядра рекомендуется)",
+  "ram": "1 ГБ (рекомендуется 2 ГБ+)",
+  "disk": "300 МБ + рабочая папка/песочница",
+  "extra": "API-ключи/подписки моделей (Claude/OpenAI и др.); интернет; права администратора для установки; для песочницы может требоваться WSL2/виртуализация (по README); только доверенные MCP-инструменты; версия 3.3.1 молодая",
+  "cpuEn": "x86-64 (4+ cores recommended)",
+  "ramEn": "1 GB (2 GB+ recommended)",
+  "diskEn": "300 MB + workspace/sandbox",
+  "extraEn": "Model API keys/subscriptions (Claude/OpenAI etc.); internet; admin rights for setup; sandbox may need WSL2/virtualization (per README); trusted MCP tools only; 3.3.1 is young"
+ },
+ "shot": {"action": "keep"}
+},
+"661": {
+ "s": "Frame Rust: лёгкий движок живых обоев для Windows 10/11 на Rust — сцены Wallpaper Engine, Live2D (Cubism 3/4/5), видео, веб-страницы и приложения",
+ "f": [
+  "Frame Rust (aliumutidiz/frame-rust) — бесплатный движок живых обоев с открытым кодом для Windows 10/11: «Lightweight Windows 10/11 live wallpaper engine in Rust — supports Wallpaper Engine scenes, Live2D (Cubism 3/4/5), video, web & apps with low RAM/GPU usage» — он ставит на рабочий стол анимированные обои: сцены из Wallpaper Engine, модели Live2D (Cubism 3/4/5), видео, веб-страницы/HTML и запущенные окна/приложения — с низким потреблением памяти и GPU.",
+  "Возможности: библиотека живых обоев (сцены/видео/веб/Live2D — по поддерживаемым типам), выбор и применение обоев на один или несколько мониторов (по версии), режимы производительности (пауза/остановка при полноэкранных играх приложениях, ограничение FPS — по настройкам), память настроек/автозапуск, а также системный трей и минималистичный интерфейс на Rust.",
+  "Frame Rust бесплатен (открытый код, лицензия в репозитории), Windows-сборка frame-rust-v3.4.0-win64-setup.msi (3.4.0, 41,9 МБ, Windows 10/11 x64). Полезен тем, кто хочет живые обои (сцены, видео, Live2D) без тяжёлого клиента Wallpaper Engine. Требует Windows 10/11 x64, прав администратора для установки MSI; для веб-обоев — WebView2 Runtime (есть в Windows 10/11), для видео/Live2D — поддержка кодеков/моделей; живые обои нагружают GPU и батарею (на ноутбуках выбирайте лёгкие обои/ограничивайте FPS и паузу в играх); настройте паузу при запуске игр/полноэкранных приложений; проект молодой (3.4.0) — возможны недочёты, некоторые форматы/сцены могут не поддерживаться полностью (см. README); интернет требуется только для загрузки обоев/обновлений."
+ ],
+ "g": [
+  "Скачайте frame-rust-v3.4.0-win64-setup.msi со страницы релизов GitHub (aliumutidiz/frame-rust) и установите (права администратора); запустите Frame Rust.",
+  "Добавьте обои: импортируйте сцену/видео/Live2D/веб-страницу (файл или папка — по интерфейсу) в библиотеку; проверьте предпросмотр.",
+  "Примените обои к нужному монитору (или ко всем мониторам — по настройкам).",
+  "Настройте производительность: ограничение FPS, пауза/остановка при полноэкранных играх или работе от батареи, отключение звука — в настройках.",
+  "Проверьте поведение: рабочий стол/иконки не перекрыты (обои находятся позади значков), при запуске игры обои должны ставиться на паузу.",
+  "Для веб-обоев убедитесь, что установлен WebView2; для Live2D-моделей проверьте совместимость (Cubism 3/4/5 — по README); при проблемах с форматом сцены Wallpaper Engine проверьте поддерживаемые типы в README.",
+  "Включите автозапуск (по желанию) и следите за нагрузкой GPU/батареей; обновляйтесь через релизы (3.4.x — молодая версия)."
+ ],
+ "es": "Frame Rust: a lightweight live wallpaper engine for Windows 10/11 in Rust — Wallpaper Engine scenes, Live2D (Cubism 3/4/5), video, web pages and apps",
+ "ef": [
+  "Frame Rust (aliumutidiz/frame-rust) is a free open-source live wallpaper engine for Windows 10/11: a lightweight Windows 10/11 live wallpaper engine in Rust — supports Wallpaper Engine scenes, Live2D (Cubism 3/4/5), video, web & apps with low RAM/GPU usage — animated wallpapers: Wallpaper Engine scenes, Live2D models (Cubism 3/4/5), video, web pages/HTML and running windows/apps with low RAM/GPU use.",
+  "Features: a wallpaper library (scenes/video/web/Live2D per supported types), applying to one or several monitors (per version), performance modes (pause/stop in fullscreen games, FPS cap per settings), saved settings/autostart, a tray icon and a minimal Rust UI.",
+  "Frame Rust is free (open source, licence in repo), Windows build frame-rust-v3.4.0-win64-setup.msi (3.4.0, 41.9 MB, Windows 10/11 x64). Useful for live wallpapers (scenes, video, Live2D) without the heavy Wallpaper Engine client. Needs Windows 10/11 x64, admin rights for the MSI; web wallpapers need WebView2 Runtime (in Windows 10/11), video/Live2D depend on codecs/models; live wallpapers load GPU/battery (pick light ones, cap FPS, pause in games); young project (3.4.0) — some formats/scenes may not fully work (see README); internet only to download wallpapers/updates."
+ ],
+ "eg": [
+  "Download frame-rust-v3.4.0-win64-setup.msi from GitHub releases (aliumutidiz/frame-rust), install (admin rights) and launch Frame Rust.",
+  "Add wallpapers: import a scene/video/Live2D/web page (file or folder per UI) into the library; check the preview.",
+  "Apply the wallpaper to the needed monitor (or all monitors per settings).",
+  "Configure performance: FPS cap, pause/stop in fullscreen games or on battery, mute — in settings.",
+  "Verify behaviour: the desktop/icons are not covered (the wallpaper sits behind icons) and the wallpaper pauses when a game starts.",
+  "For web wallpapers ensure WebView2 is installed; for Live2D check compatibility (Cubism 3/4/5 per README); on Wallpaper Engine scene issues check supported types in the README.",
+  "Enable autostart if desired and watch GPU/battery load; update via releases (3.4.x is young)."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый (видео/Live2D — с запасом)",
+  "ram": "300 МБ (рекомендуется 512 МБ)",
+  "disk": "150 МБ + место под обои",
+  "extra": "WebView2 Runtime (есть в Windows 10/11) для веб-обоев; права администратора для установки MSI; желательно дискретная/встроенная графика; на ноутбуках — ограничивать FPS/пауза от батареи; версия 3.4.0 молодая",
+  "cpuEn": "Any x86-compatible (headroom for video/Live2D)",
+  "ramEn": "300 MB (512 MB recommended)",
+  "diskEn": "150 MB + wallpaper space",
+  "extraEn": "WebView2 Runtime (in Windows 10/11) for web wallpapers; admin rights for the MSI; a GPU recommended; on laptops cap FPS/pause on battery; 3.4.0 is young"
+ },
+ "shot": {"action": "keep"}
+},
+"662": {
+ "s": "Screen Capture Recorder (screen-capture-recorder): виртуальное DirectShow-устройство захвата экрана и звука — позволяет VLC/FFmpeg/OBS записывать рабочий стол без установки отдельного рекордера",
+ "f": [
+  "Screen Capture Recorder To Video Windows Free (rdp/screen-capture-recorder-to-video-windows-free) — бесплатное приложение с открытым кодом: «a free open source windows 'screen capture' device and recorder (also allows VLC/ffmpeg and others to capture/stream desktop/audio)» — оно устанавливает виртуальные DirectShow-устройства захвата экрана (screen-capture-recorder) и звука (virtual-audio-capturer), после чего ЛЮБАЯ программа, умеющая работать с DirectShow (VLC, FFmpeg, OBS, ffmpeg-скрипты, системы видеонаблюдения и т.п.), может захватывать рабочий стол и аудиосистемы.",
+  "Возможности: DirectShow-фильтр видео захвата экрана (choice monitor/области — по настройкам фильтра), виртуальный аудио-капчер (запись звука «что слышно в системе»), а также встроенный простой рекордер (рекордер, сохраняющий видео/звук в файл — mp4/avi — по версии), установка системных фильтров (x86 и x64), настройка частоты кадров/области захвата в свойствах фильтра. Ключевая ценность — совместимость с внешними инструментами: VLC «Захват устройства» → DirectShow → screen-capture-recorder, ffmpeg -f dshow -i video=screen-capture-recorder, OBS «Источник захвата экрана/Video Capture Device».",
+  "Screen Capture Recorder бесплатен (открытый код, лицензия в репозитории), Windows-установщик Setup.Screen.Capturer.Recorder.v0.13.3.exe (0.13.3, 55,4 МБ, Windows 10/11 x64/x86). Полезен для автоматизации записи/стрима через FFmpeg/VLC, встраивания захвата в скрипты, CCTV-системы и тестовые стенды. Требует прав администратора (установка системных DirectShow-фильтров), перезапуск приложений/перезагрузка после установки; ВАЖНО: версия 0.13.3 старая (около 2015 г.) — на новых Windows 10/11 фильтры x64/x86 могут конфликтовать с некоторыми приложениями или требовать запуска приложения той же разрядности (ffmpeg x64 — с x64-фильтрами); при синих экранах/сбоях захвата удалите фильтр (Программы и компоненты/regsvr32 /u) или используйте штатный захват OBS; звук через virtual-audio-capturer может отсутствовать при WASAPI-only устройствах; интернет не требуется."
+ ],
+ "g": [
+  "Создайте точку восстановления; скачайте Setup.Screen.Capturer.Recorder.v0.13.3.exe со страницы релизов GitHub (rdp/screen-capture-recorder-to-video-windows-free) и установите от имени администратора (выберите компоненты: screen-capture-recorder, virtual-audio-capturer, рекордер).",
+  "Перезагрузитесь или перезапустите приложения, которые будут использовать захват (VLC/ffmpeg/OBS).",
+  "Проверьте список устройств (текстовый вывод): в ffmpeg выполните ffmpeg -list_devices true -f dshow -i dummy — должны появиться video=screen-capture-recorder и audio=virtual-audio-capturer.",
+  "Запись через FFmpeg: ffmpeg -f dshow -i video=screen-capture-recorder -f dshow -i audio=virtual-audio-capturer -c:v libx264 -crf 23 -preset veryfast -c:a aac out.mp4 (остановка — q); проверьте файл.",
+  "Запись через VLC: Медиа → Открыть устройство захвата → Захват экрана → DirectShow → screen-capture-recorder; нажмите «Конвертировать/Воспроизвести» → поток/файл.",
+  "Настройте параметры фильтра (частота кадров/область) в свойствах устройства (в VLC/ffmpeg/графических панелях — по README) и выберите нужную разрядность (x64-приложение с x64-фильтром).",
+  "При проблемах (чёрный экран/сбой) переустановите или удалите фильтр, используйте альтернативу — OBS (захват экрана/аудио) — как более современную замену; интернет не нужен."
+ ],
+ "es": "Screen Capture Recorder (screen-capture-recorder): a DirectShow virtual device for screen and audio capture — lets VLC/FFmpeg/OBS record the desktop without a separate recorder",
+ "ef": [
+  "Screen Capture Recorder To Video Windows Free (rdp/screen-capture-recorder-to-video-windows-free) is a free open-source app: a free open source windows «screen capture» device and recorder (also allows VLC/ffmpeg and others to capture/stream desktop/audio) — it installs virtual DirectShow devices for screen capture (screen-capture-recorder) and audio (virtual-audio-capturer), after which ANY DirectShow-capable program (VLC, FFmpeg, OBS, ffmpeg scripts, CCTV etc.) can capture the desktop and system audio.",
+  "Features: a DirectShow screen-capture video filter (monitor/area choice per filter settings), a virtual audio capturer (recording what the system plays), and a bundled simple recorder (video+audio to file per version), installation of system filters (x86 and x64), frame-rate/capture-area settings in the filter properties. The key value is compatibility: VLC Capture Device → DirectShow → screen-capture-recorder, ffmpeg -f dshow -i video=screen-capture-recorder, OBS capture source.",
+  "It is free (open source, licence in repo), Windows installer Setup.Screen.Capturer.Recorder.v0.13.3.exe (0.13.3, 55.4 MB, Windows 10/11 x64/x86). Useful for scripted recording/streaming via FFmpeg/VLC, CCTV, test stands. Needs admin rights (system DirectShow filters), restart of apps/reboot after install; NOTE: 0.13.3 is old (around 2015) — on new Windows 10/11 x64/x86 filters may conflict or require matching app bitness; on crashes remove the filter (Programs and Features/regsvr32 /u) or use OBS; virtual-audio-capturer may miss WASAPI-only devices; no internet needed."
+ ],
+ "eg": [
+  "Create a restore point; download Setup.Screen.Capturer.Recorder.v0.13.3.exe from GitHub releases (rdp/screen-capture-recorder-to-video-windows-free) and install as administrator (components: screen-capture-recorder, virtual-audio-capturer, recorder).",
+  "Reboot or restart the apps that will capture (VLC/ffmpeg/OBS).",
+  "Check the device list: ffmpeg -list_devices true -f dshow -i dummy — video=screen-capture-recorder and audio=virtual-audio-capturer should appear.",
+  "Record with FFmpeg: ffmpeg -f dshow -i video=screen-capture-recorder -f dshow -i audio=virtual-audio-capturer -c:v libx264 -crf 23 -preset veryfast -c:a aac out.mp4 (stop with q); verify the file.",
+  "Record with VLC: Media → Open Capture Device → Capture screen → DirectShow → screen-capture-recorder; press Convert/Play → stream/file.",
+  "Tune filter settings (frame rate/area) in the device properties (VLC/ffmpeg/UI per README) and match bitness (x64 app with x64 filter).",
+  "On problems (black screen/crash) reinstall or remove the filter; use OBS (screen/audio capture) as the modern replacement; no internet needed."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64/x86; версия 0.13.3 — старая, ~2015 г.)",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый (кодирование — по загрузке)",
+  "ram": "128 МБ (рекомендуется 256 МБ)",
+  "disk": "80 МБ + место под записи",
+  "extra": "Права администратора (установка DirectShow-фильтров); приложения той же разрядности (x64/x86); перезапуск приложений/перезагрузка после установки; точка восстановления; интернет не требуется",
+  "cpuEn": "Any x86-compatible (encoding per load)",
+  "ramEn": "128 MB (256 MB recommended)",
+  "diskEn": "80 MB + recording space",
+  "extraEn": "Admin rights (DirectShow filter install); matching app bitness (x64/x86); restart apps/reboot after install; restore point; no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"663": {
+ "s": "Ext4Fsd (Ext2Fsd): драйвер файловой системы ext2/ext3/ext4 для Windows — доступ к разделам Linux из Проводника (осторожно: бэкап обязателен)",
+ "f": [
+  "Ext4Fsd (bobranten/Ext4Fsd, установщик Ext2Fsd-0.71-setup.exe) — бесплатный драйвер файловой системы с открытым кодом (GPL): «Ext4 file system driver for Windows» — он позволяет Windows читать (и, с осторожностью, записывать) разделы Linux с файловыми системами ext2/ext3/ext4 прямо из Проводника: диски появятся в «Моём компьютере» с буквой, как обычные.",
+  "Возможности: монтирование разделов ext2/ext3/ext4 с назначением буквы диска, чтение/запись файлов (запись поддерживается, но требует осторожности — см. предупреждения), поддержка ext4 с различными возможностями (по версии; журнал/extents/64bit — с оговорками), утилита управления Ext2Fsd (Ext2Mgr) для настройки монтирования/автозапуска, а также работа с образами дисков/флешек (по настройкам). Версия 0.71 — форк/продолжение Ext2Fsd с поддержкой ext4.",
+  "Ext4Fsd бесплатен (GPL), Windows-установщик Ext2Fsd-0.71-setup.exe (0.71, 6,52 МБ, Windows 10/11 x64; драйвер ядра). Полезен для доступа к данным Linux-раздела (двойная загрузка, перенос файлов, чтение дисков из Linux-системы) без загрузки в Linux. ТРЕБУЕТСЯ КРАЙНЯЯ ОСТОРОЖНОСТЬ: драйвер ядра, меняющий доступ к дискам — права администратора обязательны; драйвер может не иметь штатной цифровой подписи (потребуется режим тестирования драйверов/отключение проверки подписи — риск для безопасности, делайте это осознанно и временно; см. README); ЗАПИСЬ НА ext4: журнал/64bit/extents могут повреждать данные — перед монтированием с записью ОБЯЗАТЕЛЬНО сделайте резервную копию данных или монтируйте только для чтения; не монтируйте системные разделы Linux и разделы, к которым есть незавершённые операции; после работы корректно отмонтируйте и отключите автозапуск драйвера; на Windows 11 защита целостности/подписей может блокировать драйвер (см. README); альтернативы: загрузка в Linux/живой USB, WSL2 (доступ к дискам через wsl --mount); интернет не требуется."
+ ],
+ "g": [
+  "СДЕЛАЙТЕ РЕЗЕРВНУЮ КОПИЮ важных данных на Linux-разделе (или работайте только на чтение); создайте точку восстановления Windows.",
+  "Скачайте Ext2Fsd-0.71-setup.exe со страницы релизов GitHub (bobranten/Ext4Fsd) и установите от имени администратора; при запросе о драйвере/подписи следуйте README (возможно, потребуется временно включить тестовый режим драйверов).",
+  "Запустите Ext2Mgr (утилита управления): найдите ваш Linux-раздел (по размеру/метке/типу Linux); убедитесь, что выбрали правильный диск.",
+  "Настройте монтирование: назначьте букву диска (например, L:), при первом использовании выберите режим «только чтение» (Read only) для проверки.",
+  "Откройте «Мой компьютер» → новый диск и проверьте чтение файлов; если всё читается корректно, а запись необходима — сделайте бэкап и осознанно включите запись (или не включайте — для переноса лучше использовать чтение+копирование в Windows).",
+  "После работы: отмонтируйте раздел в Ext2Mgr и отключите автоматическое монтирование драйвера; не оставляйте драйвер активным постоянно (особенно с записью).",
+  "При ошибках (синий экран/повреждение) загрузитесь в Linux и проверьте раздел (fsck), восстановите из бэкапа; отключите/удалите драйвер; безопасные альтернативы — WSL2 (wsl --mount) или загрузка с Linux Live USB."
+ ],
+ "es": "Ext4Fsd (Ext2Fsd): an ext2/ext3/ext4 file system driver for Windows — access Linux partitions from Explorer (caution: backup required)",
+ "ef": [
+  "Ext4Fsd (bobranten/Ext4Fsd, installer Ext2Fsd-0.71-setup.exe) is a free open-source (GPL) file system driver: Ext4 file system driver for Windows — it lets Windows read (and cautiously write) Linux partitions with ext2/ext3/ext4 right from Explorer: the disk appears in This PC with a drive letter like any other.",
+  "Features: mounting ext2/ext3/ext4 partitions with a drive letter, reading/writing files (write is supported but risky — see warnings), ext4 support with caveats (journal/64bit/extents per version), the Ext2Fsd manager (Ext2Mgr) for mount/autostart settings, and working with disk images/USB per settings. 0.71 is a fork/continuation of Ext2Fsd with ext4 support.",
+  "Ext4Fsd is free (GPL), Windows installer Ext2Fsd-0.71-setup.exe (0.71, 6.52 MB, Windows 10/11 x64; kernel driver). Useful for accessing Linux partition data (dual boot, file transfer, reading Linux disks) without booting Linux. EXTREME CAUTION: a kernel driver changing disk access — admin rights mandatory; the driver may lack a standard signature (test signing/disable signature enforcement needed — a security risk, do it consciously and temporarily; see README); WRITING to ext4 may corrupt data (journal/64bit/extents) — ALWAYS back up or mount read-only; never mount Linux system partitions or partitions with pending operations; unmount properly and disable driver autostart; on Windows 11 integrity/signature checks may block the driver (see README); alternatives: boot Linux/live USB, WSL2 (wsl --mount); no internet needed."
+ ],
+ "eg": [
+  "BACK UP important data on the Linux partition (or work read-only); create a Windows restore point.",
+  "Download Ext2Fsd-0.71-setup.exe from GitHub releases (bobranten/Ext4Fsd) and install as administrator; follow the README on driver signing (test signing may be needed temporarily).",
+  "Run Ext2Mgr: find your Linux partition (by size/label/Linux type); make sure you picked the right disk.",
+  "Configure the mount: assign a drive letter (e.g. L:), start with Read only for verification.",
+  "Open This PC → the new drive and check reading; if writes are really needed — back up and consciously enable write (or avoid it: copy files into Windows instead).",
+  "When done unmount in Ext2Mgr and disable automatic driver mounting; do not keep the driver active permanently (especially with write).",
+  "On errors (BSOD/corruption) boot Linux and fsck the partition, restore from backup, disable/remove the driver; safer alternatives: WSL2 (wsl --mount) or a Linux Live USB."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; драйвер ядра — совместимость с новыми сборками ограничена)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "32 МБ",
+  "disk": "10 МБ свободного места",
+  "extra": "Права администратора; возможен тестовый режим драйверов/отключение проверки подписи (см. README); ОБЯЗАТЕЛЬНА резервная копия данных; запись на ext4 — на свой риск; точка восстановления; интернет не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "32 MB",
+  "diskEn": "10 MB free space",
+  "extraEn": "Admin rights; test signing/disable signature enforcement may be needed (see README); BACKUP REQUIRED; writing to ext4 at your own risk; restore point; no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"664": {
+ "s": "PixelPerch: «Dynamic Island» и стеклянный док для Windows 10/11 (x64 и ARM64) на Rust — музыка, календарь, файловая полка, буфер обмена, мини-виджеты",
+ "f": [
+  "PixelPerch (Rover1218/PixelPerch) — бесплатное приложение с открытым кодом (на Rust) для Windows 10/11: «A Dynamic Island and a glass dock (taskbar replacement) for Windows 11 and Windows 10, on x64 and ARM64: music, calendar, file shelf, clipboard and more. One small file, written in Rust» — оно добавляет на рабочий стол «Dynamic Island» в стиле iPhone (компактный плавающий островок с виджетами) и «стеклянный док» (замена панели задач) с лёгким потреблением ресурсов.",
+  "Возможности: Dynamic Island — плавающая капсула с виджетами (управление музыкой/медиаплеерами, календарь/события, файловая полка для временного хранения файлов, буфер обмена, часы/таймеры и др. — по версии), раскрытие по клику/наведению; «стеклянный док» — панель запуска/переключения приложений с эффектом матового стекла (замена или дополнение панели задач, настройка позиции/автоскрытия/прозрачности), настройка внешнего вида/цветов, поддержка x64 и ARM64.",
+  "PixelPerch бесплатен (открытый код, лицензия в репозитории), Windows-сборка PixelPerch-Setup.exe (1.4.0, 2,71 МБ — один небольшой файл; Windows 10/11 x64 и ARM64). Полезен тем, кто хочет кастомизировать рабочий стол: красивый док и виджеты без тяжёлых оболочек. Требует Windows 10/11, прав администратора для установки (или портативно — по релизам), для некоторых функций/эффектов — WebView2 (есть в Windows 10/11); если док заменяет панель задач — убедитесь, что вам удобно (настройте автоскрытие и возврат штатной панели на случай проблем), делайте точку восстановления перед экспериментами с оболочкой; проект молодой (1.4.0) — возможны недочёты; виджеты/интеграции меняются через релизы; интернет не требуется (кроме загрузки)."
+ ],
+ "g": [
+  "Скачайте PixelPerch-Setup.exe со страницы релизов GitHub (Rover1218/PixelPerch) и установите (права администратора); запустите PixelPerch.",
+  "Проверьте, что появился «островок» Dynamic Island (обычно сверху/по центру или по настройке) и/или док; кликните по островку — раскройте виджеты.",
+  "Настройте виджеты: музыка (запустите трек в плеере — должен появиться элемент управления), календарь, буфер обмена, файловая полка (перетащите файл на островок/виджет).",
+  "Настройте док: положение (снизу/по центру), автоскрытие, прозрачность/стиль «стекла», список закреплённых приложений — в настройках приложения.",
+  "Если док заменяет панель задач: проверьте, что часы/трей и переключение окон доступны; при необходимости верните штатную панель задач (Параметры Windows → Персонализация → Панель задач) и используйте PixelPerch как дополнительный док.",
+  "Создайте точку восстановления/запомните, как закрыть приложение (трей), если оболочка мешает; проверьте поведение в полноэкранных играх (по настройкам — скрытие).",
+  "Обновляйтесь через релизы (1.4.x — молодая версия); интерфейс/подсказки — по README; на ARM64 используйте соответствующую сборку."
+ ],
+ "es": "PixelPerch: a Dynamic Island and glass dock for Windows 10/11 (x64 and ARM64) in Rust — music, calendar, file shelf, clipboard, mini-widgets",
+ "ef": [
+  "PixelPerch (Rover1218/PixelPerch) is a free open-source (Rust) app for Windows 10/11: a Dynamic Island and a glass dock (taskbar replacement) for Windows 11 and Windows 10, on x64 and ARM64: music, calendar, file shelf, clipboard and more. One small file, written in Rust — an iPhone-style floating island with widgets plus a glass dock (taskbar replacement) with low resource use.",
+  "Features: Dynamic Island — a floating capsule with widgets (media player controls, calendar/events, a file shelf for temporary files, clipboard, clock/timers per version), expanding on click/hover; the glass dock — an app launch/switch bar with frosted glass (replaces or complements the taskbar; position/auto-hide/opacity settings), appearance/colour tuning, x64 and ARM64 support.",
+  "PixelPerch is free (open source, licence in repo), Windows build PixelPerch-Setup.exe (1.4.0, 2.71 MB — one small file; Windows 10/11 x64 and ARM64). Useful for desktop customisation with no heavy shells. Needs Windows 10/11, admin rights for setup (or portable per releases), WebView2 for some features (in Windows 10/11); if the dock replaces the taskbar make sure you like it (set auto-hide and know how to restore the stock taskbar), take a restore point before shell experiments; young project (1.4.0) — bugs possible; no internet needed."
+ ],
+ "eg": [
+  "Download PixelPerch-Setup.exe from GitHub releases (Rover1218/PixelPerch), install (admin rights) and launch PixelPerch.",
+  "Check that the Dynamic Island appeared (usually top/centre or per settings) and/or the dock; click the island to expand widgets.",
+  "Configure widgets: music (start a track in a player — controls should appear), calendar, clipboard, file shelf (drag a file onto the island/widget).",
+  "Tune the dock: position (bottom/centre), auto-hide, glass transparency/style, pinned apps — in the app settings.",
+  "If the dock replaces the taskbar: verify clock/tray and window switching; if needed restore the stock taskbar (Settings → Personalisation → Taskbar) and use PixelPerch as an extra dock.",
+  "Create a restore point/remember how to close the app (tray) if the shell gets in the way; check fullscreen game behaviour (hide per settings).",
+  "Update via releases (1.4.x is young); rely on the README; on ARM64 use the matching build."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64 и ARM64)",
+  "bit": "x64/ARM64",
+  "cpu": "Любой x86-совместимый/ARM64",
+  "ram": "100 МБ (рекомендуется 256 МБ)",
+  "disk": "30 МБ свободного места",
+  "extra": "Права администратора для установки (или портативно); WebView2 (есть в Windows 10/11) для части функций; точка восстановления перед заменой панели задач; версия 1.4.0 молодая; интернет не требуется",
+  "cpuEn": "Any x86-compatible/ARM64",
+  "ramEn": "100 MB (256 MB recommended)",
+  "diskEn": "30 MB free space",
+  "extraEn": "Admin rights for setup (or portable); WebView2 (in Windows 10/11) for some features; restore point before taskbar replacement; 1.4.0 is young; no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"665": {
+ "s": "dnGrep: мощный графический grep для Windows — регулярные выражения и XPath, поиск внутри архивов, PDF, Word, Excel, PowerPoint, замена с предпросмотром",
+ "f": [
+  "dnGrep (dnGrep/dnGrep) — бесплатный инструмент с открытым кодом (GPL-3.0) для Windows: «Graphical GREP tool for Windows» — это «grep с человеческим лицом»: графический поиск по файлам с регулярными выражениями и не только, поиск внутри архивов и офисных документов, замена с предпросмотром и сохранением результатов в разных форматах.",
+  "Возможности: поиск по обычному тексту, регулярным выражениям (regex), XPath/XQuery (в XML), поиск по шаблону имени файла и по содержимому в выбранных папках/дисках; поиск ВНУТРИ файлов: ZIP/7z/TAR/GZ и др. архивов, PDF, Word (.doc/.docx), Excel (.xls/.xlsx), PowerPoint, OpenDocument, а также в текстовых/code-файлах; параметры поиска: регистр, целое слово, многострочный, контекстные строки (до/после), исключения папок/файлов, выбор кодировки; замена (Replace) с предпросмотром изменений и резервными копиями; сохранение результатов/закладок, а также «хлебные крошки»/навигация по совпадениям.",
+  "dnGrep бесплатен (GPL-3.0), Windows-сборка dnGREP.5.1.15.x64.msi (5.1.15.0, 69,1 МБ, Windows 10/11 x64; есть x86-сборка в релизах). Полезен разработчикам, аналитикам, сисадминам и всем, кто ищет текст по тысячам файлов документов и архивов (без программирования): найти информацию в логах, PDF-отчётах, документах Word/Excel, заменить строки в проекте. Требует .NET Framework 4.8 и/или .NET Desktop Runtime (в зависимости от версии — установщик подскажет/поставит), прав администратора для установки; для поиска внутри PDF/Office/архивов — соответствующие движки включены в установщик (по версии); интерфейс частью переведён (русский — по наличию в настройках/языках); при массовой замене делайте резервные копии (dnGrep создаёт бэкапы по настройке) и проверяйте предпросмотр; интернет не требуется."
+ ],
+ "g": [
+  "Скачайте dnGREP.5.1.15.x64.msi со страницы релизов GitHub (dnGrep/dnGrep) и установите; запустите dnGrep.",
+  "Укажите папку/файл для поиска (Search in — папка или список) и введите шаблон в Search for; при необходимости включите Regular expression (regex) и настройте параметры (регистр, целое слово, контекст).",
+  "Ограничьте область: File types (например, *.cs;*.json) и исключения (Exclude), при необходимости — Search in archives/PDF/Office (по типам файлов).",
+  "Нажмите Search — слева/снизу появится список файлов с совпадениями; нажмите на совпадение — справа откроется фрагмент с подсветкой (и контекстные строки).",
+  "Для навигации используйте фильтры по пути/типу и закладки; сохраните результаты (Export — CSV/текст/XML — по версии) для отчёта.",
+  "Для замены: перейдите на вкладку Replace, введите Express/замену, нажмите Preview — проверьте найденные замены, затем Replace; убедитесь, что созданы резервные копии (по настройке).",
+  "Настройте язык интерфейса/тему в Options; обновляйтесь через релизы; при поиске в защищённых папках запускайте от администратора."
+ ],
+ "es": "dnGrep: a powerful graphical grep for Windows — regex and XPath, search inside archives, PDF, Word, Excel, PowerPoint, replace with preview",
+ "ef": [
+  "dnGrep (dnGrep/dnGrep) is a free open-source (GPL-3.0) tool for Windows: Graphical GREP tool for Windows — grep with a human face: graphical file search with regular expressions and more, search inside archives and office documents, replace with preview and result export.",
+  "Features: plain text, regex, XPath/XQuery (XML), file-name pattern and content search in chosen folders/drives; search INSIDE files: ZIP/7z/TAR/GZ archives, PDF, Word (.doc/.docx), Excel (.xls/.xlsx), PowerPoint, OpenDocument and text/code files; options: case, whole word, multiline, context lines before/after, folder/file exclusions, encoding; Replace with preview and backups; saved results/bookmarks and match navigation.",
+  "dnGrep is free (GPL-3.0), Windows build dnGREP.5.1.15.x64.msi (5.1.15.0, 69.1 MB, Windows 10/11 x64; x86 build in releases). Useful for developers, analysts, sysadmins and anyone searching text across thousands of documents and archives: logs, PDF reports, Word/Excel, string replacement in a project. Needs .NET Framework 4.8 and/or .NET Desktop Runtime (per version — the installer prompts/installs), admin rights for setup; PDF/Office/archive engines are bundled per version; partial UI localisation (Russian per settings/languages); back up before mass replace and check the preview; no internet needed."
+ ],
+ "eg": [
+  "Download dnGREP.5.1.15.x64.msi from GitHub releases (dnGrep/dnGrep), install and launch dnGrep.",
+  "Set the Search in folder/file list and type the pattern in Search for; enable Regular expression (regex) and tune options (case, whole word, context).",
+  "Limit the scope: File types (e.g. *.cs;*.json) and Exclude; enable Search in archives/PDF/Office per file types.",
+  "Press Search — the file list with matches appears; click a match to open the highlighted excerpt (with context lines) on the right.",
+  "Navigate with path/type filters and bookmarks; export results (CSV/text/XML per version) for a report.",
+  "For replacement: open the Replace tab, enter the replacement, press Preview — check matches, then Replace; confirm backups are created (per settings).",
+  "Set UI language/theme in Options; update via releases; run as administrator when searching protected folders."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64/x86)",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (рекомендуется 512 МБ)",
+  "disk": "150 МБ свободного места",
+  "extra": ".NET Framework 4.8 и/или .NET Desktop Runtime (по версии); права администратора для установки; резервные копии при массовой замене; интерфейс частично локализован; интернет не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (512 MB recommended)",
+  "diskEn": "150 MB free space",
+  "extraEn": ".NET Framework 4.8 and/or .NET Desktop Runtime (per version); admin rights for setup; backups for mass replace; UI partially localised; no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"666": {
+ "s": "Skales: персональная платформа ИИ-агентов для рабочего стола (Windows/macOS/Linux/iOS/Android) — чат, код (Skales Code), Flow, автоматизации, computer use, браузер, голос",
+ "f": [
+  "Skales (skalesapp/skales) — бесплатное приложение с открытым кодом: «Personal AI agent harness for macOS, Windows, Linux, Android & iOS. New: Skales Scout, lasting AI agents that keep working on your desk, each optionally in its own virtual machine. Chat, coding (Skales Code), Flow, automations, computer use, browser, voice» — платформа-обвязка для персональных ИИ-агентов: агенты работают на вашем рабочем столе постоянно (Skales Scout), каждый — при желании в собственной виртуальной машине.",
+  "Возможности: чат с ИИ и агентами (мультимодельность — свои API-ключи/локальные модели по настройкам), Skales Code — помощник в написании кода, Flow — визуальные сценарии/цепочки шагов, автоматизации по расписанию/событиям, computer use (агент управляет ПК: клики/ввод — по возможностям), браузер-агент (навигация/сбор данных), голосовой ввод/вывод, долгоживущие агенты Scout (выполняют задачи в фоне), а также песочница/ВМ для агентов (по версии) и интеграции.",
+  "Skales бесплатен (открытый код, лицензия в репозитории), Windows-сборка Skales-Setup-12.9.70.exe (12.9.70, 345 МБ, Windows 10/11 x64; также macOS/Linux/Android/iOS). Полезен тем, кто хочет «своих» ИИ-агентов с автоматизациями и работой на компьютере, а не только чат в браузере. Требует ключи API провайдеров (или локальные модели) и интернет, серьёзное железо для ВМ/локальных моделей (8+ ГБ ОЗУ, 16 ГБ рекомендуется; диск под ВМ), прав администратора для установки/ВМ; БЕЗОПАСНОСТЬ: computer use и автоматизации дают агенту реальный контроль над ПК и данными — запускайте в отдельной ВМ/пользователе, ограничивайте доступ к папкам/аккаунтам, не вставляйте пароли/секреты в задачи, проверяйте действия (особенно в браузере/файлах); проект крупный по объёму (345 МБ) и молодой — тестируйте на изолированной машине, обновляйтесь через релизы."
+ ],
+ "g": [
+  "Установите приложение: скачайте Skales-Setup-12.9.70.exe со страницы релизов GitHub (skalesapp/skales) и установите (права администратора); запустите Skales.",
+  "Пройдите настройку моделей: добавьте API-ключ провайдера (OpenAI/Anthropic/Google и др. — по настройкам) или подключите локальную модель; проверьте ответ в чате.",
+  "Попробуйте Skales Code: попросите написать/объяснить небольшой фрагмент кода; проверьте результат.",
+  "Создайте простой Flow/автоматизацию (например, «по расписанию собрать сводку из RSS/сайта и сохранить в файл») — запустите и проверьте выполнение.",
+  "Включите Skales Scout (долгоживущий агент): дайте фоновую задачу и проверьте уведомления/отчёт; по возможности включите для агента отдельную ВМ/песочницу (по версии).",
+  "Осторожно попробуйте computer use/браузер-агента в тестовой папке/профиле: агент выполняет клики/переходы — ограничьте доступ к важным данным и следите за действиями.",
+  "Настройте голосовой ввод и уведомления; обновляйтесь через релизы; не давайте агентам пароли/секреты и не оставляйте unsupervised-доступ на рабочих ПК без изоляции."
+ ],
+ "es": "Skales: a personal AI agent platform for the desktop (Windows/macOS/Linux/iOS/Android) — chat, coding (Skales Code), Flow, automations, computer use, browser, voice",
+ "ef": [
+  "Skales (skalesapp/skales) is a free open-source app: a personal AI agent harness for macOS, Windows, Linux, Android & iOS. New: Skales Scout, lasting AI agents that keep working on your desk, each optionally in its own virtual machine. Chat, coding (Skales Code), Flow, automations, computer use, browser, voice — a platform for personal AI agents working on your desktop (Skales Scout), each optionally inside its own VM.",
+  "Features: chat with AI/agents (multi-model — own API keys/local models per settings), Skales Code — a coding helper, Flow — visual step chains, scheduled/event automations, computer use (the agent controls the PC: clicks/input per capabilities), a browser agent (navigation/data collection), voice input/output, long-living Scout agents (background tasks), optional agent sandboxes/VMs per version and integrations.",
+  "Skales is free (open source, licence in repo), Windows build Skales-Setup-12.9.70.exe (12.9.70, 345 MB, Windows 10/11 x64; macOS/Linux/Android/iOS too). Useful for personal agents with automations working on your computer, not just a browser chat. Needs provider API keys (or local models) and internet, serious hardware for VMs/local models (8+ GB RAM, 16 GB recommended; disk for VMs), admin rights for setup/VMs; SECURITY: computer use and automations give the agent real control over your PC — run in a separate VM/user, limit folder/account access, no passwords in tasks, review actions; young big app — test on an isolated machine, update via releases."
+ ],
+ "eg": [
+  "Install: download Skales-Setup-12.9.70.exe from GitHub releases (skalesapp/skales), install (admin rights) and launch Skales.",
+  "Configure models: add a provider API key (OpenAI/Anthropic/Google etc. per settings) or connect a local model; test a chat reply.",
+  "Try Skales Code: ask for a small code snippet/explanation; verify the result.",
+  "Create a simple Flow/automation (e.g. «on schedule collect a summary from an RSS/site and save to a file») — run and verify.",
+  "Enable Skales Scout: give a background task and check notifications/report; enable a separate VM/sandbox for the agent if available.",
+  "Carefully try computer use/browser agent in a test folder/profile: the agent clicks/navigates — limit access to important data and watch actions.",
+  "Set up voice input and notifications; update via releases; never give agents passwords/secrets and avoid unattended access on work PCs without isolation."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также macOS/Linux/Android/iOS)",
+  "bit": "x64",
+  "cpu": "x86-64 (4+ ядра; для ВМ — больше)",
+  "ram": "8 ГБ (рекомендуется 16 ГБ)",
+  "disk": "1 ГБ + ВМ/локальные модели (по желанию)",
+  "extra": "API-ключи провайдеров или локальные модели; интернет; права администратора для установки; для ВМ/computer use желательна виртуализация; изолируйте агентов, не давайте секреты",
+  "cpuEn": "x86-64 (4+ cores; more for VMs)",
+  "ramEn": "8 GB (16 GB recommended)",
+  "diskEn": "1 GB + VMs/local models (optional)",
+  "extraEn": "Provider API keys or local models; internet; admin rights for setup; virtualization for VMs/computer use; isolate agents, no secrets"
+ },
+ "shot": {"action": "keep"}
+},
+"667": {
+ "s": "Window.js: открытый JavaScript-рантайм для графического программирования на рабочем столе — окна, 2D/3D-графика, WebGL-подобный API (для разработчиков)",
+ "f": [
+  "Window.js (windowjs/windowjs) — бесплатный рантайм с открытым кодом (MIT) для Windows/macOS/Linux: «Window.js is an open-source Javascript runtime for desktop graphics programming» — это движок, который позволяет писать настольные графические приложения на JavaScript без браузера и Electron: открывать окна, рисовать 2D- и 3D-графику (WebGL/текстуры/шейдеры — по API), загружать ресурсы и обрабатывать ввод — с быстрым нативным рендерером.",
+  "Возможности: JavaScript-скрипты как приложение (windowjs app.js или встроенный файл), окно с Canvas-подобным API (2D-контекст: линии, фигуры, текст, изображения) и WebGL-контекстом для 3D/шейдеров, управление окнами/событиями (клавиатура/мышь/таймеры), загрузка изображений/шрифтов/файлов, а также встроенный JavaScript-движок (QuickJS/V8 — по сборке) и примеры в репозитории (2D/3D-демо, игры).",
+  "Window.js бесплатен (MIT), Windows-архив windowjs-windows-x64.zip (0.2.1, 7,42 МБ, Windows 10/11 x64, распаковать; один exe). Это НЕ программа для обычных пользователей, а ИНСТРУМЕНТ РАЗРАБОТЧИКА (аналог Electron для графики, но легче): требуется умение программировать на JavaScript, понимание Canvas/WebGL; права администратора не требуются (портативно); интерфейс/документация на английском; проект экспериментальный (0.2.1) — API может меняться, часть возможностей нестабильна; запуск примеров: windowjs.exe example.js (см. README/папку examples); для продакшн-приложений оценивайте зрелость (альтернативы: Electron/Neutralino/Tauri)."
+ ],
+ "g": [
+  "Скачайте windowjs-windows-x64.zip со страницы релизов GitHub (windowjs/windowjs), распакуйте в папку (например, C:\\Tools\\windowjs); убедитесь, что windowjs.exe запускается из терминала.",
+  "Изучите README и примеры: посмотрите доступные API (window, Canvas 2D, WebGL, ввод, таймеры) и синтаксис запуска (windowjs app.js).",
+  "Создайте минимальный скрипт: const { window } = require('windowjs'); — создайте окно размера 800x600, получите 2D-контекст и нарисуйте прямоугольник/текст.",
+  "Запустите скрипт: windowjs.exe app.js — проверьте, что окно открылось и графика отображается.",
+  "Усложните: загрузите изображение (texture), обработайте событие клавиатуры (например, закрытие по Esc), добавьте анимацию по таймеру/requestAnimationFrame (по API).",
+  "Попробуйте WebGL-пример из папки examples (шейдер/треугольник/3D) — убедитесь, что GPU-контекст работает; при сбоях проверьте драйверы видеокарты.",
+  "Соберите своё приложение в один exe (упаковка скриптов в snapshot — по README, если доступно); учитывайте экспериментальный статус (0.2.1): тестируйте на целевых ПК."
+ ],
+ "es": "Window.js: an open-source JavaScript runtime for desktop graphics programming — windows, 2D/3D graphics, WebGL-like API (for developers)",
+ "ef": [
+  "Window.js (windowjs/windowjs) is a free open-source (MIT) runtime for Windows/macOS/Linux: Window.js is an open-source Javascript runtime for desktop graphics programming — an engine to write desktop graphics apps in JavaScript without a browser or Electron: open windows, draw 2D and 3D graphics (WebGL/textures/shaders per API), load assets and handle input with a fast native renderer.",
+  "Features: JavaScript files as an app (windowjs app.js or embedded), a window with a Canvas-like API (2D context: lines, shapes, text, images) and a WebGL context for 3D/shaders, window/event control (keyboard/mouse/timers), loading images/fonts/files, an embedded JS engine (QuickJS/V8 per build) and examples (2D/3D demos, games).",
+  "Window.js is free (MIT), Windows archive windowjs-windows-x64.zip (0.2.1, 7.42 MB, Windows 10/11 x64, unpack; one exe). It is NOT an end-user app but a DEVELOPER tool (an Electron-like engine for graphics, only lighter): needs JavaScript and Canvas/WebGL knowledge; no admin rights (portable); English docs; experimental (0.2.1) — API may change, some features unstable; run examples: windowjs.exe example.js (see README/examples); evaluate maturity for production (alternatives: Electron/Neutralino/Tauri)."
+ ],
+ "eg": [
+  "Download windowjs-windows-x64.zip from GitHub releases (windowjs/windowjs), unpack (e.g. C:\\Tools\\windowjs); check windowjs.exe runs from a terminal.",
+  "Read the README and examples: review the APIs (window, Canvas 2D, WebGL, input, timers) and launch syntax (windowjs app.js).",
+  "Write a minimal script: const { window } = require('windowjs'); — create an 800x600 window, get the 2D context and draw a rectangle/text.",
+  "Run it: windowjs.exe app.js — the window opens and renders graphics.",
+  "Extend: load an image (texture), handle a key event (close on Esc), add animation via timers/requestAnimationFrame per API.",
+  "Try a WebGL example from examples (shader/triangle/3D) — verify the GPU context; on failures check graphics drivers.",
+  "Bundle your app into one exe (script snapshot per README if available); mind the experimental status (0.2.1): test on target PCs."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также macOS/Linux)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый (3D — желателен GPU)",
+  "ram": "64 МБ (рекомендуется 128 МБ)",
+  "disk": "30 МБ свободного места",
+  "extra": "Навыки программирования на JavaScript; права администратора не требуются (портативно); документация на английском; проект экспериментальный (0.2.1); интернет не требуется",
+  "cpuEn": "Any x86-compatible (GPU preferred for 3D)",
+  "ramEn": "64 MB (128 MB recommended)",
+  "diskEn": "30 MB free space",
+  "extraEn": "JavaScript programming skills; no admin rights (portable); English docs; experimental project (0.2.1); no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"668": {
+ "s": "Nimbalyst: открытое визуальное рабочее пространство для Claude Code, Codex и OpenCode — параллельные ИИ-агенты, правка результатов в Markdown/макетах/диаграммах, трекинг задач",
+ "f": [
+  "Nimbalyst (nimbalyst/nimbalyst) — бесплатное приложение с открытым кодом (MIT) для Windows/macOS/Linux: «Nimbalyst — The open-source visual workspace for Claude Code, Codex, and OpenCode. Run multiple coding agents in parallel, edit their work visually in markdown, mockups, and diagrams, and track tasks. Free, MIT-licensed desktop app» — визуальная среда для работы с кодинг-агентами: несколько агентов параллельно, их результат можно править не в терминале, а визуально — в Markdown-документах, макетах и диаграммах, плюс трекер задач.",
+  "Возможности: запуск нескольких агентов (Claude Code, Codex, OpenCode — по поддержке) над одним/разными проектами параллельно, визуальное редактирование результатов агента: Markdown-документы (WYSIWYG), макеты интерфейсов/мокапы, диаграммы (схемы/потоки — по версии), трекинг задач/плана (Kanban/список — по версии), просмотр диффов/файлов, единое рабочее пространство проекта с сохранением на диске (данные — ваши файлы), MIT-лицензия.",
+  "Nimbalyst бесплатен (MIT), Windows-сборка Nimbalyst-Windows-x64.exe (0.87.2, 439 МБ, Windows 10/11 x64). Полезен командам и разработчикам, которые хотят визуально управлять работой кодинг-агентов и править документацию/макеты/схемы без ручного редактирования текста. Требует установленных CLI-агентов (Claude Code/Codex/OpenCode) и ваших подписок/API-ключей, Node.js/окружения для агентов (по README), интернет/API провайдеров, прав администратора для установки; БЕЗОПАСНОСТЬ: агенты меняют код и выполняют команды — ревьюйте диффы/результаты, не давайте лишних прав, секреты — в переменные окружения, а не в чат; проект молодой (0.87.2) — возможны ошибки, часть интеграций в развитии; обновляйтесь через релизы."
+ ],
+ "g": [
+  "Установите CLI-агентов (Claude Code/Codex/OpenCode) и проверьте их работу в терминале; скачайте Nimbalyst-Windows-x64.exe со страницы релизов GitHub (nimbalyst/nimbalyst) и установите; запустите Nimbalyst.",
+  "Откройте рабочую папку/проект (Git-репозиторий рекомендуется) — Nimbalyst покажет файлы и рабочее пространство.",
+  "Подключите агента: в настройках выберите Claude Code/Codex/OpenCode (при необходимости укажите путь к CLI и ключи/провайдера); проверьте, что агент запускается.",
+  "Создайте задачу/план (в трекере): опишите цель и запустите агента — наблюдайте выполнение.",
+  "Запустите второго агента на другую задачу параллельно (второе окно/панель); следите за статусами (кто завершил/ждёт ввода).",
+  "Откройте результат визуально: Markdown — поправьте текст в WYSIWYG; макет/диаграмму — отредактируйте на холсте; сравните диффы кода.",
+  "Зафиксируйте изменения в Git (ревью + коммит); не давайте агентам секреты в чат; обновляйтесь через релизы (0.87.x — молодая версия)."
+ ],
+ "es": "Nimbalyst: an open visual workspace for Claude Code, Codex and OpenCode — parallel AI agents, visual editing in Markdown/mockups/diagrams, task tracking",
+ "ef": [
+  "Nimbalyst (nimbalyst/nimbalyst) is a free open-source (MIT) app for Windows/macOS/Linux: The open-source visual workspace for Claude Code, Codex, and OpenCode. Run multiple coding agents in parallel, edit their work visually in markdown, mockups, and diagrams, and track tasks. Free, MIT-licensed desktop app — a visual environment for coding agents: several agents in parallel, with their output edited visually — Markdown documents, mockups and diagrams, plus task tracking.",
+  "Features: running several agents (Claude Code, Codex, OpenCode per support) on one/several projects in parallel, visual editing of agent output: Markdown documents (WYSIWYG), UI mockups, diagrams (flows/charts per version), task/plan tracking (Kanban/list per version), diffs/file viewing, a project workspace stored on disk (your files), MIT licence.",
+  "Nimbalyst is free (MIT), Windows build Nimbalyst-Windows-x64.exe (0.87.2, 439 MB, Windows 10/11 x64). Useful for teams/developers managing coding agents visually and editing docs/mockups/diagrams without hand-editing text. Needs installed CLI agents (Claude Code/Codex/OpenCode) and your subscriptions/API keys, Node.js/agent environment per README, internet/LLM APIs, admin rights for setup; SECURITY: agents edit code and run commands — review diffs/results, limit rights, keep secrets in environment variables not in chat; young project (0.87.2) — bugs possible, some integrations evolving; update via releases."
+ ],
+ "eg": [
+  "Install CLI agents (Claude Code/Codex/OpenCode) and verify them in a terminal; download Nimbalyst-Windows-x64.exe from GitHub releases (nimbalyst/nimbalyst), install and launch Nimbalyst.",
+  "Open the workspace/project folder (a Git repo recommended) — Nimbalyst shows files and the workspace.",
+  "Connect an agent: pick Claude Code/Codex/OpenCode in settings (set the CLI path and keys/provider if needed); verify it starts.",
+  "Create a task/plan in the tracker: describe the goal and start the agent — watch execution.",
+  "Start a second agent on another task in parallel (second pane/window); follow statuses (done/awaiting input).",
+  "Open the result visually: fix Markdown in WYSIWYG; edit the mockup/diagram on the canvas; review code diffs.",
+  "Commit changes to Git (review + commit); never put secrets into agent chats; update via releases (0.87.x is young)."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также macOS/Linux)",
+  "bit": "x64",
+  "cpu": "x86-64 (4+ ядра рекомендуется)",
+  "ram": "1 ГБ (рекомендуется 2 ГБ+)",
+  "disk": "800 МБ + проекты",
+  "extra": "Установленные CLI-агенты (Claude Code/Codex/OpenCode) и ваши подписки/ключи; интернет/API провайдеров; права администратора для установки; Node.js/окружение агентов (по README); версия 0.87.x молодая",
+  "cpuEn": "x86-64 (4+ cores recommended)",
+  "ramEn": "1 GB (2 GB+ recommended)",
+  "diskEn": "800 MB + projects",
+  "extraEn": "Installed CLI agents (Claude Code/Codex/OpenCode) and your subscriptions/keys; internet/LLM APIs; admin rights for setup; Node.js/agent environment (per README); 0.87.x is young"
+ },
+ "shot": {"action": "keep"}
+},
+"669": {
+ "s": "Audio Share: трансляция звука Windows на Android и в браузер по локальной сети — сервер-трей на ПК и приёмник на телефоне (HTTP, без аккаунтов)",
+ "f": [
+  "Audio Share (mkckr0/audio-share) — бесплатный проект с открытым кодом (GPL-3.0): сервер для Windows (AudioShareServer.exe) и приложение для Android (из F-Droid/GitHub) — он передаёт звук, воспроизводимый на компьютере (системный звук/медиа — по настройкам захвата), на телефон Android или в браузер по локальной сети через HTTP, без облака и аккаунтов.",
+  "Возможности: сервер захватывает системный звук Windows (WASAPI loopback — всё, что звучит на устройстве вывода) и отдаёт его по HTTP-стриму; приложение Android подключается по адресу сервера (QR/ввод адреса — по версии), регулирует громкость на приёмнике, буферизацию/задержку и позволяет слушать звук с ПК на телефоне (наушники/колонка); веб-интерфейс/браузерный плеер для прослушивания с любого устройства в сети; настройки порта/качества/устройства вывода, иконка в трее и консольный режим сервера.",
+  "Audio Share бесплатен (GPL-3.0), Windows-файл AudioShareServer.exe (0.3.4, 3,44 МБ, Windows 10/11 x64 — один серверный exe; Android-приложение — в релизах/GitHub, веб-плеер — по адресу сервера). Полезен тем, кто хочет слушать звук с компьютера на телефоне/планшете/другом ПК в той же сети (кухня, спальня, тестовые колонки). Требует ПК и приёмник в одной локальной сети (Wi-Fi/LAN), разрешения в брандмауэре Windows (частная сеть) на порт сервера (по умолчанию — см. окно сервера/README), работающего устройства вывода звука (для loopback); права администратора не требуются (кроме правила брандмауэра); интернет не требуется (только LAN); интерфейс англоязычный/двуязычный; проект молодой (0.3.4), но стабильный в базовом сценарии; не открывайте порт в интернет без необходимости; соблюдайте авторские права при трансляции музыки."
+ ],
+ "g": [
+  "Скачайте AudioShareServer.exe со страницы релизов GitHub (mkckr0/audio-share) и запустите; при запросе брандмауэра разрешите доступ для частной сети (порт по умолчанию — смотрите в окне сервера/README).",
+  "Включите на ПК воспроизведение любого звука (музыка/видео) — сервер захватывает системный вывод (WASAPI loopback); убедитесь, что выбрано правильное устройство вывода.",
+  "Проверьте браузерный приёмник: откройте в браузере на телефоне/ПК адрес http://IP_ПК:порт (из окна сервера) — нажмите Play/Unmute и проверьте звук.",
+  "Установите приложение Audio Share для Android (из релизов GitHub/F-Droid — по README), откройте и введите адрес сервера (или отсканируйте QR из окна сервера).",
+  "Проверьте воспроизведение в приложении: отрегулируйте задержку/буфер и громкость; при «треске» увеличьте буфер, при большой задержке — уменьшите (по настройкам).",
+  "Настройте параметры сервера (качество/битрейт/порт/устройство вывода — по интерфейсу/README); можно свернуть в трей и использовать во время работы.",
+  "Остановите сервер после использования; не публикуйте порт в интернет; соблюдайте авторские права; обновляйтесь через релизы (обновляйте и Android-приложение вместе с сервером)."
+ ],
+ "es": "Audio Share: stream Windows audio to Android and a browser over the LAN — a tray server on the PC and a receiver on the phone (HTTP, no accounts)",
+ "ef": [
+  "Audio Share (mkckr0/audio-share) is a free open-source (GPL-3.0) project: a Windows server (AudioShareServer.exe) and an Android app (F-Droid/GitHub) — it sends the sound played on the computer (system audio per capture settings) to an Android phone or a browser over the local network via HTTP, with no cloud and no accounts.",
+  "Features: the server captures Windows system audio (WASAPI loopback — everything on the output device) and streams it over HTTP; the Android app connects by server address (QR/manual per version), adjusts receiver volume, buffering/latency; a web/browser player lets any device on the network listen; port/quality/output device settings, tray icon and a console server mode.",
+  "Audio Share is free (GPL-3.0), Windows file AudioShareServer.exe (0.3.4, 3.44 MB, Windows 10/11 x64 — one server exe; the Android app in releases/GitHub, web player at the server address). Useful for listening to PC audio on a phone/tablet/other PC on the same network. Needs PC and receiver on one LAN, a Windows Firewall allowance (Private network) for the server port (default per the server window/README), a working audio output device (for loopback); no admin rights (except the firewall rule); no internet (LAN only); young project (0.3.4) but stable in the basic scenario; never expose the port to the internet; respect copyright."
+ ],
+ "eg": [
+  "Download AudioShareServer.exe from GitHub releases (mkckr0/audio-share) and run it; allow the firewall prompt for Private network (default port in the server window/README).",
+  "Play any sound on the PC (music/video) — the server captures the system output (WASAPI loopback); ensure the right output device.",
+  "Check the browser receiver: open http://PC_IP:port (from the server window) on a phone/PC browser — press Play/Unmute and verify sound.",
+  "Install the Audio Share Android app (GitHub releases/F-Droid per README), open it and enter the server address (or scan the QR from the server window).",
+  "Verify playback in the app: tune latency/buffer and volume; on crackles increase the buffer, on high delay decrease it (per settings).",
+  "Tune server options (quality/bitrate/port/output device per UI/README); minimise to tray and keep using the PC.",
+  "Stop the server afterwards; never publish the port to the internet; respect copyright; update via releases (update the Android app together with the server)."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64) — сервер; приёмник: Android (F-Droid/GitHub) или браузер",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "32 МБ (рекомендуется 64 МБ)",
+  "disk": "10 МБ свободного места",
+  "extra": "Общая локальная сеть для ПК и приёмника; разрешение порта в брандмауэре (частная сеть); Android-устройство или браузер; рабочее устройство вывода звука; права администратора не требуются; интернет не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "32 MB (64 MB recommended)",
+  "diskEn": "10 MB free space",
+  "extraEn": "A shared LAN for PC and receiver; firewall allowance for the port (Private network); an Android device or a browser; a working audio output device; no admin rights; no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"670": {
+ "s": "PowerRemoteDesktop: удалённый рабочий стол, целиком написанный на PowerShell — скрипты сервера и клиента (PoC; только для своих машин и лабораторий)",
+ "f": [
+  "PowerRemoteDesktop (DarkCoderSc/PowerRemoteDesktop) — бесплатный исследовательский инструмент с открытым кодом: «Remote Desktop entirely coded in PowerShell» — удалённый рабочий стол (просмотр экрана и управление мышью/клавиатурой), полностью реализованный на PowerShell: набор скриптов сервера (на управляемой машине) и клиента (на машине оператора), обменивающихся данными по сети без установки отдельных программ.",
+  "Как работает: на целевой машине запускается серверный PowerShell-скрипт (слушает порт; при необходимости — от имени администратора для доступа к рабочему столу/вводу), на машине оператора — клиентский скрипт (подключается по IP/порту и показывает экран, передаёт мышь/клавиатуру — в пределах реализации PoC; список параметров и протокол описаны в README); проект демонстрирует, что для удалённого доступа не нужны бинарники/установщики — достаточно PowerShell, что делает его интересным с точки зрения исследования безопасности (как атакующие/защитники могут использовать/обнаруживать такие инструменты).",
+  "PowerRemoteDesktop бесплатен (открытый код, лицензия в репозитории), Windows-архив PowerRemoteDesktop-v4-0-0.zip (4-0-0-Stable, 43,9 КБ — только скрипты PowerShell; Windows 10/11 x64/x86 с PowerShell 5.1+). Полезен исследователям безопасности/пентестерам для авторизованных лабораторных демонстраций и администраторам как учебный пример (не для повседневного управления — производительность/функции несравнимы с RDP/rustdesk/Airhand). ТРЕБУЕТСЯ ОСТОРОЖНОСТЬ: это инструмент удалённого контроля, не имеющий штатной подписи/репутации — антивирусы/EDR/Defender почти наверняка помечают такие скрипты как вредоносные/hacktool (это ожидаемо); использовать ТОЛЬКО на собственных машинах в изолированной лабораторной сети или в рамках письменного авторизованного теста на проникновение; НЕ запускать на чужих системах/рабочих ПК (незаконно и рискованно); требования: PowerShell 5.1+, открытый порт в брандмауэре, сетевой доступ между клиентом и сервером, права администратора (для ввода/экрана в ряде сценариев), понимание того, что протокол не рассчитан на интернет (нет шифрования/аутентификации должного уровня — только доверенная LAN/изолированный стенд); интернет не требуется."
+ ],
+ "g": [
+  "Убедитесь, что контекст легален: только собственные устройства в изолированной лабораторной/учебной сети; НЕ запускайте на рабочих/чужих ПК.",
+  "Подготовьте тестовую ВМ Windows с PowerShell 5.1+ (снапшот перед экспериментами; в лаборатории можно временно отключить Defender/добавить исключения, понимая риски).",
+  "Скачайте PowerRemoteDesktop-v4-0-0.zip со страницы релизов GitHub (DarkCoderSC/PowerRemoteDesktop) и распакуйте; прочитайте README (синтаксис запуска сервера/клиента, порт, параметры).",
+  "На управляемой машине (ВМ) запустите серверный скрипт из PowerShell (в лаборатории — от имени администратора, по README); разрешите порт в брандмауэре для частной сети.",
+  "На машине оператора запустите клиентский скрипт, укажите IP и порт сервера (по README); дождитесь подключения и появления изображения экрана.",
+  "Проверьте передачу управления (мышь/клавиатура) и завершите сеанс штатно (закрытие клиента/команда — по README); оцените задержку (PoC медленнее RDP).",
+  "После теста удалите/откатите ВМ, верните настройки безопасности; составьте заметки для исследования/отчёта; для реальной работы используйте RDP/rustdesk/Airhand; инструмент не для продакшна."
+ ],
+ "es": "PowerRemoteDesktop: a remote desktop written entirely in PowerShell — server and client scripts (PoC; for your own machines and labs only)",
+ "ef": [
+  "PowerRemoteDesktop (DarkCoderSC/PowerRemoteDesktop) is a free open-source research tool: Remote Desktop entirely coded in PowerShell — a remote desktop (screen view and mouse/keyboard control) fully implemented in PowerShell: a set of server (managed machine) and client (operator machine) scripts exchanging data over the network with no installed binaries.",
+  "How it works: the server PowerShell script runs on the target (listens on a port; elevated when desktop/input access is needed), the client script on the operator machine connects by IP/port, shows the screen and sends mouse/keyboard per the PoC implementation (parameters and protocol in the README); the project shows that remote access needs nothing but PowerShell, which is interesting for security research (how attackers/defenders use/detect such tools).",
+  "PowerRemoteDesktop is free (open source, licence in repo), archive PowerRemoteDesktop-v4-0-0.zip (4-0-0-Stable, 43.9 KB — PowerShell scripts only; Windows 10/11 x64/x86 with PowerShell 5.1+). Useful for security researchers/pentesters for authorised lab demos and for admins as a teaching example (not for daily remote control — performance/features are far below RDP/rustdesk/Airhand). CAUTION: a remote-control tool with no standard signature/reputation — antivirus/EDR/Defender will almost certainly flag the scripts as malicious/hacktool (expected); use ONLY on your own machines in an isolated lab network or under a written authorised pentest; NEVER run on others' or work PCs (illegal/risky); needs PowerShell 5.1+, an open port in the firewall, network access, admin rights in some scenarios; the protocol is not meant for the internet (no proper encryption/auth — trusted LAN/isolated stand only); no internet needed."
+ ],
+ "eg": [
+  "Confirm the legal context: your own devices in an isolated lab/training network only; NEVER run on work/third-party PCs.",
+  "Prepare a Windows test VM with PowerShell 5.1+ (snapshot before experiments; in the lab you may temporarily exclude it in Defender, understanding the risk).",
+  "Download PowerRemoteDesktop-v4-0-0.zip from GitHub releases (DarkCoderSC/PowerRemoteDesktop), unpack and read the README (server/client launch syntax, port, options).",
+  "On the managed machine (VM) start the server script from PowerShell (elevated in the lab per README); allow the port in the firewall for Private network.",
+  "On the operator machine start the client script, enter the server IP/port (per README); wait for the connection and the screen image.",
+  "Test input control (mouse/keyboard) and end the session properly (close client/command per README); judge latency (a PoC is slower than RDP).",
+  "After the test remove/roll back the VM, restore security settings; write up notes for research/report; use RDP/rustdesk/Airhand for real work; not for production."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64/x86) с PowerShell 5.1+",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ (рекомендуется 128 МБ)",
+  "disk": "1 МБ свободного места",
+  "extra": "PowerShell 5.1+; открытый порт в брандмауэре и сетевой доступ между ПК; права администратора (в ряде сценариев); антивирус/EDR пометят скрипты как hacktool; только собственные машины/изолированная лаборатория; нет должного шифрования/аутентификации — не для интернета",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB (128 MB recommended)",
+  "diskEn": "1 MB free space",
+  "extraEn": "PowerShell 5.1+; an open firewall port and network access between PCs; admin rights (some scenarios); antivirus/EDR will flag the scripts as hacktool; own machines/isolated lab only; no proper encryption/auth — not for the internet"
+ },
+ "shot": {"action": "keep"}
+}
+}

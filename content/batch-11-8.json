@@ -1,0 +1,362 @@
+{
+"1127": {
+ "s": "Nero Standard 2018 1.10.0.9 (Nero): комплект для записи и копирования дисков CD/DVD/Blu-ray, конвертации видео и музыки, работы с образами и резервного копирования данных; пробная версия (онлайн-установщик), полная — по лицензии; 3,0 МБ",
+ "f": [
+  "Nero Standard 2018 — классический мультимедийный комплект от немецкой Nero AG: в него входят Nero Burning ROM и Nero Express (запись CD/DVD/Blu-ray, аудио-CD, загрузочных дисков, копирование), Nero Video (захват, монтаж и запись видео-дисков), Nero MediaHome (медиатека и воспроизведение), Nero Recode (конвертация видео и музыки) и Nero BackItUp (резервное копирование и восстановление данных).",
+  "Возможности: прожиг любых оптических носителей с верификацией, создание и запись ISO-образов, копирование дисков «на лету», аудио-CD из MP3/FLAC/WAV с нормализацией и текстами, видео-DVD/AVI/MP4 с меню, конвертация видео в форматы для устройств, резервные копии на внешние диски, извлечение дорожек, стирание перезаписываемых дисков, работа с Blu-ray (BD-R/RE), поддержка LightScribe/LabelFlash (печать на дисках) и мобильных устройств, интеграция с медиатекой и потоковым вещанием.",
+  "Лицензия и нюансы: в каталоге файл Nero2018-1.10.0.9_stub_trial.exe с зеркала SoftPortal — это онлайн-установщик (3 МБ), который загружает и ставит пробную версию; для полноценной работы нужна платная лицензия Nero Standard 2018. Версия давняя (2018 год), актуальные сборки выходят под именами Nero Standard/Platinum 2024–2026. Поддерживаются Windows 7–11 (x86 и x64, требуются права администратора и интернет при установке); интерфейс на русском."
+ ],
+ "g": [
+  "Запустите скачанный Nero2018-1.10.0.9_stub_trial.exe, примите лицензию и дождитесь загрузки компонентов (нужен интернет).",
+  "При первом запуске Nero Launch Center выберите нужное приложение (например, Nero Burning ROM) или активируйте пробную версию.",
+  "Для записи диска откройте Nero Burning ROM, выберите «Новый проект → CD/DVD/Blu-ray с данными» и перетащите файлы.",
+  "Укажите привод, скорость и число копий на вкладке параметров записи; включите «Проверять записанные данные».",
+  "Нажмите «Прожечь» и дождитесь завершения; для копирования используйте «Копировать диск», для ISO — «Образ диска».",
+  "Для видео-дисков откройте Nero Video → «Создать Disc» и добавьте файлы для DVD.",
+  "Для резервной копии откройте Nero BackItUp и создайте задание (файлы, разделы или образ диска)."
+ ],
+ "es": "Nero Standard 2018 1.10.0.9 (Nero): a suite for burning and copying CD/DVD/Blu-ray discs, converting video and music, working with images and backing up data; trial (online installer), full use by licence; 3.0 MB",
+ "ef": [
+  "Nero Standard 2018 is the classic multimedia suite by German Nero AG: it includes Nero Burning ROM and Nero Express (CD/DVD/Blu-ray burning, audio CDs, bootable discs, copying), Nero Video (capture, editing and video disc authoring), Nero MediaHome (media library and playback), Nero Recode (video and music conversion) and Nero BackItUp (backup and restore).",
+  "Features: burning any optical media with verification, creating and burning ISO images, on-the-fly disc copying, audio CDs from MP3/FLAC/WAV with normalisation and lyrics, video DVD/AVI/MP4 with menus, conversion to device formats, backups to external drives, track extraction, erasing rewritable discs, Blu-ray (BD-R/RE), LightScribe/LabelFlash disc labelling and mobile sync, media library integration and streaming.",
+  "Licence and caveats: the catalog file Nero2018-1.10.0.9_stub_trial.exe from a SoftPortal mirror is an online installer (3 MB) that downloads and installs the trial; full use requires a paid Nero Standard 2018 licence. This is an old 2018 build; current releases are Nero Standard/Platinum 2024–2026. Windows 7–11 supported (x86 and x64, admin rights and internet during setup); Russian UI."
+ ],
+ "eg": [
+  "Run the downloaded Nero2018-1.10.0.9_stub_trial.exe, accept the licence and wait for components to download (internet needed).",
+  "In Nero Launch Center pick the app you need (e.g. Nero Burning ROM) or activate the trial.",
+  "To burn a disc open Nero Burning ROM, choose New project → CD/DVD/Blu-ray with data and drag files in.",
+  "Set the drive, speed and copy count on the burn options tab; tick Verify written data.",
+  "Click Burn and wait; use Copy Disc for copying and Disc Image for ISO.",
+  "For video discs open Nero Video → Create disc and add files for DVD.",
+  "For backups open Nero BackItUp and create a job (files, partitions or disk image)."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x86 и x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 1 ГБ",
+  "disk": "Около 2 ГБ",
+  "extra": "Записывающий привод и диски; доступ в интернет для онлайн-установщика; права администратора; пробная версия, полная — по лицензии",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "1 GB or more",
+  "diskEn": "About 2 GB",
+  "extraEn": "A recorder drive and discs; internet for the online installer; administrator rights; a trial, full use by licence"
+ },
+ "shot": {"action": "keep"}
+},
+"1128": {
+ "s": "BSPlayer 2.79: лёгкий медиаплеер с аппаратным ускорением, встроенными кодеками, поддержкой субтитров и загрузкой видео по ссылкам; бесплатная версия с рекламой, Pro без рекламы и с дополнительными функциями; 10,6 МБ",
+ "f": [
+  "BS.Player (BSPlayer) от Webteh — один из старейших и самых лёгких медиаплееров для Windows: он воспроизводит практически любые видео- и аудиоформаты за счёт встроенных кодеков, поддерживает аппаратное ускорение, тонко настраиваемые субтитры и умеет скачивать видео по ссылкам с популярных сайтов.",
+  "Возможности: поддержка AVI, MKV, MP4, MOV, WMV, FLV, WebM, MP3, FLAC и других форматов без установки кодеков, аппаратное ускорение (DXVA) для слабых ПК, загрузка и синхронизация субтитров (SRT, ASS/SSA, SUB), захват снимков экрана, покадровое воспроизведение, настройки изображения и звука, эквалайзер, плейлисты, поддержка потокового видео и «загрузка видео по ссылкам» (YouTube и другие), горячие клавиши, скины, дистанционное управление, воспроизведение в фоне и медиа-клавиши.",
+  "Лицензия и нюансы: бесплатная версия (BS.Player FREE) содержит рекламу и часть ограничений; платная Pro снимает рекламу и открывает дополнительные функции (видео-декодер, захват, настройки). В установщике внимательно снимайте галочки дополнительных предложений. Версия в каталоге — 2.79 (файл bsplayer279.setup.exe с зеркала SoftPortal, x86); поддерживаются Windows 7–11 (работает и в 64-битной Windows); интерфейс на русском."
+ ],
+ "g": [
+  "Запустите скачанный bsplayer279.setup.exe, примите лицензию и выберите бесплатную редакцию (снимите лишние галочки в установщике).",
+  "При первом запуске закройте рекламное окно и откройте «Настройки → Общие».",
+  "В «Настройки → Форматы» отметьте видеоформаты, которые BS.Player должен открывать по умолчанию.",
+  "Откройте видео: «Файл → Открыть» или перетащите файл в окно плеера.",
+  "Для субтитров откройте «Настройки → Субтитры», задайте шрифт и при необходимости загрузите их вручную («Файл → Загрузить субтитры»).",
+  "В «Настройки → Видео» включите аппаратное ускорение (DXVA), если ПК слабый.",
+  "Для загрузки видео по ссылке используйте «Файл → Загрузить видео» или кнопку на панели; при желании купите Pro."
+ ],
+ "es": "BSPlayer 2.79: a lightweight video player with hardware acceleration, built-in codecs, subtitle support and link-based video downloading; free ad-supported version, Pro without ads and with extras; 10.6 MB",
+ "ef": [
+  "BS.Player (BSPlayer) by Webteh is one of the oldest and lightest Windows media players: it plays almost any video and audio format thanks to built-in codecs, supports hardware acceleration, finely tuned subtitles and can download videos from popular sites by link.",
+  "Features: AVI, MKV, MP4, MOV, WMV, FLV, WebM, MP3, FLAC and more without codec packs, DXVA hardware acceleration for weak PCs, subtitle loading and sync (SRT, ASS/SSA, SUB), frame capture, frame-by-frame stepping, picture and sound settings, an equaliser, playlists, stream playback and link-based video downloads (YouTube and others), hotkeys, skins, remote control, background playback and media keys.",
+  "Licence and caveats: the free version (BS.Player FREE) shows ads and has some limits; paid Pro removes ads and unlocks extra features (video decoder, capture, settings). Carefully untick extra offers in the installer. The catalog version is 2.79 (file bsplayer279.setup.exe from a SoftPortal mirror, x86); Windows 7–11 supported (works on 64-bit Windows); Russian UI."
+ ],
+ "eg": [
+  "Run the downloaded bsplayer279.setup.exe, accept the licence and choose the free edition (untick extra offers).",
+  "On first launch close the ad window and open Settings → General.",
+  "In Settings → Formats tick the video formats BS.Player should open by default.",
+  "Open a video: File → Open or drag the file into the player window.",
+  "For subtitles open Settings → Subtitles, set the font and load them manually if needed (File → Load subtitles).",
+  "In Settings → Video enable hardware acceleration (DXVA) if the PC is weak.",
+  "To download a video by link use File → Download video or the toolbar button; buy Pro if you wish."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x86 (работает и в 64-битной Windows)",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 256 МБ",
+  "disk": "Около 50 МБ",
+  "extra": "Доступ в интернет для загрузки видео; права администратора для установки; бесплатная версия с рекламой, Pro — платная",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "256 MB or more",
+  "diskEn": "About 50 MB",
+  "extraEn": "Internet access for video downloads; administrator rights for installation; the free version has ads, Pro is paid"
+ },
+ "shot": {"action": "keep"}
+},
+"1129": {
+ "s": "Any Video Converter Free 9.2.6 (Anvsoft): бесплатный видеоконвертер — перекодирует видео и музыку в популярные форматы, скачивает ролики с сайтов, умеет резать и объединять файлы; 7,4 МБ",
+ "f": [
+  "Any Video Converter Free от Anvsoft — бесплатный видеоконвертер с поддержкой более сотни форматов: он перекодирует видео для телефонов, планшетов, телевизоров, YouTube и других площадок, извлекает звук в MP3/M4A/FLAC, а также умеет скачивать ролики с видеосайтов по ссылке и базово монтировать их.",
+  "Возможности: конвертация между MP4, AVI, MKV, MOV, WMV, FLV, WebM, MP3, WAV и др., готовые профили устройств (iPhone, Android, PS4, Smart TV), ускорение за счёт GPU (NVIDIA/AMD/Intel в Pro), обрезка и склейка фрагментов, кадрирование, настройка битрейта и разрешения, извлечение аудиодорожек, загрузка видео с YouTube и других сайтов, миниатюры и предпросмотр, пакетная конвертация, прожиг DVD (в Pro).",
+  "Лицензия и нюансы: программа бесплатная (freeware, any-video-converter.com); в каталоге официальная ссылка на avc-free.exe (7,4 МБ). В бесплатной версии есть реклама и предложения купить Pro, а часть функций (DVD-прожиг, часть форматов, ускорение GPU, загрузка в 4K) доступна только в платной Pro. Установщик может предлагать дополнительные компоненты — снимайте галочки. Версия в каталоге — 9.2.6; поддерживаются Windows 7–11 (x86 и x64); интерфейс на русском."
+ ],
+ "g": [
+  "Запустите скачанный avc-free.exe, установите Any Video Converter Free (снимите лишние галочки предложений).",
+  "Запустите программу и нажмите «Добавить видео» — выберите файлы для конвертации.",
+  "В списке справа выберите формат или профиль устройства (например, MP4 — Apple iPhone или Android).",
+  "При необходимости откройте «Редактировать» для обрезки/склейки или извлечения звука.",
+  "Укажите папку назначения внизу окна и нажмите «Конвертировать», чтобы запустить пакетную обработку.",
+  "Дождитесь завершения и откройте папку с результатом кнопкой «Открыть папку».",
+  "Для загрузки с сайта откройте вкладку/кнопку «Загрузить видео» и вставьте ссылку; при ограничениях купите Pro."
+ ],
+ "es": "Any Video Converter Free 9.2.6 (Anvsoft): a free video converter — transcodes video and music to popular formats, downloads clips from websites and can cut and merge files; 7.4 MB",
+ "ef": [
+  "Any Video Converter Free by Anvsoft is a free video converter supporting over a hundred formats: it transcodes video for phones, tablets, TVs and YouTube, extracts audio to MP3/M4A/FLAC, and can download clips from video sites by link and do basic editing.",
+  "Features: conversion between MP4, AVI, MKV, MOV, WMV, FLV, WebM, MP3, WAV and more, ready device profiles (iPhone, Android, PS4, Smart TV), GPU acceleration (NVIDIA/AMD/Intel in Pro), trimming and merging clips, cropping, bitrate and resolution settings, audio track extraction, downloads from YouTube and other sites, thumbnails and preview, batch conversion and DVD burning (in Pro).",
+  "Licence and caveats: freeware (any-video-converter.com); the catalog links to the official avc-free.exe (7.4 MB). The free version shows ads and Pro offers, while some features (DVD burning, some formats, GPU acceleration, 4K downloads) are Pro-only. The installer may offer extra components — untick them. The catalog version is 9.2.6; Windows 7–11 supported (x86 and x64); Russian UI."
+ ],
+ "eg": [
+  "Run the downloaded avc-free.exe and install (untick extra offers).",
+  "Launch the app and click Add Video to pick files to convert.",
+  "Choose an output format or device profile on the right (e.g. MP4 — Apple iPhone or Android).",
+  "Optionally open Edit to trim/merge or extract audio.",
+  "Set the output folder at the bottom and click Convert to start batch processing.",
+  "Wait for completion and open the results folder with the Open folder button.",
+  "To download from a site use the Download video tab/button and paste the link; buy Pro for the locked features."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x86 и x64",
+  "cpu": "Двухъядерный процессор или лучше",
+  "ram": "От 1 ГБ",
+  "disk": "Около 150 МБ плюс место под конвертированные файлы",
+  "extra": "Доступ в интернет для загрузки роликов; права администратора для установки; бесплатно с рекламой, Pro — платная",
+  "cpuEn": "Dual-core CPU or better",
+  "ramEn": "1 GB or more",
+  "diskEn": "About 150 MB plus space for converted files",
+  "extraEn": "Internet access for clip downloads; administrator rights for installation; free with ads, Pro is paid"
+ },
+ "shot": {"action": "keep"}
+},
+"1130": {
+ "s": "Total Video Converter 3.71 (EffectMatrix): классический видеоконвертер с поддержкой большого числа форматов — преобразует видео для компьютеров, DVD-плееров и мобильных устройств, извлекает звук и конвертирует аудио; пробная версия, полная — платная; 15,0 МБ",
+ "f": [
+  "Total Video Converter от EffectMatrix — проверенный временем видеоконвертер, который умеет практически всё для своей эпохи: конвертирует видео и аудио между десятками форматов (AVI, MPEG, MP4, WMV, MOV, RM, FLV, 3GP, MP3, WAV, OGG), готовит файлы для DVD-плееров, iPod, PSP, телефонов и других устройств, извлекает звуковые дорожки и делает DVD из готовых файлов.",
+  "Возможности: конвертация с выбором кодека (H.264, Xvid, DivX, MPEG-1/2/4), битрейта, разрешения и частоты кадров; пакетная обработка; вырезание фрагментов, склейка файлов, наложение логотипа и субтитров; извлечение и конвертация аудио; работа с образами и запись DVD (через встроенные инструменты); профили устройств; предпросмотр; консольная версия для автоматизации.",
+  "Лицензия и нюансы: программа платная (shareware), в каталоге файл tvc371.exe с зеркала SoftPortal — установщик с пробной версией (обычно ограничена по времени или имеет водяной знак/лимиты), для полного использования нужна лицензия. Версия 3.71 вышла давно (около 2010 года) и с тех пор не обновлялась: современные кодеки (HEVC, AV1) и 4K она не поддерживает, зато проста и всеядна к старым форматам — для новых задач лучше подходят HandBrake, Format Factory или Any Video Converter. Поддерживаются Windows XP–10 (на Windows 11 возможны проблемы совместимости), x86; интерфейс на русском."
+ ],
+ "g": [
+  "Запустите скачанный tvc371.exe и установите Total Video Converter.",
+  "Запустите программу кнопкой «New Task» → «Import Files» (или перетащите файлы в окно) — выберите видео.",
+  "В появившемся окне Choose Output Format выберите нужный формат или профиль устройства (например, MPEG4 Video H.264, iPod, PSP).",
+  "Нажмите «OK», затем в главном окне кнопку «Convert Now» и укажите папку сохранения.",
+  "Дождитесь завершения конвертации; при желании откройте «Tools → Merge» для склейки или «Tools → DVD» для сборки DVD.",
+  "Для извлечения звука выберите на выходе MP3/WAV/OGG и запустите конвертацию.",
+  "Если на Windows 10/11 программа не запускается или падает, запустите её от имени администратора в режиме совместимости с Windows 7."
+ ],
+ "es": "Total Video Converter 3.71 (EffectMatrix): a classic video converter supporting many formats — transcodes video for PCs, DVD players and mobile devices, extracts audio and converts sound; trial, full version paid; 15.0 MB",
+ "ef": [
+  "Total Video Converter by EffectMatrix is a time-tested video converter that does nearly everything for its era: it converts video and audio across dozens of formats (AVI, MPEG, MP4, WMV, MOV, RM, FLV, 3GP, MP3, WAV, OGG), prepares files for DVD players, iPod, PSP, phones and other devices, extracts soundtracks and builds DVDs from files.",
+  "Features: conversion with codec choice (H.264, Xvid, DivX, MPEG-1/2/4), bitrate, resolution and frame rate; batch processing; cutting clips, merging files, adding logos and subtitles; audio extraction and conversion; image handling and DVD burning; device profiles; preview; a console version for automation.",
+  "Licence and caveats: shareware; the catalog file tvc371.exe from a SoftPortal mirror is a trial installer (usually time-limited or watermarked) that needs a licence for full use. Version 3.71 is ancient (about 2010) and unmaintained: modern codecs (HEVC, AV1) and 4K are unsupported, but it is simple and accepts old formats — HandBrake, Format Factory or Any Video Converter are better for current tasks. Windows XP–10 supported (Windows 11 may have compatibility issues), x86; Russian UI."
+ ],
+ "eg": [
+  "Run the downloaded tvc371.exe and install Total Video Converter.",
+  "Click New Task → Import Files (or drag files in) and select the video.",
+  "In the Choose Output Format window pick the format or device profile (e.g. MPEG4 Video H.264, iPod, PSP).",
+  "Click OK, then Convert Now in the main window and choose the output folder.",
+  "Wait for conversion; use Tools → Merge for joining or Tools → DVD to author a disc.",
+  "To extract audio pick MP3/WAV/OGG as output and convert.",
+  "If it fails on Windows 10/11 run it as administrator in Windows 7 compatibility mode."
+ ],
+ "spec": {
+  "os": "Windows XP, Vista, 7, 8, 10 (на Windows 11 — в режиме совместимости)",
+  "bit": "x86",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 512 МБ",
+  "disk": "Около 100 МБ плюс место под файлы",
+  "extra": "Права администратора для установки; пробная версия, полная — платная; программа давно не обновляется",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "512 MB or more",
+  "diskEn": "About 100 MB plus space for files",
+  "extraEn": "Administrator rights for installation; a trial, the full version is paid; the program is long unmaintained"
+ },
+ "shot": {"action": "keep"}
+},
+"1131": {
+ "s": "jetAudio 8.1.12 (COWON): универсальный медиаплеер с эквалайзером, звуковыми эффектами BBE/JetEffect, поддержкой множества аудио- и видеоформатов, встроенным конвертером и записью CD; бесплатная Basic-редакция, Plus — платная; 45,9 МБ",
+ "f": [
+  "jetAudio от корейской COWON — многофункциональный медиаплеер и музыкальный центр в одном окне: проигрывает десятки аудио- и видеоформатов, предлагает мощный эквалайзер и фирменные звуковые эффекты BBE/JetEffect, умеет конвертировать музыку и видео, записывать аудио-CD и слушать интернет-радио.",
+  "Возможности: поддержка MP3, WMA, OGG, FLAC, APE, WAV, AAC, M4A, Musepack, а также видео AVI, MP4, MKV, WMV, DivX, Xvid; 20-полосный эквалайзер и эффекты BBE Sound, BBE ViVA, BBE ViVA II, JetEffect (Reverb, Wide, X-Bass), эффекты для разных жанров; встроенный конвертер аудио и видео в MP3, WMA, OGG, WAV, FLAC, MP4, WMV; CD-риппинг и запись аудио-CD; интернет-радио (SHOUTcast/icecast) и JetCast; редактор тегов, визуализации, скины, поддержка пультов и медиа-клавиш, воспроизведение DVD и видео с субтитрами.",
+  "Лицензия и нюансы: бесплатная редакция jetAudio Basic (файл JAD8112_BASIC.exe с зеркала SoftPortal) умеет проигрывать музыку и видео, но часть эффектов (BBE ViVA и др.), DVD-видео, видео-конвертер и запись CD доступны в платной редакции Plus (лицензия платная). Версия 8.1.12 — классическая сборка для старых Windows (XP–8); на Windows 10/11 она обычно ставится и работает, но новые сборки jetAudio доступны на сайте COWON. Поддерживаются Windows XP–11 (x86); интерфейс на русском."
+ ],
+ "g": [
+  "Запустите скачанный JAD8112_BASIC.exe и установите jetAudio Basic.",
+  "При первом запуске выберите тип файлов, которые jetAudio будет открывать по умолчанию, и нажмите «OK».",
+  "Добавьте музыку в плейлист: «Файл → Добавить файлы» или перетащите папку в окно.",
+  "Включите эквалайзер и эффекты: кнопки EQ/JetEffect внизу окна, выберите пресет (например, Rock или BBE ViVA).",
+  "Для конвертации откройте «Инструменты → Конвертер аудио» (или видео) и добавьте файлы.",
+  "Для записи CD вставьте диск и выберите «Инструменты → Запись CD → Аудио CD».",
+  "Для интернет-радио откройте «Инструменты → Интернет-радио» и выберите станцию из списка."
+ ],
+ "es": "jetAudio 8.1.12 (COWON): a universal media player with an equaliser, BBE/JetEffect sound effects, support for many audio and video formats, a built-in converter and CD recording; free Basic edition, Plus paid; 45.9 MB",
+ "ef": [
+  "jetAudio by Korean COWON is a multifunctional media player and music centre in one window: it plays dozens of audio and video formats, offers a powerful equaliser and proprietary BBE/JetEffect processing and can convert music and video, record audio CDs and play internet radio.",
+  "Features: MP3, WMA, OGG, FLAC, APE, WAV, AAC, M4A, Musepack audio plus AVI, MP4, MKV, WMV, DivX, Xvid video; a 20-band equaliser and BBE Sound, BBE ViVA, BBE ViVA II, JetEffect (Reverb, Wide, X-Bass) and genre presets; a built-in audio/video converter (MP3, WMA, OGG, WAV, FLAC, MP4, WMV); CD ripping and audio CD burning; internet radio (SHOUTcast/icecast) and JetCast; a tag editor, visualisations, skins, remote and media key support, DVD and subtitled video playback.",
+  "Licence and caveats: free jetAudio Basic (JAD8112_BASIC.exe from a SoftPortal mirror) plays music and video, while some effects (BBE ViVA and others), DVD video, the video converter and CD burning live in paid Plus. Version 8.1.12 is a classic build for older Windows (XP–8); it usually installs and runs on Windows 10/11, though newer jetAudio builds are offered on COWON's site. Windows XP–11 supported (x86); Russian UI."
+ ],
+ "eg": [
+  "Run the downloaded JAD8112_BASIC.exe and install jetAudio Basic.",
+  "On first launch pick the file types jetAudio should open by default and click OK.",
+  "Add music to the playlist: File → Add Files or drag a folder into the window.",
+  "Enable the equaliser and effects: EQ/JetEffect buttons at the bottom, pick a preset (Rock or BBE ViVA).",
+  "To convert open Tools → Audio Converter (or Video) and add files.",
+  "To burn a CD insert a disc and choose Tools → CD Recording → Audio CD.",
+  "For radio open Tools → Internet Radio and pick a station."
+ ],
+ "spec": {
+  "os": "Windows XP, Vista, 7, 8, 10, 11",
+  "bit": "x86 (работает и в 64-битной Windows)",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 256 МБ",
+  "disk": "Около 150 МБ",
+  "extra": "Звуковая карта; для записи CD — привод и диски; бесплатная Basic-редакция, Plus — платная",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "256 MB or more",
+  "diskEn": "About 150 MB",
+  "extraEn": "A sound card; for CD burning a recorder and discs; free Basic edition, Plus is paid"
+ },
+ "shot": {"action": "keep"}
+},
+"1132": {
+ "s": "mp3DirectCut 2.40 (Martin Pesch): редактор MP3 и AAC без перекодирования — обрезает, режет, склеивает, копирует фрагменты, меняет громкость и делает плавные переходы без потери качества; бесплатно; 0,4 МБ",
+ "f": [
+  "mp3DirectCut от немецкого разработчика Мартина Пеша — крошечный, но очень быстрый редактор MP3 и AAC: он работает напрямую с сжатым потоком, поэтому обрезка, нарезка и копирование частей файла происходят без перекодирования и без потери качества звука. Идеален для обрезки рекламы из записей радиопередач, вырезания треков из миксов и подкастов.",
+  "Возможности: визуальное отображение волновой формы (для MP3 по кадрам), точная установка границ по кадрам, обрезка/копирование/вставка/удаление выделения, сохранение выделенного фрагмента в отдельный файл, нарезка на несколько файлов по меткам, плавное увеличение и уменьшение громкости (fade in/out), нормализация громкости, миниэквалайзер, запись с микрофона/линейного входа прямо в MP3 (через MP3-энкодер LAME), пакетная обработка по cue-листам, настройка битрейта и ID3-тегов, поддержка больших файлов и AAC (в версиях 2.3x).",
+  "Лицензия и нюансы: программа бесплатная (freeware, mp3directcut.com), весит менее полумегабайта (файл mp3DC_240.exe с зеркала SoftPortal), не требует установки кодеков. mp3DirectCut не умеет перекодировать в другие форматы и не редактирует MP4/FLAC — только MP3 и AAC; при обрезке по границе кадра слышна небольшая неточность (каждый кадр MP3 — около 26 мс). Поддерживаются Windows XP–11 (x86 и x64); интерфейс на английском и других языках."
+ ],
+ "g": [
+  "Запустите скачанный mp3DC_240.exe и установите программу (она занимает меньше 1 МБ).",
+  "Откройте файл: «Файл → Открыть» и выберите MP3 или AAC.",
+  "Дождитесь построения волновой формы; включите воспроизведение кнопкой Play для ориентира.",
+  "Установите начало выделения кнопкой «Set Start» (или клавишей), затем «Set End» на нужном месте.",
+  "Нажмите «Crop» (обрезать всё лишнее) или «Save selection» — сохранить выделенный фрагмент в новый файл.",
+  "Для изменения громкости выделите фрагмент и используйте «Change volume» с плавным переходом.",
+  "Для нарезки по меткам расставьте маркеры и выберите «File → Save split»; готовые файлы появятся в папке исходника."
+ ],
+ "es": "mp3DirectCut 2.40 (Martin Pesch): an MP3 and AAC editor without re-encoding — trims, cuts, merges, copies fragments, changes volume and adds fades without quality loss; free; 0.4 MB",
+ "ef": [
+  "mp3DirectCut by German developer Martin Pesch is a tiny yet very fast MP3 and AAC editor: it works directly on the compressed stream, so trimming, slicing and copying parts happens without re-encoding and without quality loss. Ideal for cutting ads out of radio recordings and extracting tracks from mixes and podcasts.",
+  "Features: a waveform display (frame-based for MP3), precise frame-aligned selection, crop/copy/paste/delete of the selection, saving the selection to a new file, splitting into several files at markers, fade in/out and volume change, loudness normalisation, a mini equaliser, recording from mic/line-in straight to MP3 (via the LAME encoder), cue-sheet batch processing, bitrate and ID3 tag editing, large file and AAC support (in 2.3x builds).",
+  "Licence and caveats: freeware (mp3directcut.com), under half a megabyte (file mp3DC_240.exe from a SoftPortal mirror), no codecs needed. mp3DirectCut cannot transcode to other formats and does not edit MP4/FLAC — only MP3 and AAC; cutting at a frame boundary may be slightly imprecise (an MP3 frame is about 26 ms). Windows XP–11 supported (x86 and x64); several UI languages."
+ ],
+ "eg": [
+  "Run the downloaded mp3DC_240.exe and install (under 1 MB).",
+  "Open a file: File → Open and pick an MP3 or AAC.",
+  "Wait for the waveform; press Play for reference.",
+  "Set the selection start with Set Start, then Set End at the right spot.",
+  "Press Crop to drop everything outside, or Save selection to store the fragment in a new file.",
+  "To change volume select the region and use Change volume with a fade.",
+  "To split at markers place them and choose File → Save split; files appear next to the source."
+ ],
+ "spec": {
+  "os": "Windows XP, Vista, 7, 8, 8.1, 10, 11",
+  "bit": "x86 и x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 64 МБ",
+  "disk": "Менее 5 МБ",
+  "extra": "Звуковая карта для прослушивания; бесплатно; работает только с MP3 и AAC",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "64 MB or more",
+  "diskEn": "Less than 5 MB",
+  "extraEn": "A sound card for monitoring; free; works only with MP3 and AAC"
+ },
+ "shot": {"action": "keep"}
+},
+"1133": {
+ "s": "MorphVOX Pro 5.1.58.24928 (Screaming Bee): программа изменения голоса для игр и чатов — десятки пресетов (мужской, женский, монстр, робот и др.), фоновые звуки, работа с любыми приложениями через виртуальный драйвер; пробная версия, лицензия платная; 8,1 МБ",
+ "f": [
+  "MorphVOX Pro от Screaming Bee — популярная программа для изменения голоса в реальном времени: она устанавливает виртуальный аудиодрайвер, через который звук вашего микрофона попадает в любые игры, голосовые чаты и программы (Discord, Skype, TeamSpeak, Steam, Zoom), превращаясь в другой голос — женский, мужской, детский, монстра, робота и десятки других.",
+  "Возможности: библиотека голосовых пресетов (мужские, женские, детские, существа, роботы, мультяшные), тонкая настройка высоты, тембра, «хрипоты», резонанса и «гнусавости», эффекты (эхо, реверберация, дисторшн), фоновые звуки и атмосферы (дождь, ветер, толпа, космос), горячие клавиши для смены голоса на лету, настройка «Прослушивание» слышать свой голос, учебник и подсказки, сохранение собственных пресетов, совместимость с любыми приложениями благодаря виртуальному звуковому драйверу Screaming Bee Audio.",
+  "Лицензия и нюансы: программа условно-бесплатная — пробная версия позволяет оценить все функции (обычно с ограничением по времени или с периодическими напоминаниями), для постоянного использования нужна платная лицензия MorphVOX Pro (есть бесплатная урезанная версия MorphVOX Junior с меньшим набором пресетов). Версия в каталоге — 5.1.58.24928 (файл MorphVOXPro5_Install-1.exe с зеркала SoftPortal); поддерживаются Windows 7–11 (x86 и x64); интерфейс на английском. Использовать изменение голоса в звонках стоит только в развлекательных целях — выдавать себя за другого человека незаконно."
+ ],
+ "g": [
+  "Запустите скачанный MorphVOXPro5_Install-1.exe и установите программу (потребуется установка виртуального аудиодрайвера и права администратора).",
+  "Запустите MorphVOX Pro; в мастере настройки выберите микрофон и наушники, нажмите «Test» для проверки.",
+  "Выберите голос в списке Preset (например, «Man», «Woman», «Monster», «Robot») — щёлкните по нему и нажмите «Apply».",
+  "Настройте параметры: Voice Tweak (Pitch, Timbre, Breathiness, Resonance) и Effects (Reverb, Echo, Distortion).",
+  "Включите «Hear my voice» (или наушники), чтобы слышать результат в реальном времени.",
+  "В игре или голосовом чате выберите в настройках микрофона устройство «MorphVOX» — голос будет изменяться автоматически.",
+  "Для фоновых звуков откройте «Backgrounds» и включите нужную атмосферу; для сохранения своих настроек голоса используйте «Save as custom»."
+ ],
+ "es": "MorphVOX Pro 5.1.58.24928 (Screaming Bee): a voice changer for games and chats — dozens of presets (male, female, monster, robot and more), background sounds, works with any app via a virtual driver; trial, paid licence; 8.1 MB",
+ "ef": [
+  "MorphVOX Pro by Screaming Bee is a popular real-time voice changer: it installs a virtual audio driver through which your microphone audio reaches any game, voice chat or app (Discord, Skype, TeamSpeak, Steam, Zoom), turning into another voice — female, male, child, monster, robot and dozens more.",
+  "Features: a library of voice presets (male, female, child, creatures, robots, cartoon), fine tuning of pitch, timbre, breathiness, resonance and nasality, effects (echo, reverb, distortion), background sounds and ambiences (rain, wind, crowd, space), hotkeys to switch voices on the fly, a listen-to-yourself option, tutorials and hints, saving custom presets and compatibility with any app via the virtual driver.",
+  "Licence and caveats: shareware — the trial lets you evaluate everything (usually time-limited or with nagging prompts) and continued use requires a paid MorphVOX Pro licence (a reduced free MorphVOX Junior exists). The catalog version is 5.1.58.24928 (file MorphVOXPro5_Install-1.exe from a SoftPortal mirror); Windows 7–11 supported (x86 and x64); English UI. Only use voice changing for fun — impersonating another person is illegal."
+ ],
+ "eg": [
+  "Run the downloaded MorphVOXPro5_Install-1.exe and install (a virtual audio driver and admin rights are needed).",
+  "Launch MorphVOX Pro; in the wizard pick the microphone and headphones and click Test.",
+  "Pick a voice in the Preset list (e.g. Man, Woman, Monster, Robot) and click Apply.",
+  "Tweak Voice Tweak (Pitch, Timbre, Breathiness, Resonance) and Effects (Reverb, Echo, Distortion).",
+  "Enable Hear my voice (or headphones) to monitor the result in real time.",
+  "In your game or voice chat select the MorphVOX device as the microphone — the voice changes automatically.",
+  "For ambience open Backgrounds and enable a soundscape; to keep your settings use Save as custom."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x86 и x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 512 МБ",
+  "disk": "Около 50 МБ",
+  "extra": "Микрофон и наушники; права администратора для установки драйвера; пробная версия, лицензия платная",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "512 MB or more",
+  "diskEn": "About 50 MB",
+  "extraEn": "A microphone and headphones; administrator rights to install the driver; a trial, the licence is paid"
+ },
+ "shot": {"action": "keep"}
+},
+"1134": {
+ "s": "Sound Booster 1.12.0.538 (Letasoft): усиливает громкость звука в Windows до 500 процентов — поднимает тихие записи, делает громче наушники и колонки, помогает расслышать речь в видео и фильмах; пробная версия, полная — платная; 6,7 МБ",
+ "f": [
+  "Sound Booster от Letasoft — компактная утилита, которая увеличивает громкость звука в Windows до 500 процентов (в пять раз) и добавляет эффекты усиления: она встраивается в аудиовыход и обрабатывает звук всех приложений — браузера, плееров, игр и мессенджеров, — поэтому даже тихие ролики с YouTube и записи лекций становятся слышными.",
+  "Возможности: усиление до 500 процентов в обе стороны (громкость + 100–500%, а также приглушение), усиление басов и 3D-эффекты, «звук вокруг» (Surround), независимое усиление на каждое приложение (в Pro), запоминание громкости по программам, системный трей и горячие клавиши, автозапуск, эквалайзер (в Pro), простой интерфейс с ползунком усиления.",
+  "Лицензия и нюансы: программа условно-бесплатная — пробный период (обычно 14 дней) позволяет использовать все функции, после чего без лицензии усиление отключается; полная лицензия платная (пожизненная на один ПК). Версия в каталоге — 1.12.0.538 (файл SoundBoosterSetup.exe с зеркала SoftPortal); поддерживаются Windows 7–11 (x86 и x64); интерфейс на русском. Осторожно с 500%: возможны искажения и опасность для слуха — начинайте с 150–200% и повышайте плавно."
+ ],
+ "g": [
+  "Запустите скачанный SoundBoosterSetup.exe и установите программу (нужны права администратора).",
+  "При первом запуске нажмите «ОК» на приветственном окне и выберите «Пробный период».",
+  "Включите усиление галочкой «Boost» и передвиньте ползунок: начните с 150–200%.",
+  "Включите музыку или видео и оцените звук; если появляются хрипы, снизьте процент.",
+  "Для настройки приложений откройте «Приложения» и выберите, к каким программам применять усиление.",
+  "При желании добавьте эффекты: «Bass Boost» и «Surround» на вкладке эффектов.",
+  "В «Опциях» включите автозапуск и горячие клавиши; после окончания пробного периода введите лицензионный ключ."
+ ],
+ "es": "Sound Booster 1.12.0.538 (Letasoft): boosts Windows sound volume up to 500 percent — lifts quiet recordings, makes headphones and speakers louder and helps hear speech in videos; trial, full version paid; 6.7 MB",
+ "ef": [
+  "Sound Booster by Letasoft is a compact utility that boosts Windows volume up to 500 percent (five times) and adds enhancement effects: it hooks into audio output and processes sound from all apps — browsers, players, games and messengers — so even quiet YouTube clips and lecture recordings become audible.",
+  "Features: boosting up to 500 percent in both directions (volume +100–500% and attenuation), bass boost and 3D effects, Surround sound, per-app boosting (in Pro), remembering volume per program, a system tray icon and hotkeys, autostart, an equaliser (in Pro) and a simple slider interface.",
+  "Licence and caveats: shareware — a trial (usually 14 days) with all features, after which boosting stops without a licence; the full licence is paid (lifetime for one PC). The catalog version is 1.12.0.538 (file SoundBoosterSetup.exe from a SoftPortal mirror); Windows 7–11 supported (x86 and x64); Russian UI. Be careful at 500%: distortion and hearing risk are real — start at 150–200% and raise gradually."
+ ],
+ "eg": [
+  "Run the downloaded SoundBoosterSetup.exe and install (admin rights needed).",
+  "On first launch click OK on the welcome window and choose the trial period.",
+  "Enable boosting with the Boost checkbox and move the slider: start at 150–200%.",
+  "Play music or video and evaluate the sound; lower the percentage if it crackles.",
+  "To tune per app open Applications and pick which programs get boosted.",
+  "Optionally add Bass Boost and Surround on the effects tab.",
+  "In Options enable autostart and hotkeys; after the trial enter a licence key."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x86 и x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 256 МБ",
+  "disk": "Около 20 МБ",
+  "extra": "Звуковая карта и колонки/наушники; права администратора; пробный период, полная лицензия платная",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "256 MB or more",
+  "diskEn": "About 20 MB",
+  "extraEn": "A sound card and speakers/headphones; administrator rights; a trial period, the full licence is paid"
+ },
+ "shot": {"action": "keep"}
+}
+}

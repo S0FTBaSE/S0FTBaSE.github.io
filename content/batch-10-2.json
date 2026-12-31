@@ -1,0 +1,366 @@
+{
+"979": {
+ "s": "PyChess: открытый шахматный клиент для Windows, Linux и macOS (GPL-3.0) на Python и GTK — игра против компьютера (встроенный движок и UCI/CECP-движки, 8 уровней сложности), онлайн на FICS с Timeseal, форматы PGN/EPD/FEN, варианты Atomic, Crazyhouse, Chess 960 и другие, книга дебютов, подсказки лучшего хода стрелками; MSI-установщик для 64-битной Windows",
+ "f": [
+  "PyChess (pychess/pychess) — свободный шахматный клиент с богатой функциональностью для Linux, Windows и macOS. Код открыт целиком: от интерфейса до встроенного шахматного движка, который написан на Python. Интерфейс построен на GTK в духе рекомендаций GNOME, но программа работает и в других окружениях. Лицензия GPL-3.0.",
+  "Возможности (по README): поддержка UCI- и CECP-движков с 8 уровнями сложности и собственный встроенный движок на Python (в релизе 1.2.0 он выложен и отдельным файлом pychess-engine-20260919.pyz); игра по сети на FICS (Free Internet Chess Server) с поддержкой Timeseal; масштабируемая доска, «предзахват» фигур, звуки ходов и взятий, анимация; работа с форматами PGN, EPD и FEN; отмена хода, пауза и продолжение партии; варианты шахмат — Atomic, Crazyhouse, Fischer Random (Chess 960) и другие; встроенная книга дебютов; режим подсказки Hint Mode — стрелки на доске показывают лучший ход по выбранному аналитическому движку.",
+  "Поставка: pychess-1.2.0-win64.msi (44,7 МБ) — установщик для 64-битной Windows; в том же релизе есть RPM и DEB-пакеты для Linux, архив исходников tar.gz и отдельная сборка движка. Для macOS в репозитории описана установка через Homebrew (файл INSTALL_MACOS). Переводы интерфейса ведутся сообществом на Transifex, обсуждения — в почтовой рассылке и Discord. Сайт проекта — pychess.github.io."
+ ],
+ "g": [
+  "Скачайте pychess-1.2.0-win64.msi со страницы релизов pychess/pychess и запустите установщик.",
+  "Завершите установку и запустите PyChess ярлыком из меню «Пуск».",
+  "Для игры с компьютером выберите «Новая игра», укажите движок (встроенный или UCI/CECP), сложность (8 уровней) и цвет.",
+  "Для игры по сети войдите на FICS — сервер поддерживает Timeseal.",
+  "Открывайте и сохраняйте партии в PGN, EPD или FEN; партию можно ставить на паузу и отменять ходы.",
+  "Включите Hint Mode, чтобы видеть стрелки лучшего хода, и при желании выберите вариант шахмат — Atomic, Crazyhouse, Chess 960 и другие.",
+  "Язык интерфейса выбирается в настройках; переводы обновляются сообществом на Transifex."
+ ],
+ "es": "PyChess: an open-source chess client for Windows, Linux and macOS (GPL-3.0) built with Python and GTK — play against the computer (built-in engine plus UCI/CECP engines, 8 difficulty levels), play online on FICS with Timeseal, PGN/EPD/FEN support, variants such as Atomic, Crazyhouse and Chess 960, an opening book and best-move hint arrows; an MSI installer for 64-bit Windows",
+ "ef": [
+  "PyChess (pychess/pychess) is a free and feature-rich chess client for Linux, Windows and macOS. The whole codebase is open, from the user interface down to the built-in chess engine written in Python. The interface is built on GTK following the GNOME Human Interface Guidelines, yet the program works in other desktop environments too. GPL-3.0 licence.",
+  "Features (per README): UCI and CECP engine support with 8 difficulty levels and a built-in Python chess engine (release 1.2.0 also ships it as a separate pychess-engine-20260919.pyz file); online play on FICS (Free Internet Chess Server) with Timeseal support; a resizable board, pre-drag of pieces, move and capture sounds, animations; PGN, EPD and FEN file formats; undo, pause and resume; chess variants including Atomic, Crazyhouse and Fischer Random (Chess 960) and more; a built-in opening book; Hint Mode arrows showing the best move according to the selected analysis engine.",
+  "Delivery: pychess-1.2.0-win64.msi (44.7 MB) is the installer for 64-bit Windows; the same release has RPM and DEB packages for Linux, a tar.gz source archive and a separate engine build. For macOS the repository documents a Homebrew-based setup (INSTALL_MACOS file). UI translations are maintained by the community on Transifex, and discussion happens on the mailing list and Discord. Project website: pychess.github.io."
+ ],
+ "eg": [
+  "Download pychess-1.2.0-win64.msi from the pychess/pychess releases page and run the installer.",
+  "Finish the installation and launch PyChess from the Start menu shortcut.",
+  "To play against the computer choose New Game and pick the engine (built-in or UCI/CECP), the difficulty (8 levels) and your colour.",
+  "For online play log in to FICS — the server has Timeseal support.",
+  "Open and save games in PGN, EPD or FEN; a game can be paused and moves undone.",
+  "Enable Hint Mode to see best-move arrows, and optionally choose a chess variant such as Atomic, Crazyhouse or Chess 960.",
+  "Pick the UI language in the settings; translations are updated by the community on Transifex."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также Linux, macOS)",
+  "bit": "x64",
+  "cpu": "Любой",
+  "ram": "2 ГБ",
+  "disk": "Около 200 МБ",
+  "extra": "Для онлайн-игры — доступ к FICS; движки UCI/CECP подключаются отдельно; интерфейс переводится сообществом (Transifex)",
+  "cpuEn": "Any",
+  "ramEn": "2 GB",
+  "diskEn": "About 200 MB",
+  "extraEn": "FICS access for online play; UCI/CECP engines are connected separately; community translations (Transifex)"
+ },
+ "shot": {"action": "keep"}
+},
+"980": {
+ "s": "Hunt and Peck: утилита клавиатурной навигации по классическим программам Windows в стиле Vimium/Vimperator (C#/.NET, открытый код) — по Alt+; поверх активного окна показываются буквенные подсказки для элементов UI Automation с шаблоном Invoke, и нажатие букв «нажимает» элемент без мыши; режим трея (Ctrl+;), вызов из командной строки и AutoHotKey (/hint, /tray), настройка размера шрифта; Modern UI-приложения не поддерживаются",
+ "f": [
+  "Hunt and Peck (zsims/hunt-and-peck; ранее hunt-n-peck) — простая навигация по приложениям Windows в стиле Vimium/Vimperator, основанная на платформе UI Automation. По сути программа работает как экранные дикторы и средства доступности, но с другой целью: управлять любым классическим окном с клавиатуры. Автор честно предупреждает, что проект поддерживается от случая к случаю и стоит присмотреться к форкам. Написан на C# (решение HuntAndPeck.sln, сборка через Cake).",
+  "Как пользоваться (по README): запустите исполняемый файл; когда фокус на любом окне, нажмите Alt+; — поверх окна появится оверлей с подсказками, наберите буквы подсказки, чтобы «нажать» элемент. Значок в системном трее выделяется сочетанием Ctrl+;. Есть режимы командной строки: hap.exe /hint сразу показывает подсказки, hap.exe /tray сворачивает приложение в трей — так утилиту можно привязать к горячей клавише в AutoHotKey. Размер шрифта подсказок меняется через правый клик по значку в трее → Options → FontSize. Поддерживаются только элементы UI Automation с шаблоном Invoke — именно они и отображаются в оверлее; Modern UI-приложения не поддерживаются.",
+  "Выпуск HuntAndPeck-1.7.zip (139 КБ) датируется февралём 2023 года; установка не нужна — распаковать и запустить exe. Файла лицензии в репозитории нет: исходный код открыт, но условия использования формально не оговорены. Интерфейс английский."
+ ],
+ "g": [
+  "Скачайте HuntAndPeck-1.7.zip со страницы релизов zsims/hunt-and-peck (тег release/1.7) и распакуйте в папку.",
+  "Запустите hap.exe — приложение появится в системном трее.",
+  "Переключитесь в нужное окно и нажмите Alt+; — поверх появится оверлей с буквенными подсказками.",
+  "Наберите буквы подсказки нужного элемента — он будет «нажат» без мыши.",
+  "Проверьте трей: Ctrl+; выделяет его, а правый клик → Options → FontSize меняет размер подсказок.",
+  "Для запуска из AutoHotKey вызывайте hap.exe /hint (или /tray) на привязанной горячей клавише.",
+  "Учтите ограничения: работают только элементы с шаблоном Invoke, а Modern UI-приложения не поддерживаются."
+ ],
+ "es": "Hunt and Peck: a keyboard navigation utility for classic Windows apps in the Vimium/Vimperator style (C#/.NET, open source) — pressing Alt+; overlays letter hints on UI Automation elements that support the Invoke pattern, and typing a hint 'clicks' the element without a mouse; tray mode (Ctrl+;), command-line and AutoHotKey invocation (/hint, /tray), adjustable hint font size; Modern UI apps are not supported",
+ "ef": [
+  "Hunt and Peck (zsims/hunt-and-peck; formerly hunt-n-peck) is simple Vimium/Vimperator-style navigation for Windows applications built on the UI Automation framework. In essence it works like screen readers and accessibility tools, but for a different goal: driving any classic window from the keyboard. The author honestly warns that the project is only sporadically maintained and suggests considering the forks. Written in C# (HuntAndPeck.sln solution, Cake build).",
+  "How to use (per README): launch the executable; with any window focused press Alt+; and an overlay with hints appears on top — type the letters of a hint to 'click' that element. The tray icon is highlighted with Ctrl+;. There are command-line modes: hap.exe /hint shows the hints immediately and hap.exe /tray starts in tray mode, so the tool can be bound to a hotkey in AutoHotKey. The hint font size is changed via right click on the tray icon → Options → FontSize. Only UI Automation elements with the Invoke pattern are supported and shown in the overlay; Modern UI apps are not supported.",
+  "Release HuntAndPeck-1.7.zip (139 KB) dates from February 2023; no installation is needed — unzip and run the exe. The repository has no licence file: the source is open, but the terms of use are not formally stated. English UI."
+ ],
+ "eg": [
+  "Download HuntAndPeck-1.7.zip from the zsims/hunt-and-peck releases page (tag release/1.7) and unpack it into a folder.",
+  "Run hap.exe: the app appears in the system tray.",
+  "Switch to the target window and press Alt+;: an overlay with letter hints appears on top.",
+  "Type the letters of the hint for the element you want and it is 'clicked' without the mouse.",
+  "Check the tray: Ctrl+; highlights it, and right click → Options → FontSize changes the hint size.",
+  "To launch from AutoHotKey call hap.exe /hint (or /tray) on your hotkey.",
+  "Keep the limits in mind: only elements with the Invoke pattern work, and Modern UI apps are not supported."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (классические окна; Modern UI не поддерживается)",
+  "bit": "x64 / x86",
+  "cpu": "Любой",
+  "ram": "500 МБ",
+  "disk": "Около 10 МБ",
+  "extra": ".NET Framework 4.x (входит в Windows 10/11); Modern UI-приложения не поддерживаются; файла лицензии в репозитории нет; интерфейс английский",
+  "cpuEn": "Any",
+  "ramEn": "500 MB",
+  "diskEn": "About 10 MB",
+  "extraEn": ".NET Framework 4.x (included in Windows 10/11); Modern UI apps are not supported; no licence file in the repository; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"981": {
+ "s": "Scholar Board: открытый настольный AI-помощник школьника международных программ (MIT, Electron 45 + React 19) — оценки и GPA по правилам школы, расписание, задания из уведомлений, рукописные заметки по фото, практика с журналом ошибок, планирование поступления; синхронизация с Canvas по токену, данные и ключи хранятся только локально (IndexedDB, шифрование ОС); AI-функции работают с собственным ключом DeepSeek и Zhipu; интерфейс на английском и китайском",
+ "f": [
+  "Scholar Board (Donglai-Wang/scholar-board) — «AI-помощник по учёбе, который знает ваши курсы»: оценки, расписание, домашние задания, заметки, практика и планирование поступления в одном настольном приложении. Сервера нет — всё хранится на вашем компьютере (IndexedDB), а токен Canvas и API-ключи шифруются средствами ОС (Windows DPAPI, macOS Keychain). Лицензия MIT (© 2026 Donglai Wang).",
+  "Что умеет (по README): «Сегодня» — годовой GPA, открытые задачи, просрочки и следующая пара в одной строке плюс AI-сводка с главной мыслью и до четырёх пунктов. «Оценки» — четвертные и годовые оценки и взвешенный или невзвешенный GPA по весам категорий, границам буквенных оценок и таблице Regular/Honors/AP, а калькулятор цели подсказывает, что нужно набрать в каждой категории. «Расписание» — недельный вид, разбор времени урока из названия курса и преобразование вставленного уведомления или скриншота в задачи. «Заметки» — фото рукописных заметок распознаётся в текст, нарисованные схемы вырезаются и вставляются на место, AI приводит заметку в порядок, строит интеллект-карту и генерирует вопросы в стиле AP, а ошибки попадают в журнал. Scholar AI — агент с 11 инструментами: сначала смотрит расписание, задачи, оценки, заметки и профиль поступления и только потом отвечает. «Поступление» — профиль из GPA, AP, тестов, активностей и наград и подбор вузов с прозрачным делением на «цель / соответствие / надёжный» без процентов поступления. Тема светлая и тёмная; интерфейс двуязычный (китайский и английский, переключение в настройках).",
+  "Установка и требования (по README): для Windows 10/11 x64 — файл ScholarBoard-x.y.z-setup.exe; установщик не подписан, поэтому SmartScreen может предупредить (More info → Run anyway), для macOS 13+ есть универсальный DMG. На экране приветствия можно выбрать демо-данные — все функции доступны без аккаунта Canvas. AI-функции требуют собственных API-ключей в «Настройки → AI»: DeepSeek для текстовых задач и Zhipu (модель GLM-4.5V) для распознавания рукописных заметок; без ключей работают оценки, расписание, планировщик и заметки. Canvas подключается в «Настройки → Данные → Подключить Canvas» по адресу школы и токену. Готовые правила оценок и звонков — пресет Suzhou North America High School (SNA): веса категорий, буквенные пороги, таблица Regular/Honors/AP и уроки дня; для другой школы их можно изменить в конфигурации. Стек: Electron 45, React 19, TypeScript, Tailwind CSS 4, Dexie, BlockNote, markmap."
+ ],
+ "g": [
+  "Скачайте ScholarBoard-0.1.2-setup.exe со страницы релизов Donglai-Wang/scholar-board и запустите установщик.",
+  "Если SmartScreen пишет «Windows защитила ваш компьютер», нажмите «Подробнее» → «Выполнить в любом случае» — установщик не подписан.",
+  "На экране приветствия выберите демо-данные, чтобы посмотреть все функции без аккаунта Canvas, или настройте всё вручную.",
+  "В «Настройки → Данные → Подключить Canvas» введите адрес Canvas вашей школы и собственный токен доступа — курсы, оценки и задания синхронизируются автоматически; можно и без Canvas, вручную.",
+  "В «Настройки → AI» добавьте ключи DeepSeek (текстовые функции) и Zhipu (распознавание рукописных заметок GLM-4.5V); без ключей не-AI функции работают как обычно.",
+  "Проверьте правила оценок и расписание звонков: по умолчанию стоит пресет SNA, для своей школы поправьте параметры в конфигурации.",
+  "Импортируйте фото рукописных заметок в разделе заметок; всё, что AI предлагает записать (задачи, блоки учёбы, вузы), ждёт вашего подтверждения."
+ ],
+ "es": "Scholar Board: an open-source desktop AI study copilot for international-programme high-school students (MIT, Electron 45 + React 19) — grades and GPA by the school's own rules, timetable, tasks parsed from notices, handwritten notes from photos, practice with a mistake log and college planning; Canvas sync via token, data and keys stay on your computer (IndexedDB, OS-level encryption); AI features use your own DeepSeek and Zhipu keys; English and Chinese UI",
+ "ef": [
+  "Scholar Board (Donglai-Wang/scholar-board) is an AI study copilot that knows your courses: grades, timetable, homework, notes, practice and college planning in one desktop app. There is no server — everything is stored on your computer (IndexedDB), and the Canvas token and API keys are encrypted by the OS (Windows DPAPI, macOS Keychain). MIT licence (© 2026 Donglai Wang).",
+  "What it does (per README): Today — year GPA, open tasks, overdue items and your next class in one row, plus an AI brief with a one-line takeaway and up to four items. Grades — quarter and year grades and weighted or unweighted GPA from category weights, letter cut-offs and the Regular/Honors/AP points table, with a target calculator that shows what each category has to average. Planner — a weekly view, period parsing from course names and turning a pasted notice or screenshot into tasks. Notes — a photo of handwritten notes is read into text, hand-drawn diagrams are cropped back into place, and the AI tidies the note, draws a mind map and writes AP-style questions; wrong answers go into a mistake log. Scholar AI is an agent with 11 tools that first looks up your timetable, tasks, grades, notes and admissions profile before answering. College planning — a profile of GPA, AP, test scores, activities and honours, and AI school suggestions sorted by a transparent rule into reach / target / likely with no admission percentages. Light and dark themes; the interface is bilingual (Chinese and English, switchable in Settings).",
+  "Install and requirements (per README): for Windows 10/11 x64 there is ScholarBoard-x.y.z-setup.exe; the installer is not code-signed, so SmartScreen may warn (More info → Run anyway), and a universal DMG exists for macOS 13+. The welcome screen offers demo data so every feature works without a Canvas account. AI features need your own API keys in Settings → AI: DeepSeek for text tasks and Zhipu (GLM-4.5V model) for reading handwritten notes; without keys, grades, timetable, planner and notes still work. Canvas is connected in Settings → Data → Connect Canvas with the school's Canvas address and your own access token. The preset grading rules and bell schedule come from Suzhou North America High School (SNA): category weights, letter cut-offs, the Regular/Honors/AP table and daily periods can be adapted for another school in the configuration. Stack: Electron 45, React 19, TypeScript, Tailwind CSS 4, Dexie, BlockNote, markmap."
+ ],
+ "eg": [
+  "Download ScholarBoard-0.1.2-setup.exe from the Donglai-Wang/scholar-board releases page and run the installer.",
+  "If SmartScreen says 'Windows protected your PC', click More info → Run anyway: the installer is not code-signed.",
+  "On the welcome screen choose demo data to explore every feature without a Canvas account, or set things up manually.",
+  "In Settings → Data → Connect Canvas enter your school's Canvas address and your own access token: courses, grades and assignments sync automatically; you can also add courses by hand without Canvas.",
+  "In Settings → AI add your DeepSeek key (text features) and Zhipu key (handwritten note recognition, GLM-4.5V); without keys the non-AI features work as usual.",
+  "Check the grading rules and bell schedule: the SNA preset is used by default, adapt the configuration for your own school.",
+  "Import photos of handwritten notes in the notes section; anything the AI proposes to write (tasks, study blocks, schools) waits for your confirmation."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также macOS 13+)",
+  "bit": "x64",
+  "cpu": "4-ядерный x64",
+  "ram": "4 ГБ",
+  "disk": "Около 500 МБ",
+  "extra": "Установщик без подписи — возможен SmartScreen; для AI-функций — собственные API-ключи DeepSeek и Zhipu; для синхронизации — адрес Canvas школы и токен; интерфейс на английском и китайском (русского нет)",
+  "cpuEn": "4-core x64",
+  "ramEn": "4 GB",
+  "diskEn": "About 500 MB",
+  "extraEn": "Unsigned installer, SmartScreen may warn; your own DeepSeek and Zhipu API keys for AI features; school Canvas address and token for sync; English and Chinese UI (no Russian)"
+ },
+ "shot": {"action": "keep"}
+},
+"982": {
+ "s": "EvoMaster: первый (2016) открытый инструмент автоматической генерации системных тестов для веб- и корпоративных API, управляемый AI (LGPL-3.0) — фаззинг REST, GraphQL и RPC на эволюционном алгоритме и динамическом анализе программы: находит более 30 видов дефектов (от HTTP-семантики до BOLA и SQLi), выдаёт компактные JUnit/Python/JavaScript-тесты и интерактивный отчёт; evomaster-6.3.0.msi, evomaster.jar, pip-пакет и Docker-образ",
+ "f": [
+  "EvoMaster (WebFuzzing/EvoMaster; evomaster.org) — первый (с 2016 года) открытый инструмент, управляемый AI, который автоматически порождает системные тест-кейсы для веб- и корпоративных приложений. Это разновидность фаззинга: EvoMaster умеет фаззить API REST, GraphQL и RPC — не только находить входы, роняющие программу, но и выдавать небольшие эффективные наборы тестов (в форматах Python, JavaScript и Java/Kotlin JUnit), пригодные для регрессионного тестирования. Лицензия LGPL-3.0.",
+  "Как это работает (по README): внутри эволюционный алгоритм и динамический анализ программы — тесты «эволюционируют» из начальной популяции случайных, максимизируя покрытие кода и обнаружение ошибок, а эвристики опираются на десятилетия исследований в области тестирования на основе поиска (Search-Based Software Testing). Автоматически обнаруживается более 30 видов дефектов: от проверок HTTP-семантики до уязвимостей вроде BOLA и SQL-инъекций. Для тестирования «белого ящика» приложение инструментируется и собирается Maven или Gradle, а EvoMaster перехватывает обмен с SQL и MongoDB (поддерживаются Postgres, MySQL, H2, MongoDB), умеет генерировать данные прямо в БД и добавлять их в тесты; поддерживается аутентификация по заголовкам и cookie. С версии 4.0.0 по умолчанию создаётся интерактивный веб-отчёт.",
+  "Установка и версия: с версии 6.0.0 рекомендуемый способ — pip install evomaster (затем команда evomaster в консоли, например запуск по OpenAPI-схеме на 60 секунд); альтернативы — Docker-образ webfuzzing/evomaster и evomaster.jar. В релизе v6.3.0: evomaster-6.3.0.msi (157 МБ) для Windows, .dmg для macOS, .deb для Linux и evomaster.jar (113 МБ). Из свежего в release notes: в 6.2.0 добавлены 25 новых оракулов на основе HTTP-семантики и вывод JavaScript-тестов через Playwright (JS_PLAYWRIGHT), в 6.1.1 — поддержка Overlay-файлов для OpenAPI и параметр --fieldsToSkipInAssertions, в 6.3.0 — обновление WFC до 0.13.0 и генерация Markdown-сводки wfc-summary.cjs для CI. Документация и руководства — на evomaster.org."
+ ],
+ "g": [
+  "Скачайте evomaster-6.3.0.msi со страницы релизов WebFuzzing/EvoMaster и запустите установщик либо установите пакет командой pip install evomaster (способ, рекомендуемый с версии 6.0.0).",
+  "Для чёрного ящика поднимите тестируемый API по его штатной инструкции и укажите EvoMaster спецификацию (OpenAPI/Swagger, GraphQL) или адрес сервиса.",
+  "Запустите фаззинг, например по Swagger-схеме с ограничением времени в секундах.",
+  "Откройте папку generated_tests: там сгенерированные тесты (JUnit для Java/Kotlin, Python, JavaScript) и интерактивный веб-отчёт.",
+  "Для белого ящика соберите инструментированное приложение через Maven или Gradle — EvoMaster увидит покрытие кода и обращения к БД (Postgres, MySQL, H2, MongoDB).",
+  "При необходимости настройте аутентификацию по заголовкам или cookie и параметры вроде --fieldsToSkipInAssertions.",
+  "Встройте запуск и разбор Markdown-сводки wfc-summary.cjs в CI; материалы и примеры — на evomaster.org."
+ ],
+ "es": "EvoMaster: the first (2016) open-source AI-driven tool that automatically generates system-level test cases for web and enterprise APIs (LGPL-3.0) — fuzzing REST, GraphQL and RPC with an evolutionary algorithm and dynamic program analysis: it finds more than 30 kinds of faults (from HTTP semantics to BOLA and SQLi) and outputs compact JUnit/Python/JavaScript tests plus an interactive report; evomaster-6.3.0.msi, evomaster.jar, a pip package and a Docker image",
+ "ef": [
+  "EvoMaster (WebFuzzing/EvoMaster; evomaster.org) is the first (since 2016) open-source AI-driven tool that automatically generates system-level test cases for web and enterprise applications. It is a form of fuzzing: EvoMaster can fuzz REST, GraphQL and RPC APIs and not only finds inputs that crash the program but also produces small effective test suites (in Python, JavaScript and Java/Kotlin JUnit formats) suitable for regression testing. LGPL-3.0 licence.",
+  "How it works (per README): inside are an evolutionary algorithm and dynamic program analysis — tests evolve from an initial population of random ones, maximising measures such as code coverage and fault detection, with heuristics built on decades of Search-Based Software Testing research. More than 30 different kinds of faults are detected automatically, from HTTP semantics checks to vulnerabilities such as BOLA and SQL injection. For white-box testing the application is instrumented and built with Maven or Gradle, and EvoMaster intercepts SQL and MongoDB traffic (Postgres, MySQL, H2 and MongoDB are supported), can generate data directly into databases and add that initialisation to the generated tests; authentication via headers and cookies is supported. Since version 4.0.0 an interactive web report is generated by default.",
+  "Install and version: since 6.0.0 the recommended way is pip install evomaster (then the evomaster command in the console, for example running against an OpenAPI schema for 60 seconds); alternatives are the webfuzzing/evomaster Docker image and evomaster.jar. Release v6.3.0 ships evomaster-6.3.0.msi (157 MB) for Windows, a .dmg for macOS, a .deb for Linux and evomaster.jar (113 MB). Recent release notes: 6.2.0 added 25 new HTTP-semantics oracles and Playwright-based JavaScript test output (JS_PLAYWRIGHT), 6.1.1 added OpenAPI Overlay file support and the --fieldsToSkipInAssertions option, and 6.3.0 upgrades WFC to 0.13.0 and generates the wfc-summary.cjs Markdown summary for CI. Documentation and guides live at evomaster.org."
+ ],
+ "eg": [
+  "Download evomaster-6.3.0.msi from the WebFuzzing/EvoMaster releases page and run the installer, or install the package with pip install evomaster (the recommended way since 6.0.0).",
+  "For black-box testing start the API under test as usual and give EvoMaster its specification (OpenAPI/Swagger, GraphQL) or the service URL.",
+  "Run the fuzzer, for example against a Swagger schema with a time budget in seconds.",
+  "Open the generated_tests folder: it holds the generated tests (JUnit for Java/Kotlin, Python, JavaScript) and an interactive web report.",
+  "For white-box testing build the instrumented application with Maven or Gradle so EvoMaster can see code coverage and database traffic (Postgres, MySQL, H2, MongoDB).",
+  "If needed configure authentication via headers or cookies and options such as --fieldsToSkipInAssertions.",
+  "Feed the run and the wfc-summary.cjs Markdown summary into CI; guides and examples are on evomaster.org."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также macOS, Linux)",
+  "bit": "x64",
+  "cpu": "4-ядерный x64",
+  "ram": "4 ГБ",
+  "disk": "Около 400 МБ",
+  "extra": "Для белого ящика нужны Java (JDK) и Maven или Gradle; для pip-варианта — Python; для чёрного ящика — доступный тестируемый API; интерфейс командной строки английский",
+  "cpuEn": "4-core x64",
+  "ramEn": "4 GB",
+  "diskEn": "About 400 MB",
+  "extraEn": "Java (JDK) plus Maven or Gradle for white-box testing; Python for the pip route; a reachable API under test for black-box; English command-line interface"
+ },
+ "shot": {"action": "keep"}
+},
+"983": {
+ "s": "VBESVGA.DRV и VDDVBE.386: открытый универсальный SVGA-драйвер дисплея для Windows 3.1 (с частичной поддержкой Windows 9x) — переписанный драйвер, дающий ЛЮБОЙ доступный 8/16/24/32-битный видеорежим на любой системе с VESA BIOS Extensions: True-Color Full HD в Windows 3.1 на современной видеокарте, настраиваемые разрешение и глубина цвета, шрифты tiny/small/large, двойная буферизация; релиз v1.0-beta5: vbesvga-release.zip, отладочная сборка и образ дискеты",
+ "f": [
+  "vbesvga.drv и vddvbe.386 (PluMGMK/vbesvga.drv) — «современный универсальный SVGA-драйвер для Windows 3.1 (с вполне достойной поддержкой Windows 9x)»: переписанный драйвер дисплея Windows 3.1, рассчитанный на поддержку ВСЕХ доступных 8-, 16-, 24- и 32-битных графических режимов на любой системе с расширениями VESA BIOS Extensions. Среди целей автора — доказать, что Windows 3.1 можно запустить в True-Color Full HD на современной видеокарте (он разрабатывает на AMD Radeon RX 5500 XT, у которой нет 256-цветных режимов), и помочь энтузиастам запускать старое ПО на новом железе.",
+  "Поддержка и ограничения (по README): теоретически подходит любой видеокарте, корректно реализующей VBE и не играющей трюков с размером окна памяти. На практике: AMD RX 5000 работает отлично, есть одно сообщение о сбое загрузки в 386 Enhanced Mode на RX 7000; NVIDIA GeForce GTX 1050 имеет проблемы с оконными сессиями DOS (вероятно, и более новые карты), включая возможные зависания при команде mode; Intel 810 падает обратно в DOS при загрузке — для него, как и для другого старого железа, лучше подходит штатный драйвер. Режимы подбираются автоматически по очкам: ширина, высота, значимая глубина цвета (по умолчанию 24) и предпочтение линейных режимов банковым; параметры Width, Height, Depth, fontsize, dacdepth, SwapBuffersInterval и другие задаются в секции [VBESVGA.DRV] файла SYSTEM.INI. Шрифты поддерживаются в трёх размерах: large (120 dpi), small (96 dpi) и tiny (48 dpi) с автоопределением по системному шрифту. С версии 0.9.4 в релизах есть SHA1-суммы для проверки целостности (утилитой MD5SUM из FreeDOS), а в комплекте — VIDMODES.COM для просмотра доступных режимов и AUXSTACK.COM для обхода сбоя при перезапуске Windows на новых видеокартах. Автор принципиально не использует генеративный AI и не принимает PR с его участием.",
+  "Установка (по README): распакуйте vbesvga-release.zip (110 КБ) на машину с DOS/Windows 3.1/Windows 9x или смонтируйте образ vbesvga.img. Три способа установки: универсальный OEMSETUP.INF из архива — установка через Windows Setup с базовыми профилями (320×200, 640×480, 800×600, 1024×768 и «Автоматически»); интерактивный DOS-инструмент SETUP.EXE — выбирает режим, набор шрифтов (tiny LR*.FON, small VGA*.FON, large 8514*.FON) и DPI, копирует файлы в папку Windows и создаёт VBESVGA.EXE для перенастройки без переустановки; либо собственная OEMSETUP.INF, сгенерированная отдельным скриптом. В релизе также vbesvga-debug.zip и образ дискеты vbesvga.img (720 КБ). Лицензионного файла в репозитории нет — исходники открыты, но условия использования формально не оговорены; в Windows 9x часть возможностей (настройка режима из GUI, Plug-and-Play) не работает."
+ ],
+ "g": [
+  "Скачайте vbesvga-release.zip (при желании и отладочную сборку vbesvga-debug.zip) со страницы релизов PluMGMK/vbesvga.drv.",
+  "Скопируйте архив на машину с DOS/Windows 3.1/Windows 9x, распакуйте на диск и при желании сверьте SHA1-суммы из VBESVGA.SHA утилитой MD5SUM из FreeDOS.",
+  "Установите драйвер одним из способов: через Windows Setup с прилагаемым OEMSETUP.INF (профили 320×200 … 1024×768 или «Автоматически») либо запустив интерактивный SETUP.EXE, который скопирует файлы и создаст VBESVGA.EXE.",
+  "Выберите разрешение, глубину цвета и шрифты (tiny/small/large); для нестандартных сочетаний отредактируйте секцию [VBESVGA.DRV] в SYSTEM.INI (Width, Height, Depth, fontsize, SwapBuffersInterval и др.).",
+  "Перезагрузите Windows; если картинка не появилась или система не стартует, вернитесь в DOS и выберите другой режим — подойдут только режимы VBE вашей карты (список покажет VIDMODES.COM).",
+  "На новых видеокартах при проблемах с перезапуском Windows запускайте AUXSTACK.COM из комплекта до старта Windows.",
+  "Для отладки замените файлы сборкой из vbesvga-debug.zip; учтите ограничения Windows 9x и несовместимые карты (часть NVIDIA, Intel 810)."
+ ],
+ "es": "VBESVGA.DRV and VDDVBE.386: an open-source generic SVGA display driver for Windows 3.1 (with decent Windows 9x support) — a rewritten driver that delivers ANY available 8/16/24/32-bit graphics mode on any system with VESA BIOS Extensions: True-Color Full HD in Windows 3.1 on modern graphics cards, configurable resolution and colour depth, tiny/small/large fonts, double buffering; release v1.0-beta5: vbesvga-release.zip, a debug build and a floppy image",
+ "ef": [
+  "vbesvga.drv and vddvbe.386 (PluMGMK/vbesvga.drv) is a modern generic SVGA driver for Windows 3.1 (with decent Windows 9x support): a rewrite of the Windows 3.1 display driver designed to support ALL available 8-, 16-, 24- and 32-bit graphics modes on any system that provides VESA BIOS Extensions. Among the author's goals are proving that Windows 3.1 can run in True-Colour Full HD on modern graphics hardware (he develops on an AMD Radeon RX 5500 XT, which has no 256-colour modes) and helping enthusiasts run old software on new hardware.",
+  "Support and limits (per README): in theory it suits any graphics card that properly implements VBE and does nothing funky with the memory window size. In practice: AMD RX 5000 works perfectly, there is one report of a 386 Enhanced Mode boot failure on RX 7000; NVIDIA GeForce GTX 1050 has issues with windowed DOS prompts (presumably newer NVIDIA cards too), including potential freezes on the mode command; Intel 810 integrated graphics crash back to DOS during boot, so its official driver is preferable, as with other old hardware. Modes are picked automatically by score: width, height, significant colour depth (24 by default) and a preference for linear over banked modes; Width, Height, Depth, fontsize, dacdepth, SwapBuffersInterval and other options live in the [VBESVGA.DRV] section of SYSTEM.INI. Fonts come in three sizes: large (120 dpi), small (96 dpi) and tiny (48 dpi), auto-detected from the system font. Since v0.9.4 releases include SHA1 sums for integrity checking (with the MD5SUM utility from FreeDOS), and the package has VIDMODES.COM to list available modes and AUXSTACK.COM to work around a restart issue on newer cards. The author does not use generative AI and does not accept AI-assisted pull requests.",
+  "Installation (per README): extract vbesvga-release.zip (110 KB) on the DOS/Windows 3.1/Windows 9x machine or mount the vbesvga.img image. Three installation routes: the generic OEMSETUP.INF from the archive used with Windows Setup and basic profiles (320×200, 640×480, 800×600, 1024×768 and Automatic); the interactive DOS SETUP.EXE tool that picks a mode, font set (tiny LR*.FON, small VGA*.FON, large 8514*.FON) and DPI, copies the files into the Windows folder and creates VBESVGA.EXE for reconfiguration; or a bespoke OEMSETUP.INF generated by a separate script. The release also contains vbesvga-debug.zip and the vbesvga.img floppy image (720 KB). There is no licence file in the repository: the sources are open but the terms of use are not formally stated; on Windows 9x some features (setting the mode from the GUI, Plug-and-Play) do not work."
+ ],
+ "eg": [
+  "Download vbesvga-release.zip (and optionally the vbesvga-debug.zip debug build) from the PluMGMK/vbesvga.drv releases page.",
+  "Copy the archive to the DOS/Windows 3.1/Windows 9x machine, extract it to disk and optionally verify the SHA1 sums in VBESVGA.SHA with the FreeDOS MD5SUM utility.",
+  "Install the driver one of three ways: Windows Setup with the bundled OEMSETUP.INF (320×200 … 1024×768 profiles or Automatic), or run the interactive SETUP.EXE, which copies the files and creates VBESVGA.EXE.",
+  "Pick resolution, colour depth and fonts (tiny/small/large); for unusual combinations edit the [VBESVGA.DRV] section of SYSTEM.INI (Width, Height, Depth, fontsize, SwapBuffersInterval and more).",
+  "Reboot Windows; if the screen stays blank or the system does not boot, return to DOS and pick another mode — only your card's VBE modes work (VIDMODES.COM lists them).",
+  "On newer cards, if restarting Windows misbehaves, run AUXSTACK.COM from the package before starting Windows.",
+  "For debugging replace the files with the build from vbesvga-debug.zip; keep the Windows 9x limits and incompatible cards (some NVIDIA, Intel 810) in mind."
+ ],
+ "spec": {
+  "os": "Windows 3.1 / Windows for Workgroups (установка через DOS); Windows 9x — ограниченно; архив готовится на любой Windows",
+  "bit": "x86 (16/32-бит)",
+  "cpu": "386 и выше",
+  "ram": "4 МБ",
+  "disk": "Около 1 МБ",
+  "extra": "VESA VBE-совместимая видеокарта; системные шрифты LR*.FON, VGA*.FON или 8514*.FON по необходимости; файла лицензии в репозитории нет; интерфейс DOS-утилит английский",
+  "cpuEn": "386 or newer",
+  "ramEn": "4 MB",
+  "diskEn": "About 1 MB",
+  "extraEn": "A VESA VBE-compatible graphics card; LR*.FON, VGA*.FON or 8514*.FON system fonts as needed; no licence file in the repository; English DOS utilities"
+ },
+ "shot": {"action": "keep"}
+},
+"984": {
+ "s": "Windows10 Custom Kernel Signers (CKS): открытый исследовательский инструмент (C++, релиз v1.0) — EnableCKS.exe (201 КБ) и драйвер ckspdrv.sys (8,5 КБ) для Windows 10 x64: включают продуктовую политику CodeIntegrity-AllowConfigurablePolicy-CustomKernelSigners и позволяют загружать в ядро драйверы, подписанные собственным сертификатом, если у вас есть UEFI Platform Key; работа с сертификатами, SiPolicy.p7b, Setup Mode и сохранение через ExUpdateLicenseData",
+ "f": [
+  "Windows10 - Custom Kernel Signers (HyperSine/Windows10-CustomKernelSigners) — исследовательский инструмент для Windows 10 x64. В Windows 10 жёсткие требования к драйверам режима ядра: они должны быть подписаны EV-сертификатом, которому доверяет Microsoft. Но Windows 10 поддерживает продуктовую политику CodeIntegrity-AllowConfigurablePolicy-CustomKernelSigners (CKS, вероятно, начиная с 1703), которая позволяет владельцу UEFI Platform Key добавить свой сертификат в хранилище сертификатов ядра и затем загружать на этой машине драйверы, подписанные этим сертификатом. По умолчанию CKS отключена на всех редакциях Windows 10, кроме Windows 10 China Government Edition. Лицензионного файла в репозитории нет.",
+  "Как это работает (по README): нужны два условия — включённые политики CodeIntegrity-AllowConfigurablePolicy-CustomKernelSigners (и, возможно, CodeIntegrity-AllowConfigurablePolicy) и Secure Boot. Значение ProductPolicy лежит в HKLM\\SYSTEM\\CurrentControlSet\\Control\\ProductOptions, но администратор не может изменить его просто так — ядро сбрасывает значение, поэтому переменную меняют, пока ядро не завершило инициализацию, через Windows Setup Mode. Готового драйвера в комплекте нет: сначала по инструкции asset/build-your-own-pki.md выпускаются собственный корневой сертификат localhost-root-ca, ядровой сертификат localhost-km и ключ платформы localhost-pk; затем правила кода ядра компилируются в SiPolicy.bin командой ConvertFrom-CIPolicy (доступна только в Windows 10 Enterprise или Education), подписываются signtool ключом PK и кладутся как SiPolicy.p7b в EFI\\Microsoft\\Boot\\. EnableCKS.exe прописывает в HKLM\\SYSTEM\\Setup значения CmdLine и SetupType, перезагружает систему в Setup Mode, где обе политики включаются автоматически, и возвращает её в обычный режим. Так как sppsvc сбрасывает CKS через 10 минут (кроме China Government Edition), в релизе есть драйвер ckspdrv.sys, постоянно обновляющий данные лицензии вызовом ExUpdateLicenseData.",
+  "Состав релиза v1.0: EnableCKS.exe (201 КБ) и ckspdrv.sys (8,5 КБ) — драйвер без подписи, его нужно подписать своим localhost-km.pfx. Предварительные требования: права администратора, возможность задать UEFI Platform Key (в README показан пример для виртуальной машины VMware: удалить .nvram и добавить в .vmx строки uefi.allowAuthBypass = \"TRUE\" и uefi.secureBoot.PKDefault.file0 = \"localhost-pk.der\"), временная среда Windows 10 Enterprise или Education для ConvertFrom-CIPolicy и Windows SDK с signtool. Инструмент предназначен для исследовательских и тестовых задач — например, для загрузки собственных тестовых драйверов в изолированной ВМ; менять ключи Secure Boot и загрузочные политики на рабочей машине опасно."
+ ],
+ "g": [
+  "Возьмите изолированную тестовую машину или виртуальную машину с UEFI, Secure Boot и 64-битной Windows 10 и сделайте снапшот.",
+  "Разверните временную Windows 10 Enterprise или Education и по asset/build-your-own-pki.md выпустите localhost-root-ca, ядровой сертификат localhost-km и ключ платформы localhost-pk.",
+  "Сделайте localhost-pk ключом UEFI Platform Key — в VMware: удалите файл .nvram, добавьте в .vmx строки uefi.allowAuthBypass = \"TRUE\" и uefi.secureBoot.PKDefault.file0 = \"localhost-pk.der\" и запустите ВМ.",
+  "Сформируйте SiPolicy.xml и сконвертируйте его в SiPolicy.bin командой ConvertFrom-CIPolicy, затем подпишите signtool с параметрами /fd sha256 /p7co 1.3.6.1.4.1.311.79.1 /p7 . ключом localhost-pk.pfx.",
+  "Переименуйте SiPolicy.bin.p7 в SiPolicy.p7b и скопируйте в EFI\\Microsoft\\Boot\\ (от администратора: mountvol x: /s, затем копирование на X:).",
+  "Запустите EnableCKS.exe (201 КБ) и ответьте y на предложение перезагрузки: система загрузится в Setup Mode, включит политики и перезагрузится обратно.",
+  "Подпишите ckspdrv.sys ключом localhost-km (signtool sign с /ac localhost-root-ca.der и /f localhost-km.pfx), положите в windows\\system32\\drivers и установите командами sc create ckspdrv binpath=... type=kernel start=auto и sc start ckspdrv.",
+  "Проверьте, что загружается драйвер, подписанный localhost-km.pfx; помните, что на рабочей машине менять ключи Secure Boot нельзя."
+ ],
+ "es": "Windows10 Custom Kernel Signers (CKS): an open-source research tool (C++, release v1.0) — EnableCKS.exe (201 KB) and the ckspdrv.sys driver (8.5 KB) for Windows 10 x64 that enable the CodeIntegrity-AllowConfigurablePolicy-CustomKernelSigners product policy and let you load kernel drivers signed with your own certificate if you own the UEFI Platform Key; covers certificates, SiPolicy.p7b, Setup Mode and persistence via ExUpdateLicenseData",
+ "ef": [
+  "Windows10 - Custom Kernel Signers (HyperSine/Windows10-CustomKernelSigners) is a research tool for Windows 10 x64. Windows 10 has strict kernel-mode driver requirements: drivers must be signed by an EV certificate that Microsoft trusts. However, Windows 10 supports the CodeIntegrity-AllowConfigurablePolicy-CustomKernelSigners (CKS, probably since 1703) product policy that lets the owner of the PC's UEFI Platform Key add a certificate to the kernel certificate store and then load drivers signed by that certificate on that PC. CKS is disabled by default on all Windows 10 editions except Windows 10 China Government Edition. The repository has no licence file.",
+  "How it works (per README): two conditions are required — the CodeIntegrity-AllowConfigurablePolicy-CustomKernelSigners policy enabled (and possibly CodeIntegrity-AllowConfigurablePolicy too) and Secure Boot. The ProductPolicy value lives under HKLM\\SYSTEM\\CurrentControlSet\\Control\\ProductOptions, but administrators cannot simply change it because the kernel resets it; the variable can only be modified before kernel initialisation finishes, via Windows Setup Mode. No driver is bundled: first asset/build-your-own-pki.md walks through creating your own root certificate localhost-root-ca, a kernel-mode certificate localhost-km and the platform key localhost-pk; then the kernel code-signing rules are serialised into SiPolicy.bin with ConvertFrom-CIPolicy (only available on Windows 10 Enterprise or Education), signed with signtool using the PK certificate and copied as SiPolicy.p7b to EFI\\Microsoft\\Boot\\. EnableCKS.exe sets the CmdLine and SetupType values under HKLM\\SYSTEM\\Setup, reboots into Setup Mode where both policies are enabled automatically, and returns to normal mode. Because sppsvc resets CKS after 10 minutes (except on China Government Edition), the release includes the ckspdrv.sys driver that keeps license data refreshed via ExUpdateLicenseData.",
+  "Release v1.0 contains EnableCKS.exe (201 KB) and ckspdrv.sys (8.5 KB), an unsigned driver that must be signed with your localhost-km.pfx. Prerequisites: administrator rights, the ability to set the UEFI Platform Key (the README shows a VMware example: delete the .nvram file and add uefi.allowAuthBypass = \"TRUE\" and uefi.secureBoot.PKDefault.file0 = \"localhost-pk.der\" to the .vmx), a temporary Windows 10 Enterprise or Education environment for ConvertFrom-CIPolicy and the Windows SDK with signtool. The tool is meant for research and lab use, for example loading your own test drivers in an isolated VM; changing Secure Boot keys and boot policies on a production machine is dangerous."
+ ],
+ "eg": [
+  "Take an isolated test machine or a VM with UEFI, Secure Boot and 64-bit Windows 10 and create a snapshot.",
+  "Set up a temporary Windows 10 Enterprise or Education environment and follow asset/build-your-own-pki.md to create localhost-root-ca, the kernel certificate localhost-km and the platform key localhost-pk.",
+  "Make localhost-pk the UEFI Platform Key — in VMware: delete the .nvram file, add uefi.allowAuthBypass = \"TRUE\" and uefi.secureBoot.PKDefault.file0 = \"localhost-pk.der\" to the .vmx and start the VM.",
+  "Create SiPolicy.xml and convert it to SiPolicy.bin with ConvertFrom-CIPolicy, then sign it with signtool using /fd sha256 /p7co 1.3.6.1.4.1.311.79.1 /p7 . and your localhost-pk.pfx key.",
+  "Rename SiPolicy.bin.p7 to SiPolicy.p7b and copy it to EFI\\Microsoft\\Boot\\ (as administrator: mountvol x: /s, then copy to X:).",
+  "Run EnableCKS.exe (201 KB) and answer y to the reboot prompt: the system boots into Setup Mode, enables the policies and reboots back.",
+  "Sign ckspdrv.sys with localhost-km (signtool sign with /ac localhost-root-ca.der and /f localhost-km.pfx), copy it to windows\\system32\\drivers and install it with sc create ckspdrv binpath=... type=kernel start=auto and sc start ckspdrv.",
+  "Verify that a driver signed by localhost-km.pfx loads; remember never to change Secure Boot keys on a production machine."
+ ],
+ "spec": {
+  "os": "Windows 10 x64 (в том числе в виртуальной машине с UEFI и Secure Boot)",
+  "bit": "x64",
+  "cpu": "x64 с поддержкой виртуализации",
+  "ram": "4 ГБ",
+  "disk": "2 ГБ",
+  "extra": "Права администратора; Secure Boot и возможность задать UEFI Platform Key; временная Windows 10 Enterprise/Education для ConvertFrom-CIPolicy; Windows SDK (signtool); файла лицензии в репозитории нет; консольный интерфейс английский",
+  "cpuEn": "x64 with virtualisation support",
+  "ramEn": "4 GB",
+  "diskEn": "2 GB",
+  "extraEn": "Administrator rights; Secure Boot and the ability to set the UEFI Platform Key; temporary Windows 10 Enterprise/Education for ConvertFrom-CIPolicy; Windows SDK (signtool); no licence file in the repository; English console UI"
+ },
+ "shot": {"action": "keep"}
+},
+"985": {
+ "s": "mVolt+: открытая утилита разгона и мониторинга NVIDIA GPU без установщика (один exe, 4,52 МБ) — лимиты напряжений ядра NVVDD и fabric MSVDD, смещения частот, лимиты мощности и тока, редактор кривых V/F и вентиляторов, программное переопределение BIOS, профили и полные снимки, телеметрия рельсов, температур, P-state, памяти и PCIe, оверлей RTSS; основная цель — RTX 50, более старые GeForce экспериментально; настройка требует прав администратора",
+ "f": [
+  "mVolt+ (b00nz/mVolt) — утилита для Windows по тюнингу и мониторингу видеокарт NVIDIA: лимиты напряжения ядра и fabric, смещения частот, лимиты мощности и тока, кривые V/F и вентиляторов, сохранённые профили и программное переопределение BIOS. Основная целевая серия — RTX 50; поддержка более старых GeForce экспериментальная, а доступные регулировки зависят от GPU, VBIOS и драйвера. В v0.51.x описаны BIOS-оверрайды (прямые и из файла BIOS) для диапазонов частот, лимитов мощности и тока, порога питания ядра и напряжений NVVDD/MSVDD, редактор кривых ядра и fabric, смещения памяти, XBAR, SYS, video и host (HOSTCLK), отношение распространения частот ядро/fabric, Boost Lock и лимит максимальной частоты.",
+  "Мониторинг и автоматизация (по README): панель телеметрии с рельсами, графиками частот, мощностью, P-states, температурами, причинами буста, таймингами памяти, давлением на память, трафиком PCIe и сведениями о GPU; отдельные тепловые лимиты для GPU, hotspot и памяти; отклонения напряжений по GPC; ASIC, копируемый ECID, показания 12V-2x6 по каждому пину (WireView Pro II, БП MSI Ai1600TS/Ai1300TS, поддерживаемые карты ASUS RTX 50); для CPU и DDR5 нужен бесплатный драйвер PawnIO, ставится отдельно. Вентиляторы: единый редактор с градиентами, кривые по температуре GPU или hotspot, сохранение политик, «применить при старте и выйти». Профили бывают обычные (применяют включённые настройки) и полными снимками (восстанавливают все сохранённые, включая выключенные), с глобальным сочетанием клавиш, автозапуском, стартом свёрнутым в трей и задержкой 10–300 секунд. Горячие клавиши переключают Boost Lock, оверлей RTSS и бенчмарк RTSS.",
+  "Поставка и особенности: mVolt+.exe (4,52 МБ, версия 0.51.1) — установщик не нужен, просто запустить; тюнинг требует прав администратора. Пустой файл portable.txt рядом с exe хранит настройки и профили в папке Data. Пункт «Uninstall mVolt+» в Settings → General удаляет всё, что утилита настроила, после чего exe удаляется и выполняется перезагрузка; там же «Check for updates» обновляет программу на месте. Поддерживаются несколько GPU с отдельными профилями для каждой карты и VBIOS; для карт со шунт-модом есть множитель шунта, корректирующий отображение мощности и тока. Описание всех настроек — в docs/guide.md. Файла лицензии в репозитории нет; интерфейс английский. Изменение напряжений, частот и лимитов BIOS — под ответственность пользователя."
+ ],
+ "g": [
+  "Скачайте mVolt+.exe (версия 0.51.1) со страницы релизов b00nz/mVolt — установщик не нужен.",
+  "Запустите exe от имени администратора: тюнинг требует прав администратора.",
+  "Если нужен портативный режим, создайте рядом с exe пустой файл portable.txt — настройки и профили будут храниться в папке Data.",
+  "В дашборде выберите GPU (при нескольких картах у каждой свои профили) и посмотрите телеметрию: рельсы, частоты, мощность, температуры, P-states.",
+  "Настройте нужное: лимиты напряжений NVVDD/MSVDD, смещения частот, кеп мощности в процентах или ваттах, кривые V/F в редакторе (колесо — зум, правая кнопка — панорама, есть Flatten и Undo/Redo), тепловые лимиты и кривые вентиляторов.",
+  "Сохраните настройки профилем (Normal или полный снимок), при желании задайте сочетание клавиш и автозапуск: Settings → General → Start with Windows, стартовый профиль и задержка.",
+  "Для оверлея установите RivaTuner Statistics Server и выберите показатели в Settings → Monitoring; для температур CPU и DDR5 установите драйвер PawnIO.",
+  "Перед обновлением или удалением загляните в Settings → General: Check for updates ставит новую версию на место, Uninstall mVolt+ снимает все созданные изменения, после чего удалите exe и перезагрузите Windows."
+ ],
+ "es": "mVolt+: an open-source NVIDIA GPU tuning and monitoring utility with no installer (a single 4.52 MB exe) — NVVDD core and MSVDD fabric voltage limits, clock offsets, power and current limits, V/F and fan curve editors, software BIOS overrides, profiles and full snapshots, telemetry for rails, temperatures, P-states, memory and PCIe, and an RTSS overlay; RTX 50 is the primary target, older GeForce cards are experimental; tuning requires administrator rights",
+ "ef": [
+  "mVolt+ (b00nz/mVolt) is a Windows utility for NVIDIA graphics card tuning and monitoring: core and fabric voltage limits, clock offsets, power and current limits, V/F and fan curves, saved profiles and software BIOS overrides. RTX 50 series is the primary target; support for earlier GeForce generations is experimental and the available controls depend on the GPU, VBIOS and driver. The v0.51.x notes cover BIOS overrides (direct and from a BIOS file) for clock ranges, power and current limits, a core power threshold and NVVDD/MSVDD voltages, a core and fabric curve editor, memory, XBAR, SYS, video and host (HOSTCLK) offsets, a core/fabric clock propagation ratio, Boost Lock and a maximum clock limit.",
+  "Monitoring and automation (per README): a telemetry dashboard with rails, clock graphs, power, P-states, temperatures, boost-limit reasons, memory timings, memory pressure, PCIe traffic and GPU info; separate thermal limits for GPU, hotspot and memory; per-GPC voltage deviation bars; ASIC info, a copyable ECID and per-pin 12V-2x6 readings (WireView Pro II, MSI Ai1600TS/Ai1300TS power supplies, supported ASUS RTX 50 cards); CPU and DDR5 readings need the free PawnIO driver, installed separately. Fans: a unified editor with gradients, software curves by GPU or hotspot temperature, saved GPU policies and apply-at-startup-then-exit. Profiles are either normal (they apply the enabled settings) or full snapshots (they restore everything saved, including disabled controls), with global shortcuts, auto-start, start minimized to tray and a 10–300 second delay. Hotkeys toggle Boost Lock, the RTSS overlay and the RTSS benchmark.",
+  "Delivery and notes: mVolt+.exe (4.52 MB, version 0.51.1) needs no installer, just run it; tuning requires administrator rights. An empty portable.txt next to the exe keeps settings and profiles in a Data folder beside it. The Uninstall mVolt+ item in Settings → General removes everything the tool set up, after which you delete the exe and restart Windows; Check for updates in the same place updates it in place. Multiple GPUs are supported with separate profiles per card and VBIOS; for shunt-modded cards a shunt multiplier corrects the power and current readings. Every setting is documented in docs/guide.md. The repository has no licence file; the UI is English. Changing voltages, clocks and BIOS limits is at the user's own risk."
+ ],
+ "eg": [
+  "Download mVolt+.exe (version 0.51.1) from the b00nz/mVolt releases page: no installer is needed.",
+  "Run the exe as administrator: tuning requires administrator rights.",
+  "If you want portable mode, create an empty portable.txt file next to the exe so settings and profiles are kept in a Data folder.",
+  "On the dashboard pick the GPU (with several cards each has its own profiles) and look at the telemetry: rails, clocks, power, temperatures, P-states.",
+  "Configure what you need: NVVDD/MSVDD voltage limits, clock offsets, a percentage or wattage power cap, V/F curves in the editor (wheel zooms, right-drag pans, Flatten and Undo/Redo are available), thermal limits and fan curves.",
+  "Save the settings as a profile (Normal or Full snapshot) and optionally assign a shortcut and auto-start: Settings → General → Start with Windows, the startup profile and the delay.",
+  "For the on-screen overlay install RivaTuner Statistics Server and choose readings in Settings → Monitoring; for CPU and DDR5 temperatures install the PawnIO driver.",
+  "Before updating or removing, check Settings → General: Check for updates installs a newer build in place, Uninstall mVolt+ removes everything the tool changed, then delete the exe and restart Windows."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11",
+  "bit": "x64",
+  "cpu": "Любой x64",
+  "ram": "2 ГБ",
+  "disk": "Около 20 МБ",
+  "extra": "Видеокарта NVIDIA (основная цель — RTX 50, более старые GeForce — экспериментально) и драйвер NVIDIA; права администратора для тюнинга; опционально RivaTuner Statistics Server для оверлея и PawnIO для телеметрии CPU/DDR5; файла лицензии в репозитории нет; интерфейс английский",
+  "cpuEn": "Any x64",
+  "ramEn": "2 GB",
+  "diskEn": "About 20 MB",
+  "extraEn": "An NVIDIA graphics card (primary target RTX 50, older GeForce experimental) and the NVIDIA driver; administrator rights for tuning; optionally RivaTuner Statistics Server for the overlay and PawnIO for CPU/DDR5 telemetry; no licence file in the repository; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"986": {
+ "s": "BASpark: открытый десктопный инструмент визуальных эффектов (MIT, C# WPF + WebView2/HTML5 Canvas) — точно воспроизводит интерактивные частицы и анимации нажатий интерфейса Blue Archive: эффекты срабатывают по вводу, в простое графический контекст «засыпает» (от 200 МБ RAM), работает поверх полноэкранных игр; некоммерческий фан-проект; установщик BASpark_Installer_v1.6.2_x64.exe (51,7 МБ)",
+ "f": [
+  "BASpark (DoomVoss/BASpark) — оконная утилита визуальных эффектов для Windows, которая воссоздаёт интерактивную динамику интерфейса игры Blue Archive: отклик частиц на клики, fluid-подобные эффекты и easing-анимации на HTML5/Canvas. Архитектура гибридная: WPF-хост плюс локальный рантайм WebView2 для рендеринга. Лицензия MIT (LICENSE, © 2026 Doom). Проект — некоммерческая фанатская дань уважения, коммерческое распространение запрещено; исходный код проверен и не содержит вредоносных модулей, шпионского ПО и телеметрии.",
+  "Что заявлено (по README): аутентичная визуальная точность — частицы, анимации и интерактивные текстуры повторяют классическую визуальную основу игры; агрессивная оптимизация ресурсов — циклы рендеринга запускаются только по событиям ввода, а в простое графический контекст полностью «спит»; общесистемное восприятие окружения — полная совместимость с полноэкранными развлечениями и рабочими средами, хук реального времени корректно передаёт отклик на ввод, не прерывая происходящее на экране. Дизайн-язык, графика и эстетика вдохновлены интеллектуальной собственностью Nexon и Yostar (Blue Archive); все связанные права принадлежат их владельцам.",
+  "Системные требования из README: 64-битный процессор и нативная 64-битная ОС, Windows 10 или Windows 11 (x64), минимум 200 МБ оперативной памяти, дискретная или встроенная графика с DirectX 11 или OpenGL, минимум 200 МБ на диске. Установка: скачать BASpark_Installer_v1.6.2_x64.exe (51,7 МБ) из раздела релизов, пройти мастер установки, запустить приложение. Из исходников проект собирается на C# в Visual Studio Code с расширением C# Dev Kit; анимации и текстуры редактируются прямо в HTML5/Canvas-компонентах. Документация на английском, в папке docs есть её китайская версия."
+ ],
+ "g": [
+  "Скачайте BASpark_Installer_v1.6.2_x64.exe со страницы релизов DoomVoss/BASpark.",
+  "Запустите установщик и пройдите мастер развёртывания — он создаст локальную папку приложения.",
+  "Запустите установленную программу: начнут работать интерактивные частицы, реагирующие на клики и движения.",
+  "Проверьте поведение в полноэкранной игре или рабочем приложении — хук ввода работает поверх них, не прерывая экран.",
+  "Убедитесь, что в простое рендеринг «засыпает» и потребление ресурсов минимально; при проблемах проверьте, что видеокарта поддерживает DirectX 11 или OpenGL.",
+  "При необходимости установите WebView2 Runtime (используется для рендеринга Canvas) — Windows 11 содержит его изначально.",
+  "Помните, что проект фанатский и некоммерческий: перепродажа и коммерческое использование запрещены, права на Blue Archive принадлежат Nexon и Yostar."
+ ],
+ "es": "BASpark: an open-source desktop visual-effects tool (MIT, C# WPF + WebView2/HTML5 Canvas) that faithfully recreates the interactive particles and click animations of the Blue Archive interface — effects fire on input, the graphics context goes to sleep when idle (from 200 MB RAM) and it works over fullscreen games; a non-commercial fan project; installer BASpark_Installer_v1.6.2_x64.exe (51.7 MB)",
+ "ef": [
+  "BASpark (DoomVoss/BASpark) is a Windows desktop particle-effect utility that recreates the interactive dynamics of the Blue Archive game interface: particle responses to clicks, fluid-like effects and easing animations on HTML5/Canvas. The architecture is hybrid: a WPF host plus a local WebView2 rendering runtime. MIT licence (LICENSE, © 2026 Doom). The project is a non-commercial fan-made tribute, commercial distribution is prohibited, and the audited source code contains no malicious modules, spyware or telemetry.",
+  "What is claimed (per README): authentic visual fidelity — particles, animations and interactive textures replicate the game's classic visual framework; aggressive resource optimisation — rendering loops are invoked only on input events and the graphics context fully hibernates when idle; system-wide environment perception — full compatibility with fullscreen entertainment and production environments, with a real-time hook routing input feedback without interrupting what is on screen. The design language, graphics and aesthetics are inspired by the intellectual property of Nexon and Yostar (Blue Archive); all related rights belong to their owners.",
+  "System requirements from the README: a 64-bit processor and native 64-bit OS, Windows 10 or Windows 11 (x64), at least 200 MB of RAM, a discrete or integrated GPU supporting DirectX 11 or OpenGL, and at least 200 MB of disk space. Installation: download BASpark_Installer_v1.6.2_x64.exe (51.7 MB) from Releases, run the setup wizard and launch the app. From source the project builds in C# in Visual Studio Code with the C# Dev Kit extension; animations and textures are edited right inside the HTML5/Canvas components. Documentation is in English, with a Chinese version in the docs folder."
+ ],
+ "eg": [
+  "Download BASpark_Installer_v1.6.2_x64.exe from the DoomVoss/BASpark releases page.",
+  "Run the installer and follow the setup wizard: it creates a local application folder.",
+  "Launch the installed app: interactive particles start reacting to clicks and movements.",
+  "Test it in a fullscreen game or a work application: the input hook works over them without interrupting the screen.",
+  "Check that rendering goes to sleep when idle and resource use stays minimal; if something misbehaves, make sure the GPU supports DirectX 11 or OpenGL.",
+  "If needed install the WebView2 Runtime (used for Canvas rendering): Windows 11 ships with it.",
+  "Remember the project is a non-commercial fan tribute: resale and commercial use are prohibited and the rights to Blue Archive belong to Nexon and Yostar."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x64",
+  "ram": "200 МБ (не менее)",
+  "disk": "Около 200 МБ",
+  "extra": "Графика с поддержкой DirectX 11 или OpenGL; WebView2 Runtime (входит в Windows 11); некоммерческий фан-проект; README на английском и китайском",
+  "cpuEn": "Any x64",
+  "ramEn": "200 MB (minimum)",
+  "diskEn": "About 200 MB",
+  "extraEn": "A GPU supporting DirectX 11 or OpenGL; WebView2 Runtime (included in Windows 11); non-commercial fan project; README in English and Chinese"
+ },
+ "shot": {"action": "keep"}
+}
+}

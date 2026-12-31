@@ -1,0 +1,362 @@
+{
+"987": {
+ "s": "InternetTest Pro: открытый набор сетевых инструментов для Windows 10/11 (MIT, C#/.NET) — проверка доступности сайтов, DNS-запросы (аналог dig), геолокация IP и URL, ping, traceroute, сводка IP Config, восстановление сохранённых паролей Wi-Fi, список и сканирование Wi-Fi-сетей, сетевые адаптеры; тёмная тема, конфиденциальный режим, автообновление; языки: английский, французский, китайский, итальянский (русского нет); есть отдельная CLI-версия",
+ "f": [
+  "InternetTest Pro (Leo-Corporation/InternetTest) — «Your Windows connection toolkit»: утилита для мониторинга, диагностики и оптимизации интернет-соединения с понятными сводками. Написана на C#/.NET под Windows 10/11, лицензия MIT. Для тех, кому нужны те же функции из скриптов, есть отдельный проект InternetTest CLI.",
+  "Возможности (по README): проверка доступности сайтов в реальном времени — понять, лежит ли сервис или пропал канал; DNS-инструмент, похожий на dig, с подробными записями домена; геолокация IP-адресов и URL — примерное расположение сервера, полезное для диагностики задержек и оценки безопасности; ping для замера задержки и отзывчивости; IP Config — обзор сетевых настроек, как ipconfig в Windows; traceroute с перечнем промежуточных узлов, их IP-адресами, задержкой до каждого хопа, потерями пакетов и поиском узких мест. Раздел WiFi Utilities: восстановление паролей Wi-Fi-сетей, к которым компьютер уже подключался; просмотр и сканирование ближних сетей (скорость, сигнал, диапазон, частота) и подключение к знакомым без ввода пароля; сетевые адаптеры с подробной статистикой (статус, тип интерфейса, скорость, байты принято и отправлено). Плюс современный дашборд, тёмная тема, собственная система автообновления, гибкие настройки и конфиденциальный режим, который скрывает IP-адреса и SSID на экране.",
+  "Интерфейс переведён на английский, французский, упрощённый китайский и итальянский — русского среди них нет. Поставка: InternetTestProSetup.exe (3,76 МБ, версия 9.1.0.2602). Программа работает на Windows 10/11; на старых системах может понадобиться вручную установить .NET Desktop Runtime. Для доступа к сохранённым паролям Wi-Fi и части сетевых операций нужны права администратора. Исходники открыты для сборки в Visual Studio 2022."
+ ],
+ "g": [
+  "Скачайте InternetTestProSetup.exe со страницы релизов Leo-Corporation/InternetTest и установите программу.",
+  "Если на старой версии Windows программа не запускается, доустановите .NET Desktop Runtime.",
+  "Откройте дашборд — на нём сводка о состоянии соединения и быстрый доступ к разделам.",
+  "Проверьте сайт на доступность, выполните DNS-запрос по домену, ping и traceroute до нужного адреса или URL.",
+  "Посмотрите геолокацию IP и раздел IP Config, чтобы понять маршрут и настройки сети.",
+  "Для восстановления паролей Wi-Fi откройте раздел WiFi Utilities (может понадобиться запуск от имени администратора); там же список сетей и адаптеров.",
+  "Включите тёмную тему или конфиденциальный режим (скрывает IP и SSID), если показываете экран кому-то ещё."
+ ],
+ "es": "InternetTest Pro: an open-source network toolkit for Windows 10/11 (MIT, C#/.NET) — website availability checks, DNS lookups (dig-style), IP and URL geolocation, ping, traceroute, an IP Config summary, recovery of saved Wi-Fi passwords, Wi-Fi network listing and scanning, network adapters; dark mode, confidential mode, auto-updates; languages: English, French, Chinese, Italian (no Russian); a separate CLI edition exists",
+ "ef": [
+  "InternetTest Pro (Leo-Corporation/InternetTest) is your Windows connection toolkit: a utility for monitoring, diagnosing and optimising internet connectivity with clear summaries. Written in C#/.NET for Windows 10/11, MIT licence. For script users there is a separate InternetTest CLI project with the same features.",
+  "Features (per README): real-time website availability checks to tell a dead service from a dead connection; a dig-like DNS lookup with detailed domain records; IP and URL geolocation for an approximate server location, useful for latency and security diagnostics; ping to measure latency and responsiveness; IP Config for an overview of network settings like the Windows ipconfig command; traceroute listing intermediate hops with their IPs, per-hop round-trip time, packet loss and bottleneck detection. The WiFi Utilities section recovers passwords for Wi-Fi networks the PC has already joined; lists and scans nearby networks (speed, signal, band, frequency) and connects to known ones without a password; shows network adapters with detailed statistics (status, interface type, speed, bytes sent and received). On top come a modern dashboard, dark mode, an automatic update system, flexible settings and a Confidential Mode that hides IP addresses and SSIDs on screen.",
+  "The UI is translated into English, French, Simplified Chinese and Italian — not Russian. Delivery: InternetTestProSetup.exe (3.76 MB, version 9.1.0.2602). The program runs on Windows 10/11; on older systems you may need to install the .NET Desktop Runtime manually. Viewing saved Wi-Fi passwords and some network operations require administrator rights. The source builds in Visual Studio 2022."
+ ],
+ "eg": [
+  "Download InternetTestProSetup.exe from the Leo-Corporation/InternetTest releases page and install it.",
+  "If the app will not start on an older Windows build, install the .NET Desktop Runtime.",
+  "Open the dashboard: it summarises connection status and gives quick access to every tool.",
+  "Check a website for availability, run a DNS lookup for a domain, and ping or traceroute the address or URL you need.",
+  "Look at the IP geolocation and the IP Config page to understand routing and network settings.",
+  "To recover Wi-Fi passwords open the WiFi Utilities section (you may need to run as administrator); network and adapter lists live there too.",
+  "Turn on dark mode or Confidential Mode (hides IPs and SSIDs) if someone else is looking at your screen."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11",
+  "bit": "x64",
+  "cpu": "Любой",
+  "ram": "2 ГБ",
+  "disk": "Около 100 МБ",
+  "extra": ".NET Desktop Runtime (на актуальных Windows 10/11 обычно уже есть); для части Wi-Fi-функций нужны права администратора; интерфейс: английский, французский, китайский, итальянский (русского нет)",
+  "cpuEn": "Any",
+  "ramEn": "2 GB",
+  "diskEn": "About 100 MB",
+  "extraEn": ".NET Desktop Runtime (normally already present on current Windows 10/11); admin rights for some Wi-Fi features; UI in English, French, Chinese, Italian (no Russian)"
+ },
+ "shot": {"action": "keep"}
+},
+"988": {
+ "s": "AutoActions: открытая утилита автоматизации действий по событиям приложений (GPL-3.0, C#/.NET) — профили с действиями: переключение HDR, смена разрешения, частоты обновления и глубины цвета, смена устройств воспроизведения и записи по умолчанию, запуск и закрытие программ и скриптов; события Started, Closed, Got focus, Lost focus; режим совместимости с перезапуском (HDR в Cyberpunk 2077), управление отдельными мониторами, короткие клавиши, автозапуск; поставка — zip для x64 и x86",
+ "f": [
+  "AutoActions (Codectory/AutoActions) — «application-based actions to change Windows settings (display, audio) or run any program or action»: утилита создаёт профили из нескольких действий и автоматически применяет их при событиях приложений. Написана на C#, лицензия GPL-3.0.",
+  "Как это работает (по README): вы добавляете приложение и назначаете ему профиль; AutoActions следит за приложением и запускает действия профиля на событиях Started (запуск), Closed (закрытие), Got focus (получение фокуса) и Lost focus (потеря фокуса). Действия бывают четырёх видов: Displays — переключить HDR, изменить разрешение, частоту обновления и глубину цвета; Audio — сменить устройство воспроизведения или записи по умолчанию; Run or close program — запустить любую программу или скрипт либо завершить процессы; Reference — сослаться на другой существующий профиль. Один профиль можно назначить нескольким приложениям, а действия вынести на короткие клавиши и запускать из статус-экрана или меню в трее. Для игр вроде Cyberpunk 2077, которые видят опции HDR, только если он был включён в Windows до запуска, есть режим совместимости (Restart): приложение закрывает процесс при первом событии, применяет профиль и запускает игру заново. Для каждого монитора можно указать, какими из них управлять; есть автозапуск после входа пользователя.",
+  "Поставка: два архива — Release_AutoActions_1.9.27_x64.zip (1,72 МБ, указан в каталоге) и Release_AutoActions_1.9.27_x86.zip; установка не требуется. Исходники разбиты на проекты AutoActions, AutoActions.Core, AutoActions.Displays, AutoActions.Audio, AutoActions.Threading, AutoActions.Updater и HDRController; решение AutoActions.sln собирается в Visual Studio, в репозитории есть скрипты Build.ps1 и RunBuild.bat. Интерфейс английский."
+ ],
+ "g": [
+  "Скачайте Release_AutoActions_1.9.27_x64.zip (или x86-архив) со страницы релизов Codectory/AutoActions и распакуйте в постоянную папку.",
+  "Запустите AutoActions.exe — приложение работает в системном трее и при желании стартует при входе пользователя.",
+  "Создайте профиль и добавьте в него действия: Displays (HDR, разрешение, частота, глубина цвета), Audio (устройства по умолчанию), Run or close program (скрипт или программа).",
+  "Назначьте профиль нужным приложениям — он будет применяться по событиям Started, Closed, Got focus или Lost focus.",
+  "Для игр, которым HDR нужен уже при старте (например, Cyberpunk 2077), включите режим совместимости с перезапуском процесса.",
+  "Ограничьте управление нужными мониторами и при желании вынесите действия на короткие клавиши для запуска из трея.",
+  "Проверьте результат: запустите игру или программу и посмотрите в статус-экране, какие действия сработали."
+ ],
+ "es": "AutoActions: an open-source utility that automates actions on application events (GPL-3.0, C#/.NET) — profiles with actions such as toggling HDR, changing resolution, refresh rate and colour depth, switching default playback or recording devices, launching and closing programs or scripts; events Started, Closed, Got focus, Lost focus; a restart compatibility mode (HDR in Cyberpunk 2077), per-monitor display control, hotkeys, auto-start; shipped as x64 and x86 zips",
+ "ef": [
+  "AutoActions (Codectory/AutoActions) — application-based actions to change Windows settings (display, audio) or run any program or action: the utility builds profiles out of several actions and applies them automatically on application events. Written in C#, GPL-3.0 licence.",
+  "How it works (per README): you add an application and assign a profile to it; AutoActions monitors the app and runs the profile's actions on the events Started, Closed, Got focus and Lost focus. There are four kinds of actions: Displays — toggle HDR, change resolution, refresh rate and colour depth; Audio — switch the default playback or recording device; Run or close program — start any program or script or kill processes; Reference — point to another existing profile. One profile can be assigned to several applications, and actions can be bound to shortcuts and triggered from the status view or the tray menu. For games like Cyberpunk 2077 that only show HDR options when it was already enabled in Windows before launch, there is a compatibility mode (Restart): the app kills the process on the first event, applies the profile and relaunches the game. You can choose which monitors each action controls, and AutoActions can start automatically after the user logs on.",
+  "Delivery: two zips — Release_AutoActions_1.9.27_x64.zip (1.72 MB, the one linked in the catalogue) and Release_AutoActions_1.9.27_x86.zip; no installation needed. The source is split into the projects AutoActions, AutoActions.Core, AutoActions.Displays, AutoActions.Audio, AutoActions.Threading, AutoActions.Updater and HDRController; the AutoActions.sln solution builds in Visual Studio and comes with Build.ps1 and RunBuild.bat. English UI."
+ ],
+ "eg": [
+  "Download Release_AutoActions_1.9.27_x64.zip (or the x86 archive) from the Codectory/AutoActions releases page and unpack it into a permanent folder.",
+  "Run AutoActions.exe: the app lives in the system tray and can start automatically at user logon.",
+  "Create a profile and add actions: Displays (HDR, resolution, refresh rate, colour depth), Audio (default devices), Run or close program (script or app).",
+  "Assign the profile to the applications that need it: it is applied on Started, Closed, Got focus or Lost focus events.",
+  "For games that need HDR at launch (Cyberpunk 2077, for example) enable the restart compatibility mode.",
+  "Limit the actions to the monitors you want, and optionally bind them to shortcuts for launching from the tray.",
+  "Verify: start the game or app and check the status view to see which actions fired."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11",
+  "bit": "x64 / x86",
+  "cpu": "Любой",
+  "ram": "500 МБ",
+  "disk": "Около 50 МБ",
+  "extra": ".NET Desktop Runtime (если его нет в вашей сборке); для переключения HDR нужен HDR-совместимый дисплей; интерфейс английский",
+  "cpuEn": "Any",
+  "ramEn": "500 MB",
+  "diskEn": "About 50 MB",
+  "extraEn": ".NET Desktop Runtime (if your build requires it); an HDR-capable display for the HDR toggle; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"989": {
+ "s": "PyTube Downloader: открытый графический загрузчик видео и плейлистов YouTube (MIT, Python 3.10+, CustomTkinter + pytubefix) — форматы MP4/MP3 и качество от 144p до 8K, одновременные загрузки, автоматические загрузки с заранее заданными настройками, сортировка файлов по плейлисту, качеству и типу, история с миниатюрами, ротация журналов; 5 языков интерфейса, включая русский; установщик 78,6 МБ, для склейки видео и аудио нужен FFmpeg",
+ "f": [
+  "PyTube Downloader (thisal-d/pytube-downloader) — «Simple. Fast. Powerful YouTube Downloader»: современное настольное приложение, с которым скачивание видео и плейлистов YouTube становится делом пары кликов. Написано на Python 3.10+ с интерфейсом CustomTkinter и библиотекой pytubefix, лицензия MIT. Автор подчёркивает: приложение предназначено для личного использования с уважением к условиям YouTube и правам авторов.",
+  "Возможности (по README): загрузка целых плейлистов по одной ссылке; выбор формата (MP4, MP3 и других) и качества от 144p до 8K; отслеживание прогресса прямо в окне; несколько одновременных загрузок; автоматические загрузки по заранее заданным качеству видео, формату аудио и папке назначения; автоматическая сортировка файлов по плейлисту, качеству или типу; история загрузок с миниатюрами; структурированные ротируемые журналы для отладки; горячие клавиши; обработка ошибок и снижение нагрузки на процессор за счёт событийной многопоточности. Интерфейс переведён на английский, китайский, сингальский, тамильский и русский, поддерживаются темы оформления (в репозитории есть руководства по переводам и темам). Приложение кроссплатформенное — Windows, Linux, macOS; в CI проверки ruff, mypy и pytest.",
+  "Поставка и требования: PyTube-Downloader-v6.4.0-Setup.exe (78,6 МБ) — готовый установщик для Windows; сборка из исходников требует Python 3.10+, установки зависимостей (pip install -e . либо скрипты dependencies_installer.py и dependencies_updater.py) и запуска main.py или команды pytube-downloader. Для склейки видео и аудио используется FFmpeg: на Linux и macOS он берётся из PATH, в Windows ffmpeg.exe нужно скачать с ffmpeg.org и положить в папку PyTube-Downloader/ffmpeg/. Настройки читаются из файла .env (пример — .env.example); модули win11toast и hPyT нужны только в Windows и опциональны. Версия 6.4.0; проект также публикуется на SourceForge."
+ ],
+ "g": [
+  "Скачайте PyTube-Downloader-v6.4.0-Setup.exe со страницы релизов thisal-d/pytube-downloader (или с SourceForge) и установите программу.",
+  "Для корректного объединения аудио и видео скачайте FFmpeg с ffmpeg.org, распакуйте и положите ffmpeg.exe в папку PyTube-Downloader/ffmpeg/ рядом с программой.",
+  "Запустите PyTube Downloader и вставьте ссылку на видео или плейлист YouTube.",
+  "Выберите режим — одиночное видео или плейлист — затем формат (MP4, MP3 и др.) и качество от 144p до 8K.",
+  "Нажмите Download и следите за прогрессом; при необходимости запустите несколько загрузок одновременно.",
+  "В настройках задайте качество по умолчанию, формат аудио, папку вывода и правило сортировки по плейлисту, качеству или типу — дальше загрузки пойдут автоматически по этим параметрам.",
+  "Выберите язык интерфейса (есть русский) и тему; журналы загрузок хранятся в файлах с ротацией."
+ ],
+ "es": "PyTube Downloader: an open-source GUI downloader for YouTube videos and playlists (MIT, Python 3.10+, CustomTkinter + pytubefix) — MP4/MP3 formats and quality from 144p to 8K, simultaneous downloads, automatic downloads with predefined settings, folder sorting by playlist, quality or type, history with thumbnails, rotating logs; 5 UI languages including Russian; a 78.6 MB installer, FFmpeg required for muxing video and audio",
+ "ef": [
+  "PyTube Downloader (thisal-d/pytube-downloader) is a Simple, Fast, Powerful YouTube Downloader: a modern desktop app that makes downloading YouTube videos and playlists a two-click affair. Built with Python 3.10+, a CustomTkinter UI and the pytubefix library, MIT licence. The author stresses the app is intended for personal use, respecting YouTube's Terms of Service and creators' rights.",
+  "Features (per README): download entire playlists from a single URL; choose formats (MP4, MP3 and more) and quality from 144p to 8K; monitor progress right in the app; several concurrent downloads; automatic downloads using predefined video quality, audio format and destination folder; dynamic folder organisation by playlist, quality or type; download history with thumbnails; structured rotating log files for debugging; keyboard shortcuts; better error handling and lower CPU usage thanks to event-driven threading. The UI is translated into English, Chinese, Sinhala, Tamil and Russian, with theme support (the repository includes translation and theme guides). Cross-platform — Windows, Linux, macOS; CI runs ruff, mypy and pytest.",
+  "Delivery and requirements: PyTube-Downloader-v6.4.0-Setup.exe (78.6 MB) is the ready Windows installer; building from source needs Python 3.10+, dependencies (pip install -e . or the dependencies_installer.py and dependencies_updater.py scripts) and running main.py or the pytube-downloader command. FFmpeg handles video/audio muxing: on Linux and macOS it is taken from PATH, on Windows download ffmpeg.exe from ffmpeg.org and put it into the PyTube-Downloader/ffmpeg/ folder. Settings come from a .env file (see .env.example); win11toast and hPyT are optional Windows-only extras. Version 6.4.0; the project is also on SourceForge."
+ ],
+ "eg": [
+  "Download PyTube-Downloader-v6.4.0-Setup.exe from the thisal-d/pytube-downloader releases page (or SourceForge) and install the app.",
+  "To merge audio and video properly, download FFmpeg from ffmpeg.org, extract it and put ffmpeg.exe into the PyTube-Downloader/ffmpeg/ folder next to the program.",
+  "Launch PyTube Downloader and paste a YouTube video or playlist URL.",
+  "Choose Single Video or Playlist mode, then the format (MP4, MP3 and more) and quality from 144p to 8K.",
+  "Click Download and watch progress in real time; start several downloads at once if you like.",
+  "In settings set the default quality, audio format, output folder and sorting rule (playlist, quality or type): later downloads follow them automatically.",
+  "Pick the UI language (Russian included) and theme; logs are kept in rotating files."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также Linux, macOS)",
+  "bit": "x64",
+  "cpu": "Любой",
+  "ram": "2 ГБ",
+  "disk": "Около 300 МБ (плюс место под скачанные видео)",
+  "extra": "FFmpeg (в Windows — ffmpeg.exe в папке PyTube-Downloader/ffmpeg/); доступ к YouTube; интерфейс на 5 языках, включая русский; только для личного использования",
+  "cpuEn": "Any",
+  "ramEn": "2 GB",
+  "diskEn": "About 300 MB (plus space for downloaded videos)",
+  "extraEn": "FFmpeg (on Windows: ffmpeg.exe in PyTube-Downloader/ffmpeg/); access to YouTube; UI in 5 languages including Russian; personal use only"
+ },
+ "shot": {"action": "keep"}
+},
+"990": {
+ "s": "SkyStream: открытый кроссплатформенный клиент медиастриминга (GPL-3.0, Flutter) по мотивам CloudStream — контент сам не поставляет, расширения на JavaScript подключаются в Settings → Extensions; поиск по плагинам и единый поиск по SkyStream, CloudStream, Stremio и Nuvio, Discovery через TMDB, Live-стриминг, синхронизация с Trakt, Simkl, MyAnimeList и AniList, пропуск интро и аутсорса (IntroDB, Anime Skip), субтитры OpenSubtitles/SubDL/Subsource, загрузка офлайн, внешний плеер, DNS over HTTPS; Windows-установщик 129 МБ",
+ "f": [
+  "SkyStream (akashdh11/skystream) — новый кроссплатформенный клиент медиастриминга, вдохновлённый CloudStream, но независимое приложение на Flutter: собственный кроссплатформенный движок JavaScript для расширений позволяет подключать источники, совместимые по формату с расширениями CloudStream. Важное предупреждение из README: по умолчанию приложение не даёт никаких видеоисточников — их добавляют расширениями; автор просит не создавать и не использовать расширения с пиратским контентом и подчёркивает, что не поощряет нарушение авторских прав. Лицензия GPL-3.0.",
+  "Возможности (по README): поиск внутри отдельных плагинов и умные подсказки при вводе; расширенный каталог через интеграцию с TMDB (тренды, популярное, фильтры), настраиваемый домашний экран и фильтр по 40+ языкам; единый поиск по SkyStream, CloudStream, Stremio и Nuvio с пометкой источника у каждого результата; Live-стриминг, продолжение просмотра с места остановки, регулировка скорости, качество по умолчанию, панель эпизодов в плеере и подробные сведения о загрузке источника; синхронизация списков и прогресса с Trakt, Simkl, MyAnimeList и AniList; пропуск интро и аутсорса через IntroDB и Anime Skip; внешние субтитры OpenSubtitles, SubDL и Subsource с настройкой шрифта и цветов; загрузка для офлайн-просмотра и запуск во внешнем плеере; новый JavaScript-движок quick_js_ng, DNS over HTTPS и оптимизация производительности. Платформы: Android, Android TV, iOS (только sideload), Windows, macOS, Linux, tvOS; в Windows улучшен оконный режим.",
+  "Установка Windows (по README): SkyStream-Windows-x64-Setup-2.9.0.exe (129 МБ) — установщик, либо skystream-windows-x64-vX.Y.Z.zip — запуск без установки. После запуска откройте Settings → Extensions и добавьте репозитории расширений: без них смотреть нечего. Для macOS есть отдельные DMG для Apple silicon и Intel (при предупреждении о неизвестном разработчике — Open Anyway в Privacy & Security), для Linux — .deb, AppImage и tar.gz (нужна glibc 2.35 или новее). Интерфейс локализован на 40+ языков; обсуждение — в Telegram-канале и Discord сообщества; в репозитории есть CHANGELOG и документация."
+ ],
+ "g": [
+  "Скачайте SkyStream-Windows-x64-Setup-2.9.0.exe (или zip-версию) со страницы релизов akashdh11/skystream и установите (распакуйте).",
+  "Запустите SkyStream из меню «Пуск» или exe из папки.",
+  "Откройте Settings → Extensions и добавьте репозитории расширений — источники контента по умолчанию не поставляются.",
+  "Настройте домашний экран и Discovery: выберите языки и подключите TMDB для трендов и подборок.",
+  "В настройках трекеров привяжите Trakt, Simkl, MyAnimeList или AniList, чтобы синхронизировать списки и прогресс.",
+  "Включите внешние субтитры (OpenSubtitles, SubDL, Subsource) и пропуск интро и аутсорса (IntroDB, Anime Skip).",
+  "Пользуйтесь поиском по всем источникам сразу, загрузкой для офлайн-просмотра и внешним плеером; при медленном доступе включите DNS over HTTPS."
+ ],
+ "es": "SkyStream: an open-source cross-platform media streaming client (GPL-3.0, Flutter) inspired by CloudStream — it ships no content itself, JavaScript extensions are added in Settings → Extensions; per-plugin search and one search across SkyStream, CloudStream, Stremio and Nuvio, TMDB-powered discovery, live streaming, sync with Trakt, Simkl, MyAnimeList and AniList, intro and outro skipping (IntroDB, Anime Skip), subtitles via OpenSubtitles/SubDL/Subsource, offline downloads, external player, DNS over HTTPS; a 129 MB Windows installer",
+ "ef": [
+  "SkyStream (akashdh11/skystream) is a new cross-platform media streaming client inspired by CloudStream but an independent Flutter application: its own cross-platform JavaScript engine lets it load extensions compatible with CloudStream's format. An important warning from the README: by default the app provides no video sources at all — they are added via extensions; the author asks not to create or use extensions hosting copyrighted media and says the project does not condone copyright infringement. GPL-3.0 licence.",
+  "Features (per README): per-plugin search and smart suggestions while typing; discovery through TMDB integration (trending, popular, filters), a customisable home screen and filtering across 40+ languages; one search bar covering SkyStream, CloudStream, Stremio and Nuvio with every result tagged by source; live streaming, resume playback, speed control, default quality, an in-player episode overlay and detailed loading insights; watch list and progress sync with Trakt, Simkl, MyAnimeList and AniList; intro and outro skipping via IntroDB and Anime Skip; external subtitles from OpenSubtitles, SubDL and Subsource with font and colour styling; offline downloads and external player support; the new quick_js_ng JavaScript engine, DNS over HTTPS and performance work. Platforms: Android, Android TV, iOS (sideload only), Windows, macOS, Linux, tvOS; the Windows build has improved windowed mode.",
+  "Windows install (per README): SkyStream-Windows-x64-Setup-2.9.0.exe (129 MB) is the installer, or skystream-windows-x64-vX.Y.Z.zip runs without installing. After launch open Settings → Extensions and add extension repositories: without them there is nothing to watch. macOS gets separate DMGs for Apple silicon and Intel (on an unidentified developer warning use Open Anyway in Privacy & Security), Linux gets .deb, AppImage and tar.gz (glibc 2.35 or newer required). The UI is localised into 40+ languages; community discussion happens on Telegram and Discord; the repository has a CHANGELOG and docs."
+ ],
+ "eg": [
+  "Download SkyStream-Windows-x64-Setup-2.9.0.exe (or the zip build) from the akashdh11/skystream releases page and install or unpack it.",
+  "Launch SkyStream from the Start menu or the exe in the folder.",
+  "Open Settings → Extensions and add extension repositories: no content sources are bundled by default.",
+  "Set up the home screen and discovery: pick your languages and connect TMDB for trending lists.",
+  "In the tracker settings link Trakt, Simkl, MyAnimeList or AniList to sync your lists and progress.",
+  "Enable external subtitles (OpenSubtitles, SubDL, Subsource) and intro/outro skipping (IntroDB, Anime Skip).",
+  "Use the all-source search, offline downloads and the external player; turn on DNS over HTTPS if access is slow."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 x64 (также Android, Android TV, iOS, macOS, Linux, tvOS)",
+  "bit": "x64",
+  "cpu": "4-ядерный x64",
+  "ram": "4 ГБ",
+  "disk": "Около 500 МБ",
+  "extra": "Интернет; расширения (источники контента) устанавливаются пользователем в Settings → Extensions — приложение не поставляет видео само; интерфейс на 40+ языках",
+  "cpuEn": "4-core x64",
+  "ramEn": "4 GB",
+  "diskEn": "About 500 MB",
+  "extraEn": "Internet; content extensions are installed by the user in Settings → Extensions — the app ships no video itself; UI in 40+ languages"
+ },
+ "shot": {"action": "keep"}
+},
+"991": {
+ "s": "ProxyLane: открытый прокси-инструмент для Windows (MIT, C++) — назначает избранным приложениям собственные прокси (SOCKS5, HTTP, SSH, цепочки) без смены системного прокси и без драйвера ядра: инъекция в пользовательском режиме и хук сетевых API, наследование прокси дочерними процессами, NOPROXY-мониторинг, расшифровка HTTPS и QUIC v1, просмотр HTTP/1.1, HTTP/2, HTTP/3, DNS, Raw/Hex, запись и офлайн-разбор трафика, DNS через DoH по прокси-цепочке; Windows XP–11 x86/x64 и Windows 11 ARM64",
+ "f": [
+  "ProxyLane (threatexpert/ProxyLane) — «прозрачный прокси уровня процессов для Windows» с расшифровкой HTTPS- и QUIC-трафика: даёт выбранным приложениям собственные настройки прокси, поддерживает одиночные прокси и многоуровневые цепочки, не меняя системный прокси и не устанавливая драйвер в ядро. Внутри — инъекция в процесс в пользовательском режиме и перехват сетевых API. Лицензия MIT. Поддерживаются x86/x64-системы от Windows XP до Windows 11, а также Windows 11 ARM64 (отдельный пакет).",
+  "Возможности (по README): типы прокси — SOCKS5 (TCP и UDP, если сервер поддерживает UDP), HTTP (TCP через CONNECT), SSH (шифрованный туннель с паролем или ключом, без UDP, требует 64-битного хоста) и NOPROXY (прямое соединение для мониторинга и расшифровки без внешнего прокси). Правила дочерних процессов и целей: по умолчанию проксируются все дочерние процессы (при включённом Proxy child processes) и все адреса, при необходимости область сужается правилами; есть Block UDP и Block IPv6, причём запрет UDP приоритетнее проксирования и перехвата. DNS: локальное разрешение, удалённое (имя передаётся прокси) и шифрованное через прокси-цепочку — DoH по HTTPS-адресу с явными bootstrap-IP, FakeIP-пул, кэш по TTL (не более часа), тайм-аут туннеля 12 секунд на bootstrap-IP и 60 секунд на запрос. Npcap нужен только для восстановления адреса-источника UDP-ответов, ставится с npcap.com. Настройки переносятся ссылками proxylane://. У ARM64-хоста есть ограничения (нет QUIC-политик для браузеров).",
+  "Начало работы (по README): полностью распакуйте архив своей архитектуры, не разделяя exe и DLL; запустите ProxyLane64.exe на x64, ProxyLane.exe на 32-битной системе или ProxyLaneARM64.exe на Windows 11 ARM64. В Proxy Settings выберите или создайте профиль (тип, адрес, порт, учётные данные), включите TCP, UDP и Proxy child processes, нажмите Test Current, затем Start Proxy. В Apps and Processes запускайте приложения через ProxyLane либо перетащите в окно exe или ярлык; уже запущенный процесс можно выбрать и нажать Proxy Selected Processes — но его открытые соединения могут остаться вне прокси, поэтому для полноты охвата приложение лучше перезапустить через ProxyLane. В логе виден результат перехвата, а Traffic Monitor показывает соединения, запросы, ответы, DNS и Raw/Hex; для расшифровки HTTPS и QUIC v1 нужен собственный CA. Поставка: ProxyLane-1.6.5-Windows.zip (10,9 МБ). Интерфейс на китайском и английском."
+ ],
+ "g": [
+  "Скачайте ProxyLane-1.6.5-Windows.zip (для ARM64 — отдельный пакет) со страницы релизов threatexpert/ProxyLane и полностью распакуйте, не разрывая папку с exe и DLL.",
+  "Запустите ProxyLane64.exe (x64), ProxyLane.exe (32 бита) или ProxyLaneARM64.exe (Windows 11 ARM64).",
+  "В разделе Proxy Settings выберите или создайте профиль типа SOCKS5, HTTP, SSH или NOPROXY с адресом, портом и учётными данными.",
+  "Включите нужные опции (Proxy TCP, Proxy UDP, Proxy child processes, при необходимости Block UDP или Block IPv6), нажмите Test Current, затем Start Proxy.",
+  "В Apps and Processes запустите приложение через ProxyLane или перетащите exe либо ярлык в окно; для уже работающего процесса выберите его и нажмите Proxy Selected Processes.",
+  "Проверьте результат в логе и откройте Traffic Monitor — соединения, запросы, ответы, DNS, Raw/Hex; для расшифровки HTTPS и QUIC v1 установите CA из настроек.",
+  "По желанию установите Npcap с npcap.com, чтобы корректно восстанавливать источник UDP-ответов; настройки переносятся ссылками proxylane://."
+ ],
+ "es": "ProxyLane: an open-source proxy tool for Windows (MIT, C++) that gives selected applications their own proxy settings (SOCKS5, HTTP, SSH, chains) without changing the system proxy or installing a kernel driver: user-mode injection and network API hooking, child-process proxy inheritance, NOPROXY monitoring, HTTPS and QUIC v1 decryption, inspection of HTTP/1.1, HTTP/2, HTTP/3, DNS and Raw/Hex data, traffic recording and offline review, DoH over the proxy chain; Windows XP–11 x86/x64 and Windows 11 ARM64",
+ "ef": [
+  "ProxyLane (threatexpert/ProxyLane) is a transparent per-process proxy for Windows with HTTPS and QUIC traffic decryption: it gives selected applications their own proxy settings, supports single proxies and multi-hop proxy chains, and does so without changing the system-wide proxy or installing a kernel driver. Under the hood it uses user-mode process injection and network API hooking. MIT licence. It supports x86/x64 systems from Windows XP through Windows 11 as well as Windows 11 ARM64 (separate package).",
+  "Features (per README): proxy types — SOCKS5 (TCP and UDP when the server supports UDP), HTTP (TCP via CONNECT), SSH (encrypted tunnel with password or private key, no UDP, needs the 64-bit host) and NOPROXY (direct connections for monitoring and decryption without an external proxy). Child-process and target rules: by default all child processes (with Proxy child processes enabled) and all destinations are proxied, and rules narrow the scope when needed; Block UDP and Block IPv6 are available, and blocking UDP takes priority over UDP proxying or capture. DNS: local resolution, remote resolution (the hostname goes to the proxy) and encrypted DNS via the proxy chain — DoH against an HTTPS endpoint with explicit bootstrap IPs, FakeIP pools, a TTL cache capped at one hour, a 12-second tunnel timeout per bootstrap IP and a 60-second overall query deadline. Npcap is only needed to restore the UDP reply source address and is installed from npcap.com. Settings travel as proxylane:// sharing codes. The ARM64 host has limits (no browser QUIC policy intervention).",
+  "Getting started (per README): extract the package for your architecture keeping executables and DLLs together; run ProxyLane64.exe on x64, ProxyLane.exe on 32-bit Windows or ProxyLaneARM64.exe on Windows 11 ARM64. Under Proxy Settings pick or create a profile (type, address, port, credentials), enable TCP, UDP and Proxy child processes, click Test Current, then Start Proxy. In Apps and Processes launch apps through ProxyLane or drop an exe or shortcut into the window; for a running process select it and click Proxy Selected Processes — existing connections may stay outside the proxy, so for full coverage restart the app through ProxyLane. The runtime log shows the hook result, and Traffic Monitor shows connections, requests, responses, DNS and Raw/Hex; decrypting HTTPS and QUIC v1 requires installing your own CA. Delivery: ProxyLane-1.6.5-Windows.zip (10.9 MB). The interface is in Chinese and English."
+ ],
+ "eg": [
+  "Download ProxyLane-1.6.5-Windows.zip (or the separate ARM64 package) from the threatexpert/ProxyLane releases page and extract it completely, keeping the exe and DLLs together.",
+  "Run ProxyLane64.exe (x64), ProxyLane.exe (32-bit) or ProxyLaneARM64.exe (Windows 11 ARM64).",
+  "In Proxy Settings select or create a profile: type SOCKS5, HTTP, SSH or NOPROXY, with address, port and credentials.",
+  "Enable what you need (Proxy TCP, Proxy UDP, Proxy child processes, optionally Block UDP or Block IPv6), click Test Current, then Start Proxy.",
+  "In Apps and Processes launch an app through ProxyLane or drop an exe or shortcut into the window; for a running process select it and click Proxy Selected Processes.",
+  "Check the log and open Traffic Monitor for connections, requests, responses, DNS and Raw/Hex views; to decrypt HTTPS and QUIC v1 install the CA from the settings.",
+  "Optionally install Npcap from npcap.com so UDP reply sources are restored correctly; settings can be shared as proxylane:// codes."
+ ],
+ "spec": {
+  "os": "Windows XP–11 (x86/x64) и Windows 11 ARM64",
+  "bit": "x64 / x86 / ARM64",
+  "cpu": "Любой",
+  "ram": "512 МБ",
+  "disk": "Около 50 МБ",
+  "extra": "Npcap (опционально, для восстановления источника UDP-ответов); для расшифровки HTTPS и QUIC — установка собственного CA; SSH-прокси — только 64-битный хост; интерфейс китайский и английский (русского нет)",
+  "cpuEn": "Any",
+  "ramEn": "512 MB",
+  "diskEn": "About 50 MB",
+  "extraEn": "Npcap (optional, for restoring UDP reply sources); installing your own CA for HTTPS and QUIC decryption; SSH proxying requires the 64-bit host; Chinese and English UI (no Russian)"
+ },
+ "shot": {"action": "keep"}
+},
+"992": {
+ "s": "UsbDk (USB Development Kit): открытая библиотека для Windows (Apache-2.0) — даёт программам пользовательского режима прямой эксклюзивный доступ к USB-устройствам, отбирая их у диспетчера PnP и штатных драйверов, и предоставляет API для USB-операций; подходит для любых типов устройств, включая составные, bulk- и изохронные передачи; работает во всех Windows начиная с XP/2003; MSI для x64 и x86, утилита UsbDkController.exe",
+ "f": [
+  "UsbDk, USB Development Kit (daynix/UsbDk) — открытая библиотека для Windows, которая даёт приложениям пользовательского режима прямой и эксклюзивный доступ к USB-устройствам: устройство отделяется от диспетчера PnP Windows и штатных драйверов, а приложение получает API для USB-специфичных операций. Лицензия Apache-2.0.",
+  "Что поддерживается (по README): библиотека максимально универсальна — любые типы USB-устройств, составные устройства, bulk- и изохронные передачи. Работает во всех версиях Windows начиная с Windows XP/2003. Сборка из исходников требует Visual Studio 2015 (или Express) с update 3 либо новее, WDK 10, Windows 10 SDK, WiX Toolset 3.8 для MSI и WDK 7.1 для сборок под XP/2003/Vista/2008; решение — UsbDk.sln. Документация — ARCHITECTURE в корне, папка Documentation и заголовки UsbDkHelper.h и UsbDkHelperHider.h с описанием API. Установка, удаление и проверка базовой работы выполняются утилитой UsbDkController.exe: запустите её без параметров, чтобы увидеть список команд. Известная проблема: на 64-битной Windows 7 установка не удастся без обновления безопасности KB3033929 — драйвер подписан сертификатом SHA-256, и без обновления Windows не распознаёт подпись.",
+  "Поставка: установщики UsbDk_1.0.22_x64.msi (6,05 МБ, указан в каталоге; x86-версия — второй ссылкой в каталоге). UsbDk нередко служит основой для проброса USB-устройств в виртуальные машины, эмуляторы и тестовые стенды, а также для специализированного ПО, работающего с USB напрямую (в репозитории отмечены темы libusb, usb-driver, winusb, windows-driver). Установка MSI требует прав администратора. Документация в репозитории английская."
+ ],
+ "g": [
+  "Скачайте UsbDk_1.0.22_x64.msi (или x86-версию) со страницы релизов daynix/UsbDk и запустите от имени администратора.",
+  "На 64-битной Windows 7 предварительно установите обновление безопасности KB3033929, иначе драйвер с подписью SHA-256 не загрузится.",
+  "Завершите установку и при необходимости перезагрузитесь.",
+  "Проверьте работу утилитой UsbDkController.exe: запуск без параметров выводит список команд установки, удаления и проверки.",
+  "Подключайте своё приложение через API из UsbDkHelper.h — устройство будет отобрано у штатного драйвера и доступно эксклюзивно.",
+  "Для удаления используйте UsbDkController.exe или удаление пакета UsbDk в списке программ Windows.",
+  "При нестандартных типах устройств сверяйтесь с архитектурным описанием (ARCHITECTURE и папка Documentation в репозитории)."
+ ],
+ "es": "UsbDk (USB Development Kit): an open-source library for Windows (Apache-2.0) that gives user-mode programs direct, exclusive access to USB devices by detaching them from the Windows PnP manager and stock drivers, exposing an API for USB-specific operations; works with any USB device type, including composite devices and bulk and isochronous transfers; runs on all Windows versions from XP/2003 onward; x64 and x86 MSIs, comes with the UsbDkController.exe tool",
+ "ef": [
+  "UsbDk, the USB Development Kit (daynix/UsbDk), is an open-source library for Windows that gives user-mode applications direct and exclusive access to USB devices: the device is detached from the Windows PnP manager and standard drivers, and the application receives an API for USB-specific operations. Apache-2.0 licence.",
+  "What is supported (per README): the library is generic — all types of USB devices, composite devices, bulk and isochronous transfers. It runs on all Windows versions starting from Windows XP/2003. Building from source requires Visual Studio 2015 (or Express) with Update 3 or newer, WDK 10, the Windows 10 SDK, WiX Toolset 3.8 for the MSI, and WDK 7.1 for XP/2003/Vista/2008 builds; the solution is UsbDk.sln. Documentation lives in ARCHITECTURE at the root, the Documentation folder and the UsbDkHelper.h and UsbDkHelperHider.h headers describing the API. Installation, uninstallation and basic verification are done with UsbDkController.exe: run it with no arguments to see the command list. Known issue: on 64-bit Windows 7 the install fails without security update KB3033929 — the driver is signed with a SHA-256 certificate that the unpatched system does not recognise.",
+  "Delivery: installers UsbDk_1.0.22_x64.msi (6.05 MB, linked in the catalogue; the x86 build is the second link there). UsbDk is often used as a foundation for passing USB devices into virtual machines, emulators and test benches, as well as for specialised software that talks to USB hardware directly (the repository is tagged libusb, usb-driver, winusb, windows-driver). Installing the MSI requires administrator rights. Repository documentation is in English."
+ ],
+ "eg": [
+  "Download UsbDk_1.0.22_x64.msi (or the x86 build) from the daynix/UsbDk releases page and run it as administrator.",
+  "On 64-bit Windows 7 install security update KB3033929 first, otherwise the SHA-256 signed driver will not load.",
+  "Finish the installation and reboot if asked.",
+  "Verify with UsbDkController.exe: running it without arguments prints the list of install, uninstall and check commands.",
+  "Connect your application through the API in UsbDkHelper.h: the device is claimed from the stock driver and becomes exclusively available to you.",
+  "To remove it, use UsbDkController.exe or uninstall the UsbDk package in the Windows Programs list.",
+  "For unusual device types consult the architecture description (ARCHITECTURE and the Documentation folder in the repository)."
+ ],
+ "spec": {
+  "os": "Windows XP / 2003 / Vista / 7 / 8 / 10 / 11 (x64 и x86)",
+  "bit": "x64 / x86",
+  "cpu": "Любой",
+  "ram": "1 ГБ",
+  "disk": "Около 20 МБ",
+  "extra": "Права администратора для установки; на 64-битной Windows 7 — обновление KB3033929; для сборки из исходников — Visual Studio 2015+, WDK, WiX; документация английская",
+  "cpuEn": "Any",
+  "ramEn": "1 GB",
+  "diskEn": "About 20 MB",
+  "extraEn": "Admin rights for installation; KB3033929 update on 64-bit Windows 7; Visual Studio 2015+, WDK and WiX to build from source; English documentation"
+ },
+ "shot": {"action": "keep"}
+},
+"993": {
+ "s": "NetSpeedMonitor: небольшой открытый монитор скорости сети для Windows (C#/.NET Framework 4.6.1) — индикатор скорости приёма и передачи данных в духе 360; установщик MSI 1,05 МБ, для работы нужен WinPcap или Npcap; последний релиз 1.0.15 датирован июлем 2018 года; файла лицензии в репозитории нет",
+ "f": [
+  "NetSpeedMonitor (hanyizhao/NetSpeedMonitor) — «монитор скорости сети, как 360, для пользователей Windows»: небольшая утилита, показывающая скорость сетевого соединения. Проект состоит из решения NetSpeedMonitor.sln (C#/.NET) и установочного проекта NetSpeedMonitorSetup; скриншоты приложены в папке Screenshots репозитория.",
+  "Детали (по README): установка в два шага — скачать релизный файл и установить его, затем поставить WinPcap (альтернатива — Npcap). Зависимости: .NET Framework 4.6.1 и WinPcap либо Npcap — захват трафика идёт через них, поэтому без драйвера пакетного захвата индикатор работать не будет. Известную ошибку автор описывает честно: программа может падать при запущенном китайском «мастере» LuDaShi. Установочный пакет NetSpeedMonitorSetup-1.0.15.msi занимает 1,05 МБ.",
+  "Статус выпуска: версия 1.0.15 опубликована 18 июля 2018 года, новых релизов после этого не было — проект стоит воспринимать как небольшой инструмент с открытым исходным кодом, а не активно развиваемый продукт. Файла лицензии в репозитории нет: исходники доступны для изучения и сборки, но условия использования формально не оговорены. Интерфейс английский."
+ ],
+ "g": [
+  "Скачайте NetSpeedMonitorSetup-1.0.15.msi со страницы релизов hanyizhao/NetSpeedMonitor и установите его.",
+  "Убедитесь, что в системе есть .NET Framework 4.6.1 (в Windows 10/11 он обычно уже установлен).",
+  "Установите WinPcap с winpcap.org или совместимый Npcap — без драйвера захвата монитор не сможет считать трафик.",
+  "Запустите NetSpeedMonitor и посмотрите показатели скорости приёма и передачи данных.",
+  "Если показатели не появляются, проверьте, что драйвер захвата пакетов установлен и работает, и перезапустите программу.",
+  "Учтите известную проблему: при работающей утилите LuDaShi программа может аварийно завершаться — закройте её или перезапустите монитор.",
+  "При желании соберите проект сами из решения NetSpeedMonitor.sln в Visual Studio."
+ ],
+ "es": "NetSpeedMonitor: a small open-source network speed monitor for Windows (C#/.NET Framework 4.6.1) — a data transfer speed indicator in the spirit of the 360 toolkit; a 1.05 MB MSI installer, WinPcap or Npcap is required to work; the last release, 1.0.15, dates from July 2018; there is no licence file in the repository",
+ "ef": [
+  "NetSpeedMonitor (hanyizhao/NetSpeedMonitor) is a net speed monitor, like the 360 one, for Windows users: a small utility that shows the speed of the network connection. The project consists of the NetSpeedMonitor.sln solution (C#/.NET) and the NetSpeedMonitorSetup installer project; screenshots are kept in the Screenshots folder of the repository.",
+  "Details (per README): installation takes two steps — download the release file and install it, then install WinPcap (Npcap is an alternative). Dependencies: .NET Framework 4.6.1 and WinPcap or Npcap — traffic capture goes through them, so without a packet capture driver the indicator will not work. The author is candid about a known bug: the program may crash while the Chinese LuDaShi maintenance utility is running. The installer NetSpeedMonitorSetup-1.0.15.msi is 1.05 MB.",
+  "Release status: version 1.0.15 was published on 18 July 2018 with no releases since, so treat the project as a small open-source utility rather than an actively maintained product. There is no licence file in the repository: the sources are available to study and build, but the terms of use are not formally stated. The interface is in English."
+ ],
+ "eg": [
+  "Download NetSpeedMonitorSetup-1.0.15.msi from the hanyizhao/NetSpeedMonitor releases page and install it.",
+  "Make sure .NET Framework 4.6.1 is present (it is usually already installed on Windows 10/11).",
+  "Install WinPcap from winpcap.org or the compatible Npcap — without the capture driver the monitor cannot count traffic.",
+  "Start NetSpeedMonitor and look at the receive and send speed readings.",
+  "If no readings appear, check that the packet capture driver is installed and running, then restart the program.",
+  "Keep the known issue in mind: with the LuDaShi utility running the program may crash — close it or restart the monitor.",
+  "If you like, build the project yourself from the NetSpeedMonitor.sln solution in Visual Studio."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8 / 10 / 11",
+  "bit": "x64 / x86",
+  "cpu": "Любой",
+  "ram": "500 МБ",
+  "disk": "Около 10 МБ",
+  "extra": ".NET Framework 4.6.1; WinPcap или Npcap; права администратора для установки драйвера захвата; файла лицензии в репозитории нет; интерфейс английский",
+  "cpuEn": "Any",
+  "ramEn": "500 MB",
+  "diskEn": "About 10 MB",
+  "extraEn": ".NET Framework 4.6.1; WinPcap or Npcap; admin rights for the capture driver install; no licence file in the repository; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"994": {
+ "s": "TGLock: открытый локальный прокси с WebSocket-туннелем для Telegram (MIT, Rust) — при замедлении Telegram провайдером заворачивает MTProto-трафик в WebSocket к веб-инфраструктуре Telegram и отдаёт его на 127.0.0.1:1080 (MTProto или SOCKS5); tglock-cli — консольный бинарник 3,81 МБ для сервера и машины без монитора: флаги --lan, --bind, --port, --worker (резервный Cloudflare Worker), файл tglock.toml, готовые ссылки tg://proxy; работает только с Telegram, звонки (UDP) не проксируются",
+ "f": [
+  "TGLock (by-sonic/tglock) — «обход замедления Telegram через WebSocket-туннель»: локальный прокси на компьютере, который принимает и MTProto, и SOCKS5, перехватывает соединения Telegram и заворачивает их в WebSocket к инфраструктуре Telegram — тот же домен web.telegram.org, через который работает Telegram Web. Инструмент рассчитан на IP-шейпинг: в отличие от GoodbyeDPI и Zapret, фрагментирующих пакеты, TGLock уводит трафик в обычный HTTPS-домен. Написан на Rust (около 2900 строк, из них примерно 1100 — тесты), интерфейс GUI — на Tauri и TypeScript; лицензия MIT.",
+  "Что умеет и чего не делает (по README): TGLock читает первые 64 байта obfuscated2-пакета, расшифровывает номер дата-центра (AES-256-CTR) и открывает WebSocket к kws{dc}.web.telegram.org, перебирая маршруты — основной, настроенный Cloudflare Worker и прямые; для CDN DC203 предусмотрен отдельный MTProto TCP-маршрут. Через прокси идёт только трафик Telegram, остальной идёт напрямую и не замедляется; права администратора не нужны, системный DNS и hosts TGLock не меняет. Честный список ограничений: голосовые и видеозвонки не заработают (они по UDP, а проксируется только TCP); YouTube, Discord, Instagram и ChatGPT TGLock не разблокирует. Есть LAN-режим (прокси для телефона в той же сети, пропускает только адреса Telegram), ручная настройка SOCKS5 127.0.0.1:1080 в Telegram и диагностика с числом соединений, отклонённых запросов и туннелей.",
+  "Консольная версия tglock-cli (в каталоге — tglock-cli-x86_64-pc-windows-msvc.exe, 3,81 МБ) — отдельный бинарник без Tauri, окна и 3D-ускорения, для сервера, виртуальной машины, контейнера или машины без монитора. Ключи: по умолчанию 127.0.0.1:1080; --lan слушает 0.0.0.0:1080 и пропускает только адреса Telegram; --bind и --port задают свой адрес и порт; --worker задаёт резервный Cloudflare Worker; --config указывает tglock.toml (port, lan, secret, worker, log_file, log_max_mb), --help выводит все флаги; приоритет: умолчания, затем файл, затем флаги. При запуске печатается готовая ссылка tg://proxy, а без закреплённого секрета CLI предупреждает, что он сгенерирован заново. В релизе v2.0.0-beta.25 также есть GUI-установщик TGLock_2.0.0-beta.25_x64-setup.exe (2,71 МБ) для Windows 10/11, DMG для macOS (без нотарификации Apple), .deb и AppImage для Linux и экспериментальный APK для Android; к сборкам прилагается SHA256SUMS. Документация в репозитории на русском."
+ ],
+ "g": [
+  "Скачайте tglock-cli-x86_64-pc-windows-msvc.exe (или GUI-установщик TGLock_2.0.0-beta.25_x64-setup.exe для Windows 10/11) со страницы релизов by-sonic/tglock; при желании сверьте SHA-256 с SHA256SUMS.",
+  "Запустите бинарник в консоли: по умолчанию он слушает 127.0.0.1:1080 и принимает MTProto и SOCKS5.",
+  "Скопируйте из вывода готовую ссылку tg://proxy и откройте её в Telegram на нужном устройстве — клиент настроится сам.",
+  "Для подключения вручную: Telegram → Настройки → Продвинутые → Тип соединения → Использовать прокси → SOCKS5, сервер 127.0.0.1, порт 1080.",
+  "Чтобы раздать прокси другим устройствам в сети, запустите с флагом --lan (0.0.0.0:1080, пропускаются только адреса Telegram) или укажите --bind и --port.",
+  "Для постоянной работы положите рядом tglock.toml с port, lan, закреплённым secret и worker: без закреплённого секрета он генерируется заново при каждом запуске; полный пример — tglock.example.toml.",
+  "При необходимости задайте резервный маршрут --worker your-name.workers.dev (по docs/CLOUDFLARE_WORKER.md), логи пишите в файл ключами --log-file и --log-max-mb; в GUI-версии нажмите «Включить защиту»."
+ ],
+ "es": "TGLock: an open-source local proxy with a WebSocket tunnel for Telegram (MIT, Rust) — when an ISP throttles Telegram, it wraps MTProto traffic into WebSocket connections to Telegram's web infrastructure and serves it on 127.0.0.1:1080 (MTProto or SOCKS5); tglock-cli is a 3.81 MB console binary for servers and headless machines with --lan, --bind, --port, --worker (fallback Cloudflare Worker), a tglock.toml file and ready tg://proxy links; Telegram only, voice and video calls (UDP) are not proxied",
+ "ef": [
+  "TGLock (by-sonic/tglock) bypasses Telegram throttling through a WebSocket tunnel: a local proxy on your computer that accepts both MTProto and SOCKS5, intercepts Telegram connections and wraps them in WebSocket connections to Telegram's own web infrastructure — the same web.telegram.org domain Telegram Web uses. The tool targets IP-based shaping: unlike GoodbyeDPI and Zapret, which fragment packets, TGLock moves the traffic onto an ordinary HTTPS domain. Written in Rust (about 2,900 lines, roughly 1,100 of them tests), the GUI is built with Tauri and TypeScript; MIT licence.",
+  "What it does and does not do (per README): TGLock reads the first 64 bytes of the obfuscated2 packet, decrypts the data-centre number (AES-256-CTR) and opens a WebSocket to kws{dc}.web.telegram.org, trying routes in order — the primary one, a configured Cloudflare Worker and direct ones; CDN DC203 gets a dedicated MTProto TCP route. Only Telegram traffic goes through the proxy, everything else goes direct and is not slowed down; no admin rights are needed, and TGLock does not touch system DNS or the hosts file. The honest list of limits: voice and video calls will not work (they use UDP, while only TCP is proxied); YouTube, Discord, Instagram and ChatGPT are not unblocked. There is a LAN mode (a proxy for a phone on the same network that only passes Telegram addresses), manual SOCKS5 127.0.0.1:1080 setup in Telegram, and diagnostics showing connections, rejected requests and tunnels.",
+  "The console edition tglock-cli (the catalogue links tglock-cli-x86_64-pc-windows-msvc.exe, 3.81 MB) is a separate binary with no Tauri, window or 3D acceleration, meant for servers, VMs, containers or headless machines. Flags: 127.0.0.1:1080 by default; --lan listens on 0.0.0.0:1080 and passes only Telegram addresses; --bind and --port set your own address and port; --worker sets a fallback Cloudflare Worker; --config points to tglock.toml (port, lan, secret, worker, log_file, log_max_mb), --help lists all flags; priority is defaults, then file, then flags. On start it prints a ready tg://proxy link, and without a pinned secret the CLI warns that a new one was generated. Release v2.0.0-beta.25 also ships the GUI installer TGLock_2.0.0-beta.25_x64-setup.exe (2.71 MB) for Windows 10/11, a macOS DMG (not notarised by Apple), .deb and AppImage for Linux and an experimental Android APK; SHA256SUMS is attached. Repository docs are in Russian."
+ ],
+ "eg": [
+  "Download tglock-cli-x86_64-pc-windows-msvc.exe (or the GUI installer TGLock_2.0.0-beta.25_x64-setup.exe for Windows 10/11) from the by-sonic/tglock releases page; optionally verify its SHA-256 against SHA256SUMS.",
+  "Run the binary in a console: by default it listens on 127.0.0.1:1080 and accepts MTProto and SOCKS5.",
+  "Copy the ready tg://proxy link from the output and open it in Telegram on the device you want — the client configures itself.",
+  "For manual setup: Telegram → Settings → Advanced → Connection type → Use proxy → SOCKS5, server 127.0.0.1, port 1080.",
+  "To share the proxy with other devices on your network, start it with --lan (0.0.0.0:1080, Telegram addresses only) or set --bind and --port.",
+  "For permanent service put a tglock.toml next to it with port, lan, a pinned secret and worker: without a pinned secret a new one is generated on every start; see tglock.example.toml for a full example.",
+  "If needed set a fallback route with --worker your-name.workers.dev (see docs/CLOUDFLARE_WORKER.md) and write logs to a file with --log-file and --log-max-mb; in the GUI edition click «Включить защиту» (Enable protection)."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (GUI-версия); CLI-бинарник — Windows x64",
+  "bit": "x64",
+  "cpu": "Любой",
+  "ram": "1 ГБ",
+  "disk": "Около 10 МБ",
+  "extra": "Установленный Telegram; права администратора не нужны; проксируются только соединения Telegram по TCP (звонки по UDP не работают); для режима --worker нужен свой Cloudflare Worker; документация на русском",
+  "cpuEn": "Any",
+  "ramEn": "1 GB",
+  "diskEn": "About 10 MB",
+  "extraEn": "Telegram installed; no admin rights needed; only Telegram TCP connections are proxied (UDP calls do not work); a Cloudflare Worker is needed for the --worker fallback; documentation in Russian"
+ },
+ "shot": {"action": "keep"}
+}
+}

@@ -1,0 +1,362 @@
+{
+"1019": {
+ "s": "Win 10 Tweaker: русскоязычный набор твиков для Windows 10 и 11 — отключение телеметрии, рекламных и лишних служб, UAC и SmartScreen, чистка системы, настройка приватности и ускорение работы в одном окне; бесплатная версия и платный PRO; 1,7 МБ",
+ "f": [
+  "Win 10 Tweaker — утилита-оптимизатор от независимого разработчика (сайт win10tweaker.ru): в одном окне собраны тонкие настройки реестра и служб, которые обычно правят вручную. Можно отключить телеметрию и диагностику, рекламные идентификаторы, лишние фоновые службы (Xbox, Cortana, поиск Bing в сети), уведомления и подсказки, ослабить Защитник Windows, SmartScreen и UAC, отключить гибернацию и анимации, почистить проводник и контекстное меню.",
+  "Разделы и функции: «Оптимизация», «Конфиденциальность», «Очистка» (временные файлы, кэши, логи, корзина), «Настройки Windows» и «Утилиты» — сброс сетевых настроек, перезапуск проводника, управление автозагрузкой. У каждой галочки есть понятное описание, а перед применением утилита предлагает создать точку восстановления и резервную копию изменений реестра, чтобы всё можно было откатить.",
+  "Лицензия и нюансы: программа бесплатная, но часть твиков и расширенные функции открыты в платном PRO; версия в каталоге — 20.6. Отключение Защитника, SmartScreen и UAC повышает производительность и убирает раздражающие окна, но и ослабляет защиту — применяйте такие пункты осознанно и делайте точку восстановления. Поддерживаются Windows 10 и 11 (x86 и x64), интерфейс на русском; ссылка в каталоге ведёт на зеркало SoftPortal, официальный источник — сайт win10tweaker.ru."
+ ],
+ "g": [
+  "Запустите скачанный Win_10_Tweaker.exe от имени администратора.",
+  "На первом экране нажмите «Создать точку восстановления», чтобы иметь путь отката.",
+  "Пройдитесь по разделам «Оптимизация» и «Конфиденциальность» и отметьте нужные пункты (читайте описание каждой галочки).",
+  "Примените изменения кнопкой «Применить» и при необходимости перезагрузите компьютер.",
+  "Для очистки откройте раздел «Очистка», нажмите «Сканировать» и «Очистить».",
+  "В «Утилитах» при проблемах с сетью выполните сброс сетевых настроек или перезапустите проводник.",
+  "Если что-то пошло не так, откатитесь к точке восстановления; для доступа к дополнительным твикам активируйте PRO-версию."
+ ],
+ "es": "Win 10 Tweaker: a Russian-language tweak tool for Windows 10 and 11 — disable telemetry, ad and unnecessary services, UAC and SmartScreen, clean the system, tune privacy and speed things up in one window; free edition plus paid PRO; 1.7 MB",
+ "ef": [
+  "Win 10 Tweaker is an optimiser from an independent developer (win10tweaker.ru): one window gathers fine registry and service settings people usually edit by hand. You can turn off telemetry and diagnostics, advertising IDs, unnecessary background services (Xbox, Cortana, web search), notifications and tips, relax Windows Defender, SmartScreen and UAC, disable hibernation and animations, and clean up Explorer and the context menu.",
+  "Sections and functions: Optimization, Privacy, Cleaning (temp files, caches, logs, recycle bin), Windows Settings and Utilities — network reset, Explorer restart, startup management. Every checkbox has a plain description, and before applying changes the tool offers a restore point and a registry backup so everything can be rolled back.",
+  "Licence and caveats: the program is free, but some tweaks and extended features are locked behind paid PRO; the catalog version is 20.6. Disabling Defender, SmartScreen and UAC boosts performance and cuts nagging prompts, but also weakens protection — apply such items consciously and keep a restore point. Windows 10 and 11 are supported (x86 and x64), the UI is in Russian; the catalog link is a SoftPortal mirror, the official source is win10tweaker.ru."
+ ],
+ "eg": [
+  "Run the downloaded Win_10_Tweaker.exe as administrator.",
+  "On the first screen click “Create restore point” so you have a way back.",
+  "Go through the Optimization and Privacy sections and tick the items you need (read each checkbox description).",
+  "Apply the changes with the “Apply” button and reboot if required.",
+  "For cleanup open the Cleaning section, click “Scan” and then “Clean”.",
+  "In Utilities use the network reset or Explorer restart when something misbehaves.",
+  "If anything goes wrong roll back to the restore point; to unlock extra tweaks activate the PRO edition."
+ ],
+ "spec": {
+  "os": "Windows 10 и Windows 11",
+  "bit": "x86 и x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "Минимум 1 ГБ",
+  "disk": "Около 30 МБ",
+  "extra": "Права администратора; точка восстановления перед применением твиков; часть функций открыта в платном PRO",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "1 GB minimum",
+  "diskEn": "About 30 MB",
+  "extraEn": "Administrator rights; a restore point before applying tweaks; some features require paid PRO"
+ },
+ "shot": {"action": "keep"}
+},
+"1020": {
+ "s": "Dism++: открытая оболочка (MIT) для обслуживания Windows без установки — очистка WinSxS и старых обновлений, удаление неиспользуемых компонентов, управление драйверами, Appx-приложениями, службами и автозагрузкой, правка BCD и hosts, работа с установочными образами; есть русская локализация; архив 3,6 МБ",
+ "f": [
+  "Dism++ — графическая надстройка над DISM и внутренними API Windows для обслуживания системы: «Чистка» (WinSxS, устаревшие обновления, временные файлы, эскизы, кэши), «Управление обновлениями», «Драйверы» (экспорт и удаление драйверов сторонних устройств), «Приложения» (удаление ненужных Appx/UWP-пакетов), «Оптимизация» (службы, автозагрузка, задачи планировщика, пункты контекстного меню), «Инструменты» (редактор BCD, hosts, восстановление загрузки, диспетчер задач).",
+  "Сильная сторона — работа не только с текущей системой, но и с офлайн-образами: можно открыть install.wim или ESD, почистить и облегчить установочный дистрибутив Windows, интегрировать драйверы и обновления. Правила очистки вынесены в Data.xml, есть модуль глубокой очистки NCleaner. Программа портативная (распаковывается из архива), весит считаные мегабайты и не требует установки.",
+  "Лицензия и нюансы: проект открытый, лицензия MIT (исходные файлы локализаций и правила — на GitHub Chuyu-Team/Dism-Multi-language, русская локализация ru.xml входит в комплект). Нужны права администратора; при чистке WinSxS удалённые компоненты не вернуть — не удаляйте то, в чём не уверены, особенно если может понадобиться восстановление системы. Обновляется проект нечасто; версия в каталоге — 10.1.1002.2 (архив Dism++10.1.1002.1B.zip), поддерживаются Windows 7–11, Windows Server и PE."
+ ],
+ "g": [
+  "Распакуйте скачанный архив Dism++10.1.1002.1B.zip в удобную папку.",
+  "Запустите Dism++x64.exe (или Dism++x86.exe) от имени администратора и примите соглашение.",
+  "В левом меню откройте «Чистка», нажмите «Сканировать» — просмотрите список и отметьте безопасные пункты (старые обновления, временные файлы).",
+  "Нажмите «Очистить» и дождитесь окончания; для глубокой очистки отдельно запускается NCleaner.",
+  "В разделе «Драйверы» можно сохранить драйверы сторонних устройств в папку перед переустановкой системы.",
+  "В разделе «Инструменты» доступны редактор BCD, hosts и восстановление загрузчика — используйте их с осторожностью.",
+  "Для обслуживания другого диска или образа откройте «Файл → Открыть образ» и укажите install.wim, ESD или смонтированный том."
+ ],
+ "es": "Dism++: an open-source (MIT) Windows servicing shell that runs without installation — clean WinSxS and old updates, remove unused components, manage drivers, Appx apps, services and startup, edit BCD and hosts, work with installation images; Russian localization included; 3.6 MB archive",
+ "ef": [
+  "Dism++ is a graphical front end over DISM and internal Windows APIs for system servicing: Cleanup (WinSxS, superseded updates, temp files, thumbnails, caches), Updates management, Drivers (export and remove third-party drivers), Apps (remove unneeded Appx/UWP packages), Optimize (services, startup, scheduled tasks, context-menu entries) and Tools (BCD editor, hosts, boot repair, task manager).",
+  "Its strong point is handling not only the live system but also offline images: open install.wim or ESD, clean and slim down a Windows installation media, integrate drivers and updates. Cleanup rules live in Data.xml and a deep-cleaning module NCleaner is included. The program is portable (unzipped from an archive), weighs a few megabytes and needs no installation.",
+  "Licence and caveats: the project is open source under the MIT licence (localisation files and rules live on GitHub Chuyu-Team/Dism-Multi-language, the Russian ru.xml is included). Administrator rights are required; WinSxS cleaning is irreversible — do not remove what you are unsure about, especially if you might still need system recovery. The project is updated rarely; the catalog version is 10.1.1002.2 (archive Dism++10.1.1002.1B.zip) and it supports Windows 7–11, Windows Server and PE."
+ ],
+ "eg": [
+  "Unpack the downloaded Dism++10.1.1002.1B.zip into a convenient folder.",
+  "Run Dism++x64.exe (or Dism++x86.exe) as administrator and accept the agreement.",
+  "In the left menu open Cleanup and click “Scan” — review the list and tick safe items (superseded updates, temp files).",
+  "Click “Clean” and wait for completion; run the separate NCleaner for deeper cleaning.",
+  "Under Drivers you can export third-party drivers to a folder before reinstalling Windows.",
+  "Under Tools you will find the BCD editor, hosts editor and boot repair — use them carefully.",
+  "To service another disk or image open File → Open image and point it at install.wim, an ESD or a mounted volume."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11, Windows Server и PE",
+  "bit": "x86 и x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 512 МБ",
+  "disk": "Около 50 МБ",
+  "extra": "Права администратора; не удаляйте компоненты, в которых не уверены (чистка WinSxS необратима); бесплатно (MIT)",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "512 MB or more",
+  "diskEn": "About 50 MB",
+  "extraEn": "Administrator rights; do not remove components you are unsure about (WinSxS cleaning is irreversible); free (MIT)"
+ },
+ "shot": {"action": "keep"}
+},
+"1021": {
+ "s": "Advanced SystemCare Free (IObit): комплексный уход за Windows — очистка мусора, реестра и браузеров, оптимизация автозагрузки и служб, ускорение системы и защита приватности в один клик; AI-режим строит персональный план; PRO открывает защиту в реальном времени и автоматизацию; 58,3 МБ",
+ "f": [
+  "Advanced SystemCare — один из самых известных «комбайнов» для ухода за ПК от IObit: по одной кнопке сканирует и удаляет мусорные файлы, кэши и логи, чистит реестр, следы конфиденциальности и браузерные данные, оптимизирует автозагрузку и службы, освобождает память. Режим AI Mode подбирает персональный план сканирования и очистки под конкретную систему.",
+  "Кроме «большой кнопки» есть набор инструментов: очистка браузеров от следов и рекламных трекеров, защита приватности, мониторинг ресурсов в трее, очистка диска, поиск больших файлов, менеджер контекстного меню и другие утилиты в разделе Toolbox. Бесплатная версия закрывает базовую очистку и оптимизацию, а Pro добавляет защиту в реальном времени (Protect), глубокую очистку, автоматическое обслуживание по расписанию и приоритетную поддержку.",
+  "Честно о минусах: IObit — китайская компания, а бесплатная версия живёт за счёт рекламы и настойчивых предложений купить Pro; установщик нередко предлагает дополнительные продукты IObit — снимайте галочки. Часть «ускорений» носит косметический характер, поэтому перед чисткой реестра сохраните резервную копию или точку восстановления. Версия в каталоге — 20.0.1.256; поддерживаются Windows 7, 8.1, 10 и 11, интерфейс переведён на многие языки, включая русский."
+ ],
+ "g": [
+  "Запустите скачанный advanced-systemcare-setup.exe, примите соглашение и на этапе предложений снимите галочки с дополнительных продуктов IObit.",
+  "Запустите программу и нажмите большую кнопку «Сканировать» (Scan) в режиме AI Mode.",
+  "После сканирования нажмите «Исправить» (Fix) — отмеченные проблемы будут устранены в один клик.",
+  "Откройте в боковом меню раздел «Очистка» (Clean) и при необходимости вручную проверьте реестр и браузеры.",
+  "В разделе «Оптимизация» (Optimize) настройте автозагрузку и отключите лишние службы.",
+  "В разделе «Защита» (Protect) включите очистку браузерных следов; защита в реальном времени доступна в PRO.",
+  "В «Инструментах» (Toolbox) найдите мелкие утилиты: очистку диска, поиск больших файлов, менеджер контекстного меню и другие."
+ ],
+ "es": "Advanced SystemCare Free (IObit): all-round Windows care — junk, registry and browser cleaning, startup and service optimisation, speed-up and privacy protection in one click; AI mode builds a personal plan; PRO adds real-time protection and automation; 58.3 MB",
+ "ef": [
+  "Advanced SystemCare is one of the best-known PC care suites from IObit: a single button scans and removes junk files, caches and logs, cleans the registry, privacy traces and browser data, tunes startup items and services and frees memory. AI Mode builds a personalised scan and cleaning plan for the specific system.",
+  "Beyond the big button there is a toolbox: browser cleaning from traces and ad trackers, privacy protection, resource monitoring in the tray, disk cleaning, large file search, context-menu management and more under Toolbox. The free edition covers basic cleaning and optimisation, while Pro adds real-time protection (Protect), deep cleaning, scheduled automatic maintenance and priority support.",
+  "Honest drawbacks: IObit is a Chinese company and the free version lives off ads and persistent offers to buy Pro; the installer often suggests extra IObit products — untick them. Some “speed-ups” are cosmetic, so keep a registry backup or a restore point before cleaning. The catalog version is 20.0.1.256; Windows 7, 8.1, 10 and 11 are supported, and the UI is translated into many languages including Russian."
+ ],
+ "eg": [
+  "Run the downloaded advanced-systemcare-setup.exe, accept the agreement and untick extra IObit products offered during setup.",
+  "Launch the program and press the big “Scan” button in AI Mode.",
+  "After the scan click “Fix” — the flagged issues are resolved in one click.",
+  "Open the Clean section in the sidebar and review registry and browser items manually if needed.",
+  "Under Optimize review startup entries and disable useless services.",
+  "Under Protect enable browser trace cleaning; real-time protection is available in PRO.",
+  "In the Toolbox you will find small utilities: disk cleaning, large file search, context-menu manager and more."
+ ],
+ "spec": {
+  "os": "Windows 11, 10, 8.1, 7",
+  "bit": "x86 и x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "Минимум 2 ГБ",
+  "disk": "Около 500 МБ",
+  "extra": "Доступ в интернет; права администратора; бесплатная версия с рекламой, PRO — по подписке",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "2 GB minimum",
+  "diskEn": "About 500 MB",
+  "extraEn": "Internet access; administrator rights; free version with ads, PRO is a subscription"
+ },
+ "shot": {"action": "keep"}
+},
+"1022": {
+ "s": "AVG PC TuneUp (Gen Digital): пакет оптимизации ПК — «Спящий режим» для фоновых программ, очистка диска и браузеров, ускорение автозагрузки, продление автономности ноутбука, автоматическое обслуживание; платная подписка с пробным периодом (версия 22.3); 58,9 МБ",
+ "f": [
+  "AVG PC TuneUp — пакет утилит для ускорения и обслуживания Windows от Gen Digital (холдинг, которому принадлежат AVG, Avast и Norton). Фирменная функция «Спящий режим» (Sleep Mode) усыпляет неиспользуемые фоновые программы, чтобы они не отнимали процессор, память и батарею; остальные модули чистят диск и браузеры, разбирают автозагрузку, находят дубликаты и большие файлы, безвозвратно уничтожают данные.",
+  "Что ещё внутри: оптимизатор автозагрузки (Startup Optimizer) с оценкой влияния программ на запуск, очистка диска и браузеров (кэш, куки, история), поиск дубликатов, шреддер файлов, автоматическое обслуживание по расписанию и режим экономии батареи для ноутбуков. Есть мониторинг состояния системы и рекомендации по ускорению в одном окне.",
+  "Лицензия и нюансы: программа условно-бесплатная — после установки действует пробный период, затем требуется подписка; установщик может предлагать другие продукты линейки. Версия в каталоге — 22.3 (ссылка ведёт на зеркало SoftPortal); сегодня линейка развивается под брендами Avast Cleanup и Norton Utilities той же Gen Digital, поэтому на новых сайтах вы можете не найти именно это имя. Поддерживаются Windows 10 и 11, интерфейс на русском."
+ ],
+ "g": [
+  "Запустите скачанный avg_tuneup_setup.exe, примите соглашение и на этапе предложений снимите галочки с дополнительных продуктов.",
+  "Запустите AVG PC TuneUp: на главной странице отображается состояние системы и кнопка быстрой оптимизации.",
+  "Откройте «Режим сна» (Sleep Mode) и выберите программы, которые можно усыплять в фоне.",
+  "В разделе «Очистка» запустите очистку диска и браузеров, просмотрите найденное и подтвердите удаление.",
+  "В разделе «Ускорение» оптимизируйте автозагрузку: отключите ненужные программы и отложите тяжёлые.",
+  "Для ноутбука включите режим экономии батареи и проверьте список энергоёмких приложений.",
+  "Настройте автоматическое обслуживание по расписанию и активируйте подписку в разделе «Учётная запись», когда пробный период закончится."
+ ],
+ "es": "AVG PC TuneUp (Gen Digital): a PC optimisation suite — Sleep Mode for background programs, disk and browser cleaning, startup acceleration, longer laptop battery life, automatic maintenance; paid subscription with a trial (version 22.3); 58.9 MB",
+ "ef": [
+  "AVG PC TuneUp is a Windows speed-up and maintenance suite from Gen Digital (the group that owns AVG, Avast and Norton). Its signature Sleep Mode puts unused background programs to sleep so they stop eating CPU, memory and battery; other modules clean the disk and browsers, sort out startup, find duplicates and large files and shred data irreversibly.",
+  "More inside: Startup Optimizer with an impact rating for each program, disk and browser cleaning (cache, cookies, history), duplicate search, a file shredder, scheduled automatic maintenance and a battery saver for laptops. System health monitoring and speed-up recommendations sit in a single window.",
+  "Licence and caveats: the program is trialware — a trial period runs after installation, then a subscription is required; the installer may offer other products in the family. The catalog version is 22.3 (the link points to a SoftPortal mirror); today the family continues under the Avast Cleanup and Norton Utilities brands of the same Gen Digital, so this exact name may be missing on newer sites. Windows 10 and 11 are supported, with a Russian interface."
+ ],
+ "eg": [
+  "Run the downloaded avg_tuneup_setup.exe, accept the agreement and untick extra products offered during setup.",
+  "Launch AVG PC TuneUp: the main page shows system health and a quick optimisation button.",
+  "Open Sleep Mode and pick the programs that may be put to sleep in the background.",
+  "In the Cleaning section run disk and browser cleaning, review the findings and confirm deletion.",
+  "In the Speed-up section optimise startup: disable unneeded programs and delay heavy ones.",
+  "On a laptop enable battery saver mode and review the list of power-hungry apps.",
+  "Configure scheduled automatic maintenance and activate the subscription under Account once the trial ends."
+ ],
+ "spec": {
+  "os": "Windows 10 и Windows 11",
+  "bit": "x86 и x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "Минимум 2 ГБ",
+  "disk": "Около 300 МБ",
+  "extra": "Доступ в интернет; права администратора; пробный период, затем платная подписка",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "2 GB minimum",
+  "diskEn": "About 300 MB",
+  "extraEn": "Internet access; administrator rights; a trial period, then a paid subscription"
+ },
+ "shot": {"action": "keep"}
+},
+"1023": {
+ "s": "Process Lasso (Bitsum): утилита для управления процессами и приоритетами в реальном времени — фирменный механизм ProBalance не даёт фоновым задачам тормозить систему, а Performance Mode поднимает приоритет игры; приоритеты, CPU affinity, CPU Sets, энергоплан; бесплатная версия и Pro; 4,1 МБ",
+ "f": [
+  "Process Lasso — инструмент для тонкого управления планировщиком Windows от Bitsum (автор — Джереми Коллайк). Главная технология ProBalance автоматически понижает приоритет и ограничивает привязку процессам, которые «съедают» процессор и вызывают подвисания интерфейса, а когда нагрузка спадает — возвращает всё как было. Утилита работает в трее, ведёт журнал событий и показывает графики загрузки.",
+  "Возможности: Performance Mode — при запуске игры или полноэкранной программы повышает её приоритет и снижает приоритет фоновых задач; ручное управление приоритетами, привязка процессов к ядрам (CPU affinity) и CPU Sets; правила по имени процесса; управление службами; выбор схемы электропитания; оповещения о перегрузке системы.",
+  "Бесплатная и Pro-версии: в бесплатной доступны ProBalance, Performance Mode, ручные приоритеты, привязка к ядрам и CPU Sets — этого хватает большинству. Pro добавляет постоянные правила, Process Watchdog (перезапуск упавшего процесса), Instance Balancer (равномерное распределение экземпляров по ядрам), приоритеты ввода-вывода и GPU, тонкую настройку ProBalance и автоматизацию энергопланов. Версия в каталоге — 19.2.0.40; поддерживаются Windows 7–11 (x86 и x64), интерфейс на английском."
+ ],
+ "g": [
+  "Запустите скачанный processlassosetup64.exe, примите соглашение и установите программу — она ставит службу и запускается вместе с Windows.",
+  "После запуска откройте главное окно: сверху графики CPU и памяти, ниже список процессов с приоритетами и потреблением.",
+  "ProBalance включён по умолчанию — убедитесь, что индикатор ProBalance внизу окна активен, и при желании поправьте его параметры в Options.",
+  "Для игры щёлкните по процессу правой кнопкой → Priority → High и включите Performance Mode для этого процесса.",
+  "Привязка к ядрам: правый клик по процессу → CPU Affinity → Always → выберите нужные ядра.",
+  "Постоянные правила, сохраняющие выбор при следующем запуске, доступны в Pro; для разового запуска достаточно варианта Current.",
+  "Откройте вкладку Events — в журнале видно, какие процессы ProBalance ограничивал и когда."
+ ],
+ "es": "Process Lasso (Bitsum): a real-time process and priority manager — its ProBalance engine stops background tasks from freezing the system, while Performance Mode boosts your game; priorities, CPU affinity, CPU Sets, power plans; free edition and Pro; 4.1 MB",
+ "ef": [
+  "Process Lasso is a Windows scheduler tuning tool from Bitsum (by Jeremy Collake). Its main technology, ProBalance, automatically lowers priority and restricts affinity of processes that hog the CPU and freeze the UI, then restores everything when load drops. The utility lives in the tray, keeps an event log and draws load graphs.",
+  "Features: Performance Mode raises the priority of a game or full-screen app and lowers background tasks; manual priority control, CPU affinity and CPU Sets; rules by process name; service management; power plan selection; system overload alerts.",
+  "Free vs Pro: the free edition includes ProBalance, Performance Mode, manual priorities, affinity and CPU Sets — enough for most people. Pro adds persistent rules, Process Watchdog (restarts a crashed process), Instance Balancer (spreads instances evenly across cores), I/O and GPU priorities, ProBalance tuning and power plan automation. The catalog version is 19.2.0.40; Windows 7–11 are supported (x86 and x64), with an English UI."
+ ],
+ "eg": [
+  "Run the downloaded processlassosetup64.exe, accept the agreement and install — it sets up a service and starts with Windows.",
+  "Open the main window: CPU and memory graphs on top, the process list with priorities and usage below.",
+  "ProBalance is on by default — check that the ProBalance indicator at the bottom of the window is active and tweak its options if you wish.",
+  "For gaming right-click the process → Priority → High and enable Performance Mode for it.",
+  "CPU affinity: right-click the process → CPU Affinity → Always → pick the cores.",
+  "Persistent rules that survive restarts are a Pro feature; for a one-off run pick Current.",
+  "Open the Events tab — the log shows which processes ProBalance throttled and when."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x86 и x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 256 МБ",
+  "disk": "Около 50 МБ",
+  "extra": "Права администратора для установки службы; бесплатная версия с базовыми функциями, Pro — платная",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "256 MB or more",
+  "diskEn": "About 50 MB",
+  "extraEn": "Administrator rights to install the service; free edition with basic features, Pro is paid"
+ },
+ "shot": {"action": "keep"}
+},
+"1024": {
+ "s": "EasyBCD (NeoSmart Technologies): редактор загрузчика Windows — добавление и редактирование записей BCD (Windows, Linux, BSD, DOS, ISO), смена загрузчика по умолчанию и порядка загрузки, резервное копирование и восстановление BCD, загрузочные USB-носители; бесплатная Community-версия для личного использования; 2,2 МБ",
+ "f": [
+  "EasyBCD — программа для управления загрузкой нескольких операционных систем на одном ПК. В понятном окне она показывает дерево записей загрузчика Windows (BCD), позволяет добавлять, переименовывать, удалять и менять порядок записей, задавать таймаут меню, менять загрузочный диск, редактировать старый boot.ini и создавать загрузочные USB-носители с Windows.",
+  "Возможности: «Add New Entry» — добавление записей для Windows, Linux/GRUB, BSD, DOS и образов ISO; «Edit Boot Menu» — порядок, таймаут, система по умолчанию; «BCD Backup/Repair» — резервная копия, восстановление и сброс BCD при сломанном загрузчике; «BCD Deployment» — запись BCD на другой диск или флешку; «Tools» — переименование записей, восстановление загрузчика и работа с EFI-инструментами.",
+  "Лицензия и нюансы: бесплатная Community-версия предназначена только для личного некоммерческого использования и ориентирована на классическую загрузку BIOS/MBR; расширенная поддержка EFI/UEFI-систем, коммерческое использование и приоритетная поддержка входят в платную редакцию EasyBCD Plus. Версия в каталоге — 2.4.0.237 (ссылка ведёт на зеркало SoftPortal); продукт обновляется редко, поэтому на современных UEFI-ПК сначала сделайте резервную копию BCD, а при неудачных изменениях восстанавливайте загрузчик с установочного USB Windows."
+ ],
+ "g": [
+  "Запустите EasyBCD_2.4.exe, примите соглашение, выберите вариант Community Edition (бесплатно) и установите программу.",
+  "Запустите EasyBCD и сначала откройте «BCD Backup/Repair» → «Backup Settings», сохраните файл резервной копии BCD.",
+  "Чтобы добавить вторую ОС, откройте «Add New Entry», выберите тип (Windows, Linux/GRUB, BSD, ISO и другие) и заполните поля.",
+  "В «Edit Boot Menu» задайте порядок записей, таймаут и систему по умолчанию.",
+  "Для загрузочной флешки используйте инструменты «BCD Deployment» и «Create Bootable External Media» в разделе Tools.",
+  "Если загрузчик сломался, откройте «BCD Backup/Repair» → «Repair/Reset BCD» и восстановите сохранённую копию.",
+  "Перезагрузите компьютер и проверьте меню загрузки; при проблемах загрузитесь с установочного USB Windows и восстановите BCD."
+ ],
+ "es": "EasyBCD (NeoSmart Technologies): a Windows bootloader editor — add and edit BCD entries (Windows, Linux, BSD, DOS, ISO), change the default loader and boot order, back up and repair BCD, create bootable USB media; free Community edition for personal use; 2.2 MB",
+ "ef": [
+  "EasyBCD manages booting several operating systems on one PC. Its clear window shows the Windows boot configuration (BCD) tree and lets you add, rename, delete and reorder entries, set the menu timeout, change the boot drive, edit the legacy boot.ini and create bootable USB media with Windows.",
+  "Features: Add New Entry for Windows, Linux/GRUB, BSD, DOS and ISO images; Edit Boot Menu for order, timeout and default OS; BCD Backup/Repair for backing up, repairing and resetting a broken BCD; BCD Deployment to write the BCD to another disk or flash drive; Tools for renaming entries, boot repair and EFI utility work.",
+  "Licence and caveats: the free Community edition is for personal non-commercial use and is geared towards classic BIOS/MBR booting; extended EFI/UEFI support, commercial use and priority support come with paid EasyBCD Plus. The catalog version is 2.4.0.237 (the link points to a SoftPortal mirror); the product is updated rarely, so on modern UEFI PCs back up the BCD first, and if changes go wrong repair the loader from a Windows installation USB."
+ ],
+ "eg": [
+  "Run EasyBCD_2.4.exe, accept the agreement, pick the Community Edition (free) and install.",
+  "Launch EasyBCD and first open BCD Backup/Repair → Backup Settings to save a BCD backup file.",
+  "To add a second OS open Add New Entry, pick the type (Windows, Linux/GRUB, BSD, ISO and so on) and fill in the fields.",
+  "In Edit Boot Menu set the entry order, timeout and default operating system.",
+  "For a bootable USB drive use BCD Deployment and Create Bootable External Media under Tools.",
+  "If the loader is broken open BCD Backup/Repair → Repair/Reset BCD and restore the saved copy.",
+  "Reboot and check the boot menu; if something is wrong boot from a Windows installation USB and repair the BCD."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x86 (запускается и в 64-битной Windows)",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 512 МБ",
+  "disk": "Около 50 МБ",
+  "extra": "Права администратора; резервная копия BCD перед изменениями; расширенная работа с UEFI и коммерческое использование — в платной EasyBCD Plus",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "512 MB or more",
+  "diskEn": "About 50 MB",
+  "extraEn": "Administrator rights; a BCD backup before changes; extended UEFI support and commercial use come with paid EasyBCD Plus"
+ },
+ "shot": {"action": "keep"}
+},
+"1025": {
+ "s": "DriverPack Solution 17 Online: онлайн-установщик драйверов с сайта drp.su — определяет оборудование ПК и подбирает драйверы для звука, сети, видеокарты и чипсета из большой базы, ставит их пакетно; для машин без интернета есть офлайн-версия; бесплатно; 8,1 МБ",
+ "f": [
+  "DriverPack Solution — комплекс для автоматической установки драйверов: сканирует оборудование компьютера и подбирает подходящие драйверы из собственной базы. Онлайн-установщик DriverPack 17 занимает мегабайты и докачивает только нужные драйверы, а для машин без доступа в сеть выпускается офлайн-версия — образ на несколько гигабайт с драйверами для большинства устройств.",
+  "Режимы работы: «Установить автоматически» — программа сама ставит все недостающие драйверы, «Установить вручную» — выбор конкретных устройств и версий драйверов, а также резервное копирование и восстановление драйверов системы. После первого сканирования видно, какие устройства требуют драйверов и какие версии предлагаются.",
+  "Честно о минусах: DriverPack давно известна навязчивыми предложениями — на экране установки программ предлагает сторонний софт (браузеры, архиваторы, антивирусы и тому подобное), поэтому внимательно снимайте галочки и выбирайте «Режим эксперта». Часть драйверов в базе не самая свежая: для критичных устройств (видеокарта, сетевая карта) лучше взять драйвер с сайта производителя. Версия в каталоге — 17.11.108, ссылка на официальный сайт drp.su; поддерживаются Windows 7–11, интерфейс на русском."
+ ],
+ "g": [
+  "Запустите скачанный DriverPack-17-Online.exe, примите соглашение и подключите интернет — установщику нужно докачать драйверы.",
+  "Выберите «Режим эксперта», чтобы контролировать каждый шаг.",
+  "На экране выбора дополнительных программ снимите все галочки — ничего лишнего ставить не нужно.",
+  "Дождитесь определения оборудования: программа покажет список устройств без драйверов.",
+  "Нажмите «Установить все» (или отметьте нужные устройства) и дождитесь завершения установки драйверов.",
+  "Перезагрузите компьютер; при проблемах со звуком или сетью проверьте диспетчер устройств.",
+  "Для критичных устройств скачайте свежий драйвер с сайта производителя материнской платы или ноутбука."
+ ],
+ "es": "DriverPack Solution 17 Online: an online driver installer from drp.su — detects PC hardware and picks drivers for sound, network, graphics and chipset from a large database, installing them in bulk; a full offline edition exists for PCs without internet; free; 8.1 MB",
+ "ef": [
+  "DriverPack Solution is a toolkit for automatic driver installation: it scans the computer's hardware and selects suitable drivers from its own database. The DriverPack 17 online installer is only a few megabytes and downloads just the needed drivers, while an offline edition — a multi-gigabyte image with drivers for most devices — is released for machines without internet access.",
+  "Modes: install automatically (the program installs all missing drivers), install manually (pick specific devices and driver versions), plus driver backup and restore. After the first scan you see which devices need drivers and which versions are offered.",
+  "Honest drawbacks: DriverPack has long been known for pushy offers — its software installation screen suggests third-party apps (browsers, archivers, antivirus and so on), so untick everything carefully and choose Expert Mode. Some drivers in the database are not the freshest: for critical devices (graphics, network card) prefer the vendor's own site. The catalog version is 17.11.108, the link goes to the official drp.su; Windows 7–11 are supported, with a Russian interface."
+ ],
+ "eg": [
+  "Run the downloaded DriverPack-17-Online.exe, accept the agreement and connect to the internet — the installer needs to download drivers.",
+  "Pick Expert Mode so you control every step.",
+  "On the extra software screen untick every checkbox — nothing unnecessary should be installed.",
+  "Wait for hardware detection: the program lists devices without drivers.",
+  "Click “Install all” (or tick the devices you need) and wait for driver installation to finish.",
+  "Reboot; if sound or network misbehaves check Device Manager.",
+  "For critical devices download a fresh driver from the motherboard or laptop vendor's site."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x86 и x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "Минимум 1 ГБ",
+  "disk": "Около 200 МБ (онлайн-версия) плюс место под драйверы",
+  "extra": "Доступ в интернет; права администратора; на экране предложений снимайте галочки дополнительного ПО",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "1 GB minimum",
+  "diskEn": "About 200 MB (online edition) plus space for drivers",
+  "extraEn": "Internet access; administrator rights; untick extra software on the offers screen"
+ },
+ "shot": {"action": "keep"}
+},
+"1026": {
+ "s": "Realtek High Definition Audio Driver 2.83: пакет драйверов для встроенного звука Realtek (HD Audio) для Windows 7, 8, 8.1 и 10 — вывод звука, микрофонные входы и панель Realtek HD Audio Manager/Console с эквалайзером, эффектами и настройками разъёмов; 414,5 МБ",
+ "f": [
+  "Realtek High Definition Audio Driver — пакет драйверов для встроенных звуковых кодеков Realtek (серия ALC) на материнских платах и ноутбуках. Если Windows поставила универсальное устройство «High Definition Audio Device» без панели управления и эффектов, этот пакет (R2.83, файл Win7_Win8_Win81_Win10_R283.exe) возвращает полноценный драйвер и диспетчер Realtek.",
+  "Что внутри: драйвер звука для Windows 7, 8, 8.1 и 10 (x86 и x64), панель Realtek HD Audio Manager (в новых сборках — Realtek Audio Console) с выбором устройства по умолчанию, переназначением разъёмов (наушники, микрофон, линейный вход), эквалайзером, Bass Boost, Virtual Surround, шумоподавлением и матрицей микрофона. Размер пакета объясняется включением драйверов сразу для нескольких версий Windows и разрядностей.",
+  "Нюансы и осторожность: драйвер официальный (Realtek), но сам Realtek не публикует его для пользователей — обычно его берут с сайта производителя материнской платы или ноутбука; ссылка в каталоге ведёт на зеркало. Для Windows 11 ставьте драйвер с сайта OEM или через Windows Update. Перед установкой создайте точку восстановления, а после — перезагрузите компьютер; на некоторых ноутбуках фирменный аудиодрайвер вендора может подойти лучше."
+ ],
+ "g": [
+  "Создайте точку восстановления Windows и желательно удалите старый аудиодрайвер через «Диспетчер устройств».",
+  "Запустите скачанный Win7_Win8_Win81_Win10_R283.exe от имени администратора.",
+  "Пройдите мастер установки Realtek: примите соглашение и дождитесь распаковки и установки драйвера.",
+  "Перезагрузите компьютер — драйвер активируется после рестарта.",
+  "Проверьте звук: в трее появится значок Realtek, а в «Диспетчере устройств» исчезнут неизвестные аудиоустройства.",
+  "Откройте панель Realtek HD Audio Manager или Realtek Audio Console и настройте разъёмы, эквалайзер и микрофон.",
+  "Если звук не появился, откатитесь к точке восстановления и скачайте драйвер с сайта производителя платы или ноутбука."
+ ],
+ "es": "Realtek High Definition Audio Driver 2.83: a driver package for built-in Realtek sound (HD Audio) on Windows 7, 8, 8.1 and 10 — audio output, microphone inputs and the Realtek HD Audio Manager/Console panel with equalizer, effects and jack settings; 414.5 MB",
+ "ef": [
+  "Realtek High Definition Audio Driver is a driver package for built-in Realtek audio codecs (ALC series) on motherboards and laptops. If Windows installed the generic “High Definition Audio Device” without a control panel and effects, this R2.83 package (file Win7_Win8_Win81_Win10_R283.exe) brings back the full Realtek driver and manager.",
+  "Inside: audio drivers for Windows 7, 8, 8.1 and 10 (x86 and x64) and the Realtek HD Audio Manager panel (Realtek Audio Console in newer builds) with default-device selection, jack reassignment (headphones, microphone, line-in), equalizer, Bass Boost, Virtual Surround, noise suppression and a microphone array. The large size comes from bundling drivers for several Windows versions and bitnesses at once.",
+  "Caveats: the driver is official (Realtek), but Realtek itself does not publish it to end users — it is usually taken from the motherboard or laptop vendor's site; the catalog link is a mirror. On Windows 11 install the OEM driver or get it via Windows Update. Create a restore point before installing and reboot afterwards; on some laptops the vendor's own audio driver may work better."
+ ],
+ "eg": [
+  "Create a Windows restore point and preferably uninstall the old audio driver via Device Manager.",
+  "Run the downloaded Win7_Win8_Win81_Win10_R283.exe as administrator.",
+  "Follow the Realtek setup wizard: accept the agreement and wait for unpacking and driver installation.",
+  "Reboot — the driver becomes active after the restart.",
+  "Check the sound: a Realtek icon appears in the tray and unknown audio devices disappear from Device Manager.",
+  "Open Realtek HD Audio Manager or Realtek Audio Console and adjust jacks, equalizer and microphone.",
+  "If there is no sound, roll back to the restore point and download the driver from the motherboard or laptop vendor's site."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10 (пакет R2.83; для Windows 11 — драйвер с сайта OEM или Windows Update)",
+  "bit": "x86 и x64 (в одном пакете)",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 512 МБ",
+  "disk": "Около 800 МБ на время установки",
+  "extra": "Права администратора; перезагрузка после установки; встроенный аудиокодек Realtek (ALC)",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "512 MB or more",
+  "diskEn": "About 800 MB during installation",
+  "extraEn": "Administrator rights; a reboot after installation; a built-in Realtek (ALC) audio codec"
+ },
+ "shot": {"action": "keep"}
+}
+}

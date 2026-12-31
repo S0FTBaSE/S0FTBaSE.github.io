@@ -1,0 +1,1127 @@
+{
+"346": {
+ "s": "MediaMTX: универсальный медиасервер (RTSP/RTMP/WebRTC/SRT/HLS) и прокси для потоков",
+ "f": [
+  "MediaMTX (bluenviron/mediamtx, ранее rtsp-simple-server) — бесплатный сервер с открытым кодом (Go) для приёма, публикации и раздачи медиапотоков: RTSP, RTMP, WebRTC (WHIP/WHEP), SRT, LL-HLS, MPEG-TS, RTP/RTCP. Он принимает поток от камеры/кодера/FFmpeg и отдаёт его множеству клиентов в разных протоколах одновременно, а также умеет масштабировать/записывать поток на диск и публиковать его дальше.",
+  "Сервер настраивается одним YAML-файлом (mediamtx.yml): порты и пути (paths) с аутентификацией (user/pass, JWT, HTTP), перекодирование/переключение кодеков (через on-demand FFmpeg), запись (record) в сегменты, Hooks на события (publish/read/record и др.), запуск как службы/в контейнере. Есть API управления и метрики Prometheus.",
+  "MediaMTX бесплатен (MIT), работает на Windows 7–11 x64/x86 (mediamtx_*_windows_amd64.zip), Linux, macOS. Полезен для видеонаблюдения, стриминга, трансляций камер в браузер (WebRTC/HLS) и тестовых стендов; на Windows требует открытых портов (8554 RTSP, 1935 RTMP, 8889 WebRTC, 8890 HLS, 8000/8001 UDP SRT) и при необходимости FFmpeg для перекодирования."
+ ],
+ "g": [
+  "Скачайте mediamtx_v1.23.0_windows_amd64.zip со страницы релизов GitHub (bluenviron/mediamtx) и распакуйте в папку (например, C:\\Tools\\mediamtx).",
+  "Откройте mediamtx.yml и при необходимости задайте порты (rtspAddress, rtmpAddress, webrtcAddress, hlsAddress, srtAddress) и пути (paths).",
+  "Запустите: mediamtx.exe (или mediamtx.exe mediamtx.yml) — в консоли появятся адреса прослушивания.",
+  "Откройте входящий порт в брандмауэре Windows (например, TCP 8554 и UDP 8000 для RTSP/SRT) — PowerShell: New-NetFirewallRule -DisplayName MediaMTX -Direction Inbound -Protocol TCP -LocalPort 8554 -Action Allow.",
+  "Опубликуйте поток с камеры/FFmpeg: ffmpeg -re -i video.mp4 -c copy -f rtsp rtsp://127.0.0.1:8554/mystream.",
+  "Проверьте воспроизведение: RTSP-клиент (VLC) → rtsp://127.0.0.1:8554/mystream; в браузере — http://127.0.0.1:8889/mystream (WebRTC/WHEP), HLS — http://127.0.0.1:8890/mystream.",
+  "Для записи добавьте в путь record: yes и recordPath; для автозапуска создайте службу (NSSM) или задачу планировщика."
+ ],
+ "es": "MediaMTX: universal media server (RTSP/RTMP/WebRTC/SRT/HLS) and stream proxy",
+ "ef": [
+  "MediaMTX (bluenviron/mediamtx, formerly rtsp-simple-server) is a free open-source Go server to receive, publish and serve media streams: RTSP, RTMP, WebRTC (WHIP/WHEP), SRT, LL-HLS, MPEG-TS, RTP/RTCP. It accepts a stream from a camera/encoder/FFmpeg and serves it to many clients over different protocols, can record to disk and re-publish.",
+  "Configured by a single YAML (mediamtx.yml): ports and paths with auth (user/pass, JWT, HTTP), on-demand FFmpeg transcoding, recording, Hooks on events, service/container run, management API and Prometheus metrics.",
+  "MediaMTX is free (MIT), runs on Windows 7–11 x64/x86 (mediamtx_*_windows_amd64.zip), Linux, macOS. Useful for video surveillance, streaming, camera-to-browser (WebRTC/HLS) and test benches; needs open ports (8554 RTSP, 1935 RTMP, 8889 WebRTC, 8890 HLS, 8000/8001 UDP SRT) and FFmpeg for transcoding."
+ ],
+ "eg": [
+  "Download mediamtx_v1.23.0_windows_amd64.zip from GitHub releases (bluenviron/mediamtx) and unpack it (e.g. C:\\Tools\\mediamtx).",
+  "Open mediamtx.yml and adjust ports (rtspAddress, rtmpAddress, webrtcAddress, hlsAddress, srtAddress) and paths if needed.",
+  "Run: mediamtx.exe (or mediamtx.exe mediamtx.yml) — listening addresses appear in the console.",
+  "Open the firewall port (e.g. TCP 8554 and UDP 8000): New-NetFirewallRule -DisplayName MediaMTX -Direction Inbound -Protocol TCP -LocalPort 8554 -Action Allow.",
+  "Publish a stream via FFmpeg: ffmpeg -re -i video.mp4 -c copy -f rtsp rtsp://127.0.0.1:8554/mystream.",
+  "Test playback: VLC → rtsp://127.0.0.1:8554/mystream; browser — http://127.0.0.1:8889/mystream (WebRTC/WHEP), HLS — http://127.0.0.1:8890/mystream.",
+  "For recording add record: yes and recordPath to the path; for autostart use NSSM/Task Scheduler."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11 (также Linux/macOS)",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый (перекодирование требует большего CPU)",
+  "ram": "128 МБ + буферы потоков",
+  "disk": "50 МБ свободного места + место под запись потоков",
+  "extra": "Открытые порты (8554 TCP RTSP, 1935 RTMP, 8889/8890 HLS/WebRTC, 8000-8001 UDP SRT); FFmpeg (опционально, для перекодирования); права администратора для службы/брандмауэра",
+  "cpuEn": "Any x86-compatible (transcoding needs more CPU)",
+  "ramEn": "128 MB + stream buffers",
+  "diskEn": "50 MB free space + space for recordings",
+  "extraEn": "Open ports (8554 TCP RTSP, 1935 RTMP, 8889/8890 HLS/WebRTC, 8000-8001 UDP SRT); FFmpeg (optional, transcoding); admin rights for service/firewall"
+ },
+ "shot": {"action": "keep"}
+},
+"347": {
+ "s": "ContextMenuManager: управление контекстным меню Windows (проводник, «Пуск», рабочий стол)",
+ "f": [
+  "ContextMenuManager (BluePointLilac) — бесплатная утилита с открытым кодом (.NET) для настройки контекстных меню Windows: «Создать», «Отправить», открыть с помощью, свойства, меню рабочего стола, панели задач, браузеров, файлов и папок. Позволяет отключать/удалять лишние пункты, включать скрытые системные команды, создавать свои пункты с иконкой и параметрами, редактировать команды и значки, управлять расширениями оболочки (Shell Extensions).",
+  "Утилита показывает дерево меню по типам объектов (файлы .exe/.dll/.txt, папки, диски, «Этот компьютер» и т.д.) и позволяет: включать/выключать пункты галочкой, переходить к записи в реестре, менять порядок/название, удалять расширения, восстанавливать значения по умолчанию и применять изменения сразу. Есть встроенные «мелочи»: настройка «Отправить», «Создать», «Открыть с помощью», скрытие пунктов «Каскадное меню» и др.",
+  "ContextMenuManager бесплатен (MIT), работает на Windows 7–11 x64/x86 (ContextMenuManager.NET.4.0.exe — требует .NET Framework 4.0+). Полезен тем, что наводит порядок в «раздутом» контекстном меню после установки программ (торренты, архиваторы, антивирус, драйверы) без ручного редактирования реестра; перед изменениями стоит создать точку восстановления."
+ ],
+ "g": [
+  "Создайте точку восстановления системы (это правки контекстного меню/реестра).",
+  "Скачайте ContextMenuManager.NET.4.0.exe со страницы релизов GitHub (BluePointLilac/ContextMenuManager) и запустите (права администратора для системных пунктов).",
+  "В боковом списке выберите категорию: «Файл», «Папка», «Рабочий стол», «Этот компьютер», «Диск» и т.д.",
+  "Найдите ненужный пункт в дереве и снимите галочку (или нажмите «→ Выключить/Удалить») — изменение применится сразу.",
+  "Чтобы добавить свой пункт: «+» → выберите тип команды (программа, открыть через, иконка) — заполните название, путь и параметры (%1 и др.).",
+  "Для тонкой правки используйте «Открыть ключ реестра» (правый клик) и проверьте результат в Проводнике.",
+  "Проверьте меню в Проводнике (правый клик) — лишнее исчезло; при ошибке используйте «Откат/Восстановить по умолчанию»."
+ ],
+ "es": "ContextMenuManager: managing the Windows context menu (Explorer, Start, desktop)",
+ "ef": [
+  "ContextMenuManager (BluePointLilac) is a free open-source .NET tool to customise Windows context menus: New, Send to, Open with, Properties, desktop, taskbar, browsers, files and folders. Disable/remove extra items, enable hidden system commands, create custom items with icons and flags, edit commands and Shell Extensions.",
+  "It shows a tree by object type (files .exe/.dll/.txt, folders, drives, This PC etc.): toggle items, jump to the registry, rename/reorder, delete extensions, restore defaults and apply immediately. Built-in tweaks cover Send to, New, Open with and cascading menus.",
+  "ContextMenuManager is free (MIT), runs on Windows 7–11 x64/x86 (ContextMenuManager.NET.4.0.exe — .NET Framework 4.0+). Useful to clean up a bloated context menu after installing software without manual registry edits; create a restore point first."
+ ],
+ "eg": [
+  "Create a System Restore Point (it edits the context menu/registry).",
+  "Download ContextMenuManager.NET.4.0.exe from GitHub releases (BluePointLilac/ContextMenuManager) and run it (admin for system items).",
+  "Pick a category in the sidebar: File, Folder, Desktop, This PC, Drive etc.",
+  "Find the unwanted item in the tree and untick it (or press → Disable/Delete) — the change applies immediately.",
+  "To add an item press + → choose the command type (program, open with, icon), name, path and parameters (%1 etc.).",
+  "Use Open registry key (right-click) for fine tuning and check in Explorer.",
+  "Verify in Explorer (right-click) — the extra item is gone; on error use Revert/Restore defaults."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ",
+  "disk": "5 МБ свободного места",
+  "extra": ".NET Framework 4.0+ (в Windows 10/11 встроен); права администратора для системных пунктов; не требует установки (один exe)",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB",
+  "diskEn": "5 MB free space",
+  "extraEn": ".NET Framework 4.0+ (built into Win10/11); admin rights for system items; portable (single exe)"
+ },
+ "shot": {"action": "keep"}
+},
+"348": {
+ "s": "Lively Wallpaper: живые обои для Windows на основе видео, GIF и веб-страниц",
+ "f": [
+  "Lively Wallpaper (lively-community/lively) — бесплатное приложение с открытым кодом для установки «живых» обоев рабочего стола Windows. В качестве обоев можно использовать видео (MP4/WebM), GIF, веб-страницы/HTML (анимации, интерактивные сцены), а также готовые обои из программы (галерея) или свои файлы/ссылки.",
+  "Lively интегрируется с рабочим столом (иконки остаются поверх), поддерживает несколько мониторов, автоматическую паузу при полноэкранных играх/окнах, остановку при работе от батареи, настройку сглаживания/аппаратного ускорения, привязку разных обоев к мониторам/профилям и небольшой редактор для создания/конвертации обоев (Web/Video/GIF; поддерживается экспорт .zip).",
+  "Lively Wallpaper бесплатен (GPL-3.0), работает на Windows 10 (1903+) и Windows 11 x64 (lively_setup_x86_full_v2210.exe — универсальный установщик; нужны WebView2 и .NET — установщик подтянет зависимости). Полезен для персонализации ПК, демонстрации видео/дашбордов вместо фона и в мастерской — делает рабочий стол живым; на слабых ПК/ноутбуках лучше выбирать лёгкие видео или отключать обои на батарее."
+ ],
+ "g": [
+  "Скачайте lively_setup_x86_full_v2210.exe со страницы релизов GitHub (lively-community/lively) или из Microsoft Store и установите.",
+  "Запустите Lively (иконка в трее). При первом старте примите запрос на установку WebView2/.NET (если предложит).",
+  "Нажмите «+ Add Wallpaper» → выберите файл: видео (mp4/webm), GIF или «Open URL/HTML» для веб-страницы.",
+  "Настройте обои: в окне предпросмотра — масштаб, скорость (Video), прозрачность/UI (Web); нажмите «OK/Apply».",
+  "Выберите несколько мониторов: «Wallpaper → Set on selected monitors» (или перетащите на нужный экран).",
+  "В настройках (шестерёнка) включите «Pause on fullscreen», «Pause on battery» и автозапуск.",
+  "Для своих HD-обоев нажмите «Create Wallpaper» → выберите тип (Web/Video/GIF) и укажите файл/папку; экспорт — .zip (можно поделиться/импортировать)."
+ ],
+ "es": "Lively Wallpaper: live wallpapers for Windows from video, GIFs and web pages",
+ "ef": [
+  "Lively Wallpaper (lively-community/lively) is a free open-source app to set live wallpapers on the Windows desktop. Wallpapers can be video (MP4/WebM), GIF, web pages/HTML (animations, interactive scenes), plus a built-in gallery or your own files/links.",
+  "Lively integrates with the desktop (icons stay on top), supports multiple monitors, pauses on fullscreen games/windows and on battery, has smoothing/hardware acceleration options, per-monitor profiles and a small builder for creating/converting wallpapers (Web/Video/GIF, .zip export).",
+  "Lively is free (GPL-3.0), runs on Windows 10 (1903+) and 11 x64 (lively_setup_x86_full_v2210.exe — WebView2 and .NET are pulled in by the installer). Great for personalisation, video/dashboard backgrounds and demos; on weak PCs/laptops prefer light videos or pause on battery."
+ ],
+ "eg": [
+  "Download lively_setup_x86_full_v2210.exe from GitHub releases (lively-community/lively) or Microsoft Store and install it.",
+  "Launch Lively (tray icon); accept the WebView2/.NET prompt on first run if shown.",
+  "Press + Add Wallpaper → pick a file: video (mp4/webm), GIF or Open URL/HTML for a web page.",
+  "Configure it in the preview window (scale, speed for Video, transparency/UI for Web); press OK/Apply.",
+  "For several monitors use Wallpaper → Set on selected monitors (or drag to a screen).",
+  "In settings (gear) enable Pause on fullscreen, Pause on battery and autostart.",
+  "For custom wallpapers press Create Wallpaper → choose Web/Video/GIF and the file/folder; export a .zip to share/import."
+ ],
+ "spec": {
+  "os": "Windows 10 (1903+) / Windows 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый (видео-обои нагружают GPU при декодировании)",
+  "ram": "512 МБ (рекомендуется 1 ГБ)",
+  "disk": "500 МБ свободного места + место под обои",
+  "extra": "WebView2 Runtime и .NET (устанавливаются установщиком); GPU с аппаратным декодированием (желательно); интернет для галереи",
+  "cpuEn": "Any x86-compatible (video wallpapers load the GPU)",
+  "ramEn": "512 MB (1 GB recommended)",
+  "diskEn": "500 MB free space + wallpapers",
+  "extraEn": "WebView2 Runtime and .NET (installed by setup); hardware-decoding GPU (recommended); internet for the gallery"
+ },
+ "shot": {"action": "keep"}
+},
+"349": {
+ "s": "Moonlight Qt: клиент потоковой передачи игр с ПК (NVIDIA GameStream/Sunshine) на любое устройство",
+ "f": [
+  "Moonlight Qt (moonlight-stream/moonlight-qt) — бесплатный игровой стриминг-клиент с открытым кодом. Он подключается к ПК-хосту (NVIDIA GameStream или открытый Sunshine) и транслирует игры/рабочий стол в реальном времени с низкой задержкой на Windows, macOS, Linux, Android, iOS и др.",
+  "Клиент поддерживает выбор разрешения/частоты кадров (до 4K/120 Гц при достаточной сети), битрейт, HDR (на поддерживаемых устройствах), кодек (HEVC/AV1 на совместимом железе), управление геймпадом (Xbox/XInput, DualShock/DualSense), клавиатурой/мышью, сенсорное управление, несколько хостов и запуск приложений из списка хоста (Steam Big Picture, рабочий стол).",
+  "Moonlight Qt бесплатен (GPL-3.0), работает на Windows 7–11 x64 (MoonlightSetup-6.2.0.exe), macOS, Linux. Полезен, чтобы играть в игры с мощного ПК на ноутбуке/ТВ/планшете по локальной сети (5 ГГц Wi-Fi или Ethernet), а также управлять удалённым рабочим столом с минимальной задержкой; требует установленного и настроенного хоста (NVIDIA GeForce Experience/драйвер или Sunshine) и хорошей сети."
+ ],
+ "g": [
+  "На ПК-хосте (с игрой) включите GameStream (NVIDIA GeForce Experience/App → Настройки → GameStream) или установите Sunshine (open-source) и настройте его.",
+  "Скачайте MoonlightSetup-6.2.0.exe со страницы релизов GitHub (moonlight-stream/moonlight-qt) и установите; запустите.",
+  "Клиент найдёт хосты в сети (или введите IP ПК вручную: «Add PC»).",
+  "Нажмите на хост → появится PIN-код — введите его на хосте (в настройках GameStream/Sunshine «Pair»).",
+  "Настройте поток: Settings → Resolution/FPS (например, 1920x1080/60), Bitrate (15–50 Мбит/с), Video codec (HEVC/AV1), HDR (если поддерживается).",
+  "Выберите игру/приложение из списка (или «Desktop») — нажмите и ждите запуска; управление: геймпад/клавиатура, мышь.",
+  "В режиме воспроизведения: Ctrl+Alt+Shift+Q — закрыть поток, Ctrl+Alt+Shift+X — статистика/итоги; при лагах снизьте битрейт/разрешение или используйте проводную сеть."
+ ],
+ "es": "Moonlight Qt: low-latency PC game streaming client (NVIDIA GameStream/Sunshine) to any device",
+ "ef": [
+  "Moonlight Qt (moonlight-stream/moonlight-qt) is a free open-source game streaming client. It connects to a PC host (NVIDIA GameStream or open-source Sunshine) and streams games/desktop with low latency to Windows, macOS, Linux, Android, iOS and more.",
+  "It supports resolution/FPS selection (up to 4K/120 Hz on good networks), bitrate, HDR (on supported devices), codecs (HEVC/AV1), gamepad (XInput, DualShock/DualSense), keyboard/mouse, touch controls, multiple hosts and launching host apps (Steam, Desktop).",
+  "Moonlight Qt is free (GPL-3.0), runs on Windows 7–11 x64 (MoonlightSetup-6.2.0.exe), macOS, Linux. Great for playing PC games on a laptop/TV/tablet over LAN (5 GHz Wi-Fi/Ethernet) and low-latency remote desktop; needs a configured host (GeForce Experience/driver or Sunshine) and a good network."
+ ],
+ "eg": [
+  "On the host PC enable GameStream (NVIDIA GeForce Experience → Settings → GameStream) or install and configure Sunshine (open source).",
+  "Download MoonlightSetup-6.2.0.exe from GitHub releases (moonlight-stream/moonlight-qt) and install it.",
+  "The client discovers hosts (or add the PC IP manually via Add PC).",
+  "Click the host → a PIN appears — enter it on the host (GameStream/Sunshine Pair).",
+  "Set streaming: Settings → Resolution/FPS (e.g. 1920x1080/60), Bitrate (15–50 Mbps), codec (HEVC/AV1), HDR if supported.",
+  "Pick a game/app from the list (or Desktop) and press it; control with gamepad/keyboard/mouse.",
+  "In-stream: Ctrl+Alt+Shift+Q quits, Ctrl+Alt+Shift+X shows stats; lower bitrate/resolution or use wired LAN if laggy."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11 (также macOS/Linux/Android/iOS)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый с аппаратным декодированием видео (GPU)",
+  "ram": "256 МБ",
+  "disk": "80 МБ свободного места",
+  "extra": "Хост с NVIDIA GameStream или Sunshine на том же ПК/сети; сеть 5 ГГц Wi-Fi или Ethernet (рекомендуется 15+ Мбит/с); геймпад/клавиатура; Visual C++ (в комплекте)",
+  "cpuEn": "Any x86-compatible with hardware video decoding (GPU)",
+  "ramEn": "256 MB",
+  "diskEn": "80 MB free space",
+  "extraEn": "Host with NVIDIA GameStream or Sunshine on the LAN; 5 GHz Wi-Fi or Ethernet (15+ Mbps recommended); gamepad/keyboard; VC++ runtime (bundled)"
+ },
+ "shot": {"action": "keep"}
+},
+"350": {
+ "s": "grpc-gateway: генерация REST/JSON API-шлюза для gRPC-сервисов",
+ "f": [
+  "grpc-gateway (grpc-ecosystem/grpc-gateway) — бесплатный инструмент и библиотека с открытым кодом (Go), который генерирует по описанию Protobuf/сервиса gRPC обратный прокси-шлюз «gRPC ↔ REST/JSON». Шлюз принимает обычные HTTP/JSON-запросы и переводит их в gRPC-вызовы вашего сервиса (и обратно), позволяя клиентам (браузер, мобильные приложения, curl) работать с API без gRPC-клиента.",
+  "В составе есть плагины protoc: protoc-gen-grpc-gateway (генератор кода шлюза), protoc-gen-openapiv2 (генерация OpenAPI/Swagger 2.0 спецификации из аннотаций google.api.http), protoc-gen-openapiv3 и др. Генерация выполняется через protoc или buf: аннотации в .proto задают пути (/v1/items/{id}), методы и тела запросов.",
+  "grpc-gateway бесплатен (BSD-3-Clause), работает на Windows 7–11 x64/x86 (protoc-gen-grpc-gateway-v2.35.0-windows-x86_64.exe — консольный плагин для protoc), Linux/macOS. Полезен разработчикам бэкенд-сервисов: один .proto → gRPC + REST + OpenAPI-документация; на Windows это отдельные .exe-плагины, которые protoc вызывает при сборке (плюс Go-модули/зависимости в проекте)."
+ ],
+ "g": [
+  "Установите в проект Go (или используйте buf/protoc) и protoc (protobuf compiler) в PATH.",
+  "Скачайте protoc-gen-grpc-gateway-v2.35.0-windows-x86_64.exe со страницы релизов GitHub (grpc-ecosystem/grpc-gateway) и переименуйте/положите в PATH как protoc-gen-grpc-gateway.exe (и при необходимости protoc-gen-openapiv2.exe).",
+  "В .proto добавьте аннотации google.api.http: rpc GetUser(GetUserRequest) returns (User) { option (google.api.http) = { get: \"/v1/users/{id}\" }; }.",
+  "Сгенерируйте код: protoc -I. --grpc-gateway_out=.\\.gen --grpc-gateway_opt=paths=source_relative api.proto (и --openapiv2_out=. для Swagger).",
+  "В Go-коде подключите сгенерированный пакет: mux := runtime.NewServeMux(); _ = RegisterUserServiceHandlerFromEndpoint(ctx, mux, \"localhost:9090\", opts); http.ListenAndServe(\":8080\", mux).",
+  "Запустите gRPC-сервер на :9090 и шлюз на :8080; проверьте curl http://localhost:8080/v1/users/42 — ответ JSON из gRPC-сервиса.",
+  "Откройте сгенерированный swagger.json (Swagger UI) для документации; обновляйте код командой генерации при изменении .proto."
+ ],
+ "es": "grpc-gateway: generating a REST/JSON API gateway for gRPC services",
+ "ef": [
+  "grpc-gateway (grpc-ecosystem/grpc-gateway) is a free open-source Go tool/library that generates a reverse-proxy gateway «gRPC ↔ REST/JSON» from a Protobuf/gRPC service description. It accepts plain HTTP/JSON requests and translates them into gRPC calls to your service, so browsers, mobile apps and curl can use the API without a gRPC client.",
+  "Includes protoc plugins: protoc-gen-grpc-gateway (gateway codegen), protoc-gen-openapiv2 (OpenAPI/Swagger 2.0 from google.api.http annotations), protoc-gen-openapiv3 and more. Generation runs via protoc or buf; annotations in .proto define paths (/v1/items/{id}), methods and bodies.",
+  "grpc-gateway is free (BSD-3-Clause), runs on Windows 7–11 x64/x86 (protoc-gen-grpc-gateway-v2.35.0-windows-x86_64.exe is a protoc plugin), Linux/macOS. One .proto → gRPC + REST + OpenAPI docs; on Windows these are .exe plugins called by protoc during build (plus Go modules in your project)."
+ ],
+ "eg": [
+  "Set up Go (or buf/protoc) in your project and put protoc in PATH.",
+  "Download protoc-gen-grpc-gateway-v2.35.0-windows-x86_64.exe from GitHub releases (grpc-ecosystem/grpc-gateway) and place it in PATH as protoc-gen-grpc-gateway.exe (plus protoc-gen-openapiv2.exe if needed).",
+  "Add google.api.http annotations to the .proto: rpc GetUser(GetUserRequest) returns (User) { option (google.api.http) = { get: \"/v1/users/{id}\" }; }.",
+  "Generate: protoc -I. --grpc-gateway_out=.\\.gen --grpc-gateway_opt=paths=source_relative api.proto (and --openapiv2_out=. for Swagger).",
+  "In Go code: mux := runtime.NewServeMux(); _ = RegisterUserServiceHandlerFromEndpoint(ctx, mux, \"localhost:9090\", opts); http.ListenAndServe(\":8080\", mux).",
+  "Run the gRPC server on :9090 and the gateway on :8080; test curl http://localhost:8080/v1/users/42 — JSON from the gRPC service.",
+  "Open the generated swagger.json (Swagger UI) for docs; regenerate when .proto changes."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11 (также Linux/macOS)",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ",
+  "disk": "20 МБ свободного места (плагины); Go-проект — отдельно",
+  "extra": "protoc (или buf) в PATH; Go toolchain для сборки сервиса; Visual C++ не требуется; не требует установки (консольные плагины)",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB",
+  "diskEn": "20 MB free space (plugins); Go project separate",
+  "extraEn": "protoc (or buf) in PATH; Go toolchain to build the service; no VC++ needed; no installer (console plugins)"
+ },
+ "shot": {"action": "keep"}
+},
+"351": {
+ "s": "PhoneBox: превращение старого Android-смартфона в настольную панель управления",
+ "f": [
+  "PhoneBox (ersinkoc/phonebox) — бесплатный проект с открытым кодом (JS/веб-технологии), который превращает старый Android-телефон в настольную панель/пульт управления (desk panel) для ПК: 160+ виджетов, 35 шаблонов и 25 языков интерфейса. Панель подключается к компьютеру по USB (ADB) или Wi-Fi и не требует root, аккаунта или облака.",
+  "Виджеты показывают и управляют: плеером/громкостью, часами и датой, погодой, системной статистикой ПК (CPU/RAM/диск/батарея), клавиатурными макросами, переключателями (launchpad), сценами/профилями и т.д. Шаблоны позволяют быстро получить готовую раскладку (медиа-пульт, системный монитор, панель для работы, умный дом), а затем настроить под себя перетаскиванием.",
+  "PhoneBox бесплатен (открытый код), работает на Windows 7–11 x64 (PhoneBox-0.13.2-win-x64-setup.exe) — серверная часть на ПК, а панель открывается на телефоне в браузере; телефон — любой современный Android в той же сети/Wi-Fi. Полезен как бесплатный «пульт» для ПК/мастерской: запуск программ/макросов, управление музыкой и мониторинг системы с отдельного экрана, без покупки фирменных панелей."
+ ],
+ "g": [
+  "Скачайте PhoneBox-0.13.2-win-x64-setup.exe со страницы релизов GitHub (ersinkoc/phonebox) и установите на ПК.",
+  "Запустите PhoneBox на ПК — появится адрес панели (например, http://192.168.x.x:ПОРТ) и QR-код для подключения.",
+  "Подключите телефон: к той же Wi-Fi-сети, откройте адрес в браузере (или сканируйте QR); для USB-режима включите отладку по USB и подключите ADB (в настройках приложения).",
+  "Выберите шаблон (Template) на телефоне/ПК из галереи (Media Remote, System Monitor, Launchpad и др.).",
+  "Настройте виджеты: «Edit/Layout» → добавьте/перетащите виджеты (Clock, Volume, CPU/RAM, Macros, Switches) и привяжите действия (запуск .exe, нажатия клавиш).",
+  "Сохраните профиль/сцену; проверьте управление: нажмите на телефоне громкость/макрос — ПК должен отреагировать.",
+  "Разрешите порт в брандмауэре Windows для Wi-Fi-доступа (Private network); для автозапуска добавьте PhoneBox в автозагрузку."
+ ],
+ "es": "PhoneBox: turning an old Android phone into a desk control panel",
+ "ef": [
+  "PhoneBox (ersinkoc/phonebox) is a free open-source project (JS/web tech) that turns an old Android phone into a desk panel/remote control for a PC: 160+ widgets, 35 templates and 25 UI languages. It connects over USB (ADB) or Wi-Fi and needs no root, account or cloud.",
+  "Widgets display and control the media player/volume, clock/date, weather, PC stats (CPU/RAM/disk/battery), keyboard macros, switches/launchpad, scenes/profiles and more. Templates give ready layouts (media remote, system monitor, work panel) that you can rearrange.",
+  "PhoneBox is free (open source), runs on Windows 7–11 x64 (PhoneBox-0.13.2-win-x64-setup.exe) as the PC server; the panel opens on the phone in a browser (any modern Android on the same Wi-Fi). A free remote for a PC/workshop: launching apps/macros, media control and system monitoring from a separate screen."
+ ],
+ "eg": [
+  "Download PhoneBox-0.13.2-win-x64-setup.exe from GitHub releases (ersinkoc/phonebox) and install it on the PC.",
+  "Launch PhoneBox — a panel address (e.g. http://192.168.x.x:PORT) and a QR code appear.",
+  "Connect the phone: same Wi-Fi, open the address in the browser (or scan the QR); for USB enable USB debugging and ADB in the app settings.",
+  "Pick a template from the gallery (Media Remote, System Monitor, Launchpad etc.).",
+  "Edit/Layout → add/drag widgets (Clock, Volume, CPU/RAM, Macros, Switches) and bind actions (launch .exe, key presses).",
+  "Save the profile/scene; test: press volume/macro on the phone — the PC reacts.",
+  "Allow the port in Windows Firewall (Private network); add PhoneBox to startup if needed."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11 (ПК); Android-смартфон — панель в браузере",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "128 МБ",
+  "disk": "150 МБ свободного места",
+  "extra": "Телефон/планшет Android и Wi-Fi-сеть (или USB + ADB-драйверы); открытый порт в брандмауэре (Private); root/аккаунт не требуются",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "128 MB",
+  "diskEn": "150 MB free space",
+  "extraEn": "Android phone/tablet and Wi-Fi (or USB + ADB drivers); open firewall port (Private); no root/account required"
+ },
+ "shot": {"action": "keep"}
+},
+"352": {
+ "s": "Xtool: кроссплатформенная замена Xcode для сборки и развёртывания iOS-приложений",
+ "f": [
+  "Xtool (xtool-org/xtool) — бесплатный проект с открытым кодом (Swift), позиционируемый как кроссплатформенная замена Xcode: он позволяет собирать, подписывать и устанавливать iOS-приложения (Swift/SwiftPM) на iPhone/iPad с Linux, Windows и macOS без Mac.",
+  "Xtool использует SwiftPM для сборки проекта (Package.swift), SDK из Xcode-тулчейна (скачивается автоматически) и собственные инструменты подписи/упаковки .ipa и установки на устройство (через libimobiledevice/сеть, developer-сертификаты/ provisioning). Есть команда xtool new (создать проект), xtool build (собрать .ipa), xtool deploy/install (установить на подключённый iPhone), а также xtool-auth для получения сертификатов.",
+  "Xtool бесплатен (MIT/открытый код), работает на Windows (xtool.app.zip — приложение с GUI/CLI) и Linux; для сборки iOS-приложений требуется аккаунт Apple Developer (бесплатный или платный) и доверие к сертификату на устройстве. Полезен разработчикам Swift-приложений, у которых нет Mac, и для тестирования простых iOS-утилит; проект молодой — проверяйте совместимость версий Xcode SDK."
+ ],
+ "g": [
+  "Скачайте xtool.app.zip (1.26.0) со страницы релизов GitHub (xtool-org/xtool) и распакуйте/установите приложение.",
+  "Убедитесь, что установлен Swift (для Windows — Swift toolchain с swift.org) и утилиты libimobiledevice/usbmuxd (для установки на устройство).",
+  "Создайте проект: xtool new MyApp (или откройте существующий SwiftPM-проект с Package.swift).",
+  "Получите сертификат/профиль для подписи: xtool auth (войдите Apple ID) или укажите готовые .p12/.mobileprovision в настройках.",
+  "Соберите .ipa: xtool build (первый запуск скачает iOS SDK — нужно место ~10 ГБ и интернет).",
+  "Подключите iPhone по USB, включите «Доверие этому компьютеру» и установите: xtool deploy (или перетащите .ipa в приложение).",
+  "На устройстве: Настройки → Основные → VPN и управление устройством → доверьте разработчику; запустите приложение."
+ ],
+ "es": "Xtool: a cross-platform Xcode replacement for building and deploying iOS apps",
+ "ef": [
+  "Xtool (xtool-org/xtool) is a free open-source (Swift) project positioned as a cross-platform Xcode replacement: it builds, signs and installs iOS apps (Swift/SwiftPM) on iPhone/iPad from Linux, Windows and macOS without a Mac.",
+  "Xtool builds with SwiftPM (Package.swift), uses SDKs from the Xcode toolchain (auto-downloaded) and its own signing/packaging/install tools (libimobiledevice/network, developer certificates/provisioning). Commands: xtool new, xtool build (.ipa), xtool deploy/install, xtool auth.",
+  "Xtool is free, runs on Windows (xtool.app.zip — GUI/CLI app) and Linux; building iOS apps needs an Apple Developer account (free or paid) and trusting the certificate on device. Useful for Swift developers without a Mac and for testing simple iOS utilities; the project is young — check SDK compatibility."
+ ],
+ "eg": [
+  "Download xtool.app.zip (1.26.0) from GitHub releases (xtool-org/xtool) and unpack/install the app.",
+  "Make sure Swift (Windows: the Swift toolchain from swift.org) and libimobiledevice/usbmuxd (for device install) are installed.",
+  "Create a project: xtool new MyApp (or open an existing SwiftPM project with Package.swift).",
+  "Get a signing certificate/profile: xtool auth (sign in with Apple ID) or point to .p12/.mobileprovision in settings.",
+  "Build the .ipa: xtool build (first run downloads the iOS SDK — ~10 GB disk and internet).",
+  "Connect an iPhone via USB, tap Trust This Computer, install: xtool deploy (or drag the .ipa into the app).",
+  "On device: Settings → General → VPN & Device Management → trust the developer; launch the app."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также Linux); macOS не требуется",
+  "bit": "x64",
+  "cpu": "4-ядерный 2 ГГц+",
+  "ram": "8 ГБ (рекомендуется 16 ГБ для сборки Swift)",
+  "disk": "15 ГБ свободного места (iOS SDK и Swift toolchain)",
+  "extra": "Swift toolchain для Windows (swift.org); аккаунт Apple Developer (бесплатный/платный); libimobiledevice/usbmuxd для установки на iPhone; интернет для загрузки SDK; iPhone по USB",
+  "cpuEn": "Quad-core 2 GHz+",
+  "ramEn": "8 GB (16 GB recommended for Swift builds)",
+  "diskEn": "15 GB free space (iOS SDK and Swift toolchain)",
+  "extraEn": "Swift toolchain for Windows (swift.org); Apple Developer account (free/paid); libimobiledevice/usbmuxd for device install; internet for SDK; USB iPhone"
+ },
+ "shot": {"action": "keep"}
+},
+"353": {
+ "s": "Seelen UI: настраиваемая рабочая среда Windows 10/11 (панель задач, лаунчер, виджеты, тайлинг)",
+ "f": [
+  "Seelen UI (eythaann/Seelen-UI) — бесплатная программа с открытым кодом (Rust, Tauri) для глубокой кастомизации рабочего стола Windows 10/11. Она заменяет/дополняет панель задач на настраиваемую (положение сверху/снизу, автоскрытие, прозрачность, иконки), добавляет лаунчер приложений, виджеты (погода, медиа, часы, батарея), систему рабочих пространств/виртуальных столов и тайлинг-менеджер окон (раскладка окон по сеткам/горячим клавишам).",
+  "Кастомизация задаётся темами и файлами конфигурации (YAML/JSON): цвета, шрифты, форма панели, виджеты, поведение окон, док-бар. Интерфейс можно настроить почти полностью под себя (как «i3/Hyprland-подобный» опыт в Windows), сохранив совместимость с системными треем/уведомлениями.",
+  "Seelen UI бесплатен (MIT), работает на Windows 10/11 x64 (Seelen.UI_2.9.0_x64-setup-fixed.exe; требует WebView2). Полезен пользователям, которые хотят современный рабочий стол с тайлингом и виджетами без сторонних док-баров; перед установкой создайте точку восстановления, а при проблемах используйте откат/удаление (программа меняет оболочку, но не системные файлы)."
+ ],
+ "g": [
+  "Создайте точку восстановления системы (программа заметно меняет оболочку рабочего стола).",
+  "Скачайте Seelen.UI_2.9.0_x64-setup-fixed.exe со страницы релизов GitHub (eythaann/Seelen-UI) и установите.",
+  "Запустите Seelen UI — панель задач/рабочий стол перестроится; значок приложения появится в трее.",
+  "Настройте внешний вид: правый клик по панели/трею → «Settings» (тема, положение панели, прозрачность, значки).",
+  "Включите тайлинг/рабочие пространства: настройки «Window Manager/Tiling» — задайте горячие клавиши и раскладку окон.",
+  "Добавьте виджеты: «Widgets» → выберите (погода, медиа, часы, батарея) и разместите на панели/рабочем столе.",
+  "Для тонкой настройки откройте папку конфигурации (%APPDATA%\\com.seelen.seelen-ui / themes) и отредактируйте YAML; при проблемах — Exit/Uninstall и восстановление точки."
+ ],
+ "es": "Seelen UI: customisable Windows 10/11 desktop environment (taskbar, launcher, widgets, tiling)",
+ "ef": [
+  "Seelen UI (eythaann/Seelen-UI) is a free open-source app (Rust, Tauri) for deep desktop customisation on Windows 10/11. It replaces/enhances the taskbar with a configurable one (top/bottom, auto-hide, transparency, icons), adds an app launcher, widgets (weather, media, clock, battery), workspaces/virtual desktops and a tiling window manager (grids/hotkeys).",
+  "Customisation uses themes and config files (YAML/JSON): colours, fonts, panel shape, widgets, window behaviour, dock. The UI is almost fully tunable (an i3/Hyprland-like experience on Windows) while keeping tray/notifications compatibility.",
+  "Seelen UI is free (MIT), runs on Windows 10/11 x64 (Seelen.UI_2.9.0_x64-setup-fixed.exe; needs WebView2). For users wanting a modern tiled desktop with widgets without extra docks; create a restore point first and uninstall/revert on issues."
+ ],
+ "eg": [
+  "Create a System Restore Point (it noticeably changes the desktop shell).",
+  "Download Seelen.UI_2.9.0_x64-setup-fixed.exe from GitHub releases (eythaann/Seelen-UI) and install it.",
+  "Launch Seelen UI — the taskbar/desktop rebuilds; the tray icon appears.",
+  "Customise: right-click the bar/tray → Settings (theme, bar position, transparency, icons).",
+  "Enable tiling/workspaces: Window Manager/Tiling settings — set hotkeys and layouts.",
+  "Add widgets: Widgets → pick (weather, media, clock, battery) and place them.",
+  "For fine tuning edit YAML in the config folder (%APPDATA%\\com.seelen.seelen-ui / themes); on issues Exit/Uninstall and restore the point."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (рекомендуется 512 МБ)",
+  "disk": "300 МБ свободного места",
+  "extra": "WebView2 Runtime (в Windows 11/установщике); права администратора для установки; точка восстановления перед установкой; интернет не требуется после установки",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (512 MB recommended)",
+  "diskEn": "300 MB free space",
+  "extraEn": "WebView2 Runtime (Win11/installer); admin rights for setup; restore point before install; no internet after install"
+ },
+ "shot": {"action": "keep"}
+},
+"354": {
+ "s": "OpenCodex: универсальный прокси для OpenAI Codex и Claude Code (любые LLM-провайдеры)",
+ "f": [
+  "OpenCodex (lidge-jun/opencodex) — бесплатный прокси-сервер с открытым кодом (TypeScript), который позволяет использовать OpenAI Codex CLI и Claude Code с любыми LLM-моделями: Claude, Gemini, Grok, DeepSeek, Ollama (локальные) и др. Он перехватывает/переводит API-запросы инструментов к выбранному провайдеру, обеспечивая совместимость форматов.",
+  "OpenCodex поднимает локальный прокси (OpenAI-совместимый endpoint), настраивается через конфигурацию/веб-интерфейс: провайдеры и API-ключи, маппинг моделей (например, заменить gpt-5 на вашу модель), логирование, учёт токенов/стоимости, переключение между провайдерами и повторные попытки. Устанавливается как приложение/сервис на Windows (MSI) или запускается из исходников (Node.js).",
+  "OpenCodex бесплатен (открытый код), работает на Windows 7–11 x64 (OpenCodex-2.100.37-windows-x64.msi), macOS/Linux. Полезен разработчикам, которые хотят пользоваться Codex/Claude Code без привязки к одному вендору, экономить на подписках или подключать локальные модели через Ollama; требует API-ключей выбранных провайдеров и интернета (или локальной сети)."
+ ],
+ "g": [
+  "Скачайте OpenCodex-2.100.37-windows-x64.msi со страницы релизов GitHub (lidge-jun/opencodex) и установите.",
+  "Запустите OpenCodex; откроется локальный веб-интерфейс/мастер настройки (адрес и порт указаны в консоли/настройках, обычно 127.0.0.1:ПОРТ).",
+  "Добавьте провайдеров и ключи: OpenAI/Anthropic/Gemini/Grok/DeepSeek/Ollama — в разделе «Providers/API Keys».",
+  "Настройте маппинг моделей: например, запросы Codex к GPT-модели → ваша модель; укажите базовый URL для Ollama (http://localhost:11434/v1).",
+  "В Codex CLI / Claude Code укажите OpenCodex как base URL (переменные OPENAI_BASE_URL/ANTHROPIC_BASE_URL или настройки инструмента) и ключ из OpenCodex.",
+  "Проверьте запрос: выполните тестовую команду агента — в логе OpenCodex должен появиться запрос и ответ провайдера.",
+  "Включите авто-запуск/службу (если нужно) и следите за учётом токенов/стоимости в дашборде."
+ ],
+ "es": "OpenCodex: universal provider proxy for OpenAI Codex and Claude Code (any LLM provider)",
+ "ef": [
+  "OpenCodex (lidge-jun/opencodex) is a free open-source proxy server (TypeScript) letting OpenAI Codex CLI and Claude Code work with any LLM model: Claude, Gemini, Grok, DeepSeek, Ollama (local) and more. It intercepts/translates the tools' API requests to the chosen provider for format compatibility.",
+  "OpenCodex exposes a local proxy (OpenAI-compatible endpoint) configured via config/web UI: providers and API keys, model mapping (e.g. map gpt-5 to your model), logging, token/cost accounting, provider switching and retries. Installs as a Windows app (MSI) or runs from source (Node.js).",
+  "OpenCodex is free, runs on Windows 7–11 x64 (OpenCodex-2.100.37-windows-x64.msi), macOS/Linux. For developers who want Codex/Claude Code without vendor lock-in, cheaper subscriptions or local Ollama models; needs API keys and internet (or LAN)."
+ ],
+ "eg": [
+  "Download OpenCodex-2.100.37-windows-x64.msi from GitHub releases (lidge-jun/opencodex) and install it.",
+  "Launch OpenCodex; a local web UI/setup wizard opens (address/port shown in console/settings, usually 127.0.0.1:PORT).",
+  "Add providers and keys: OpenAI/Anthropic/Gemini/Grok/DeepSeek/Ollama in Providers/API Keys.",
+  "Set model mapping: e.g. Codex GPT requests → your model; Ollama base URL http://localhost:11434/v1.",
+  "Point Codex CLI / Claude Code to OpenCodex as base URL (OPENAI_BASE_URL/ANTHROPIC_BASE_URL or tool settings) with an OpenCodex key.",
+  "Test a request: run an agent command — the OpenCodex log should show the provider request/response.",
+  "Enable autostart/service if needed and watch token/cost usage in the dashboard."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11 (также macOS/Linux)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (рекомендуется 512 МБ)",
+  "disk": "250 МБ свободного места",
+  "extra": "API-ключи выбранных LLM-провайдеров; интернет или локальный Ollama; права администратора для MSI; для сборки из исходников — Node.js",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (512 MB recommended)",
+  "diskEn": "250 MB free space",
+  "extraEn": "API keys for chosen LLM providers; internet or local Ollama; admin rights for MSI; Node.js for source builds"
+ },
+ "shot": {"action": "keep"}
+},
+"355": {
+ "s": "Hydra Launcher: открытая игровая платформа для управления библиотекой игр",
+ "f": [
+  "Hydra (hydralauncher/hydra) — бесплатный игровой лаунчер с открытым кодом (Rust/TypeScript) для Windows/Linux/macOS. Он собирает игры из разных источников в единую библиотеку: каталог/магазины, Steam-библиотека (импорт), торренты (встроенный загрузчик), установленные игры на диске — с обложками, описаниями и метаданными.",
+  "Hydra умеет: искать и скачивать игры, следить за загрузками, управлять установкой/запуском (эмуляция/распаковка), импортировать библиотеку Steam, синхронизировать прогресс/облако (Hydra Cloud, опционально), отображать время в играх, друзей/чаты и новости, применяться переводы/моды через плагины. Интерфейс современный, с тёмной темой.",
+  "Hydra бесплатен (открытый код), работает на Windows 10/11 x64 (hydralauncher-4.4.3-setup.exe), Linux и macOS. Полезен как альтернативный лаунчер для централизованной библиотеки и загрузок; соблюдайте авторские права: скачивайте игры только легальными способами/из разрешённых источников, а облачные/сетевые функции требуют аккаунта и интернета."
+ ],
+ "g": [
+  "Скачайте hydralauncher-4.4.3-setup.exe со страницы релизов GitHub (hydralauncher/hydra) и установите.",
+  "Запустите Hydra; при желании войдите в аккаунт Hydra (для облачной синхронизации/друзей) или используйте локально.",
+  "Импортируйте существующие игры: «Library → Add/Import» → выберите папку с установленными играми или библиотеку Steam.",
+  "Найдите игру в каталоге/поиске (или добавьте источник-загрузку), нажмите «Download» — Hydra покажет прогресс и по завершении предложит установку.",
+  "Настройте папку установки/загрузок в «Settings → Downloads/Storage».",
+  "Запускайте игры из библиотеки кнопкой «Play»; для неподдерживаемых игр укажите исполняемый файл вручную (Add game → exe).",
+  "Включите/отключите телеметрию и облако в настройках; проверяйте обновления (Settings → About/Updates)."
+ ],
+ "es": "Hydra Launcher: an open-source gaming platform to manage your game library",
+ "ef": [
+  "Hydra (hydralauncher/hydra) is a free open-source game launcher (Rust/TypeScript) for Windows/Linux/macOS. It unifies games from different sources into one library: catalog/stores, Steam library import, torrents (built-in downloader), installed games on disk — with covers, descriptions and metadata.",
+  "Hydra can search and download games, track downloads, manage installation/launch, import the Steam library, optionally sync via Hydra Cloud, track playtime, friends/chat, news and apply translations/mods via plugins. Modern UI with a dark theme.",
+  "Hydra is free, runs on Windows 10/11 x64 (hydralauncher-4.4.3-setup.exe), Linux and macOS. Useful as an alternative launcher for a centralised library and downloads; respect copyright: download games only through legal/allowed sources; cloud/network features need an account and internet."
+ ],
+ "eg": [
+  "Download hydralauncher-4.4.3-setup.exe from GitHub releases (hydralauncher/hydra) and install it.",
+  "Launch Hydra and optionally sign in to Hydra (cloud sync/friends) or use it locally.",
+  "Import existing games: Library → Add/Import → pick installed games folder or the Steam library.",
+  "Find a game in the catalog/search (or add a download source), press Download — Hydra shows progress and offers installation.",
+  "Set install/download folders in Settings → Downloads/Storage.",
+  "Launch games from the library with Play; for unsupported games point to the exe manually (Add game → exe).",
+  "Toggle telemetry/cloud in settings; check updates in Settings → About/Updates."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также Linux/macOS)",
+  "bit": "x64",
+  "cpu": "4-ядерный 2 ГГц+ (для распаковки/установки игр)",
+  "ram": "4 ГБ (рекомендуется 8 ГБ)",
+  "disk": "500 МБ свободного места + место под игры",
+  "extra": "Интернет; аккаунт Hydra (опционально, для облака/друзей); права администратора для установки; WebView2 (в комплекте); соблюдайте авторские права",
+  "cpuEn": "Quad-core 2 GHz+ (for game extraction/install)",
+  "ramEn": "4 GB (8 GB recommended)",
+  "diskEn": "500 MB free space + space for games",
+  "extraEn": "Internet; Hydra account (optional, for cloud/friends); admin rights for setup; WebView2 (bundled); respect copyright"
+ },
+ "shot": {"action": "keep"}
+},
+"356": {
+ "s": "Mailspring: современный почтовый клиент с открытым кодом (Pro — доп. функции)",
+ "f": [
+  "Mailspring (Foundry376/Mailspring) — бесплатный почтовый клиент для Windows/macOS/Linux (исходный код открыт, часть функций — в платной Pro-подписке). Он поддерживает IMAP/SMTP и популярные сервисы (Gmail, Outlook/Office 365, iCloud, Yahoo и др.), объединяет несколько почтовых ящиков в одном окне, а также предоставляет быстрый поиск, потоки писем, отложенную отправку, шаблоны/сниппеты, отслеживание прочтения (Pro), перевод и единый список «Напоминания». ",
+  "Интерфейс на Electron с современным дизайном: темы, тёмный режим, разделение на почту/календарь (через плагины), подписи, правила фильтрации, массовые действия, быстрые ответы, вложения с предпросмотром, интеграция с Google Calendar/Outlook (по аккаунту), а также скорость работы (локальный кэш писем — мгновенный поиск).",
+  "Mailspring бесплатен (GPL-3.0, Pro по подписке), работает на Windows 7–11 x64 (MailspringSetup.exe — ≈290 МБ), macOS, Linux. Полезен для работы с рабочей и личной почтой в одном приложении без «тяжёлого» Outlook; настройка IMAP/SMTP (например, Яндекс.Почта/Mail.ru/Gmail) занимает пару минут, а для авторизации на Gmail/Outlook нужен вход через браузер/OAuth."
+ ],
+ "g": [
+  "Скачайте MailspringSetup.exe со страницы релизов GitHub (Foundry376/Mailspring) или с getmailspring.com и установите.",
+  "Запустите Mailspring и добавьте аккаунт: «Add Account» → выберите провайдера (Gmail/Outlook/iCloud/Yahoo) или «IMAP/SMTP».",
+  "Для Gmail/Outlook откроется браузер — войдите и разрешите доступ; для IMAP/SMTP вручную введите сервер (imap.server.com:993/SSL, smtp.server.com:465/SSL), логин и пароль приложения (для Gmail с 2FA — пароль приложения).",
+  "При желании войдите в аккаунт Mailspring (для синхронизации настроек); иначе используйте локальный режим.",
+  "Настройте папки/подписи: «Preferences → Signatures/Account»; включите уведомления (уведомления Windows).",
+  "Проверьте почту: нажмите «Sync»; настройте поиск (Ctrl+F) и шаблоны (Preferences → Templates).",
+  "Для календаря/доп. функций установите плагин или оформите Pro (Settings → Pro); при проблемах с входом проверьте пароль приложения и разрешение «менее защищённые приложения»/OAuth."
+ ],
+ "es": "Mailspring: a modern open-source email client (Pro adds extra features)",
+ "ef": [
+  "Mailspring (Foundry376/Mailspring) is an email client for Windows/macOS/Linux (open source; some features are in a paid Pro plan). It supports IMAP/SMTP and popular services (Gmail, Outlook/Office 365, iCloud, Yahoo etc.), unifies multiple mailboxes, offers fast search, threads, send later, templates/snippets, read receipts (Pro), translation and a unified Reminders list.",
+  "An Electron UI with modern design: themes, dark mode, plugins, signatures, rules, bulk actions, quick replies, attachment preview, Google Calendar/Outlook integration and fast local search (cached mail).",
+  "Mailspring is free (GPL-3.0, Pro subscription), runs on Windows 7–11 x64 (MailspringSetup.exe ~290 MB), macOS, Linux. Useful for work and personal mail in one app without heavy Outlook; IMAP/SMTP setup takes a couple of minutes, Gmail/Outlook sign-in goes via browser/OAuth."
+ ],
+ "eg": [
+  "Download MailspringSetup.exe from GitHub releases (Foundry376/Mailspring) or getmailspring.com and install it.",
+  "Launch Mailspring and add an account: Add Account → pick the provider (Gmail/Outlook/iCloud/Yahoo) or IMAP/SMTP.",
+  "Gmail/Outlook open a browser — sign in and allow access; for IMAP/SMTP enter server (imap.server.com:993/SSL, smtp.server.com:465/SSL), login and app password (Gmail with 2FA needs an app password).",
+  "Optionally sign in to Mailspring (settings sync) or stay local.",
+  "Configure signatures: Preferences → Signatures/Account; enable Windows notifications.",
+  "Check mail: press Sync; use search (Ctrl+F) and templates (Preferences → Templates).",
+  "Install a plugin or Pro for calendar/extras (Settings → Pro); on login issues verify the app password/OAuth."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11 (также macOS/Linux)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "1 ГБ (рекомендуется 2 ГБ)",
+  "disk": "500 МБ свободного места + кэш писем",
+  "extra": "Electron встроен; интернет и доступ к IMAP/SMTP-серверу (993/465/587); пароль приложения для Gmail с 2FA; права администратора для установки",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "1 GB (2 GB recommended)",
+  "diskEn": "500 MB free space + mail cache",
+  "extraEn": "Electron bundled; internet and IMAP/SMTP access (993/465/587); app password for Gmail with 2FA; admin rights for setup"
+ },
+ "shot": {"action": "keep"}
+},
+"357": {
+ "s": "Netch: игровой прокси-клиент с режимами по процессам и глобальным туннелированием",
+ "f": [
+  "Netch (netchx/netch) — бесплатный прокси-клиент с открытым кодом для Windows (в стиле Netch/SSTap/Proxifier), предназначенный для игр и приложений: он умеет направлять трафик через прокси/Socks5/Shadowsocks/V2Ray/Xray/Trojan и другие ядра по режимам — по-process (указанные игры/приложения), глобально (весь трафик), по IP-подсетям или только UDP/TCP.",
+  "Netch управляет списком серверов/подписок (Shadowsocks/V2Ray/Xray и др.), режимами (ProcessMode, TUN/TAP-адаптер через WinTUN/sysproxy), правилами маршрутизации и списком игр (Steam, Epic, Battle.net и др.) с готовыми профилями. Он умеет запускать игру под выбранным режимом, переключать прокси на лету, показывать статистику соединений и работать с правами администратора для сетевых адаптеров.",
+  "Netch бесплатен (GPL-3.0), работает на Windows 7–11 x64 (Netch-2.2.0-winui-x64-framework-dependent.7z — требует .NET Desktop Runtime/Windows App SDK; есть и другие сборки). Используйте легальные серверы/подписки и соблюдайте законодательство. Полезен геймерам для ускорения/снижения пинга через прокси и разделения трафика (игровой — через прокси, остальное напрямую); требует драйвер WinTUN/TAP (в комплекте) и прав администратора."
+ ],
+ "g": [
+  "Установите .NET Desktop Runtime (8) и Windows App Runtime, если требуется (для winui-сборки).",
+  "Скачайте Netch-2.2.0-winui-x64-framework-dependent.7z со страницы релизов GitHub (netchx/netch) и распакуйте в папку (например, C:\\Tools\\Netch).",
+  "Запустите Netch.exe от имени администратора (нужно для сетевого адаптера/режимов перехвата).",
+  "Добавьте сервер: «Сервер → Добавить» (тип: Shadowsocks/Socks5/V2Ray/Xray и параметры) или импортируйте подписку (Сервер → Подписка).",
+  "Выберите режим: «Режим → ProcessMode» (трафик только указанных процессов) или «Global» (весь трафик); для игр можно выбрать «Game Mode» (по процессам).",
+  "В «Профиль/Быстрый запуск» выберите игру (Steam/Epic/...) или .exe — Netch запустит её через выбранный прокси.",
+  "Нажмите «Старт» и проверьте соединение (статус/статистика внизу); для проверки пинга запустите игру. Остановите — кнопка «Стоп»."
+ ],
+ "es": "Netch: gaming proxy client with per-process modes and global tunnelling",
+ "ef": [
+  "Netch (netchx/netch) is a free open-source proxy client for Windows (in the SSTap/Proxifier style) aimed at games and apps: it routes traffic through proxy/Socks5/Shadowsocks/V2Ray/Xray/Trojan cores in modes — per-process (chosen games/apps), global (all traffic), by IP subnets or UDP/TCP only.",
+  "Netch manages servers/subscriptions (Shadowsocks/V2Ray/Xray etc.), modes (ProcessMode, TUN/TAP via WinTUN/sysproxy), routing rules and a game list (Steam, Epic, Battle.net...) with ready profiles. It can launch a game under a chosen mode, switch proxies live, show connection stats and needs admin rights for network adapters.",
+  "Netch is free (GPL-3.0), runs on Windows 7–11 x64 (Netch-2.2.0-winui-x64-framework-dependent.7z needs .NET Desktop Runtime/Windows App SDK). Use legal servers/subscriptions; obey laws. Handy for gamers to lower ping via a proxy and split traffic; needs WinTUN/TAP (bundled) and admin rights."
+ ],
+ "eg": [
+  "Install .NET Desktop Runtime (8) and Windows App Runtime if required (WinUI build).",
+  "Download Netch-2.2.0-winui-x64-framework-dependent.7z from GitHub releases (netchx/netch) and unpack it (e.g. C:\\Tools\\Netch).",
+  "Run Netch.exe as administrator (needed for the network adapter/modes).",
+  "Add a server: Server → Add (Shadowsocks/Socks5/V2Ray/Xray type and parameters) or import a subscription.",
+  "Pick a mode: ProcessMode (only listed processes) or Global (all traffic); for games choose Game Mode (per process).",
+  "In Profile/Quick Start pick a game (Steam/Epic...) or .exe — Netch starts it through the proxy.",
+  "Press Start and check the status; launch the game to test ping; Stop to finish."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ",
+  "disk": "150 МБ свободного места",
+  "extra": ".NET Desktop Runtime 8 / Windows App SDK (для winui-сборки); драйвер WinTUN/TAP (в комплекте); права администратора; валидные серверы/подписки; соблюдайте законодательство",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB",
+  "diskEn": "150 MB free space",
+  "extraEn": ".NET Desktop Runtime 8 / Windows App SDK (WinUI build); WinTUN/TAP driver (bundled); admin rights; valid servers/subscriptions; obey the law"
+ },
+ "shot": {"action": "keep"}
+},
+"358": {
+ "s": "TailRemote: сверхлёгкий удалённый рабочий стол поверх Tailscale и локальной сети",
+ "f": [
+  "TailRemote (LewisOrton/tailremote) — бесплатная программа с открытым кодом (C, ≈0.5 МБ) для удалённого доступа к рабочему столу Windows с минимальной задержкой. Она работает поверх вашей частной сети Tailscale (или в локальной сети) и не требует настройки портов/проброса NAT: подключение идёт по адресу 100.x.y.z или локальному IP.",
+  "Утилита состоит из лёгкого сервера (на удаляемом ПК) и клиента/вьюера: передаёт экран (сжатие/кодирование), ввод мыши/клавиатуры, буфер обмена, поддерживает несколько мониторов, настройки качества/масштаба и минимальные системные требования. В отличие от RDP/TeamViewer, TailRemote не использует посредников и облачные серверы — только ваша сеть Tailscale.",
+  "TailRemote бесплатен (открытый код), работает на Windows 7–11 x64/x86 (TailRemote-2.5.1-windows-x64-setup.exe). Полезен для техподдержки/мастерской: быстрый доступ к ПК клиента/стенда с низкой задержкой, когда Tailscale уже настроен, а также для управления домашним ПК извне. Требует установленного Tailscale (для удалённого доступа) и разрешений на экран/ввод; для локальной сети Tailscale не обязателен."
+ ],
+ "g": [
+  "Установите Tailscale на оба ПК (удаляемый и ваш) и войдите в один аккаунт (Tailnet); проверьте связь ping 100.x.y.z.",
+  "На удаляемом ПК скачайте TailRemote-2.5.1-windows-x64-setup.exe со страницы релизов GitHub (LewisOrton/tailremote) и установите.",
+  "Запустите TailRemote в режиме «Host/Server» (принимать подключения); при первом запуске разрешите брандмауэру доступ в частную сеть Tailscale.",
+  "На вашем ПК установите TailRemote (клиент) и введите адрес хоста: его Tailscale-имя (например, pc.tailnet.ts.net) или IP 100.x.y.z и порт.",
+  "Подключитесь — откроется окно удалённого рабочего стола; настройте качество/масштаб/мониторы в меню.",
+  "Проверьте ввод (мышь/клавиатура) и буфер обмена; для локальной сети укажите локальный IP хоста без Tailscale.",
+  "Для автозапуска добавьте TailRemote в автозагрузку/службу; не открывайте порт в интернет напрямую — доступ только через Tailscale/LAN."
+ ],
+ "es": "TailRemote: ultra-light remote desktop over Tailscale and LAN",
+ "ef": [
+  "TailRemote (LewisOrton/tailremote) is a free open-source remote desktop app (C, ~0.5 MB) for low-latency access to a Windows desktop. It runs over your private Tailscale network (or LAN) and needs no port forwarding/NAT setup: connect via the 100.x.y.z address or a local IP.",
+  "It consists of a tiny host (on the remote PC) and a viewer: transmits the screen (compression/codec), mouse/keyboard input, clipboard, supports multiple monitors, quality/scale settings and minimal system requirements. No cloud relays — only your Tailscale network.",
+  "TailRemote is free (open source), runs on Windows 7–11 x64/x86 (TailRemote-2.5.1-windows-x64-setup.exe). Useful for support/workshops: fast access to a client's PC/bench when Tailscale is already set up, and home PC control from outside. Needs Tailscale installed for remote access and screen/input permissions."
+ ],
+ "eg": [
+  "Install Tailscale on both PCs (remote and yours), sign in to the same account (Tailnet) and test ping 100.x.y.z.",
+  "On the remote PC download TailRemote-2.5.1-windows-x64-setup.exe from GitHub releases (LewisOrton/tailremote) and install it.",
+  "Run TailRemote in Host/Server mode (accept connections); allow it in Windows Firewall for the private Tailscale network.",
+  "On your PC install TailRemote (client) and enter the host address: its Tailscale name (pc.tailnet.ts.net) or IP 100.x.y.z and port.",
+  "Connect — the remote desktop window opens; tune quality/scale/monitors in the menu.",
+  "Check input (mouse/keyboard) and clipboard; for LAN use the host's local IP without Tailscale.",
+  "Add TailRemote to startup/service for autostart; never expose the port to the internet — Tailscale/LAN only."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ",
+  "disk": "5 МБ свободного места",
+  "extra": "Tailscale (для доступа через интернет) или локальная сеть; права администратора для установки; разрешения брандмауэра (Private); доступ к экрану/вводу на хосте",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB",
+  "diskEn": "5 MB free space",
+  "extraEn": "Tailscale (for internet access) or LAN; admin rights for setup; firewall permissions (Private); screen/input access on the host"
+ },
+ "shot": {"action": "keep"}
+},
+"359": {
+ "s": "Lantern: прокси-клиент для обхода интернет-цензуры с бесплатным трафиком",
+ "f": [
+  "Lantern (getlantern/lantern) — бесплатный прокси-клиент с открытым кодом для обхода интернет-блокировок. Он использует сеть пиров/серверов Lantern (peer-to-peer + облачные прокси), автоматически подбирает работающий маршрут и направляет трафик браузера/приложений через локальный прокси (HTTP/SOCKS, режим системного прокси), а также поддерживает включение/выключение по кнопке.",
+  "Приложение простое: кнопка On/Off, выбор режима (проксировать весь трафик или только определённые приложения/браузер), список маршрутов/стран, статистика использования. Основной режим — локальный прокси (HTTP/SOCKS), который включается системным прокси или настройками приложений. Есть бесплатный лимит трафика (для базового просмотра сайтов), платные тарифы для больших объёмов.",
+  "Lantern бесплатен (открытый код, GPL-3.0 — см. репозиторий), работает на Windows 7–11 x64 (lantern-installer.exe), macOS, Linux, Android. Используйте в соответствии с законодательством вашей страны. Полезен как простой «однокнопочный» способ открыть заблокированные новостные/справочные сайты и документацию, когда VPN недоступен; для постоянной работы/больших объёмов лучше подходят собственные прокси/VPN."
+ ],
+ "g": [
+  "Скачайте lantern-installer.exe со страницы релизов GitHub (getlantern/lantern) или с getlantern.org и установите.",
+  "Запустите Lantern — приложение появится в трее и откроет окно с кнопкой включения.",
+  "Нажмите кнопку «On/Включить» — Lantern поднимет локальный прокси (обычно 127.0.0.1:порт) и включит системный прокси (если выбрано).",
+  "Проверьте: откройте заблокированный сайт в браузере (системный прокси должен перенаправить трафик).",
+  "Если сайт не открывается — выберите другой маршрут/регион в настройках (Settings → Routes/Proxy) или нажмите «Refresh».",
+  "Для отдельных приложений настройте прокси вручную: HTTP/SOCKS5 → 127.0.0.1 и порт из настроек Lantern (см. «Proxy settings»).",
+  "Следите за лимитом трафика (в окне/аккаунте); для большого объёма оформите подписку или используйте другой инструмент. Выключение — кнопка Off."
+ ],
+ "es": "Lantern: a proxy client for bypassing internet censorship with free traffic",
+ "ef": [
+  "Lantern (getlantern/lantern) is a free open-source proxy client for bypassing internet blocks. It uses the Lantern peer/server network (P2P + cloud proxies), picks a working route automatically and sends browser/app traffic through a local proxy (HTTP/SOCKS, system proxy mode) with a simple on/off button.",
+  "The app is simple: On/Off, route/region selection, usage stats and settings. There is a free traffic allowance for basic browsing and paid plans for larger volumes.",
+  "Lantern is free, runs on Windows 7–11 x64 (lantern-installer.exe), macOS, Linux, Android. Use in line with your country's laws. Handy as a one-click way to open blocked news/reference sites and docs when a VPN is unavailable; for permanent/heavy use prefer your own proxy/VPN."
+ ],
+ "eg": [
+  "Download lantern-installer.exe from GitHub releases (getlantern/lantern) or getlantern.org and install it.",
+  "Launch Lantern — it appears in the tray and opens a window with the on/off button.",
+  "Press On — Lantern starts a local proxy (usually 127.0.0.1:PORT) and enables the system proxy if selected.",
+  "Test: open a blocked site in the browser (the system proxy routes it).",
+  "If it does not load, pick another route/region in Settings → Routes/Proxy or press Refresh.",
+  "For individual apps set the proxy manually: HTTP/SOCKS5 → 127.0.0.1 and the port from Proxy settings.",
+  "Watch the traffic allowance (window/account); for heavy use subscribe or use another tool. Press Off to stop."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11 (также macOS/Linux/Android)",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "128 МБ",
+  "disk": "150 МБ свободного места",
+  "extra": "Интернет; права администратора для установки; аккаунт Lantern (опционально, для тарифа); соблюдайте законодательство",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "128 MB",
+  "diskEn": "150 MB free space",
+  "extraEn": "Internet; admin rights for setup; Lantern account (optional, for plans); obey the law"
+ },
+ "shot": {"action": "keep"}
+},
+"360": {
+ "s": "OpenIDEA: IDE нового поколения с параллельным запуском ИИ-агентов и отладчиком",
+ "f": [
+  "OpenIDEA (l0ng-ai/openidea) — бесплатная среда разработки с открытым кодом (Rust + TypeScript) с акцентом на работу с ИИ-агентами: рабочее пространство для запуска кодирующих агентов параллельно, умный анализ кода, отладчик, встроенные инструменты Git, менеджер БД, HTTP-клиент и поддержка 60+ языков программирования.",
+  "IDE объединяет редактор кода (подсветка, автодополнение, навигация), агентные задачи (промпты, запуск/контроль нескольких агентов, результаты/диффы), терминал, поиск по проекту, расширения и настройки темы. Цель — уменьшить переключения между инструментами: код, задачи агента, БД и тестирование API в одном окне.",
+  "OpenIDEA бесплатен (открытый код, лицензия в репозитории), работает на Windows 10/11 x64 (OpenIDEA_0.1.63_x64-setup.exe), macOS/Linux. Проект ранний (версия 0.1.x) — подходит для экспериментов с агентной разработкой и как лёгкая альтернатива тяжёлым IDE; для агентов требуются API-ключи выбранных LLM-провайдеров и интернет."
+ ],
+ "g": [
+  "Скачайте OpenIDEA_0.1.63_x64-setup.exe со страницы релизов GitHub (l0ng-ai/openidea) и установите.",
+  "Запустите OpenIDEA; при первом старте примите настройки (тема, клавиатурная схема).",
+  "Откройте папку проекта: «File → Open Folder» (Ctrl+O) — выберите репозиторий.",
+  "Настройте LLM-провайдера/агента: в разделе ИИ-настроек введите API-ключ (OpenAI/Anthropic/локальный) и выберите модель.",
+  "Откройте панель агента, опишите задачу и запустите; при необходимости добавьте второй агент на другую задачу/файл.",
+  "Проверьте диффы и код в редакторе, запустите отладчик/терминал, протестируйте API через встроенный HTTP-клиент.",
+  "Для БД откройте менеджер подключений (PostgreSQL/MySQL/SQLite) и проверьте данные; сохраняйте настройки в рабочем пространстве."
+ ],
+ "es": "OpenIDEA: next-gen IDE with parallel AI agents, debugger and code intelligence",
+ "ef": [
+  "OpenIDEA (l0ng-ai/openidea) is a free open-source IDE (Rust + TypeScript) focused on AI agents: a workspace to run coding agents in parallel, code intelligence, a debugger, built-in Git, a DB manager, an HTTP client and 60+ languages.",
+  "It combines a code editor (highlighting, autocomplete, navigation), agent tasks (prompts, running/controlling several agents, results/diffs), a terminal, project search, extensions and themes — reducing tool switching: code, agent tasks, DB and API testing in one window.",
+  "OpenIDEA is free (open source), runs on Windows 10/11 x64 (OpenIDEA_0.1.63_x64-setup.exe), macOS/Linux. Early project (0.1.x) — good for agent-driven development experiments and as a light alternative to heavy IDEs; agents need API keys for chosen LLM providers and internet."
+ ],
+ "eg": [
+  "Download OpenIDEA_0.1.63_x64-setup.exe from GitHub releases (l0ng-ai/openidea) and install it.",
+  "Launch OpenIDEA; accept the initial settings (theme, keymap).",
+  "Open a project folder: File → Open Folder (Ctrl+O).",
+  "Configure the LLM provider/agent: enter the API key (OpenAI/Anthropic/local) and pick a model in AI settings.",
+  "Open the agent panel, describe the task and run it; add a second agent for another task/file if needed.",
+  "Review diffs and code, use the debugger/terminal and test APIs with the built-in HTTP client.",
+  "For databases open the connection manager (PostgreSQL/MySQL/SQLite) and check data; keep workspaces saved."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также macOS/Linux)",
+  "bit": "x64",
+  "cpu": "4-ядерный 2 ГГц и выше",
+  "ram": "8 ГБ (рекомендуется 16 ГБ при нескольких агентах)",
+  "disk": "500 МБ свободного места",
+  "extra": "Node.js/Rust/toolchains для ваших языков (опционально); API-ключи LLM для агентов; интернет; права администратора для установки",
+  "cpuEn": "Quad-core 2 GHz or faster",
+  "ramEn": "8 GB (16 GB recommended with several agents)",
+  "diskEn": "500 MB free space",
+  "extraEn": "Node.js/Rust/toolchains for your languages (optional); LLM API keys for agents; internet; admin rights for setup"
+ },
+ "shot": {"action": "keep"}
+},
+"361": {
+ "s": "Magpie: масштабирование игр и видео в реальном времени с помощью ML-апскейла",
+ "f": [
+  "Magpie (Blinue/Magpie) — бесплатная утилита с открытым кодом для Windows, которая масштабирует окно игры/видео в реальном времени: из низкого разрешения (например, 720p) делает полноэкранное (1080p/1440p/4K) с помощью алгоритмов апскейлинга, включая нейросетевые (FSR, Anime4K, веса моделей ONNX), с сохранением резкости без «мыла».",
+  "Magpie захватывает окно игры/приложения (Direct3D/окно), применяет выбранный алгоритм (Lanczos, FSR, Anime4K, CASA, RAVU, модельные ONNX-сети), выводит в полноэкранном окне/на весь экран и поддерживает горячие клавиши (Win+Shift+A — масштабировать активное окно), профили под игры, ограничение FPS, захват курсора, а также режим запуска игр через конфиги.",
+  "Magpie бесплатен (GPL-3.0 — открытый код), работает на Windows 10 (2004+) / 11 x64 (Magpie-v0.13.0-x64.zip, портативный), требуется GPU с Direct3D 11 (NVIDIA/AMD/Intel); для ONNX-моделей рекомендуется видеокарта с поддержкой DirectML. Полезен в ретро-играх и старых приложениях с фиксированным низким разрешением: делает картинку чёткой на современных мониторах; на слабых GPU выбирайте лёгкие алгоритмы."
+ ],
+ "g": [
+  "Скачайте Magpie-v0.13.0-x64.zip со страницы релизов GitHub (Blinue/Magpie) и распакуйте в папку (например, C:\\Tools\\Magpie).",
+  "Запустите Magpie.exe (для игр с правами администратора — запускайте от администратора).",
+  "Запустите игру/приложение в оконном или полноэкранном режиме; активируйте окно.",
+  "Нажмите горячую клавишу Win+Shift+A (или выберите окно в Magpie → Scale) — окно масштабируется на весь экран.",
+  "Выберите алгоритм/профиль: правый клик по значку в трее → «Scaling Mode/Profile» (FSR/Anime4K/Lanczos); для игр создайте профиль (процесс .exe → режим).",
+  "Настройте параметры: «Settings → Scaling/Graphics» — адаптер GPU, Capturing, FPS-лимит, полноэкранный вывод.",
+  "Выйти из масштабирования: Win+Shift+A повторно или Esc; при артефактах смените алгоритм/GPU-адаптер."
+ ],
+ "es": "Magpie: real-time game and video upscaling with ML upscalers",
+ "ef": [
+  "Magpie (Blinue/Magpie) is a free open-source Windows tool that upscales a game/video window in real time: from 720p to 1080p/1440p/4K using upscaling algorithms including neural (FSR, Anime4K, ONNX models) for a sharp, non-blurry image.",
+  "Magpie captures the game/app window (Direct3D/window), applies the chosen algorithm (Lanczos, FSR, Anime4K, CASA, RAVU, ONNX nets), outputs fullscreen and supports hotkeys (Win+Shift+A), per-game profiles, FPS limits, cursor capture and game launch configs.",
+  "Magpie is free (open source), runs on Windows 10 (2004+)/11 x64 (Magpie-v0.13.0-x64.zip, portable); needs a Direct3D 11 GPU (NVIDIA/AMD/Intel); DirectML for ONNX models. Useful for retro games and fixed low-res apps: sharpens the picture on modern monitors; pick light algorithms on weak GPUs."
+ ],
+ "eg": [
+  "Download Magpie-v0.13.0-x64.zip from GitHub releases (Blinue/Magpie) and unpack it (e.g. C:\\Tools\\Magpie).",
+  "Run Magpie.exe (as administrator for protected games).",
+  "Start the game/app and make its window active.",
+  "Press Win+Shift+A (or pick the window in Magpie → Scale) — it upscales to fullscreen.",
+  "Choose algorithm/profile: right-click the tray icon → Scaling Mode/Profile (FSR/Anime4K/Lanczos); create a per-exe profile for games.",
+  "Tune Settings → Scaling/Graphics: GPU adapter, capture, FPS limit, fullscreen output.",
+  "Leave scaling with Win+Shift+A again or Esc; on artefacts switch algorithm/GPU adapter."
+ ],
+ "spec": {
+  "os": "Windows 10 (2004+) / Windows 11",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "512 МБ (рекомендуется 1 ГБ)",
+  "disk": "200 МБ свободного места (модели ONNX — до 1 ГБ)",
+  "extra": "GPU с Direct3D 11 (NVIDIA/AMD/Intel); DirectML для ONNX-моделей; Visual C++ 2022 (в комплекте); права администратора для игр с защитой; портативная сборка",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "512 MB (1 GB recommended)",
+  "diskEn": "200 MB free space (ONNX models up to 1 GB)",
+  "extraEn": "Direct3D 11 GPU (NVIDIA/AMD/Intel); DirectML for ONNX models; VC++ 2022 (bundled); admin rights for protected games; portable build"
+ },
+ "shot": {"action": "keep"}
+},
+"362": {
+ "s": "Karing: универсальный прокси-клиент с ядрами Clash/sing-box и простым интерфейсом",
+ "f": [
+  "Karing (KaringX/karing) — бесплатный кроссплатформенный прокси-клиент с открытым кодом (Flutter), построенный на ядрах Clash.Meta/Mihomo и sing-box. Он импортирует подписки (base64/v2ray-ссылки, Clash YAML), создаёт конфигурацию из ссылок, поддерживает протоколы VLESS/VMess/Trojan/Shadowsocks/Hysteria2/TUIC/WireGuard и маршрутизацию по правилам.",
+  "Приложение ориентировано на простоту: один экран подключения, автоматический выбор быстрого узла, задержки/тесты, режимы TUN (перехват всего трафика) и системного прокси, тёмная тема, несколько профилей, а также работа на Windows, Android, iOS, macOS и Linux. Есть встроенные правила обхода для локальных/китайских сервисов (geosite/geoip), можно включать свои.",
+  "Karing бесплатен (GPL-3.0), работает на Windows 10/11 x64 (karing_1.2.29.3212_windows_x64.exe), Android/iOS/macOS. Требует валидную подписку/конфиг легального провайдера и интернет; соблюдайте законодательство. Удобен новичкам и тем, у кого много «сырых» v2ray-ссылок: Karing сам собирает из них конфиг и переключает узлы одним нажатием."
+ ],
+ "g": [
+  "Скачайте karing_1.2.29.3212_windows_x64.exe со страницы релизов GitHub (KaringX/karing) и установите.",
+  "Запустите Karing; при первом старте примите подсказку по правам (для TUN нужны права администратора/служба).",
+  "Нажмите «+» / «Add profile» → вставьте ссылку подписки (или отдельные vless://, vmess://, ss://, trojan://, hysteria2:// ссылки) или импортируйте YAML.",
+  "В списке профилей выберите подписку, нажмите «Проверить/Тест задержек» — узлы отсортируются по пингу.",
+  "Включите переключатель подключения (Start/VPN) — Karing поднимет TUN или системный прокси (выбор в настройках).",
+  "В «Маршрутизация/Routing» выберите набор правил (обход локальных сетей/стран) или режим Global; проверьте IP на сайте провайдера/2ip.",
+  "Настройте автозапуск и обновление подписки в «Настройки/General»; при проблемах с TUN проверьте, что служба/адаптер установлены."
+ ],
+ "es": "Karing: universal proxy client with Clash/sing-box cores and a simple UI",
+ "ef": [
+  "Karing (KaringX/karing) is a free open-source cross-platform proxy client (Flutter) built on Clash.Meta/Mihomo and sing-box cores. It imports subscriptions (base64/v2ray links, Clash YAML), builds configs from links and supports VLESS/VMess/Trojan/Shadowsocks/Hysteria2/TUIC/WireGuard with rule-based routing.",
+  "It is simple by design: one connect screen, auto fastest node, latency tests, TUN (capture all traffic) and system proxy modes, dark theme, multiple profiles and runs on Windows, Android, iOS, macOS, Linux. Built-in bypass rules (geosite/geoip) and custom ones.",
+  "Karing is free (GPL-3.0), runs on Windows 10/11 x64 (karing_1.2.29.3212_windows_x64.exe), Android/iOS/macOS. Needs a valid subscription/config from a legal provider and internet; obey laws. Beginner-friendly for many raw v2ray links: Karing builds the config and switches nodes in one click."
+ ],
+ "eg": [
+  "Download karing_1.2.29.3212_windows_x64.exe from GitHub releases (KaringX/karing) and install it.",
+  "Launch Karing; accept the permissions prompt on first run (TUN needs admin/service).",
+  "Press + / Add profile → paste the subscription link (or individual vless://, vmess://, ss://, trojan://, hysteria2:// links) or import YAML.",
+  "Pick the subscription and press Test latency — nodes sort by ping.",
+  "Flip the connect switch — Karing starts TUN or system proxy (choose in settings).",
+  "In Routing pick a rule set (bypass local networks/countries) or Global; check your IP at the provider/2ip.",
+  "Enable autostart and subscription updates in General; if TUN fails check the service/adapter."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также Android/iOS/macOS/Linux)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ",
+  "disk": "150 МБ свободного места",
+  "extra": "Права администратора для TUN-режима; валидная подписка/конфиг; интернет; соблюдайте законодательство",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB",
+  "diskEn": "150 MB free space",
+  "extraEn": "Administrator rights for TUN; valid subscription/config; internet; obey the law"
+ },
+ "shot": {"action": "keep"}
+},
+"363": {
+ "s": "Cryptomator: шифрование файлов в облачных хранилищах на лету (AES-256, прозрачный сейф)",
+ "f": [
+  "Cryptomator (cryptomator/cryptomator) — бесплатное приложение с открытым кодом для шифрования файлов в облаке (Google Drive, OneDrive, Dropbox, iCloud, Яндекс.Диск, WebDAV и др.). Оно создаёт «сейф» (vault) — папку внутри облачного диска, содержимое которой шифруется на вашем устройстве, а доступ к файлам происходит через виртуальный диск/проводник: приложение расшифровывает только на лету, облако видит лишь зашифрованные имена и содержимое.",
+  "Шифрование — AES-256-GCM для файлов и шифрование имён, ключ из вашего пароля (PBKDF2/scrypt), а также опциональный файл-ключ (recovery key) и разблокировка через мастер-пароль. Приложение поддерживает Windows (WebDAV-диск через WinFsp/Dokany), macOS, Linux, Android/iOS (платно) и позволяет работать с файлами как в обычной папке из любых программ, не меняя облачный провайдер.",
+  "Cryptomator бесплатен (GPL-3.0), работает на Windows 10/11 x64 (Cryptomator-1.20.0-x64.msi; требуется WinFsp, предлагается при установке). Полезен для хранения конфиденциальных документов/бэкапов в облаке без доверия провайдеру, а также в мастерской для безопасного обмена рабочими файлами; не защищает от кражи пароля/вредоносного ПО на вашем ПК — храните пароль надёжно."
+ ],
+ "g": [
+  "Скачайте Cryptomator-1.20.0-x64.msi со страницы релизов GitHub (cryptomator/cryptomator) и установите (согласитесь на установку WinFsp, если предложит).",
+  "Запустите Cryptomator; нажмите «Add Vault» → «Create new vault» → введите имя (например, Work).",
+  "Выберите место хранения сейфа: локальная папка облачного клиента (Google Drive/OneDrive/Dropbox) или любая папка; нажмите «Create vault».",
+  "Придумайте надёжный пароль (можно добавить файл-ключ/восстановление); подтвердите — сейф создан (в папке появились masterkey.cryptomator и vault.cryptomator — не удаляйте и не правьте их вручную).",
+  "Нажмите «Unlock» — сейф смонтируется как виртуальный диск (буква диска в Проводнике).",
+  "Копируйте/перемещайте туда файлы как в обычную папку; они шифруются автоматически (в облаке видны d/XX/... файлы с .c9r).",
+  "По окончании нажмите «Lock»; облачный клиент синхронизирует шифрованные файлы. Для доступа с другого ПК: Add Vault → Existing vault → укажите папку vault.cryptomator → пароль."
+ ],
+ "es": "Cryptomator: on-the-fly file encryption for cloud storage (AES-256, transparent vault)",
+ "ef": [
+  "Cryptomator (cryptomator/cryptomator) is a free open-source app that encrypts files in cloud storage (Google Drive, OneDrive, Dropbox, iCloud, WebDAV etc.). It creates a vault — a folder inside the cloud drive whose contents are encrypted on your device; you access files via a virtual drive/Explorer: the app decrypts on the fly, the cloud sees only ciphertext and encrypted names.",
+  "Encryption is AES-256-GCM for files plus name encryption, key derived from your password (scrypt/PBKDF2), optional recovery key and master-password unlock. Supports Windows (WebDAV drive via WinFsp/Dokany), macOS, Linux, Android/iOS (paid) and works with any app as a normal folder without changing the cloud provider.",
+  "Cryptomator is free (GPL-3.0), runs on Windows 10/11 x64 (Cryptomator-1.20.0-x64.msi; WinFsp needed, offered at install). Useful for confidential docs/backups in the cloud without trusting the provider, and for secure file exchange at work; does not protect against a stolen password or malware on your PC — keep the password safe."
+ ],
+ "eg": [
+  "Download Cryptomator-1.20.0-x64.msi from GitHub releases (cryptomator/cryptomator) and install it (accept WinFsp when offered).",
+  "Launch Cryptomator; press Add Vault → Create new vault → enter a name (e.g. Work).",
+  "Choose the vault location: a folder of your cloud client (Google Drive/OneDrive/Dropbox) or any folder; press Create vault.",
+  "Set a strong password (optionally add a recovery key); confirm — the vault is created.",
+  "Press Unlock — the vault mounts as a virtual drive (a drive letter in Explorer).",
+  "Copy/move files there as into a normal folder; they are encrypted automatically (cloud shows d/XX/... .c9r files).",
+  "Press Lock when done; the cloud client syncs ciphertext. On another PC: Add Vault → Existing vault → pick vault.cryptomator → password."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также macOS/Linux)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "512 МБ (рекомендуется 1 ГБ)",
+  "disk": "200 МБ свободного места + место под сейф",
+  "extra": "WinFsp (устанавливается вместе/отдельно — драйвер виртуального диска); Java не нужна (встроена); права администратора для установки; интернет только для синхронизации облака",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "512 MB (1 GB recommended)",
+  "diskEn": "200 MB free space + vault space",
+  "extraEn": "WinFsp (virtual drive driver, installed with/separately); no Java needed (bundled); admin rights for setup; internet only for cloud sync"
+ },
+ "shot": {"action": "keep"}
+},
+"364": {
+ "s": "Jackett: прокси-агрегатор торрент-индексаторов с универсальным Torznab API",
+ "f": [
+  "Jackett (Jackett/Jackett) — бесплатный инструмент с открытым кодом (.NET), который выступает прокси между вашим торрент-клиентом (qBittorrent, Transmission, Deluge, Sonarr, Radarr и др.) и сотнями торрент-индексаторов/трекеров. Он публикует единый Torznab/Newznab API на localhost:9117 и переводит запросы клиента в поиск по выбранным индексаторам.",
+  "Jackett поддерживает 500+ индексаторов (публичные и приватные), поиск по названию/сезону/эпизоду, категории, настройку каждого индексатора (cookies/логин/прокси), агрегацию результатов, тест индексаторов и встроенный веб-интерфейс (Dashboard) с логами и кнопкой «Add to qBittorrent». Добавление индексатора в *arr-приложения делается по URL вида http://127.0.0.1:9117/api/v2.0/indexers/all/results/torznab/ с API-ключом.",
+  "Jackett бесплатен (GPL-2.0), работает на Windows 7–11 x64/x86 (Jackett.Installer.Windows.exe — ставит службу/трей, либо портативная сборка Jackett.Binaries.Windows.zip), Linux/macOS/Docker. Полезен для централизованного поиска и автоматизации загрузок (Sonarr/Radarr/qBittorrent); соблюдайте авторские права и правила трекеров — используйте только легальный контент/разрешённые источники."
+ ],
+ "g": [
+  "Скачайте Jackett.Installer.Windows.exe со страницы релизов GitHub (Jackett/Jackett) и установите (или распакуйте Jackett.Binaries.Windows.zip).",
+  "Запустите Jackett (иконка в трее) и откройте веб-интерфейс: http://127.0.0.1:9117 (в логах указан API Key).",
+  "Нажмите «+ Add Indexer» → выберите трекер из списка (например, rutracker, 1337x и др.) → заполните логин/cookies при необходимости → «Add».",
+  "Проверьте индексатор кнопкой «Test» (зелёная галочка = работает).",
+  "Скопируйте Torznab-ссылку индексатора (кнопка «Copy Torznab Feed») и API Key (вверху справа).",
+  "Добавьте в ваш клиент (qBittorrent → Настройки → Поиск/Плагины или Sonarr/Radarr → Settings → Indexers → Torznab): URL http://127.0.0.1:9117/api/v2.0/indexers/all/results/torznab/ и API Key.",
+  "Проверьте поиск: в Jackett введите запрос → «Search» (или в клиенте); при 403/Cloudflare настройте cookies/прокси для индексатора."
+ ],
+ "es": "Jackett: torrent indexer proxy/aggregator with a universal Torznab API",
+ "ef": [
+  "Jackett (Jackett/Jackett) is a free open-source .NET tool proxying between your torrent client (qBittorrent, Transmission, Deluge, Sonarr, Radarr etc.) and hundreds of torrent indexers/trackers. It exposes a unified Torznab/Newznab API at localhost:9117 and translates client queries into searches on chosen indexers.",
+  "Jackett supports 500+ indexers (public and private), title/season/episode search, categories, per-indexer settings (cookies/login/proxy), result aggregation, indexer tests and a Dashboard with logs and «Add to qBittorrent». Adding it to *arr apps uses http://127.0.0.1:9117/api/v2.0/indexers/all/results/torznab/ with the API key.",
+  "Jackett is free (GPL-2.0), runs on Windows 7–11 x64/x86 (Jackett.Installer.Windows.exe — service/tray, or portable Jackett.Binaries.Windows.zip), Linux/macOS/Docker. Useful for centralised search and automated downloads; respect copyright and tracker rules — legal content/allowed sources only."
+ ],
+ "eg": [
+  "Download Jackett.Installer.Windows.exe from GitHub releases (Jackett/Jackett) and install it (or unpack Jackett.Binaries.Windows.zip).",
+  "Start Jackett (tray icon) and open http://127.0.0.1:9117 (the API Key is shown in the UI/logs).",
+  "Press + Add Indexer → pick a tracker → fill login/cookies if needed → Add.",
+  "Test the indexer with the Test button (green check = working).",
+  "Copy the Torznab link (Copy Torznab Feed) and the API Key (top right).",
+  "Add to your client (qBittorrent → Search/Plugins or Sonarr/Radarr → Indexers → Torznab): URL http://127.0.0.1:9117/api/v2.0/indexers/all/results/torznab/ and the API Key.",
+  "Test a search in Jackett (Search) or in the client; on 403/Cloudflare set cookies/proxy for the indexer."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11 (также Linux/macOS)",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "128 МБ (рекомендуется 256 МБ)",
+  "disk": "100 МБ свободного места",
+  "extra": ".NET (в установщике/портативной сборке); открытый порт 9117 (localhost); права администратора для службы; интернет и доступ к выбранным трекерам; соблюдайте авторские права",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "128 MB (256 MB recommended)",
+  "diskEn": "100 MB free space",
+  "extraEn": ".NET (bundled/portable); port 9117 (localhost); admin rights for the service; internet and access to chosen trackers; respect copyright"
+ },
+ "shot": {"action": "keep"}
+},
+"365": {
+ "s": "WinRust: современная оболочка Windows на Rust (панель задач, файловый менеджер, поиск NTFS)",
+ "f": [
+  "WinRust (HuhDept/WinRust) — бесплатный проект с открытым кодом (Rust), предлагающий альтернативную «оболочку» Windows: собственную панель задач, файловый менеджер, быстрый поиск по NTFS, диспетчер задач, очистку диска и другие инструменты в одном лёгком приложении (установщик — один .exe).",
+  "Файловый менеджер поддерживает вкладки, адресную строку, навигацию по дискам, операции с файлами; поиск по NTFS (через журнал/индекс MFT) находит файлы почти мгновенно; диспетчер задач показывает процессы и нагрузку; панель задач — запуск приложений, трей, системные индикаторы. Интерфейс нативный, написан на Rust (без Electron/WebView), поэтому быстрый и лёгкий.",
+  "WinRust бесплатен (открытый код), работает на Windows 10/11 x64 (WinRust.exe v0.9.0 — установщик/портативный). Проект молодой (0.9.x), поэтому перед заменой оболочки создайте точку восстановления/резервную копию и проверьте стабильность на тестовом профиле; полезен как лёгкая замена Проводника/Диспетчера задач с мгновенным поиском по диску."
+ ],
+ "g": [
+  "Создайте точку восстановления системы (программа меняет оболочку/рабочий стол).",
+  "Скачайте WinRust.exe (v0.9.0) со страницы релизов GitHub (HuhDept/WinRust) и запустите/установите.",
+  "Запустите приложение; при запросе разрешите права администратора (для поиска NTFS/доступа к дискам).",
+  "Настройте панель задач: включите её как оболочку (WinRust Settings → Taskbar/Shell), закрепите нужные приложения и включите трей.",
+  "Откройте файловый менеджер (Win+E / иконка): перейдите на диск, включите вкладки/адресную строку.",
+  "Проверьте поиск: введите имя файла (например, *.pdf) — результаты появятся мгновенно из индекса NTFS.",
+  "Откройте Диспетчер задач/Очистку диска в WinRust; при проблемах с системой запустите откат/удалите WinRust и восстановите проводник (explorer.exe)."
+ ],
+ "es": "WinRust: a modern Windows shell replacement in Rust (taskbar, file manager, NTFS search)",
+ "ef": [
+  "WinRust (HuhDept/WinRust) is a free open-source Rust project offering an alternative Windows shell: its own taskbar, file manager, fast NTFS search, task manager, disk cleaner and more in one lightweight app (single installer .exe).",
+  "The file manager has tabs, an address bar, drives and file operations; NTFS search (MFT-based) finds files almost instantly; the task manager shows processes/load; the taskbar launches apps with a tray and indicators. Native Rust UI (no Electron/WebView) is fast and light.",
+  "WinRust is free (open source), runs on Windows 10/11 x64 (WinRust.exe v0.9.0). The project is young (0.9.x): create a restore point/backup before replacing the shell and test on a test profile; a light Explorer/Task Manager alternative with instant disk search."
+ ],
+ "eg": [
+  "Create a System Restore Point (it changes the desktop shell).",
+  "Download WinRust.exe (v0.9.0) from GitHub releases (HuhDept/WinRust) and run/install it.",
+  "Launch the app; allow administrator rights when asked (NTFS search/disk access).",
+  "Configure the taskbar: enable it as the shell (Settings → Taskbar/Shell), pin apps and enable the tray.",
+  "Open the file manager (Win+E/icon): pick a drive, use tabs/address bar.",
+  "Test search: type a file name (e.g. *.pdf) — NTFS results appear instantly.",
+  "Open the built-in Task Manager/Disk Cleaner; on issues uninstall WinRust and restore explorer.exe."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "128 МБ",
+  "disk": "100 МБ свободного места",
+  "extra": "Права администратора (поиск NTFS, доступ к дискам/оболочке); NTFS-диски; точка восстановления перед заменой оболочки; интернет не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "128 MB",
+  "diskEn": "100 MB free space",
+  "extraEn": "Administrator rights (NTFS search, disks/shell); NTFS drives; restore point before replacing the shell; no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"366": {
+ "s": "MailHog: локальный почтовый сервер-ловушка для тестирования писем (SMTP + веб-интерфейс)",
+ "f": [
+  "MailHog (mailhog/MailHog) — бесплатный инструмент с открытым кодом (Go) для разработчиков и тестировщиков: он поднимает локальный SMTP-сервер (по умолчанию 1025), принимает все письма приложения без реальной отправки и показывает их в веб-интерфейсе (http://localhost:8025) и через API (JSON). Это позволяет проверить письма (регистрация, сброс пароля, уведомления), не отправляя их настоящим адресатам.",
+  "MailHog поддерживает входящие письма с MIME/вложениями/HTML, просмотр исходника, скачивание вложений, выпуск WebSocket (real-time), освобождение писем (Release message — пересылка на настоящий SMTP-сервер), сохранение в памяти/файле (с флагами), а также Jim/API (эндпоинты /api/v2/messages). Настраивается флагами: -smtp-bind-addr, -api-bind-addr, -ui-bind-addr, -storage.",
+  "MailHog бесплатен (MIT), работает на Windows 7–11 x64 (MailHog_windows_amd64.exe — один exe), Linux/macOS/Docker. Полезен при разработке/настройке форм и почтовых уведомлений на сайте/в приложении, а также при отладке почтовой части скриптов: письма не уйдут реальным людям, а их вид и заголовки можно проверить в веб-интерфейсе (для релизов есть форк Mailpit с более современными функциями)."
+ ],
+ "g": [
+  "Скачайте MailHog_windows_amd64.exe со страницы релизов GitHub (mailhog/MailHog) и положите в папку (например, C:\\Tools\\mailhog).",
+  "Запустите из командной строки: MailHog_windows_amd64.exe (порты: SMTP 1025, веб 8025).",
+  "Откройте браузер: http://localhost:8025 — интерфейс MailHog (список писем).",
+  "Настройте ваше приложение/скрипт отправлять почту по SMTP: host 127.0.0.1, port 1025, без TLS/авторизации.",
+  "Отправьте тестовое письмо (регистрация/скрипт) — оно появится в MailHog мгновенно.",
+  "Проверьте письмо: вкладки HTML/Source/Отправитель/Получатель и вложения; при необходимости «Release» (переслать на реальный SMTP, если задан -outgoing-smtp).",
+  "Для своего API: GET http://localhost:8025/api/v2/messages (JSON); для остановки — Ctrl+C; для автозапуска создайте задачу/службу."
+ ],
+ "es": "MailHog: local email trap server for testing mail (SMTP + web UI)",
+ "ef": [
+  "MailHog (mailhog/MailHog) is a free open-source Go tool for developers/testers: it starts a local SMTP server (default 1025), accepts all messages from your app without real delivery and shows them in a web UI (http://localhost:8025) and via JSON API. Test registration, password reset and notification emails without sending to real recipients.",
+  "MailHog handles MIME/attachments/HTML, shows raw source, lets you download attachments, provides WebSocket real-time updates, release messages to a real SMTP server, keep mail in memory/file and exposes Jim/API (/api/v2/messages). Flags: -smtp-bind-addr, -api-bind-addr, -ui-bind-addr, -storage.",
+  "MailHog is free (MIT), runs on Windows 7–11 x64 (MailHog_windows_amd64.exe — single exe), Linux/macOS/Docker. Useful when building forms and email notifications for a site/app and debugging mail parts of scripts: messages never reach real people and look exactly as they would (see Mailpit for a newer fork)."
+ ],
+ "eg": [
+  "Download MailHog_windows_amd64.exe from GitHub releases (mailhog/MailHog) into a folder (e.g. C:\\Tools\\mailhog).",
+  "Run from the command line: MailHog_windows_amd64.exe (ports: SMTP 1025, web 8025).",
+  "Open http://localhost:8025 in a browser — the MailHog UI.",
+  "Point your app/script SMTP at: host 127.0.0.1, port 1025, no TLS/auth.",
+  "Send a test email (sign-up/script) — it appears instantly.",
+  "Inspect: HTML/Source, sender/recipient, attachments; use Release to forward via a real SMTP if -outgoing-smtp is set.",
+  "API: GET http://localhost:8025/api/v2/messages (JSON); stop with Ctrl+C; use a Task/service for autostart."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11 (также Linux/macOS/Docker)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ",
+  "disk": "10 МБ свободного места",
+  "extra": "Не требует установки; локальные порты 1025 (SMTP) и 8025 (HTTP); интернет не требуется; для Release — доступ к внешнему SMTP",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB",
+  "diskEn": "10 MB free space",
+  "extraEn": "No installation; local ports 1025 (SMTP) and 8025 (HTTP); no internet needed; external SMTP for Release"
+ },
+ "shot": {"action": "keep"}
+},
+"367": {
+ "s": "Agent Orchestrator: оркестрация «флота» ИИ-агентов до готовых Pull Request",
+ "f": [
+  "Agent Orchestrator (OrchestratorInc/agent-orchestrator) — бесплатная платформа с открытым кодом (TypeScript) для планирования, запуска и контроля «флотов» ИИ-агентов разработки: 35+ кодирующих агентов (Claude Code, Codex и др.) работают параллельно над задачами/ветками и доводят изменения до Pull Request в Git-репозитории.",
+  "Система управляет жизненным циклом задач: постановка задачи/тикета → назначение агента → изолированная ветка/рабочая копия → выполнение → проверка (тесты/ревью) → PR → мониторинг/эскалация. Есть дашборд с состоянием всех агентов, логами, сессиями, метриками, а также интеграции с GitHub/GitLab, планировщик и правила надзора (supervision) — чтобы агенты не «уходили в разнос».",
+  "Agent Orchestrator бесплатен (открытый код), работает на Windows 10/11 x64 (Agent.Orchestrator.Setup.0.16.2.exe) и macOS/Linux, требует Node.js/Git и API-ключей выбранных LLM-провайдеров. Полезен командам/разработчикам, которые хотят автоматизировать рутинные задачи (багфиксы, рефакторинг, тесты, документацию) с контролем качества через PR-ревью."
+ ],
+ "g": [
+  "Убедитесь, что установлены Git и Node.js (LTS) и есть доступ к репозиторию GitHub/GitLab.",
+  "Скачайте Agent.Orchestrator.Setup.0.16.2.exe со страницы релизов GitHub (OrchestratorInc/agent-orchestrator) и установите.",
+  "Запустите приложение и настройте подключения: Git-репозиторий (клонировать/указать), API-ключи LLM (Claude/Codex/Gemini и др.).",
+  "Создайте задачу (Task/Ticket): опишите цель, критерии готовности (DoD) и ограничения; выберите тип агента и модель.",
+  "Запустите выполнение: оркестратор создаст ветку/рабочую копию и отправит агента; следите за логом/прогрессом в дашборде.",
+  "Проверьте результат: диффы, тесты, ревью; при необходимости — итерация/перезапуск задачи или эскалация на человека.",
+  "Слейте Pull Request после ревью/CI; настройте правила надзора (лимиты, авто-пауза при ошибках) и обновляйте приложение с релизами."
+ ],
+ "es": "Agent Orchestrator: orchestrating fleets of AI agents up to merged Pull Requests",
+ "ef": [
+  "Agent Orchestrator (OrchestratorInc/agent-orchestrator) is a free open-source (TypeScript) platform to plan, run and supervise fleets of AI coding agents: 35+ agents (Claude Code, Codex etc.) work in parallel on tasks/branches and drive changes to Pull Requests in a Git repo.",
+  "It manages the task lifecycle: task/ticket → agent assignment → isolated branch/worktree → execution → checks (tests/review) → PR → monitoring/escalation. A dashboard shows all agents, logs, sessions, metrics; integrations with GitHub/GitLab, a scheduler and supervision rules keep agents in line.",
+  "Agent Orchestrator is free, runs on Windows 10/11 x64 (Agent.Orchestrator.Setup.0.16.2.exe) and macOS/Linux, needs Node.js/Git and API keys for chosen LLM providers. Useful for teams/developers automating routine tasks (bugfixes, refactoring, tests, docs) with quality control via PR review."
+ ],
+ "eg": [
+  "Make sure Git and Node.js (LTS) are installed and the GitHub/GitLab repo is accessible.",
+  "Download Agent.Orchestrator.Setup.0.16.2.exe from GitHub releases (OrchestratorInc/agent-orchestrator) and install it.",
+  "Launch it and configure connections: Git repo (clone/point), LLM API keys (Claude/Codex/Gemini etc.).",
+  "Create a task (Task/Ticket): describe the goal, definition of done and constraints; pick the agent type and model.",
+  "Run it: the orchestrator creates a branch/worktree and dispatches the agent; watch the log/progress in the dashboard.",
+  "Review the result: diffs, tests, review; iterate/restart or escalate to a human if needed.",
+  "Merge the Pull Request after review/CI; set supervision rules (limits, auto-pause on errors) and keep the app updated."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также macOS/Linux)",
+  "bit": "x64",
+  "cpu": "4-ядерный 2 ГГц+",
+  "ram": "8 ГБ (рекомендуется 16 ГБ при нескольких агентах)",
+  "disk": "1 ГБ свободного места + место под клоны репозиториев",
+  "extra": "Git и Node.js (LTS); API-ключи LLM-провайдеров; доступ к GitHub/GitLab; права администратора для установки; интернет",
+  "cpuEn": "Quad-core 2 GHz+",
+  "ramEn": "8 GB (16 GB recommended with several agents)",
+  "diskEn": "1 GB free space + repo clones",
+  "extraEn": "Git and Node.js (LTS); LLM provider API keys; GitHub/GitLab access; admin rights for setup; internet"
+ },
+ "shot": {"action": "keep"}
+},
+"368": {
+ "s": "File Converter: пакетная конвертация файлов из контекстного меню Windows",
+ "f": [
+  "File Converter (Tichau/FileConverter) — бесплатная утилита с открытым кодом (.NET), которая добавляет в контекстное меню Проводника команду «Convert» для пакетной конвертации файлов и документов: изображения (JPG/PNG/WebP/GIF/BMP/TIFF/ICO и др.), аудио (MP3/WAV/FLAC/OGG/AAC/M4A), видео (MP4/MKV/AVI/WEBM/MOV), документы (PDF→DOCX/TXT/PNG, DOCX→PDF/TXT, XLSX→PDF, ODT, HTML и др.).",
+  "Работает максимально просто: выделите файлы → правый клик → «File Converter» → выберите формат/пресет (или настройте свой) → «Convert». Конвертация идёт в фоне (FFmpeg для медиа; для документов используются установленные Microsoft Office/LibreOffice или встроенные конвертеры — см. настройки), результаты кладутся в подпапку «Converted» рядом с исходниками.",
+  "File Converter бесплатен (Apache-2.0/открытый код), работает на Windows 7–11 x64 (FileConverter-2.2-x64-setup.msi). Полезен в мастерской и офисе для быстрой пакетной обработки: сжать/перекодировать видео в MP4, перевести фото в JPG/WebP, сохранить PDF из Word/Excel, извлечь звук; настраиваемые пресеты позволяют зафиксировать нужные параметры качества и папку вывода."
+ ],
+ "g": [
+  "Скачайте FileConverter-2.2-x64-setup.msi со страницы релизов GitHub (Tichau/FileConverter) и установите.",
+  "Проверьте контекстное меню: правый клик по файлу → «File Converter» (в Windows 11 — «Показать дополнительные параметры»).",
+  "Выделите один или несколько файлов, выберите пункт «File Converter» → нажмите на нужный пресет (например, «To mp4»/«To jpg»/«To pdf»).",
+  "Для своих параметров: в подменю выберите «Settings/Configure» или откройте настройки из меню «File Converter → Settings».",
+  "Создайте/отредактируйте пресет: целевой формат, качество/битрейт/размер, папка вывода (по умолчанию подпапка «Converted»), пост-действия (удалить исходник/открыть папку).",
+  "Запустите конвертацию — появится индикатор выполнения; по завершении откройте папку с результатом.",
+  "Для документов проверьте результат (PDF/DOCX): при проблемах установите нужные компоненты (см. README; для Office-форматов требуется установленный Microsoft Office/LibreOffice)."
+ ],
+ "es": "File Converter: batch file conversion from the Windows context menu",
+ "ef": [
+  "File Converter (Tichau/FileConverter) is a free open-source .NET tool that adds a «Convert» command to the Explorer context menu for batch conversion of files and documents: images (JPG/PNG/WebP/GIF/BMP/TIFF/ICO etc.), audio (MP3/WAV/FLAC/OGG/AAC/M4A), video (MP4/MKV/AVI/WEBM/MOV), documents (PDF→DOCX/TXT/PNG, DOCX→PDF/TXT, XLSX→PDF, ODT, HTML and more).",
+  "Usage is trivial: select files → right-click → File Converter → pick a format/preset (or your own) → Convert. Conversion runs in the background (FFmpeg for media; Office converters for documents; see settings) and results go to a «Converted» subfolder next to the sources.",
+  "File Converter is free (open source), runs on Windows 7–11 x64 (FileConverter-2.2-x64-setup.msi). Useful in workshops/offices for batch processing: re-encode video to MP4, convert photos to JPG/WebP, save PDF from Word/Excel, extract audio; custom presets lock quality and output folder."
+ ],
+ "eg": [
+  "Download FileConverter-2.2-x64-setup.msi from GitHub releases (Tichau/FileConverter) and install it.",
+  "Check the context menu: right-click a file → File Converter (on Windows 11 use Show more options).",
+  "Select one or several files, open File Converter → click a preset (e.g. To mp4 / To jpg / To pdf).",
+  "For custom settings use Settings/Configure in the submenu or the app's Settings.",
+  "Create/edit a preset: target format, quality/bitrate/size, output folder (default: Converted subfolder), post-actions (delete source/open folder).",
+  "Run the conversion — a progress indicator appears; open the result folder afterwards.",
+  "Check document results (PDF/DOCX): install required components if needed (see README; Office formats need Microsoft Office/LibreOffice installed)."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый (видео — 2+ ядра для скорости)",
+  "ram": "256 МБ (рекомендуется 512 МБ для видео)",
+  "disk": "100 МБ свободного места + место под результаты",
+  "extra": ".NET 6+ (в установщике); права администратора для установки; для Office-документов — Microsoft Office или LibreOffice; FFmpeg встроен",
+  "cpuEn": "Any x86-compatible (2+ cores for video speed)",
+  "ramEn": "256 MB (512 MB recommended for video)",
+  "diskEn": "100 MB free space + output space",
+  "extraEn": ".NET 6+ (bundled); admin rights for setup; Microsoft Office or LibreOffice for Office documents; FFmpeg bundled"
+ },
+ "shot": {"action": "keep"}
+},
+"369": {
+ "s": "v2rayA: веб-панель управления ядром V2Ray/Xray через браузер",
+ "f": [
+  "v2rayA (v2rayA/v2rayA) — бесплатная панель управления прокси-ядром V2Ray/Xray с открытым кодом (Go + Vue). Она запускает локальный веб-сервер (по умолчанию http://localhost:2017), через который в браузере настраиваются серверы, подписки (v2ray/ss/trojan-ссылки), маршрутизация (rules, PAC/прямые, обход Китая/локальных), DNS, HTTP/SOCKS-прокси и прозрачный прокси (tproxy/TUN на Linux).",
+  "v2rayA удобна для управления несколькими серверами/подписками: импорт ссылок, отображение задержек, автопереключение, выбор узла, экспорт/импорт конфигурации, а также единый интерфейс с вкладками «Обзор/Серверы/Маршрутизация/Настройки». Ядро v2ray/xray можно указать/установить отдельно.",
+  "v2rayA бесплатен (GPL-3.0), работает на Windows 7–11 x64 (installer_windows_inno_x64_2.5.18.exe), Linux/macOS/Docker. Используйте легальные серверы/подписки и соблюдайте законодательство. Удобен тем, кто хочет управлять V2Ray через браузер и локальную сеть (например, с телефона/планшета), не редактируя JSON-конфиги вручную; для системного прокси/TUN в Windows настройте прокси 20170/20171 или используйте ядро с TUN."
+ ],
+ "g": [
+  "Скачайте installer_windows_inno_x64_2.5.18.exe со страницы релизов GitHub (v2rayA/v2rayA) и установите.",
+  "Запустите v2rayA (сервис/трей); при первом старте создайте аккаунт администратора (логин/пароль для веб-панели).",
+  "Откройте браузер: http://localhost:2017 и войдите.",
+  "Проверьте ядро (Xray/V2Ray): в «Установка/Ядро» укажите путь или установите; при необходимости обновите ядро.",
+  "Добавьте серверы: «Подписки» → вставьте ссылку подписки или «Сервер» → импортируйте vless://, vmess://, ss://, trojan:// ссылки; нажмите «Обновить».",
+  "В «Серверы» протестируйте задержку и выберите активный узел; в «Обновление» включите автовыбор.",
+  "В «Настройки» включите прокси (по умолчанию SOCKS 20170 и HTTP 20171 — точные порты видны в настройках) и режим маршрутизации; настройте системный прокси Windows на локальный HTTP-порт (например, 127.0.0.1:20171) или укажите его в браузере. Проверьте IP."
+ ],
+ "es": "v2rayA: web panel to manage the V2Ray/Xray core from a browser",
+ "ef": [
+  "v2rayA (v2rayA/v2rayA) is a free open-source web panel (Go + Vue) for the V2Ray/Xray proxy core. It runs a local web server (http://localhost:2017) where you configure servers, subscriptions (v2ray/ss/trojan links), routing (rules, PAC/direct, bypass), DNS, HTTP/SOCKS proxies and transparent proxy (tproxy/TUN on Linux).",
+  "v2rayA manages multiple servers/subscriptions: import links, latency display, auto-switching, node selection, config export/import and a unified UI (Overview/Servers/Routing/Settings). The v2ray/xray core is installed/pointed separately.",
+  "v2rayA is free (GPL-3.0), runs on Windows 7–11 x64 (installer_windows_inno_x64_2.5.18.exe), Linux/macOS/Docker. Use legal servers/subscriptions; obey the law. Handy for managing V2Ray from a browser/LAN without editing JSON by hand; on Windows set the system proxy to the local HTTP/SOCKS ports."
+ ],
+ "eg": [
+  "Download installer_windows_inno_x64_2.5.18.exe from GitHub releases (v2rayA/v2rayA) and install it.",
+  "Start v2rayA (service/tray); on first run create the admin account (web login/password).",
+  "Open http://localhost:2017 in a browser and sign in.",
+  "Check the core (Xray/V2Ray): in Core/Install set the path or install it; update if needed.",
+  "Add servers: Subscriptions → paste the link, or Server → import vless://, vmess://, ss://, trojan:// links; press Update.",
+  "In Servers test latency and pick the active node; in Update enable auto-selection.",
+  "In Settings enable the proxy (HTTP/SOCKS local ports) and routing mode; set the Windows system proxy to the local HTTP port (or the browser). Check your IP."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11 (также Linux/macOS/Docker)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "128 МБ (рекомендуется 256 МБ)",
+  "disk": "100 МБ свободного места + ядро V2Ray/Xray",
+  "extra": "Ядро V2Ray/Xray (указывается/устанавливается в панели); права администратора для установки/службы; локальный порт 2017; валидные серверы/подписки; соблюдайте законодательство",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "128 MB (256 MB recommended)",
+  "diskEn": "100 MB free space + V2Ray/Xray core",
+  "extraEn": "V2Ray/Xray core (set/installed in the panel); admin rights for setup/service; local port 2017; valid servers/subscriptions; obey the law"
+ },
+ "shot": {"action": "keep"}
+},
+"370": {
+ "s": "GenOffice: бесплатный ИИ-офисный пакет (Документы, Таблицы, Презентации, PDF) с CLI для .docx/.xlsx/.pptx",
+ "f": [
+  "GenOffice (genspark-ai/genoffice) — бесплатный офисный пакет с открытым кодом и ИИ-агентом: Документы (аналог Word), Таблицы (аналог Excel), Презентации (аналог PowerPoint), а также работа с PDF, Markdown и HTML. В приложении есть ИИ-помощник (bring your own key — свой ключ LLM), который помогает писать текст, переводить, генерировать таблицы/слайды и редактировать документы.",
+  "GenOffice включает CLI `genoffice` для локальной обработки и конвертации .docx/.xlsx/.pptx (например, работа с документами без GUI из командной строки/скриптов — точный синтаксис см. в README), экспорт/импорт форматов Microsoft Office, а также тёмную/светлую тему и совместимость с веб-версией (можно работать локально или через облако, если подключено).",
+  "GenOffice бесплатен (открытый код), работает на Windows 10/11 x64 (GenOfficeSetup-v0.15.893-x64.exe), macOS/Linux. Полезен как бесплатная альтернатива Microsoft Office/Google Docs для повседневных документов, таблиц и презентаций с ИИ-помощью; для ИИ-функций нужен API-ключ выбранного провайдера (или встроенный/локальный режим), а для сложного форматирования проверяйте совместимость .docx/.xlsx."
+ ],
+ "g": [
+  "Скачайте GenOfficeSetup-v0.15.893-x64.exe со страницы релизов GitHub (genspark-ai/genoffice) и установите.",
+  "Запустите GenOffice; создайте документ нужного типа: Документ/Таблица/Презентация/PDF.",
+  "Откройте существующий файл: «File → Open» (.docx/.xlsx/.pptx/.pdf/.md); проверьте разметку/формулы после импорта.",
+  "Для ИИ-помощи откройте панель агента и при первом запуске введите API-ключ провайдера (BYOK) в настройках.",
+  "Опишите задачу агенту (например, «добавь сводную таблицу», «переведи презентацию», «исправь ошибки») и примените результат.",
+  "Сохраните в нужном формате: «File → Save As» → .docx/.xlsx/.pptx/.pdf/.md.",
+  "Для автоматизации используйте CLI: откройте терминал и выполните genoffice --help — доступные команды по конвертации/обработке документов; проверьте README репозитория."
+ ],
+ "es": "GenOffice: free AI office suite (Docs, Sheets, Slides, PDF) with a CLI for .docx/.xlsx/.pptx",
+ "ef": [
+  "GenOffice (genspark-ai/genoffice) is a free open-source office suite with an AI agent: Docs (Word-like), Sheets (Excel-like), Slides (PowerPoint-like), plus PDF, Markdown and HTML. An AI assistant (bring your own key) helps write, translate, generate tables/slides and edit documents.",
+  "GenOffice includes the `genoffice` CLI for local processing/conversion of .docx/.xlsx/.pptx (document processing from scripts — see README for exact syntax), Microsoft Office import/export, dark/light themes and web compatibility (local or cloud if connected).",
+  "GenOffice is free (open source), runs on Windows 10/11 x64 (GenOfficeSetup-v0.15.893-x64.exe), macOS/Linux. A free alternative to Microsoft Office/Google Docs for everyday docs, sheets and slides with AI help; AI features need an API key (BYOK), and complex .docx/.xlsx formatting should be checked."
+ ],
+ "eg": [
+  "Download GenOfficeSetup-v0.15.893-x64.exe from GitHub releases (genspark-ai/genoffice) and install it.",
+  "Launch GenOffice and create a document type: Doc/Sheet/Slides/PDF.",
+  "Open an existing file: File → Open (.docx/.xlsx/.pptx/.pdf/.md); check layout/formulas after import.",
+  "For AI help open the agent panel and enter your provider API key (BYOK) in settings on first use.",
+  "Describe the task to the agent (e.g. add a pivot table, translate slides, fix errors) and apply the result.",
+  "Save as: File → Save As → .docx/.xlsx/.pptx/.pdf/.md.",
+  "For automation use the CLI: run genoffice --help in a terminal to see document conversion/processing commands; check the README."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также macOS/Linux)",
+  "bit": "x64",
+  "cpu": "4-ядерный 2 ГГц+",
+  "ram": "4 ГБ (рекомендуется 8 ГБ для больших таблиц/презентаций)",
+  "disk": "1 ГБ свободного места",
+  "extra": "WebView2/Electron (в установщике); интернет и API-ключ LLM-провайдера (для ИИ-функций); права администратора для установки; Node.js для CLI из исходников (опционально)",
+  "cpuEn": "Quad-core 2 GHz+",
+  "ramEn": "4 GB (8 GB recommended for big sheets/slides)",
+  "diskEn": "1 GB free space",
+  "extraEn": "WebView2/Electron (bundled); internet and LLM API key (for AI features); admin rights for setup; Node.js for CLI from source (optional)"
+ },
+ "shot": {"action": "keep"}
+}
+}

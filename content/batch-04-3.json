@@ -1,0 +1,1127 @@
+{
+"421": {
+ "s": "ConEmu: многофункциональный терминал-эмулятор для Windows с вкладками (cmd, PowerShell, WSL, Git Bash)",
+ "f": [
+  "ConEmu (ConEmu/ConEmu) — бесплатный (open source, BSD) терминал-эмулятор для Windows: одна вкладка-оболочка с множеством вкладок, сплитов, панелью вкладок, поддержкой «кавычек» и встроенным редактором. Он запускает cmd, PowerShell, WSL, Git Bash, Far Manager, PuTTY/SFTP (через плагины) и любые консольные утилиты в одном окне с удобным управлением.",
+  "Возможности: цветовые схемы и прозрачность/фон, вкладки и разделение окна (горизонтально/вертикально), задачи/профили (Tasks — запуск нескольких команд с раскладкой), горячие клавиши (Ctrl+T новая вкладка, Alt+1..9 переключение), выбор/копирование текста, zoom шрифта, интеграция с Проводником («ConEmu Here» в контекстном меню), поддержка Unicode/UTF-8, SSH-подключения (через Git/PuTTY), подсветка и поиск по буферу.",
+  "ConEmu бесплатен (BSD-3), работает на Windows 2000/XP–11 x64/x86 (ConEmuSetup.230724.exe — стабильная сборка 23.07.24). Полезен разработчикам и администраторам, которые много работают в консоли: вместо кучи окон cmd/PowerShell — одно окно с вкладками и настраиваемыми профилями, а также эмуляция цветов/шрифтов лучше, чем в стандартном консольном хосте. Требует прав администратора при установке; для WSL нужен установленный WSL, для Git Bash — Git for Windows."
+ ],
+ "g": [
+  "Скачайте ConEmuSetup.230724.exe со страницы релизов GitHub (ConEmu/ConEmu) и установите (выберите вариант x64).",
+  "Запустите ConEmu; при первом старте запустится мастер настроек (Fast configuration) — выберите тему/фон и нажмите «OK».",
+  "Создайте вкладку: Ctrl+T → выберите тип задачи (Shell/PowerShell/cmd/Git Bash/Admin) или нажмите «+» на панели вкладок.",
+  "Настройте профили: «Settings → Tasks» — добавьте свою задачу (например, PowerShell от администратора или Git Bash) с параметрами запуска и горячей клавишей.",
+  "Настройте внешний вид: «Settings → Feature/Colors/Styles» — шрифт, прозрачность, цветовая схема; включите «ConEmu Here» для контекстного меню Проводника (Settings → Integration).",
+  "Используйте разделение окна (Alt+Shift+«+» / кнопки сплита) и горячие клавиши (Alt+1..9, Ctrl+T, Ctrl+Tab) для переключения.",
+  "Для SSH/COM: запустите нужный профиль (PuTTY/plink или утилиту из Git) в ConEmu; сохраните настройки в .xml («Save settings»)."
+ ],
+ "es": "ConEmu: feature-rich terminal emulator for Windows with tabs (cmd, PowerShell, WSL, Git Bash)",
+ "ef": [
+  "ConEmu (ConEmu/ConEmu) is a free open-source (BSD) terminal emulator for Windows: a single shell window with many tabs, splits, a tab bar and an integrated editor. It runs cmd, PowerShell, WSL, Git Bash, Far Manager, PuTTY/SFTP (via plugins) and any console utilities in one window.",
+  "Features: colour schemes and transparency/background, tabs and pane splits (horizontal/vertical), Tasks/profiles (launch several commands with a layout), hotkeys (Ctrl+T new tab, Alt+1..9 switching), text selection/copy, font zoom, Explorer integration («ConEmu Here» context menu), Unicode/UTF-8, SSH (via Git/PuTTY), highlighting and buffer search.",
+  "ConEmu is free (BSD-3), runs on Windows 2000/XP–11 x64/x86 (ConEmuSetup.230724.exe — stable 23.07.24). Useful for developers and admins working in the console: one window with tabs and profiles instead of many cmd/PowerShell windows. Needs admin rights for setup; WSL requires WSL installed, Git Bash requires Git for Windows."
+ ],
+ "eg": [
+  "Download ConEmuSetup.230724.exe from GitHub releases (ConEmu/ConEmu) and install it (pick x64).",
+  "Launch ConEmu; the first-run Fast configuration wizard appears — choose theme/background and press OK.",
+  "Create a tab: Ctrl+T → pick a task (Shell/PowerShell/cmd/Git Bash/Admin) or press + on the tab bar.",
+  "Configure profiles: Settings → Tasks — add your task (e.g. admin PowerShell or Git Bash) with launch options and a hotkey.",
+  "Tune appearance: Settings → Feature/Colors/Styles — font, transparency, colour scheme; enable «ConEmu Here» in Explorer (Settings → Integration).",
+  "Use pane splits and hotkeys (Alt+1..9, Ctrl+T, Ctrl+Tab) to switch.",
+  "For SSH/COM run the needed profile (PuTTY/plink or a Git utility) inside ConEmu; save settings to .xml."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11 x64/x86 (поддерживается и более старые Windows)",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "32 МБ",
+  "disk": "30 МБ свободного места",
+  "extra": "Права администратора для установки; Git for Windows (для Git Bash), WSL (опционально); .NET не требуется; интернет не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "32 MB",
+  "diskEn": "30 MB free space",
+  "extraEn": "Admin rights for setup; Git for Windows (for Git Bash), WSL (optional); no .NET needed; no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"422": {
+ "s": "Anytype: локальный-first «второй мозг» — заметки, базы, задачи и граф связей с шифрованием",
+ "f": [
+  "Anytype (anyproto/anytype-ts) — бесплатное приложение с открытым кодом для управления личными знаниями: заметки, документы, задачи, базы данных (коллекции с типами объектов и свойствами), вики и граф связей — всё в одном месте. Приложение работает по принципу local-first: данные хранятся зашифрованными (E2E) на ваших устройствах и синхронизируются между ними P2P.",
+  "Возможности: редактор блоков (как Notion) с заголовками/списками/кодом/цитатами, объекты с типами (Задача, Заметка, Книга, Человек...) и свойствами, коллекции/наборы с фильтрами и сортировкой, представления (таблица/доска/галерея/граф), шаблоны, обратные ссылки и граф, авто‑связи, а также импорт/экспорт Markdown/Notion/HTML и совместная работа (шаринг пространств).",
+  "Anytype бесплатен (Any Source Available License — для личного использования без оплаты; открытый код), работает на Windows 10/11 x64 (Anytype.Setup.0.58.0.exe), macOS, Linux, iOS, Android. Полезен тем, кто хочет «Notion без облака»: конфиденциальные заметки/проекты/база контактов/документация хранятся локально и шифруются, синхронизация между устройствами не требует доверенного сервера. Требует создания аккаунта (ключ восстановления/фраза — храните её: без ключа данные не восстановить)."
+ ],
+ "g": [
+  "Скачайте Anytype.Setup.0.58.0.exe со страницы релизов GitHub (anyproto/anytype-ts) и установите.",
+  "Запустите Anytype; при первом старте создайте аккаунт/профиль (придумайте сильную фразу-пароль и надёжно сохраните ключ восстановления — без него доступ к зашифрованным данным невозможен).",
+  "Создайте первое пространство (Space) и объект/заметку: «+» → объект «Заметка» или «Страница»; введите текст.",
+  "Настройте типы и свойства: «Settings/Типы» (Type) → создайте свой тип (например, «Сервер»/«Автомобиль») и свойства (текст/дата/число/связь).",
+  "Создайте коллекцию (Set/Collection): «+» → Set → выберите тип объектов; добавьте объекты и настройте представление (таблица/доска/галерея/граф).",
+  "Синхронизация: Settings → Account/Devices — подключите другие устройства (по QR/ключу) для P2P-синхронизации; настройте резервное копирование/экспорт (Settings → Export).",
+  "При совместной работе включите шаринг пространства (Share) и назначьте права; для импорта из Notion/Markdown используйте «Import» в настройках."
+ ],
+ "es": "Anytype: local-first «second brain» — notes, databases, tasks and a graph with encryption",
+ "ef": [
+  "Anytype (anyproto/anytype-ts) is a free open-source personal knowledge app: notes, documents, tasks, databases (collections with object types and properties), wiki and a graph — in one place. Local-first: data is E2E-encrypted on your devices and syncs P2P.",
+  "Features: block editor (Notion-like) with headings/lists/code/quotes, typed objects (Task, Note, Book, Person...) and properties, sets/collections with filters and sorting, views (table/board/gallery/graph), templates, backlinks and graph, import/export Markdown/Notion/HTML and shared spaces.",
+  "Anytype is free for personal use (Any Source Available License, open source), runs on Windows 10/11 x64 (Anytype.Setup.0.58.0.exe), macOS, Linux, iOS, Android. For «Notion without the cloud»: confidential notes/projects stored locally and encrypted, device sync without a trusted server. Needs an account (keep the recovery key — without it data cannot be restored)."
+ ],
+ "eg": [
+  "Download Anytype.Setup.0.58.0.exe from GitHub releases (anyproto/anytype-ts) and install it.",
+  "Launch Anytype; create an account/profile (strong passphrase; keep the recovery key safe — it is required to recover encrypted data).",
+  "Create a space and the first object/note: + → Note/Page; type the text.",
+  "Configure types and properties: Types → create your own type (e.g. «Server»/«Car») and properties (text/date/number/relation).",
+  "Create a set/collection: + → Set → pick the object type; add objects and choose a view (table/board/gallery/graph).",
+  "Sync: Settings → Account/Devices — connect other devices (QR/key) for P2P sync; set up backup/export (Settings → Export).",
+  "For collaboration share the space (Share) and set permissions; import from Notion/Markdown via Import in settings."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также macOS/Linux/iOS/Android)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый (4 ядра рекомендуется)",
+  "ram": "1 ГБ (рекомендуется 2 ГБ)",
+  "disk": "500 МБ свободного места + данные",
+  "extra": "Аккаунт Anytype и ключ восстановления (хранить надёжно); интернет для синхронизации/шаринга; права администратора для установки; локальные данные шифруются E2E",
+  "cpuEn": "Any x86-compatible (4 cores recommended)",
+  "ramEn": "1 GB (2 GB recommended)",
+  "diskEn": "500 MB free space + data",
+  "extraEn": "Anytype account and recovery key (keep safe); internet for sync/sharing; admin rights for setup; local data E2E-encrypted"
+ },
+ "shot": {"action": "keep"}
+},
+"423": {
+ "s": "WinFsp: «FUSE для Windows» — платформа файловых систем в пользовательском режиме",
+ "f": [
+  "WinFsp (winfsp/winfsp) — бесплатная платформа с открытым кодом (GPLv3 с исключением для коммерческого использования; LGPL для DLL), «FUSE для Windows»: она позволяет писать файловые системы как обычные программы в пользовательском режиме (без драйвера ядра) и монтировать их как диски/папки Windows.",
+  "WinFsp включает: драйвер FSD (WinFsp-x64.sys), библиотеки разработчика (C/C++/C#/Rust/Go через привязки), утилиту Launcher (winfsp-x64.msi), примеры и совместимость с проектами вроде SSHFS-Win, rclone, S3-бакетов, облачных хранилищ, а также поддержку NTFS-семантики (права, потоки, oplocks, симлинки, кэширование). Это стандартная платформа для множества «облачных дисков» и виртуальных ФС на Windows.",
+  "WinFsp бесплатен (GPLv3/LGPL), работает на Windows 7–11 x64/x86 (winfsp-2.2.26323.msi). Полезен разработчикам (создание собственных ФС/виртуальных дисков) и пользователям — как зависимость программ (например, rclone mount, SSHFS-Win, ProjFS-аналоги), которые без него не смонтируют диск. Требует прав администратора для установки драйвера и перезагрузки/подписи драйвера (подписан Microsoft); рядовому пользователю нужен только как компонент для других утилит."
+ ],
+ "g": [
+  "Скачайте winfsp-2.2.26323.msi со страницы релизов GitHub (winfsp/winfsp) и запустите установку от имени администратора.",
+  "В мастере установки выберите компоненты (по умолчанию: Core + Developer — оставьте оба; для простого использования достаточно Core).",
+  "Завершите установку и при предложении перезагрузите Windows (драйвер WinFsp-x64.sys регистрируется при загрузке).",
+  "Проверьте: в «C:\\Program Files (x86)\\WinFsp\\bin» есть launcher.exe и setx; откройте PowerShell и выполните fsptool-x64.exe list — покажет статус драйвера (installed/running).",
+  "Установите программу, использующую WinFsp (например, rclone, SSHFS-Win или вашу ФС), и смонтируйте диск её средствами (rclone mount remote: X: — для проверки).",
+  "Для разработчиков: добавьте WinFsp\\inc и lib в проект (Visual Studio), соберите пример из репозитория (memfs/passthrough) и запустите launcher.exe yourfs.exe.",
+  "Если драйвер не стартует — проверьте подпись/антивирус, права администратора и журнал Event Viewer; удаление — через «Установка и удаление программ» (при этом все WinFsp-диски должны быть отмонтированы)."
+ ],
+ "es": "WinFsp: «FUSE for Windows» — a user-mode file system platform",
+ "ef": [
+  "WinFsp (winfsp/winfsp) is a free open-source platform (GPLv3 with a commercial exception; LGPL for DLLs), «FUSE for Windows»: it lets you write file systems as ordinary user-mode programs (no kernel driver) and mount them as Windows drives/folders.",
+  "WinFsp includes the FSD driver (WinFsp-x64.sys), developer libraries (C/C++/C#/Rust/Go bindings), the Launcher tool (winfsp-x64.msi), samples, and compatibility with projects like SSHFS-Win, rclone, S3 buckets and cloud storage, plus NTFS semantics (permissions, streams, oplocks, symlinks, caching). It is the standard platform for many «cloud drives» on Windows.",
+  "WinFsp is free (GPLv3/LGPL), runs on Windows 7–11 x64/x86 (winfsp-2.2.26323.msi). Useful for developers (building file systems/virtual drives) and users — as a dependency for rclone mount, SSHFS-Win etc. Needs admin rights and a reboot; signed by Microsoft."
+ ],
+ "eg": [
+  "Download winfsp-2.2.26323.msi from GitHub releases (winfsp/winfsp) and run setup as administrator.",
+  "In the wizard choose components (Core + Developer by default; Core is enough for simple use).",
+  "Finish and reboot Windows when prompted (the WinFsp-x64.sys driver registers at boot).",
+  "Check: C:\\Program Files (x86)\\WinFsp\\bin contains launcher.exe; run fsptool-x64.exe list in PowerShell to see the driver status.",
+  "Install a WinFsp-based program (rclone, SSHFS-Win or your FS) and mount a drive (e.g. rclone mount remote: X:).",
+  "For developers: add WinFsp\\inc and lib to your Visual Studio project, build a sample (memfs/passthrough) and run launcher.exe yourfs.exe.",
+  "If the driver does not start, check signature/antivirus, admin rights and Event Viewer; uninstall via Programs & Features (unmount all WinFsp drives first)."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ",
+  "disk": "50 МБ свободного места",
+  "extra": "Права администратора для установки драйвера; перезагрузка; драйвер подписан Microsoft; для разработки — Visual Studio (C/C++/C#); интернет не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB",
+  "diskEn": "50 MB free space",
+  "extraEn": "Admin rights for driver setup; reboot; Microsoft-signed driver; Visual Studio (C/C++/C#) for development; no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"424": {
+ "s": "Windows Defender Remover: скрипт полного отключения/удаления Защитника Windows (с большой осторожностью)",
+ "f": [
+  "Windows Defender Remover (ionuttbara/windows-defender-remover) — бесплатный набор скриптов (PowerShell/batch) с открытым кодом, который отключает и/или удаляет компоненты безопасности Windows: Microsoft Defender Antivirus, Security Center, SmartScreen, службы обновлений определений и связанные задачи планировщика. Инструмент предназначен для опытных администраторов/энтузиастов, которым нужно полностью убрать встроенный антивирус (например, при использовании стороннего решения или для стендов/тестов).",
+  "Скрипт предлагает варианты: Disable Antivirus and Security (отключение Защитника/центров безопасности), Disable Windows Update (отключение обновлений), Remove Defender (удаление файлов/служб) и др., внося изменения в реестр (политики Defender), службы, задачи планировщика и файлы в Program Files\\Windows Defender. Перед запуском создаётся точка восстановления/резервная копия реестра (по желанию), но откат не гарантирован — некоторые компоненты после удаления не восстановить без проверки целостности/переустановки Windows.",
+  "Windows Defender Remover бесплатен (открытый код), работает на Windows 10/11 (Defender.Remover.13.exe — самораспаковывающийся архив/скрипты). ВАЖНО: после применения компьютер остаётся без встроенной антивирусной защиты и обновлений безопасности — это резко повышает риск заражения; не рекомендуется для обычных домашних/рабочих ПК, которые выходят в интернет. Используйте только осознанно (изолированный стенд, тестовая машина, временное отключение при наличии проверенной альтернативы) и с полной резервной копией системы; соблюдайте лицензию Windows."
+ ],
+ "g": [
+  "Сделайте полную резервную копию/образ системы (Macrium Reflect/встроенное восстановление) и точку восстановления — откат после удаления Defender может быть затруднён.",
+  "Скачайте Defender.Remover.13.exe со страницы релизов GitHub (ionuttbara/windows-defender-remover) ТОЛЬКО из официального репозитория; проверьте файл антивирусом на другом ПК (файл может определяться как рискованный/«hacktool» — это ожидаемо для таких утилит).",
+  "Отключите в Windows «Защита от подделки» (Tamper Protection): «Безопасность Windows → Защита от вирусов и угроз → Управление параметрами → Защита от подделки = Выкл».",
+  "Запустите Defender.Remover.13.exe от имени администратора; распакуйте/выполните скрипт (Script_Run.bat / PowerShell-меню).",
+  "В меню выберите нужный пункт (например, «1 — Disable Antivirus and Security» или «Remove Defender»); подтвердите вводом «Y»; дождитесь выполнения и перезагрузки ПК.",
+  "Проверьте результат: «Безопасность Windows» (защита отключена/удалена), служба WinDefend в services.msc, Защитник в Диспетчере задач/Program Files\\Windows Defender.",
+  "Помните: система осталась без антивируса и обновлений безопасности — установите стороннюю защиту или восстановите систему; для возврата используйте точку восстановления/образ (команда отмены скрипта не гарантирует полный возврат)."
+ ],
+ "es": "Windows Defender Remover: script to fully disable/remove Windows Defender (use with great caution)",
+ "ef": [
+  "Windows Defender Remover (ionuttbara/windows-defender-remover) is a free open-source script set (PowerShell/batch) that disables and/or removes Windows security components: Microsoft Defender Antivirus, Security Center, SmartScreen, definition update services and related scheduled tasks. Intended for experienced admins/enthusiasts who need the built-in antivirus fully gone (e.g. with a third-party solution or for test benches).",
+  "It offers options: Disable Antivirus and Security, Disable Windows Update, Remove Defender etc., modifying the registry (Defender policies), services, scheduled tasks and files in Program Files\\Windows Defender. A restore point/registry backup may be created, but rollback is not guaranteed — some components cannot be restored without system file check/Windows reinstall.",
+  "Windows Defender Remover is free (open source), runs on Windows 10/11 (Defender.Remover.13.exe — self-extracting archive/scripts). IMPORTANT: after use the PC is left without built-in antivirus and security updates — a high infection risk; not recommended for ordinary internet-connected PCs. Use consciously (isolated test machine, temporary disabling with a trusted alternative) with a full system backup; respect the Windows licence."
+ ],
+ "eg": [
+  "Make a full system backup/image and a restore point — rolling back after Defender removal can be hard.",
+  "Download Defender.Remover.13.exe from GitHub releases (ionuttbara/windows-defender-remover) ONLY from the official repo; scan it on another PC (it may be flagged as a risk tool — expected for such utilities).",
+  "Turn off Tamper Protection: Windows Security → Virus & threat protection → Manage settings → Tamper Protection = Off.",
+  "Run Defender.Remover.13.exe as administrator; unpack/run the script (Script_Run.bat / PowerShell menu).",
+  "Choose the option (e.g. «1 — Disable Antivirus and Security» or «Remove Defender»), confirm with Y, wait for completion and reboot.",
+  "Check: Windows Security (protection off/removed), WinDefend service in services.msc, Defender in Task Manager/Program Files\\Windows Defender.",
+  "Remember: the system has no antivirus and no security updates — install a third-party solution or restore; to revert use the restore point/image (the script's undo is not a guaranteed full rollback)."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "128 МБ",
+  "disk": "50 МБ свободного места",
+  "extra": "Права администратора; отключённая «Защита от подделки»; полная резервная копия/точка восстановления; интернет для скачивания; НЕ рекомендуется на рабочих ПК с выходом в интернет",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "128 MB",
+  "diskEn": "50 MB free space",
+  "extraEn": "Admin rights; Tamper Protection off; full backup/restore point; internet to download; NOT recommended for internet-connected work PCs"
+ },
+ "shot": {"action": "keep"}
+},
+"425": {
+ "s": "Opensky: управление рабочим столом голосом/текстом через ChatGPT, Gemini Live или офлайн (Ollama+Whisper)",
+ "f": [
+  "Opensky (saadkamal/opensky) — бесплатная программа с открытым кодом, позиционируемая как «лучшая открытая альтернатива OpenAI Skydive» для macOS, Windows и Linux: она позволяет управлять рабочим столом голосом или текстом, используя ChatGPT/Gemini Live (облако) либо полностью офлайн на Ollama + Whisper.",
+  "Вы говорите или пишете команду («открой калькулятор», «найди файл», «сверни окна» и т.п.) — ИИ-модель интерпретирует её и выполняет действие на компьютере (запуск приложений, ввод текста, горячие клавиши, работа с окнами/файлами). Поддерживаются облачные модели (быстрые и «умные») и локальные (приватно, без интернета), а также голосовой ввод через локальный Whisper или облачный STT.",
+  "Opensky бесплатен (открытый код), Windows-сборка Opensky-0.9.18-win-x64-Setup.exe (Windows 10/11 x64), macOS/Linux. Полезен для автоматизации повторяющихся действий и управления ПК без мыши/клавиатуры (доступность, презентации, быстрые команды). Требует API-ключей для облачных моделей (OpenAI/Gemini) и интернета — либо довольно мощного ПК для офлайн-режима (Ollama+Whisper: 8+ ГБ RAM, GPU желательно); при первом запуске дайте приложению разрешения на управление вводом/экран. Проверяйте действия ИИ — он может ошибаться."
+ ],
+ "g": [
+  "Выберите режим: облачный (API-ключ OpenAI/Gemini) или офлайн (установите Ollama и модель, для голоса — Whisper; проверьте README).",
+  "Скачайте Opensky-0.9.18-win-x64-Setup.exe со страницы релизов GitHub (saadkamal/opensky) и установите.",
+  "Запустите Opensky; в настройках (Settings/Providers) введите API-ключ (или укажите локальный Ollama endpoint http://localhost:11434) и выберите модель.",
+  "Настройте голосовой ввод: выберите источник STT (локальный Whisper — путь к модели/размер, или облако) и микрофон.",
+  "Выдайте разрешения (микрофон, управление вводом/экран), назначьте горячую клавишу активации голоса/команды (push-to-talk).",
+  "Скажите/введите простую команду (например, «открой Блокнот») и проверьте выполнение; посмотрите лог/историю команд в приложении.",
+  "Ограничьте чувствительные операции (настройки подтверждений), держите под рукой отмену; обновляйтесь через релизы (проект ранний — проверяйте совместимость)."
+ ],
+ "es": "Opensky: controlling your desktop by voice or text via ChatGPT, Gemini Live or offline (Ollama+Whisper)",
+ "ef": [
+  "Opensky (saadkamal/opensky) is a free open-source program, positioned as «the best open-source alternative to OpenAI Skydive» for macOS, Windows and Linux: it lets you control the desktop by voice or text using ChatGPT/Gemini Live (cloud) or fully offline with Ollama + Whisper.",
+  "You say or type a command («open calculator», «find a file», «minimise windows»...) — the AI model interprets it and performs an action on the computer (launch apps, type text, hotkeys, windows/files). Cloud models (fast and smart) and local ones (private, offline) are supported, with voice input via local Whisper or cloud STT.",
+  "Opensky is free (open source), Windows build Opensky-0.9.18-win-x64-Setup.exe (Windows 10/11 x64), macOS/Linux. Useful for automating repetitive actions and hands-free PC control (accessibility, presentations). Needs API keys for cloud models (OpenAI/Gemini) and internet — or a strong PC for offline mode (Ollama+Whisper: 8+ GB RAM, GPU preferred). Grant input/screen permissions on first run. AI can err — review actions."
+ ],
+ "eg": [
+  "Choose the mode: cloud (OpenAI/Gemini API key) or offline (install Ollama and a model; Whisper for voice; see README).",
+  "Download Opensky-0.9.18-win-x64-Setup.exe from GitHub releases (saadkamal/opensky) and install it.",
+  "Launch Opensky; in Settings/Providers enter the API key (or the local Ollama endpoint http://localhost:11434) and pick a model.",
+  "Set up voice input: choose the STT source (local Whisper model/size or cloud) and the microphone.",
+  "Grant permissions (microphone, input/screen control) and assign the activation hotkey (push-to-talk).",
+  "Say/type a simple command (e.g. «open Notepad») and check execution; view the command history/log.",
+  "Limit sensitive operations (confirmation settings) and keep undo handy; update via releases (early project — check compatibility)."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также macOS/Linux)",
+  "bit": "x64",
+  "cpu": "4-ядерный (для офлайн-режима — 6+ ядер)",
+  "ram": "8 ГБ (рекомендуется 16 ГБ для Ollama+Whisper)",
+  "disk": "500 МБ (облачный режим) — 5+ ГБ (локальные модели Ollama/Whisper)",
+  "extra": "API-ключи OpenAI/Gemini + интернет (облачный режим) ИЛИ Ollama + локальные модели (офлайн); микрофон; права администратора для установки; разрешения на управление вводом/экраном; GPU желательно",
+  "cpuEn": "Quad-core (6+ cores for offline mode)",
+  "ramEn": "8 GB (16 GB recommended for Ollama+Whisper)",
+  "diskEn": "500 MB (cloud mode) — 5+ GB (local Ollama/Whisper models)",
+  "extraEn": "OpenAI/Gemini API keys + internet (cloud) OR Ollama + local models (offline); microphone; admin rights for setup; input/screen permissions; GPU preferred"
+ },
+ "shot": {"action": "keep"}
+},
+"426": {
+ "s": "BingGPT: настольное приложение для чата Bing/Copilot без браузера (архивный проект)",
+ "f": [
+  "BingGPT (dice2o/BingGPT) — бесплатное настольное приложение с открытым кодом (Electron), которое выводит чат Bing Chat (ныне Microsoft Copilot) в отдельное окно Windows/macOS/Linux: вопросы-ответы с ИИ, подсветка ответов, копирование, экспорт диалога в Markdown/PDF/PNG и тёмная тема — без открытия браузера.",
+  "Приложение подключается к Bing Chat через вашу сессию (cookie авторизации Microsoft/Bing, которые вводятся в настройках) и отображает диалог с ответами, ссылками и «творческими» режимами. Оно лёгкое и минималистичное (в отличие от тяжёлого Edge/веб-страницы), поддерживает историю чатов и горячие клавиши.",
+  "BingGPT бесплатен (MIT), Windows-сборка BingGPT-0.3.7-win32-x64-Setup.exe (Windows 10/11 x64). ВАЖНО: проект давно не обновлялся (архивный), а Bing Chat/Copilot неоднократно менял API/авторизацию — поэтому работоспособность не гарантирована: для входа может потребоваться свежий cookie, а часть функций может не работать. Полезен как лёгкий клиент для быстрых вопросов к Copilot, если текущая версия ещё авторизуется; для актуального доступа к Copilot лучше использовать веб/официальное приложение. Требует аккаунт Microsoft и интернет."
+ ],
+ "g": [
+  "Войдите в Bing/Copilot в браузере (Edge/Chrome) под своим аккаунтом Microsoft.",
+  "Скачайте BingGPT-0.3.7-win32-x64-Setup.exe со страницы релизов GitHub (dice2o/BingGPT) и установите.",
+  "Извлеките cookie сессии из браузера (расширение для экспорта cookies или DevTools → Application → Cookies для bing.com) — нужный параметр (_U) указан в README.",
+  "Запустите BingGPT → «Settings» → вставьте cookie и сохраните.",
+  "Откройте чат, введите вопрос и дождитесь ответа Copilot; проверьте, что авторизация прошла (если ошибка — обновите cookie/войдите заново).",
+  "Настройте тему/язык ответов («More Balanced/Creative» режимы, если доступны) и экспортируйте диалог (меню → Export) при необходимости.",
+  "Учитывайте, что проект архивный: при ошибках API обновите cookie, а если не помогает — используйте веб-версию Copilot; не вставляйте cookie в непроверенные сборки."
+ ],
+ "es": "BingGPT: desktop app for chatting with Bing/Copilot without a browser (archived project)",
+ "ef": [
+  "BingGPT (dice2o/BingGPT) is a free open-source desktop app (Electron) that puts Bing Chat (now Microsoft Copilot) in a separate Windows/macOS/Linux window: Q&A with AI, answer highlighting, copy, chat export to Markdown/PDF/PNG and a dark theme — without a browser.",
+  "It connects to Bing Chat using your session (Microsoft/Bing auth cookies entered in settings) and shows the dialog with answers, links and «creative» modes. Lightweight compared to Edge/web pages; keeps chat history and hotkeys.",
+  "BingGPT is free (MIT), Windows build BingGPT-0.3.7-win32-x64-Setup.exe (Windows 10/11 x64). IMPORTANT: the project is unmaintained (archived) and Bing Chat/Copilot changed APIs/auth many times — functionality is not guaranteed: you may need fresh cookies and some features may fail. Useful as a light Copilot client if auth still works; otherwise use the web/official app. Needs a Microsoft account and internet."
+ ],
+ "eg": [
+  "Sign in to Bing/Copilot in a browser (Edge/Chrome) with your Microsoft account.",
+  "Download BingGPT-0.3.7-win32-x64-Setup.exe from GitHub releases (dice2o/BingGPT) and install it.",
+  "Extract the session cookie from the browser (cookie export extension or DevTools → Application → Cookies for bing.com) — the _U value is described in the README.",
+  "Launch BingGPT → Settings → paste the cookie and save.",
+  "Open the chat, ask a question and wait for Copilot's answer; verify auth (on error refresh the cookie/re-login).",
+  "Set theme/answer language and export the chat (menu → Export) if needed.",
+  "Remember the project is archived: on API errors refresh the cookie; if it persists use web Copilot; never paste cookies into unofficial builds."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также macOS/Linux)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ",
+  "disk": "200 МБ свободного места",
+  "extra": "Electron встроен; аккаунт Microsoft и актуальный cookie сессии (_U); интернет; права администратора для установки; проект архивный — возможны сбои API",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB",
+  "diskEn": "200 MB free space",
+  "extraEn": "Electron bundled; Microsoft account and fresh session cookie (_U); internet; admin rights for setup; archived project — API may break"
+ },
+ "shot": {"action": "keep"}
+},
+"427": {
+ "s": "BatteryHub (Wireless Device Battery Monitor): заряд беспроводных мышей, клавиатур и геймпадов в трее",
+ "f": [
+  "Wireless Device Battery Monitor / BatteryHub (krisgfx9/Wireless-Device-Battery-Monitor) — бесплатная утилита для Windows, которая показывает уровень заряда беспроводных устройств (мышь, клавиатура, наушники, геймпад) в системном трее: иконка и всплывающая подсказка показывают проценты для каждого подключённого устройства.",
+  "Утилита считывает заряд через стандартные интерфейсы Windows (HID/Bluetooth-батарея, XInput-геймпады, устройства Logitech/Razer и др. — в зависимости от поддержки), уведомляет о низком заряде, ведёт список устройств и позволяет настроить значок/частоту опроса. Это удобно, когда мышь или геймпад внезапно «умирают» посреди работы или игры.",
+  "BatteryHub бесплатен (открытый код), Windows-сборка BatteryHub-Setup-1.1.5.exe (Windows 10/11 x64), требует .NET. Полезен пользователям с беспроводной периферией: видно заряд всех устройств в одном месте, предупреждение о разрядке, минимальная нагрузка. Не все устройства передают точный процент (Bluetooth LE — часто, проприетарные USB-донглы — реже); для них утилита может показывать только «Low/OK»."
+ ],
+ "g": [
+  "Подключите беспроводные устройства (мышь/клавиатуру/геймпад) к ПК (Bluetooth или USB-донгл) и убедитесь, что Windows их видит.",
+  "Скачайте BatteryHub-Setup-1.1.5.exe со страницы релизов GitHub (krisgfx9/Wireless-Device-Battery-Monitor) и установите.",
+  "Запустите BatteryHub — в трее появится иконка с общим зарядом; наведите курсор, чтобы увидеть список устройств и проценты.",
+  "Правый клик по иконке → «Devices/Show devices» — откройте окно со списком и обновите данные (Refresh).",
+  "В настройках (Settings) задайте частоту опроса, уведомления о низком заряде (например, <20%) и вид значка в трее.",
+  "Включите автозапуск с Windows; проверьте, что после переподключения устройства заряд обновляется (для Bluetooth иногда нужно переподключить).",
+  "Для устройств без точного процента (USB-донглы) ориентируйтесь на статус Low/OK; при необходимости установите фирменную утилиту производителя (Logitech G HUB/Razer Synapse) для точного отображения."
+ ],
+ "es": "BatteryHub (Wireless Device Battery Monitor): charge of wireless mice, keyboards and gamepads in the tray",
+ "ef": [
+  "Wireless Device Battery Monitor / BatteryHub (krisgfx9/Wireless-Device-Battery-Monitor) is a free Windows utility showing battery levels of wireless devices (mouse, keyboard, headphones, gamepad) in the system tray: the icon and tooltip show percentages for each connected device.",
+  "It reads battery via standard Windows interfaces (HID/Bluetooth battery, XInput gamepads, Logitech/Razer devices etc. depending on support), warns on low charge, lists devices and lets you tune the icon/polling rate.",
+  "BatteryHub is free (open source), Windows build BatteryHub-Setup-1.1.5.exe (Windows 10/11 x64), needs .NET. Useful for wireless peripherals: all charge levels in one place, low-battery alerts, minimal load. Not every device reports an exact percentage (Bluetooth LE often does, proprietary USB dongles less so); for those it may show only Low/OK."
+ ],
+ "eg": [
+  "Connect wireless devices (mouse/keyboard/gamepad) to the PC (Bluetooth or USB dongle) and make sure Windows sees them.",
+  "Download BatteryHub-Setup-1.1.5.exe from GitHub releases (krisgfx9/Wireless-Device-Battery-Monitor) and install it.",
+  "Launch BatteryHub — a tray icon with the overall charge appears; hover to see the device list and percentages.",
+  "Right-click the icon → Devices/Show devices — open the list window and Refresh.",
+  "In Settings set the polling rate, low-battery notifications (e.g. <20%) and tray icon style.",
+  "Enable autostart with Windows; check that the charge updates after reconnecting a device.",
+  "For devices without exact percentages (USB dongles) rely on Low/OK; optionally install the vendor utility (Logitech G HUB/Razer Synapse)."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ",
+  "disk": "50 МБ свободного места",
+  "extra": ".NET (в установщике); Bluetooth или USB-донгл устройств; права администратора для установки; интернет не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB",
+  "diskEn": "50 MB free space",
+  "extraEn": ".NET (bundled); Bluetooth or device USB dongle; admin rights for setup; no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"428": {
+ "s": "Git Extensions: полноценный графический клиент Git для Windows (коммиты, ветки, диффы, слияния)",
+ "f": [
+  "Git Extensions (gitextensions/gitextensions) — бесплатный мощный GUI-клиент Git для Windows с открытым кодом (.NET/WinForms): он строит наглядный граф коммитов/веток, позволяет коммитить, создавать/сливать/ребейзить ветки, просматривать диффы и файлы, разрешать конфликты, работать с удалёнными репозиториями (push/pull/fetch), подмодулями, stash, тегами и blame.",
+  "Возможности: встроенный редактор диффов (Kdiff3/собственный), история с поиском по коммитам/авторам, консоль Git для продвинутых операций, интеграция с Проводником (контекстное меню), Visual Studio, GitHub/Bitbucket/GitLab/Gitea/Azure DevOps (плагины), редактор .gitignore/настроек Git, а также установщик Git for Windows (по желанию).",
+  "Git Extensions бесплатен (MIT), работает на Windows 7–11 x64 (GitExtensions-x64-7.2.1.7-0aea2d6df.msi), требует .NET Framework 4.8+ и Git for Windows. Полезен разработчикам и администраторам, которым нужен визуальный клиент Git без изучения всех консольных команд: видеть ветки/слияния графически, аккуратно коммитить и решать конфликты. Для сложных операций доступна консоль Git — опытным пользователям не придётся переключаться между инструментами."
+ ],
+ "g": [
+  "Установите Git for Windows (git-scm.com), если его нет (можно поставить вместе с Git Extensions).",
+  "Скачайте GitExtensions-x64-7.2.1.7-0aea2d6df.msi со страницы релизов GitHub (gitextensions/gitextensions) и установите.",
+  "Запустите Git Extensions; на стартовом экране проверьте настройки Git (путь к git.exe), SSH и имени/почты (или задайте их позже).",
+  "Настройте глобальный профиль: «Settings → Git → Config» — user.name, user.email, редактор по умолчанию.",
+  "Откройте репозиторий: «Open repository» (папка с .git) или клонируйте: «Clone repository» (URL, папка, ветка).",
+  "В главном окне откройте граф коммитов (Browse/History), сделайте изменения: «Commit» (выберите файлы, введите сообщение), «Pull/Push/Fetch» для синхронизации, создание веток — «Create branch», слияние — «Merge/Rebase».",
+  "Для конфликтов используйте «Resolve conflicts» (встроенный merge tool), для отката — правый клик по коммиту → «Reset/Revert»; установите интеграцию с Проводником (Settings → Integration) для «Git Extensions → Open». "
+ ],
+ "es": "Git Extensions: full-featured Git GUI client for Windows (commits, branches, diffs, merges)",
+ "ef": [
+  "Git Extensions (gitextensions/gitextensions) is a free powerful open-source Git GUI client for Windows (.NET/WinForms): it shows a visual commit/branch graph and lets you commit, create/merge/rebase branches, view diffs and files, resolve conflicts, work with remotes (push/pull/fetch), submodules, stash, tags and blame.",
+  "Features: built-in diff editor (Kdiff3/own), history with commit/author search, a Git console for advanced operations, Explorer integration (context menu), Visual Studio integration, GitHub/Bitbucket/GitLab/Gitea/Azure DevOps plugins, .gitignore/Git settings editor and an optional Git for Windows installer.",
+  "Git Extensions is free (MIT), runs on Windows 7–11 x64 (GitExtensions-x64-7.2.1.7-0aea2d6df.msi), needs .NET Framework 4.8+ and Git for Windows. Useful for developers and admins who prefer a visual Git client: see branches/merges graphically, commit carefully and resolve conflicts. A Git console is available for advanced operations."
+ ],
+ "eg": [
+  "Install Git for Windows (git-scm.com) if not present (can be installed together with Git Extensions).",
+  "Download GitExtensions-x64-7.2.1.7-0aea2d6df.msi from GitHub releases (gitextensions/gitextensions) and install it.",
+  "Launch Git Extensions; on the start screen check Git settings (path to git.exe), SSH and name/email (or set later).",
+  "Configure the global profile: Settings → Git → Config — user.name, user.email, default editor.",
+  "Open a repository: Open repository (folder with .git) or Clone repository (URL, folder, branch).",
+  "In the main window open the commit graph (Browse/History), commit with «Commit», sync with Pull/Push/Fetch, create branches (Create branch), merge/rebase (Merge/Rebase).",
+  "For conflicts use Resolve conflicts (built-in merge tool), to undo right-click a commit → Reset/Revert; enable Explorer integration (Settings → Integration)."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (рекомендуется 512 МБ для больших репозиториев)",
+  "disk": "150 МБ свободного места",
+  "extra": ".NET Framework 4.8+ (в Windows 10/11); Git for Windows; права администратора для установки; интернет для удалённых репозиториев (GitHub/GitLab и др.)",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (512 MB recommended for large repositories)",
+  "diskEn": "150 MB free space",
+  "extraEn": ".NET Framework 4.8+ (Win10/11); Git for Windows; admin rights for setup; internet for remote repositories (GitHub/GitLab etc.)"
+ },
+ "shot": {"action": "keep"}
+},
+"429": {
+ "s": "WSM: запуск macOS-приложений на Windows (отдельные окна или полноценный рабочий стол Mac)",
+ "f": [
+  "WSM (mxhm11cr/WSM) — бесплатная программа с открытым кодом, которая позволяет запускать приложения macOS на Windows в отдельных окнах или использовать полноценный рабочий стол в «Mac-режиме»: это прослойка/эмуляция для запуска macOS-софта на ПК с Windows без покупки Mac.",
+  "WSM позиционируется как инструмент для запуска Mac-приложений на Windows: пользователь может открыть нужную программу в отдельном окне рядом с привычными окнами Windows или переключиться в полноценный рабочий стол Mac. Конфигурация/установка выполняется через установщик (WSM-Setup-0.2.9.exe), проект молодой и активно развивается.",
+  "WSM бесплатен (открытый код), Windows-сборка WSM-Setup-0.2.9.exe (Windows 10/11 x64). Скачивайте ТОЛЬКО с официального репозитория GitHub (mxhm11cr/WSM). Требует мощного ПК (8+ ГБ RAM, много места на диске), а совместимость приложений и производительность зависят от версии; возможны ограничения по лицензиям Apple/macOS. Подходит энтузиастам, которым нужно попробовать Mac-софт на Windows; для продакшн-задач надёжнее реальный Mac или официальные кроссплатформенные аналоги."
+ ],
+ "g": [
+  "Проверьте возможности ПК: 64-битная Windows 10/11, 8+ ГБ RAM (16 ГБ рекомендуется), 30+ ГБ свободного места, включённая виртуализация (BIOS/UEFI: VT-x/AMD-V, Hyper-V/WHPX — по README).",
+  "Скачайте WSM-Setup-0.2.9.exe ТОЛЬКО со страницы релизов официального репозитория GitHub (mxhm11cr/WSM) и запустите от имени администратора.",
+  "Следуйте мастеру установки (он проверит/установит необходимые компоненты — см. README проекта: Hyper-V/WHPX, дополнительные пакеты).",
+  "Запустите WSM после установки и завершите первичную настройку (первый запуск может занять время — подготовка окружения).",
+  "Выберите режим: «отдельные окна» (запуск приложения Mac в окне рядом с Windows) или «Mac-режим» (полноценный рабочий стол Mac) в настройках/при старте.",
+  "Откройте нужное Mac-приложение из меню/интерфейса; проверьте ввод/буфер обмена и производительность.",
+  "При проблемах проверьте компоненты виртуализации (Windows Features → Hyper-V/WHPX), перезагрузите ПК, обновитесь до последнего релиза; соблюдайте лицензии приложений и не используйте пиратский софт."
+ ],
+ "es": "WSM: run macOS apps on Windows (separate windows or a full Mac desktop)",
+ "ef": [
+  "WSM (mxhm11cr/WSM) is a free open-source program that lets you run macOS apps on Windows in separate windows or use a full desktop in «Mac mode»: a compatibility layer for running Mac software on a Windows PC without buying a Mac.",
+  "WSM is positioned as a way to run Mac apps on Windows: open an app in a separate window next to your Windows windows or switch to a full Mac desktop. Setup is done via the installer (WSM-Setup-0.2.9.exe); the project is young and evolving.",
+  "WSM is free (open source), Windows build WSM-Setup-0.2.9.exe (Windows 10/11 x64). Download ONLY from the official GitHub repo (mxhm11cr/WSM). Needs a powerful PC (8+ GB RAM, lots of disk); compatibility and performance depend on the version; Apple/macOS licence limits may apply. For enthusiasts; for production use a real Mac or cross-platform alternatives."
+ ],
+ "eg": [
+  "Check the PC: 64-bit Windows 10/11, 8+ GB RAM (16 GB recommended), 30+ GB free disk, virtualisation enabled (VT-x/AMD-V, Hyper-V/WHPX per README).",
+  "Download WSM-Setup-0.2.9.exe ONLY from GitHub releases of the official repo (mxhm11cr/WSM) and run it as administrator.",
+  "Follow the installer (it checks/installs prerequisites — see the README: Hyper-V/WHPX and extras).",
+  "Launch WSM after setup and complete the initial configuration (the first run may take a while).",
+  "Choose the mode: separate windows (a Mac app in a window next to Windows) or Mac mode (full Mac desktop).",
+  "Open the needed Mac app; check input/clipboard and performance.",
+  "On issues check virtualisation features (Windows Features → Hyper-V/WHPX), reboot, update to the latest release; respect app licences."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (64-битная)",
+  "bit": "x64",
+  "cpu": "4-ядерный 2,5 ГГц+ с поддержкой виртуализации (VT-x/AMD-V)",
+  "ram": "8 ГБ (рекомендуется 16 ГБ)",
+  "disk": "30+ ГБ свободного места",
+  "extra": "Включённая виртуализация (Hyper-V/WHPX — по README); права администратора; интернет для установки компонентов; скачивать только с официального репозитория; молодой проект — возможны ограничения совместимости",
+  "cpuEn": "Quad-core 2.5 GHz+ with virtualisation (VT-x/AMD-V)",
+  "ramEn": "8 GB (16 GB recommended)",
+  "diskEn": "30+ GB free space",
+  "extraEn": "Virtualisation enabled (Hyper-V/WHPX per README); admin rights; internet for components; download only from the official repo; young project — compatibility limits possible"
+ },
+ "shot": {"action": "keep"}
+},
+"430": {
+ "s": "Pikapika: бесплатный комикс-ридер на Flutter (онлайн-источники и локальные архивы)",
+ "f": [
+  "Pikapika (ComicSparks/pikapika) — бесплатный комикс-ридер с открытым кодом (Flutter/Dart), который позволяет читать комиксы из онлайн-источников (в основном китайских/азиатских площадок — манга/манхуа) и локальных файлов: список комиксов, поиск по источникам, главы, загрузка для офлайна и настраиваемый режим чтения.",
+  "Возможности: несколько источников (включаются в настройках), поиск/категории/теги, история и закладки, чтение слева-направо/справа-налево/вертикально, масштабирование, предзагрузка глав, избранное/подписки с проверкой обновлений, а также импорт локальных архивов (CBZ/ZIP) и синхронизация/экспорт закладок в облако (WebDAV).",
+  "Pikapika бесплатен (MIT), Windows-сборка pikapika-v1.8.32-windows-x86_64-flutter_3.38.4.zip (портативная, Windows 10/11 x64; также Android/iOS/macOS). Полезен любителям манги/манхуа: один ридер для нескольких источников с офлайн-загрузкой и удобным чтением. Интерфейс/источники в основном на китайском; некоторые источники требуют прокси/доступности; соблюдайте авторские права и условия площадок, не распространяйте пиратские копии."
+ ],
+ "g": [
+  "Скачайте pikapika-v1.8.32-windows-x86_64-flutter_3.38.4.zip со страницы релизов GitHub (ComicSparks/pikapika) и распакуйте в папку (например, C:\\Tools\\Pikapika).",
+  "Запустите pikapika.exe; при первом старте откройте настройки и включите/выберите нужные источники комиксов (парсеры).",
+  "Перейдите в раздел поиска/категорий, введите название или выберите жанр — появится список комиксов с обложками.",
+  "Откройте комикс → выберите главу → нажмите «Читать»; при желании «Загрузить/Download» для офлайна (выберите главы).",
+  "Настройте чтение: направление страниц (LTR/RTL/вертикально), двойные страницы, масштаб, фон — в настройках ридера (значок/меню вверху).",
+  "Добавьте комикс в подписки/избранное, чтобы отслеживать новые главы; проверьте раздел «Избранное/Подписки».",
+  "Для локальных файлов используйте «Локальная библиотека/Import» (CBZ/ZIP); при недоступности источника/загрузок проверьте сеть/прокси и обновления (парсеры меняются)."
+ ],
+ "es": "Pikapika: free Flutter comic reader (online sources and local archives)",
+ "ef": [
+  "Pikapika (ComicSparks/pikapika) is a free open-source comic reader (Flutter/Dart) for reading comics from online sources (mostly Chinese/Asian manga/manhua platforms) and local files: comic lists, source search, chapters, offline downloads and a customisable reading mode.",
+  "Features: multiple sources (enabled in settings), search/categories/tags, history and bookmarks, reading directions (LTR/RTL/vertical), zoom, chapter preloading, favourites/subscriptions with update checks, local archive import (CBZ/ZIP) and bookmark export/sync via WebDAV (optional).",
+  "Pikapika is free (MIT), Windows build pikapika-v1.8.32-windows-x86_64-flutter_3.38.4.zip (portable, Windows 10/11 x64; also Android/iOS/macOS). Useful for manga/manhua readers: one app for several sources with offline downloads. UI/sources are mostly Chinese; some sources need a proxy; respect copyright and platform terms."
+ ],
+ "eg": [
+  "Download pikapika-v1.8.32-windows-x86_64-flutter_3.38.4.zip from GitHub releases (ComicSparks/pikapika) and unpack it (e.g. C:\\Tools\\Pikapika).",
+  "Run pikapika.exe; on first start open settings and enable/pick the needed comic sources (parsers).",
+  "Go to search/categories, enter a title or pick a genre — a list of comics with covers appears.",
+  "Open a comic → pick a chapter → press Read; optionally Download for offline (pick chapters).",
+  "Set reading options: page direction (LTR/RTL/vertical), double pages, zoom, background in the reader settings.",
+  "Add comics to subscriptions/favourites to track new chapters.",
+  "For local files use Local library/Import (CBZ/ZIP); if a source fails check network/proxy and updates (parsers change)."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также Android/iOS/macOS)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (рекомендуется 512 МБ)",
+  "disk": "150 МБ свободного места + загрузки",
+  "extra": "Портативная сборка (Flutter); интернет к источникам; права администратора не требуются; для части источников может понадобиться прокси; GPU/DirectX для плавного скролла",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (512 MB recommended)",
+  "diskEn": "150 MB free space + downloads",
+  "extraEn": "Portable Flutter build; internet to sources; no admin rights; some sources may need a proxy; GPU/DirectX for smooth scrolling"
+ },
+ "shot": {"action": "keep"}
+},
+"431": {
+ "s": "FluentCleaner: быстрая чистилка Windows в стиле WinUI 3 (аналог CCleaner с 4000+ правил)",
+ "f": [
+  "FluentCleaner (builtbybel/FluentCleaner) — бесплатная утилита очистки Windows с открытым кодом, «красивая быстрая альтернатива CCleaner» на нативном WinUI 3: она находит и удаляет временные файлы, кэш браузеров, логи, остатки обновлений и мусор, используя более 4000 открытых правил очистки, и показывает всё, что будет удалено, до подтверждения.",
+  "Возможности: анализ диска с категориями (Windows, браузеры, приложения, кэши, логи), включение/выключение категорий, предварительный просмотр списка файлов и их размеров, безопасная очистка в корзину при желании, а также дополнительные инструменты (управление автозагрузкой/службами — в зависимости от версии), лёгкий интерфейс WinUI 3 с тёмной темой.",
+  "FluentCleaner бесплатен (открытый код), Windows-сборка FluentCleaner-win-x64.zip 26.12.27 (Windows 10/11 x64). Полезен для регулярной быстрой очистки ПК: временные файлы Windows/браузеров/приложений, кэши обновлений и логи удаляются в пару кликов, а правила открыты и проверяемы. Перед очисткой проверяйте список (уберите категории с нужными вам кэшами, например загрузки браузера); авторы предупреждают, что это молодой проект — создайте точку восстановления/пользуйтесь предпросмотром."
+ ],
+ "g": [
+  "Скачайте FluentCleaner-win-x64.zip со страницы релизов GitHub (builtbybel/FluentCleaner) и распакуйте (или установите, если есть установщик).",
+  "Запустите FluentCleaner (от имени администратора для доступа к системным папкам); при первом запуске дождитесь загрузки правил (они в комплекте).",
+  "Нажмите «Scan/Analyze» — приложение просканирует категории (Windows, браузеры, приложения, кэши) и покажет объёмы.",
+  "Просмотрите результаты: раскройте категории, проверьте список файлов и размеры (что будет удалено); снимите галочки с того, что нужно сохранить (пароли/сессии/загрузки).",
+  "Нажмите «Clean» и подтвердите; при желании включите «переместить в корзину»/выберите безопасный режим.",
+  "Проверьте отчёт об очистке (сколько освобождено) и повторите сканирование для контроля.",
+  "Для расширенных функций (автозагрузка/службы/правила) используйте соответствующие разделы; обновляйте правила вместе с релизами."
+ ],
+ "es": "FluentCleaner: fast WinUI 3 Windows cleaner (a CCleaner alternative with 4000+ rules)",
+ "ef": [
+  "FluentCleaner (builtbybel/FluentCleaner) is a free open-source Windows cleaning utility, a «fast, beautiful CCleaner alternative» built with native WinUI 3: it finds and deletes temp files, browser caches, logs, update leftovers and junk using 4000+ open cleaning rules and shows everything that will be removed before you confirm.",
+  "Features: disk analysis by category (Windows, browsers, apps, caches, logs), per-category toggles, preview of the file list and sizes, safe cleaning (optionally to Recycle Bin) and extra tools (startup/services depending on version), a light WinUI 3 UI with dark theme.",
+  "FluentCleaner is free (open source), Windows build FluentCleaner-win-x64.zip 26.12.27 (Windows 10/11 x64). Useful for regular quick cleanup: temp files, browser/app caches, update caches and logs go in a couple of clicks, and the rules are open. Review the list before cleaning; it is a young project — create a restore point/use the preview."
+ ],
+ "eg": [
+  "Download FluentCleaner-win-x64.zip from GitHub releases (builtbybel/FluentCleaner) and unpack it (or install if an installer is provided).",
+  "Run FluentCleaner as administrator for system folders; wait for the bundled rules to load.",
+  "Press Scan/Analyze — categories (Windows, browsers, apps, caches) are scanned with sizes.",
+  "Review results: expand categories, check the file list/sizes; untick what to keep (passwords/sessions/downloads).",
+  "Press Clean and confirm; optionally enable moving to the Recycle Bin.",
+  "Check the cleanup report (space freed) and rescan to verify.",
+  "Use the extra sections for startup/services/rules; update rules with new releases."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (WinUI 3)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ",
+  "disk": "100 МБ свободного места",
+  "extra": "Windows App Runtime/WinUI 3 (в сборке); права администратора для системных папок; интернет не требуется (обновления — по желанию); молодой проект — проверяйте предпросмотр",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB",
+  "diskEn": "100 MB free space",
+  "extraEn": "Windows App Runtime/WinUI 3 (bundled); admin rights for system folders; no internet needed; young project — review the preview"
+ },
+ "shot": {"action": "keep"}
+},
+"432": {
+ "s": "cow: лёгкий HTTP-прокси с автоматическим выбором по PAC (обход блокировок для браузера)",
+ "f": [
+  "cow (cyfdecyf/cow) — бесплатный лёгкий HTTP-прокси с открытым кодом (Go), который автоматически выбирает, какие сайты пускать напрямую, а какие через прокси (или несколько прокси) по PAC-файлу/pac-правилам, SOCKS/SSH-туннелям и списку доменов. Он запускается локально (127.0.0.1:7777) и работает как «умный» прокси между браузером и внешним миром.",
+  "Возможности: PAC-режим (автоматический выбор: прямой/через прокси по правилам), список своих правил (direct/proxy/block), цепочки прокси и балансировка, поддержка SOCKS5/HTTP-прокси и SSH-туннеля, кэширование DNS, журнал и статистика, работа в качестве системного прокси/расширения браузера (SwitchyOmega). Настройки в простом конфиге config.json (listen, proxy, pac-url, rule и др.).",
+  "cow бесплатен (MIT), Windows-сборка cow-win64-0.9.8.zip (портативная, Windows 7–11 x64/x86), macOS/Linux. Полезен для браузера, когда нужно автоматически отправлять «заблокированные» сайты через прокси, а остальные — напрямую (меньше нагрузки и скорости), без настройки для каждого сайта вручную. Требует настроенный внешний прокси/SOCKS/SSH и понимание правил; генерировать трафик через запрещённые/незаконные цели нельзя; проект давно не обновляется — проверяйте совместимость."
+ ],
+ "g": [
+  "Скачайте cow-win64-0.9.8.zip со страницы релизов GitHub (cyfdecyf/cow) и распакуйте cow.exe в папку (например, C:\\Tools\\cow).",
+  "Создайте/отредактируйте config.json рядом с cow.exe (или укажите свой): listen = \"127.0.0.1:7777\", proxy = \"socks5://127.0.0.1:1080\" (или http://proxy:port / ssh://user@host), pac = ... (URL или файл PAC), block/direct правила (см. README).",
+  "Запустите: cow.exe -config=config.json (флаг/имя см. cow.exe -h); в консоли появится «Listening on 127.0.0.1:7777».",
+  "Проверьте прокси: откройте в PowerShell curl.exe -x http://127.0.0.1:7777 -I https://example.com — должен вернуться ответ.",
+  "Настройте браузер/расширение: в SwitchyOmega создайте профиль «cow» (HTTP 127.0.0.1:7777) или укажите PAC-адрес, который отдаёт cow (по умолчанию он предоставляет PAC по адресу http://127.0.0.1:7777/pac — проверьте README).",
+  "Проверьте логи в консоли — видно, какие сайты идут напрямую (direct), а какие через proxy; правила поправьте в config.json и перезапустите.",
+  "Для автозапуска создайте ярлык/задачу планировщика; не публикуйте прокси на внешний интерфейс (listen только 127.0.0.1); соблюдайте законы и не передавайте запрещённый трафик."
+ ],
+ "es": "cow: lightweight HTTP proxy with automatic PAC selection (browser unblocking)",
+ "ef": [
+  "cow (cyfdecyf/cow) is a free lightweight open-source HTTP proxy (Go) that automatically decides which sites go direct and which via a proxy (or multiple proxies) based on PAC rules, SOCKS/SSH tunnels and domain lists. It runs locally (127.0.0.1:7777) as a «smart» proxy between your browser and the world.",
+  "Features: PAC mode (direct/proxy selection by rules), custom rules (direct/proxy/block), proxy chains/balancing, SOCKS5/HTTP proxies and SSH tunnel, DNS caching, logs and stats, system proxy/SwitchyOmega integration. Configured in a simple config.json (listen, proxy, pac, rule etc.).",
+  "cow is free (MIT), Windows build cow-win64-0.9.8.zip (portable, Windows 7–11 x64/x86), macOS/Linux. Useful to route «blocked» sites via a proxy automatically while others go direct (less load), without per-site setup. Needs an external proxy/SOCKS/SSH and rule knowledge; no illegal traffic; the project is old — check compatibility."
+ ],
+ "eg": [
+  "Download cow-win64-0.9.8.zip from GitHub releases (cyfdecyf/cow) and unpack cow.exe (e.g. C:\\Tools\\cow).",
+  "Create/edit config.json next to cow.exe: listen = \"127.0.0.1:7777\", proxy = \"socks5://127.0.0.1:1080\" (or http://proxy:port / ssh://user@host), pac = ... (URL or file), direct/block rules (see README).",
+  "Run: cow.exe -config=config.json (see cow.exe -h); the console shows «Listening on 127.0.0.1:7777».",
+  "Test: curl.exe -x http://127.0.0.1:7777 -I https://example.com in PowerShell should return a response.",
+  "Configure the browser/extension: SwitchyOmega profile «cow» (HTTP 127.0.0.1:7777) or the PAC URL served by cow (usually http://127.0.0.1:7777/pac — check README).",
+  "Watch console logs: which sites go direct and which via proxy; fix rules in config.json and restart.",
+  "For autostart use a shortcut/scheduled task; bind listen to 127.0.0.1 only; obey laws and no illegal traffic."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11 (также macOS/Linux)",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "32 МБ",
+  "disk": "15 МБ свободного места",
+  "extra": "Портативная сборка; внешний прокси/SOCKS/SSH для proxied-трафика; локальный порт 7777; редактирование config.json; интернет; права администратора не требуются",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "32 MB",
+  "diskEn": "15 MB free space",
+  "extraEn": "Portable build; external proxy/SOCKS/SSH for proxied traffic; local port 7777; config.json editing; internet; no admin rights"
+ },
+ "shot": {"action": "keep"}
+},
+"433": {
+ "s": "ViVeTool: включение скрытых функций Windows 10/11 (Velocity ID feature flags)",
+ "f": [
+  "ViVeTool (thebookisclosed/ViVe) — бесплатная утилита с открытым кодом (C++), которая управляет скрытыми функциями Windows 10/11 через Velocity feature flags: она включает/отключает экспериментальные возможности, ещё не активированные Microsoft для вашего устройства (новый интерфейс Проводника, улучшения панели задач, экспериментальные функции и т.п.).",
+  "Утилита работает через изменения в реестре/API Velocity (FeatureManagement): команды /enable /disable /query /fullreset по ID функции (например, ViVeTool /enable /id:39072091). Функции задаются числовыми ID, которые энтузиасты публикуют в сообществе (Twitter/X, форумы, сайт проектов); после изменения нужна перезагрузка/перезапуск Проводника.",
+  "ViVeTool бесплатен (MIT), Windows-сборка ViVeTool-v0.3.4-IntelAmd.zip (x64/x86, Windows 10/11; есть ARM-сборка). Полезен энтузиастам, которые хотят раньше других попробовать новые функции Windows, а также разработчикам/тестировщикам. ВАЖНО: скрытые функции могут быть нестабильными, ломать систему/обновления и конфликтовать; всегда создавайте точку восстановления, а откат делайте командой /fullreset или отключением конкретного ID; не используйте странные ID из непроверенных источников."
+ ],
+ "g": [
+  "Создайте точку восстановления системы (Create a Restore Point) и запишите текущий список функций: ViVeTool /query (сохраните вывод в файл).",
+  "Скачайте ViVeTool-v0.3.4-IntelAmd.zip со страницы релизов GitHub (thebookisclosed/ViVe) и распакуйте в папку (например, C:\\Tools\\ViVe).",
+  "Откройте терминал от имени администратора и перейдите в папку: cd C:\\Tools\\ViVe.",
+  "Посмотрите возможности/справку: vivetool /help; проверьте конкретный ID: vivetool /query /id:39072091 (покажет состояние 0/1/2).",
+  "Включите функцию: vivetool /enable /id:39072091 (можно несколько ID через запятую); для отключения: vivetool /disable /id:39072091.",
+  "Перезапустите Проводник или перезагрузите ПК; проверьте появление функции (настройки/Проводник).",
+  "При проблемах откатите: vivetool /disable /id:... или полный сброс: vivetool /fullreset (с перезагрузкой); точку восстановления используйте при серьёзных сбоях."
+ ],
+ "es": "ViVeTool: enabling hidden Windows 10/11 features (Velocity ID feature flags)",
+ "ef": [
+  "ViVeTool (thebookisclosed/ViVe) is a free open-source tool (C++) that controls hidden Windows 10/11 features via Velocity feature flags: it enables/disables experimental capabilities Microsoft has not yet enabled for your device (new Explorer UI, taskbar improvements, unconfirmed features etc.).",
+  "It works through the Velocity (FeatureManagement) registry/API: commands /enable /disable /query /fullreset by feature ID (e.g. ViVeTool /enable /id:39072091). Feature IDs are numeric and published by the community; a reboot/Explorer restart is needed after changes.",
+  "ViVeTool is free (MIT), Windows build ViVeTool-v0.3.4-IntelAmd.zip (x64/x86, Windows 10/11; ARM build exists). Useful for enthusiasts wanting new Windows features early and for testers. IMPORTANT: hidden features may be unstable, break the system/updates; always make a restore point and roll back with /fullreset or /disable; avoid untrusted IDs."
+ ],
+ "eg": [
+  "Create a System Restore Point and record current features: ViVeTool /query (save the output).",
+  "Download ViVeTool-v0.3.4-IntelAmd.zip from GitHub releases (thebookisclosed/ViVe) and unpack it (e.g. C:\\Tools\\ViVe).",
+  "Open a terminal as Administrator and cd C:\\Tools\\ViVe.",
+  "Check help: vivetool /help; query an ID: vivetool /query /id:39072091 (shows 0/1/2).",
+  "Enable: vivetool /enable /id:39072091 (comma-separated IDs allowed); disable: vivetool /disable /id:...",
+  "Restart Explorer or reboot; check the feature appears.",
+  "To revert: vivetool /disable /id:... or vivetool /fullreset (with reboot); use the restore point for serious issues."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11",
+  "bit": "x64/x86 (есть ARM-сборка)",
+  "cpu": "Любой x86-совместимый",
+  "ram": "32 МБ",
+  "disk": "10 МБ свободного места",
+  "extra": "Права администратора; точка восстановления перед изменениями; перезагрузка/перезапуск Проводника; интернет для скачивания; экспериментальные функции могут быть нестабильны",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "32 MB",
+  "diskEn": "10 MB free space",
+  "extraEn": "Admin rights; restore point before changes; reboot/Explorer restart; internet to download; experimental features may be unstable"
+ },
+ "shot": {"action": "keep"}
+},
+"434": {
+ "s": "FontForge: бесплатный редактор шрифтов с открытым кодом (TTF/OTF/WOFF, создание и правка глифов)",
+ "f": [
+  "FontForge (fontforge/fontforge) — бесплатный профессиональный редактор шрифтов с открытым кодом (C/Python): он создаёт, редактирует и конвертирует шрифты в форматах TTF, OTF, WOFF/WOFF2, SVG, Type1, Bitmap (BDF/PCF) и др. В нём можно рисовать и править контуры глифов, задавать метрики/кернинг, OpenType-таблицы (GSUB/GPOS), кодировки и особенности (Unicode), а также скриптовать через Python API.",
+  "Возможности: работа с глифами (точки, кривые Безье, наложение, фон), кернинг/классы, автоматическое создание акцентов и составных глифов, проверка шрифта (открытые контуры, перекрытия), импорт/экспорт из SVG/EPS/PNG, конвертация между форматами, субсеты и объединение шрифтов, встроенный редактор метрик и предпросмотр (в т.ч. кастомных строк), а также утилиты (FontForge Scripting — автоматизация пакетных операций).",
+  "FontForge бесплатен (GPL-3.0), Windows-сборка FontForge-2025-10-09-Windows-x64.exe (Windows 10/11 x64; также Linux/macOS). Полезен дизайнерам шрифтов, веб-разработчикам (генерация веб-шрифтов/сабсетов, правка ошибок в существующих шрифтах), локализаторам (добавление кириллицы/символов) и энтузиастам. Интерфейс непривычный (GTK), кривая обучения заметная, но это самый мощный бесплатный редактор шрифтов; для простых операций (конвертация/сабсет) подойдёт и CLI-режим fontforge -script."
+ ],
+ "g": [
+  "Скачайте FontForge-2025-10-09-Windows-x64.exe со страницы релизов GitHub (fontforge/fontforge) и установите.",
+  "Запустите FontForge; при первом старте выберите язык/настройки и создайте новый шрифт: File → New (пустой шрифт) или откройте существующий: File → Open (TTF/OTF/WOFF/SFD).",
+  "Посмотрите таблицу глифов: Encoding → «Reencode» (Unicode Full), затем двойной клик по глифу — откроется окно редактирования.",
+  "Рисуйте/правьте контуры: инструменты в панели (Pen/Draw, Spiro), задайте опорные точки/кривые; для эталона используйте фоновый слой (уже отрисованное в «Bkwd» слое).",
+  "Настройте метрики и кернинг: Metrics (ширина/боковые отступы), GPOS/GSUB (FontInfo → Lookups) или вручную через Kern; для составных глифов — Element → Build → Build Composite Glyphs.",
+  "Проверьте шрифт: Element → Validation → Validate (открытые контуры/ошибки), затем «File → Save» (.sfd) и экспорт: File → Generate Fonts → выберите TTF/OTF/WOFF и параметры.",
+  "Для конвертации/сабсета/автоматизации используйте CLI: fontforge -script yourscript.pe (или интерактивно в терминале); установите готовый шрифт в Windows (двойной клик по .ttf → «Установить»)."
+ ],
+ "es": "FontForge: free open-source font editor (TTF/OTF/WOFF, glyph creation and editing)",
+ "ef": [
+  "FontForge (fontforge/fontforge) is a free professional open-source font editor (C/Python): creates, edits and converts fonts in TTF, OTF, WOFF/WOFF2, SVG, Type1, Bitmap (BDF/PCF) and more. You can draw/edit glyph outlines, set metrics/kerning, OpenType tables (GSUB/GPOS), encodings (Unicode) and script via the Python API.",
+  "Features: glyph editing (points, Bézier curves, layers, background), kerning/classes, automatic accents and composite glyphs, font validation (open contours, overlaps), SVG/EPS/PNG import/export, format conversion, subsetting/merging, metrics editor and previews, plus FontForge Scripting for batch automation.",
+  "FontForge is free (GPL-3.0), Windows build FontForge-2025-10-09-Windows-x64.exe (Windows 10/11 x64; Linux/macOS). Useful for type designers, web developers (webfonts/subsets, fixes), localisers (Cyrillic/extra glyphs) and enthusiasts. The GTK UI takes learning, but it is the most powerful free font editor; CLI fontforge -script covers simple conversions."
+ ],
+ "eg": [
+  "Download FontForge-2025-10-09-Windows-x64.exe from GitHub releases (fontforge/fontforge) and install it.",
+  "Launch FontForge; pick language/settings; new font: File → New, or open existing: File → Open (TTF/OTF/WOFF/SFD).",
+  "View the glyph grid: Encoding → Reencode (Unicode Full); double-click a glyph to open the editor.",
+  "Draw/edit outlines with the Pen/Curve tools; use the background layer as reference.",
+  "Set metrics/kerning: Metrics (width/bearings), GPOS/GSUB via FontInfo → Lookups, or Kern; Element → Build → Build Composite Glyphs for composites.",
+  "Validate: Element → Validation → Validate; save File → Save (.sfd) and export: File → Generate Fonts → TTF/OTF/WOFF with options.",
+  "For conversion/subsetting/automation use CLI: fontforge -script yourscript.pe; install the result in Windows by double-clicking the .ttf → Install."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также Linux/macOS)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "512 МБ (рекомендуется 1 ГБ для больших CJK-шрифтов)",
+  "disk": "300 МБ свободного места",
+  "extra": "GTK/Cairo (в установщике); права администратора для установки; Python (в комплекте — для скриптов); интернет не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "512 MB (1 GB recommended for large CJK fonts)",
+  "diskEn": "300 MB free space",
+  "extraEn": "GTK/Cairo (bundled); admin rights for setup; Python (bundled for scripts); no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"435": {
+ "s": "Pixi: быстрый менеджер пакетов и окружений для conda/PyPI-разработки (на Rust)",
+ "f": [
+  "Pixi (prefix-dev/pixi) — бесплатный менеджер пакетов и окружений с открытым кодом (Rust) для работы с экосистемой conda (conda-forge/bioconda) и PyPI: он создаёт воспроизводимые окружения (по файлу pixi.toml/pixi.lock), устанавливает пакеты за секунды (использует собственный решатель на Rust и кэш), не требует глобальной установки conda/Python и работает на Windows, macOS и Linux.",
+  "Возможности: проектные окружения (pixi init, pixi add, pixi run, pixi shell), глобальные инструменты (pixi global install — «как pipx/winget» для CLI-утилит из conda-forge), задачи (tasks в pixi.toml — аналог npm scripts), несколько платформ (linux-64/win-64/osx-arm64) в одном проекте, интеграция с PyPI-пакетами, кэш и lock-файл для воспроизводимости, а также запуск без установки (pixi run python ...).",
+  "Pixi бесплатен (BSD-3-Clause), Windows-сборка pixi-x86_64-pc-windows-msvc.msi 0.87.0 (Windows 10/11 x64; также Linux/macOS). Полезен Python-разработчикам, дата-сайентистам и DevOps: вместо тяжёлого conda — быстрые воспроизводимые окружения и единый инструмент для Python-пакетов и бинарных зависимостей (CUDA, GDAL, ffmpeg и др. из conda-forge). Требует интернета для загрузки пакетов; знание pixi.toml."
+ ],
+ "g": [
+  "Скачайте pixi-x86_64-pc-windows-msvc.msi со страницы релизов GitHub (prefix-dev/pixi) и установите (или установите через PowerShell-скрипт с pixi.sh).",
+  "Откройте новый терминал и проверьте: pixi --version.",
+  "Создайте проект: mkdir myproj && cd myproj && pixi init — появится pixi.toml; добавьте пакеты: pixi add python numpy pandas (или конкретные версии).",
+  "Запустите команду в окружении: pixi run python -c \"import numpy; print(numpy.__version__)\"; для интерактивной оболочки: pixi shell.",
+  "Добавьте PyPI-пакет: pixi add --pypi requests (или секция pypi в pixi.toml); для задач добавьте [tasks] в pixi.toml и запускайте pixi run <task>.",
+  "Установите глобальные инструменты: pixi global install ruff ffmpeg — доступны из любого места; проверьте pixi global list.",
+  "Фиксируйте окружение: pixi.lock обновляется автоматически — коммитьте его в git для воспроизводимости; на другой машине достаточно pixi install."
+ ],
+ "es": "Pixi: fast package and environment manager for conda/PyPI development (in Rust)",
+ "ef": [
+  "Pixi (prefix-dev/pixi) is a free open-source package and environment manager (Rust) for the conda ecosystem (conda-forge/bioconda) and PyPI: it creates reproducible environments (pixi.toml/pixi.lock), installs packages in seconds (own Rust solver and cache), needs no global conda/Python and runs on Windows, macOS and Linux.",
+  "Features: project environments (pixi init, pixi add, pixi run, pixi shell), global tools (pixi global install — like pipx/winget for conda-forge CLI tools), tasks in pixi.toml (npm-scripts-like), multi-platform (linux-64/win-64/osx-arm64) in one project, PyPI integration, cache and lock file for reproducibility.",
+  "Pixi is free (BSD-3-Clause), Windows build pixi-x86_64-pc-windows-msvc.msi 0.87.0 (Windows 10/11 x64; Linux/macOS). Useful for Python developers, data scientists and DevOps: fast reproducible environments instead of heavy conda and one tool for Python and binary deps (CUDA, GDAL, ffmpeg from conda-forge). Needs internet for packages; pixi.toml knowledge."
+ ],
+ "eg": [
+  "Download pixi-x86_64-pc-windows-msvc.msi from GitHub releases (prefix-dev/pixi) and install it (or use the PowerShell installer from pixi.sh).",
+  "Open a new terminal and check: pixi --version.",
+  "Create a project: mkdir myproj && cd myproj && pixi init — pixi.toml appears; add packages: pixi add python numpy pandas.",
+  "Run in the environment: pixi run python -c \"import numpy; print(numpy.__version__)\"; interactive shell: pixi shell.",
+  "Add a PyPI package: pixi add --pypi requests; add [tasks] in pixi.toml and run pixi run <task>.",
+  "Install global tools: pixi global install ruff ffmpeg — available anywhere; see pixi global list.",
+  "Commit pixi.lock to git for reproducibility; on another machine just run pixi install."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также Linux/macOS)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый (многоядерный ускоряет распаковку)",
+  "ram": "256 МБ (рекомендуется 1 ГБ+ для больших окружений)",
+  "disk": "100 МБ + место под пакеты/кэш (1–10 ГБ)",
+  "extra": "Интернет для загрузки пакетов (conda-forge/PyPI); права администратора для установки MSI; терминал PowerShell/cmd; знание pixi.toml",
+  "cpuEn": "Any x86-compatible (multi-core speeds extraction)",
+  "ramEn": "256 MB (1 GB+ recommended for big environments)",
+  "diskEn": "100 MB + packages/cache space (1–10 GB)",
+  "extraEn": "Internet for packages (conda-forge/PyPI); admin rights for MSI setup; PowerShell/cmd terminal; pixi.toml knowledge"
+ },
+ "shot": {"action": "keep"}
+},
+"436": {
+ "s": "mpv PlayKit (mpv-lazy): готовый «всё-в-одном» конфиг и набор улучшений для видеоплеера mpv",
+ "f": [
+  "mpv PlayKit / mpv-lazy (hooke007/mpv_PlayKit) — бесплатный набор конфигов, шейдеров, скриптов и настроек для популярного видеоплеера mpv (сборка «mpv-lazy»): он превращает голый mpv в удобный современный плеер с качественной обработкой видео и «из коробки» настроенным интерфейсом.",
+  "В комплект входят: конфигурация с профилями качества/апскейлинга (FSRCNNX/Anime4K-подобные шейдеры, дебаггинг-профили), набор скриптов (автозагрузка субтитров, osc-меню, управление плейлистом, параметры окна/трей), обновляемые шрифты/иконки и утилиты (установщик mpv-lazy-20260510.exe на базе mpv с автонастройкой), а также опциональные дополнения (масштабирование без потери чёткости, HDR-тонмаппинг на SDR, интерполяция).",
+  "mpv PlayKit бесплатен (открытый код; mpv — GPL), Windows-сборка mpv-lazy-20260510.exe (Windows 10/11 x64; также портативные архивы). Полезен тем, кто смотрит видео/аниме на ПК и хочет «лучшую картинку» от mpv без ручной настройки шейдеров: готовые профили, апскейлинг и субтитры. Требует понимания, что mpv-lazy — сторонняя сборка mpv (конфиг можно менять в portable_config); для слабых GPU включайте лёгкие профили (gpu-hq без тяжёлых шейдеров), а для HDR — соответствующий дисплей/тонмаппинг."
+ ],
+ "g": [
+  "Скачайте mpv-lazy-20260510.exe со страницы релизов GitHub (hooke007/mpv_PlayKit) и запустите (установщик распакует mpv с конфигом и спросит папку/параметры).",
+  "После установки откройте папку mpv-lazy (или portable_config); файл mpv.conf содержит основные настройки, а папка scripts/ — скрипты (osc, autoload и др.).",
+  "Запустите mpv.exe и откройте видео (перетаскиванием или «Открыть файл»); убедитесь, что интерфейс/меню (правый клик) работают.",
+  "Выберите профиль качества: в mpv.conf раскомментируйте/включите нужный профиль (например, [Anime4K]/SR/FSRCNNX) или задайте в context menu; начните с «medium» — при лагах снизьте.",
+  "Для субтитров проверьте автозагрузку (скрипт) и настройки шрифта/размера: Subtitle → Font; при необходимости включите osc-меню/трей (скрипты в scripts/).",
+  "Проверьте производительность: включите статистику mpv (клавиша I / Shift+i) — следите за dropped frames и GPU load; тяжёлые шейдеры отключите на слабых картах.",
+  "Обновляйте набор новыми релизами (конфиг можно переносить в portable_config), добавляйте свои скрипты в scripts/ и настройки — изменения в mpv.conf."
+ ],
+ "es": "mpv PlayKit (mpv-lazy): a ready-made all-in-one config and enhancements bundle for the mpv video player",
+ "ef": [
+  "mpv PlayKit / mpv-lazy (hooke007/mpv_PlayKit) is a free bundle of configs, shaders, scripts and settings for the popular mpv video player (the «mpv-lazy» build): it turns bare mpv into a convenient modern player with high-quality video processing and a preconfigured interface.",
+  "The bundle includes: configuration with quality/upscaling profiles (FSRCNNX/Anime4K-like shaders, debug profiles), scripts (subtitle auto-load, osc menu, playlist control, window/tray options), fonts/icons and an installer (mpv-lazy-20260510.exe based on mpv with auto-setup), plus optional extras (sharp scaling, HDR→SDR tone mapping, interpolation).",
+  "mpv PlayKit is free (open source; mpv is GPL), Windows build mpv-lazy-20260510.exe (Windows 10/11 x64; portable archives too). Useful for video/anime watchers who want the best picture from mpv without manual shader tuning: ready profiles, upscaling and subtitles. It is a third-party mpv build (edit portable_config); on weak GPUs use light profiles, and for HDR use a suitable display/tone mapping."
+ ],
+ "eg": [
+  "Download mpv-lazy-20260510.exe from GitHub releases (hooke007/mpv_PlayKit) and run it (the installer unpacks mpv with config and asks for options).",
+  "After install open the mpv-lazy folder (or portable_config): mpv.conf holds main settings, the scripts/ folder holds scripts (osc, autoload etc.).",
+  "Run mpv.exe and open a video (drag-and-drop or Open file); check the context menu works (right click).",
+  "Pick a quality profile: uncomment/enable the needed profile in mpv.conf (e.g. [Anime4K]/SR/FSRCNNX) or via the context menu; start with medium and lower it on lag.",
+  "For subtitles check auto-load (script) and font/size settings: Subtitle → Font; enable the osc menu/tray if needed (scripts in scripts/).",
+  "Check performance: press I / Shift+i for mpv stats — watch dropped frames and GPU load; disable heavy shaders on weak GPUs.",
+  "Update with new releases (keep your config in portable_config), add your scripts to scripts/ and settings to mpv.conf."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также portable-архивы; mpv кроссплатформенный)",
+  "bit": "x64",
+  "cpu": "2-ядерный 2 ГГц+ (тяжёлые шейдеры требуют 4+ ядер)",
+  "ram": "2 ГБ (рекомендуется 4 ГБ для 4K/HDR)",
+  "disk": "300 МБ свободного места",
+  "extra": "GPU с Vulkan/Direct3D 11 и актуальными драйверами; права администратора для установки; интернет не требуется",
+  "cpuEn": "Dual-core 2 GHz+ (heavy shaders need 4+ cores)",
+  "ramEn": "2 GB (4 GB recommended for 4K/HDR)",
+  "diskEn": "300 MB free space",
+  "extraEn": "GPU with Vulkan/Direct3D 11 and current drivers; admin rights for setup; no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"437": {
+ "s": "TwinDesk: все компьютеры и телефон как один рабочий стол (KVM, экраны, файлы, буфер, звонки)",
+ "f": [
+  "TwinDesk (InukaAsith/TwinDesk) — бесплатная программа с открытым кодом, которая объединяет все ваши компьютеры и телефон/iPhone в один рабочий стол: экраны, приложения, файлы, буфер обмена, звонки, SMS и уведомления, а также мышь и клавиатура — общие между Mac, Windows, Linux, Android, Web и iOS/iPadOS.",
+  "TwinDesk работает как KVM-переключатель/мультиэкранное расширение: вы управляете несколькими машинами одной мышью и клавиатурой, перетаскиваете файлы/копируете текст между устройствами, отвечаете на звонки/SMS с телефона на компьютере и видите уведомления. Заявлено, что не нужны аккаунт, облако и даже общая сеть между устройствами (подключение напрямую/P2P).",
+  "TwinDesk бесплатен (открытый код), Windows-сборка TwinDesk-FullKVM-Setup-3.5.1.exe (Windows 10/11 x64; также macOS/Linux/Android/Web/iOS). Полезен для работы с несколькими ПК (рабочий+домашний+телефон) без отдельных удалённых столов: один «стол» на все устройства. Требует установки клиента TwinDesk на каждое устройство и разрешений (экран, управление вводом, уведомления/звонки); для прямых подключений могут понадобиться сетевые разрешения/TURN; проверяйте настройки безопасности (доступ к буферу/файлам) и используйте сильные коды сопряжения."
+ ],
+ "g": [
+  "Скачайте TwinDesk-FullKVM-Setup-3.5.1.exe со страницы релизов GitHub (InukaAsith/TwinDesk) и установите на первый ПК; на другие устройства (второй ПК, телефон) установите соответствующий клиент (Windows/macOS/Linux/Android/iOS/Web).",
+  "Запустите TwinDesk на устройствах; при первом старте разрешите доступ (микрофон/уведомления/управление вводом/экран).",
+  "Сопрягите устройства: отсканируйте QR-код/введите код с первого устройства в настройках «Add device/Pair» (шифрование соединения).",
+  "Проверьте связь: переместите курсор к краю экрана, чтобы перейти на экран второго устройства (KVM); скопируйте текст на одном — вставьте на другом (буфер).",
+  "Включите нужные функции в настройках: общие файлы (File transfer), уведомления (Notifications), звонки/SMS (Calls/Messages — с разрешениями на телефоне).",
+  "Для подключения из другой сети используйте встроенный ретранслятор/TURN или VPN (Tailscale/ZeroTier); проверьте статус соединения (Direct/Relay).",
+  "Ограничьте доступ: отключайте ненужные разрешения, используйте сильные коды сопряжения, обновляйте клиенты; отключайте TwinDesk, когда не используете."
+ ],
+ "es": "TwinDesk: all your computers and phone as one desk (KVM, screens, files, clipboard, calls)",
+ "ef": [
+  "TwinDesk (InukaAsith/TwinDesk) is a free open-source program that unites all your computers and phone/iPhone into one desk: screens, apps, files, clipboard, calls, SMS and notifications, plus mouse and keyboard — shared between Mac, Windows, Linux, Android, Web and iOS/iPadOS.",
+  "TwinDesk is a KVM switch/multi-screen extension: control several machines with one mouse and keyboard, drag files/copy text between devices, answer phone calls/SMS on the computer and see notifications. It claims no account, no cloud and even no shared network is needed (direct/P2P).",
+  "TwinDesk is free (open source), Windows build TwinDesk-FullKVM-Setup-3.5.1.exe (Windows 10/11 x64; macOS/Linux/Android/Web/iOS too). Useful for several PCs (work+home+phone) without separate remote desktops. Needs the TwinDesk client on each device and permissions (screen, input, notifications/calls); direct connections may need network permissions/TURN; keep security strong (pairing codes) and review clipboard/file permissions."
+ ],
+ "eg": [
+  "Download TwinDesk-FullKVM-Setup-3.5.1.exe from GitHub releases (InukaAsith/TwinDesk) and install it on the first PC; install the matching client on other devices (Windows/macOS/Linux/Android/iOS/Web).",
+  "Launch TwinDesk on the devices; grant permissions (microphone/notifications/input/screen).",
+  "Pair: scan the QR code/enter the code on the first device in Add device/Pair (encrypted link).",
+  "Test: move the cursor to the screen edge to jump to the second display (KVM); copy text on one and paste on the other (clipboard).",
+  "Enable features in settings: file transfer, notifications, calls/SMS (Calls/Messages with phone permissions).",
+  "For remote networks use the built-in relay/TURN or a VPN (Tailscale/ZeroTier); check the connection status (Direct/Relay).",
+  "Limit access: disable unused permissions, use strong pairing codes, update clients; turn TwinDesk off when not in use."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также macOS/Linux/Android/iOS/Web)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (рекомендуется 512 МБ)",
+  "disk": "200 МБ свободного места",
+  "extra": "Клиент TwinDesk на каждом устройстве; сетевой доступ (LAN или интернет/TURN/VPN); разрешения на экран/ввод/уведомления; права администратора для установки; аккаунт не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (512 MB recommended)",
+  "diskEn": "200 MB free space",
+  "extraEn": "TwinDesk client on each device; network access (LAN or internet/TURN/VPN); screen/input/notification permissions; admin rights for setup; no account required"
+ },
+ "shot": {"action": "keep"}
+},
+"438": {
+ "s": "HuLa: кроссплатформенный мессенджер на Rust + Vue 3 (лёгкий аналог QQ/WeChat)",
+ "f": [
+  "HuLa (HuLaSpark/HuLa) — бесплатное кроссплатформенное приложение для мгновенных сообщений с открытым кодом (Rust + Vue 3/Tauri), лёгкий современный мессенджер, вдохновлённый QQ: личные и групповые чаты, обмен текстом, изображениями/файлами, уведомления, список контактов/групп и настройки профиля.",
+  "Благодаря Tauri (Rust-ядро + системный WebView2) HuLa занимает значительно меньше памяти и быстрее запускается, чем Electron-мессенджеры, при этом выглядит современно (темы, эмодзи, вложения). Приложение подключается к серверам мессенджера HuLa (или к собственному серверу — проект с открытым кодом, см. репозиторий/документацию): для работы нужен аккаунт HuLa.",
+  "HuLa бесплатен (открытый код), Windows-сборка HuLa_3.0.9_x64-setup.exe (Windows 10/11 x64; также macOS/Linux/Android). Полезен для быстрого общения в лёгком клиенте и как пример современного Tauri-приложения. Требует регистрации в сервисе HuLa и интернета; это молодой проект — функции/серверы могут меняться, а аудитория меньше, чем у массовых мессенджеров; соблюдайте правила сервиса и не публикуйте конфиденциальные данные без понимания инфраструктуры."
+ ],
+ "g": [
+  "Скачайте HuLa_3.0.9_x64-setup.exe со страницы релизов GitHub (HuLaSpark/HuLa) и установите.",
+  "Запустите HuLa; при первом старте зарегистрируйте аккаунт (или войдите) — потребуется номер/почта/имя пользователя по форме приложения.",
+  "Настройте профиль: аватар, имя, статус в «Settings/Profile».",
+  "Добавьте контакты/друзей (поиск по ID/имени) и создайте группу (кнопка «+» → New Group / Create Chat).",
+  "Отправляйте сообщения, файлы и изображения в чате; проверьте уведомления (в настройках включите всплывающие уведомления Windows/трея).",
+  "Настройте тему/шрифт и звук уведомлений в «Settings → Appearance/Notifications»; при медленной работе проверьте сеть/сервер (Settings → Network/Server).",
+  "Обновляйтесь через релизы GitHub; при проблемах со входом проверьте статус сервера HuLa/документацию проекта (сообщество)."
+ ],
+ "es": "HuLa: cross-platform instant messenger on Rust + Vue 3 (lightweight QQ/WeChat-like)",
+ "ef": [
+  "HuLa (HuLaSpark/HuLa) is a free open-source cross-platform instant messaging app (Rust + Vue 3/Tauri), a light modern messenger inspired by QQ: private and group chats, text, images/files, notifications, contacts/groups and profile settings.",
+  "Thanks to Tauri (Rust core + system WebView2) HuLa uses far less memory and starts faster than Electron messengers while looking modern (themes, emoji, attachments). It connects to HuLa messenger servers (or your own — the project is open source, see repo/docs): a HuLa account is needed.",
+  "HuLa is free (open source), Windows build HuLa_3.0.9_x64-setup.exe (Windows 10/11 x64; macOS/Linux/Android too). Useful for light chatting and as a modern Tauri app example. Needs HuLa registration and internet; a young project — features/servers may change and the audience is smaller than mainstream messengers; follow service rules."
+ ],
+ "eg": [
+  "Download HuLa_3.0.9_x64-setup.exe from GitHub releases (HuLaSpark/HuLa) and install it.",
+  "Launch HuLa; register an account (or sign in) — phone/email/username per the app form.",
+  "Set the profile: avatar, name, status in Settings/Profile.",
+  "Add contacts/friends (search by ID/name) and create a group (+ → New Group/Create Chat).",
+  "Send messages, files and images in chats; enable Windows/tray toast notifications in settings.",
+  "Set theme/font and notification sound in Settings → Appearance/Notifications; on slowness check the network/server (Settings → Network/Server).",
+  "Update via GitHub releases; on sign-in problems check the HuLa server status/docs (community)."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также macOS/Linux/Android)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "128 МБ (рекомендуется 256 МБ)",
+  "disk": "100 МБ свободного места",
+  "extra": "WebView2 Runtime (в Windows 11/установщике); аккаунт HuLa; интернет; права администратора для установки; уведомления Windows (по желанию)",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "128 MB (256 MB recommended)",
+  "diskEn": "100 MB free space",
+  "extraEn": "WebView2 Runtime (Win11/installer); HuLa account; internet; admin rights for setup; Windows notifications (optional)"
+ },
+ "shot": {"action": "keep"}
+},
+"439": {
+ "s": "Prowlarr: менеджер индексаторов для Radarr/Sonarr/Lidarr/Readarr (единая настройка)",
+ "f": [
+  "Prowlarr (Prowlarr/Prowlarr) — бесплатное приложение с открытым кодом (.NET), «менеджер индексаторов» для экосистемы *arr: Radarr (фильмы), Sonarr (сериалы), Lidarr (музыка), Readarr (книги) и др. Оно централизованно хранит настройки индексаторов (Torznab/Newznab, BitTorrent/Usenet трекеры и поисковики) и автоматически синхронизирует их с подключёнными приложениями.",
+  "Возможности: каталог индексаторов (много предустановленных шаблонов — добавляете по логину/API), один интерфейс для поиска/теста запросов, статистика и графики, синхронизация с Radarr/Sonarr/Lidarr (Settings → Apps → Add Application: адрес и API-ключ), прокси, расписание проверки, а также встроенная поддержка Jackett-совместимых определений. Веб-интерфейс по умолчанию http://localhost:9696.",
+  "Prowlarr бесплатен (GPL-3.0), работает на Windows 7–11 x64/x86 (Prowlarr.master.3.2.1.5871.windows-core-x64-installer.exe), Linux/macOS/Docker. Полезен владельцам автоматизированных медиатек: настроили индексаторы один раз в Prowlarr — и они автоматически появились в Radarr/Sonarr/Lidarr. Соблюдайте законодательство вашего региона и условия используемых сервисов/трекеров; приложение не содержит контента и не предоставляет индексаторы само по себе."
+ ],
+ "g": [
+  "Скачайте Prowlarr.master.3.2.1.5871.windows-core-x64-installer.exe со страницы релизов GitHub (Prowlarr/Prowlarr) и установите (служба/трей).",
+  "Откройте http://localhost:9696; при первом запуске задайте аутентификацию (Settings → General → Security → Authentication: Forms/Basic) и язык.",
+  "Добавьте индексаторы: Indexers → Add Indexer → выберите из списка (например, 1337x, TorrentGalaxy, RuTracker и др.) и заполните логин/API-ключ/URL; нажмите Test → Save.",
+  "Подключите ваши *arr-приложения: Settings → Apps → + → Radarr/Sonarr/Lidarr → укажите Server URL (http://localhost:7878), API Key и Sync Level (Full Sync); нажмите Test/Save.",
+  "Проверьте синхронизацию: в «Settings → Apps» статус — Sync OK; в Radarr/Sonarr во вкладке Settings → Indexers должны появиться индексаторы Prowlarr.",
+  "Используйте «Search» в Prowlarr для проверки поиска по индексаторам (вкладка/поле); настройте прокси/FlareSolverr в Settings → Indexers (если трекер требует Cloudflare).",
+  "Следите за статусом индексаторов (Indexers → Health) и обновляйте Prowlarr через релизы; соблюдайте законы и условия сервисов."
+ ],
+ "es": "Prowlarr: indexer manager for Radarr/Sonarr/Lidarr/Readarr (centralised setup)",
+ "ef": [
+  "Prowlarr (Prowlarr/Prowlarr) is a free open-source .NET app — an «indexer manager» for the *arr ecosystem: Radarr (movies), Sonarr (TV), Lidarr (music), Readarr (books) and others. It stores indexer settings (Torznab/Newznab, BitTorrent/Usenet trackers and search sites) centrally and syncs them automatically to connected apps.",
+  "Features: an indexer catalogue (many built-in templates — add by login/API), one interface for search/test queries, stats and graphs, sync with Radarr/Sonarr/Lidarr (Settings → Apps → Add Application: URL and API key), proxy, check schedules and Jackett-compatible definitions. Web UI at http://localhost:9696.",
+  "Prowlarr is free (GPL-3.0), runs on Windows 7–11 x64/x86 (Prowlarr.master.3.2.1.5871.windows-core-x64-installer.exe), Linux/macOS/Docker. Useful for automated media libraries: configure indexers once — they appear in Radarr/Sonarr/Lidarr. Obey local laws and service terms; the app contains no content."
+ ],
+ "eg": [
+  "Download Prowlarr.master.3.2.1.5871.windows-core-x64-installer.exe from GitHub releases (Prowlarr/Prowlarr) and install it (service/tray).",
+  "Open http://localhost:9696; on first run set authentication (Settings → General → Security → Authentication: Forms/Basic) and language.",
+  "Add indexers: Indexers → Add Indexer → pick from the list and enter login/API key/URL; Test → Save.",
+  "Connect your *arr apps: Settings → Apps → + → Radarr/Sonarr/Lidarr → Server URL (http://localhost:7878), API Key, Sync Level (Full Sync); Test/Save.",
+  "Check sync: Settings → Apps shows Sync OK; Radarr/Sonarr Settings → Indexers list Prowlarr indexers.",
+  "Use Search in Prowlarr to test indexers; set up a proxy/FlareSolverr in Settings → Indexers if Cloudflare-protected.",
+  "Watch Indexers → Health and update Prowlarr via releases; obey laws and service terms."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11 (также Linux/macOS/Docker)",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (рекомендуется 512 МБ)",
+  "disk": "150 МБ свободного места",
+  "extra": ".NET (в установщике); локальный порт 9696; индексаторы (аккаунты/API-ключи) и привязанные *arr-приложения; права администратора для службы; интернет; соблюдайте законодательство",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (512 MB recommended)",
+  "diskEn": "150 MB free space",
+  "extraEn": ".NET (bundled); local port 9696; indexers (accounts/API keys) and linked *arr apps; admin rights for service; internet; obey laws"
+ },
+ "shot": {"action": "keep"}
+},
+"440": {
+ "s": "Ditto: расширенный менеджер буфера обмена для Windows (история, поиск, синхронизация)",
+ "f": [
+  "Ditto (sabrogden/Ditto) — бесплатный менеджер буфера обмена для Windows с открытым кодом (C++/Win32): он запоминает всё, что вы копируете (текст, изображения, файлы, HTML/RTF, ссылки), и хранит историю в базе, из которой можно вставить любой элемент. Вызывается горячей клавишей (по умолчанию Ctrl+` — клавиша «ё/~», настраивается в Options → Keyboard Shortcuts) и показывает список с поиском.",
+  "Возможности: быстрый поиск по истории (текст/регулярные выражения), закрепление/избранное, группы и вкладки, «paste plain text»/очистка форматирования, вставка из истории двойным кликом/Enter, история изображений с превью, ограничение размера базы, шифрование/пароль, а также синхронизация буфера между ПК по локальной сети (Ditto зашифрованным протоколом — если установлен на нескольких компьютерах).",
+  "Ditto бесплатен (GPL-3.0), работает на Windows 7–11 x64/x86 (DittoSetup_3_25_113_0.exe). Полезен всем, кто много копирует/вставляет (тексты, коды, ссылки, скриншоты): больше не нужно копировать одно и то же дважды — история под рукой. Требует прав администратора для установки и автозапуска; данные хранятся локально в SQLite (C:\\Users\\<вы>\\AppData\\Roaming\\Ditto\\Ditto.db) — для безопасности включите шифрование и очищайте историю при работе с конфиденциальными данными."
+ ],
+ "g": [
+  "Скачайте DittoSetup_3_25_113_0.exe со страницы релизов GitHub (sabrogden/Ditto) и установите.",
+  "Запустите Ditto — значок появится в трее; при первом старте включите «Run on startup»/автозапуск.",
+  "Скопируйте несколько фрагментов (Ctrl+C); нажмите горячую клавишу активации (по умолчанию Ctrl+` / Ctrl+Shift+V — проверьте в настройках), откроется список истории.",
+  "Начните печатать для поиска по истории; выберите элемент двойным кликом или Enter — он вставится в активное окно.",
+  "Настройте поведение: «Options → General» (максимум записей, автозапуск, горячая клавиша), «Options → Keyboard Shortcuts».",
+  "Для чистого текста включите вставку без форматирования (или Shift+Enter/настройку); закрепляйте часто используемые записи (Pin) — они вверху.",
+  "Для синхронизации между ПК: на обоих включите «Options → Sync» → «Add Ditto friend» (укажите IP/имя друга, пересылка зашифрована); для конфиденциальных данных включите шифрование/пароль базы (Options → General → Encryption) и очищайте историю."
+ ],
+ "es": "Ditto: advanced clipboard manager for Windows (history, search, sync)",
+ "ef": [
+  "Ditto (sabrogden/Ditto) is a free open-source clipboard manager for Windows (C++/Win32): it remembers everything you copy (text, images, files, HTML/RTF, links) in a database and lets you paste any item. Triggered by a hotkey (default Ctrl+` or configurable, commonly Ctrl+Shift+V) it shows a searchable list.",
+  "Features: fast history search (text/regex), pinning/favourites, groups and tabs, paste plain text/strip formatting, paste by double-click/Enter, image history with previews, database size limits, encryption/password and clipboard sync between PCs over LAN (encrypted, if Ditto is installed on several computers).",
+  "Ditto is free (GPL-3.0), runs on Windows 7–11 x64/x86 (DittoSetup_3_25_113_0.exe). Useful for heavy copy/paste (texts, code, links, screenshots): no need to copy twice. Needs admin rights for setup/autostart; data is local SQLite (AppData\\Roaming\\Ditto\\Ditto.db) — enable encryption and clear history for confidential data."
+ ],
+ "eg": [
+  "Download DittoSetup_3_25_113_0.exe from GitHub releases (sabrogden/Ditto) and install it.",
+  "Launch Ditto — the tray icon appears; enable Run on startup on first run.",
+  "Copy several snippets (Ctrl+C); press the hotkey (default Ctrl+` / Ctrl+Shift+V — check settings) to open the history list.",
+  "Type to search the history; double-click or press Enter to paste into the active window.",
+  "Tune: Options → General (max entries, startup, hotkey); Options → Keyboard Shortcuts.",
+  "For plain-text paste enable the option (or Shift+Enter); pin frequent items (Pin).",
+  "For PC-to-PC sync enable Options → Sync → Add Ditto friend on both (encrypted); enable database encryption/password and clear history for sensitive data."
+ ],
+ "spec": {
+  "os": "Windows 7 / 8.1 / 10 / 11",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ (зависит от истории изображений)",
+  "disk": "30 МБ + размер базы истории (Ditto.db)",
+  "extra": "Права администратора для установки; локальная база SQLite; порт/сеть для синхронизации между ПК (по желанию); интернет не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB (depends on image history)",
+  "diskEn": "30 MB + history DB size (Ditto.db)",
+  "extraEn": "Admin rights for setup; local SQLite DB; network/port for PC-to-PC sync (optional); no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"441": {
+ "s": "MangoDisk: безопасная чистилка диска и анализатор места (дубли, автозагрузка, удаление программ)",
+ "f": [
+  "MangoDisk (harry0703/MangoDisk) — бесплатная «safety-first» программа для очистки диска и анализа свободного места (на Rust) для macOS, Windows и Linux: она находит большие файлы и папки, дубликаты, остатки удалённых приложений, управляет автозагрузкой и удалением программ, а также выполняет обслуживание системы — при этом акцент на безопасности (предварительный просмотр, подтверждение, безопасное удаление).",
+  "Возможности: визуальный анализ занимаемого места (по папкам/файлам, диаграммы/дерево), поиск дубликатов по содержимому/хешу, очистка кэшей/логов/временных файлов, управление элементами автозагрузки, удаление нежелательных приложений и остатков, оптимизация/обслуживание (очистка старых обновлений, кэшей) — всё с предпросмотром и отчётами. Интерфейс современный и понятный.",
+  "MangoDisk бесплатен (открытый код), Windows-сборка MangoDisk-3.0.3-windows-portable.exe (Windows 10/11 x64, портативная). Полезен для быстрого освобождения места на переполненном SSD/диске: увидеть, что занимает место, найти дубликаты (например, копии установщиков/образов), отключить лишнюю автозагрузку. Перед очисткой проверяйте, что отмечено; не удаляйте системные файлы/нужные кэши; для дубликатов убедитесь, что копии не используются программами — делайте точку восстановления/резервную копию важных данных."
+ ],
+ "g": [
+  "Скачайте MangoDisk-3.0.3-windows-portable.exe со страницы релизов GitHub (harry0703/MangoDisk) и запустите (портативно, можно от имени администратора для полного анализа).",
+  "В разделе «Disk/Space Analyzer» выберите диск/папку и запустите сканирование — появится карта занятого места (папки/файлы по размеру).",
+  "Разверните крупнейшие папки, чтобы найти большие/ненужные файлы (старые установщики, образы, кэши); помечайте только то, что точно можно удалить.",
+  "Откройте «Duplicates» — выберите папку(и) для поиска дубликатов по содержимому; просмотрите группы и отметьте лишние копии (оставьте одну).",
+  "Проверьте «Cleanup/System» (кэши, логи, временные файлы) и «Startup» (автозагрузка) — отключите ненужные элементы.",
+  "Нажмите «Clean/Delete» — подтвердите удаление; рекомендуется использовать «переместить в корзину»/предпросмотр, если доступно.",
+  "Проверьте отчёт об освобождённом месте и повторите анализ; обновляйтесь через релизы (проект активно развивается)."
+ ],
+ "es": "MangoDisk: safety-first disk cleaner and space analyzer (duplicates, startup, uninstall)",
+ "ef": [
+  "MangoDisk (harry0703/MangoDisk) is a free «safety-first» disk cleaner and space analyzer (Rust) for macOS, Windows and Linux: it finds large files/folders, duplicates, leftovers of removed apps, manages startup items and uninstalls apps, and performs system maintenance — with safety first (preview, confirmation, safe deletion).",
+  "Features: visual space analysis (folders/files, charts/tree), duplicate search by content/hash, cache/log/temp cleanup, startup management, unwanted app removal and leftovers, optimisation/maintenance (old updates, caches) — all with previews and reports. Modern clear UI.",
+  "MangoDisk is free (open source), Windows build MangoDisk-3.0.3-windows-portable.exe (Windows 10/11 x64, portable). Useful to free space on a full SSD: see what occupies space, find duplicates, disable extra autostart. Review what is selected; do not delete system files; make a restore point/backup of important data."
+ ],
+ "eg": [
+  "Download MangoDisk-3.0.3-windows-portable.exe from GitHub releases (harry0703/MangoDisk) and run it (portable; run as admin for full analysis).",
+  "In Disk/Space Analyzer pick a drive/folder and scan — a space map appears (folders/files by size).",
+  "Expand the largest folders to find big/unneeded files; mark only what is safe to remove.",
+  "Open Duplicates — choose folders for content duplicate search; review groups and mark extra copies (keep one).",
+  "Check Cleanup/System (caches, logs, temp) and Startup — disable unneeded items.",
+  "Press Clean/Delete and confirm; prefer move-to-Recycle-Bin/preview where available.",
+  "Check the freed-space report and rescan; update via releases."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также macOS/Linux)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый (хеширование дубликатов нагружает CPU/диск)",
+  "ram": "256 МБ (рекомендуется 512 МБ+ для больших дисков)",
+  "disk": "30 МБ свободного места",
+  "extra": "Портативный exe; права администратора желательны для системных папок/автозагрузки; интернет не требуется; перед удалением проверяйте предпросмотр",
+  "cpuEn": "Any x86-compatible (duplicate hashing loads CPU/disk)",
+  "ramEn": "256 MB (512 MB+ recommended for large disks)",
+  "diskEn": "30 MB free space",
+  "extraEn": "Portable exe; admin rights recommended for system folders/startup; no internet needed; review previews before deleting"
+ },
+ "shot": {"action": "keep"}
+},
+"442": {
+ "s": "FlyingMouse Format (ЛетающаяМышь): офлайн-конвертер файлов «всё-в-одном» (документы, PDF, таблицы, медиа, OCR)",
+ "f": [
+  "FlyingMouse Format (LaoFeng-mouse/flyingmouse-format) — бесплатный офлайн-конвертер форматов для Windows (китайский проект, бесплатен для личного использования): встроенные движки FFmpeg, LibreOffice, Poppler и Tesseract позволяют конвертировать изображения (JPG/PNG/WebP/HEIC...), документы (Word/TXT/Markdown/HTML...), таблицы (XLSX/CSV), презентации (PPT), PDF (в Word/картинки/текст), аудио/видео, а также распознавать текст (OCR) и обрабатывать файлы WPS — всё локально, без загрузки в интернет.",
+  "Возможности: интуитивный интерфейс с выбором «из формата → в формат», пакетная обработка (перетащить несколько файлов/папку), конвертация PDF↔документы/изображения, извлечение текста из картинок и PDF (OCR, китайский/английский), конвертация видео/аудио в популярные форматы (MP4/MP3 и др.), сжатие/объединение PDF (базово), предпросмотр и настройки качества.",
+  "FlyingMouse Format бесплатен (бесплатен для личного использования; открытый код), Windows-сборка FlyingMouse-Format-Setup-0.8.3-x64.exe (большой дистрибутив ≈1.5 ГБ — из-за встроенных движков; Windows 10/11 x64). Полезен для офисной/домашней работы без интернета и платных конвертеров: быстро перевести PDF в Word, XLSX в CSV, HEIC в JPG, вытащить текст из скана, перекодировать видео. Интерфейс в основном на китайском (возможна частичная локализация); некоторые «редакционные» функции могут быть ограничены — проверяйте результат."
+ ],
+ "g": [
+  "Скачайте FlyingMouse-Format-Setup-0.8.3-x64.exe со страницы релизов GitHub (LaoFeng-mouse/flyingmouse-format) — файл большой (≈1.5 ГБ) — и установите на диск с запасом места.",
+  "Запустите FlyingMouse Format; выберите категорию конвертации (Изображения/Документы/PDF/Таблица/PPT/Аудио/Видео) на главном экране.",
+  "Перетащите файл(ы) в окно или нажмите «Добавить файлы/Add»; для пакетной обработки можно выбрать папку.",
+  "Укажите целевой формат (например, PDF → Word/DOCX или HEIC → JPG; XLSX → CSV; видео → MP4) и папку вывода.",
+  "Для OCR/распознавания: выберите режим «OCR/Извлечь текст», язык (китайский/английский) и запустите — результат сохранится в TXT/DOCX.",
+  "Нажмите «Конвертировать/Start»; дождитесь завершения (большие файлы/видео могут занять время), затем проверьте результат в папке вывода.",
+  "При проблемах проверьте, что формат поддерживается (список в приложении), обновите версию; не конвертируйте конфиденциальные файлы на чужих ПК — всё работает локально."
+ ],
+ "es": "FlyingMouse Format: offline all-in-one file converter (documents, PDF, spreadsheets, media, OCR)",
+ "ef": [
+  "FlyingMouse Format (LaoFeng-mouse/flyingmouse-format) is a free offline file-format converter for Windows (a Chinese project, free for personal use): bundled FFmpeg, LibreOffice, Poppler and Tesseract engines convert images (JPG/PNG/WebP/HEIC...), documents (Word/TXT/Markdown/HTML...), spreadsheets (XLSX/CSV), presentations (PPT), PDF (to Word/images/text), audio/video, do OCR and handle WPS files — all locally, no uploads.",
+  "Features: a «from format → to format» UI, batch processing (drop several files/a folder), PDF↔documents/images conversion, text extraction from images/PDF (OCR, Chinese/English), video/audio conversion (MP4/MP3 etc.), basic PDF compression/merge, previews and quality settings.",
+  "FlyingMouse Format is free for personal use (open source), Windows build FlyingMouse-Format-Setup-0.8.3-x64.exe (large ≈1.5 GB due to bundled engines; Windows 10/11 x64). Useful for offline office/home work without paid converters: PDF→Word, XLSX→CSV, HEIC→JPG, OCR from scans, video transcoding. The UI is mostly Chinese; verify the result."
+ ],
+ "eg": [
+  "Download FlyingMouse-Format-Setup-0.8.3-x64.exe from GitHub releases (LaoFeng-mouse/flyingmouse-format) — ≈1.5 GB — and install it on a drive with enough space.",
+  "Launch FlyingMouse Format; pick a conversion category (Images/Documents/PDF/Spreadsheet/PPT/Audio/Video) on the main screen.",
+  "Drag files into the window or press Add; a whole folder can be selected for batch processing.",
+  "Choose the target format (e.g. PDF → Word/DOCX, HEIC → JPG, XLSX → CSV, video → MP4) and the output folder.",
+  "For OCR choose the OCR/Extract text mode, the language (Chinese/English) and run — the result is saved as TXT/DOCX.",
+  "Press Start/Convert; wait (big files/video may take time) and check the output folder.",
+  "On issues check that the format is supported (list in the app), update the version; everything runs locally."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11",
+  "bit": "x64",
+  "cpu": "4-ядерный 2 ГГц+ (видео/OCR нагружают CPU)",
+  "ram": "4 ГБ (рекомендуется 8 ГБ)",
+  "disk": "4 ГБ свободного места (дистрибутив ≈1.5 ГБ + движки)",
+  "extra": "Встроенные движки FFmpeg/LibreOffice/Poppler/Tesseract в дистрибутиве; права администратора для установки; интернет не требуется; интерфейс преимущественно китайский",
+  "cpuEn": "Quad-core 2 GHz+ (video/OCR load CPU)",
+  "ramEn": "4 GB (8 GB recommended)",
+  "diskEn": "4 GB free space (≈1.5 GB installer + engines)",
+  "extraEn": "Bundled FFmpeg/LibreOffice/Poppler/Tesseract; admin rights for setup; no internet needed; mostly Chinese UI"
+ },
+ "shot": {"action": "keep"}
+},
+"443": {
+ "s": "Hongguo Player: настольный клиент для короткометражных сериалов (дуаньцзюй) с китайских платформ",
+ "f": [
+  "Hongguo Player (yangbin1322/hongguo-player) — бесплатный настольный клиент с открытым кодом (Go/Desktop) для просмотра короткометражных «мини-сериалов» (дуаньцзюй) и коротких видео на Windows: он собирает ролики/серии с нескольких китайских платформ в одном интерфейсе и позволяет смотреть их на большом экране.",
+  "Возможности: поиск и каталог коротких сериалов по названию/категориям, выбор серий, воспроизведение во встроенном плеере (потоковое или с кэшированием), история просмотра, подписки/избранное, а также настройки качества/скорости. Приложение нативное (Go) и лёгкое — без Electron.",
+  "Hongguo Player бесплатен (открытый код), Windows-сборка hongguo-v1.2.40-windows-amd64.exe (Windows 10/11 x64; также Android/Web-версии у автора). Полезен любителям китайских коротких сериалов: один клиент вместо приложений/сайтов. Интерфейс в основном на китайском; часть контента может требоваться регион/сеть/аккаунт; соблюдайте авторские права и условия площадок, не распространяйте пиратские копии. Некоторые источники могут меняться/переставать работать — следите за обновлениями."
+ ],
+ "g": [
+  "Скачайте hongguo-v1.2.40-windows-amd64.exe со страницы релизов GitHub (yangbin1322/hongguo-player) и запустите (установка/портативно).",
+  "Запустите Hongguo Player; на главной странице появится каталог/рекомендации коротких сериалов.",
+  "Найдите нужный сериал через поиск (по названию, если поддерживается) или категории; откройте карточку.",
+  "Выберите серию и нажмите «Играть» — откроется встроенный плеер; для качества/скорости используйте настройки плеера.",
+  "Добавьте сериал в избранное/подписки, чтобы быстро вернуться; история просмотра сохраняется в приложении.",
+  "Если серии не загружаются — проверьте сеть/источник и обновитесь до последнего релиза (парсеры площадок меняются).",
+  "Соблюдайте авторские права и правила сервисов; не используйте для распространения контента."
+ ],
+ "es": "Hongguo Player: desktop client for short-drama series from Chinese platforms",
+ "ef": [
+  "Hongguo Player (yangbin1322/hongguo-player) is a free open-source desktop client (Go/Desktop) for watching short «mini-series» (duanju) and short videos from Chinese platforms on Windows: it collects episodes from several platforms in one UI for a big screen.",
+  "Features: catalogue/search of short dramas, episode selection, built-in streaming/caching player, watch history, favourites/subscriptions and quality/speed settings. Native Go app, lightweight, no Electron.",
+  "Hongguo Player is free (open source), Windows build hongguo-v1.2.40-windows-amd64.exe (Windows 10/11 x64; Android/Web versions exist too). For fans of Chinese short dramas: one client instead of many apps/sites. UI is mostly Chinese; some content may need a region/network/account; respect copyright and platform terms. Sources may change — follow updates."
+ ],
+ "eg": [
+  "Download hongguo-v1.2.40-windows-amd64.exe from GitHub releases (yangbin1322/hongguo-player) and run it.",
+  "Launch Hongguo Player; the catalogue/recommendations of short dramas appears on the home page.",
+  "Find a series via search/categories and open its card.",
+  "Pick an episode and press Play — the built-in player opens; adjust quality/speed in the player settings.",
+  "Add the series to favourites/subscriptions; watch history is kept in the app.",
+  "If episodes do not load, check the network/source and update to the latest release (platform parsers change).",
+  "Respect copyright and service rules; do not redistribute content."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый (GPU-декодирование рекомендуется)",
+  "ram": "256 МБ (рекомендуется 512 МБ)",
+  "disk": "100 МБ свободного места",
+  "extra": "Интернет к источникам; GPU/DirectX для видео; права администратора для установки; интерфейс преимущественно китайский; WebView2 (если требуется сборкой)",
+  "cpuEn": "Any x86-compatible (GPU decoding recommended)",
+  "ramEn": "256 MB (512 MB recommended)",
+  "diskEn": "100 MB free space",
+  "extraEn": "Internet to sources; GPU/DirectX for video; admin rights for setup; mostly Chinese UI; WebView2 (if required by the build)"
+ },
+ "shot": {"action": "keep"}
+},
+"444": {
+ "s": "OFGB (Oh Frick Go Back): убирает рекламу и лишние элементы интерфейса Windows 11",
+ "f": [
+  "OFGB (xM4ddy/OFGB) — бесплатная утилита с открытым кодом (.NET/WPF), которая «выключает рекламу в Windows 11»: она снимает рекламные блоки и рекомендации в Проводнике, на экране блокировки, в меню «Пуск», в настройках, на странице «Завершение работы» и других местах интерфейса Windows 11 (так называемые «рекламные идентификаторы»/рекомендации/подсказки).",
+  "Программа просто меняет соответствующие ключи реестра (политики) и показывает переключатели для каждого элемента: «Show ads and suggestions in Settings», «на экране блокировки», «в Проводнике» и т.п. После применения изменения применяются сразу/после перезапуска Проводника; утилита также может отключить «советы по работе с Windows».",
+  "OFGB бесплатен (MIT), Windows-сборка OFGB-Deps.exe 0.4 (самораспаковывающийся exe с зависимостями .NET 8; Windows 11 x64, некоторые твики — и на Windows 10). Полезен тем, кто хочет чистый интерфейс Windows 11 без назойливых реклам/рекомендаций: пара кликов вместо ручного редактирования реестра. Перед применением создайте точку восстановления; обновления Windows могут возвращать часть настроек — повторите применение/следите за версией (OFGB поддерживает актуальные сборки)."
+ ],
+ "g": [
+  "Создайте точку восстановления системы (Create a Restore Point).",
+  "Скачайте OFGB-Deps.exe (сборка с зависимостями .NET) со страницы релизов GitHub (xM4ddy/OFGB) и запустите от имени администратора.",
+  "Проверьте, что открыется окно OFGB с переключателями (чекбоксами) для разных разделов Windows.",
+  "Включите нужные переключатели: реклама в настройках, на экране блокировки, в Проводнике, в меню «Пуск», рекомендации и советы.",
+  "Примените (переключатели сразу вносят изменения в реестр; некоторые — после перезапуска Проводника / перезагрузки).",
+  "Перезапустите Проводник: в Диспетчере задач (Ctrl+Shift+Esc) → «Проводник» → «Перезапустить» или перезагрузите ПК и проверьте Проводник/меню «Пуск».",
+  "Для отката выключите переключатели обратно или восстановите точку; проверяйте, что после обновления Windows настройки не вернулись."
+ ],
+ "es": "OFGB (Oh Frick Go Back): removes ads and extra UI clutter from Windows 11",
+ "ef": [
+  "OFGB (xM4ddy/OFGB) is a free open-source utility (.NET/WPF) that «turns off ads in Windows 11»: it disables ad blocks and recommendations in Explorer, on the lock screen, in Start, Settings, the shutdown screen and other Windows 11 UI areas (the so-called «suggestions/recommendations»).",
+  "The program simply changes the relevant registry keys (policies) and shows toggles for each item: ads and suggestions in Settings, lock screen, Explorer etc. Changes apply immediately or after Explorer restart; it can also disable Windows tips.",
+  "OFGB is free (MIT), Windows build OFGB-Deps.exe 0.4 (self-extracting exe with .NET 8; Windows 11 x64, some tweaks on Windows 10). Useful for a clean Windows 11 UI without ads: a couple of clicks instead of manual registry editing. Create a restore point; Windows updates may revert some settings — re-apply/keep OFGB updated."
+ ],
+ "eg": [
+  "Create a System Restore Point.",
+  "Download OFGB-Deps.exe (build with .NET dependencies) from GitHub releases (xM4ddy/OFGB) and run it as administrator.",
+  "Make sure the OFGB window opens with toggles (checkboxes) for different Windows areas.",
+  "Enable the needed toggles: ads in Settings, lock screen, Explorer, Start menu, recommendations and tips.",
+  "Apply — toggles write the registry immediately; some need Explorer restart/reboot.",
+  "Restart Explorer: Task Manager (Ctrl+Shift+Esc) → Explorer → Restart, or reboot; check Explorer/Start.",
+  "To revert turn the toggles off or use the restore point; re-check after Windows updates."
+ ],
+ "spec": {
+  "os": "Windows 11 (часть твиков — Windows 10)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ",
+  "disk": "50 МБ свободного места",
+  "extra": ".NET 8 Desktop Runtime (в сборке OFGB-Deps.exe); права администратора; точка восстановления перед изменениями; интернет не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB",
+  "diskEn": "50 MB free space",
+  "extraEn": ".NET 8 Desktop Runtime (in OFGB-Deps.exe); admin rights; restore point before changes; no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"445": {
+ "s": "MoeKoeMusic: неофициальный клиент музыки Kugou для Windows, macOS и Linux",
+ "f": [
+  "MoeKoeMusic (MoeKoeMusic/MoeKoeMusic) — бесплатный клиент с открытым кодом (TypeScript/Vue + Electron) для прослушивания музыки из сервиса Kugou (китайская площадка «Кугоу»): это сторонний, неофициальный клиент с современным интерфейсом (аниме-стилистика), поиском треков/исполнителей/альбомов, плейлистами и воспроизведением через аккаунт Kugou.",
+  "Возможности: поиск музыки (песни/исполнители/альбомы), прослушивание без рекламы и «лишнего» официального клиента, личные плейлисты, тексты песен, темы оформления, мини-плеер, горячие клавиши, история/рекомендации — а также вход по аккаунту Kugou (для доступа к VIP/плейлистам — по условиям сервиса). Приложение использует публичные веб-API Kugou.",
+  "MoeKoeMusic бесплатен (MIT), Windows-сборки MoeKoe_Music_Setup_v1.7.4-x64.exe / ia32.exe (Windows 10/11 x64/x86), macOS, Linux. Полезен слушателям Kugou, которым нужен лёгкий красивый клиент с открытым кодом и без рекламы. Требует интернета и аккаунта Kugou для части функций; API сервиса могут меняться (обновляйте версию); соблюдайте условия Kugou и авторские права — приложение не является официальным продуктом Kugou."
+ ],
+ "g": [
+  "Скачайте MoeKoe_Music_Setup_v1.7.4-x64.exe (или ia32) со страницы релизов GitHub (MoeKoeMusic/MoeKoeMusic) и установите.",
+  "Запустите MoeKoeMusic; при первом старте войдите в аккаунт Kugou (QR-код/логин по интерфейсу) — нужен для персональных плейлистов/VIP.",
+  "Введите название песни/исполнителя в поиск; откройте результат и нажмите воспроизведение — трек заиграет.",
+  "Создайте/добавьте плейлисты («+»/«Add to playlist»), лайкайте треки; проверьте раздел «Мои плейлисты/Избранное».",
+  "Настройте тему/оформление, текст песен и качество звука в «Settings → Theme/Playback».",
+  "Настройте горячие клавиши и мини-плеер (Settings → Shortcuts); включите автозапуск при желании.",
+  "При проблемах с воспроизведением/входом обновитесь до последней версии (API Kugou меняются) и проверьте регион/доступность сервиса."
+ ],
+ "es": "MoeKoeMusic: unofficial Kugou music client for Windows, macOS and Linux",
+ "ef": [
+  "MoeKoeMusic (MoeKoeMusic/MoeKoeMusic) is a free open-source TypeScript/Vue + Electron client for the Kugou music service: an unofficial third-party client with a modern anime-style UI, search of tracks/artists/albums, playlists and playback via a Kugou account.",
+  "Features: music search, ad-free listening without the bloated official client, personal playlists, lyrics, themes, mini player, hotkeys, history/recommendations and Kugou account login (VIP/playlists per the service terms). It uses public Kugou web APIs.",
+  "MoeKoeMusic is free (MIT), Windows builds MoeKoe_Music_Setup_v1.7.4-x64.exe / ia32.exe (Windows 10/11 x64/x86), macOS, Linux. Useful for Kugou listeners wanting a light, pretty, ad-free open-source client. Needs internet and a Kugou account for some features; APIs may change (update); respect Kugou terms and copyright — it is not an official Kugou product."
+ ],
+ "eg": [
+  "Download MoeKoe_Music_Setup_v1.7.4-x64.exe (or ia32) from GitHub releases (MoeKoeMusic/MoeKoeMusic) and install it.",
+  "Launch MoeKoeMusic; sign in to your Kugou account on first run (QR/login per UI) for personal playlists/VIP.",
+  "Type a song/artist in search, open a result and press Play.",
+  "Create/add playlists (+/Add to playlist), like tracks; check My Playlists/Favourites.",
+  "Set theme, lyrics and audio quality in Settings → Theme/Playback.",
+  "Configure hotkeys and the mini player (Settings → Shortcuts); enable autostart if needed.",
+  "On playback/login issues update to the latest version (Kugou APIs change) and check region/service availability."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (также macOS/Linux)",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (рекомендуется 512 МБ)",
+  "disk": "250 МБ свободного места",
+  "extra": "Electron встроен; интернет; аккаунт Kugou (для плейлистов/VIP); права администратора для установки; аудиоустройство Windows; неофициальный клиент",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (512 MB recommended)",
+  "diskEn": "250 MB free space",
+  "extraEn": "Electron bundled; internet; Kugou account (playlists/VIP); admin rights for setup; Windows audio device; unofficial client"
+ },
+ "shot": {"action": "keep"}
+}
+}

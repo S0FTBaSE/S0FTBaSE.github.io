@@ -1,0 +1,361 @@
+{
+"1027": {
+ "s": "DAEMON Tools Lite 12.6: эмулятор оптических приводов — до четырёх виртуальных CD/DVD-дисководов, монтирование образов ISO, MDS/MDX, NRG, CCD, CUE/BIN и других, создание образов физических дисков, каталог образов; бесплатно для личного использования; 1,2 МБ",
+ "f": [
+  "DAEMON Tools Lite — самый известный эмулятор оптических приводов: создаёт до четырёх виртуальных CD/DVD/HD DVD/Blu-ray дисководов и монтирует в них образы дисков, избавляя от необходимости прожигать болванки. Понимает форматы ISO, MDS/MDX, NRG, CCD/IMG/SUB, CUE/BIN, VCD, PDI, UDF, BWT, CDI, VHD и другие.",
+  "Кроме монтирования Lite умеет создавать образы физических дисков в форматах ISO, MDS/MDF, MDX, ALCOHOL, NRG, CCD, CUE/BIN, делать сжатые образы, вести каталог образов и работать из системного трея. Запись на болванки, конвертация образов, DT-адаптеры SCSI/IDE, шифрование и сетевой доступ относятся к платным редакциям.",
+  "Лицензия и нюансы: Lite бесплатна для личного некоммерческого использования, организациям требуется лицензия. Установщик может предлагать дополнительное ПО (браузер, антивирус, партнёрские программы) — внимательно снимайте галочки. Версия в каталоге — 12.6.0.2461, файл DTLite1260-2461.exe; поддерживаются Windows 7–11 (x86 и x64), интерфейс на русском."
+ ],
+ "g": [
+  "Запустите скачанный DTLite1260-2461.exe, примите соглашение и на экране предложений снимите галочки с дополнительных программ.",
+  "Выберите бесплатную лицензию (Lite) и завершите установку, при желании оставив галочку «Запускать при загрузке».",
+  "Чтобы смонтировать образ, нажмите «Добавить образ» (или перетащите файл в окно программы) и выберите ISO, MDS или другой файл.",
+  "Образ появится в списке — дважды щёлкните по нему или нажмите «Монтировать»: в системе появится виртуальный привод с диском.",
+  "Для создания образа с настоящего диска используйте «Создать образ», выберите физический привод и формат (ISO, MDS/MDF и так далее).",
+  "Для извлечения нажмите «Размонтировать» напротив образа; все образы можно просматривать в «Каталоге образов».",
+  "Правой кнопкой по значку в трее можно быстро монтировать последние образы и управлять виртуальными приводами."
+ ],
+ "es": "DAEMON Tools Lite 12.6: an optical drive emulator — up to four virtual CD/DVD drives, mounting ISO, MDS/MDX, NRG, CCD, CUE/BIN and other images, creating images from physical discs, an image catalogue; free for personal use; 1.2 MB",
+ "ef": [
+  "DAEMON Tools Lite is the best-known optical drive emulator: it creates up to four virtual CD/DVD/HD DVD/Blu-ray drives and mounts disc images in them so you no longer need to burn blanks. It reads ISO, MDS/MDX, NRG, CCD/IMG/SUB, CUE/BIN, VCD, PDI, UDF, BWT, CDI, VHD and other formats.",
+  "Besides mounting, Lite can create images of physical discs in ISO, MDS/MDF, MDX, ALCOHOL, NRG, CCD and CUE/BIN formats, make compressed images, keep an image catalogue and work from the system tray. Burning to blanks, image conversion, SCSI/IDE DT adapters, encryption and network access belong to the paid editions.",
+  "Licence and caveats: Lite is free for personal non-commercial use, organisations need a licence. The installer may offer extra software (a browser, antivirus, partner programs) — untick the boxes carefully. The catalog version is 12.6.0.2461, file DTLite1260-2461.exe; Windows 7–11 are supported (x86 and x64), with a Russian interface."
+ ],
+ "eg": [
+  "Run the downloaded DTLite1260-2461.exe, accept the agreement and untick extra programs on the offers screen.",
+  "Choose the free licence (Lite) and finish installation, optionally keeping “Run at startup”.",
+  "To mount an image click “Add image” (or drag a file into the window) and pick an ISO, MDS or other file.",
+  "The image appears in the list — double-click it or click “Mount”: a virtual drive with the disc appears in the system.",
+  "To create an image from a real disc use “Create image”, choose the physical drive and the format (ISO, MDS/MDF and so on).",
+  "To eject click “Unmount” next to the image; all images are listed in the Image Catalogue.",
+  "The tray icon’s right-click menu lets you mount recent images and manage virtual drives quickly."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x86 и x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 512 МБ",
+  "disk": "Около 200 МБ плюс место под образы",
+  "extra": "Права администратора; бесплатно для личного использования, для организаций нужна лицензия; на экране установки снимайте галочки дополнительного ПО",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "512 MB or more",
+  "diskEn": "About 200 MB plus space for images",
+  "extraEn": "Administrator rights; free for personal use, organisations need a licence; untick extra software on the setup offers screen"
+ },
+ "shot": {"action": "keep"}
+},
+"1028": {
+ "s": "Alcohol 120% 2.1.1: запись CD/DVD, создание образов дисков (MDF/MDS, ISO и другие), до 31 виртуального привода в полной версии и эмуляция защит от копирования; 15 дней полного доступа без регистрации, затем ограничения; 7,9 МБ",
+ "f": [
+  "Alcohol 120% — комбайн для работы с CD/DVD от Alcohol Soft: запись дисков, создание образов (собственный формат MDF/MDS, а также ISO, CCD, CUE и другие), виртуальные приводы и эмуляция защит от копирования (SafeDisc, SecuROM, LaserLock, StarForce и подобных).",
+  "Возможности: прожиг образов и файлов на CD/DVD, копирование дисков «на лету», создание образов с точным сохранением структуры и защит, менеджер образов, монтирование в до 31 виртуального привода в полной версии — с ними система работает как с настоящими дисками.",
+  "Лицензия и нюансы: первые 15 дней после установки доступен весь функционал без регистрации; после окончания пробного периода остаются два виртуальных привода, запись только на один привод и отключается эмуляция защит. Версия в каталоге — 2.1.1.2201 (ссылка ведёт на зеркало SoftPortal), поддерживаются Windows 7–11 (x86 и x64), интерфейс на русском."
+ ],
+ "g": [
+  "Запустите скачанный Alcohol120_trial_2.1.1.2201.exe и пройдите мастер установки (при предложениях дополнительного ПО снимите галочки).",
+  "При первом запуске запустится мастер настройки — выберите количество виртуальных приводов и ассоциируемые форматы образов.",
+  "Для монтирования нажмите «Файл → Открыть» или перетащите образ MDF/ISO в один из виртуальных приводов в нижней панели.",
+  "Чтобы создать образ с диска откройте мастер «Создание образов», укажите физический привод, формат (MDF/MDS, ISO, CCD и так далее) и папку назначения.",
+  "Для записи болванки используйте мастер «Запись образов» или «Запись файлов на диск»: выберите привод и скорость.",
+  "Виртуальные приводы в списке слева монтируются и размонтируются правой кнопкой мыши.",
+  "Проверьте права администратора, если привод не отображается или запись не стартует."
+ ],
+ "es": "Alcohol 120% 2.1.1: CD/DVD burning, disc imaging (MDF/MDS, ISO and others), up to 31 virtual drives in the full version and copy-protection emulation; 15 days of full access without registration, then limits apply; 7.9 MB",
+ "ef": [
+  "Alcohol 120% is a CD/DVD toolkit from Alcohol Soft: disc burning, image creation (its own MDF/MDS format plus ISO, CCD, CUE and others), virtual drives and emulation of copy protection (SafeDisc, SecuROM, LaserLock, StarForce and similar).",
+  "Features: burning images and files to CD/DVD, on-the-fly disc copying, imaging that preserves structure and protection accurately, an image manager, and mounting in up to 31 virtual drives in the full version — the system treats them like real discs.",
+  "Licence and caveats: the first 15 days after installation unlock the whole functionality without registration; after the trial ends two virtual drives remain, burning is limited to one drive and protection emulation is switched off. The catalog version is 2.1.1.2201 (the link is a SoftPortal mirror), Windows 7–11 are supported (x86 and x64), with a Russian interface."
+ ],
+ "eg": [
+  "Run the downloaded Alcohol120_trial_2.1.1.2201.exe and complete the setup wizard (untick extra software offers).",
+  "The first launch opens a configuration wizard — choose the number of virtual drives and associated image formats.",
+  "To mount use File → Open or drag an MDF/ISO image onto one of the virtual drives in the bottom panel.",
+  "To create an image from a disc open the Image Creation wizard, pick the physical drive, format (MDF/MDS, ISO, CCD and so on) and destination folder.",
+  "To burn a blank use the Image Burning wizard or File Burning: choose the drive and speed.",
+  "Virtual drives in the left list are mounted and unmounted with the right mouse button.",
+  "Check administrator rights if a drive is missing or burning refuses to start."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x86 и x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 1 ГБ",
+  "disk": "Около 100 МБ плюс место под образы",
+  "extra": "Права администратора; для записи — оптический привод; пробный период 15 дней, затем ограничения",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "1 GB or more",
+  "diskEn": "About 100 MB plus space for images",
+  "extraEn": "Administrator rights; an optical drive for burning; a 15-day trial, then restrictions apply"
+ },
+ "shot": {"action": "keep"}
+},
+"1029": {
+ "s": "Unlocker 1.9.2 (Cedrick Collomb): крошечная утилита против ошибки «файл занят другим процессом» — показывает, какой процесс держит файл, и разблокирует, удаляет или перемещает его; портативна, бесплатна; проект заброшен с 2013 года; 0,1 МБ",
+ "f": [
+  "Unlocker — крошечная утилита от Cedrick Collomb, решающая классическую проблему Windows: «файл занят другим процессом», и его нельзя удалить, переименовать или переместить. Unlocker показывает, какой именно процесс держит файл или папку, и предлагает разблокировать, удалить или переместить объект, либо завершить блокирующий процесс.",
+  "Как работает: интегрируется в контекстное меню проводника (пункт «Unlocker»), запускается по запросу и умеет точечно разблокировать объект без завершения процесса; если разблокировать не получается, удаляет или перемещает файл отложенно при следующей перезагрузке системы.",
+  "Нюансы: программа бесплатная и портативная (в каталоге 64-битный установщик Unlocker_x64_1.9.2.msi), но заброшена с 2013 года; на Windows 10 и 11 обычно работает, однако справляется не с любыми системными блокировками. Старые сборки с зеркал могли нести рекламные модули — проверяйте установщик. Достойные альтернативы — IObit Unlocker, LockHunter и Sysinternals Handle."
+ ],
+ "g": [
+  "Запустите скачанный Unlocker_x64_1.9.2.msi и установите программу (для 32-битной системы нужен вариант Unlocker_x86).",
+  "Щёлкните правой кнопкой по «занятому» файлу или папке и выберите в контекстном меню пункт «Unlocker».",
+  "В открывшемся окне посмотрите список процессов, которые блокируют объект.",
+  "Выберите действие: «Разблокировать» (Unlock), «Удалить» (Delete), «Переименовать» (Rename) или «Переместить» (Move).",
+  "Если мгновенно разблокировать не удаётся, согласитесь на удаление или перемещение при следующей перезагрузке.",
+  "Перезагрузите компьютер, чтобы отложенная операция выполнилась.",
+  "Если Unlocker не помог, попробуйте IObit Unlocker или LockHunter — для системных файлов это надёжнее."
+ ],
+ "es": "Unlocker 1.9.2 (Cedrick Collomb): a tiny tool against the “file is in use by another process” error — shows which process holds the file and unlocks, deletes or moves it; portable and free; abandoned since 2013; 0.1 MB",
+ "ef": [
+  "Unlocker is a tiny utility by Cedrick Collomb that solves a classic Windows problem: “the file is in use by another process”, so it cannot be deleted, renamed or moved. Unlocker shows exactly which process holds the file or folder and offers to unlock, delete or move the object, or to terminate the blocking process.",
+  "How it works: it integrates into the Explorer context menu (“Unlocker”), starts on demand and can unlock an object precisely without killing the process; if unlocking is not possible it deletes or moves the file on the next reboot.",
+  "Caveats: the program is free and portable (the catalog ships the 64-bit installer Unlocker_x64_1.9.2.msi), but it has been abandoned since 2013; it usually works on Windows 10 and 11, yet not with every system-level lock. Old mirror builds could carry ad modules — check the installer. Decent alternatives are IObit Unlocker, LockHunter and Sysinternals Handle."
+ ],
+ "eg": [
+  "Run the downloaded Unlocker_x64_1.9.2.msi and install (32-bit systems need the Unlocker_x86 variant).",
+  "Right-click the locked file or folder and pick “Unlocker” in the context menu.",
+  "In the window view the list of processes locking the object.",
+  "Choose an action: Unlock, Delete, Rename or Move.",
+  "If immediate unlocking fails, agree to delete or move on the next reboot.",
+  "Reboot so the deferred operation runs.",
+  "If Unlocker fails, try IObit Unlocker or LockHunter — they are more reliable for system files."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x86 и x64 (x64-установщик в каталоге)",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 128 МБ",
+  "disk": "Около 10 МБ",
+  "extra": "Права администратора для установки и работы с системными файлами; проект не обновляется с 2013 года",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "128 MB or more",
+  "diskEn": "About 10 MB",
+  "extraEn": "Administrator rights for installing and working with system files; the project has not been updated since 2013"
+ },
+ "shot": {"action": "keep"}
+},
+"1030": {
+ "s": "HDD Low Level Format Tool 5.6 (HDDGURU): низкоуровневое форматирование накопителей — паспорт и SMART диска, полная перезапись нулями SATA, IDE, SAS, SCSI, USB и карт памяти, стирание разделов; в бесплатной версии скорость ограничена; 1 МБ",
+ "f": [
+  "HDD Low Level Format Tool от HDDGURU — утилита низкоуровневого форматирования накопителей: показывает паспорт устройства и SMART-атрибуты, а затем перезаписывает всю поверхность нулями, стирая таблицы разделов и все данные. Поддерживаются SATA, IDE, SAS, SCSI, USB-флешки, карты памяти и внешние диски, а также NVMe.",
+  "Применяется не для «ремонта» диска, а чтобы безопасно стереть информацию перед продажей или передачей накопителя, подготовить его к новой разметке или попытаться оживить диск с ошибками чтения (перезапись запускает переназначение сбойных секторов). После форматирования накопитель нужно заново разметить и отформатировать в «Управлении дисками».",
+  "Лицензия и ограничения: бесплатная версия для домашнего использования работает с ограничением скорости — примерно до 50 МБ/с (около 180 ГБ/час); платная лицензия ограничение снимает. Операция уничтожает все данные без возможности восстановления — внимательно выбирайте диск. Версия в каталоге — 5.6; поддерживаются Windows XP–11, нужны права администратора."
+ ],
+ "g": [
+  "Подключите накопитель и закройте программы, которые с ним работают; сохраните нужные данные — всё будет стёрто.",
+  "Запустите скачанный HDDLowLevelFormatTool5.6Setup.exe от имени администратора и установите программу.",
+  "В списке устройств выберите нужный диск — несколько раз перепроверьте букву, модель и объём.",
+  "Откройте свойства/информацию, чтобы посмотреть паспорт и SMART выбранного накопителя.",
+  "Нажмите «Continue», затем «Low-Level Format», подтвердите стирание в предупреждающем окне.",
+  "Дождитесь окончания процесса: время зависит от объёма и скорости (бесплатная версия ограничена по скорости).",
+  "Откройте «Управление дисками», создайте таблицу разделов и отформатируйте накопитель для дальнейшего использования."
+ ],
+ "es": "HDD Low Level Format Tool 5.6 (HDDGURU): low-level drive formatting — drive identity and SMART, full zero overwrite of SATA, IDE, SAS, SCSI, USB and memory cards, erasing partitions; the free edition is speed-limited; 1 MB",
+ "ef": [
+  "HDD Low Level Format Tool by HDDGURU performs low-level drive formatting: it shows the device identity and SMART attributes and then overwrites the whole surface with zeros, erasing partition tables and all data. SATA, IDE, SAS, SCSI, USB flash drives, memory cards, external drives and NVMe are supported.",
+  "It is not a “repair” tool: it is used to wipe information securely before selling or passing on a drive, to prepare a drive for new partitioning, or to try reviving a drive with read errors (the overwrite triggers bad-sector remapping). After formatting you still have to partition and format the drive in Disk Management.",
+  "Licence and limits: the free edition for home use is speed-limited to roughly 50 MB/s (about 180 GB per hour); a paid licence removes the cap. The operation destroys all data irreversibly — double-check the target drive. The catalog version is 5.6; Windows XP–11 are supported, administrator rights are required."
+ ],
+ "eg": [
+  "Connect the drive and close programs using it; back up anything you need — everything will be erased.",
+  "Run the downloaded HDDLowLevelFormatTool5.6Setup.exe as administrator and install.",
+  "Pick the target drive in the device list — double-check its letter, model and capacity.",
+  "Open properties/information to view the identity and SMART data of the selected drive.",
+  "Click “Continue”, then “Low-Level Format”, and confirm the erase in the warning dialog.",
+  "Wait for completion: the time depends on capacity and speed (the free edition is speed-limited).",
+  "Open Disk Management, initialise and partition the drive to use it again."
+ ],
+ "spec": {
+  "os": "Windows XP, Vista, 7, 8, 8.1, 10, 11",
+  "bit": "x86 и x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 256 МБ",
+  "disk": "Около 20 МБ",
+  "extra": "Права администратора; подключённый накопитель; бесплатная версия ограничена по скорости, платная лицензия снимает ограничение; все данные уничтожаются",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "256 MB or more",
+  "diskEn": "About 20 MB",
+  "extraEn": "Administrator rights; the target drive connected; the free edition is speed-limited and a paid licence removes it; all data is destroyed"
+ },
+ "shot": {"action": "keep"}
+},
+"1031": {
+ "s": "HP USB Disk Storage Format Tool 2.2.3: бесплатная утилита HP для форматирования USB-флешек и карт памяти в FAT, FAT32 и NTFS, а также создания загрузочных DOS-носителей; выручает, когда стандартное форматирование Windows не работает; около 0,1 МБ",
+ "f": [
+  "HP USB Disk Storage Format Tool — бесплатная утилита от Hewlett-Packard для форматирования USB-флешек и карт памяти в FAT, FAT32 или NTFS, а также для создания загрузочного DOS-носителя: в ней можно указать папку с системными файлами DOS, и утилита сделает флешку загрузочной.",
+  "Когда полезна: когда штатное форматирование Windows отказывается работать — флешка «глючит», не форматируется или нужно быстро сделать её загрузочной; также утилита позволяет задать метку тома, выполнить быстрое форматирование и отформатировать накопитель с испорченной файловой системой.",
+  "Нюансы: программа очень старая (версия 2.2.3, 2006 год), но до сих пор востребована; на Windows 10/11 запускается от имени администратора и обычно работает. Ограничения: FAT32 в ней не поддерживает тома больше 32 ГБ, а для современных загрузочных флешек с Windows лучше подходят Rufus или установочный образ. Размер — около 0,1 МБ, бесплатно."
+ ],
+ "g": [
+  "Вставьте флешку или карту памяти и удалите с неё нужные файлы — форматирование уничтожит данные.",
+  "Запустите скачанный HPUSBDisk.exe от имени администратора.",
+  "В поле Device выберите нужный накопитель — перепроверьте букву и объём, чтобы не стереть другой диск.",
+  "В File system выберите FAT, FAT32 или NTFS, при необходимости задайте метку тома (Volume label).",
+  "Отметьте Quick Format для быстрого форматирования (полный формат полезен для проблемных флешек).",
+  "Если нужна загрузочная DOS-флешка, включите Create a DOS startup disk и укажите папку с системными файлами DOS.",
+  "Нажмите Start и подтвердите предупреждение; дождитесь сообщения об успехе и проверьте флешку в Проводнике."
+ ],
+ "es": "HP USB Disk Storage Format Tool 2.2.3: a free HP tool to format USB flash drives and memory cards to FAT, FAT32 and NTFS, and to make bootable DOS media; helps when Windows' built-in formatting fails; about 0.1 MB",
+ "ef": [
+  "HP USB Disk Storage Format Tool is a free utility from Hewlett-Packard that formats USB flash drives and memory cards to FAT, FAT32 or NTFS and can create a bootable DOS drive: point it at a folder with DOS system files and the flash drive becomes bootable.",
+  "When it helps: when standard Windows formatting refuses to work — a glitchy drive that will not format, or when you need a quick bootable stick; it also lets you set a volume label, run a quick format and reformat drives with a damaged file system.",
+  "Caveats: the program is very old (version 2.2.3, from 2006) yet still in demand; it runs on Windows 10/11 as administrator and usually works. Limits: its FAT32 does not support volumes above 32 GB, and modern Windows boot sticks are better made with Rufus. About 0.1 MB, free."
+ ],
+ "eg": [
+  "Plug in the flash drive or memory card and back up anything you need — formatting erases everything.",
+  "Run the downloaded HPUSBDisk.exe as administrator.",
+  "Pick the right drive in the Device box — double-check the letter and capacity so you do not wipe another disk.",
+  "Choose FAT, FAT32 or NTFS in File system and set a volume label if needed.",
+  "Tick Quick Format for a fast format (a full format helps with problem drives).",
+  "For a bootable DOS drive tick Create a DOS startup disk and point to the folder with DOS system files.",
+  "Click Start, confirm the warning, wait for the success message and check the drive in Explorer."
+ ],
+ "spec": {
+  "os": "Windows XP, Vista, 7, 8, 8.1, 10, 11",
+  "bit": "x86 (запускается и в 64-битной Windows)",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 128 МБ",
+  "disk": "Около 1 МБ",
+  "extra": "Права администратора; USB-флешка или карта памяти; для DOS-загрузки — папка с системными файлами DOS",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "128 MB or more",
+  "diskEn": "About 1 MB",
+  "extraEn": "Administrator rights; a USB flash drive or memory card; a folder with DOS system files for DOS boot"
+ },
+ "shot": {"action": "keep"}
+},
+"1032": {
+ "s": "AOMEI Partition Assistant Standard 10.12.1: бесплатный менеджер разделов — изменение размера и перемещение, объединение, разделение и создание разделов без потери данных, клонирование диска, перенос Windows на SSD, загрузочный носитель и восстановление разделов; 31,7 МБ",
+ "f": [
+  "AOMEI Partition Assistant Standard — бесплатный менеджер разделов диска: изменение размера, перемещение, объединение, разделение, создание, удаление и форматирование разделов, перераспределение свободного места, проверка файловой системы и тест поверхности диска. Основные операции выполняются без потери данных.",
+  "Сильные стороны: клонирование диска и раздела «один в один», перенос установленной Windows на новый SSD (Migrate OS to SSD), мастер восстановления разделов (Partition Recovery Wizard), создание загрузочного носителя AOMEI с WinPE и преобразование диска из MBR в GPT с сохранением данных в платной редакции.",
+  "Лицензия: Standard Version бесплатна для домашнего и коммерческого использования; Pro добавляет работу с динамическими дисками, конвертацию MBR/GPT, преобразование первичных разделов в логические, затирание дисков, быструю разбивку и приоритетную поддержку. Версия в каталоге — 10.12.1; поддерживаются Windows 11–7 (x86 и x64), интерфейс на русском."
+ ],
+ "g": [
+  "Запустите скачанный PAssist_Std.exe от имени администратора и установите программу.",
+  "На главном экране создайте резервную копию важных данных и посмотрите карту дисков с разделами.",
+  "Чтобы изменить размер раздела, щёлкните по нему правой кнопкой → «Изменить размер/Перемещение» и перетащите границы.",
+  "Для объединения или разделения выберите соответствующий мастер в меню слева («Объединить разделы», «Разделить раздел»).",
+  "Все выбранные операции попадают в очередь внизу — проверьте список и нажмите «Применить».",
+  "Для переноса системы на SSD используйте мастер «Перенести ОС на SSD», для клона диска — «Клонировать диск».",
+  "Для загрузочного носителя выберите «Мастер создания загрузочного диска» → AOMEI WinPE."
+ ],
+ "es": "AOMEI Partition Assistant Standard 10.12.1: a free partition manager — resize and move, merge, split and create partitions without data loss, clone disks, migrate Windows to an SSD, bootable media and partition recovery; 31.7 MB",
+ "ef": [
+  "AOMEI Partition Assistant Standard is a free disk partition manager: resize, move, merge, split, create, delete and format partitions, reallocate free space, check file systems and test the disk surface. Core operations run without data loss.",
+  "Strong points: disk and partition cloning one-to-one, migrating an installed Windows to a new SSD (Migrate OS to SSD), a Partition Recovery Wizard, creating AOMEI bootable media with WinPE and converting a disk from MBR to GPT without data loss in the paid edition.",
+  "Licence: the Standard Version is free for home and commercial use; Pro adds dynamic disk support, MBR/GPT conversion, primary-to-logical conversion, disk wiping, fast partitioning and priority support. The catalog version is 10.12.1; Windows 11–7 are supported (x86 and x64), with a Russian interface."
+ ],
+ "eg": [
+  "Run the downloaded PAssist_Std.exe as administrator and install.",
+  "Back up important data on the main screen and review the disk map with partitions.",
+  "To resize a partition right-click it → Resize/Move and drag the borders.",
+  "For merging or splitting use the matching wizard in the left menu (Merge partitions, Split partition).",
+  "Chosen operations queue at the bottom — review the list and click “Apply”.",
+  "For moving the OS to an SSD use the Migrate OS to SSD wizard; for a disk copy use Clone Disk.",
+  "For bootable media pick “Make Bootable CD Wizard” → AOMEI WinPE."
+ ],
+ "spec": {
+  "os": "Windows 11, 10, 8.1, 8, 7",
+  "bit": "x86 и x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 512 МБ",
+  "disk": "Около 100 МБ",
+  "extra": "Права администратора; резервная копия данных перед операциями с разделами; SSD-накопитель для переноса системы",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "512 MB or more",
+  "diskEn": "About 100 MB",
+  "extraEn": "Administrator rights; a data backup before partition operations; an SSD for OS migration"
+ },
+ "shot": {"action": "keep"}
+},
+"1033": {
+ "s": "Acronis Disk Director 12.5: профессиональный менеджер разделов — изменение размера и перемещение, объединение и разделение, конвертация файловых систем, клонирование дисков, восстановление потерянных разделов и загрузочные носители; платная лицензия, пробный установщик; 186 МБ",
+ "f": [
+  "Acronis Disk Director — профессиональный менеджер разделов диска для Windows: изменение размера и перемещение без потери данных, объединение и разделение разделов, конвертация файловых систем (например, FAT в NTFS), клонирование дисков, восстановление потерянных разделов и работа с загрузочных носителей Acronis.",
+  "Возможности: создание, изменение размера, объединение, разделение, форматирование и конвертация разделов; преобразование MBR в GPT и обратно; поддержка динамических дисков; клонирование диска на больший или SSD; мастер восстановления томов (Search for lost volumes); Acronis Bootable Media Builder для работы вне Windows.",
+  "Лицензия и нюансы: программа платная, в каталоге — пробный установщик AcronisDiskDirector12.5_trial_ru-RU.exe, который после истечения срока перестаёт выполнять операции; для работы нужна платная лицензия (вечная или подписка). Версия в каталоге — 12.5.0.163; поддерживаются Windows 7–11 (x86 и x64), интерфейс на русском."
+ ],
+ "g": [
+  "Запустите скачанный AcronisDiskDirector12.5_trial_ru-RU.exe и установите пробную версию.",
+  "Запустите Acronis Disk Director от имени администратора и дождитесь построения карты дисков.",
+  "Перед любыми изменениями выберите «Инструменты → Создать резервную копию» или сохраните образ раздела.",
+  "Для изменения размера щёлкните раздел правой кнопкой → «Изменить размер» и укажите новый размер.",
+  "Для клонирования диска используйте «Клонировать диск» (Clone disk), для конвертации — «Конвертировать».",
+  "Если раздел пропал, запустите «Восстановление разделов» (Search for lost volumes) и отметьте найденные тома.",
+  "Для загрузочного носителя выберите «Средства → Acronis Bootable Media Builder»."
+ ],
+ "es": "Acronis Disk Director 12.5: a professional partition manager — resize and move, merge and split, file system conversion, disk cloning, lost partition recovery and bootable media; paid licence, trial installer; 186 MB",
+ "ef": [
+  "Acronis Disk Director is a professional Windows disk partition manager: resizing and moving without data loss, merging and splitting partitions, file system conversion (for example FAT to NTFS), disk cloning, recovering lost partitions and working from Acronis bootable media.",
+  "Features: creating, resizing, merging, splitting, formatting and converting partitions; MBR to GPT conversion and back; dynamic disk support; cloning a disk to a larger one or an SSD; the Search for lost volumes wizard; Acronis Bootable Media Builder for work outside Windows.",
+  "Licence and caveats: the program is paid; the catalog ships the AcronisDiskDirector12.5_trial_ru-RU.exe trial installer, which stops performing operations after the trial expires; a paid licence (perpetual or subscription) is required. The catalog version is 12.5.0.163; Windows 7–11 are supported (x86 and x64), with a Russian interface."
+ ],
+ "eg": [
+  "Run the downloaded AcronisDiskDirector12.5_trial_ru-RU.exe and install the trial.",
+  "Launch Acronis Disk Director as administrator and wait for the disk map to build.",
+  "Before any change use Tools → Back up or save a partition image.",
+  "To resize, right-click a partition → Resize and enter the new size.",
+  "For cloning use Clone disk; for conversion use Convert.",
+  "If a partition is missing, run Search for lost volumes and tick the volumes it finds.",
+  "For bootable media use Tools → Acronis Bootable Media Builder."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x86 и x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 1 ГБ",
+  "disk": "Около 500 МБ",
+  "extra": "Права администратора; пробная версия ограничена по времени, полная — по платной лицензии; резервная копия перед операциями",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "1 GB or more",
+  "diskEn": "About 500 MB",
+  "extraEn": "Administrator rights; the trial is time-limited and the full version needs a paid licence; a backup before operations"
+ },
+ "shot": {"action": "keep"}
+},
+"1034": {
+ "s": "TeraCopy 4.0.5 (Code Sector): быстрая замена штатному копированию Windows — ускоренное копирование и перемещение, проверка целостности по контрольным суммам, пауза и возобновление, пропуск проблемных файлов, интеграция в проводник; бесплатно для домашнего использования; 8,3 МБ",
+ "f": [
+  "TeraCopy от Code Sector — утилита, заменяющая штатный механизм копирования Windows: копирует и перемещает файлы быстрее, проверяет целостность данных по контрольным суммам (CRC32 и более надёжным хэшам), умеет ставить операцию на паузу, возобновлять её и пропускать проблемные файлы, не обрывая всё копирование из-за одной ошибки.",
+  "Фишки: интеграция в проводник (замена копирования и перетаскивания), очередь операций, отображение реальной скорости и оставшегося времени, проверка каждого скопированного файла, автоматическое повторение при сбое, пропуск/повтор для отдельных файлов, поддержка длинных путей и список скопированных файлов для отчёта.",
+  "Лицензия: бесплатна для некоммерческого (домашнего) использования; для коммерческого применения нужна лицензия TeraCopy Pro, которая добавляет еще и снятие ограничений бесплатной версии. Версия в каталоге — 4.0.5; поддерживаются Windows 7–11 (x86 и x64), ссылка ведёт на зеркало SoftPortal, официальный сайт — codesector.com."
+ ],
+ "g": [
+  "Запустите скачанный teracopy.exe, примите соглашение и завершите установку.",
+  "После установки TeraCopy встроится в контекстное меню проводника (копировать/вставить через TeraCopy).",
+  "Проверьте копирование: выберите файлы, нажмите правой кнопкой → «TeraCopy» → «Добавить в очередь» или «Копировать».", "Проследите за скоростью и статусом каждого файла в окне TeraCopy; при ошибке можно повторить или пропустить файл.",
+  "Для проверки целостности используйте режим «Проверить» (Verify) — контрольные суммы сравниваются после копирования.",
+  "В настройках (Preferences) включите замену копирования в проводнике и выбор хэш-алгоритма.",
+  "Для активации Pro и снятия ограничений trial введите лицензионный ключ в меню «О программе» (About)."
+ ],
+ "es": "TeraCopy 4.0.5 (Code Sector): a fast replacement for Windows built-in copying — faster copy and move, integrity checks via checksums, pause and resume, skipping problematic files, Explorer integration; free for home use; 8.3 MB",
+ "ef": [
+  "TeraCopy by Code Sector replaces the stock Windows copy engine: it copies and moves files faster, verifies data integrity via checksums (CRC32 and stronger hashes), can pause and resume a job and skip problematic files instead of aborting the whole copy over one error.",
+  "Highlights: Explorer integration (replaces copy and drag-and-drop), an operation queue, real speed and remaining time, verification of each copied file, automatic retries on failure, skip/retry for individual files, long path support and a list of copied files for reporting.",
+  "Licence: free for non-commercial (home) use; commercial use requires a TeraCopy Pro licence, which also lifts the free-version limits. The catalog version is 4.0.5; Windows 7–11 are supported (x86 and x64); the catalog link is a SoftPortal mirror, the official site is codesector.com."
+ ],
+ "eg": [
+  "Run the downloaded teracopy.exe, accept the agreement and finish installation.",
+  "After installation TeraCopy integrates into the Explorer context menu (copy/paste via TeraCopy).",
+  "Test it: select files, right-click → TeraCopy → “Add to queue” or “Copy”.",
+  "Watch speed and per-file status in the TeraCopy window; on an error you can retry or skip the file.",
+  "To verify integrity use the Verify mode — checksums are compared after copying.",
+  "In Preferences enable replacing Explorer's copy and pick the hash algorithm.",
+  "To activate Pro and lift trial limits enter your licence key under About."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x86 и x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 256 МБ",
+  "disk": "Около 50 МБ",
+  "extra": "Права администратора для интеграции в проводник; бесплатно для домашнего использования, для коммерческого нужна лицензия Pro",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "256 MB or more",
+  "diskEn": "About 50 MB",
+  "extraEn": "Administrator rights for Explorer integration; free for home use, commercial use requires a Pro licence"
+ },
+ "shot": {"action": "keep"}
+}
+}

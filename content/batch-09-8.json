@@ -1,0 +1,346 @@
+{
+"927": {
+ "s": "Voltius: локальный SSH/SFTP/RDP/VNC-клиент (AGPL-3.0) без обязательного аккаунта — современная альтернатива Termius: прыжковые хосты, FIDO2-ключи, tmux/screen с восстановлением сессий, порт-форвардинг, Docker/Kubernetes, встроенный клиент баз данных, E2EE-синхронизация и плагины",
+ "f": [
+  "Voltius (VoltiusApp/voltius) — бесплатный клиент с открытым кодом (AGPL-3.0): «A local-first SSH/SFTP/RDP/VNC client with E2EE sync, plugins, and no account required — a modern alternative to Termius». Всё перечисленное в README бесплатно навсегда, аккаунт не обязателен.",
+  "Возможности (по README): терминал — SSH с прыжковыми хостами, вход через SSH-агент (включая ключи FIDO2), проброс агента, SOCKS/HTTP-прокси, ProxyCommand, port knocking, мастер ключей; постоянные сессии — tmux/screen на хосте, вкладки, сплиты и прокрутка переживают перезапуск; несколько окон, сплиты панелей, сниппеты и командная палитра с широковещательным вводом; боковая панель вкладок; порт-форвардинг local/remote/dynamic (SOCKS); локальный терминал (Bash, Zsh, Fish, PowerShell, WSL), последовательная консоль и Telnet; контейнеры и мониторинг — Docker и Podman, поды Kubernetes, LXC в Proxmox, графики CPU/памяти/диска, менеджер процессов; RDP и VNC — нативные, без guacd и FreeRDP: вкладки и сплиты, прыжковые хосты, закрепление сертификатов, NLA и Kerberos, VeNCrypt; SFTP, FTP и WebDAV — две панели, Host↔Host и Host↔Local, перетаскивание, докачка, сохранённые пары папок; My Devices — обмен файлами между своими устройствами по LAN или Tailscale; клиент баз данных — PostgreSQL, MySQL/MariaDB, SQL Server и SQLite через прыжковые хосты.",
+  "Voltius_0.99.0_x64-setup.exe (0.99.0, 21 МБ, Windows 10/11 x64). Права администратора для установки; для синхронизации через E2EE нужен аккаунт (бесплатный), для остального — нет; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте Voltius_0.99.0_x64-setup.exe со страницы релизов GitHub (VoltiusApp/voltius) и установите.",
+  "Запустите Voltius и добавьте первое подключение: хост, порт, пользователь и ключ или пароль.",
+  "Настройте SSH-агент, прыжковые хосты и при необходимости прокси в свойствах подключения.",
+  "Откройте сессию: используйте вкладки, сплиты и командную палитру со сниппетами.",
+  "Для передачи файлов откройте SFTP-панель вкладкой рядом с терминалом; при желании добавьте подключение RDP или VNC.",
+  "Для синхронизации настроек между устройствами включите E2EE-синхронизацию и бесплатный аккаунт в настройках."
+ ],
+ "es": "Voltius: a local-first SSH/SFTP/RDP/VNC client (AGPL-3.0) with no account required — a modern Termius alternative: jump hosts, FIDO2 keys, tmux/screen with session restore, port forwarding, Docker/Kubernetes, a built-in database client, E2EE sync and plugins",
+ "ef": [
+  "Voltius (VoltiusApp/voltius) is a free open-source (AGPL-3.0) client: A local-first SSH/SFTP/RDP/VNC client with E2EE sync, plugins, and no account required — a modern alternative to Termius. Everything listed in the README is free forever and no account is required.",
+  "Features (per README): terminal — SSH with jump hosts, sign-in through your SSH agent (FIDO2 security keys included), agent forwarding, SOCKS/HTTP proxies, ProxyCommand, port knocking, a key wizard; persistent sessions — tmux/screen on the host, tabs, splits and scrollback survive app restarts; multiple windows, split panes, snippets and a command palette with broadcast input; a side tab bar; port forwarding local, remote and dynamic (SOCKS); a local terminal (Bash, Zsh, Fish, PowerShell, WSL), serial console and Telnet; containers and monitoring — Docker and Podman, Kubernetes pods, Proxmox LXC, live CPU/memory/disk stats, a process manager; RDP and VNC — native, no guacd or FreeRDP: tabs and splits, jump hosts, certificates pinned on first use, NLA and Kerberos, VeNCrypt; SFTP, FTP and WebDAV — dual-pane, Host-to-Host and Host-to-Local, drag and drop, resumable transfers, saved folder pairs; My Devices — file transfer between your devices over LAN or Tailscale; a database client — PostgreSQL, MySQL/MariaDB, SQL Server and SQLite through jump hosts.",
+  "Voltius_0.99.0_x64-setup.exe (0.99.0, 21 MB, Windows 10/11 x64). Admin rights for installation; E2EE sync needs an account (free), everything else does not; English UI."
+ ],
+ "eg": [
+  "Download Voltius_0.99.0_x64-setup.exe from the GitHub releases page (VoltiusApp/voltius) and install it.",
+  "Launch Voltius and add your first connection: host, port, user and key or password.",
+  "Configure the SSH agent, jump hosts and proxies in the connection properties if needed.",
+  "Open the session: use tabs, splits and the command palette with snippets.",
+  "For file transfer open the SFTP pane as a tab next to the terminal; add an RDP or VNC connection if you like.",
+  "To sync settings between devices enable E2EE sync and a free account in the settings."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый x64",
+  "ram": "512 МБ (рекомендуется 1 ГБ)",
+  "disk": "200 МБ свободного места",
+  "extra": "Права администратора для установки; аккаунт не требуется (нужен только для E2EE-синхронизации); интерфейс английский",
+  "cpuEn": "Any x86-64 compatible",
+  "ramEn": "512 MB (1 GB recommended)",
+  "diskEn": "200 MB free space",
+  "extraEn": "Admin rights for installation; no account needed (only for E2EE sync); English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"928": {
+ "s": "SwiftDL: бесплатная замена Internet Download Manager (MIT) — режет файл на несколько соединений и качает на полной скорости, сохраняет прогресс каждую секунду, перехватывает загрузки из браузера с вашими cookies, кнопка загрузки видео на видеосайтах; установщик меньше 6 МБ, движок на Rust",
+ "f": [
+  "SwiftDL (harshsinghsv/swiftdl) — бесплатный менеджер загрузок с открытым кодом (MIT) для Windows, macOS и Linux: «Every download, at full speed. A free, open-source IDM alternative».",
+  "Возможности (по README): браузеры качают файл по одному соединению и многие серверы ограничивают скорость каждого соединения — SwiftDL делит файл на множество соединений и держит их все занятыми до последнего байта; прогресс сохраняется каждую секунду, поэтому сбой, закрытый ноутбук или пропавший Wi-Fi не означают начала с нуля; движок написан на Rust, интерфейс использует системный webview, установщик Windows меньше 6 МБ; расширение для браузера передаёт загрузки в SwiftDL с вашими cookies, так что файлы за логином тоже качаются; на видеосайтах появляется кнопка «Download video»; в одном окне — живая скорость, все соединения, очередь, пауза и продолжение.",
+  "SwiftDL_0.6.8_x64-setup.exe (0.6.8, 5,92 МБ, Windows 10/11 x64; есть экспериментальная ARM64-сборка). Установка для текущего пользователя, права администратора не нужны; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте SwiftDL_0.6.8_x64-setup.exe со страницы релизов GitHub (harshsinghsv/swiftdl) и установите — права администратора не нужны.",
+  "Установите расширение для браузера по инструкции из README и включите перехват загрузок.",
+  "Запустите загрузку из браузера — SwiftDL подхватит её со всеми cookies, даже за авторизацией.",
+  "На видеосайтах нажмите кнопку «Download video» рядом с плеером.",
+  "В окне SwiftDL следите за скоростью и отдельными соединениями, ставьте на паузу и продолжайте загрузки.",
+  "Если связь прервалась, просто продолжите: прогресс сохраняется каждую секунду."
+ ],
+ "es": "SwiftDL: a free Internet Download Manager alternative (MIT) — splits a file across many connections at full speed, saves progress every second, takes over browser downloads with your cookies, adds a Download video button on video sites; installer under 6 MB, Rust engine",
+ "ef": [
+  "SwiftDL (harshsinghsv/swiftdl) is a free open-source (MIT) download manager for Windows, macOS and Linux: Every download, at full speed. A free, open-source IDM alternative.",
+  "Features (per README): browsers download every file over a single connection and many servers cap per-connection speed — SwiftDL splits the same file across many connections at once and keeps every one of them busy until the last byte; it saves progress every second, so a crash, a closed laptop or a dropped Wi-Fi connection never means starting over; the engine is written in Rust, the app uses the system web view and the Windows installer is under 6 MB; the browser extension hands downloads to SwiftDL with your cookies, so downloads behind a login still work; video sites get a Download video button; one place shows live speed, every connection, the queue, pause and resume.",
+  "SwiftDL_0.6.8_x64-setup.exe (0.6.8, 5.92 MB, Windows 10/11 x64; an experimental ARM64 build exists). Installs per user, no admin rights needed; English UI."
+ ],
+ "eg": [
+  "Download SwiftDL_0.6.8_x64-setup.exe from the GitHub releases page (harshsinghsv/swiftdl) and install it: no admin rights needed.",
+  "Install the browser extension following the README and enable download capture.",
+  "Start a download in your browser: SwiftDL takes it over with your cookies, even behind a login.",
+  "On video sites click the Download video button next to the player.",
+  "In SwiftDL watch the speed and individual connections, pause and resume downloads.",
+  "If the connection drops just resume: progress is saved every second."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; есть экспериментальная ARM64-сборка)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "200 МБ (рекомендуется 512 МБ)",
+  "disk": "50 МБ + место под загрузки",
+  "extra": "Права администратора не нужны; расширение для браузера по желанию; интерфейс английский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "200 MB (512 MB recommended)",
+  "diskEn": "50 MB + room for downloads",
+  "extraEn": "No admin rights; an optional browser extension; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"929": {
+ "s": "ThinkWatch Lite: локальный шлюз для Claude Code, Codex и других ИИ-клиентов (MIT) — клиент подключается один раз, а провайдеры и модели меняются в шлюзе без правки конфигов; журнал каждого запроса с ценой и маршрутом, подмена API-ключей на лету, отсечение опасных вызовов инструментов",
+ "f": [
+  "ThinkWatch Lite (ThinkWatchProject/ThinkWatch-Lite) — бесплатный локальный шлюз с открытым кодом (MIT) для macOS, Windows и Linux: «A local gateway for Claude Code, Codex and other AI clients».",
+  "Возможности (по README): подключите один раз — Claude Code, Claude Desktop, Codex, opencode, Pi, MiniMax Code, oh-my-pi, Grok Build, Qwen Code, Hermes Agent, Zed, Aider и DeepSeek Harness направляются на шлюз в один шаг с предпросмотром изменений, резервной копией исходного файла и возможностью восстановления; для Cursor, Continue и Antigravity CLI есть инструкции; смена провайдера и модели происходит только в шлюзе. Каждый запрос записывается вместе с ценой и маршрутом; API-ключи внутри запроса могут быть заменены до того, как он покинет машину; опасные вызовы инструментов, которые ретранслятор подложил в ответ, отсекаются, прежде чем клиент их выполнит.",
+  "ThinkWatch-Lite-2026.12.26-windows-x64-setup.exe (2026.12.26, 22,1 МБ, Windows 10/11 x64). Нужны собственные API-ключи провайдеров моделей; права администратора для установки; интерфейс английский (README также на китайском)."
+ ],
+ "g": [
+  "Скачайте установщик ThinkWatch-Lite-2026.12.26-windows-x64-setup.exe со страницы релизов GitHub (ThinkWatchProject/ThinkWatch-Lite) и установите.",
+  "Запустите шлюз и добавьте API-ключи ваших провайдеров (Anthropic, OpenAI и др.) в настройках.",
+  "На странице подключения клиентов выберите нужный инструмент (Claude Code, Codex и др.) и подключите его в один шаг — посмотрите предпросмотр изменений.",
+  "Проверьте, что исходный конфиг клиента сохранён в резервную копию; при необходимости откатитесь одной кнопкой.",
+  "В журнале запросов смотрите цену, маршрут и модели; переключайте провайдеров и модели прямо в шлюзе.",
+  "Настройте правила защиты: подмену ключей перед отправкой и блокировку опасных вызовов инструментов в ответах."
+ ],
+ "es": "ThinkWatch Lite: a local gateway for Claude Code, Codex and other AI clients (MIT) — connect a client once, then switch upstreams and models in the gateway without editing configs; every request logged with cost and route, API keys swapped on the fly, dangerous tool calls cut off",
+ "ef": [
+  "ThinkWatch Lite (ThinkWatchProject/ThinkWatch-Lite) is a free open-source (MIT) local gateway for macOS, Windows and Linux: A local gateway for Claude Code, Codex and other AI clients.",
+  "Features (per README): connect once, switch freely — Claude Code, Claude Desktop, Codex, opencode, Pi, MiniMax Code, oh-my-pi, Grok Build, Qwen Code, Hermes Agent, Zed, Aider and DeepSeek Harness are pointed at the gateway in one step with a change preview, a backup of the original file and a restore always available; Cursor, Continue and Antigravity CLI come with instructions; switching upstreams then happens in the gateway alone. Every request is recorded with its cost and route; API keys inside it can be replaced before it leaves the machine, and dangerous tool calls a relay slips into an answer can be cut off before the client runs them.",
+  "ThinkWatch-Lite-2026.12.26-windows-x64-setup.exe (2026.12.26, 22.1 MB, Windows 10/11 x64). You need your own model provider API keys; admin rights for installation; English UI (README also in Chinese)."
+ ],
+ "eg": [
+  "Download the ThinkWatch-Lite-2026.12.26-windows-x64-setup.exe installer from the GitHub releases page (ThinkWatchProject/ThinkWatch-Lite) and install it.",
+  "Start the gateway and add your provider API keys (Anthropic, OpenAI and others) in the settings.",
+  "On the client connection page pick the tool (Claude Code, Codex and others) and connect it in one step: review the change preview.",
+  "Check that the client's original config is backed up; roll back with one button if needed.",
+  "In the request log inspect cost, route and models; switch upstreams and models inside the gateway.",
+  "Set protection rules: key replacement before sending and blocking dangerous tool calls in responses."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый x64",
+  "ram": "300 МБ (рекомендуется 512 МБ)",
+  "disk": "150 МБ свободного места",
+  "extra": "Собственные API-ключи провайдеров моделей; права администратора для установки; интерфейс английский",
+  "cpuEn": "Any x86-64 compatible",
+  "ramEn": "300 MB (512 MB recommended)",
+  "diskEn": "150 MB free space",
+  "extraEn": "Your own model provider API keys; admin rights for installation; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"930": {
+ "s": "Virtual Display Driver: драйвер виртуального дисплея для Windows 10/11 на Rust (MIT) — до 10 виртуальных мониторов, несколько разрешений и частот обновления у каждого, приложение для настройки; нужен для VR, удалённых рабочих столов, презентаций и дополнительных экранов без физического монитора",
+ "f": [
+  "Virtual Display Driver (MolotovCherry/virtual-display-rs) — бесплатный драйвер с открытым кодом (MIT): «a Windows driver made in Rust which creates a virtual desktop» — виртуальный монитор для Windows 10 2004+ (только x64).",
+  "Зачем нужен (по README): приватный виртуальный рабочий стол для VR; удалённые рабочие столы; презентации и демонстрация экрана, когда нужно больше места, чем даёт один монитор; получение более высокого разрешения или частоты обновления, если физического монитора под рукой нет (тогда он доступен только программно или в VR). Возможности: несколько мониторов (до 10), несколько разрешений на монитор, несколько частот обновления для каждого разрешения, приложение для настройки всего этого и отключения всех или отдельных мониторов.",
+  "virtual-desktop-driver-installer-x64.zip (0.3.1, 3,12 МБ, Windows 10 2004+ / 11 x64). Драйвер не подписан WHQL: при установке нужно установить сертификат (раздел Installing the certificate в README); права администратора; интерфейс приложения английский."
+ ],
+ "g": [
+  "Скачайте virtual-desktop-driver-installer-x64.zip со страницы релизов GitHub (MolotovCherry/virtual-display-rs) и распакуйте; при предупреждении Windows нажмите «Да».",
+  "Установите сертификат драйвера по разделу Installing the certificate в README.",
+  "Запустите установщик драйвера и подтвердите установку.",
+  "Откройте приложение настройки: добавьте нужное число виртуальных мониторов (до 10).",
+  "Задайте каждому монитору разрешения и частоты обновления; лишние мониторы можно отключать по отдельности.",
+  "В «Параметры → Система → Экран» расположите виртуальные мониторы; для VR-шлема или удалённого стола выберите нужный экран в приложении."
+ ],
+ "es": "Virtual Display Driver: a virtual display driver for Windows 10/11 written in Rust (MIT) — up to 10 virtual monitors, multiple resolutions and refresh rates each, a configuration app; for VR, remote desktops, presentations and extra screens without a physical monitor",
+ "ef": [
+  "Virtual Display Driver (MolotovCherry/virtual-display-rs) is a free open-source (MIT) driver: a Windows driver made in Rust which creates a virtual desktop — a virtual monitor for Windows 10 2004+ (x64 only).",
+  "Why it exists (per README): a private virtual desktop for VR use; remote desktops; screenshare presentations to get more workspace with a second monitor; a higher resolution or refresh rate display when you have no physical one on hand (usable only in software or VR). Features: multiple monitors (up to 10), multiple resolutions per monitor, multiple refresh rates per resolution, an app to configure them all and disable all or individual monitors.",
+  "virtual-desktop-driver-installer-x64.zip (0.3.1, 3.12 MB, Windows 10 2004+ / 11 x64). The driver is not WHQL-signed: installation requires installing the certificate (Installing the certificate section in the README); admin rights; English app UI."
+ ],
+ "eg": [
+  "Download virtual-desktop-driver-installer-x64.zip from the GitHub releases page (MolotovCherry/virtual-display-rs) and unpack it; accept the Windows warning if shown.",
+  "Install the driver certificate following the Installing the certificate section of the README.",
+  "Run the driver installer and confirm.",
+  "Open the configuration app: add as many virtual monitors as you need (up to 10).",
+  "Set resolutions and refresh rates for each monitor; individual monitors can be disabled.",
+  "Arrange the virtual monitors in Settings, System, Display; for a VR headset or remote desktop pick the screen in the app."
+ ],
+ "spec": {
+  "os": "Windows 10 2004+ / Windows 11 (только x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый x64",
+  "ram": "100 МБ свободной памяти + видеопамять под экраны",
+  "disk": "30 МБ свободного места",
+  "extra": "Права администратора; установка сертификата (драйвер без WHQL); интерфейс приложения английский",
+  "cpuEn": "Any x86-64 compatible",
+  "ramEn": "100 MB of free memory + video memory for the screens",
+  "diskEn": "30 MB free space",
+  "extraEn": "Admin rights; certificate installation (driver is not WHQL-signed); English app UI"
+ },
+ "shot": {"action": "keep"}
+},
+"931": {
+ "s": "Smug: менеджер сессий tmux (MIT) — один YAML-конфиг, и Smug сам создаёт все нужные окна и панели tmux; вдохновлён tmuxinator и tmuxp; один бинарник на Go",
+ "f": [
+  "Smug (ivaaaan/smug) — бесплатный менеджер сессий tmux с открытым кодом (MIT): «Smug - tmux session manager. Inspired by tmuxinator and tmuxp» — автоматизирует рабочий процесс tmux.",
+  "Как работает (по README): вы создаёте один файл конфигурации, а Smug по нему создаёт все нужные окна и панели tmux — раскладки, команды запуска и рабочие каталоги описываются заранее; установка готовым архивом с релизов, через go install или Homebrew; для своей сборки нужны Git и Go. Примеры конфигураций tmuxinator и tmuxp переносятся в конфиг Smug.",
+  "smug_0.3.19_Windows_x86_64.zip (0.3.19, 1,31 МБ, Windows 10/11 x64; есть и i386-архив). Для работы нужен установленный tmux, доступный из вашей консоли (например, из MSYS2 или Cygwin); интерфейс командной строки (английский)."
+ ],
+ "g": [
+  "Скачайте smug_0.3.19_Windows_x86_64.zip со страницы релизов GitHub (ivaaaan/smug) и распакуйте smug.exe в папку из PATH.",
+  "Убедитесь, что tmux установлен и запускается из вашей консоли.",
+  "Создайте конфигурацию сессии в YAML (примеры из README): окна, панели, команды, каталоги.",
+  "Запустите сессию командой smug start с именем конфигурации — tmux откроет все окна и панели.",
+  "Завершайте сессии командой smug stop; список и предпросмотр конфигурации — соответствующими командами smug (см. README).",
+  "Для правок конфигурации используйте текстовый редактор или smug edit — изменения применятся при следующем запуске."
+ ],
+ "es": "Smug: a tmux session manager (MIT) — one YAML config and Smug creates all required tmux windows and panes; inspired by tmuxinator and tmuxp; a single Go binary",
+ "ef": [
+  "Smug (ivaaaan/smug) is a free open-source (MIT) tmux session manager: Smug - tmux session manager. Inspired by tmuxinator and tmuxp — it automates your tmux workflow.",
+  "How it works (per README): you write a single configuration file and Smug creates all the required windows and panes from it — layouts, startup commands and working directories are described in advance; install from the release archive, via go install or Homebrew; building from source needs Git and Go. Existing tmuxinator and tmuxp configurations can be ported to a Smug config.",
+  "smug_0.3.19_Windows_x86_64.zip (0.3.19, 1.31 MB, Windows 10/11 x64; an i386 archive exists too). Requires tmux installed and available from your console (for example from MSYS2 or Cygwin); command-line interface (English)."
+ ],
+ "eg": [
+  "Download smug_0.3.19_Windows_x86_64.zip from the GitHub releases page (ivaaaan/smug) and unpack smug.exe into a folder in PATH.",
+  "Make sure tmux is installed and starts from your console.",
+  "Write a session configuration in YAML (examples in the README): windows, panes, commands, directories.",
+  "Run the session with smug start and the config name: tmux opens all windows and panes.",
+  "Stop sessions with smug stop; listing and previewing configs are also smug commands (see README).",
+  "To edit a config use a text editor or smug edit: changes apply on the next start."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; есть i386-архив)",
+  "bit": "x64 / x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "50 МБ свободной памяти",
+  "disk": "10 МБ свободного места",
+  "extra": "Установленный tmux, доступный из консоли (например, MSYS2 или Cygwin); интерфейс командной строки (английский)",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "50 MB of free memory",
+  "diskEn": "10 MB free space",
+  "extraEn": "tmux installed and reachable from your console (for example MSYS2 or Cygwin); command-line interface (English)"
+ },
+ "shot": {"action": "keep"}
+},
+"932": {
+ "s": "Alien Tools: лёгкий набор утилит для Alienware и Dell G-серии вместо тяжёлого AWCC (MIT) — AlienRGB с подсветкой и эффектами, AlienFan для вентиляторов и профилей питания, Alien Monitor в трее, консольные версии и эмулятор LightFX; работает напрямую с USB/ACPI без лишних драйверов",
+ "f": [
+  "Alien Tools (T-Troll/alien-tools) — бесплатный набор утилит с открытым кодом (MIT) для систем Alienware: «AWCC is not needed anymore — here are light weighted tools for Alienware systems lights, fans, power profile control».",
+  "Состав (по README): AlienRGB Control — альтернатива AWCC размером около 500 КБ для управления подсветкой, включая аппаратные и программные эффекты; Alien Monitor — системный монитор с показателями в трее; AlienRGB-CLI — управление подсветкой из командной строки; LightFX — эмулятор библиотеки Dell LightFX для любых LightFX/AlienFX-совместимых устройств; AlienFan GUI и AlienFan-CLI — управление вентиляторами по любому датчику температуры и профилями питания, в том числе из консоли; Alien-Config — скрипт резервного копирования, восстановления и удаления настроек из реестра. Подсветка работает напрямую с USB/ACPI-устройствами без драйверов (до 20 смен в секунду на старых системах и до 120 на новых), поддерживаются группы, профили и переключение по запуску игр, источнику питания или горячей клавише; вентиляторы управляются через штатные функции Alienware в ACPI BIOS, как это делает AWCC, а не прямым доступом к EC — BIOS продолжает следить за вентиляторами.",
+  "alien-tools.msi (10.2.1, 1,04 МБ, Windows 10/11 x64). Предназначено для ноутбуков и ПК Alienware и Dell G-серии; права администратора для установки; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте alien-tools.msi со страницы релизов GitHub (T-Troll/alien-tools) и установите на Alienware или Dell G-серию.",
+  "Запустите AlienRGB Control и настройте подсветку: группы, эффекты, профили для разных ситуаций.",
+  "Привяжите профили к событиям — запуску игр, источнику питания или горячим клавишам (см. документацию в Doc).",
+  "Запустите Alien Monitor, чтобы видеть важные датчики в системном трее.",
+  "Откройте AlienFan GUI: задайте зависимость оборотов вентиляторов от выбранных датчиков температуры и профили питания.",
+  "Для скриптов используйте AlienRGB-CLI и AlienFan-CLI; резервные копии настроек делайте через alien-config.cmd."
+ ],
+ "es": "Alien Tools: a lightweight utility set for Alienware and Dell G-series instead of heavy AWCC (MIT) — AlienRGB lighting and effects, AlienFan fans and power profiles, Alien Monitor in the tray, CLI versions and a LightFX emulator; talks to USB/ACPI directly without extra drivers",
+ "ef": [
+  "Alien Tools (T-Troll/alien-tools) is a free open-source (MIT) utility set for Alienware systems: AWCC is not needed anymore — here are light weighted tools for Alienware systems lights, fans, power profile control.",
+  "Contents (per README): AlienRGB Control — a roughly 500 KB AWCC alternative for lighting, including hardware and software effects; Alien Monitor — a system monitor that pins key readings to the tray; AlienRGB-CLI — light control from the command line; LightFX — a Dell LightFX library emulator for any LightFX/AlienFX-compatible devices; AlienFan GUI and AlienFan-CLI — fan control by any temperature sensor and power profiles, GUI and command line; Alien-Config — a script to back up, restore and delete tool settings from the registry. Lights work directly with USB/ACPI hardware without drivers (up to 20 changes per second on older systems, 120 on modern ones), with groups, profiles and switching on game launch, power source or hotkey; fans are controlled through proprietary Alienware ACPI BIOS calls, the same AWCC uses, instead of direct EC access, so the BIOS keeps watching the fans.",
+  "alien-tools.msi (10.2.1, 1.04 MB, Windows 10/11 x64). Intended for Alienware and Dell G-series laptops and PCs; admin rights for installation; English UI."
+ ],
+ "eg": [
+  "Download alien-tools.msi from the GitHub releases page (T-Troll/alien-tools) and install it on an Alienware or Dell G-series machine.",
+  "Run AlienRGB Control and set up lighting: groups, effects, profiles for different situations.",
+  "Bind profiles to events: game launches, power source or hotkeys (see the docs in Doc).",
+  "Start Alien Monitor to keep key sensors in the system tray.",
+  "Open AlienFan GUI: tie fan speeds to selected temperature sensors and set power profiles.",
+  "For scripts use AlienRGB-CLI and AlienFan-CLI; back up settings with alien-config.cmd."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; Alienware и Dell G-серия)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый x64",
+  "ram": "200 МБ (рекомендуется 256 МБ)",
+  "disk": "20 МБ свободного места",
+  "extra": "Система Alienware или Dell G-серии; права администратора для установки MSI; интерфейс английский",
+  "cpuEn": "Any x86-64 compatible",
+  "ramEn": "200 MB (256 MB recommended)",
+  "diskEn": "20 MB free space",
+  "extraEn": "An Alienware or Dell G-series system; admin rights for the MSI installer; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"933": {
+ "s": "Remote Control: открытая кросс-платформенная программа удалённого рабочего стола, терминала и управления ИИ-агентами на Rust и iroh (AGPL-3.0), без аккаунта — 4K/144 fps/4:4:4, телефон как пульт управления, приватный экран, передача файлов и текста, Xbox-геймпад, встроенная EasyTier-сеть; Windows-версия — один exe",
+ "f": [
+  "Remote Control (Peteroooooooo/remote-control) — бесплатный инструмент с открытым кодом (AGPL-3.0): «открытый, без аккаунта, кросс-платформенный инструмент удалённого рабочего стола, терминала и управления ИИ-агентами» на Rust и iroh — Windows, macOS и Linux управляют друг другом, к ним подключаются Android, iOS и HarmonyOS NEXT.",
+  "Возможности (по README): высокая частота и чёткость — до 4K 144 fps, 4:4:4 и звук системы без потерь (слышно даже при выключенном звуке), поддержка 60–240 Гц; телефон и планшет как пульт — тачпад, прямое касание, мультитач, внешние клавиатура и мышь, картинка в картинке; приватный экран — одним нажатием закрывает экран и блокирует локальную клавиатуру и мышь, может включаться при подключении и блокировать экран при отключении; двусторонняя передача файлов и текста между всеми шестью платформами с докачкой, офлайн-очередью, подтверждением получения и защитой при блокировке или отзыве доступа; Xbox-геймпад — проброс физического контроллера и экранный виртуальный геймпад (до 4, с вибрацией); ИИ-агенты и командная строка — установка Skill в один клик, чтобы Claude Code и Codex видели экран и управляли программами или удалённо запускали команды и передавали файлы; QUIC + BBRv3 с шифрованием; при недоступности прямого соединения — встроенная EasyTier-сеть на всех платформах; без регистрации. Мажорные версии не гарантируют совместимость — обновляйте все устройства и собственный релей rc-relay одновременно.",
+  "remote-control.exe (1.5.0, 25,6 МБ, Windows 10/11 x64 — один файл, запускается без установки). Права администратора обычно не нужны; для управления с телефонов есть приложения Android/iOS/HarmonyOS NEXT; интерфейс с README на английском и китайском."
+ ],
+ "g": [
+  "Скачайте remote-control.exe со страницы релизов GitHub (Peteroooooooo/remote-control) и запустите — установка и регистрация не нужны.",
+  "На управляемом компьютере (Windows, macOS или Linux) запустите приложение и разрешите входящие подключения.",
+  "На своём устройстве введите код подключения или отсканируйте его с экрана управляемого ПК.",
+  "При желании установите мобильное приложение (Android/iOS/HarmonyOS NEXT) и подключитесь как с пульта: тачпад, клавиатура, геймпад.",
+  "Включите приватный экран, чтобы скрыть изображение и заблокировать локальный ввод на время сеанса.",
+  "Передавайте файлы и текст между устройствами; если прямое соединение недоступно, включите встроенную EasyTier-сеть или свой релей rc-relay."
+ ],
+ "es": "Remote Control: an open cross-platform remote desktop, terminal and AI agent control tool on Rust and iroh (AGPL-3.0), no account — 4K/144 fps/4:4:4, phone as a control panel, privacy screen, file and text transfer, Xbox gamepad, built-in EasyTier networking; the Windows build is a single exe",
+ "ef": [
+  "Remote Control (Peteroooooooo/remote-control) is a free open-source (AGPL-3.0) tool: an open, account-free, cross-platform remote desktop, terminal and AI agent control tool built on Rust and iroh — Windows, macOS and Linux control each other, with Android, iOS and HarmonyOS NEXT joining as controllers.",
+  "Features (per README): high refresh and clarity — up to 4K 144 fps, 4:4:4 and lossless system audio, 60–240 Hz support; phone and tablet as a control panel — touchpad, direct touch, multi-touch, external keyboard and mouse, picture-in-picture; privacy screen — one click covers the display and locks local keyboard and mouse, can enable on connect and lock on disconnect; bidirectional file and text transfer across all six platforms with resume, offline queue, delivery confirmation and interruption protection on lock or revocation; Xbox gamepad passthrough and on-screen virtual gamepads (up to 4, with vibration); native AI agents and CLI — one-click Skill install so Claude Code and Codex can see the screen and drive desktop apps or run commands and move files remotely; QUIC + BBRv3 encryption; when direct connection fails, built-in EasyTier networking on every platform; no sign-up. Major versions are not backward compatible — update all devices and any self-hosted rc-relay together.",
+  "remote-control.exe (1.5.0, 25.6 MB, Windows 10/11 x64 — a single file, no installation). Admin rights are usually not needed; Android, iOS and HarmonyOS NEXT apps are available for phone control; README in English and Chinese."
+ ],
+ "eg": [
+  "Download remote-control.exe from the GitHub releases page (Peteroooooooo/remote-control) and run it: no installation or registration.",
+  "On the computer to be controlled (Windows, macOS or Linux) start the app and allow incoming connections.",
+  "On your device enter the connection code or scan it from the controlled PC screen.",
+  "Optionally install the mobile app (Android/iOS/HarmonyOS NEXT) and connect as a control panel: touchpad, keyboard, gamepad.",
+  "Turn on the privacy screen to hide the picture and lock local input during the session.",
+  "Transfer files and text between devices; if a direct connection is unavailable enable the built-in EasyTier network or your own rc-relay."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также macOS, Linux)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый x64",
+  "ram": "512 МБ (рекомендуется 1 ГБ)",
+  "disk": "100 МБ свободного места",
+  "extra": "Портативный exe, установка не требуется; аккаунт не нужен; для управления с телефонов — приложения Android/iOS/HarmonyOS NEXT; README на английском и китайском",
+  "cpuEn": "Any x86-64 compatible",
+  "ramEn": "512 MB (1 GB recommended)",
+  "diskEn": "100 MB free space",
+  "extraEn": "Portable exe, no installation; no account; Android/iOS/HarmonyOS NEXT apps for phone control; README in English and Chinese"
+ },
+ "shot": {"action": "keep"}
+},
+"934": {
+ "s": "Dawn Launcher: лёгкий лаунчер для Windows 10/11 (MIT) — наводит порядок на рабочем столе: разбивает ярлыки по категориям, поддерживает связанные папки с живой синхронизацией, быстрый поиск, относительные портативные пути, сканирование меню «Пуск» и приложений Appx; стек Electron + Vue 3 + Rust",
+ "f": [
+  "Dawn Launcher (fanchenio/DawnLauncher) — бесплатный лаунчер с открытым кодом (MIT): «утилита быстрого запуска для Windows» — помогает разобрать захламлённый рабочий стол, разложить ярлыки по категориям и держать его чистым.",
+  "Возможности (по README): связанные папки с синхронизацией содержимого в реальном времени; быстрый поиск; относительные (портативные) пути; сканирование локального меню «Пуск»; локальное сканирование списка приложений Appx; стек — Electron, Vite, Vue 3, TypeScript и Rust; платформы — Windows 10/11; сайт проекта — dawnlauncher.com.",
+  "Dawn.Launcher-1.5.2.exe (1.5.2, 75,4 МБ, Windows 10/11 x64). Права администратора для установки; интерфейс китайский (есть английский README-ENGLISH.md)."
+ ],
+ "g": [
+  "Скачайте Dawn.Launcher-1.5.2.exe со страницы релизов GitHub (fanchenio/DawnLauncher) и установите.",
+  "Запустите Dawn Launcher: он покажет рабочий стол, который можно очистить от ярлыков.",
+  "Создайте категории и перетащите в них ярлыки программ и файлов — на рабочем столе они больше не нужны.",
+  "Добавьте связанные папки, содержимое которых лаунчер подхватывает в реальном времени.",
+  "Запустите сканирование меню «Пуск» и локальных приложений Appx, чтобы автоматически добавить установленные программы.",
+  "Пользуйтесь быстрым поиском по всем категориям; для портативного использования включайте относительные пути."
+ ],
+ "es": "Dawn Launcher: a lightweight launcher for Windows 10/11 (MIT) — tidies up the desktop: sorts shortcuts into categories, supports linked folders with live sync, quick search, relative portable paths, Start menu and Appx scanning; Electron + Vue 3 + Rust stack",
+ "ef": [
+  "Dawn Launcher (fanchenio/DawnLauncher) is a free open-source (MIT) launcher: a Windows quick-launch tool — it helps organise a cluttered desktop, manage shortcuts by category and keep the desktop clean.",
+  "Features (per README): linked folders that sync their contents in real time; quick search; relative (portable) paths; scanning of the local Start menu; local scanning of the Appx application list; stack — Electron, Vite, Vue 3, TypeScript and Rust; platforms — Windows 10/11; project website dawnlauncher.com.",
+  "Dawn.Launcher-1.5.2.exe (1.5.2, 75.4 MB, Windows 10/11 x64). Admin rights for installation; Chinese UI (an English README-ENGLISH.md is provided)."
+ ],
+ "eg": [
+  "Download Dawn.Launcher-1.5.2.exe from the GitHub releases page (fanchenio/DawnLauncher) and install it.",
+  "Launch Dawn Launcher: it shows the desktop you can clean up from shortcuts.",
+  "Create categories and drag program and file shortcuts into them: they are no longer needed on the desktop.",
+  "Add linked folders whose contents the launcher picks up in real time.",
+  "Run the Start menu scan and the local Appx app scan to add installed programs automatically.",
+  "Use quick search across all categories; enable relative paths for portable use."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый x64",
+  "ram": "300 МБ (рекомендуется 512 МБ)",
+  "disk": "250 МБ свободного места",
+  "extra": "Права администратора для установки; интерфейс китайский (есть английский README)",
+  "cpuEn": "Any x86-64 compatible",
+  "ramEn": "300 MB (512 MB recommended)",
+  "diskEn": "250 MB free space",
+  "extraEn": "Admin rights for installation; Chinese UI (English README available)"
+ },
+ "shot": {"action": "keep"}
+}
+}

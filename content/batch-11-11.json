@@ -1,0 +1,362 @@
+{
+"1151": {
+ "s": "RusWord 2024.10.0 (rusword.ru): русскоязычный текстовый процессор — создание и редактирование документов, работа с таблицами и изображениями, печать и экспорт в офисные форматы; бесплатно; 11,7 МБ",
+ "f": [
+  "RusWord — бесплатный русскоязычный текстовый процессор для Windows от разработчиков с сайта rusword.ru: он создан как лёгкая альтернатива Microsoft Word для повседневной работы с документами — письмами, договорами, отчётами, рефератами и объявлениями. Интерфейс полностью на русском, а требования к компьютеру очень скромные.",
+  "Возможности: форматирование текста (шрифты, абзацы, списки, стили, выравнивание, межстрочный интервал), работа с таблицами (вставка, объединение ячеек, границы), вставка изображений, фигур, колонтитулов и номеров страниц, поиск и замена, проверка орфографии (встроенный словарь), масштаб и режимы просмотра, печать и предварительный просмотр, открытие и сохранение популярных форматов (DOCX, RTF, TXT, HTML и собственный формат), экспорт в PDF, простая работа с вкладками документов и недавними файлами, компактный установщик (около 12 МБ).",
+  "Лицензия и нюансы: программа бесплатная (freeware, rusword.ru); в каталоге официальная ссылка на RusWordSetup.exe (11,7 МБ). RusWord не претендует на замену полному Office — сложное оформление, макросы, совместное редактирование и длинные научные документы с формулами лучше делать в Word или LibreOffice, но для простых документов он быстр и удобен. Версия — 2024.10.0; поддерживаются Windows 7–11 (x86 и x64); права администратора для установки."
+ ],
+ "g": [
+  "Запустите скачанный RusWordSetup.exe и установите программу.",
+  "При первом запуске выберите «Новый документ» или откройте существующий файл DOCX/RTF/TXT.",
+  "Наберите текст, настройте шрифт и абзацы на панели «Главная» или в меню «Формат».",
+  "Для таблицы выберите «Вставка → Таблица», задайте число строк и столбцов и заполните ячейки.",
+  "Для изображения нажмите «Вставка → Рисунок» и выберите файл; перетаскиванием измените размер.",
+  "Сохраните документ: «Файл → Сохранить» (в формате DOCX или RTF) или «Экспорт в PDF».",
+  "Проверьте разметку в «Файл → Предварительный просмотр» и распечатайте через «Печать»."
+ ],
+ "es": "RusWord 2024.10.0 (rusword.ru): a Russian-language word processor — create and edit documents, work with tables and images, print and export to office formats; free; 11.7 MB",
+ "ef": [
+  "RusWord is a free Russian-language word processor for Windows by the developers at rusword.ru: a lightweight alternative to Microsoft Word for everyday documents — letters, contracts, reports, essays and notices. The UI is fully Russian and hardware requirements are modest.",
+  "Features: text formatting (fonts, paragraphs, lists, styles, alignment, line spacing), tables (insert, merge cells, borders), inserting images, shapes, headers/footers and page numbers, find and replace, spell check (built-in dictionary), zoom and view modes, printing and print preview, opening and saving popular formats (DOCX, RTF, TXT, HTML and its own format), PDF export, document tabs and recent files, a compact installer (about 12 MB).",
+  "Licence and caveats: freeware (rusword.ru); the catalog uses the official RusWordSetup.exe link (11.7 MB). RusWord does not replace a full Office suite — complex layout, macros, co-editing and long academic documents with formulas belong in Word or LibreOffice, but for simple documents it is fast and convenient. Version 2024.10.0; Windows 7–11 supported (x86 and x64); administrator rights for installation."
+ ],
+ "eg": [
+  "Run the downloaded RusWordSetup.exe and install.",
+  "On first launch pick New document or open an existing DOCX/RTF/TXT file.",
+  "Type the text and set fonts and paragraphs on the Home toolbar or in Format.",
+  "For a table choose Insert → Table, set rows and columns and fill the cells.",
+  "For an image click Insert → Picture, pick a file and resize by dragging handles.",
+  "Save: File → Save (DOCX or RTF) or Export to PDF.",
+  "Check layout in File → Print preview and print via Print."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x86 и x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 256 МБ",
+  "disk": "Около 50 МБ",
+  "extra": "Права администратора для установки; бесплатно; интерфейс на русском",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "256 MB or more",
+  "diskEn": "About 50 MB",
+  "extraEn": "Administrator rights for installation; free; Russian UI"
+ },
+ "shot": {"action": "keep"}
+},
+"1152": {
+ "s": "RusExcel 2024.1: русскоязычный табличный редактор — расчёты с формулами, диаграммы, сортировка и фильтрация данных, обмен файлами с популярными офисными форматами; бесплатно; 11,1 МБ",
+ "f": [
+  "RusExcel — бесплатный русскоязычный редактор электронных таблиц, дополняющий RusWord: он предназначен для расчётов, учёта, смет, прайсов и простых баз данных. Как и текстовый процессор от тех же разработчиков, RusExcel лёгкий, быстрый и полностью русскоязычный, а его интерфейс напоминает привычный Excel.",
+  "Возможности: сетка ячеек с вводом чисел, текста, дат и формул (арифметика, СУММ, СРЗНАЧ, ЕСЛИ, ВПР и другие встроенные функции), форматирование ячеек (шрифт, цвет, границы, числовые и денежные форматы), объединение и заливка ячеек, сортировка и автофильтр, поиск и замена, диаграммы (столбчатые, линейные, круговые), закрепление областей, несколько листов в книге, печать с настройкой области и масштаба, открытие и сохранение файлов XLSX, CSV, TXT и собственного формата, экспорт в PDF, вкладки документов.",
+  "Лицензия и нюансы: программа бесплатная (freeware, rusword.ru); в каталоге файл RusExcelSetup.exe с зеркала SoftPortal (11,1 МБ). RusExcel подходит для повседневных таблиц и отчётов, но не поддерживает макросы VBA, сводные таблицы и сложные надстройки Excel — для них используйте Excel, LibreOffice Calc или «МойОфис». Версия в каталоге — 2024.1; поддерживаются Windows 7–11 (x86 и x64); права администратора для установки; интерфейс на русском."
+ ],
+ "g": [
+  "Запустите скачанный RusExcelSetup.exe и установите программу.",
+  "При первом запуске выберите «Новая книга» или откройте существующий файл XLSX/CSV.",
+  "Введите данные в ячейки; для формулы начните со знака «=» (например, =СУММ(B2:B10)).",
+  "Отформатируйте таблицу: выделите диапазон и задайте шрифт, границы, заливку и числовой формат.",
+  "Для сортировки и фильтрации выделите данные и выберите «Данные → Сортировка» или «Автофильтр».",
+  "Постройте диаграмму: выделите диапазон → «Вставка → Диаграмма» и выберите тип.",
+  "Сохраните книгу в XLSX («Файл → Сохранить») или экспортируйте в PDF; проверьте печать через «Предварительный просмотр»."
+ ],
+ "es": "RusExcel 2024.1: a Russian-language spreadsheet editor — formula calculations, charts, sorting and filtering, exchange with popular office formats; free; 11.1 MB",
+ "ef": [
+  "RusExcel is a free Russian-language spreadsheet editor complementing RusWord: it targets calculations, bookkeeping, estimates, price lists and simple databases. Like the word processor from the same developers it is light, fast and fully Russian, with an interface similar to Excel.",
+  "Features: a cell grid for numbers, text, dates and formulas (arithmetic, SUM, AVERAGE, IF, VLOOKUP and other built-in functions), cell formatting (font, colour, borders, number and currency formats), merging and filling, sorting and autofilter, find and replace, charts (column, line, pie), freezing panes, multiple sheets per workbook, printing with area and scale settings, opening and saving XLSX, CSV, TXT and its own format, PDF export and document tabs.",
+  "Licence and caveats: freeware (rusword.ru); the catalog file is RusExcelSetup.exe from a SoftPortal mirror (11.1 MB). RusExcel fits everyday tables and reports but lacks VBA macros, pivot tables and complex Excel add-ins — use Excel, LibreOffice Calc or MyOffice for those. The catalog version is 2024.1; Windows 7–11 supported (x86 and x64); administrator rights for installation; Russian UI."
+ ],
+ "eg": [
+  "Run the downloaded RusExcelSetup.exe and install.",
+  "On first launch pick New workbook or open an existing XLSX/CSV file.",
+  "Enter data into cells; start a formula with = (e.g. =SUM(B2:B10)).",
+  "Format the table: select a range and set font, borders, fill and number format.",
+  "To sort and filter select the data and use Data → Sort or AutoFilter.",
+  "Build a chart: select a range → Insert → Chart and pick a type.",
+  "Save the workbook to XLSX (File → Save) or export to PDF; check Print preview."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x86 и x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 256 МБ",
+  "disk": "Около 50 МБ",
+  "extra": "Права администратора для установки; бесплатно; интерфейс на русском",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "256 MB or more",
+  "diskEn": "About 50 MB",
+  "extraEn": "Administrator rights for installation; free; Russian UI"
+ },
+ "shot": {"action": "keep"}
+},
+"1153": {
+ "s": "OpenOffice 4.1.17 (Apache Software Foundation): бесплатный офисный пакет — текстовый процессор Writer, таблицы Calc, презентации Impress, векторная графика Draw, база данных Base и редактор формул Math; открытый исходный код (Apache-2.0); 135,2 МБ",
+ "f": [
+  "Apache OpenOffice — свободный офисный пакет с полным набором программ: Writer (текстовые документы), Calc (электронные таблицы), Impress (презентации), Draw (векторная графика и схемы), Base (базы данных) и Math (редактор формул). Это одна из старейших альтернатив Microsoft Office, полностью бесплатная и с открытым кодом.",
+  "Возможности: работа с форматами Microsoft Office (DOCX, XLSX, PPTX), ODF (ODT, ODS, ODP), PDF, RTF, HTML; экспорт в PDF из всех модулей (в том числе в PDF/A в новых сборках); мастер шаблонов и расширения (Extensions), проверка орфографии на русском и многих других языках, совместимость с Word/Excel по формулам и макросам (частично), базы данных с подключением к MySQL/PostgreSQL, работа с векторными форматами (SVG, DWG через плагин), поддержка нескольких платформ (Windows, Linux, macOS).",
+  "Лицензия и нюансы: бесплатно, открытый исходный код (Apache License 2.0, openoffice.org); в каталоге файл Apache_OpenOffice_4.1.17_Win_x86_install_ru.exe с зеркала SoftPortal (135,2 МБ, русский установщик). Ветка 4.1 обновляется редко и по возможностям уступает LibreOffice (через который развивается проект); для совместной работы с форматами Microsoft Office лучше подходят LibreOffice и OnlyOffice. Для модуля Base и части мастеров требуется Java (JRE). Поддерживаются Windows 7–11 (x86 и x64, есть 64-битные сборки); интерфейс на русском."
+ ],
+ "g": [
+  "Запустите скачанный Apache_OpenOffice_4.1.17_Win_x86_install_ru.exe и установите пакет (можно оставить только нужные модули).",
+  "При первом запуске откройте «OpenOffice Writer» или «Calc» через меню «Пуск».",
+  "Для документа Writer наберите текст и оформите его: «Формат → Абзац», стили в панели справа.",
+  "Для таблиц Calc введите данные и формулы начинающиеся с =; постройте диаграмму «Вставка → Диаграмма».",
+  "Сохраните файл: «Файл → Сохранить как» и выберите формат ODF или Microsoft Office (DOCX/XLSX/PPTX).",
+  "Если при сохранении в DOCX появляется предупреждение о формате, нажмите «Использовать формат Microsoft».",
+  "Для PDF нажмите «Экспорт в PDF»; для шаблонов и расширений используйте «Сервис → Диспетчер расширений»."
+ ],
+ "es": "OpenOffice 4.1.17 (Apache Software Foundation): a free office suite — Writer text processor, Calc spreadsheets, Impress presentations, Draw vector graphics, Base databases and Math formula editor; open source (Apache-2.0); 135.2 MB",
+ "ef": [
+  "Apache OpenOffice is a free office suite with a complete set of programs: Writer (text documents), Calc (spreadsheets), Impress (presentations), Draw (vector graphics and diagrams), Base (databases) and Math (formulas). One of the oldest Microsoft Office alternatives, fully free and open source.",
+  "Features: Microsoft Office formats (DOCX, XLSX, PPTX), ODF (ODT, ODS, ODP), PDF, RTF, HTML; PDF export from every module (PDF/A in newer builds); a template centre and Extensions; spell checking for Russian and many languages; partial Word/Excel formula and macro compatibility; databases via MySQL/PostgreSQL; vector formats (SVG, DWG via plugin); Windows, Linux and macOS support.",
+  "Licence and caveats: free and open source (Apache License 2.0, openoffice.org); the catalog ships Apache_OpenOffice_4.1.17_Win_x86_install_ru.exe from a SoftPortal mirror (135.2 MB, Russian installer). The 4.1 branch is rarely updated and trails LibreOffice (where development moved); LibreOffice and OnlyOffice handle Microsoft formats better for collaboration. Base and some wizards need Java (JRE). Windows 7–11 supported (x86 and x64, 64-bit builds exist); Russian UI."
+ ],
+ "eg": [
+  "Run the downloaded Apache_OpenOffice_4.1.17_Win_x86_install_ru.exe and install (only needed modules can be kept).",
+  "On first start open OpenOffice Writer or Calc from Start.",
+  "In Writer type text and format it: Format → Paragraph, styles in the sidebar.",
+  "In Calc enter data and formulas starting with =; build charts via Insert → Chart.",
+  "Save: File → Save As and pick ODF or Microsoft Office formats (DOCX/XLSX/PPTX).",
+  "If a format warning appears when saving to DOCX, click Use Microsoft format.",
+  "For PDF click Export as PDF; for templates and extensions use Tools → Extension Manager."
+ ],
+ "spec": {
+  "os": "Windows 7, 8, 8.1, 10, 11",
+  "bit": "x86 (есть 64-битные сборки)",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 512 МБ (рекомендуется 1–2 ГБ)",
+  "disk": "Около 500 МБ",
+  "extra": "Права администратора для установки; Java (JRE) для Base и части мастеров; бесплатно (Apache-2.0)",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "512 MB or more (1–2 GB recommended)",
+  "diskEn": "About 500 MB",
+  "extraEn": "Administrator rights for installation; Java (JRE) for Base and some wizards; free (Apache-2.0)"
+ },
+ "shot": {"action": "keep"}
+},
+"1154": {
+ "s": "FBReader 2.5.2 (FBReader.ORG): кроссплатформенная читалка электронных книг — гибкая настройка оформления и шрифтов, библиотека, закладки, поиск и загрузка книг из интернет-каталогов (OPDS); бесплатно; 66,7 МБ",
+ "f": [
+  "FBReader — популярная читалка электронных книг с открытым исходным кодом (проект FBReader.ORG Limited): она открывает десятки форматов (EPUB, FB2, MOBI, AZW, PDF, DJVU, TXT, HTML, RTF, DOC, ODT и др.), аккуратно перелистывает страницы, настраивает шрифты и оформление под себя и ведёт библиотеку книг на компьютере.",
+  "Возможности: гибкая настройка чтения (шрифт, размер, межстрочный интервал, поля, выравнивание, цвета и ночные темы), плавное перелистывание страниц и анимация, библиотека с обложками, авторами, сериями и жанрами, поиск по названию и тексту, закладки и комментарии, оглавление, чтение архивов ZIP, чтение вслух через речевой движок Windows, встроенный браузер интернет-каталогов OPDS (ЛитРес, ManyBooks, Project Gutenberg и др.) с загрузкой книг, синхронизация закладок и позиций через Google Drive (в версиях 2.x), поддержка словарей и переводчика, мыши, колёсика и клавиатуры.",
+  "Лицензия и нюансы: программа бесплатная с открытым исходным кодом (GPL); в каталоге файл FBReader_2.5.2_x64.msix с зеркала SoftPortal (66,7 МБ) — установочный пакет MSIX для Windows 10/11, он ставится двойным щелчком через «Установщик приложений» (App Installer). В старых версиях для Windows 7/8 существовал отдельный exe-установщик; для просмотра PDF встроенный модуль базовый — сложные PDF лучше открывать в специализированной читалке. Версия — 2.5.2; интерфейс на русском и других языках."
+ ],
+ "g": [
+  "Запустите скачанный FBReader_2.5.2_x64.msix двойным щелчком — откроется «Установщик приложений», нажмите «Установить».",
+  "Запустите FBReader из меню «Пуск»; при первом старте откроется библиотека с примерами книг.",
+  "Добавьте свои книги: «Файл → Добавить книги» или перетащите папку с книгами в окно библиотеки.",
+  "Откройте книгу двойным щелчком; листайте колёсиком или стрелками, оглавление — в меню «Навигация → Оглавление».",
+  "Настройте оформление: «Настройки → Оформление» (шрифт, межстрочный интервал, поля) и «Стили» (цвета, ночной режим).",
+  "Для закладки нажмите «Навигация → Добавить закладку»; поиск по тексту — Ctrl+F.",
+  "Для загрузки книг из сети откройте «Интернет → Каталоги OPDS», подключитесь к каталогу и скачайте книгу; в настройках можно включить синхронизацию."
+ ],
+ "es": "FBReader 2.5.2 (FBReader.ORG): a cross-platform e-book reader — flexible layout and font tuning, a library, bookmarks, search and OPDS online catalogue downloads; free; 66.7 MB",
+ "ef": [
+  "FBReader is a popular open-source e-book reader (FBReader.ORG Limited project): it opens dozens of formats (EPUB, FB2, MOBI, AZW, PDF, DJVU, TXT, HTML, RTF, DOC, ODT and more), turns pages neatly, tunes fonts and layout to taste and keeps a library of books on the PC.",
+  "Features: fine reading settings (font, size, line spacing, margins, alignment, colours and night themes), smooth page turns and animation, a library with covers, authors, series and genres, title and text search, bookmarks and comments, table of contents, ZIP reading, text-to-speech via the Windows speech engine, a built-in OPDS catalogue browser (LitRes, ManyBooks, Project Gutenberg and others) with book downloads, bookmark/position sync via Google Drive (in 2.x), dictionaries and translator support, mouse, wheel and keyboard navigation.",
+  "Licence and caveats: free and open source (GPL); the catalog file is FBReader_2.5.2_x64.msix from a SoftPortal mirror (66.7 MB) — an MSIX package for Windows 10/11 installed by double-click via App Installer. Older builds for Windows 7/8 came as a plain exe; built-in PDF support is basic — use a dedicated reader for complex PDFs. Version 2.5.2; Russian and other UI languages."
+ ],
+ "eg": [
+  "Double-click the downloaded FBReader_2.5.2_x64.msix — App Installer opens, click Install.",
+  "Launch FBReader from Start; the library with sample books opens.",
+  "Add your books: File → Add books or drag a folder of books into the library window.",
+  "Open a book by double-click; turn pages with the wheel or arrows, contents under Navigation → Table of contents.",
+  "Tune reading: Settings → Layout (font, line spacing, margins) and Styles (colours, night mode).",
+  "For a bookmark use Navigation → Add bookmark; text search is Ctrl+F.",
+  "To fetch books online open Internet → OPDS catalogs, connect a catalogue and download; sync can be enabled in settings."
+ ],
+ "spec": {
+  "os": "Windows 10, 11 (пакет MSIX); для Windows 7/8 — старые версии с exe-установщиком",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 512 МБ",
+  "disk": "Около 200 МБ",
+  "extra": "Права администратора для установки MSIX; интернет для интернет-каталогов; бесплатно (GPL)",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "512 MB or more",
+  "diskEn": "About 200 MB",
+  "extraEn": "Administrator rights to install the MSIX; internet for online catalogues; free (GPL)"
+ },
+ "shot": {"action": "keep"}
+},
+"1155": {
+ "s": "AlReader 2.5.110502: компактная читалка книг для Windows с поддержкой множества форматов — профили оформления, голосовое чтение (TTS), полноэкранный режим и ночные цветовые схемы; бесплатно, работает без установки; 4,8 МБ",
+ "f": [
+  "AlReader (автор — разработчик под ником Alan) — компактная и очень быстрая читалка книг для Windows, известная ещё со времён КПК: она открывает десятки форматов электронных книг, позволяет тонко настраивать оформление и читает текст вслух. Занимает всего несколько мегабайт и работает без установки.",
+  "Возможности: форматы FB2, FB2.ZIP, EPUB, MOBI, AZW, PRC, TXT, DOC, DOCX, RTF, HTML, CHM, ODT, TCR, PalmDoc и др.; гибкие профили оформления (шрифт, поля, отступы, интерлиньяж, выравнивание, цветовая схема, ночной режим), полноэкранный режим и плавная прокрутка, библиотека с полками и сортировкой, оглавление, закладки и комментарии, поиск, чтение из архивов ZIP/RAR, голосовое чтение через SAPI (озвучка текста), автопрокрутка, часы/батарея в строке состояния, настройка клавиш и мыши, перенос настроек и библиотеки вместе с папкой программы.",
+  "Лицензия и нюансы: программа бесплатная (freeware); в каталоге архив AlReader2.Win32.ru.zip с зеркала SoftPortal (4,8 МБ) — распаковать и запустить AlReader2.exe (русская версия). Последняя сборка для Windows датируется примерно 2017 годом (2.5.110502), проект фактически заморожен, но программа стабильно работает на Windows 10/11; для PDF и DJVU её возможности ограничены — для них лучше подходят другие читалки. Поддерживаются Windows XP–11 (x86); интерфейс на русском."
+ ],
+ "g": [
+  "Распакуйте скачанный AlReader2.Win32.ru.zip в папку (например, на флешку) и запустите AlReader2.exe.",
+  "Откройте книгу: «Файл → Открыть» и выберите FB2/EPUB/TXT; или перетащите файл в окно.",
+  "Настройте оформление: меню «Вид → Настройки → Профили» — выберите шрифт, поля, интерлиньяж и цветовую схему (например, «Ночь»).",
+  "Листайте страницы колёсиком мыши, пробелом или стрелками; для полноэкранного режима нажмите F11.",
+  "Для оглавления нажмите «Навигация → Содержание», для закладки — Ctrl+B.",
+  "Для озвучки выберите «Сервис → Чтение вслух» (нужен установленный SAPI-голос).",
+  "Добавьте книги в библиотеку: «Библиотека → Добавить папку» — и сортируйте по автору, серии или дате."
+ ],
+ "es": "AlReader 2.5.110502: a compact Windows e-book reader with many formats — layout profiles, text-to-speech, full screen and night colour schemes; free, portable; 4.8 MB",
+ "ef": [
+  "AlReader (by developer Alan) is a compact and very fast Windows e-book reader known since PDA days: it opens dozens of e-book formats, tunes layout finely and reads text aloud. It takes only a few megabytes and runs without installation.",
+  "Features: FB2, FB2.ZIP, EPUB, MOBI, AZW, PRC, TXT, DOC, DOCX, RTF, HTML, CHM, ODT, TCR, PalmDoc and more; flexible layout profiles (font, margins, indents, line spacing, alignment, colour schemes, night mode); full screen and smooth scrolling; a library with shelves and sorting; contents, bookmarks and comments; search; ZIP/RAR archive reading; text-to-speech via SAPI; auto-scroll; clock/battery in the status bar; custom key and mouse bindings; settings and library travel with the program folder.",
+  "Licence and caveats: freeware; the catalog archive AlReader2.Win32.ru.zip from a SoftPortal mirror (4.8 MB) — unzip and run AlReader2.exe (Russian build). The last Windows build dates from about 2017 (2.5.110502); the project is effectively frozen but runs stably on Windows 10/11; PDF and DJVU are limited here, other readers suit them better. Windows XP–11 supported (x86); Russian UI."
+ ],
+ "eg": [
+  "Unzip the downloaded AlReader2.Win32.ru.zip into a folder (e.g. on a flash drive) and run AlReader2.exe.",
+  "Open a book: File → Open and pick FB2/EPUB/TXT, or drag a file into the window.",
+  "Tune layout: View → Settings → Profiles — font, margins, line spacing and colour scheme (e.g. Night).",
+  "Turn pages with the wheel, Space or arrows; F11 toggles full screen.",
+  "For contents press Navigation → Contents; Ctrl+B adds a bookmark.",
+  "For speech pick Service → Read aloud (an installed SAPI voice is needed).",
+  "Add books to the library: Library → Add folder and sort by author, series or date."
+ ],
+ "spec": {
+  "os": "Windows XP, Vista, 7, 8, 8.1, 10, 11",
+  "bit": "x86 (работает и в 64-битной Windows)",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 128 МБ",
+  "disk": "Около 15 МБ (работает без установки)",
+  "extra": "Для чтения вслух — установленный голос SAPI; бесплатно; сборка давно не обновляется",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "128 MB or more",
+  "diskEn": "About 15 MB (no installation)",
+  "extraEn": "An installed SAPI voice for read-aloud; free; the build is long unmaintained"
+ },
+ "shot": {"action": "keep"}
+},
+"1156": {
+ "s": "ICE Book Reader Pro 9.6.5 (ICE Graphics): домашняя библиотека и читалка книг — каталогизация архивов (ZIP/RAR), поддержка множества форматов, озвучивание текста и удобное чтение с закладками; бесплатно, работает без установки; 6,1 МБ",
+ "f": [
+  "ICE Book Reader Professional — программа для создания домашней электронной библиотеки и чтения книг: она сканирует папки и архивы с книгами, строит каталог с авторами, названиями, сериями и жанрами, а затем читает выбранные книги в комфортном режиме. Популярна за удобную библиотеку и поддержку старых форматов.",
+  "Возможности: форматы TXT, RTF, DOC, FB2, HTML, CHM, LIT, PRC, MOBI, EPUB, PDF (через внешний плагин), PalmDoc, архивов ZIP/RAR; автоматическое определение автора/названия/серии/жанра из метаданных, каталог библиотеки с поиском, сортировкой и «полками», обложки, чтение в стиле «бумажной книги», настройка шрифтов, фона, оттенков страниц и полей, плавная прокрутка, закладки, комментарии, оглавление, поиск по тексту, озвучивание текста (TTS через SAPI) с возможностью сохранения в WAV, статистика чтения, экспорт библиотеки, режим «папки на диске».",
+  "Лицензия и нюансы: программа бесплатная (freeware, ICE Graphics; версия Pro 9.6 распространяется бесплатно для домашнего использования); в каталоге архив ICE_Book_Reader_v9.6.5.Rus.zip с зеркала SoftPortal (6,1 МБ) — распаковать и запустить ICEReader.exe. Программа давно не обновляется (последняя версия 2013–2014 гг.), современные форматы EPUB/PDF поддерживаются ограниченно; для новых книг лучше подходят FBReader или AlReader. Поддерживаются Windows XP–11 (x86); интерфейс на русском."
+ ],
+ "g": [
+  "Распакуйте скачанный ICE_Book_Reader_v9.6.5.Rus.zip в папку (например, C:\\ICEReader) и запустите ICEReader.exe.",
+  "При первом запуске пройдите мастера настройки библиотеки: укажите папки с книгами, которые нужно просканировать.",
+  "Дождитесь окончания сканирования — программа соберёт каталог с авторами и названиями.",
+  "Выберите книгу в списке и нажмите «Читать» (двойной щелчок) — откроется окно чтения.",
+  "Настройте шрифт и оформление: «Настройки → Внешний вид» — выберите шрифт, фон и поля.",
+  "Для закладки используйте меню «Закладки → Добавить», для оглавления — «Содержание».",
+  "Для озвучивания выберите «Сервис → Чтение вслух»; при желании сохраните аудио через «Экспорт в WAV»."
+ ],
+ "es": "ICE Book Reader Pro 9.6.5 (ICE Graphics): a home library and book reader — catalogues archives (ZIP/RAR), supports many formats, reads text aloud and offers comfortable reading with bookmarks; free, portable; 6.1 MB",
+ "ef": [
+  "ICE Book Reader Professional is a home e-library and reading tool: it scans folders and archives of books, builds a catalogue with authors, titles, series and genres, then reads the selected book in a comfortable mode. It is popular for its handy library and legacy format support.",
+  "Features: TXT, RTF, DOC, FB2, HTML, CHM, LIT, PRC, MOBI, EPUB, PDF (via an external plugin), PalmDoc and ZIP/RAR archives; automatic author/title/series/genre detection from metadata; a library catalogue with search, sorting and shelves; covers; paper-book style reading; font, background, page tint and margin settings; smooth scrolling; bookmarks, comments, contents and text search; text-to-speech (TTS via SAPI) with WAV saving; reading statistics; library export and a folder-on-disk mode.",
+  "Licence and caveats: freeware (ICE Graphics; Pro 9.6 is free for home use); the catalog archive ICE_Book_Reader_v9.6.5.Rus.zip from a SoftPortal mirror (6.1 MB) — unzip and run ICEReader.exe. The program is long unmaintained (last release around 2013–2014) and modern EPUB/PDF support is limited; FBReader or AlReader suit new books better. Windows XP–11 supported (x86); Russian UI."
+ ],
+ "eg": [
+  "Unzip the downloaded ICE_Book_Reader_v9.6.5.Rus.zip into a folder (e.g. C:\\ICEReader) and run ICEReader.exe.",
+  "On first launch walk through the library wizard: point to folders with books to scan.",
+  "Wait for the scan — the program builds a catalogue with authors and titles.",
+  "Pick a book in the list and press Read (double-click) — the reading window opens.",
+  "Tune font and look: Settings → Appearance — choose font, background and margins.",
+  "Use Bookmarks → Add for bookmarks and Contents for the table of contents.",
+  "For read-aloud choose Service → Read aloud; save audio via Export to WAV if needed."
+ ],
+ "spec": {
+  "os": "Windows XP, Vista, 7, 8, 8.1, 10, 11",
+  "bit": "x86 (работает и в 64-битной Windows)",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 128 МБ",
+  "disk": "Около 20 МБ (работает без установки)",
+  "extra": "Для озвучивания — установленный голос SAPI; бесплатно; программа давно не обновляется",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "128 MB or more",
+  "diskEn": "About 20 MB (no installation)",
+  "extraEn": "An installed SAPI voice for TTS; free; the program is long unmaintained"
+ },
+ "shot": {"action": "keep"}
+},
+"1157": {
+ "s": "Visual Studio Code 1.151.0 (Microsoft): бесплатный редактор кода — подсветка синтаксиса, отладка, Git, расширения и встроенный терминал для разработки на десятках языков; открытый исходный код (MIT); 249,7 МБ",
+ "f": [
+  "Visual Studio Code (VS Code) от Microsoft — самый популярный редактор кода в мире: лёгкий, быстрый и расширяемый. Из «блокнота с подсветкой» он превращается в полноценную среду разработки через тысячи бесплатных расширений — от Python, C++ и Java до Docker, Kubernetes и работы с базами данных.",
+  "Возможности: подсветка синтаксиса и IntelliSense (автодополнение, подсказки, переход к определению), встроенный отладчик с точками останова и переменными, интеграция с Git (изменения, коммиты, ветки, diff), встроенный терминал, множественные курсоры и продвинутый поиск по проекту, рефакторинг и переименование, работа с форматами JSON/YAML/JS/TS/CSS/HTML/Python и десятками других, Live Share (совместное редактирование), удалённая разработка по SSH/WSL/контейнерам, настройка через JSON и сочетания клавиш, темы и синхронизация параметров через аккаунт Microsoft/GitHub.",
+  "Лицензия и нюансы: редактор бесплатный; основная часть кода открыта под лицензией MIT (репозиторий microsoft/vscode на GitHub), а фирменные сборки Microsoft содержат небольшие проприетарные компоненты и телеметрию, которую можно отключить в настройках. В каталоге официальная ссылка update.code.visualstudio.com на пользовательский установщик win32-x64-user (249,7 МБ). Версия — 1.151.0 (обновляется ежемесячно); поддерживаются Windows 10/11 (x64); интерфейс на русском устанавливается расширением Russian Language Pack."
+ ],
+ "g": [
+  "Запустите скачанный установщик VS Code (VSCodeUserSetup-x64) и установите редактор (отметьте «Add to PATH» и «Open with Code»).",
+  "Запустите VS Code; при желании установите русский язык: Ctrl+Shift+X → поиск «Russian Language Pack» → Install и перезапустите.",
+  "Откройте папку проекта: «Файл → Открыть папку» (или Ctrl+K Ctrl+O).",
+  "Установите расширения для вашего языка: значок кубиков слева (Extensions), введите например Python, C++, ESLint и нажмите Install.",
+  "Создайте файл (Ctrl+N) и сохраните с нужным расширением (.py, .js, .cpp) — подсветка и подсказки включатся автоматически.",
+  "Для отладки нажмите F5 и выберите окружение (Python, Node.js и т. д.) — создастся launch.json; поставьте точку останова щелчком слева от строки.",
+  "Откройте терминал: «Вид → Терминал» (Ctrl+`) и запустите проект командой; для Git откройте панель Source Control (Ctrl+Shift+G)."
+ ],
+ "es": "Visual Studio Code 1.151.0 (Microsoft): a free code editor — syntax highlighting, debugging, Git, extensions and a built-in terminal for development in dozens of languages; open source (MIT); 249.7 MB",
+ "ef": [
+  "Visual Studio Code (VS Code) by Microsoft is the world's most popular code editor: light, fast and extensible. Thousands of free extensions turn it from a highlighted notepad into a full IDE — from Python, C++ and Java to Docker, Kubernetes and database tools.",
+  "Features: syntax highlighting and IntelliSense (autocomplete, hints, go to definition), a built-in debugger with breakpoints and variables, Git integration (changes, commits, branches, diffs), an integrated terminal, multi-cursor and project-wide search, refactoring and rename, JSON/YAML/JS/TS/CSS/HTML/Python and dozens more formats, Live Share co-editing, remote development over SSH/WSL/containers, JSON settings and keybindings, themes and settings sync via a Microsoft/GitHub account.",
+  "Licence and caveats: free editor; most code is open source under MIT (microsoft/vscode on GitHub), while Microsoft's branded builds include a few proprietary components and telemetry that can be switched off in settings. The catalog uses the official update.code.visualstudio.com link to the win32-x64-user installer (249.7 MB). Version 1.151.0 (updated monthly); Windows 10/11 supported (x64); Russian UI via the Russian Language Pack extension."
+ ],
+ "eg": [
+  "Run the downloaded VS Code installer (VSCodeUserSetup-x64) and install (tick Add to PATH and Open with Code).",
+  "Launch VS Code; optionally install Russian: Ctrl+Shift+X → search Russian Language Pack → Install and restart.",
+  "Open the project folder: File → Open Folder (or Ctrl+K Ctrl+O).",
+  "Install language extensions: the cubes icon on the left (Extensions), type e.g. Python, C++, ESLint and click Install.",
+  "Create a file (Ctrl+N) and save with the right extension (.py, .js, .cpp) — highlighting and hints turn on automatically.",
+  "To debug press F5 and pick the environment (Python, Node.js, etc.) — launch.json is created; click left of a line for a breakpoint.",
+  "Open the terminal: View → Terminal (Ctrl+`) and run the project; for Git open Source Control (Ctrl+Shift+G)."
+ ],
+ "spec": {
+  "os": "Windows 10, 11",
+  "bit": "x64 (есть ARM64 и 32-битная сборки)",
+  "cpu": "Любой x86-совместимый процессор",
+  "ram": "От 2 ГБ (рекомендуется 4 ГБ)",
+  "disk": "Около 500 МБ",
+  "extra": "Доступ в интернет для расширений и обновлений; права администратора для установки; бесплатно (MIT)",
+  "cpuEn": "Any x86-compatible CPU",
+  "ramEn": "2 GB or more (4 GB recommended)",
+  "diskEn": "About 500 MB",
+  "extraEn": "Internet access for extensions and updates; administrator rights for installation; free (MIT)"
+ },
+ "shot": {"action": "keep"}
+},
+"1158": {
+ "s": "PyCharm 2026.3.2 (JetBrains): умная среда разработки для Python — автодополнение, рефакторинг, отладчик, тестирование, интеграция с Git, поддержка Django/Flask/FastAPI и веб-технологий; есть бесплатная Community и платная Professional (в каталоге — установщик Professional с пробным периодом); 1,0 ГБ",
+ "f": [
+  "PyCharm от JetBrains — профессиональная среда разработки для Python: она понимает код глубже обычного редактора — анализирует типы, подсказывает методы и параметры, находит ошибки ещё до запуска, умеет безопасно переименовывать и рефакторить, отлаживать, запускать тесты и работать с Git. Выбор миллионов Python-разработчиков.",
+  "Возможности: умное автодополнение и инспекции кода, переходы к определению и поиск использований, рефакторинг (переименование, извлечение метода, изменение сигнатуры), визуальный отладчик с точками останова и удалённой отладкой, запуск unittest/pytest с покрытием и графическим выводом, виртуальные окружения (venv, conda, poetry), Jupyter Notebook, научный режим, интеграция с Git/GitHub, Docker и удалённой разработкой по SSH/WSL, базы данных (Database tools), HTTP-клиент; в Professional — поддержка Django, Flask, FastAPI, SQL, JavaScript/TypeScript, HTML/CSS и шаблонов, работа с базами данных и удалённая разработка.",
+  "Лицензия и нюансы: у PyCharm две редакции — бесплатная Community Edition (открытый исходный код, Apache 2.0) и платная Professional (подписка, бесплатная для студентов и учебных заведений, 30-дневный пробный период). В каталоге официальная ссылка JetBrains на pycharm-2026.3.2.exe (1,0 ГБ) — это установщик Professional с пробной лицензией; бесплатную Community скачивают отдельно на jetbrains.com. Версия — 2026.3.2; требуются Windows 10/11 (x64), от 4 ГБ ОЗУ (рекомендуется 8 ГБ); интерфейс на русском устанавливается плагином Russian Language Pack."
+ ],
+ "g": [
+  "Запустите скачанный pycharm-2026.3.2.exe и установите PyCharm (отметьте «Add bin folder to PATH» и ассоциацию .py).",
+  "Запустите PyCharm; при первом старте примите соглашение, выберите тему и при желании установите русский язык в Plugins → Russian.",
+  "Нажмите «New Project», укажите папку и интерпретатор: создайте Virtualenv (venv) или выберите установленный Python.",
+  "В окне проекта правой кнопкой по папке → New → Python File и создайте hello.py.",
+  "Наберите код и проверьте подсказки: Ctrl+Space вызывает автодополнение, Ctrl+клик переходит к определению.",
+  "Запустите код: правый клик → Run 'hello' или Shift+F10; для отладки поставьте точку останова слева от строки и нажмите Shift+F9 (Debug).",
+  "Для Git откройте меню VCS → Enable Version Control Integration; для установки пакетов используйте терминал (Alt+F12): pip install имя."
+ ],
+ "es": "PyCharm 2026.3.2 (JetBrains): a smart Python IDE — autocomplete, refactoring, debugger, testing, Git integration, Django/Flask/FastAPI and web tech support; free Community and paid Professional (the catalog ships the Professional installer with a trial); 1.0 GB",
+ "ef": [
+  "PyCharm by JetBrains is a professional Python IDE: it understands code deeper than a plain editor — analysing types, suggesting methods and parameters, finding errors before running, safely renaming and refactoring, debugging, running tests and integrating with Git. The choice of millions of Python developers.",
+  "Features: smart autocomplete and code inspections, go to definition and find usages, refactoring (rename, extract method, change signature), a visual debugger with breakpoints and remote debug, running unittest/pytest with coverage and graphical output, virtual environments (venv, conda, poetry), Jupyter Notebook, scientific mode, Git/GitHub integration, Docker and remote development via SSH/WSL, database tools and an HTTP client; Professional adds Django, Flask, FastAPI, SQL, JavaScript/TypeScript, HTML/CSS and templates.",
+  "Licence and caveats: two editions — the free Community Edition (open source, Apache 2.0) and paid Professional (subscription, free for students and schools, 30-day trial). The catalog uses the official JetBrains link to pycharm-2026.3.2.exe (1.0 GB) — the Professional installer with a trial licence; the free Community build is a separate download on jetbrains.com. Version 2026.3.2; Windows 10/11 required (x64), 4 GB RAM minimum (8 GB recommended); Russian UI via the Russian Language Pack plugin."
+ ],
+ "eg": [
+  "Run the downloaded pycharm-2026.3.2.exe and install (tick Add bin folder to PATH and .py association).",
+  "Launch PyCharm; accept the agreement, pick a theme and optionally install Russian in Plugins → Russian.",
+  "Click New Project, pick the folder and interpreter: create a Virtualenv (venv) or select an installed Python.",
+  "Right-click the project folder → New → Python File and create hello.py.",
+  "Type code and test hints: Ctrl+Space for autocomplete, Ctrl+click to go to definition.",
+  "Run: right-click → Run 'hello' or Shift+F10; for debugging set a breakpoint left of a line and press Shift+F9.",
+  "For Git use VCS → Enable Version Control Integration; install packages in the terminal (Alt+F12): pip install name."
+ ],
+ "spec": {
+  "os": "Windows 10, 11",
+  "bit": "x64",
+  "cpu": "Двухъядерный процессор или лучше",
+  "ram": "От 4 ГБ (рекомендуется 8 ГБ и больше)",
+  "disk": "Около 4 ГБ",
+  "extra": "Установленный Python (3.x); права администратора; Community бесплатна, Professional платная (в каталоге — Professional с пробным периодом)",
+  "cpuEn": "Dual-core CPU or better",
+  "ramEn": "4 GB or more (8 GB+ recommended)",
+  "diskEn": "About 4 GB",
+  "extraEn": "An installed Python (3.x); administrator rights; Community is free, Professional is paid (the catalog installer is Professional with a trial)"
+ },
+ "shot": {"action": "keep"}
+}
+}

@@ -1,0 +1,346 @@
+{
+"819": {
+ "s": "Claude Code Agent Monitor (CCAM): локальная «диспетчерская» для Claude Code, Cursor и Codex — сессии в реальном времени, иерархии агентов, токены и стоимость, оркестрация, конфигурация; трей, Windows x64",
+ "f": [
+  "Claude Code Agent Monitor (hoangsonww/Claude-Code-Agent-Monitor) — бесплатное приложение с открытым кодом (лицензия в репозитории): «A local-first control room for Claude Code, Cursor and Codex» — настольная «диспетчерская», которая собирает сессии агентов ИИ-кодирования в одном месте и работает локально.",
+  "Возможности (по README): мониторинг сессий в реальном времени, переписок и вызовов инструментов; иерархии агентов (деревья «родитель — потомок», фоновые агенты, динамические workflow-запуски, графы потоков инструментов, параллелизм, делегирование, анализ компакции); оценки токенов и стоимости; оркестрация: запуск и возобновление агентов (Claude Code или Codex), потоковый вывод, follow-up, повторное подключение фоновых; просмотр конфигурации (settings, skills, hooks, MCP-серверы, правила, плагины, память, профили, инструкции); привязка к loopback, опциональная аутентификация, защищённые мутации, правки с предварительной резервной копией, ограниченные загрузки, без автообновления; настольное приложение с треем, есть Docker/Podman, Kubernetes, Terraform; README на английском, китайском, вьетнамском, корейском и испанском; для запуска из исходников нужны Node.js 22.22+ и npm 9+.",
+  "ClaudeCodeMonitor-Setup-2.5.1-x64.exe (2.5.1, 124 МБ, Windows 10/11 x64; права администратора для установки). ВАЖНО: приложение видит содержимое ваших сессий и конфигурацию агентов — храните данные локально и не открывайте порт в сеть без аутентификации; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте ClaudeCodeMonitor-Setup-2.5.1-x64.exe со страницы релизов GitHub (hoangsonww/Claude-Code-Agent-Monitor) и установите (права администратора).",
+  "Запустите CCAM — приложение появится в трее и откроет локальную диспетчерскую (loopback).",
+  "Поработайте в Claude Code, Cursor или Codex — сессии, сообщения и вызовы инструментов появятся в интерфейсе в реальном времени.",
+  "Откройте графы агентов и раздел использования: иерархии, токены, оценки стоимости.",
+  "При необходимости включите аутентификацию и проверьте, что приложение слушает только loopback.",
+  "Попробуйте запустить или возобновить агента из интерфейса и просмотреть конфигурацию (skills, hooks, MCP); правки делаются с резервной копией."
+ ],
+ "es": "Claude Code Agent Monitor (CCAM): a local-first control room for Claude Code, Cursor and Codex — real-time sessions, agent hierarchies, tokens and cost, orchestration, configuration; tray app, Windows x64",
+ "ef": [
+  "Claude Code Agent Monitor (hoangsonww/Claude-Code-Agent-Monitor) is a free open-source (licence in repo) app: A local-first control room for Claude Code, Cursor and Codex — a desktop control room that gathers AI coding agent sessions in one place and runs locally.",
+  "Features (per README): real-time monitoring of sessions, conversations and tool calls; agent hierarchies (parent-child trees, background agents, dynamic workflow runs, tool-flow graphs, concurrency, delegation, compaction analysis); token and cost estimates; orchestration: run and resume agents (Claude Code or Codex), stream output, follow-ups, reattach background agents; configuration visibility (settings, skills, hooks, MCP servers, rules, plugins, memory, profiles, instructions); loopback binding, optional auth, guarded mutations, backup-first edits, bounded uploads, no automatic self-update; a desktop app with a tray icon, plus Docker/Podman, Kubernetes and Terraform; README in English, Chinese, Vietnamese, Korean and Spanish; running from source needs Node.js 22.22+ and npm 9+.",
+  "ClaudeCodeMonitor-Setup-2.5.1-x64.exe (2.5.1, 124 MB, Windows 10/11 x64; admin rights for the installer). NOTE: the app sees your session content and agent configuration — keep data local and never expose the port without authentication; English UI."
+ ],
+ "eg": [
+  "Download ClaudeCodeMonitor-Setup-2.5.1-x64.exe from the GitHub releases page (hoangsonww/Claude-Code-Agent-Monitor) and install (admin rights).",
+  "Launch CCAM: it appears in the tray and opens the local control room (loopback).",
+  "Work in Claude Code, Cursor or Codex: sessions, messages and tool calls appear in the UI in real time.",
+  "Open the agent graphs and the usage section: hierarchies, tokens, cost estimates.",
+  "If needed enable authentication and verify the app listens on loopback only.",
+  "Try starting or resuming an agent from the UI and view the configuration (skills, hooks, MCP); edits are made with a backup first."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64); также Docker/Kubernetes",
+  "bit": "x64",
+  "cpu": "2+ ядра",
+  "ram": "2 ГБ (рекомендуется 4 ГБ)",
+  "disk": "500 МБ свободного места",
+  "extra": "Node.js 22.22+ и npm 9+ только для запуска из исходников; права администратора для установки; локальные агенты Claude Code/Cursor/Codex; интерфейс английский",
+  "cpuEn": "2+ cores",
+  "ramEn": "2 GB (4 GB recommended)",
+  "diskEn": "500 MB free space",
+  "extraEn": "Node.js 22.22+ and npm 9+ only for running from source; admin rights for the installer; local Claude Code/Cursor/Codex agents; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"820": {
+ "s": "Fushi: кроссплатформенная читалка и библиотека для аниме, манги, книг и визуальных новелл — ONNX-распознавание субтитров и OCR манги, словари, Anki, синхронизация; Flutter, Windows",
+ "f": [
+  "Fushi (hajisensai/Fushi) — бесплатная читалка и библиотека с открытым кодом (GPLv3): «A Flutter library and reader for anime, manga, books and galgames» — единое приложение для просмотра видео, чтения манги и книг и запуска визуальных новелл. Оформление Material 3 Expressive / Cupertino.",
+  "Возможности (по README): платформы — Android 8.0+, Windows (хуки текста и голоса для визуальных новелл только в Windows), macOS только Apple Silicon, iOS через TestFlight (без поиска и онлайн-источников), Linux Flatpak, Fushi Server (бета); читалка на WebView с листанием (семейство Hoshi Reader); видео на media_kit/libmpv + libplacebo; распознавание речи на устройстве (ONNX Runtime) для субтитров и OCR манги (fushi-subtitles); словари fushidicts и лемматизация Yomitan; 17 языков интерфейса, включая русский; карточки через AnkiDroid API и AnkiConnect; загрузки через libtorrent 2.x (запасной вариант — qBittorrent); синхронизация Cloud и Fushi Interconnect (локальная сеть, удалённо, P2P-туннель iroh); база Drift SQLite.",
+  "fushi-3.4.2-windows-setup.exe (3.4.2, 296 МБ, Windows 10/11 x64; права администратора для установки). Контент вы загружаете сами — приложение не содержит материалов; для хуков текста и голоса визуальных новелл нужна Windows; интерфейс русский (в числе 17 языков)."
+ ],
+ "g": [
+  "Скачайте fushi-3.4.2-windows-setup.exe со страницы релизов GitHub (hajisensai/Fushi) и установите (права администратора).",
+  "Запустите Fushi и выберите язык интерфейса (среди 17 доступен русский).",
+  "Добавьте свои материалы: папку с видео, мангами и книгами или запустите визуальную новеллу (хуки текста и голоса работают в Windows).",
+  "Для субтитров включите распознавание речи на устройстве (ONNX Runtime), для манги — OCR.",
+  "Подключите словари fushidicts/Yomitan и Anki (AnkiDroid API или AnkiConnect) для карточек.",
+  "При желании настройте синхронизацию (Cloud или Fushi Interconnect по локальной сети/P2P) и загрузки через libtorrent."
+ ],
+ "es": "Fushi: a cross-platform library and reader for anime, manga, books and visual novels — on-device ONNX subtitle recognition and manga OCR, dictionaries, Anki, sync; Flutter, Windows",
+ "ef": [
+  "Fushi (hajisensai/Fushi) is a free open-source (GPLv3) reader and library: A Flutter library and reader for anime, manga, books and galgames — one app for watching video, reading manga and books, and running visual novels. Material 3 Expressive / Cupertino design.",
+  "Features (per README): platforms — Android 8.0+, Windows (galgame text and voice hooking is Windows-only), macOS Apple Silicon only, iOS via TestFlight (no discovery or online sources), Linux Flatpak, Fushi Server (beta); WebView reader with paging (Hoshi Reader family); video via media_kit/libmpv + libplacebo; on-device speech recognition (ONNX Runtime) for subtitles and manga OCR (fushi-subtitles); fushidicts dictionaries and Yomitan lemmatization; 17 UI languages including Russian; cards via AnkiDroid API and AnkiConnect; downloads via libtorrent 2.x (qBittorrent fallback); Cloud sync and Fushi Interconnect (LAN, remote, iroh P2P tunnel); Drift SQLite database.",
+  "fushi-3.4.2-windows-setup.exe (3.4.2, 296 MB, Windows 10/11 x64; admin rights for the installer). You supply the content yourself — the app ships no media; galgame text/voice hooking needs Windows; Russian UI (among 17 languages)."
+ ],
+ "eg": [
+  "Download fushi-3.4.2-windows-setup.exe from the GitHub releases page (hajisensai/Fushi) and install (admin rights).",
+  "Launch Fushi and choose the interface language (Russian is among the 17 available).",
+  "Add your own materials: a folder with videos, manga and books, or launch a visual novel (text and voice hooks work on Windows).",
+  "For subtitles enable on-device speech recognition (ONNX Runtime); for manga enable OCR.",
+  "Connect fushidicts/Yomitan dictionaries and Anki (AnkiDroid API or AnkiConnect) for flashcards.",
+  "Optionally set up sync (Cloud or Fushi Interconnect over LAN/P2P) and downloads via libtorrent."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; хуки новелл только Windows; также Android 8+, macOS Apple Silicon, Linux Flatpak)",
+  "bit": "x64",
+  "cpu": "2+ ядра",
+  "ram": "2 ГБ (рекомендуется 4 ГБ)",
+  "disk": "700 МБ + место под медиатеку и модели",
+  "extra": "Права администратора для установки; собственные материалы (без них приложение пустое); интернет для синхронизации и загрузок; интерфейс русский (17 языков)",
+  "cpuEn": "2+ cores",
+  "ramEn": "2 GB (4 GB recommended)",
+  "diskEn": "700 MB + room for your media library and models",
+  "extraEn": "Admin rights for the installer; your own content (the app is empty without it); internet for sync and downloads; Russian UI (17 languages)"
+ },
+ "shot": {"action": "keep"}
+},
+"821": {
+ "s": "HostsFileEditor: простой редактор файла hosts для Windows — добавление, изменение и удаление записей, включение и отключение строк, проверка корректности; запись в системный hosts с повышением прав",
+ "f": [
+  "HostsFileEditor (scottlerch/HostsFileEditor) — бесплатная утилита с открытым кодом (лицензия в репозитории; на GitHub: «Easily edit and manage the hosts file for Windows») — простая программа для редактирования файла hosts в Windows.",
+  "Возможности (по описанию): добавление, изменение и удаление записей, включение и отключение отдельных строк без удаления, проверка корректности записей; сохранение в системный файл %SystemRoot%\\System32\\drivers\\etc\\hosts с запросом повышения прав (UAC); после изменений полезно сбросить кэш DNS командой ipconfig /flushdns.",
+  "HostsFileEditor-1.5.2-x64.zip (1.5.2, 70,6 МБ, Windows 10/11 x64 — распаковать и запустить). Приложение без цифровой подписи — SmartScreen может предупредить; для записи системного hosts нужны права администратора; интернет не нужен; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте HostsFileEditor-1.5.2-x64.zip со страницы релизов GitHub (scottlerch/HostsFileEditor) и распакуйте.",
+  "Запустите HostsFileEditor.exe; для сохранения изменений в системный hosts подтвердите запрос прав администратора (UAC).",
+  "Добавляйте, изменяйте и удаляйте записи; строки можно отключать галочкой, не удаляя.",
+  "Обращайте внимание на проверку корректности записей (IP-адрес и имя хоста) перед сохранением.",
+  "Сохраните файл и при необходимости сбросьте кэш DNS: ipconfig /flushdns в командной строке.",
+  "Проверьте результат: ping имени хоста должен идти на указанный IP; при ошибках верните предыдущее содержимое файла."
+ ],
+ "es": "HostsFileEditor: a simple hosts file editor for Windows — add, edit and delete entries, enable or disable lines, validation; writes to the system hosts with elevation",
+ "ef": [
+  "HostsFileEditor (scottlerch/HostsFileEditor) is a free open-source (licence in repo) utility (GitHub: Easily edit and manage the hosts file for Windows) — a simple program for editing the Windows hosts file.",
+  "Features (per description): add, edit and delete entries, enable or disable individual lines without deleting them, validation of entries; saving to the system file %SystemRoot%\\System32\\drivers\\etc\\hosts with a UAC elevation prompt; after changes it is useful to flush the DNS cache with ipconfig /flushdns.",
+  "HostsFileEditor-1.5.2-x64.zip (1.5.2, 70.6 MB, Windows 10/11 x64, unpack and run). The app is unsigned, so SmartScreen may warn; admin rights are needed to write the system hosts file; no internet; English UI."
+ ],
+ "eg": [
+  "Download HostsFileEditor-1.5.2-x64.zip from the GitHub releases page (scottlerch/HostsFileEditor) and unpack it.",
+  "Run HostsFileEditor.exe; confirm the UAC prompt to save changes to the system hosts file.",
+  "Add, edit and delete entries; lines can be switched off with a checkbox without deleting them.",
+  "Check the entry validation (IP address and host name) before saving.",
+  "Save the file and, if needed, flush the DNS cache with ipconfig /flushdns in a command prompt.",
+  "Verify the result: ping for the host name should go to the given IP; if something breaks, restore the previous file contents."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "100 МБ (рекомендуется 256 МБ)",
+  "disk": "150 МБ свободного места",
+  "extra": "Права администратора для записи системного hosts; приложение без цифровой подписи; интернет не нужен; интерфейс английский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "100 MB (256 MB recommended)",
+  "diskEn": "150 MB free space",
+  "extraEn": "Admin rights to write the system hosts file; the app is unsigned; no internet; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"822": {
+ "s": "FancyWM: динамический тайловый оконный менеджер для Windows 10/11 без сложных конфигураций — панели, автоматические раскладки, вложенность, виртуальные рабочие столы; горячие клавиши Shift+Win",
+ "f": [
+  "FancyWM (FancyWM/fancywm) — бесплатный динамический тайловый оконный менеджер для Windows 10/11 с открытым кодом (лицензия в репозитории): «Dynamic tiling window manager for Windows 10/11 without complex configuration» — окна автоматически укладываются в панели.",
+  "Возможности (по README): панели горизонтальные, вертикальные, стопкой и произвольно вложенные; автоматические раскладки по мере работы; активация — Shift+Win, затем V (вертикальная панель), S (стопка), F11 (переключить тайлинг); перетаскивание окон между панелями; учитывает WM_GETMINMAXINFO; нативные виртуальные рабочие столы (Shift+Win+1/2/3); без шаблонов; подсказки по горячим клавишам; потребление менее 1% CPU в простое; пользовательский процесс, а не служба; можно переназначить активацию на Ctrl+Win или Alt+Win.",
+  "FancyWM.Release.x64.zip (2.19.0, 8,35 МБ, Windows 10/11 x64 — распаковать и запустить). ВАЖНО: для управления окнами с правами администратора запускайте FancyWM от администратора (ограничения UIPI); при проблемах с конкретными играми и приложениями добавляйте их в исключения или отключайте тайлинг (F11); интерфейс английский."
+ ],
+ "g": [
+  "Скачайте FancyWM.Release.x64.zip со страницы релизов GitHub (FancyWM/fancywm) и распакуйте в постоянную папку.",
+  "Запустите FancyWM.exe — приложение появится в трее (для управления окнами администратора запускайте от имени администратора).",
+  "Нажмите Shift+Win, затем V — создать вертикальную панель; S — стопку; F11 — включить или выключить тайлинг для окна.",
+  "Перетаскивайте окна между панелями; вложенные панели создаются той же комбинацией.",
+  "При необходимости переназначьте активацию на Ctrl+Win или Alt+Win в настройках и добавьте автозапуск.",
+  "Используйте нативные виртуальные рабочие столы (Shift+Win+1/2/3); проблемные приложения добавляйте в исключения."
+ ],
+ "es": "FancyWM: a dynamic tiling window manager for Windows 10/11 with no complex configuration — panels, automatic layouts, nesting, virtual desktops; Shift+Win hotkeys",
+ "ef": [
+  "FancyWM (FancyWM/fancywm) is a free open-source (licence in repo) dynamic tiling window manager for Windows 10/11: Dynamic tiling window manager for Windows 10/11 without complex configuration — windows are arranged into panels automatically.",
+  "Features (per README): horizontal, vertical, stacked and arbitrarily nested panels; automatic layouts as you work; activation is Shift+Win then V (vertical panel), S (stack), F11 (toggle tiling); drag windows between panels; respects WM_GETMINMAXINFO; native virtual desktops (Shift+Win+1/2/3); no templates; hotkey hints; under 1% CPU idle; a userland process, not a service; activation can be remapped to Ctrl+Win or Alt+Win.",
+  "FancyWM.Release.x64.zip (2.19.0, 8.35 MB, Windows 10/11 x64, unpack and run). NOTE: to manage elevated windows run FancyWM as administrator (UIPI limits); if specific games or apps misbehave, add them to exclusions or toggle tiling off (F11); English UI."
+ ],
+ "eg": [
+  "Download FancyWM.Release.x64.zip from the GitHub releases page (FancyWM/fancywm) and unpack it into a permanent folder.",
+  "Run FancyWM.exe: the app appears in the tray (run as administrator to manage elevated windows).",
+  "Press Shift+Win then V to create a vertical panel, S for a stack, F11 to toggle tiling for a window.",
+  "Drag windows between panels; nested panels are created with the same shortcut.",
+  "If needed remap activation to Ctrl+Win or Alt+Win in settings and enable autostart.",
+  "Use native virtual desktops (Shift+Win+1/2/3); add problematic apps to exclusions."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "100 МБ (рекомендуется 256 МБ)",
+  "disk": "50 МБ свободного места",
+  "extra": "Права администратора не требуются (для окон администратора — запуск от имени администратора); интернет не нужен; интерфейс английский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "100 MB (256 MB recommended)",
+  "diskEn": "50 MB free space",
+  "extraEn": "No admin rights needed (run as administrator to manage elevated windows); no internet; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"823": {
+ "s": "Ocarina Recomp: The Legend of Zelda: Ocarina of Time, работающая нативно на Windows без эмулятора — код игры переведён на C и скомпилирован, графика через Vulkan; нужна своя копия игры; 60 fps",
+ "f": [
+  "Ocarina Recomp (sostenesfreitas/ocarina-recomp) — бесплатный проект с открытым кодом (лицензия в репозитории): The Legend of Zelda: Ocarina of Time, работающая нативно на Windows без эмулятора — код игры транслируется в C и компилируется как Windows-программа, графика Switch 2 переводится на Vulkan; всё выполняется на вашем ПК из вашей собственной копии игры.",
+  "Возможности и новости (по README): в ноябре 2026 направление проекта изменилось — для игры рекомендуется Hookshot (NotRexed/Hookshot) с теми же сохранениями (папка perfil\\save); оба проекта дают 60 fps на RTX 5090, но Hookshot — более высокое разрешение и корректная растительность; репозиторий остаётся точкой поддержки на португальском (README.md на португальском, README.en.md на английском).",
+  "Ocarina-Setup-0.3.0-windows.zip (0.3.0, 111 МБ, Windows 10/11 x64; требуется видеокарта с Vulkan; права администратора для установки). ВАЖНО: нужна законно приобретённая копия игры — файлы игры не распространяются; проект молодой (0.3.0) и меняет направление — проверяйте README перед установкой; интерфейс английский."
+ ],
+ "g": [
+  "Убедитесь, что у вас есть законная копия игры и видеокарта с поддержкой Vulkan.",
+  "Скачайте Ocarina-Setup-0.3.0-windows.zip со страницы релизов GitHub (sostenesfreitas/ocarina-recomp) и установите (права администратора).",
+  "Ознакомьтесь с README и README.en.md: в ноябре 2026 проект рекомендует играть через Hookshot с теми же сохранениями.",
+  "Запустите Ocarina Recomp и следуйте инструкциям мастера по указанию вашей копии игры (если установщик их запрашивает).",
+  "Проверьте графику и производительность (цель — 60 fps); при проблемах обновите драйвер Vulkan.",
+  "Сохранения хранятся в папке perfil\\save — сделайте резервную копию; при переходе на Hookshot их можно перенести."
+ ],
+ "es": "Ocarina Recomp: The Legend of Zelda: Ocarina of Time running natively on Windows without an emulator — game code translated to C and compiled, Vulkan graphics; needs your own game copy; 60 fps",
+ "ef": [
+  "Ocarina Recomp (sostenesfreitas/ocarina-recomp) is a free open-source (licence in repo) project: The Legend of Zelda: Ocarina of Time running natively on Windows without an emulator — the game code is translated to C and compiled as a Windows program, Switch 2 graphics are converted to Vulkan; everything runs on your PC from your own copy of the game.",
+  "Status and news (per README): in November 2026 the project changed direction and recommends playing through Hookshot (NotRexed/Hookshot) with the same saves (perfil\\save folder); both projects hit 60 fps on an RTX 5090, but Hookshot offers higher resolution and correct vegetation; the repository remains a Portuguese-language support point (README.md in Portuguese, README.en.md in English).",
+  "Ocarina-Setup-0.3.0-windows.zip (0.3.0, 111 MB, Windows 10/11 x64; a Vulkan GPU is required; admin rights for the installer). NOTE: a legally acquired copy of the game is required — game files are not distributed; the project is young (0.3.0) and changing direction — read the README before installing; English UI."
+ ],
+ "eg": [
+  "Make sure you own a legitimate copy of the game and have a Vulkan-capable GPU.",
+  "Download Ocarina-Setup-0.3.0-windows.zip from the GitHub releases page (sostenesfreitas/ocarina-recomp) and install (admin rights).",
+  "Read the README and README.en.md: in November 2026 the project recommends playing through Hookshot with the same saves.",
+  "Run Ocarina Recomp and follow the wizard prompts for pointing it at your game copy (if the installer asks).",
+  "Check graphics and performance (target is 60 fps); update your Vulkan driver if problems appear.",
+  "Saves are kept in the perfil\\save folder: back them up; they can be carried over to Hookshot."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64); GPU с Vulkan",
+  "bit": "x64",
+  "cpu": "4+ ядра (рекомендуется)",
+  "ram": "8 ГБ (рекомендуется 16 ГБ)",
+  "disk": "500 МБ + место под игру",
+  "extra": "Законная копия игры; видеокарта с Vulkan; права администратора для установки; интернет не нужен после установки; интерфейс английский",
+  "cpuEn": "4+ cores (recommended)",
+  "ramEn": "8 GB (16 GB recommended)",
+  "diskEn": "500 MB + room for the game",
+  "extraEn": "A legitimate game copy; a Vulkan GPU; admin rights for the installer; no internet after install; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"824": {
+ "s": "ParquetViewer: просмотр и SQL-запросы к файлам Apache Parquet — метаданные, простые SQL-запросы, одиночные и партиционированные файлы, генерация схемы SQL, экспорт изображений и аудио; Windows",
+ "f": [
+  "ParquetViewer (mukunku/ParquetViewer) — бесплатное приложение с открытым кодом (лицензия в репозитории): «View and query Apache Parquet files» — просмотр и SQL-запросы к файлам Apache Parquet без написания кода.",
+  "Возможности (по README и вики): просмотр метаданных файла; простые SQL-запросы; открытие одиночных и партиционированных файлов; генерация SQL-схемы по Parquet; предпросмотр и экспорт данных-изображений и аудио; документация на вики репозитория; автономная (self-contained) сборка .NET.",
+  "ParquetViewer_SelfContained.exe (4.4.0.0, 63,4 МБ, Windows 10/11 x64 — один исполняемый файл; права администратора не нужны). Интернет не требуется; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте ParquetViewer_SelfContained.exe со страницы релизов GitHub (mukunku/ParquetViewer) и запустите.",
+  "Откройте файл .parquet (File → Open) или папку с партиционированными данными.",
+  "Просмотрите метаданные и первые строки таблицы; при необходимости настройте отображение столбцов.",
+  "Выполните простой SQL-запрос во встроенном поле запроса и посмотрите результат.",
+  "Сгенерируйте SQL-схему (CREATE TABLE) по структуре файла.",
+  "При наличии изображений или аудио откройте встроенный просмотр и при необходимости экспортируйте данные."
+ ],
+ "es": "ParquetViewer: view and query Apache Parquet files — metadata, simple SQL queries, single and partitioned files, SQL schema generation, image and audio export; Windows",
+ "ef": [
+  "ParquetViewer (mukunku/ParquetViewer) is a free open-source (licence in repo) app: View and query Apache Parquet files — inspect and query Parquet files without writing code.",
+  "Features (per README and wiki): file metadata view; simple SQL queries; opening single and partitioned files; generating an SQL schema from a Parquet file; preview and export of image and audio data; docs on the repository wiki; a self-contained .NET build.",
+  "ParquetViewer_SelfContained.exe (4.4.0.0, 63.4 MB, Windows 10/11 x64, single executable; no admin rights). No internet required; English UI."
+ ],
+ "eg": [
+  "Download ParquetViewer_SelfContained.exe from the GitHub releases page (mukunku/ParquetViewer) and run it.",
+  "Open a .parquet file (File, Open) or a folder with partitioned data.",
+  "Review the metadata and the first table rows; adjust column display if needed.",
+  "Run a simple SQL query in the built-in query box and inspect the result.",
+  "Generate the SQL schema (CREATE TABLE) from the file structure.",
+  "If image or audio data is present, open the built-in preview and export the data if needed."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "256 МБ (рекомендуется 512 МБ; зависит от размера файла)",
+  "disk": "200 МБ + место под данные",
+  "extra": "Автономный exe (.NET внутри); права администратора не нужны; интернет не нужен; интерфейс английский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "256 MB (512 MB recommended; depends on file size)",
+  "diskEn": "200 MB + room for data",
+  "extraEn": "Self-contained exe (.NET included); no admin rights; no internet; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"825": {
+ "s": "wormhole-william: реализация magic wormhole на Go — защищённая сквозным шифрованием передача текста, файлов и каталогов по короткому коду; совместимость с официальным CLI; один exe",
+ "f": [
+  "wormhole-william (psanford/wormhole-william) — бесплатная реализация magic wormhole на Go с открытым кодом (лицензия в репозитории): «End-to-end encrypted file transfers in Go» — безопасная передача текста, файлов и каталогов по короткому коду.",
+  "Возможности (по README): сквозное шифрование; совместимость с официальным Python-клиентом magic wormhole; передача текста, файлов и директорий по протоколу transit; команды wormhole-william send [что] и wormhole-william receive; короткий код приглашения; один статический исполняемый файл.",
+  "wormhole-william-windows-amd64.exe (1.0.8, 13,5 МБ, Windows 10/11 x64 — один exe без установки). Нужна сеть/интернет между отправителем и получателем; короткий код — это секрет доступа: передавайте его по другому защищённому каналу и не публикуйте; права администратора не нужны; интерфейс английский."
+ ],
+ "g": [
+  "Скачайте wormhole-william-windows-amd64.exe со страницы релизов GitHub (psanford/wormhole-william); при желании переименуйте в wormhole-william.exe.",
+  "На отправляющей машине выполните: wormhole-william send файл_или_папка (или send без аргумента для текста).",
+  "Утилита выдаст короткий код — передайте его получателю другим защищённым каналом.",
+  "На принимающей машине выполните wormhole-william receive и введите код.",
+  "Дождитесь совпадения и передачи данных; для каталогов файлы появятся в текущей папке.",
+  "Не публикуйте код и не принимайте передачи от незнакомых отправителей; у получателя может быть wormhole-william или официальный magic wormhole."
+ ],
+ "es": "wormhole-william: a Go implementation of magic wormhole — end-to-end encrypted transfer of text, files and directories via a short code; compatible with the official CLI; single exe",
+ "ef": [
+  "wormhole-william (psanford/wormhole-william) is a free Go implementation of magic wormhole with open source (licence in repo): End-to-end encrypted file transfers in Go — secure sending of text, files and directories using a short code.",
+  "Features (per README): end-to-end encryption; compatible with the official Python magic wormhole client; text, file and directory transfer over the transit protocol; commands wormhole-william send [what] and wormhole-william receive; a short invitation code; a single static executable.",
+  "wormhole-william-windows-amd64.exe (1.0.8, 13.5 MB, Windows 10/11 x64, single exe, no install). Network/internet between sender and receiver is needed; the short code is a secret: share it over a separate secure channel and never publish it; no admin rights; English UI."
+ ],
+ "eg": [
+  "Download wormhole-william-windows-amd64.exe from the GitHub releases page (psanford/wormhole-william); optionally rename it to wormhole-william.exe.",
+  "On the sending machine run: wormhole-william send file_or_folder (or send with no argument for text).",
+  "The tool prints a short code: pass it to the receiver over another secure channel.",
+  "On the receiving machine run wormhole-william receive and enter the code.",
+  "Wait for pairing and transfer; for directories the files land in the current folder.",
+  "Never publish the code and do not accept transfers from strangers; the peer may be wormhole-william or the official magic wormhole."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также macOS, Linux)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ (рекомендуется 128 МБ)",
+  "disk": "50 МБ + место под файлы",
+  "extra": "Сеть/интернет между отправителем и получателем; короткий код передавайте по защищённому каналу; права администратора не нужны; интерфейс английский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB (128 MB recommended)",
+  "diskEn": "50 MB + room for the files",
+  "extraEn": "Network/internet between sender and receiver; share the short code over a secure channel; no admin rights; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"826": {
+ "s": "wslgit: маленький exe, пробрасывающий вызовы git внутрь WSL Bash — с автоматическим переводом путей C:\\Foo\\Bar ↔ /mnt/c/Foo/Bar; для Git в VS Code с WSL",
+ "f": [
+  "wslgit (andy-5/wslgit) — бесплатная утилита с открытым кодом (лицензия в репозитории): «A small executable that forwards all arguments to git running inside Bash on Windows Subsystem for Linux (WSL)» — маленький exe, который перенаправляет все аргументы в git внутри WSL.",
+  "Возможности (по README): перевод путей между Windows (C:\\Foo\\Bar) и WSL (/mnt/c/Foo/Bar); главное применение — плагин Git в VS Code, работающий с git из WSL; опциональный install.bat (от администратора) создаёт структуру папок как у Git for Windows и символические ссылки в wslgit\\cmd и wslgit\\bin; настройка git.path в VS Code.",
+  "wslgit.exe (1.3.1, 1,81 МБ, Windows 10/11 x64 — один exe). ВАЖНО: требуется установленный WSL с git внутри (sudo apt install git); версия 1.3.1 давняя — проверяйте работу с актуальными версиями VS Code и WSL; права администратора нужны только для install.bat; интерфейс английский."
+ ],
+ "g": [
+  "Установите WSL и git в дистрибутиве Linux (например, sudo apt install git), проверьте, что git доступен в WSL.",
+  "Скачайте wslgit.exe со страницы релизов GitHub (andy-5/wslgit) и положите в постоянную папку.",
+  "Опционально запустите install.bat от имени администратора — он создаст папки wslgit\\cmd и wslgit\\bin со ссылками, как у Git for Windows.",
+  "В VS Code откройте настройки и пропишите git.path на путь к wslgit.exe (или к wslgit\\cmd\\git.exe после install.bat).",
+  "Проверьте в терминале: wslgit.exe --version должен вернуть версию git из WSL.",
+  "Откройте проект в VS Code и убедитесь, что панель изменений работает; при проблемах проверьте, что распределение WSL по умолчанию содержит git."
+ ],
+ "es": "wslgit: a small exe that forwards git calls into WSL Bash — automatically translating paths C:\\Foo\\Bar ↔ /mnt/c/Foo/Bar; for VS Code Git with WSL",
+ "ef": [
+  "wslgit (andy-5/wslgit) is a free open-source (licence in repo) utility: A small executable that forwards all arguments to git running inside Bash on Windows Subsystem for Linux (WSL) — a tiny exe that relays all arguments to git inside WSL.",
+  "Features (per README): path translation between Windows (C:\\Foo\\Bar) and WSL (/mnt/c/Foo/Bar); the main use is the VS Code Git extension working with git from WSL; an optional install.bat (as administrator) creates a Git for Windows-like folder layout with symlinks in wslgit\\cmd and wslgit\\bin; set git.path in VS Code.",
+  "wslgit.exe (1.3.1, 1.81 MB, Windows 10/11 x64, single exe). NOTE: WSL with git installed is required (sudo apt install git); 1.3.1 is an old version, verify it with current VS Code and WSL; admin rights are needed only for install.bat; English UI."
+ ],
+ "eg": [
+  "Install WSL and git inside the Linux distribution (for example sudo apt install git) and check that git works in WSL.",
+  "Download wslgit.exe from the GitHub releases page (andy-5/wslgit) and put it in a permanent folder.",
+  "Optionally run install.bat as administrator: it creates wslgit\\cmd and wslgit\\bin folders with symlinks like Git for Windows.",
+  "In VS Code settings set git.path to wslgit.exe (or to wslgit\\cmd\\git.exe after install.bat).",
+  "Check in a terminal: wslgit.exe --version should print the git version from WSL.",
+  "Open a project in VS Code and make sure the changes panel works; if not, check that the default WSL distribution has git."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64) + WSL с установленным git",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ (рекомендуется 128 МБ)",
+  "disk": "10 МБ свободного места",
+  "extra": "WSL с git внутри; права администратора только для install.bat; интернет не нужен; интерфейс английский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB (128 MB recommended)",
+  "diskEn": "10 MB free space",
+  "extraEn": "WSL with git inside; admin rights only for install.bat; no internet; English UI"
+ },
+ "shot": {"action": "keep"}
+}
+}

@@ -1,0 +1,1131 @@
+{
+"671": {
+ "s": "PasteBar: безлимитный буфер обмена для Windows и macOS — история копий, коллекции/доски, шаблоны, картинки, быстрая вставка по горячей клавише",
+ "f": [
+  "PasteBar (PasteBar/PasteBarApp) — бесплатный менеджер буфера обмена с открытым кодом для Windows и macOS: «PasteBar - Limitless, Free Clipboard Manager for Mac and Windows» — он запоминает всё, что вы копируете (текст, ссылки, изображения, файлы), хранит историю без ограничений по количеству и позволяет быстро вставить нужное по горячей клавише.",
+  "Возможности: история буфера обмена с поиском и фильтрами, «доски» (Boards/коллекции) для организации избранных копий и шаблонов, «клипы» с шаблонами, меню вставки, заполнение текущей датой/временем в шаблонах, быстрая вставка (Quick Paste) по горячей клавише с набором текста для поиска, компактное окно, работа на нужном мониторе, настройки хранения (лимит истории, пропуск дублей), локальное хранение данных, тёмная тема; в версии 0.8.0 проект переведён на Tauri 2 (меньше ресурсов, быстрее запуск).",
+  "PasteBar бесплатен (открытый код, лицензия в репозитории), Windows-сборка PasteBar_0.8.0_x64-setup.exe (0.8.0, 20,4 МБ, Windows 10/11 x64; также macOS). Полезен тем, кто постоянно копирует/вставляет (код, тексты, ссылки, реквизиты) и хочет историю под рукой. Требует Windows 10/11 x64, прав администратора для установки (или портативной версии из релизов), WebView2 (есть в Windows 10/11); версия 0.8.0 — ранняя (после перехода на Tauri 2, часть новых опций выключена по умолчанию — включайте по необходимости); БЕЗОПАСНОСТЬ/ПРИВАТНОСТЬ: в истории хранятся фрагменты паролей/токенов/личных данных в открытом виде локально — очищайте историю, не храните пароли в шаблонах, не используйте на общем ПК без прикрытия; интернет не требуется."
+ ],
+ "g": [
+  "Скачайте PasteBar_0.8.0_x64-setup.exe со страницы релизов GitHub (PasteBar/PasteBarApp) и установите; запустите PasteBar — появится иконка в трее/окне.",
+  "Настройте горячие клавиши: откройте настройки (Settings) → Hotkeys и задайте клавишу Quick Paste (быстрая вставка) и, при желании, клавишу открытия истории.",
+  "Проверьте историю: скопируйте несколько разных фрагментов (Ctrl+C), затем откройте окно PasteBar или нажмите Quick Paste — записи должны появиться; начните печатать для поиска и нажмите Enter для вставки.",
+  "Создайте доску/коллекцию (Boards): выделите часто используемые копии → сохраните в доску; попробуйте добавить шаблон с датой/временем (плейсхолдеры — по настройкам/README).",
+  "Проверьте работу с изображениями: сделайте скриншот в буфер (Win+Shift+S) — в истории должен появиться фрагмент картинки.",
+  "Настройте лимит истории и пропуск дублей (History options), компактное окно (Compact Window), язык интерфейса и выбор монитора для быстрой вставки.",
+  "Регулярно очищайте чувствительные записи (пароли/токены); обновляйтесь через релизы (0.8.x — ранняя версия); интернет не нужен."
+ ],
+ "es": "PasteBar: an unlimited clipboard manager for Windows and macOS — history, boards/collections, templates, images, quick paste by hotkey",
+ "ef": [
+  "PasteBar (PasteBar/PasteBarApp) is a free open-source clipboard manager for Windows and macOS: PasteBar - Limitless, Free Clipboard Manager for Mac and Windows — it remembers everything you copy (text, links, images, files), keeps an unlimited history and lets you paste the right item by hotkey.",
+  "Features: clipboard history with search and filters, boards/collections to organise favourite copies and templates, clips with templates, paste menu, date/time fill in templates, Quick Paste by hotkey with type-to-search, compact window, opening on the right monitor, history options (max items, skip duplicates), local storage, dark theme; 0.8.0 moved to Tauri 2 (lighter, faster start).",
+  "PasteBar is free (open source, licence in repo), Windows build PasteBar_0.8.0_x64-setup.exe (0.8.0, 20.4 MB, Windows 10/11 x64; macOS too). Useful for heavy copy/paste users (code, texts, links) wanting history at hand. Needs Windows 10/11 x64, admin rights for setup (or portable build), WebView2 (in Windows 10/11); 0.8.0 is early (new Tauri 2 options are off by default); SECURITY/PRIVACY: history keeps passwords/tokens/personal data in plain text locally — clear it, no passwords in templates, do not use on shared PCs unprotected; no internet needed."
+ ],
+ "eg": [
+  "Download PasteBar_0.8.0_x64-setup.exe from GitHub releases (PasteBar/PasteBarApp), install and launch PasteBar — a tray icon/window appears.",
+  "Set hotkeys: Settings → Hotkeys, assign the Quick Paste hotkey and optionally the history window hotkey.",
+  "Test history: copy several snippets (Ctrl+C), open PasteBar or press Quick Paste — items appear; type to search and press Enter to paste.",
+  "Create a board/collection: save frequently used copies into a board; try a template with date/time placeholders (per settings/README).",
+  "Test images: take a screenshot to clipboard (Win+Shift+S) — an image item should appear in history.",
+  "Tune History options (max items, skip duplicates), Compact Window, UI language and the Quick Paste monitor.",
+  "Clear sensitive items (passwords/tokens) regularly; update via releases (0.8.x is early); no internet needed."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также macOS)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "100 МБ (рекомендуется 200 МБ; растёт с историей картинок)",
+  "disk": "80 МБ + история (по настройкам/объёму)",
+  "extra": "Права администратора для установки (или портативно); WebView2 (есть в Windows 10/11); локальная история содержит чувствительные данные — очищайте; версия 0.8.0 ранняя; интернет не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "100 MB (200 MB recommended; grows with image history)",
+  "diskEn": "80 MB + history (per settings/size)",
+  "extraEn": "Admin rights for setup (or portable); WebView2 (in Windows 10/11); local history holds sensitive data — clear it; 0.8.0 is early; no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"672": {
+ "s": "Defender Control (pgkt04): открытая утилита для отключения Windows Defender на Windows 10/11 — запуск от TrustedInstaller, переименование драйверов, откат через enable-defender.exe",
+ "f": [
+  "Defender Control (pgkt04/defender-control) — бесплатная утилита с открытым кодом для Windows 10/11: «Open source Windows Defender disabler. Works on Windows 10 and 11» — она полностью отключает защиту Microsoft Defender (реальное время, службы, драйверы) на время: запускается от имени TrustedInstaller, пытается снять защитные ключи реестра/службы, а если они заблокированы движком (Tamper Protection) — переименовывает драйверы Defender, что срабатывает после перезагрузки.",
+  "Как работает (по README): сначала нужно вручную выключить «Защиту от несанкционированного изменения» (Tamper Protection) и временную защиту в реальном времени в Безопасности Windows, затем запустить disable-defender.exe от администратора — утилита перезапускается как TrustedInstaller, отключает службы и переименовывает драйверы (WdFilter, WdNisDrv, WdBoot и др.); строки вида «failed to write to TamperProtection» / kernel-locked / error 5 — ожидаемы. В релизах есть пара: disable-defender.exe (отключение) и enable-defender.exe (обратное включение); полный эффект — после перезагрузки; рекомендуются точки восстановления.",
+  "Defender Control бесплатен (открытый код, лицензия в репозитории), Windows-файл disable-defender.exe (2.1, 288 КБ, Windows 10/11 x64/x86 — автономный exe; enable-exe — в релизах). Полезен в лабораторных/тестовых сценариях (тест уязвимостей, установка ПО, конфликтующего с Defender, стенды анализа вредоносного ПО в изолированной ВМ) и как пример работы с защищёнными службами Windows. ТРЕБУЕТСЯ ОСТОРОЖНОСТЬ: 1) Microsoft помечает утилиту как HackTool:Win32/DefenderControl и удаляет/карантинит exe, а SmartScreen блокирует запуск — это категорийное срабатывание для любых отключателей Defender, код открытый; 2) на Windows 11 при включённой Tamper Protection отключение НЕ сработает — её сначала выключают вручную; 3) ПОСЛЕ ОТКЛЮЧЕНИЯ КОМПЬЮТЕР ОСТАЁТСЯ БЕЗ ЗАЩИТЫ — не работайте так в интернете, отключайте только временно в изолированной среде и обязательно включайте обратно (enable-defender.exe или повторное включение защиты); 4) права администратора обязательны, перезагрузка для полного эффекта; 5) групповые политики организации могут запрещать изменение защит; интернет не требуется."
+ ],
+ "g": [
+  "Сделайте точку восстановления и убедитесь, что понимаете риски: ПК останется без антивируса — делайте это только временно/в изолированной ВМ.",
+  "Откройте Безопасность Windows → Защита от вирусов и угроз → Управление параметрами: выключите «Защита от несанкционированного изменения» (Tamper Protection) и временно «Защита в реальном времени» (она же удалит/заблокирует exe — поэтому отключаем её до запуска).",
+  "Скачайте disable-defender.exe со страницы релизов GitHub (pgkt04/defender-control) и сохраните; при предупреждении SmartScreen — «Подробнее» → «Выполнить в любом случае» (только если доверяете источнику/коду).",
+  "Запустите disable-defender.exe от имени администратора (права администратора); утилита перезапустится как TrustedInstaller и выведет строки о переименовании драйверов — часть сообщений об ошибках (failed to write to TamperProtection, kernel-locked) ожидаема по README.",
+  "Перезагрузите компьютер (рекомендуется README для полного эффекта); проверьте: Безопасность Windows должна показывать, что защита выключена/недоступна, служба WinDefend остановлена.",
+  "Для возврата: скачайте enable-defender.exe из релизов, запустите от администратора, перезагрузитесь; убедитесь, что защита в реальном времени включилась (или включите её в Безопасности Windows вручную).",
+  "Не оставляйте ПК без защиты; не отключайте Defender на рабочих машинах и в организациях (нарушение политики безопасности); после теста удалите утилиту из папки загрузок и верните защиту."
+ ],
+ "es": "Defender Control (pgkt04): an open-source Windows Defender disabler for Windows 10/11 — runs as TrustedInstaller, renames drivers, re-enable with enable-defender.exe",
+ "ef": [
+  "Defender Control (pgkt04/defender-control) is a free open-source tool for Windows 10/11: Open source Windows Defender disabler. Works on Windows 10 and 11 — it fully disables Microsoft Defender protection (real-time, services, drivers) temporarily: it runs as TrustedInstaller, tries to clear protected registry/service keys and, when the engine locks them (Tamper Protection), renames Defender drivers, which takes effect after a reboot.",
+  "How it works (per README): first manually turn off Tamper Protection and temporarily turn off real-time protection in Windows Security, then run disable-defender.exe as administrator — it relaunches as TrustedInstaller, disables services and renames drivers (WdFilter, WdNisDrv, WdBoot etc.); lines like «failed to write to TamperProtection» / kernel-locked / error 5 are expected. Releases ship a pair: disable-defender.exe and enable-defender.exe; a reboot gives the full effect; restore points recommended.",
+  "Defender Control is free (open source, licence in repo), Windows file disable-defender.exe (2.1, 288 KB, Windows 10/11 x64/x86 — standalone exe; enable exe in releases). Useful in lab/test scenarios (vulnerability testing, installing software conflicting with Defender, malware-analysis stands in an isolated VM). CAUTION: 1) Microsoft flags it as HackTool:Win32/DefenderControl and quarantines/removes the exe, SmartScreen blocks it — a category detection for any Defender disabler, the code is open; 2) on Windows 11 with Tamper Protection ON disabling will NOT work — turn it off manually first; 3) AFTER DISABLING THE PC IS UNPROTECTED — never work online like that, disable only temporarily in an isolated environment and always re-enable (enable-defender.exe or the Security UI); 4) admin rights mandatory, reboot for full effect; 5) organisation policies may block changes; no internet needed."
+ ],
+ "eg": [
+  "Create a restore point and be sure about the risks: the PC will have no antivirus — do it only temporarily/in an isolated VM.",
+  "Open Windows Security → Virus & threat protection → Manage settings: turn OFF Tamper Protection and temporarily turn OFF Real-time protection (it would delete/block the exe — so turn it off before running).",
+  "Download disable-defender.exe from GitHub releases (pgkt04/defender-control) and save it; on a SmartScreen warning choose More info → Run anyway (only if you trust the source/code).",
+  "Run disable-defender.exe as administrator; it relaunches as TrustedInstaller and prints driver-rename lines — some error lines (failed to write to TamperProtection, kernel-locked) are expected per README.",
+  "Reboot (recommended by README for the full effect); verify: Windows Security shows protection off/unavailable and the WinDefend service is stopped.",
+  "To restore: download enable-defender.exe from releases, run as administrator, reboot; verify real-time protection is back on (or enable it in Windows Security manually).",
+  "Never leave the PC unprotected; do not disable Defender on work machines or in organisations (security policy violation); delete the tool after testing and restore protection."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64/x86)",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "32 МБ",
+  "disk": "5 МБ свободного места",
+  "extra": "Права администратора; Tamper Protection выключается вручную; Defender удаляет exe как HackTool/DefenderControl; SmartScreen блокирует — «Выполнить в любом случае»; точка восстановления и ОБЯЗАТЕЛЬНОЕ включение защиты обратно; только временно/изолированно; интернет не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "32 MB",
+  "diskEn": "5 MB free space",
+  "extraEn": "Admin rights; Tamper Protection must be turned off manually; Defender removes the exe as HackTool/DefenderControl; SmartScreen blocks it — Run anyway; restore point and MANDATORY re-enable; temporary/isolated use only; no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"673": {
+ "s": "Sparkle: деблоат и оптимизация Windows — 40 обратимых твиков, очистка мусора, 15 системных утилит, DNS-менеджер, установка приложений через winget/Chocolatey, точки восстановления",
+ "f": [
+  "Sparkle (thedogecraft/sparkle, форк проекта Parcoil/Sparkle) — бесплатное приложение с открытым кодом (GPL-3.0) для Windows: «A Windows app to debloat and optimize your PC» — оно собирает в одном интерфейсе типичные операции по очистке и ускорению Windows: отключение телеметрии и лишних служб, удаление предустановленного «мусора», чистку диска и полезные системные утилиты.",
+  "Возможности (по README): Apply Tweaks — 40 твиков в 7 категориях с обратимыми переключателями, рекомендованными пресетами, определением совместимости GPU и встроенным деблоатером (2 метода, в т.ч. скрипт Win11Debloat); System Cleaner — очистка 6 категорий мусора (временные файлы, prefetch, корзина, кэш Windows Update, кэш миниатюр, отчёты об ошибках) с подсчётом размера; Utilities — 15 утилит (SFC, DISM, Check Disk, перезапуск драйвера GPU, сброс сети, менеджер схем питания, Storage Sense и др.); DNS Manager — переключение DNS (5 провайдеров + свой, тест «найти самый быстрый DNS», сброс кэша); App Installer — просмотр и пакетная установка/удаление 156 приложений через Winget или Chocolatey; Backup & Revert — точки восстановления и откат твиков скриптами unapply; System Stats — панель CPU/GPU/RAM/ОС/дисков.",
+  "Sparkle бесплатен (GPL-3.0), Windows-сборка sparkle-2.26.0-setup.exe (2.26.0, 99,9 МБ, Windows 10/11 x64; также портативная версия в релизах; есть установка через PowerShell-скрипт). Полезен пользователям, которые хотят аккуратно почистить и ускорить Windows без ручного редактирования реестра. Требует Windows 10/11 x64, прав администратора (твики, точки восстановления); ВАЖНО: проект в статусе БЕТА — README прямо просит сделать резервную копию/точку восстановления перед твиками; сборка НЕ подписана — SmartScreen/Defender предупреждают (жмите «Подробнее» → «Выполнить в любом случае»); все твики обратимы, но некоторые изменения системы (деблоат, отключение служб/обновлений) могут не понравиться позже — применяйте по одному и проверяйте работу; App Installer требует Winget/Chocolatey и интернет; не используйте на рабочих ПК без согласования; интерфейс англоязычный."
+ ],
+ "g": [
+  "Создайте точку восстановления Windows (или убедитесь, что Sparkle сделает её сам) — проект бета, твики меняют систему.",
+  "Скачайте sparkle-2.26.0-setup.exe со страницы релизов GitHub (thedogecraft/sparkle) и установите (права администратора); при предупреждении SmartScreen (неподписанный exe) выберите «Подробнее» → «Выполнить в любом случае».",
+  "Откройте вкладку Dashboard (System Stats): проверьте CPU/GPU/RAM/ОС/диски и число активных твиков.",
+  "System Cleaner: отметьте категории мусора (temp, prefetch, recycle bin, Windows Update cache, thumbnails, error reports), посмотрите размер и выполните очистку.",
+  "Apply Tweaks: начните с рекомендованного пресета или примените твики по одному (телеметрия, службы, Game/GPU-настройки); после каждого — перезагрузка/проверка; запомните, какие включили.",
+  "DNS Manager: при желании включите «Find Fastest DNS», выберите провайдера/свой DNS и сбросьте кэш; проверьте скорость/доступ в интернет.",
+  "App Installer: установите/удалите нужные приложения через Winget/Chocolatey (нужен интернет); при проблемах откатите твики (Revert/unapply) или точку восстановления; обновляйтесь через релизы."
+ ],
+ "es": "Sparkle: debloat and optimize Windows — 40 reversible tweaks, junk cleaner, 15 system utilities, DNS manager, app installs via winget/Chocolatey, restore points",
+ "ef": [
+  "Sparkle (thedogecraft/sparkle, a fork of Parcoil/Sparkle) is a free open-source (GPL-3.0) Windows app: A Windows app to debloat and optimize your PC — it brings typical cleanup and speed-up operations into one UI: disabling telemetry and unneeded services, removing preinstalled junk, disk cleanup and handy system utilities.",
+  "Features (per README): Apply Tweaks — 40 tweaks in 7 categories with reversible toggles, recommended presets, GPU compatibility detection and a built-in debloater (2 methods, incl. a Win11Debloat script); System Cleaner — 6 junk categories (temp files, prefetch, recycle bin, Windows Update cache, thumbnail cache, error reports) with size detection; Utilities — 15 tools (SFC, DISM, Check Disk, GPU driver restart, network reset, power plan manager, Storage Sense etc.); DNS Manager — 5 preset DNS providers + custom, Find Fastest DNS test, cache flush; App Installer — browse and batch install/uninstall 156 apps via Winget or Chocolatey; Backup & Revert — restore points and unapply scripts; System Stats — CPU/GPU/RAM/OS/disk dashboard.",
+  "Sparkle is free (GPL-3.0), Windows build sparkle-2.26.0-setup.exe (2.26.0, 99.9 MB, Windows 10/11 x64; portable build in releases; a PowerShell installer also exists). Useful for careful cleanup/speed-up without manual registry edits. Needs Windows 10/11 x64, admin rights; IMPORTANT: BETA — README asks to back up/make a restore point before tweaks; the build is UNSIGNED (SmartScreen warns — More info → Run anyway); tweaks are reversible, but some changes (debloat, disabling services/updates) may bite later — apply one by one and test; App Installer needs Winget/Chocolatey and internet; do not use on work PCs without approval; English UI."
+ ],
+ "eg": [
+  "Create a Windows restore point (or make sure Sparkle does) — the project is beta and tweaks change the system.",
+  "Download sparkle-2.26.0-setup.exe from GitHub releases (thedogecraft/sparkle), install (admin rights); on the SmartScreen warning (unsigned exe) choose More info → Run anyway.",
+  "Open Dashboard (System Stats): check CPU/GPU/RAM/OS/disks and the active tweak count.",
+  "System Cleaner: tick junk categories (temp, prefetch, recycle bin, Windows Update cache, thumbnails, error reports), review sizes and clean.",
+  "Apply Tweaks: start with the recommended preset or apply tweaks one by one (telemetry, services, Game/GPU settings); reboot/verify after each; note what you enabled.",
+  "DNS Manager: optionally run Find Fastest DNS, pick a provider/custom DNS and flush the cache; verify speed/connectivity.",
+  "App Installer: install/remove apps via Winget/Chocolatey (internet needed); on issues revert tweaks (Revert/unapply) or the restore point; update via releases."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "300 МБ (рекомендуется 512 МБ; Electron)",
+  "disk": "300 МБ свободного места",
+  "extra": "Права администратора (твики/точки восстановления); сборка не подписана — SmartScreen; проект в бете — сделайте точку восстановления; для App Installer — Winget/Chocolatey и интернет; интерфейс англоязычный",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "300 MB (512 MB recommended; Electron)",
+  "diskEn": "300 MB free space",
+  "extraEn": "Admin rights (tweaks/restore points); unsigned build — SmartScreen; beta — make a restore point; App Installer needs Winget/Chocolatey and internet; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"674": {
+ "s": "Kensaku: мгновенный поиск «по памяти» — по именам, тексту внутри файлов, OCR скриншотов и смыслу; MCP для ИИ-агентов, русский интерфейс (в релизе — CLI-сборка)",
+ "f": [
+  "Kensaku (yjid/kensaku; kensaku — «поиск» по-японски) — бесплатный инструмент с открытым кодом (MIT) для Windows/macOS/Linux: «Find anything on your computer, the way you remember it» — «найдите что угодно на компьютере так, как вы это помните»: он ищет не только по именам файлов, но и по тексту внутри PDF, Word, EPUB, почты, 50+ форматов кода/данных, по тексту на скриншотах (OCR) и даже по смыслу, подсвечивает совпадение и открывает результат по Enter. Всё локально: «ничего не покидает вашу машину».",
+  "Возможности: быстрый поиск (около 100 000 файлов за миллисекунды, результаты обновляются по мере ввода), понимание опечаток и фраз вроде «большие видео за прошлый месяц» или «последний вторник», язык запросов (type:pdf invoice, ext:md in:\"~/Notes\", modified:7d, size:>10mb, path:, lang:rust, name:, content:\"timeout\", -draft — полный справочник в docs/USAGE.md), поддержка китайского/японского/корейского текста, поиск по смыслу (локальная семантическая модель), OCR картинок/скриншотов, предпросмотр по Space для PDF/изображений/текста, режим лаунчера в трее с горячей клавишей или обычного окна (переключается в настройках), а также MCP-сервер: ИИ-агенты (Claude, Cursor и др.) могут искать по вашему индексу в режиме только чтения. Интерфейс на английском, упрощённом китайском и РУССКОМ; светлая/тёмная темы; без аккаунтов, телеметрии и облака.",
+  "Kensaku бесплатен (MIT), Windows-файл kensaku-cli-windows-x86_64.exe (1.0.20, 20,6 МБ — это CLI-сборка; GUI/лаунчер и инсталлятор доступны на странице загрузок/в релизах — см. README). Полезен всем, кто ищет по содержимому файлов и помнит «что-то про...»: документы, логи, скриншоты, код. Требует Windows 10/11 x64, первоначальной индексации (диск/время/CPU — зависит от объёма файлов), памяти для индекса/семантической модели (рекомендуется 4+ ГБ ОЗУ; 8 ГБ комфортно), места на диске под индекс и загружаемую модель; права администратора не требуются (индекс в профиле пользователя); ПРИВАТНОСТЬ: индекс хранит содержимое ваших файлов локально — учитывайте это на общих ПК; для MCP-доступа подтверждайте запросы агентов; при первом запуске следуйте инструкции по установке из README; обновляйтесь через релизы."
+ ],
+ "g": [
+  "Скачайте kensaku-cli-windows-x86_64.exe со страницы релизов GitHub (yjid/kensaku) (или GUI-сборку/инсталлятор по инструкции на странице загрузок из README); запустите — при первом старте Kensaku предложит построить индекс (укажите папки/диски и дождитесь индексации).",
+  "Проверьте поиск по имени: введите часть имени файла — результаты появляются по мере ввода; нажмите Enter для открытия, Space — для предпросмотра.",
+  "Проверьте поиск по содержимому: введите слово из текста документа/лога (content:\"connection reset\" или просто фразу) — Kensaku найдёт файлы по содержимому и подсветит совпадение.",
+  "Попробуйте язык запросов: invoice ext:pdf modified:30d, type:pdf, size:>10mb, in:\"~/Notes\", -draft — справочник в docs/USAGE.md.",
+  "Проверьте OCR и семантику: найдите скриншот с текстом (по словам с картинки) и опишите файл «по смыслу» (например, «the PDF about indexing»); при необходимости включите/загрузите модель в настройках.",
+  "Включите режим лаунчера: оставьте Kensaku в трее, задайте горячую клавишу вызова и проверьте открытие по Enter; при желании переключитесь на оконный режим (Settings → Desktop app mode).",
+  "Для ИИ-агентов: подключите MCP-сервер Kensaku в Claude/Cursor (по README) — агент ищет по индексу только для чтения; интерфейс можно переключить на русский в настройках; обновляйтесь через релизы."
+ ],
+ "es": "Kensaku: instant search «by memory» — names, text inside files, screenshot OCR and meaning; MCP for AI agents, Russian UI (CLI build in this release)",
+ "ef": [
+  "Kensaku (yjid/kensaku; kensaku = search in Japanese) is a free open-source (MIT) tool for Windows/macOS/Linux: Find anything on your computer, the way you remember it — it searches not only file names but text inside PDF, Word, EPUB, email, 50+ code/data formats, text in screenshots (OCR) and even by meaning, highlights the match and opens it on Enter. Everything is local: nothing leaves your machine.",
+  "Features: fast search (about 100,000 files in milliseconds, results update as you type), typo tolerance and phrases like «big videos from last month» or «last Tuesday», a query language (type:pdf invoice, ext:md in:\"~/Notes\", modified:7d, size:>10mb, path:, lang:rust, name:, content:\"timeout\", -draft — reference in docs/USAGE.md), CJK text support, semantic search (local model), OCR of images/screenshots, Space preview for PDF/images/text, launcher mode in the tray with a hotkey or a normal window (Settings), and an MCP server: AI agents (Claude, Cursor) search your index read-only. UI in English, Simplified Chinese and RUSSIAN; light/dark themes; no accounts, telemetry or cloud.",
+  "Kensaku is free (MIT), Windows file kensaku-cli-windows-x86_64.exe (1.0.20, 20.6 MB — the CLI build; GUI/launcher and installers are on the download page/releases per README). Useful for anyone searching file contents and remembering «something about...»: documents, logs, screenshots, code. Needs Windows 10/11 x64, initial indexing (disk/time/CPU depending on volume), RAM for the index/semantic model (4+ GB recommended; 8 GB comfortable), disk for index and model; no admin rights (index in the user profile); PRIVACY: the index holds your file contents locally — mind shared PCs; approve MCP agent requests; follow the first-launch instructions in README; update via releases."
+ ],
+ "eg": [
+  "Download kensaku-cli-windows-x86_64.exe from GitHub releases (yjid/kensaku) (or the GUI build/installer per the download page in README); on first start Kensaku offers to build the index (pick folders/drives and wait).",
+  "Test name search: type part of a file name — results appear as you type; Enter opens, Space previews.",
+  "Test content search: type a word from a document/log (content:\"connection reset\" or just a phrase) — Kensaku finds files by content and highlights the match.",
+  "Try the query language: invoice ext:pdf modified:30d, type:pdf, size:>10mb, in:\"~/Notes\", -draft — reference in docs/USAGE.md.",
+  "Test OCR and semantics: find a screenshot by words on it and describe a file «by meaning» (e.g. «the PDF about indexing»); enable/download the model in settings if needed.",
+  "Enable launcher mode: keep Kensaku in the tray, set the summon hotkey and open with Enter; switch to windowed mode if preferred (Settings → Desktop app mode).",
+  "For AI agents: connect the Kensaku MCP server in Claude/Cursor (per README) — read-only index search; switch the UI to Russian in settings; update via releases."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64); также macOS/Linux",
+  "bit": "x64",
+  "cpu": "x86-64 (4+ ядра рекомендуется для индексации)",
+  "ram": "2 ГБ (рекомендуется 4–8 ГБ — индекс и семантическая модель)",
+  "disk": "300 МБ + индекс и модель (1–5 ГБ в зависимости от объёма файлов)",
+  "extra": "Первичная индексация папок/дисков; права администратора не требуются; локальный индекс содержит содержимое файлов (учитывайте на общих ПК); интернет — для загрузки модели/обновлений",
+  "cpuEn": "x86-64 (4+ cores recommended for indexing)",
+  "ramEn": "2 GB (4–8 GB recommended — index and semantic model)",
+  "diskEn": "300 MB + index and model (1–5 GB depending on files)",
+  "extraEn": "Initial folder/drive indexing; no admin rights; the local index holds file contents (mind shared PCs); internet for model download/updates"
+ },
+ "shot": {"action": "keep"}
+},
+"675": {
+ "s": "WeekToDo: бесплатный офлайн-планировщик недели и список задач — повторяющиеся дела, подзадачи, напоминания, тёмная тема, без аккаунтов и облака",
+ "f": [
+  "WeekToDo (manuelernestog/weektodo) — бесплатный планировщик недели и список задач с открытым кодом (GPL-3.0) для Windows/macOS/Linux (есть и мобильные версии): «Free and Open Source Minimalist Weekly Planner and To Do list App focused on privacy» — минималистичный недельный планировщик, ориентированный на приватность: все данные хранятся локально, без регистрации, аккаунтов и облачных сервисов.",
+  "Возможности: недельная сетка по дням (расписание задач на каждый день недели), список задач (To-Do) с приоритетами/цветами, повторяющиеся задачи (по дням недели/числам/интервалам), подзадачи и описания, напоминания/уведомления, перенос задач на другой день, архив выполненных, поиск/фильтры, тёмная/светлая темы, настраиваемые дни недели и формат даты/времени, несколько языков интерфейса (включая русский), портативный режим и хранение данных в локальном файле (папка данных — в настройках).",
+  "WeekToDo бесплатен (GPL-3.0), Windows-сборка WeekToDo.Setup.2.2.0.exe (2.2.0, 82,5 МБ, Windows 10/11 x64; также портативная версия и мобильные приложения в релизах). Полезен тем, кто планирует дела по дням недели без сложных корпоративных систем и хочет держать данные у себя. Требует Windows 10/11 x64 (приложение на Electron — 150–300 МБ ОЗУ), прав администратора для установки (портативно — без прав); интернет не требуется (кроме загрузки); синхронизации между устройствами «из коробки» нет — для переноса используйте экспорт/импорт или папку данных (по настройкам); делайте резервные копии файла данных; обновляйтесь через релизы."
+ ],
+ "g": [
+  "Скачайте WeekToDo.Setup.2.2.0.exe со страницы релизов GitHub (manuelernestog/weektodo) и установите; запустите WeekToDo.",
+  "Откройте настройки (Settings): выберите язык (русский), тему (тёмная/светлая), формат времени/даты и дни недели.",
+  "Создайте задачу в списке To-Do: название, приоритет/цвет, описание; при необходимости добавьте подзадачи.",
+  "Запланируйте задачу на день недели: перетащите её в нужный день недельной сетки (или укажите дату/время) — она появится в сетке.",
+  "Настройте повторение: откройте задачу → повторение (по дням недели/интервалу) — задача автоматически появится в выбранные дни.",
+  "Включите напоминание (уведомление) для важной задачи; проверьте, что уведомления Windows приходят.",
+  "Отметьте задачу выполненной — она уйдёт в выполненные/архив; сделайте резервную копию данных (экспорт/папка данных — в настройках) и обновляйтесь через релизы."
+ ],
+ "es": "WeekToDo: a free offline weekly planner and to-do list — recurring tasks, subtasks, reminders, dark theme, no accounts or cloud",
+ "ef": [
+  "WeekToDo (manuelernestog/weektodo) is a free open-source (GPL-3.0) weekly planner and to-do list for Windows/macOS/Linux (mobile apps too): Free and Open Source Minimalist Weekly Planner and To Do list App focused on privacy — a minimalist weekly planner focused on privacy: all data stays local, no sign-up, accounts or cloud.",
+  "Features: a weekly grid by day (tasks scheduled for each weekday), a to-do list with priorities/colours, recurring tasks (by weekday/day of month/interval), subtasks and descriptions, reminders/notifications, moving tasks to another day, completed archive, search/filters, dark/light themes, configurable week days and date/time format, multiple UI languages (including Russian), portable mode and local file storage (data folder in settings).",
+  "WeekToDo is free (GPL-3.0), Windows build WeekToDo.Setup.2.2.0.exe (2.2.0, 82.5 MB, Windows 10/11 x64; portable build and mobile apps in releases). Useful for planning by weekday without heavy corporate tools and keeping data local. Needs Windows 10/11 x64 (Electron app — 150–300 MB RAM), admin rights for setup (portable — none); no internet (except download); no built-in sync between devices — use export/import or the data folder; back up the data file; update via releases."
+ ],
+ "eg": [
+  "Download WeekToDo.Setup.2.2.0.exe from GitHub releases (manuelernestog/weektodo), install and launch WeekToDo.",
+  "Open Settings: choose the language (Russian), theme (dark/light), time/date format and week days.",
+  "Create a task in the To-Do list: title, priority/colour, description; add subtasks if needed.",
+  "Schedule the task for a weekday: drag it onto the weekly grid day (or set date/time) — it appears in the grid.",
+  "Set recurrence: open the task → repeat (by weekday/interval) — it appears automatically on the chosen days.",
+  "Enable a reminder (notification) for an important task; verify Windows notifications arrive.",
+  "Mark the task done — it moves to completed/archive; back up the data (export/data folder in settings) and update via releases."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также macOS/Linux, Android/iOS)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "200 МБ (рекомендуется 400 МБ; Electron)",
+  "disk": "300 МБ свободного места",
+  "extra": "Права администратора для установки (или портативно); данные хранятся локально — делайте резервные копии; синхронизации между устройствами нет; интернет не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "200 MB (400 MB recommended; Electron)",
+  "diskEn": "300 MB free space",
+  "extraEn": "Admin rights for setup (or portable); data is local — keep backups; no cross-device sync; no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"676": {
+ "s": "Usque App: неофициальный клиент Cloudflare WARP с нативным интерфейсом — MASQUE-движок на Rust, VPN/SOCKS5/HTTP-прокси, выбор региона выхода, цепочки прокси, правила маршрутизации",
+ "f": [
+  "Usque App (GeorgeXie2333/usque-app) — бесплатное приложение с открытым кодом для Windows/macOS/Linux/Android: «An unofficial client compatible with Cloudflare® WARP® services... with a native Flutter interface and a Rust MASQUE engine. An independent project. Not affiliated with, sponsored by, or endorsed by Cloudflare, Inc.» — неофициальный графический клиент, совместимый с сервисами Cloudflare WARP: интерфейс на Flutter, движок MASQUE (HTTP/3) на Rust с автоматическим откатом на HTTP/2.",
+  "Возможности (по README): производительный MASQUE-движок (пакетный UDP-ввод-вывод, сегментация, увеличенные буферы); системный VPN (TUN), SOCKS5 и HTTP-прокси работают через одно подключение WARP и могут быть включены вместе; выбор региона выхода WARP (страна выхода трафика); цепочка прокси — выход через OpenVPN/WireGuard/Proton VPN/VPN Gate/HTTP/SOCKS5; правила маршрутизации DIRECT/REJECT/PROXY по доменам и CIDR, блокировка рекламы, страновой direct; шифрованный DNS (DoH/DoT); диагностика сети (латентность, потери, графики за 60 секунд); Profiles (сцены) для быстрого переключения настроек; подписки на списки MASQUE-эндпоинтов; защита приватности (системные хранилища учётных данных, без аналитики); трей и горячие клавиши, 21 язык интерфейса, светлая/тёмная темы.",
+  "Usque App бесплатен (открытый код, лицензия в репозитории), Windows-сборка usque-v0.4.1-windows-x64-v2.msi (0.4.1, 26,7 МБ, Windows 10/11 x64; есть сборки для macOS/Linux/Android). Полезен тем, кому нужен удобный GUI для WARP с выбором региона, прокси-режимами и маршрутизацией. Требует Windows 10/11 x64, прав администратора для установки и для TUN-режима (VPN-адаптер); аккаунт Cloudflare не обязателен для базового бесплатного WARP (ключ WARP+/Zero Trust — опционально, по настройкам); интернет обязателен; проект НЕ связан с Cloudflare — используйте на свой риск и с учётом условий сервиса Cloudflare и законодательства вашей страны (обход блокировок может быть ограничен законом, WARP — не инструмент полной анонимности: Cloudflare видит ваш трафик на выходе); выбор региона/цепочки через сторонние VPN-серверы (Proton/VPN Gate) имеет свои условия; при проблемах с TUN проверьте драйвер TUN-адаптера и политики; обновляйтесь через релизы (0.4.x — ранняя версия)."
+ ],
+ "g": [
+  "Скачайте usque-v0.4.1-windows-x64-v2.msi со страницы релизов GitHub (GeorgeXie2333/usque-app) и установите (права администратора); запустите Usque App.",
+  "Пройдите первичную настройку: выберите язык, при необходимости импортируйте подписку/ключ WARP+ или оставьте бесплатный тариф; проверьте регистрацию устройства (без аккаунта Cloudflare — бесплатный WARP).",
+  "Включите подключение (Connect): для системного VPN (TUN) подтвердите установку/разрешение TUN-адаптера; дождитесь статуса Connected.",
+  "Проверьте IP/расположение: откройте сайт проверки IP — адрес должен быть Cloudflare (WARP); при желании включите SOCKS5/HTTP-прокси в настройках (они работают через то же соединение) и укажите прокси в приложениях.",
+  "Настройте регион выхода (WARP exit region): выберите страну выхода по документации docs/WARP_EXIT_REGION; при необходимости добавьте цепочку прокси (OpenVPN/WireGuard/Proton/VPN Gate/HTTP/SOCKS5) — понимая условия сторонних сервисов.",
+  "Правила маршрутизации: добавьте DIRECT/REJECT/PROXY для нужных доменов/CIDR и блокировку рекламы; проверьте диагностику сети (латентность/потери) и сохраните конфигурацию в Profiles.",
+  "Не используйте WARP как «полную анонимность» и соблюдайте закон/условия Cloudflare; при проблемах отключайте TUN и проверяйте прокси-режим; обновляйтесь через релизы (0.4.x — ранняя версия)."
+ ],
+ "es": "Usque App: an unofficial Cloudflare WARP client with a native UI — Rust MASQUE engine, VPN/SOCKS5/HTTP proxy, exit region choice, proxy chains, routing rules",
+ "ef": [
+  "Usque App (GeorgeXie2333/usque-app) is a free open-source app for Windows/macOS/Linux/Android: An unofficial client compatible with Cloudflare® WARP® services... with a native Flutter interface and a Rust MASQUE engine. An independent project. Not affiliated with, sponsored by, or endorsed by Cloudflare, Inc. — a Flutter UI with a Rust MASQUE (HTTP/3) engine and automatic HTTP/2 fallback.",
+  "Features (per README): a high-performance MASQUE engine (batched UDP I/O, segmentation, larger buffers); system VPN (TUN), SOCKS5 and HTTP proxy share one WARP connection and can run together; WARP exit region selection; proxy chaining (OpenVPN/WireGuard/Proton VPN/VPN Gate/HTTP/SOCKS5 exits); DIRECT/REJECT/PROXY rules by domain and CIDR, ad blocking, country-based direct; encrypted DNS (DoH/DoT); network diagnostics (latency, loss, 60-second trends); Profiles (scenes); endpoint subscriptions; privacy (system credential stores, no analytics); tray and hotkeys, 21 UI languages, light/dark themes.",
+  "Usque App is free (open source, licence in repo), Windows build usque-v0.4.1-windows-x64-v2.msi (0.4.1, 26.7 MB, Windows 10/11 x64; macOS/Linux/Android builds exist). Useful for a handy WARP GUI with region choice, proxy modes and routing. Needs Windows 10/11 x64, admin rights for setup and TUN mode; a Cloudflare account is not required for basic free WARP (WARP+/Zero Trust key optional); internet required; NOT affiliated with Cloudflare — use at your own risk under Cloudflare terms and your local law (bypassing blocks may be restricted, WARP is not full anonymity: Cloudflare sees your exit traffic); third-party VPN chains have their own terms; update via releases (0.4.x is early)."
+ ],
+ "eg": [
+  "Download usque-v0.4.1-windows-x64-v2.msi from GitHub releases (GeorgeXie2333/usque-app), install (admin rights) and launch Usque App.",
+  "Complete setup: pick the language, import a WARP+ key/subscription if needed or stay on free WARP; verify device registration (no Cloudflare account needed for free WARP).",
+  "Press Connect: for system VPN (TUN) confirm the TUN adapter install/allowance; wait for Connected.",
+  "Verify your IP/location on an IP-check site — it should be Cloudflare (WARP); optionally enable SOCKS5/HTTP proxy in settings (sharing the WARP connection) and point apps at it.",
+  "Set the WARP exit region: choose the exit country per docs/WARP_EXIT_REGION; optionally add a proxy chain (OpenVPN/WireGuard/Proton/VPN Gate/HTTP/SOCKS5) — respecting third-party terms.",
+  "Routing: add DIRECT/REJECT/PROXY rules for domains/CIDRs and ad blocking; check network diagnostics (latency/loss) and save the setup in Profiles.",
+  "Do not treat WARP as full anonymity and follow the law/Cloudflare terms; on problems disable TUN and test proxy mode; update via releases (0.4.x is early)."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также macOS/Linux/Android)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "150 МБ (рекомендуется 300 МБ)",
+  "disk": "100 МБ свободного места",
+  "extra": "Права администратора для установки и TUN-режима; интернет; проект неофициальный (не связан с Cloudflare) — условия сервиса и закон; WARP+ ключ опционален; версия 0.4.x ранняя",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "150 MB (300 MB recommended)",
+  "diskEn": "100 MB free space",
+  "extraEn": "Admin rights for setup and TUN mode; internet; unofficial project (not affiliated with Cloudflare) — service terms and law; WARP+ key optional; 0.4.x is early"
+ },
+ "shot": {"action": "keep"}
+},
+"677": {
+ "s": "Scarlet: открытый ИИ-видеоредактор — опишите правку словами, сравните с оригиналом и примите/отклоните; превью, субтитры, цвет, экспорт MP4/SRT и передача таймлайна в NLE",
+ "f": [
+  "Scarlet (Forward-Future/scarlet) — бесплатный видеоредактор с открытым кодом для Windows/macOS/Linux: «An open-source AI video editor... Describe the edit, compare each change with the original, and revise one moment at a time» — ИИ-видеоредактор: вы описываете правку словами (вырезать паузы, поменять момент, добавить подпись), Scarlet вносит изменение, показывает его рядом с оригиналом, а вы решаете — принять, отклонить или попросить доработку; затем экспортируете результат.",
+  "Возможности (по README): работа по шагам «описание → сравнение с оригиналом → принять/отклонить/доработать», нативные превью с рендером изменённых участков и кэшированием (FFmpeg-рендер по умолчанию), субтитры/подписи и типографика (стили/пресеты, HTML-графика движения, интро/аутро/переходы/звуковые эффекты — Settings → Styles), цветокоррекция (Sony S-Log, Apple Log, Panasonic V-Log, Canon Log, Nikon N-Log, Fujifilm F-Log, ARRI LogC, DJI D-Log; HLG), поиск визуала (кадры из записей, снимки веб-страниц, поиск изображений в Википедии/Wikimedia Commons, клипы из публичных видео — с проверкой лицензий), контроль громкости, экспорт видео MP4 (Compressed/High/Original quality), субтитров SRT/VTT, а также передача таймлайна/экспорт для другого редактора (NLE handoff) и загрузка на YouTube (Connectors, по умолчанию Private); провайдеры ИИ — Settings → Providers (ключами API или через OpenCode CLI); наборы «skills»/стилей в .scarlet-kit.",
+  "Scarlet бесплатен (открытый код, лицензия в репозитории), Windows-сборка Scarlet-0.1.1675-Windows-x64-Setup.exe (0.1.1675, 252 МБ, Windows 10/11 x64; macOS/Linux тоже). Приложение на Tauri 2 (Rust-оболочка, локальный движок Node+SQLite, FFmpeg, встроенный headless Chrome). Полезен создателям контента, которым нужен быстрый монтаж «словами» и контроль результата. Требует ключи API провайдеров ИИ (или установленный OpenCode CLI) и интернет для ИИ/поиска; 16 ГБ ОЗУ рекомендуется для 4K (8 ГБ минимум для простых проектов); много места на диске под исходники/кэш; права администратора для установки; версия 0.1.x — ранняя (возможны ошибки, часть функций в развитии); проверяйте лицензии найденных изображений/клипов и права на музыку/материалы; загрузка на YouTube — с вашего канала (Private по умолчанию); обновляйтесь через релизы."
+ ],
+ "g": [
+  "Скачайте Scarlet-0.1.1675-Windows-x64-Setup.exe со страницы релизов GitHub (Forward-Future/scarlet) и установите; запустите Scarlet.",
+  "Настройте провайдеров ИИ: Settings → Providers — добавьте API-ключ провайдера (OpenAI/Anthropic/Google/OpenRouter и др. по списку) или включите OpenCode CLI (установите его отдельно и выполните opencode auth login) и обновите список моделей; выберите модель по умолчанию для проектов.",
+  "Создайте проект и импортируйте видеофайл(ы) — дождитесь анализа/индексации; проверьте превью.",
+  "Опишите первую правку в чате (например, «вырежи паузы» или «добавь субтитры по-русски») — Scarlet предложит изменение; воспроизведите его рядом с оригиналом.",
+  "Примите (Keep), отклоните (Reject) или попросите доработку; повторите для следующих моментов — так вы контролируете каждый шаг.",
+  "Настройте виды/стили (Settings → Styles: субтитры, интро/аутро, переходы, цветовые луки) и цветокоррекцию для логов/HLG при необходимости; проверьте громкость («какой момент самый громкий»).",
+  "Экспорт (⋯ → Export): видео MP4 (Compressed/High/Original), субтитры SRT/VTT или таймлайн для NLE; для YouTube подключите канал (Settings → Connectors) и загрузите (по умолчанию Private).",
+  "Проверяйте лицензии найденных материалов; сохраняйте проекты/бэкапы; обновляйтесь через релизы (0.1.x — ранняя версия)."
+ ],
+ "es": "Scarlet: an open-source AI video editor — describe the edit in words, compare with the original, keep/reject; previews, captions, colour, MP4/SRT export and NLE handoff",
+ "ef": [
+  "Scarlet (Forward-Future/scarlet) is a free open-source video editor for Windows/macOS/Linux: An open-source AI video editor... Describe the edit, compare each change with the original, and revise one moment at a time — you describe an edit in words, Scarlet applies it, shows the change against the original, and you keep, reject or ask for a revision; then export.",
+  "Features (per README): step-by-step flow «describe → compare with the original → keep/reject/revise», responsive previews rendering only changed sections with cached footage (FFmpeg by default), captions/typography (styles/presets, HTML motion graphics, intros/outros/stings/transitions/sound effects — Settings → Styles), colour (Sony S-Log, Apple Log, Panasonic V-Log, Canon Log, Nikon N-Log, Fujifilm F-Log, ARRI LogC, DJI D-Log; HLG mapping), finding real visuals (stills from recordings, 8K web page captures, Wikipedia/Wikimedia Commons images, clips in public videos — check licences), loudness checks, export of MP4 video (Compressed/High/Original), captions SRT/WebVTT, NLE handoff for another editor and YouTube upload (Connectors, Private by default); AI providers in Settings → Providers (API keys or the OpenCode CLI); reusable style kits (.scarlet-kit).",
+  "Scarlet is free (open source, licence in repo), Windows build Scarlet-0.1.1675-Windows-x64-Setup.exe (0.1.1675, 252 MB, Windows 10/11 x64; macOS/Linux too). Tauri 2 app (Rust shell, local Node+SQLite engine, FFmpeg, bundled headless Chrome). Useful for creators who want quick edit-by-description with full control. Needs AI provider API keys (or OpenCode CLI) and internet for AI/search; 16 GB RAM recommended for 4K (8 GB minimum for simple projects); lots of disk for sources/cache; admin rights for setup; 0.1.x is early; verify licences of found media and music rights; YouTube upload goes to your channel (Private by default); update via releases."
+ ],
+ "eg": [
+  "Download Scarlet-0.1.1675-Windows-x64-Setup.exe from GitHub releases (Forward-Future/scarlet), install and launch Scarlet.",
+  "Configure AI providers: Settings → Providers — add a provider API key (OpenAI/Anthropic/Google/OpenRouter etc.) or enable OpenCode CLI (install it and run opencode auth login), refresh models; pick a default model for projects.",
+  "Create a project and import video file(s) — wait for analysis/indexing; check the preview.",
+  "Describe the first edit in chat (e.g. «cut the pauses» or «add Russian captions») — Scarlet proposes the change; play it against the original.",
+  "Keep, reject or ask for a revision; repeat for further moments — you control every step.",
+  "Configure styles (Settings → Styles: captions, intros/outros, transitions, colour looks) and colour management for log/HLG footage; check loudness («which moment is loudest»).",
+  "Export (⋯ → Export): MP4 video (Compressed/High/Original), SRT/VTT captions or a timeline for another NLE; for YouTube connect the channel (Settings → Connectors) and upload (Private by default).",
+  "Verify licences of found media; keep project backups; update via releases (0.1.x is early)."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также macOS/Linux)",
+  "bit": "x64",
+  "cpu": "x86-64 (6–8 ядер рекомендуется для 4K; аппаратное кодирование — по GPU)",
+  "ram": "8 ГБ (рекомендуется 16 ГБ для 4K)",
+  "disk": "1 ГБ + исходники и кэш (десятки ГБ для длинных проектов)",
+  "extra": "Ключи API провайдеров ИИ или OpenCode CLI; интернет для ИИ/поиска/YouTube; права администратора для установки; версия 0.1.x ранняя; проверяйте лицензии найденных материалов",
+  "cpuEn": "x86-64 (6–8 cores recommended for 4K; hardware encoding per GPU)",
+  "ramEn": "8 GB (16 GB recommended for 4K)",
+  "diskEn": "1 GB + sources and cache (tens of GB for long projects)",
+  "extraEn": "AI provider API keys or OpenCode CLI; internet for AI/search/YouTube; admin rights for setup; 0.1.x is early; verify licences of found media"
+ },
+ "shot": {"action": "keep"}
+},
+"678": {
+ "s": "Hitchhiker: открытый инструмент тестирования REST API (альтернатива Postman с командной работой) — окружения, скрипты на JS, сравнение ответов, расписание, нагрузочный тест, self-hosted",
+ "f": [
+  "Hitchhiker (brookshi/Hitchhiker) — бесплатный инструмент с открытым кодом для тестирования REST API: «Hitchhiker Api is a Restful Api integrated testing tool that support Schedule, Response comparison, Stress Test, support upload js file to hook request, easy to deploy it in your local server» — интегрированная среда для командной разработки и тестирования REST-API как альтернатива Postman, разворачиваемая на своём сервере (или в Docker/Windows/Linux).",
+  "Возможности (по README): совместная работа над API в команде с автосинхронизацией коллекций, история запросов, несколько окружений и runtime-переменные (удобно для зависимостей между запросами), ассерты (проверки) через UI, мощные скрипты на JavaScript (можно загружать свои JS-библиотеки в проект, читать Excel, криптография и т.п.), параметризация запросов (ManyToMany/OneToOne — один запрос на множество вариантов), расписание и пакетный запуск, сравнение ответов API между окружениями (stage vs prod), обработка ответа перед сравнением, нагрузочный тест (Stress Test), импорт коллекций Postman v1, автоматическое сохранение изменений в локальном кэше, данные — у вас (без облака). Тестируется в Chrome/Firefox. Лицензия: GPL-2.0 с запретом коммерческого использования (по README).",
+  "Hitchhiker бесплатен (GPL-2.0, коммерческое использование запрещено лицензией), Windows-архив Hitchhiker.zip (0.14, 22,6 МБ — сборка приложения для Windows: desktop-клиент/серверный вариант разворачивается по документации; также есть Docker и Linux). Полезен командам, которые хотят self-hosted альтернативу Postman с нагрузочными тестами и сравнением окружений без облачной подписки. ВАЖНО: проект ДАВНО НЕ РАЗВИВАЕТСЯ (последний релиз 0.14, около 2020–2021 гг.) — обновлений безопасности и поддержки нет, новые протоколы (GraphQL/gRPC) не поддерживаются; для командного сервера нужны Node.js/окружение и БД (по документации), desktop-версия работает локально; права администратора не требуются (кроме установки сервиса); интерфейс англоязычный/китайский; для актуальной работы с API сегодня лучше подходят Bruno/Insomnia/Postman/Hoppscotch/Restfox (см. другие карточки), а Hitchhiker — для изучения/наследия; при использовании скачивайте только с официального репозитория и не выставляйте сервер в интернет без защиты."
+ ],
+ "g": [
+  "Скачайте Hitchhiker.zip со страницы релизов GitHub (brookshi/Hitchhiker) и распакуйте; запустите приложение (exe в архиве — по README/структуре сборки; для командного сервера — развёртывание по документации или Docker).",
+  "При первом запуске откройте «try without login»/локальный вход; создайте проект (Workspace) для вашей команды.",
+  "Создайте коллекцию и запрос: укажите метод (GET/POST и др.), URL, параметры/заголовки/тело; нажмите Send и проверьте ответ.",
+  "Настройте окружение (Environment): добавьте base URL и переменные; используйте их в запросах ({{переменная}}) для переключения stage/prod.",
+  "Добавьте проверки (Assert) через UI (статус код, поля JSON) и скрипт (Pre/Post request Script) на JavaScript — выведите/проверьте значения; при необходимости загрузите свою JS-библиотеку.",
+  "Попробуйте расписание/пакетный запуск (Schedule) и нагрузочный тест (Stress Test — число потоков/запросов); сравните ответы между окружениями (Response Compare).",
+  "Импортируйте коллекцию Postman v1 при миграции; учитывайте, что проект не развивается (2020–2021) — для новых задач выбирайте Bruno/Insomnia/Hoppscotch; данные храните на своём сервере (не в интернете без защиты)."
+ ],
+ "es": "Hitchhiker: an open REST API testing tool (a Postman alternative with team collaboration) — environments, JS scripts, response comparison, scheduling, load tests, self-hosted",
+ "ef": [
+  "Hitchhiker (brookshi/Hitchhiker) is a free open-source REST API testing tool: Hitchhiker Api is a Restful Api integrated testing tool that support Schedule, Response comparison, Stress Test, support upload js file to hook request, easy to deploy it in your local server — an integrated environment for team REST API development/testing, a Postman alternative deployed on your own server (or Docker/Windows/Linux).",
+  "Features (per README): team collaboration with auto-sync of collections, request history, multiple environments and runtime variables, UI-based asserts, powerful JavaScript scripts (upload your own JS libs, read Excel, crypto), request parameterisation (ManyToMany/OneToOne), scheduling and batch runs, comparing API responses between environments (stage vs prod), pre-compare response handling, load testing (Stress Test), Postman v1 import, local cache auto-save, your data stays yours. Tested in Chrome/Firefox. Licence: GPL-2.0 with commercial use prohibited (per README).",
+  "Hitchhiker is free (GPL-2.0, commercial use prohibited), Windows archive Hitchhiker.zip (0.14, 22.6 MB — a Windows build: desktop client/server variant per docs; Docker and Linux too). Useful for teams wanting a self-hosted Postman alternative with load tests and environment comparison without cloud subscriptions. IMPORTANT: UNMAINTAINED (last release 0.14, around 2020–2021) — no security updates/support, no GraphQL/gRPC; team server needs Node.js/DB per docs, desktop runs locally; no admin rights (except service install); English/Chinese UI; for current API work prefer Bruno/Insomnia/Postman/Hoppscotch/Restfox; download only from the official repo and do not expose the server unprotected."
+ ],
+ "eg": [
+  "Download Hitchhiker.zip from GitHub releases (brookshi/Hitchhiker) and unpack; start the app (exe per README/build layout; for the team server follow docs or Docker).",
+  "On first launch use «try without login»/local sign-in; create a project (Workspace) for your team.",
+  "Create a collection and request: method (GET/POST etc.), URL, params/headers/body; press Send and check the response.",
+  "Set up an environment: add base URL and variables; use them in requests ({{var}}) to switch stage/prod.",
+  "Add UI asserts (status code, JSON fields) and a JavaScript pre/post-request script; upload your own JS library if needed.",
+  "Try Schedule/batch runs and the Stress Test (threads/requests); compare responses between environments (Response Compare).",
+  "Import Postman v1 collections when migrating; remember the project is unmaintained (2020–2021) — prefer Bruno/Insomnia/Hoppscotch for new work; keep data on your own server (never unprotected in the internet)."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64); также Linux/Docker",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "200 МБ (рекомендуется 512 МБ; нагрузочные тесты — больше)",
+  "disk": "150 МБ свободного места",
+  "extra": "Права администратора не требуются (desktop); для командного сервера — Node.js/БД по документации; проект не развивается с 2020–2021 гг.; Chrome/Firefox; интерфейс англоязычный/китайский; интернет — только для тестируемых API",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "200 MB (512 MB recommended; more for load tests)",
+  "diskEn": "150 MB free space",
+  "extraEn": "No admin rights (desktop); team server needs Node.js/DB per docs; unmaintained since 2020–2021; Chrome/Firefox; English/Chinese UI; internet only for APIs under test"
+ },
+ "shot": {"action": "keep"}
+},
+"679": {
+ "s": "Pi Computer Use: расширение для ИИ-агента Pi, дающее управление рабочим столом Windows — поиск окон/элементов через API спецвозможностей, клики, ввод, ожидание изменений (bridge-exe для Windows)",
+ "f": [
+  "Pi Computer Use (injaneity/pi-computer-use, пакет npm @injaneity/pi-computer-use) — бесплатное расширение с открытым кодом для ИИ-агента Pi: «This is a Pi extension. After installation, Pi agents get tools for: finding open apps and windows; observing what is visible in a window; searching the visible interface for text, buttons, and controls; inspecting parts of the interface in more detail; clicking, typing, scrolling, and pressing UI controls; waiting for UI changes» — оно даёт агенту контролируемый способ управлять настольными программами почти как человек.",
+  "Как работает: после установки расширения (pi install npm:@injaneity/pi-computer-use) агент получает инструменты: find_roots (найти окна/приложения), observe_ui (что видно в окне), search_ui (поиск текста/кнопок/контролов), expand_ui/inspect_ui (детали элементов), act_ui (клик/ввод/скролл/нажатие), read_text, wait_for (ожидание изменений UI). На Windows поддержка использует API специальных возможностей (UI Automation) — без отдельного helper-приложения, как на macOS; в релизе для Windows лежит windows-bridge.exe (991 КБ) — мостовой компонент, который расширение запускает/использует для работы с UI Automation в интерактивной сессии рабочего стола (подробности — в README/документации). Компьютерное управление — не замена API/MCP: применять, когда единственный доступный интерфейс — само приложение на экране.",
+  "Pi Computer Use бесплатен (открытый код, лицензия в репозитории), Windows-файл windows-bridge.exe (0.5.1, 991 КБ, Windows 10/11 x64 — вспомогательный мост; основная установка — через npm/Pi). Это инструмент для разработчиков и пользователей ИИ-агентов Pi, а не самостоятельная программа для обычных пользователей. Требует установленного и настроенного агента Pi (Node.js/npm, pi install), провайдера моделей (API-ключ Pi), интернета для LLM, интерактивной сессии рабочего стола Windows (не сервис/не locked screen); права администратора не требуются (но для окон, запущенных от администратора, потребуется тот же уровень); БЕЗОПАСНОСТЬ: агент получает реальное управление мышью/клавиатурой — работайте в отдельном профиле/ВМ, не запускайте на ПК с важными данными без присмотра, проверяйте действия (особенно в браузере/платёжных формах), не давайте агенту пароли; расширение молодое (0.5.1) — обновляйтесь через релизы и сверяйтесь с документацией (docs/)."
+ ],
+ "g": [
+  "Установите и настройте агента Pi (Node.js, установка Pi, вход/API-ключ провайдера моделей) — убедитесь, что он работает в терминале.",
+  "Установите расширение: pi install npm:@injaneity/pi-computer-use (или по README); запустите Pi и пройдите поток настройки платформы (на Windows — в интерактивной сессии рабочего стола).",
+  "Скачайте windows-bridge.exe со страницы релизов GitHub (injaneity/pi-computer-use) при необходимости ручной установки моста (обычно расширение подскажет путь/само разместит helper — следуйте README/выводу /computer-use).",
+  "Проверьте конфигурацию: в Pi выполните /computer-use — покажет активную настройку и её источник.",
+  "Попросите агента найти окно (например, «найди окно Блокнота и прочитай текст») — агент вызовет find_roots/observe_ui/read_text и вернёт результат.",
+  "Дайте простую задачу с действием (например, «открой Блокнот, напиши Привет и не закрывай») — проверьте, что act_ui/нажатия работают; при необходимости ждите изменения UI (wait_for).",
+  "Используйте только в тестовой/изолированной среде (ВМ/отдельный профиль), следите за действиями агента и не давайте пароли/платёжные данные; изучайте документацию docs/ (tutorials/how-to/reference); обновляйтесь через релизы."
+ ],
+ "es": "Pi Computer Use: a Pi AI agent extension giving Windows desktop control — windows/controls via accessibility APIs, clicks, typing, waiting for UI changes (Windows bridge exe)",
+ "ef": [
+  "Pi Computer Use (injaneity/pi-computer-use, npm @injaneity/pi-computer-use) is a free open-source extension for the Pi AI agent: This is a Pi extension. After installation, Pi agents get tools for: finding open apps and windows; observing what is visible in a window; searching the visible interface for text, buttons, and controls; inspecting parts of the interface in more detail; clicking, typing, scrolling, and pressing UI controls; waiting for UI changes — a controlled way for the agent to operate desktop software like a human.",
+  "How it works: after install (pi install npm:@injaneity/pi-computer-use) the agent gets tools: find_roots (apps/windows), observe_ui (visible UI), search_ui (text/buttons/controls), expand_ui/inspect_ui (details), act_ui (click/type/scroll/press), read_text, wait_for (UI change). On Windows it uses accessibility APIs (UI Automation), with no separate helper app; the Windows release ships windows-bridge.exe (991 KB) — the bridge component the extension uses in an interactive desktop session (details in README/docs). Computer use is not a replacement for API/MCP — use it when the only interface is the app on screen.",
+  "Pi Computer Use is free (open source, licence in repo), Windows file windows-bridge.exe (0.5.1, 991 KB, Windows 10/11 x64 — helper bridge; main install via npm/Pi). It is a tool for developers/Pi agent users, not a standalone end-user app. Needs a configured Pi agent (Node.js/npm, pi install), a model provider (Pi API key), internet for the LLM, an interactive desktop session (not a service/locked screen); no admin rights (same level for elevated windows); SECURITY: the agent really controls mouse/keyboard — work in a separate profile/VM, no unattended use on PCs with important data, review actions, no passwords to the agent; young (0.5.1) — update via releases and follow docs/."
+ ],
+ "eg": [
+  "Install and configure the Pi agent (Node.js, Pi setup, provider API key) — verify it works in a terminal.",
+  "Install the extension: pi install npm:@injaneity/pi-computer-use (or per README); start Pi and complete the platform setup flow (on Windows — in an interactive desktop session).",
+  "Download windows-bridge.exe from GitHub releases (injaneity/pi-computer-use) if a manual bridge setup is needed (the extension usually guides the path — follow README and /computer-use output).",
+  "Check the configuration: run /computer-use inside Pi — it shows the active setup and its source.",
+  "Ask the agent to find a window (e.g. «find the Notepad window and read its text») — it calls find_roots/observe_ui/read_text and returns the result.",
+  "Give an action task (e.g. «open Notepad, type Hello and leave it open») — verify act_ui works; use wait_for for UI changes if needed.",
+  "Use only in a test/isolated environment (VM/separate profile), watch the agent, never share passwords/payment data; read docs/ (tutorials/how-to/reference); update via releases."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64) — интерактивная сессия рабочего стола; также macOS/Linux",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ (мост); агент Pi — отдельно",
+  "disk": "10 МБ (мост)",
+  "extra": "Установленный агент Pi (Node.js/npm, pi install) и ключ провайдера моделей; интернет для LLM; интерактивный рабочий стол; права администратора не требуются; только доверенные задачи/изолированная среда",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB (bridge); Pi agent — separate",
+  "diskEn": "10 MB (bridge)",
+  "extraEn": "Installed Pi agent (Node.js/npm, pi install) and a model provider key; internet for the LLM; an interactive desktop; no admin rights; trusted tasks/isolated environment only"
+ },
+ "shot": {"action": "keep"}
+},
+"680": {
+ "s": "Nvdriver (nvdriver-windows): альфа открытого драйвера NVIDIA WDDM на Rust — исследовательский проект для RTX 5090 (GB202); НЕ для повседневного использования",
+ "f": [
+  "Nvdriver Windows (nvdriver/nvdriver-windows) — экспериментальный проект с открытым кодом: «We are working toward two goals. Neither is achieved yet. 1. Parity... 2. Unlocks...» — открытый драйвер дисплея WDDM (nvdriver_wddm.sys) для видеокарт NVIDIA, написанный на Rust: цель — сначала достичь паритета со штатным драйвером NVIDIA (все функции и та же скорость), а затем разблокировать возможности, которые NVIDIA ограничивает политикой, а не физикой. Проект находится в статусе АЛЬФА (0.3.0, сборка 20.0.16.2511).",
+  "Текущее состояние (по README): драйвер устанавливается (.msi или PowerShell-скрипт) и измерен на NVIDIA GeForce RTX 5090 (GB202, 32 ГБ) в KVM; НЕ ДОСТИГ ПАРИТЕТА: не работают NVENC и NVDEC (видеокодирование/декодирование), создание Vulkan-устройства, часть OpenGL (framebuffer objects), аппаратное декодирование видео через Direct3D, аппаратно-ускоренное планирование GPU (частично), управление питанием в простое; DLSS играм не предлагается; GPU-зависимые нагрузки дают 86–89% кадров штатного драйвера (Cyberpunk 2077 CPU-bound — 1.03x); длительные сессии не проверены; HDMI/DP вывод и другие GPU кроме GB202 не проверены. Пары бенчмарков и открытые проблемы — в README/issues.",
+  "Nvdriver бесплатен (открытый код, лицензия в репозитории), Windows-сборка nvdriver-windows-v0.3.0-win64.msi (0.3.0, 712 КБ — установщик драйвера; также PowerShell-установщик в репозитории). Это ИССЛЕДОВАТЕЛЬСКИЙ ИНСТРУМЕНТ для разработчиков драйверов/энтузиастов, а НЕ рабочий драйвер. ТРЕБУЕТСЯ КРАЙНЯЯ ОСТОРОЖНОСТЬ: только Windows 11 x64 и только NVIDIA RTX 5090 (GB202); включение тестовой подписи драйверов (bcdedit /set testsigning on) и ОТКЛЮЧЕНИЕ Secure Boot в UEFI; права администратора; установка НА НЕОСНОВНУЮ/ТЕСТОВУЮ машину или ВМ с KVM-пробросом GPU — на рабочем ПК можно получить чёрный экран/сброс драйвера/отсутствие вывода на монитор (HDMI/DP не проверены); перед установкой — точка восстановления/снимок ВМ и знание, как вернуть штатный драйвер (DDU/диспетчер устройств); без NVENC/NVDEC не будет аппаратного кодирования/декодирования и части игр/Vulkan; в Windows 11 драйвер не подписан WHQL — только тестовый режим; интернет не требуется (кроме загрузки)."
+ ],
+ "g": [
+  "Оцените риски: драйвер альфа, только RTX 5090 (GB202) и Windows 11 x64; установка — на тестовую машину/ВМ с пробросом GPU; сделайте снимок/точку восстановления и подготовьте способ отката (DDU, диспетчер устройств, восстановление).",
+  "Скачайте nvdriver-windows-v0.3.0-win64.msi со страницы релизов GitHub (nvdriver/nvdriver-windows); прочитайте Quick Install и Known Limitations в README.",
+  "Включите тестовую подпись драйверов: в PowerShell от администратора bcdedit /set testsigning on; при необходимости отключите Secure Boot в UEFI; перезагрузитесь.",
+  "Установите MSI (рекомендуется в README; без WDK) или PowerShell-скрипт tools/install_driver.ps1; подтвердите установку драйвера nvdriver_wddm.sys; перезагрузитесь.",
+  "Проверьте диспетчер устройств и вывод изображения (в ВМ с KVM-пробросом — через виртуальный дисплей/перенаправление; на физическом ПК HDMI/DP не проверены); при чёрном экране/сбое верните штатный драйвер.",
+  "Убедитесь в ограничениях: NVENC/NVDEC, Vulkan, аппаратное декодирование D3D, DLSS — не работают (см. issues); прогоните доступные тесты/бенчмарки, сравните со штатным драйвером.",
+  "Для отката: удалите драйвер nvdriver (Диспетчер устройств/программа установки), установите штатный драйвер NVIDIA, выключите тестовую подпись (bcdedit /set testsigning off) и при необходимости верните Secure Boot; отчёт об ошибках — в issues проекта."
+ ],
+ "es": "Nvdriver (nvdriver-windows): an alpha open-source NVIDIA WDDM driver in Rust — a research project for the RTX 5090 (GB202); NOT for daily use",
+ "ef": [
+  "Nvdriver Windows (nvdriver/nvdriver-windows) is an experimental open-source project: We are working toward two goals. Neither is achieved yet. 1. Parity... 2. Unlocks... — an open WDDM display driver (nvdriver_wddm.sys) for NVIDIA graphics written in Rust: first reach parity with the stock NVIDIA driver (every feature, same speed), then unlock what NVIDIA restricts by policy rather than physics. Status: ALPHA (0.3.0, build 20.0.16.2511).",
+  "Current state (per README): installable (.msi or PowerShell script) and measured on NVIDIA GeForce RTX 5090 (GB202, 32 GB) in KVM; NOT AT PARITY: NVENC/NVDEC fail, Vulkan device creation fails, some OpenGL (FBOs), D3D hardware video decode and HW-scheduled GPU work are missing, idle power management missing; DLSS not offered to games; GPU-bound workloads reach 86–89% of stock frames (Cyberpunk 2077 CPU-bound — 1.03x); long sessions unproven; HDMI/DP output and GPUs other than GB202 unverified. Paired benchmarks and open issues are in README/issues.",
+  "Nvdriver is free (open source, licence in repo), Windows build nvdriver-windows-v0.3.0-win64.msi (0.3.0, 712 KB — driver installer; a PowerShell installer in the repo too). A RESEARCH TOOL for driver developers/enthusiasts, NOT a daily driver. EXTREME CAUTION: Windows 11 x64 and NVIDIA RTX 5090 (GB202) only; test signing on (bcdedit /set testsigning on) and Secure Boot OFF in UEFI; admin rights; install on a non-primary/test machine or KVM GPU-passthrough VM — on a work PC you may get a black screen/driver reset/no monitor output (HDMI/DP unverified); restore point/VM snapshot first and know how to roll back (DDU/Device Manager); no NVENC/NVDEC means no hardware encode/decode and some games/Vulkan broken; not WHQL-signed — test mode only; no internet needed (except download)."
+ ],
+ "eg": [
+  "Assess the risks: alpha driver, RTX 5090 (GB202) and Windows 11 x64 only; install on a test machine/GPU-passthrough VM; snapshot/restore point and a rollback plan (DDU, Device Manager, restore).",
+  "Download nvdriver-windows-v0.3.0-win64.msi from GitHub releases (nvdriver/nvdriver-windows); read Quick Install and Known Limitations in the README.",
+  "Enable test signing: in an elevated PowerShell run bcdedit /set testsigning on; disable Secure Boot in UEFI if needed; reboot.",
+  "Install the MSI (recommended by README; no WDK) or the tools/install_driver.ps1 script; confirm nvdriver_wddm.sys install; reboot.",
+  "Check Device Manager and display output (in a KVM VM via virtual display/redirection; physical HDMI/DP is unverified); on a black screen/reset roll back to the stock driver.",
+  "Confirm limitations: NVENC/NVDEC, Vulkan, D3D hardware decode, DLSS do not work (see issues); run available tests/benchmarks and compare to stock.",
+  "To roll back: uninstall nvdriver (Device Manager/setup), install the stock NVIDIA driver, turn test signing off (bcdedit /set testsigning off) and restore Secure Boot; report bugs in issues."
+ ],
+ "spec": {
+  "os": "Windows 11 x64 (только); NVIDIA GeForce RTX 5090 (GB202) — другие GPU не проверены",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ (драйвер)",
+  "disk": "10 МБ свободного места",
+  "extra": "Права администратора; тестовая подпись драйверов (testsigning on) и Secure Boot OFF; статус АЛЬФА — нет NVENC/NVDEC, Vulkan, аппаратного декодирования, DLSS; тестовая машина/ВМ с KVM-пробросом GPU; точка восстановления и план отката; не для повседневной работы",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB (driver)",
+  "diskEn": "10 MB free space",
+  "extraEn": "Admin rights; test signing on and Secure Boot OFF; ALPHA — no NVENC/NVDEC, Vulkan, hardware decode, DLSS; test machine/KVM GPU-passthrough VM; restore point and rollback plan; not for daily use"
+ },
+ "shot": {"action": "keep"}
+},
+"681": {
+ "s": "RunJS: JavaScript-песочница для рабочего стола — Node.js и браузерные API, TypeScript, установка npm-пакетов, консоль и подсказки кода",
+ "f": [
+  "RunJS (lukehaas/RunJS) — бесплатная песочница JavaScript с открытым кодом (MIT) для Windows/macOS/Linux: «RunJS is a JavaScript playground...» — настольный редактор для быстрых экспериментов с JavaScript и TypeScript: код выполняется сразу, показывает результат/ошибки, поддерживает и Node.js API, и браузерные API (DOM/Canvas — по версии) в одном окне.",
+  "Возможности: мгновенный запуск кода (результат в панели вывода/консоли), подсказки и автодополнение кода (IntelliSense), установка npm-пакетов прямо из редактора (импорт и автозагрузка пакетов — по настройкам), поддержка TypeScript (типы/проверка — по версии), консоль/логи, работа с несколькими вкладками/файлами, темы оформления, а также возможность выбрать окружение (Node/браузерные глобалы) для экспериментов с библиотеками и API; удобно для проверки сниппетов, прототипирования функций, изучения JS/TS.",
+  "RunJS бесплатен (MIT), Windows-сборка RunJS-Setup-4.1.0.exe (4.1.0, 126 МБ, Windows 10/11 x64 — Electron). Полезен разработчикам и учащимся: быстрая проверка кода без создания проекта, отладка регулярных выражений/алгоритмов, эксперименты с npm-пакетами. Требует Windows 10/11 x64, прав администратора для установки (или портативная версия в релизах), интернет — для установки npm-пакетов и обновлений (основная работа — офлайн); ИСПОЛНЯЕТ КОД НА ВАШЕМ ПК — не запускайте непроверенные скрипты из интернета (код имеет доступ к файловой системе/сети через Node API); данные/скрипты хранятся локально; интерфейс англоязычный."
+ ],
+ "g": [
+  "Скачайте RunJS-Setup-4.1.0.exe со страницы релизов GitHub (lukehaas/RunJS) и установите; запустите RunJS.",
+  "Введите простой код: console.log('Привет'); или 1 + 2 — нажмите Run (или горячую клавишу запуска) — результат появится в панели вывода/консоли.",
+  "Проверьте автодополнение: начните печатать console. — должны появиться подсказки методов (IntelliSense).",
+  "Установите npm-пакет: добавьте импорт пакета (например, lodash) — RunJS предложит установить его (нужен интернет) и подгрузит; проверьте работу.",
+  "Попробуйте TypeScript: добавьте типы в код — проверьте подсказки/ошибки типов и выполнение.",
+  "Попробуйте браузерные API (по поддерживаемому набору — DOM/Canvas/таймеры): например, создайте элемент/нарисуйте что-то в canvas (смотрите примеры в README).",
+  "Организуйте работу: вкладки/файлы для разных экспериментов, темы; не запускайте чужой непроверенный код (доступ к файлам/сети); обновляйтесь через релизы."
+ ],
+ "es": "RunJS: a desktop JavaScript playground — Node.js and browser APIs, TypeScript, npm packages, console and code completion",
+ "ef": [
+  "RunJS (lukehaas/RunJS) is a free open-source (MIT) JavaScript playground for Windows/macOS/Linux: a desktop editor for quick JavaScript and TypeScript experiments: code runs instantly, shows results/errors, supports both Node.js and browser APIs in one window.",
+  "Features: instant run (output/console panel), code completion and suggestions (IntelliSense), installing npm packages right from the editor, TypeScript support (types/checking per version), console/logs, multiple tabs/files, themes, and choosing the environment (Node/browser globals per version) for library experiments; handy for snippet checks, function prototyping, learning JS/TS.",
+  "RunJS is free (MIT), Windows build RunJS-Setup-4.1.0.exe (4.1.0, 126 MB, Windows 10/11 x64 — Electron). Useful for developers and learners: quick code checks without a project, regex/algorithm debugging, npm experiments. Needs Windows 10/11 x64, admin rights for setup (portable build in releases), internet for npm installs/updates (offline for main work); IT RUNS CODE ON YOUR PC — never run untrusted scripts from the internet (Node API gives file/network access); scripts are stored locally; English UI."
+ ],
+ "eg": [
+  "Download RunJS-Setup-4.1.0.exe from GitHub releases (lukehaas/RunJS), install and launch RunJS.",
+  "Type simple code: console.log('Hello'); or 1 + 2 — press Run (or the run hotkey); the result appears in the output/console panel.",
+  "Check completion: type console. — suggestions (IntelliSense) should appear.",
+  "Install an npm package: add an import (e.g. lodash) — RunJS offers to install it (internet needed) and loads it; test.",
+  "Try TypeScript: add type annotations — check type hints/errors and execution.",
+  "Try browser APIs (per supported set — DOM/Canvas/timers): e.g. create an element or draw on canvas (see README examples).",
+  "Organise with tabs/files and themes; never run untrusted code (file/network access); update via releases."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также macOS/Linux)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "300 МБ (рекомендуется 512 МБ; Electron)",
+  "disk": "400 МБ свободного места + npm-пакеты",
+  "extra": "Права администратора для установки (или портативно); интернет для установки npm-пакетов/обновлений; код выполняется на вашем ПК — не запускайте непроверенные скрипты; интерфейс англоязычный",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "300 MB (512 MB recommended; Electron)",
+  "diskEn": "400 MB free space + npm packages",
+  "extraEn": "Admin rights for setup (or portable); internet for npm installs/updates; code runs on your PC — no untrusted scripts; English UI"
+ },
+ "shot": {"action": "keep"}
+},
+"682": {
+ "s": "PersistentWindows: запоминает позиции окон и восстанавливает их после перезагрузки, смены мониторов и RDP-сессии — лёгкая утилита для трея",
+ "f": [
+  "PersistentWindows (kangyu-california/PersistentWindows) — бесплатная утилита с открытым кодом (MIT) для Windows: она запоминает расположение, размер, состояние (свёрнуто/развёрнуто) и монитор окон приложений и восстанавливает их после перезапуска проводника, выхода из сна, переподключения RDP, смены конфигурации мониторов (док-станция/проектор) и перезагрузки Windows — избавляя от ручного перетаскивания окон каждый раз.",
+  "Возможности: фоновое отслеживание окон и сохранение «снимков» их позиций (по процессу/заголовку), автоматическое восстановление при событиях (перезагрузка, смена разрешения/мониторов, RDP reconnect, выход из сна), горячие клавиши/меню в трее (ручное сохранение/восстановление, «Restore Windows»), настройки (в т.ч. через реестр/аргументы командной строки — фильтры процессов, задержки восстановления), работа с несколькими мониторами и удалённым рабочим столом; в релизах есть облегчённый вариант «Strip» (без лишнего — см. README).",
+  "PersistentWindows бесплатна (MIT), Windows-архив PersistentWindowsStrip5.77.zip (5.77, 407 КБ, Windows 10/11 x64 — один Portable exe, распаковать и запустить). Полезно пользователям с несколькими мониторами/док-станциями и RDP, а также всем, кто не любит заново раскладывать окна после перезагрузки. Требует Windows 10/11 x64, прав администратора для надёжного управления окнами других процессов (рекомендуется запуск от администратора или задача с повышением прав); может конфликтовать с приложениями, которые сами управляют позицией (некоторые игры/медиаплееры) — добавляйте исключения; при неудачных позициях (окна «уезжают» за экран) используйте «Restore/Reset» в трее и учтите, что после смены набора мониторов позиции пересчитываются; антивирус может предупредить (перемещение чужих окон — легитимная функция утилиты); автозапуск настройте через Планировщик заданий/Параметры (по README); интернет не требуется."
+ ],
+ "g": [
+  "Скачайте PersistentWindowsStrip5.77.zip со страницы релизов GitHub (kangyu-california/PersistentWindows) и распакуйте в постоянную папку (например, C:\\Tools\\PersistentWindows); запустите PersistentWindows.exe от имени администратора.",
+  "Разложите окна нужных программ так, как вам удобно (на нужных мониторах), подождите несколько секунд — утилита сохранит позиции (значок в трее).",
+  "Откройте меню в трее: проверьте пункты сохранения/восстановления (Save/ Restore Windows), посмотрите сохранённые окна (список процессов).",
+  "Перезагрузитесь или переподключитесь по RDP/смените мониторы — окна должны восстановиться автоматически; при необходимости нажмите «Restore» вручную.",
+  "Настройте автозапуск с правами администратора (Планировщик заданий или параметры — по README) и, при желании, исключения для проблемных приложений.",
+  "Если окно оказалось за пределами экрана/мешает — используйте сброс/удаление записи в трее; при частых конфликтах отключите утилиту для конкретного приложения.",
+  "Обновляйтесь через релизы; утилита портативна (без установки) — удалите папку и автозапуск для деинсталляции; интернет не нужен."
+ ],
+ "es": "PersistentWindows: remembers window positions and restores them after reboot, monitor changes and RDP sessions — a light tray utility",
+ "ef": [
+  "PersistentWindows (kangyu-california/PersistentWindows) is a free open-source (MIT) Windows utility: it remembers window position, size, state (minimised/maximised) and monitor of applications and restores them after an Explorer restart, sleep, RDP reconnect, monitor configuration change (dock/projector) and Windows reboot — saving you from dragging windows again every time.",
+  "Features: background tracking of windows and saving position snapshots (per process/title), automatic restore on events (reboot, resolution/monitor change, RDP reconnect, wake from sleep), tray menu/hotkeys (manual save/restore), settings (registry/CLI arguments — process filters, restore delays), multi-monitor and Remote Desktop support; releases include a lean «Strip» build (see README).",
+  "PersistentWindows is free (MIT), Windows archive PersistentWindowsStrip5.77.zip (5.77, 407 KB, Windows 10/11 x64 — one portable exe, unpack and run). Useful with multiple monitors/docks and RDP, and for anyone tired of re-arranging windows after reboot. Needs Windows 10/11 x64, admin rights for reliable control of other processes' windows; may conflict with self-positioning apps (some games/players) — add exclusions; on bad positions (off-screen windows) use Restore/Reset in the tray and note positions re-map after monitor changes; antivirus may warn (moving windows is the legit feature); set autostart via Task Scheduler/Settings per README; no internet needed."
+ ],
+ "eg": [
+  "Download PersistentWindowsStrip5.77.zip from GitHub releases (kangyu-california/PersistentWindows), unpack to a permanent folder (e.g. C:\\Tools\\PersistentWindows); run PersistentWindows.exe as administrator.",
+  "Arrange your app windows as you like (on the right monitors), wait a few seconds — positions are saved (tray icon).",
+  "Open the tray menu: check Save/Restore Windows and the list of saved windows (processes).",
+  "Reboot or reconnect RDP/change monitors — windows should restore automatically; otherwise press Restore manually.",
+  "Set up autostart with admin rights (Task Scheduler or settings per README) and optional exclusions for problematic apps.",
+  "If a window lands off-screen/gets in the way — reset/remove the record in the tray; disable the tool for that app on conflicts.",
+  "Update via releases; the tool is portable — delete the folder and autostart to uninstall; no internet needed."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "20 МБ",
+  "disk": "5 МБ свободного места",
+  "extra": "Права администратора (управление окнами других процессов); портативно; возможны конфликты с приложениями, сами управляющими позицией (исключения); автозапуск — по README; интернет не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "20 MB",
+  "diskEn": "5 MB free space",
+  "extraEn": "Admin rights (control other processes' windows); portable; conflicts possible with self-positioning apps (exclusions); autostart per README; no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"683": {
+ "s": "Tiling Shell (tilingshell): расширение GNOME Shell для Linux — тайлинг окон с подсказками раскладки; для Windows НЕ подходит (аналог — FancyZones/PowerToys)",
+ "f": [
+  "Tiling Shell (domferr/tilingshell) — бесплатное расширение с открытым кодом (GPL-3.0) для оболочки GNOME Shell (Linux): «Tiling Shell is a modern and customizable tiling system for GNOME Shell...» — это система тайлинга окон: вы перетаскиваете окно к краю/в зону, и оно занимает заданную область экрана (аналог FancyZones из PowerToys на Windows, но для GNOME).",
+  "ВНИМАНИЕ: это НЕ программа для Windows! В карточке указан архив GNOME.42-44.tilingshell@ferrarodomenico.com.zip (18.0, 213 КБ) — это пакет-расширение для GNOME Shell 42–44 (Linux: Ubuntu/Fedora/Debian с GNOME). Установить его на Windows нельзя и оно не запускается на Windows; карточка оказалась в базе ошибочно/по ошибке категории. Возможности расширения: настраиваемые раскладки тайлинга (сетки/зоны, свои раскладки), подсказки-оверлей при перетаскивании окна (предпросмотр зоны), поддержка нескольких мониторов и рабочих столов, привязка окон к зонам/раскладке, настройки в GNOME Extensions/Preferences (горячие клавиши, отступы, анимации), совместимость с GNOME 42–44 (для новых версий GNOME смотрите релизы/egо-extension).",
+  "Tiling Shell бесплатен (GPL-3.0). Кому полезно: пользователям Linux с GNOME — удобная и красивая система тайлинга окон. Пользователям Windows: используйте FancyZones (Microsoft PowerToys — раскладки окон по зонам), GlazeWM/komorebi (тайлинг-менеджеры), Windows Snap (Win+стрелки)/Snap Layouts (Win 11) — это штатные и доступные аналоги. Требования для Linux-установки: GNOME Shell 42–44 (архив именно для этих версий), установка через GNOME Extensions (extensions.gnome.org) или вручную: распаковать zip в ~/.local/share/gnome-shell/extensions/tilingshell@ferrarodomenico.com, затем включить расширение (gnome-extensions enable / Extension Manager) и перезапустить GNOME Shell (Alt+F2 → r в X11 или выход/вход); Wayland поддерживается в пределах GNOME; права администратора не требуются; интернет не требуется; обновляйтесь через релизы/egо-extension."
+ ],
+ "g": [
+  "Определите ОС: если у вас Windows — это расширение вам НЕ подойдёт (оно для Linux/GNOME) — установите Microsoft PowerToys и включите FancyZones (или GlazeWM/штатный Snap в Windows 11).",
+  "Для Linux с GNOME Shell 42–44: скачайте GNOME.42-44.tilingshell@ferrarodomenico.com.zip со страницы релизов GitHub (domferr/tilingshell) — либо установите с extensions.gnome.org (кнопка Install).",
+  "Ручная установка: распакуйте архив в ~/.local/share/gnome-shell/extensions/tilingshell@ferrarodomenico.com (папка с extension.js/metadata.json); перезапустите GNOME Shell (X11: Alt+F2 → r; Wayland/Ubuntu: выйдите и войдите).",
+  "Включите расширение: gnome-extensions enable tilingshell@ferrarodomenico.com (или через приложение Extension Manager/Расширения).",
+  "Настройте раскладку: откройте настройки расширения → Layouts — выберите/создайте сетку зон (например, 2x2 или свою), включите подсказки при перетаскивании.",
+  "Проверьте работу: потяните окно за заголовок к зоне — появится оверлей с подсветкой; отпустите — окно займёт зону; проверьте на нескольких мониторах/рабочих столах.",
+  "Настройте горячие клавиши/отступы/анимации по вкусу; на других версиях GNOME проверьте совместимость в релизах/egо-extension; для Windows используйте аналоги (FancyZones и др.)."
+ ],
+ "es": "Tiling Shell (tilingshell): a GNOME Shell extension for Linux — window tiling with layout hints; NOT for Windows (use FancyZones/PowerToys instead)",
+ "ef": [
+  "Tiling Shell (domferr/tilingshell) is a free open-source (GPL-3.0) extension for the GNOME Shell (Linux): Tiling Shell is a modern and customizable tiling system for GNOME Shell — you drag a window to an edge/zone and it fills the area (like FancyZones in PowerToys on Windows, but for GNOME).",
+  "NOTE: this is NOT a Windows program! The card lists GNOME.42-44.tilingshell@ferrarodomenico.com.zip (18.0, 213 KB) — a GNOME Shell 42–44 extension package (Linux: Ubuntu/Fedora/Debian with GNOME). It cannot be installed or run on Windows; the entry ended up in the base by mistake/mis-categorisation. Extension features: configurable tiling layouts (grids/zones, custom layouts), layout hint overlay when dragging windows, multi-monitor and workspaces support, snapping windows to zones, settings in GNOME Extensions/Preferences (hotkeys, gaps, animations), GNOME 42–44 compatibility (check releases for newer GNOME).",
+  "Tiling Shell is free (GPL-3.0). Useful for Linux/GNOME users wanting a nice tiling system. Windows users: use FancyZones (Microsoft PowerToys), GlazeWM/komorebi, or built-in Snap (Win+arrows)/Snap Layouts (Win 11). Linux requirements: GNOME Shell 42–44 (this archive is for those versions), install from extensions.gnome.org or manually: unpack the zip into ~/.local/share/gnome-shell/extensions/tilingshell@ferrarodomenico.com, enable it (gnome-extensions enable/Extension Manager) and restart GNOME Shell (X11: Alt+F2 → r; Wayland: log out/in); no admin rights; no internet needed; update via releases."
+ ],
+ "eg": [
+  "Check your OS: on Windows this extension is NOT for you (Linux/GNOME only) — install Microsoft PowerToys and enable FancyZones (or GlazeWM/Windows 11 Snap).",
+  "For Linux with GNOME Shell 42–44: download GNOME.42-44.tilingshell@ferrarodomenico.com.zip from GitHub releases (domferr/tilingshell) — or install from extensions.gnome.org (Install button).",
+  "Manual install: unpack the archive into ~/.local/share/gnome-shell/extensions/tilingshell@ferrarodomenico.com (folder with extension.js/metadata.json); restart GNOME Shell (X11: Alt+F2 → r; Wayland/Ubuntu: log out and back in).",
+  "Enable: gnome-extensions enable tilingshell@ferrarodomenico.com (or via Extension Manager/Extensions app).",
+  "Configure layout: open extension settings → Layouts — pick/create a zone grid (e.g. 2x2 or custom), enable drag hints.",
+  "Test: drag a window by its title bar to a zone — the overlay highlights it; release — the window fills the zone; check multi-monitor/workspaces.",
+  "Tune hotkeys/gaps/animations; check compatibility for other GNOME versions in releases/extensions.gnome.org; use Windows alternatives (FancyZones etc.) on Windows."
+ ],
+ "spec": {
+  "os": "Linux с GNOME Shell 42–44 (Ubuntu/Fedora/Debian GNOME); НЕ Windows",
+  "bit": "Любая (расширение GNOME Shell, JavaScript)",
+  "cpu": "Любой",
+  "ram": "Нет (расширение оболочки)",
+  "disk": "1 МБ",
+  "extra": "Только Linux/GNOME Shell 42–44 (этот архив); на Windows НЕ работает — аналоги: PowerToys FancyZones, GlazeWM, Snap (Win 11); права администратора не требуются; интернет не требуется",
+  "cpuEn": "Any",
+  "ramEn": "None (shell extension)",
+  "diskEn": "1 MB",
+  "extraEn": "Linux/GNOME Shell 42–44 only (this archive); does NOT work on Windows — alternatives: PowerToys FancyZones, GlazeWM, Snap (Win 11); no admin rights; no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"684": {
+ "s": "C Cleaner Plus: очистка диска с китайским интерфейсом — поиск больших и дублирующихся файлов, чистка кэшей/логов/реестра, принудительное удаление программ, правила и отчёты",
+ "f": [
+  "C Cleaner Plus (Kiowx/c_cleaner_plus) — бесплатный инструмент с открытым кодом (Python + PySide6 + Fluent Widgets) для Windows: утилита полной очистки Windows — обычная чистка (временные файлы, системные логи, кэш миниатюр, кэш браузеров, кэши пакетных менеджеров), сканирование больших файлов, «больше чисток» (дубликаты, пустые папки, недействительные ярлыки, скан реестра удаления, чистка контекстного меню), принудительное удаление приложений, задачи по расписанию и «магазин правил» с импортом удалённых пакетов правил; есть кнопка «одной кнопкой» (One-click check) для экспресс-проверки кэшей/старых загрузок/папок программ.",
+  "Возможности (по README): графический интерфейс на PySide6/Fluent с повышением прав администратора, светлая/тёмная темы, настраиваемая боковая панель; предпросмотр перед очисткой (опционально), чек-листы с выбором элементов, удаление в корзину и безвозвратное, история очисток и экспорт отчёта; «силовая» деинсталляция (файлы, реестр, службы, задачи) со встроенной защитой от высокого риска; «Оценка» (One-click check) с рекомендательными карточками (объём/источник/влияние), с ограничением до 200 000 файлов/500 000 записей; сведения/сводка использования диска (память по категориям).",
+  "C Cleaner Plus бесплатен (открытый код, лицензия в репозитории), Windows-сборка c_cleaner_plus-v0.8.5-windows-x64-setup.exe (0.8.5, 27,8 МБ, Windows 10/11 x64). Полезен тем, кто хочет «всё в одном» для чистки диска (включая большие/дублирующиеся файлы и деинсталляцию) по-китайски простым интерфейсом. Требует Windows 10/11 x64, прав администратора (очистка системных папок); ИНТЕРФЕЙС ПРЕИМУЩЕСТВЕННО КИТАЙСКИЙ (ориентируйтесь на иконки/подсказки/README); версия 0.8.x молодая — возможны ошибки; ПЕРЕД ОЧИСТКОЙ: сделайте точку восстановления, проверяйте элементы (особенно «дубликаты», «большие файлы», «реестр удаления», «контекстное меню») — удаление важных файлов/ключей может сломать программы; временные файлы по умолчанию оставляют последние 7 дней; не используйте «силовую» деинсталляцию для драйверов/системных компонентов; интернет не требуется (кроме обновлений/импорта правил)."
+ ],
+ "g": [
+  "Сделайте точку восстановления Windows; скачайте c_cleaner_plus-v0.8.5-windows-x64-setup.exe со страницы релизов GitHub (Kiowx/c_cleaner_plus) и установите (при запуске запросит права администратора).",
+  "Откройте обычную очистку (первая вкладка/раздел): нажмите сканирование — посмотрите категории (temp, логи, кэш миниатюр/браузеров, кэши пакетных менеджеров) и их объём.",
+  "Проверьте список найденного (при желании включите предпросмотр перед очисткой в настройках), снимите галочки с того, что удалять не хотите, и выполните очистку (в корзину или безвозвратно — по выбору).",
+  "Большие файлы: укажите диск/папку и минимальный размер — отсканируйте, отсортируйте по размеру и удалите только заведомо ненужное (например, старые ISO/инсталляторы).",
+  "Дополнительные чистки: найдите дубликаты (проверяйте совпадения по содержимому, не удаляйте единственные копии), пустые папки, недействительные ярлыки, ненужные пункты контекстного меню/реестра удаления — выборочно.",
+  "Принудительное удаление: для ненужной программы используйте стандартную или «силовую» деинсталляцию (с осторожностью, не для системных компонентов/драйверов); после стандартной — просканируйте остатки.",
+  "Изучите отчёт/историю очистки (экспорт); настройте тему/язык (если доступно) и задачи по расписанию (по версии); при сбоях откатите точку восстановления; обновляйтесь через релизы."
+ ],
+ "es": "C Cleaner Plus: a disk cleaner with a Chinese UI — big/duplicate file search, cache/log/registry cleanup, force uninstall, rules and reports",
+ "ef": [
+  "C Cleaner Plus (Kiowx/c_cleaner_plus) is a free open-source tool (Python + PySide6 + Fluent Widgets) for Windows: a full Windows cleaner: regular cleanup (temp files, system logs, thumbnail cache, browser caches, package manager caches), big file scanning, more cleanups (duplicates, empty folders, invalid shortcuts, uninstall registry scan, context menu cleanup), force app uninstall, scheduled tasks and a rules store with remote rules import; plus a One-click check for quick cache/old downloads/app folders review.",
+  "Features (per README): PySide6/Fluent GUI with admin elevation, light/dark themes, custom sidebar; optional preview before cleaning, checklists with item selection, delete to Recycle Bin or permanently, cleaning history and report export; force uninstall (files, registry, services, tasks) with high-risk guards; usage cards with size/source/impact, scan limits of 200,000 files/500,000 entries; disk usage summary.",
+  "C Cleaner Plus is free (open source, licence in repo), Windows build c_cleaner_plus-v0.8.5-windows-x64-setup.exe (0.8.5, 27.8 MB, Windows 10/11 x64). Useful as an all-in-one disk cleaner (big/duplicate files, uninstall). Needs Windows 10/11 x64, admin rights; UI MOSTLY CHINESE (rely on icons/README); 0.8.x is young; BEFORE CLEANING: make a restore point, review items (duplicates, big files, uninstall registry, context menu) — deleting important files/keys can break apps; temp files keep the last 7 days by default; do not force-uninstall drivers/system components; no internet (except updates/rules import)."
+ ],
+ "eg": [
+  "Create a Windows restore point; download c_cleaner_plus-v0.8.5-windows-x64-setup.exe from GitHub releases (Kiowx/c_cleaner_plus) and install (it requests admin rights).",
+  "Open regular cleanup (first section): press scan — review categories (temp, logs, thumbnail/browser caches, package manager caches) and sizes.",
+  "Review found items (enable preview before cleaning in settings if desired), untick what you want to keep and clean (Recycle Bin or permanent).",
+  "Big files: pick a drive/folder and minimum size — scan, sort by size and delete only what is definitely unnecessary (old ISOs/installers).",
+  "More cleanups: find duplicates (verify by content, never delete the only copy), empty folders, invalid shortcuts, unwanted context menu/uninstall registry entries — selectively.",
+  "Force uninstall: use standard or force uninstall for an unwanted app (carefully, not for system components/drivers); scan leftovers after a standard uninstall.",
+  "Review the report/history (export); set theme/language if available and scheduled tasks per version; on problems roll back the restore point; update via releases."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "200 МБ (рекомендуется 512 МБ; PySide6)",
+  "disk": "150 МБ свободного места",
+  "extra": "Права администратора; интерфейс преимущественно китайский; точка восстановления перед чисткой; проверяйте элементы перед удалением; версия 0.8.x молодая; интернет не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "200 MB (512 MB recommended; PySide6)",
+  "diskEn": "150 MB free space",
+  "extraEn": "Admin rights; UI mostly Chinese; restore point before cleaning; review items before deleting; 0.8.x is young; no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"685": {
+ "s": "Kanri: офлайн-канбан-доска для рабочего стола — колонки и карточки, теги, сроки, локальное хранение данных (Tauri, без облака)",
+ "f": [
+  "Kanri (kanriapp/kanri) — бесплатное приложение с открытым кодом (MIT) для Windows/macOS/Linux: «Kanri — A simple, offline Kanban board application» — офлайн-канбан-доска для личных задач и небольших команд: колонки (To do/In progress/Done и свои), карточки, теги, сроки; все данные хранятся локально (SQLite), без аккаунтов и облака.",
+  "Возможности: несколько досок (boards), колонки с настройкой названий/цветов, карточки с описанием/чек-листами/тегами/датами, drag-and-drop карточек между колонками, фильтры/поиск, тёмная/светлая темы, настройки внешнего вида; приложение на Tauri (Rust + WebView2) — лёгкое и быстрое; данные — в локальной базе (папка данных — по README/настройкам), резервная копия — копированием файла БД; интерфейс англоязычный с локализациями (включая русский — по версии/настройкам).",
+  "Kanri бесплатен (MIT), Windows-сборка kanri_0.8.2_x64-setup.exe (0.8.2, 2,99 МБ, Windows 10/11 x64). Полезен тем, кто хочет простую канбан-доску «для себя» без веб-сервисов и подписок (альтернатива Trello в офлайне). Требует Windows 10/11 x64, прав администратора для установки (или портативной версии из релизов), WebView2 (есть в Windows 10/11); синхронизации между устройствами нет (данные локальны — для переноса копируйте БД/экспорт, по README); делайте бэкапы файла базы; проект молодой (0.8.2; приложение ранее было в бете/на паузе — проверяйте релизы); интернет не требуется."
+ ],
+ "g": [
+  "Скачайте kanri_0.8.2_x64-setup.exe со страницы релизов GitHub (kanriapp/kanri) и установите; запустите Kanri.",
+  "Создайте доску (Board): задайте название; добавьте нужные колонки (например, To do / In progress / Done) и при желании переименуйте/перекрасьте их.",
+  "Создайте карточку: название, описание, теги, срок; добавьте чек-лист и отметьте пункты (по версии).",
+  "Перетащите карточку между колонками (drag-and-drop) — проверьте смену статуса; добавьте несколько карточек и попробуйте поиск/фильтр.",
+  "Создайте вторую доску для другого проекта и переключайтесь между ними; настройте тему (тёмная/светлая) и язык интерфейса (если доступен русский).",
+  "Найдите папку данных (SQLite-база — по README/настройкам) и сделайте резервную копию файла — синхронизации нет, данные только локально.",
+  "Обновляйтесь через релизы; проверяйте, что данные открываются после обновления (сначала бэкап); интернет не нужен."
+ ],
+ "es": "Kanri: an offline Kanban board for the desktop — columns and cards, tags, due dates, local data storage (Tauri, no cloud)",
+ "ef": [
+  "Kanri (kanriapp/kanri) is a free open-source (MIT) app for Windows/macOS/Linux: Kanri — A simple, offline Kanban board application — a personal Kanban board: columns (To do/In progress/Done and custom), cards, tags, due dates; all data is local (SQLite), no accounts or cloud.",
+  "Features: multiple boards, columns with custom names/colours, cards with description/checklists/tags/dates, drag-and-drop cards between columns, filters/search, dark/light themes, appearance settings; a Tauri app (Rust + WebView2) — light and fast; data in a local database (data folder per README/settings), backup by copying the DB file; UI in English with localisations (including Russian per version/settings).",
+  "Kanri is free (MIT), Windows build kanri_0.8.2_x64-setup.exe (0.8.2, 2.99 MB, Windows 10/11 x64). Useful for a simple personal Kanban without web services (an offline Trello alternative). Needs Windows 10/11 x64, admin rights for setup (or portable build), WebView2 (in Windows 10/11); no sync between devices (local data — copy the DB/export per README); back up the DB file; young project (0.8.2; check releases); no internet needed."
+ ],
+ "eg": [
+  "Download kanri_0.8.2_x64-setup.exe from GitHub releases (kanriapp/kanri), install and launch Kanri.",
+  "Create a board: name it; add columns (e.g. To do / In progress / Done) and rename/recolour if needed.",
+  "Create a card: title, description, tags, due date; add a checklist and tick items (per version).",
+  "Drag a card between columns — verify status change; add several cards and try search/filter.",
+  "Create a second board for another project and switch between them; set theme (dark/light) and UI language (if Russian is available).",
+  "Find the data folder (SQLite DB per README/settings) and back up the file — no sync, data is local only.",
+  "Update via releases; make sure data opens after an update (backup first); no internet needed."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также macOS/Linux)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "100 МБ (рекомендуется 200 МБ)",
+  "disk": "40 МБ свободного места",
+  "extra": "Права администратора для установки (или портативно); WebView2 (есть в Windows 10/11); данные локальны (SQLite) — делайте резервные копии; синхронизации нет; версия 0.8.2 молодая; интернет не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "100 MB (200 MB recommended)",
+  "diskEn": "40 MB free space",
+  "extraEn": "Admin rights for setup (or portable); WebView2 (in Windows 10/11); local data (SQLite) — keep backups; no sync; 0.8.2 is young; no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"686": {
+ "s": "HashCheck: расширение проводника Windows — вкладка «Хэши файлов» в свойствах с MD5/SHA1/SHA2/CRC32, проверка и создание контрольных сумм (.md5/.sha1) в один клик",
+ "f": [
+  "HashCheck (gurnec/HashCheck) — бесплатное расширение оболочки Проводника Windows с открытым кодом (BSD 3-Clause): оно добавляет в окно свойств любого файла вкладку «File Hashes» («Хэши файлов»), где сразу считаются контрольные суммы — MD5, SHA-1, SHA-2 (SHA-256/SHA-384/SHA-512), SHA-3 (по версии), CRC-32; без запуска отдельных программ.",
+  "Возможности: расчёт хэшей при открытии вкладки свойств (двойной клик по нужному хэшу копирует его в буфер); работа с несколькими файлами сразу (выделили несколько файлов → «Свойства» → вкладка со списком хэшей); сохранение хэшей в файл контрольных сумм (.md5/.sha1/.sha256 — текстовый формат) рядом с файлом; проверка файла по существующему файлу контрольных сумм (сравнение и подсветка совпадений/ошибок); настройки вкладки (какие алгоритмы показывать, формат вывода); контекстное меню «HashCheck» (создать/проверить контрольные суммы); поддержка перетаскивания файла на вкладку; всё локально и офлайн.",
+  "HashCheck бесплатен (BSD 3-Clause), Windows-установщик HashCheckSetup-v2.4.0.exe (2.4.0, 497 КБ, Windows 10/11 x64/x86 — установщик регистрирует расширение оболочки). Полезен всем, кто проверяет целостность загрузок (ISO/дистрибутивы/бэкапы): сравнить SHA-256 с сайтом производителя или создать контрольные суммы для своих файлов. Требует Windows 10/11, прав администратора для установки (регистрация COM-расширения в проводнике), перезапуск Проводника/перезагрузка после установки; версия 2.4.0 — последняя (проект давно не обновляется, ~2012–2014 гг.), но на Windows 10/11 работает (64/32-бит); для Windows 11 новые контекстные меню могут требовать пункт «Показать дополнительные параметры», а вкладка в свойствах доступна; антивирус может предупредить о регистрации DLL-расширения (легитимно); интернет не требуется; для пакетной работы/скриптов используйте также certutil -hashfile или PowerShell Get-FileHash."
+ ],
+ "g": [
+  "Скачайте HashCheckSetup-v2.4.0.exe со страницы релизов GitHub (gurnec/HashCheck) и установите от имени администратора (зарегистрирует расширение оболочки); при запросе перезапустите Проводник или перезагрузите ПК.",
+  "Проверьте вкладку: кликните правой кнопкой по файлу → Свойства → вкладка «File Hashes» — должны появиться строки с MD5, SHA-1, SHA-256 и др.",
+  "Скопируйте нужный хэш: двойной клик по строке SHA-256 (или выделите и Ctrl+C) — значение в буфере; сравните с суммой на сайте источника файла.",
+  "Проверка по контрольному файлу: создайте рядом файл .sha256/.md5 (или используйте готовый от производителя) и нажмите Verify/проверить на вкладке — HashCheck сравнит и подсветит совпадение/несовпадение.",
+  "Создание контрольных сумм: правый клик по файлу(ам) → HashCheck → Save/Save to file — сохраните .md5/.sha1/.sha256 рядом с файлами для будущей проверки.",
+  "Массовая проверка: выделите несколько файлов → Свойства → вкладка хэшей покажет список; сохраните/сверьте контрольные суммы (если файл контрольных сумм лежит в той же папке — проверка проходит по списку).",
+  "Настройте вкладку (алгоритмы/формат — если нужно через свойства/реестр по README); при отображении вкладки на другом ПК должен быть тот же формат контрольного файла; для скриптов используйте certutil -hashfile <файл> SHA256; обновлений проекта не ожидается."
+ ],
+ "es": "HashCheck: a Windows Explorer shell extension — a File Hashes tab in Properties with MD5/SHA1/SHA2/CRC32, verify and create checksum files (.md5/.sha1) in one click",
+ "ef": [
+  "HashCheck (gurnec/HashCheck) is a free open-source (BSD 3-Clause) Windows Explorer shell extension: it adds a File Hashes tab to any file's Properties window showing MD5, SHA-1, SHA-2 (SHA-256/SHA-384/SHA-512), SHA-3 (per version) and CRC-32 checksums — without launching separate tools.",
+  "Features: hashes computed when opening the Properties tab (double-click a hash to copy it); works with several files at once (select files → Properties → list of hashes); saving hashes to a checksum file (.md5/.sha1/.sha256 text format) next to the file; verifying files against an existing checksum file (compare and highlight matches/errors); tab settings (algorithms, output format); the HashCheck context menu (create/verify); drag-and-drop a file onto the tab; fully local and offline.",
+  "HashCheck is free (BSD 3-Clause), Windows installer HashCheckSetup-v2.4.0.exe (2.4.0, 497 KB, Windows 10/11 x64/x86 — registers the shell extension). Useful for anyone checking download integrity (ISO/discs/backups): compare SHA-256 with the vendor page or create checksums for your files. Needs Windows 10/11, admin rights for setup (COM extension registration), Explorer restart/reboot; 2.4.0 is the last version (project dormant since ~2012–2014) but works on Windows 10/11 (64/32-bit); on Windows 11 new menus may need Show more options, the Properties tab works; antivirus may warn about a DLL shell extension (legit); no internet needed; for scripts also use certutil -hashfile or PowerShell Get-FileHash."
+ ],
+ "eg": [
+  "Download HashCheckSetup-v2.4.0.exe from GitHub releases (gurnec/HashCheck), install as administrator (registers the shell extension); restart Explorer or reboot when prompted.",
+  "Check the tab: right-click a file → Properties → the File Hashes tab — MD5, SHA-1, SHA-256 etc. appear.",
+  "Copy a hash: double-click the SHA-256 row (or select and Ctrl+C) — the value is in the clipboard; compare with the vendor's checksum.",
+  "Verify by checksum file: create a .sha256/.md5 file (or use the vendor's) and press Verify on the tab — HashCheck compares and highlights match/mismatch.",
+  "Create checksums: right-click file(s) → HashCheck → Save/Save to file — save .md5/.sha1/.sha256 next to files for later checks.",
+  "Batch: select several files → Properties → the tab lists hashes; save/compare checksums (verification works against a checksum file in the same folder).",
+  "Tune the tab (algorithms/format per README); the other PC must use the same checksum format; for scripts use certutil -hashfile <file> SHA256; no project updates expected."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64/x86)",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "16 МБ",
+  "disk": "2 МБ свободного места",
+  "extra": "Права администратора (регистрация расширения); перезапуск Проводника/перезагрузка после установки; версия 2.4.0 последняя (проект не обновляется); антивирус может предупредить о DLL; интернет не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "16 MB",
+  "diskEn": "2 MB free space",
+  "extraEn": "Admin rights (extension registration); Explorer restart/reboot after install; 2.4.0 is the final version (project dormant); antivirus may warn about the DLL; no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"687": {
+ "s": "PecoFence: «заборы» на рабочем столе Windows — группировка иконок в зоны с правилами автосортировки, темы/прозрачность, снимки раскладки и CLI для ИИ-агентов",
+ "f": [
+  "PecoFence (DayuanJiang/PecoFence) — бесплатное приложение с открытым кодом для Windows 10/11: «Your desktop. Configured by your AI. ... Organize once. Keep it organized. Create project fences, arrange icons and add rules that sort new files automatically» — организация рабочего стола «заборами» (fences, как в Stardock Fences): вы создаёте прямоугольные зоны с названиями (проект, документы, игры), раскладываете по ним ярлыки/файлы, а правила автоматически сортируют новые файлы (например, PDF → в забор Docs).",
+  "Возможности: создание и настройка заборов (название, позиция/размер, цвет/прозрачность, размер значков), правила сортировки файлов по расширению/маске в нужный забор (с применением ко всем/новым файлам), темы (тёмная/светлая), глобальные настройки, снимки (snapshots) раскладки заборов и экспорт/импорт конфигурации (настройки, правила, раскладка), а также встроенный CLI pecofence-cli: Claude Code, Codex и Cursor могут читать текущую конфигурацию и применять изменения (сменить тему, прозрачность, размер иконок, создать забор, добавить правило) — команды describe/skill дают каталог команд и JSON-схемы; результаты в JSON сообщают, что изменилось.",
+  "PecoFence бесплатен (открытый код, лицензия в репозитории), Windows-установщик pecofence-v0.5.7-x64-setup.exe (0.5.7, 7,71 МБ, Windows 10/11 x64; также портативный ZIP и Microsoft Store-версия, где pecofence-cli добавляется в PATH). Полезен тем, кто держит на рабочем столе много ярлыков/файлов и хочет порядок без ручной раскладки, а также любителям автоматизации через ИИ-агентов. Требует Windows 10/11 x64, прав администратора для установки (портативно — без), WebView2 (есть в Windows 10/11); локальные данные (настройки/раскладка) на ПК; проект развивается (0.5.7) — возможны недочёты; при работе с ИИ-агентом через CLI просите агента делать бэкап конфигурации перед изменениями (pecofence-cli config export) и проверяйте изменения; интерфейс многоязычный (включая русский); интернет не требуется (кроме Store/обновлений)."
+ ],
+ "g": [
+  "Скачайте pecofence-v0.5.7-x64-setup.exe со страницы релизов GitHub (DayuanJiang/PecoFence) и установите; запустите PecoFence (при установке из Store CLI попадёт в PATH; для портативного ZIP — путь к pecofence-cli.exe вручную).",
+  "Создайте забор: нажмите «New fence» (или аналог) → задайте название (например, Docs) → разместите прямоугольник на рабочем столе и перетащите в него нужные значки.",
+  "Настройте внешний вид: тема (тёмная/светлая), прозрачность, размер значков — в настройках приложения или для конкретного забора.",
+  "Добавьте правило: Rule — расширение pdf → забор Docs (индекс 0 — сверху); примените правило (Apply) — существующие PDF переедут в забор.",
+  "Проверьте автосортировку: создайте/скопируйте на рабочий стол новый PDF — он должен попасть в забор Docs по правилу.",
+  "Сделайте снимок раскладки (snapshot) и экспорт конфигурации (config export) — чтобы откатить эксперименты/перенести на другой ПК (import).",
+  "Для ИИ-агента: откройте PecoFence, дайте Claude Code/Codex/Cursor задачу с pecofence-cli (skill/describe → правки → JSON-отчёт); перед изменениями — config export; проверьте результат; обновляйтесь через релизы."
+ ],
+ "es": "PecoFence: desktop fences for Windows — icon grouping zones with auto-sort rules, themes/transparency, layout snapshots and a CLI for AI agents",
+ "ef": [
+  "PecoFence (DayuanJiang/PecoFence) is a free open-source app for Windows 10/11: Your desktop. Configured by your AI. ... Organize once. Keep it organized. Create project fences, arrange icons and add rules that sort new files automatically — desktop fences (like Stardock Fences): create titled rectangular zones (project, documents, games), put shortcuts/files into them, and rules auto-sort new files (e.g. PDF → the Docs fence).",
+  "Features: creating/tuning fences (title, position/size, colour/opacity, icon size), file sorting rules by extension/mask into a fence, themes (dark/light), global settings, layout snapshots and configuration export/import (settings, rules, layouts), and a bundled pecofence-cli: Claude Code, Codex and Cursor can read the current setup and apply changes (theme, transparency, icon sizes, create a fence, add a rule) — describe/skill give the command catalogue and JSON schemas; JSON results report what changed.",
+  "PecoFence is free (open source, licence in repo), Windows installer pecofence-v0.5.7-x64-setup.exe (0.5.7, 7.71 MB, Windows 10/11 x64; portable ZIP and a Microsoft Store edition adding pecofence-cli to PATH). Useful for a busy desktop and AI-agent automation fans. Needs Windows 10/11 x64, admin rights for setup (portable — none), WebView2 (in Windows 10/11); local data on the PC; 0.5.7 — bugs possible; when using the CLI with an AI agent ask it to back up the configuration first (pecofence-cli config export) and review changes; UI multilingual (Russian included); no internet (except Store/updates)."
+ ],
+ "eg": [
+  "Download pecofence-v0.5.7-x64-setup.exe from GitHub releases (DayuanJiang/PecoFence), install and launch PecoFence (Store install puts the CLI in PATH; for the portable ZIP use the pecofence-cli.exe path).",
+  "Create a fence: press New fence → set a title (e.g. Docs) → place the rectangle on the desktop and drag icons into it.",
+  "Tune appearance: theme (dark/light), opacity, icon size — in app settings or per fence.",
+  "Add a rule: Rule — pdf extension → Docs fence (index 0 on top); apply the rule — existing PDFs move into the fence.",
+  "Test auto-sorting: create/copy a new PDF to the desktop — it should land in the Docs fence by the rule.",
+  "Take a layout snapshot and export the configuration (config export) to roll back experiments/move to another PC (import).",
+  "For an AI agent: open PecoFence, give Claude Code/Codex/Cursor a pecofence-cli task (skill/describe → edits → JSON report); export the config before changes; verify the result; update via releases."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "100 МБ (рекомендуется 200 МБ)",
+  "disk": "50 МБ свободного места",
+  "extra": "Права администратора для установки (или портативно); WebView2 (есть в Windows 10/11); для CLI-агентов — config export перед изменениями; версия 0.5.7; интерфейс многоязычный; интернет не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "100 MB (200 MB recommended)",
+  "diskEn": "50 MB free space",
+  "extraEn": "Admin rights for setup (or portable); WebView2 (in Windows 10/11); CLI agents: export config before edits; 0.5.7; multilingual UI; no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"688": {
+ "s": "Aegisub: легендарный редактор субтитров (ASS/SSA) — тайминг, караоке, оформление, перевод, Lua-автоматизация; версия 3.5.1 под Windows",
+ "f": [
+  "Aegisub (TypesettingTools/Aegisub) — бесплатный редактор субтитров с открытым кодом (GPL-2.0): стандарт индустрии для субтитров в формате Advanced SubStation Alpha (ASS/SSA, .ass/.ssa), а также SRT/VTT (посредством импорта/экспорта): используется фансаб-группами, переводчиками, студиями озвучки и видеомонтажёрами для точного тайминга, оформления и перевода субтитров.",
+  "Возможности: редактирование субтитров с таймкодами (в т.ч. «список строк» и визуальный тайминг по аудио-дорожке — кнопки Waveform/аудиоспектр), визуальное позиционирование/перемещение субтитров по видеокадру (drag-and-drop в окне видео), полноценное оформление ASS (стили шрифтов, цвета, границы, тени, позиционирование \\pos, анимация \\t, трансформации, слои), караоке-эффекты (\\k/\\kf, шаблоны) и сложная вёрстка (типы/векторы, \\clip, drawing), автоматика: проверка таймингов, автотайминг по аудио (в т.ч. через внешние инструменты), перевод (встроенные средства/скрипты), поиск и замена, проверка грамматики/орфографии (по плагинам), скрипты на Lua (макросы, автоматизация), экспорт в ASS/SRT/MKV-вложения (muxing через ffmpeg), а также работа с аудио/видео-превью, привязка к канве кадра, история изменений (undo/redo) и настраиваемый интерфейс.",
+  "Aegisub бесплатен (GPL-2.0), Windows-установщик Aegisub-3.5.1-x64.exe (3.5.1, 45,9 МБ, Windows 10/11 x64; 32-битная сборка в релизах; также macOS/Linux). Официальная 3.5.1 (TypesettingTools fork) — актуальная поддерживаемая сборка, продолжение классического Aegisub (версии 3.2.2/3.3.0). Требует Windows 10/11 x64, прав администратора для установки (или портативной версии), аудио/видео-файлы (для превью нужны кодеки/ffmpeg — по настройкам; для muxing — ffmpeg/mkvmerge), интернет не требуется; для ASS-оформления шрифты — установленные в системе (или attach шрифтов при mux); интерфейс англоязычный + локализации (русский — по сборке/настройкам); сохраняйте .ass в UTF-8/с резервными копиями (Aegisub делает автосохранение); обновляйтесь через релизы TypesettingTools."
+ ],
+ "g": [
+  "Скачайте Aegisub-3.5.1-x64.exe со страницы релизов GitHub (TypesettingTools/Aegisub) и установите; при первом запуске пройдите простой мастер выбора языка/аудио-видео.",
+  "Откройте видео: Video → Open Video (файл) и аудио: Audio → Open Audio (дорожка/из видео); проверьте, что кадр и волна отображаются (при отсутствии видео-превью проверьте кодеки/DirectShow в настройках).",
+  "Создайте первую строку: в списке субтитров (Grid) задайте начало/конец по волне (кнопки/горячие клавиши «I»/«O» на Audio, кнопка Commit на Toolbox) и введите текст.",
+  "Настройте стили: Styles Manager — шрифт, размер, цвета, границы, тени, выравнивание; примените к субтитрам (стиль по умолчанию).",
+  "Проверьте визуальный тайминг: двигайте/растягивайте строки на волне, включайте кнопку Play/автоповтор; при необходимости используйте Auto-timing панель (Timing Post-Processor).",
+  "Оформление: попробуйте \\pos/\\move для позиционирования, \\t для анимации, \\k для караоке (примеры в документации Aegisub); рисуйте/исправляйте на кадре мышью (визуальное перемещение).",
+  "Перевод/автоматизация: откройте Translation Assistant/Automation (Automation → Lua-скрипты — установите нужные из репозитория), используйте поиск/замену.",
+  "Экспорт: File → Export (ASS/SRT); для вшивания в MKV используйте Muxing (нужен ffmpeg/mkvmerge — укажите путь в Preferences); сохраните проект и сделайте бэкап .ass; обновляйтесь через релизы."
+ ],
+ "es": "Aegisub: the classic subtitle editor (ASS/SSA) — timing, karaoke, styling, translation, Lua automation; version 3.5.1 for Windows",
+ "ef": [
+  "Aegisub (TypesettingTools/Aegisub) is a free open-source (GPL-2.0) subtitle editor: the industry standard for Advanced SubStation Alpha (ASS/SSA, .ass/.ssa) subtitles and SRT/VTT via import/export: used by fansub groups, translators, dubbing studios and video editors for precise timing, styling and translation.",
+  "Features: subtitle editing with timecodes (grid and visual audio-waveform timing — buttons on the waveform/spectrum), visual positioning of subtitles in the video frame (drag-and-drop), full ASS styling (fonts, colours, borders, shadows, \\pos positioning, \\t animation, transforms, layers), karaoke effects (\\k/\\kf, templates) and complex typesetting (vectors, \\clip, drawing), timing checks and audio auto-timing (incl. external tools), translation tools/scripts, search & replace, spell checking (via plugins), Lua scripts (macros, automation), export to ASS/SRT and MKV muxing via ffmpeg, audio/video preview, frame-accurate snapping, undo/redo, customisable UI.",
+  "Aegisub is free (GPL-2.0), Windows installer Aegisub-3.5.1-x64.exe (3.5.1, 45.9 MB, Windows 10/11 x64; 32-bit build in releases; macOS/Linux too). The official 3.5.1 (TypesettingTools fork) is the maintained continuation of classic Aegisub. Needs Windows 10/11 x64, admin rights for setup (or portable), media files (preview needs codecs/ffmpeg per settings; muxing needs ffmpeg/mkvmerge), no internet; install fonts used in ASS styling; UI English + localisations (Russian per build/settings); save .ass with backups (autosave is built in); update via TypesettingTools releases."
+ ],
+ "eg": [
+  "Download Aegisub-3.5.1-x64.exe from GitHub releases (TypesettingTools/Aegisub) and install; complete the first-run language/audio-video wizard.",
+  "Open video: Video → Open Video and audio: Audio → Open Audio; verify frame and waveform display (check codecs/DirectShow in settings if video preview fails).",
+  "Create the first line: in the Grid set start/end on the waveform (I/O keys on the Audio, Commit in Toolbox) and type the text.",
+  "Set styles: Styles Manager — font, size, colours, borders, shadows, alignment; apply the style to subtitles.",
+  "Visual timing: drag/stretch lines on the waveform, use Play/auto-repeat; try the Timing Post-Processor panel if needed.",
+  "Typography: try \\pos/\\move positioning, \\t animation, \\k karaoke (Aegisub docs); drag lines on the video frame to move visually.",
+  "Translation/automation: Translation Assistant, Automation → Lua scripts (install from the repo), search/replace.",
+  "Export: File → Export (ASS/SRT); for MKV muxing use Muxing (ffmpeg/mkvmerge path in Preferences); save the project and back up .ass; update via releases."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; 32-бит в релизах; также macOS/Linux)",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "200 МБ (рекомендуется 512 МБ; видео/волна — больше)",
+  "disk": "150 МБ свободного места",
+  "extra": "Права администратора для установки (или портативно); ffmpeg/mkvmerge для muxing (пути в Preferences); шрифты для ASS-оформления; интерфейс англоязычный + локализации; интернет не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "200 MB (512 MB recommended; more for video/waveform)",
+  "diskEn": "150 MB free space",
+  "extraEn": "Admin rights for setup (or portable); ffmpeg/mkvmerge for muxing (paths in Preferences); fonts for ASS styling; English UI + localisations; no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"689": {
+ "s": "dxwrapper (DXW): обёртка DirectDraw/Direct3D 1–8/DirectSound/DirectInput для старых игр — ddraw→D3D9, d3d8to9, DDrawCompat, D3D9On12, лимитер FPS, форс-сглаживание (в релизе — сборка winxp.binaries.zip)",
+ "f": [
+  "dxwrapper (elishacloud/dxwrapper) — бесплатный проект с открытым кодом для Windows: набор DLL-обёрток, которые подкладываются в папку старой игры и перехватывают её графические и звуковые вызовы, чтобы игра работала стабильно и красиво на современных Windows: «DxWrapper includes a wide range of features: DirectDraw/Direct3D 1–7 to Direct3D 9 conversion via Dd7to9; Direct3D 8 to Direct3D 9 conversion via d3d8to9; Direct3D 9 hooking; DirectInput 1–7 to DirectInput 8 via dinputto8; DirectSound hooking (dsound.dll) similar to DSoundCtrl; DDrawCompat integration (v2.0, 2.1, 3.2)...».",
+  "Возможности (по README): конвертация DirectDraw/D3D 1–7 → D3D9 и D3D8 → D3D9, хукинг D3D9, DirectInput→DirectInput8, хукинг DirectSound; интеграция DDrawCompat; снятие ограничений разрешения (LegacyD3DResolutionHack — 4K+), D3D9→D3D9Ex и D3D9→D3D12 (D3D9On12); исправления (clip plane caching, cube map, vertex processing, удаление scanlines/interlacing); принудительное сглаживание/анизотропка/VSync/оконный режим/дискретная GPU; лимитер FPS, патч performance counter (uptime < 1 дня), single CPU affinity, переопределение настроек Compatibility Toolkit; GDI/DirectDraw mixing, pitch lock fix, отключение полноэкранных оптимизаций/High DPI/GameUX, отключение audio clipping; hot-patch памяти и подмена версии Windows для игры. Всё настраивается в файле dxwrapper.ini рядом с игрой.",
+  "dxwrapper бесплатен (открытый код, лицензия в репозитории), Windows-архив winxp.binaries.zip (1.10.8800.25, 8,34 МБ — сборка «winxp»: двоичные файлы обёрток (ddraw.dll, d3d8.dll, dsound.dll, dinput8.dll и др.) + dxwrapper.ini, собранные для совместимости с Windows XP и новее; в релизах есть и другие варианты сборок). Это инструмент для энтузиастов старых игр (2000-х): ставится вручную копированием dll + ini в папку игры (НЕ устанавливается в систему). Требует понимания (чтение README/вики по опциям ini), прав администратора не требуется (но папка игры может быть в Program Files — копируйте с правами), DirectX-совместимой видеокарты; ВНИМАНИЕ: обёртки перехватывают вызовы и патчат память — антивирусы/античиты могут ругаться, в онлайн-играх с античитом НЕ используйте (риск блокировки); делайте резервные копии игры перед экспериментами; exe-обёртки часто требуют запуска игры от имени администратора/в оконном режиме; параметры — только из официального репозитория (не качайте чужие сборки); интернет не требуется."
+ ],
+ "g": [
+  "Скачайте winxp.binaries.zip со страницы релизов GitHub (elishacloud/dxwrapper) и распакуйте; изучите README/wiki (опции dxwrapper.ini и какие dll нужны для вашей игры).",
+  "Сделайте резервную копию папки игры; найдите exe игры (например, Game.exe) — не путайте с лаунчером.",
+  "Скопируйте в папку игры нужные обёртки: ddraw.dll (для DirectDraw/D3D1–7), d3d8.dll (для D3D8), dsound.dll (звук), dinput8.dll (ввод) — и файл dxwrapper.ini (пример в архиве/README); при необходимости переименуйте exe игры (некоторые обёртки требуют, чтобы dll стояла рядом с exe).",
+  "Откройте dxwrapper.ini в текстовом редакторе и включите нужные опции: например, Dd7to9=1 (для старых 2D/D3D7), D3d8to9=1, ForceWindowedMode=1, FpsLimiter=60, AntiAliasing=..., Resolution/FullScreen — по описанию опций в README; сохраните файл.",
+  "Запустите игру (при необходимости от имени администратора); проверьте: игра стартует, картинка/звук работают, разрешение корректное, кадры не «улетают» (лимитер).",
+  "При проблемах отключайте опции по одной/читайте wiki-страницу конкретной опции; проверьте, что dll совместима с игрой (32/64-бит: для старых игр — 32-битные обёртки).",
+  "НЕ используйте в онлайн-играх с античитом; храните резервную копию и оригинальные файлы; обновляйтесь через релизы (берите сборку под вашу ОС — winxp-вариант работает на XP и новее)."
+ ],
+ "es": "dxwrapper (DXW): a DirectDraw/Direct3D 1–8/DirectSound/DirectInput wrapper for old games — ddraw→D3D9, d3d8to9, DDrawCompat, D3D9On12, FPS limiter, forced AA (the release is the winxp.binaries.zip build)",
+ "ef": [
+  "dxwrapper (elishacloud/dxwrapper) is a free open-source project for Windows: a set of DLL wrappers placed into an old game's folder intercepting its graphics and audio calls so the game runs stable and looks good on modern Windows: DxWrapper includes a wide range of features: DirectDraw/Direct3D 1–7 to Direct3D 9 conversion via Dd7to9; Direct3D 8 to Direct3D 9 conversion via d3d8to9; Direct3D 9 hooking; DirectInput 1–7 to DirectInput 8 via dinputto8; DirectSound hooking (dsound.dll) similar to DSoundCtrl; DDrawCompat integration (v2.0, 2.1, 3.2)...",
+  "Features (per README): DirectDraw/D3D 1–7 → D3D9 and D3D8 → D3D9 conversion, D3D9 hooking, DirectInput→DirectInput8, DirectSound hooking; DDrawCompat integration; resolution unlock (LegacyD3DResolutionHack — 4K+), D3D9→D3D9Ex and D3D9→D3D12 (D3D9On12); fixes (clip plane caching, cube maps, vertex processing, scanline/interlacing removal); forced anti-aliasing/anisotropic/VSync/windowed mode/discrete GPU; FPS limiter, performance counter patch (uptime < 1 day), single CPU affinity, ACT settings override; GDI/DirectDraw mixing, pitch lock fix, disable fullscreen optimisations/High DPI/GameUX, audio clipping fix; memory hot-patching and Windows version spoofing. All tuned in dxwrapper.ini next to the game.",
+  "dxwrapper is free (open source, licence in repo), Windows archive winxp.binaries.zip (1.10.8800.25, 8.34 MB — the «winxp» build of wrappers (ddraw.dll, d3d8.dll, dsound.dll, dinput8.dll etc.) + dxwrapper.ini, built for Windows XP and newer; other builds exist in releases). A tool for retro-game enthusiasts: installed by copying dll + ini into the game folder (not system-wide). Needs README/wiki reading, no admin rights (but Program Files folders need rights), a DirectX GPU; WARNING: wrappers intercept calls and patch memory — antivirus/anti-cheat may complain, do NOT use in online games with anti-cheat (ban risk); back up the game; run as admin/windowed if needed; take files only from the official repo; no internet needed."
+ ],
+ "eg": [
+  "Download winxp.binaries.zip from GitHub releases (elishacloud/dxwrapper) and unpack; read the README/wiki (dxwrapper.ini options and which dlls your game needs).",
+  "Back up the game folder; find the game exe (not the launcher).",
+  "Copy the needed wrappers into the game folder: ddraw.dll (DirectDraw/D3D1–7), d3d8.dll (D3D8), dsound.dll (audio), dinput8.dll (input) — and dxwrapper.ini (sample in archive/README); rename the game exe if the wrapper requires it next to the exe.",
+  "Edit dxwrapper.ini and enable options: e.g. Dd7to9=1, D3d8to9=1, ForceWindowedMode=1, FpsLimiter=60, AntiAliasing, Resolution/FullScreen — per README; save.",
+  "Start the game (as admin if needed); verify it launches, graphics/audio work, resolution is right, frame rate is capped.",
+  "On problems disable options one by one/read the wiki page for that option; check dll bitness (old games need 32-bit wrappers).",
+  "Do NOT use in online games with anti-cheat; keep backups/originals; update via releases (pick the build for your OS — the winxp variant works on XP and newer)."
+ ],
+ "spec": {
+  "os": "Windows XP–11 (сборка winxp.binaries.zip; для Windows 10/11 есть и другие сборки в релизах)",
+  "bit": "x86 (для старых 32-бит игр); x64 — по сборкам",
+  "cpu": "Любой x86-совместимый",
+  "ram": "32 МБ",
+  "disk": "30 МБ свободного места",
+  "extra": "Ручная установка копированием dll+ini в папку игры; DirectX-совместимая видеокарта; НЕ для онлайн-игр с античитом; резервная копия игры; права администратора не требуются (кроме Program Files); интернет не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "32 MB",
+  "diskEn": "30 MB free space",
+  "extraEn": "Manual copy of dll+ini into the game folder; a DirectX GPU; NOT for online games with anti-cheat; game backup; no admin rights (except Program Files); no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"690": {
+ "s": "iperf3 Win Builds: готовые сборки iperf3 для Windows — измерение пропускной способности сети (TCP/UDP), jitter и потерь; сервер и клиент в одном архиве с OpenSSL-аутентификацией",
+ "f": [
+  "iperf3 Win Builds (ar51an/iperf3-win-builds) — бесплатные сборки известной утилиты измерения пропускной способности сети iperf3 для Windows: iperf3 — стандартный инструмент сетевых инженеров: запускаете сервер на одном устройстве и клиент на другом, и получаете реальную скорость (TCP throughput), а также jitter/потери для UDP, в обе стороны (-R) и с несколькими потоками.",
+  "Возможности: тесты TCP (пропускная способность, окно, ретрансмиты), UDP (битрейт, джиттер, потери, out-of-order), обратное направление (-R), несколько параллельных потоков (-P), задание длительности/объёма (-t/-n), интервалы отчётов (-i), интервал «видимого» окна (-w), привязка к интерфейсу/адресу, JSON-вывод (-J), режим сервера (-s, -D — демон), аутентификация/шифрование с OpenSSL (в релизе — сборка dynamic-auth: с поддержкой RSA-аутентификации и OpenSSL DLL); в архиве — iperf3.exe (server/client — один exe), необходимые DLL (cygwin/OpenSSL) — распаковать и запускать из папки.",
+  "iperf3 Win Builds бесплатны (iperf3 — BSD-3-Clause, сборки — открытый код), Windows-архив iperf-3.22.2-win64-dynamic-auth.zip (3.22.2, 3,08 МБ, Windows 10/11 x64 — распаковать; в релизах есть и другие варианты — без OpenSSL и для x86). Полезно сисадминам, монтажникам сетей, тестировщикам Wi-Fi/VPN/провайдеров: проверить реальную скорость между ПК, роутером, NAS, сервером, измерить потери на Wi-Fi, сравнить до/после смены оборудования. Требует двух устройств в сети (Windows/Linux/роутер), открытого порта 5201 (по умолчанию) в брандмауэре на сервере (и клиенте при -R), прав администратора для правила брандмауэра (сама утилита — без прав), интерфейс командной строки (без GUI); в интернет не выставляйте сервер без аутентификации (ключи OpenSSL); при тесте через Wi-Fi учтите влияние помех/соседних сетей; интернет не требуется (только LAN/тестируемая сеть)."
+ ],
+ "g": [
+  "Скачайте iperf-3.22.2-win64-dynamic-auth.zip со страницы релизов GitHub (ar51an/iperf3-win-builds) и распакуйте в папку (например, C:\\Tools\\iperf3); откройте терминал в этой папке и проверьте: iperf3.exe --version.",
+  "На одном устройстве (сервере, например ПК/NAS/Linux) запустите сервер: iperf3.exe -s (порт 5201 по умолчанию); разрешите порт 5201 в брандмауэре Windows для частной сети.",
+  "На другом устройстве (клиенте) запустите тест TCP: iperf3.exe -c IP_СЕРВЕРА -t 10 -P 4 (10 секунд, 4 потока); посмотрите суммарный Bitrate (Mbits/sec) — реальная пропускная способность.",
+  "Проверьте обратное направление: iperf3.exe -c IP_СЕРВЕРА -R -t 10 (данные идут от сервера к клиенту — измеряется upload провайдера сервера).",
+  "Проверьте UDP: iperf3.exe -c IP_СЕРВЕРА -u -b 500M -t 10 — увидите jitter и потери (lost/total); подбирайте -b, чтобы найти предел.",
+  "Для длительных тестов/нескольких клиентов: сервер iperf3.exe -s -D (демон) или с -1 (одна сессия и выход); JSON-вывод — добавьте -J для парсинга.",
+  "Для аутентификации: сгенерируйте ключи (openssl) и используйте --authorized-users/--rsa-private-key на сервере/клиенте (см. README iperf3); не открывайте сервер в интернет без ключей; остановите сервер Ctrl+C; интернет не нужен (LAN)."
+ ],
+ "es": "iperf3 Win Builds: ready iperf3 builds for Windows — measuring network throughput (TCP/UDP), jitter and loss; server and client in one archive with OpenSSL auth",
+ "ef": [
+  "iperf3 Win Builds (ar51an/iperf3-win-builds) — free builds of the well-known network throughput tool iperf3 for Windows: a standard network engineer's tool: run a server on one device and a client on another to get real throughput (TCP), plus jitter/loss for UDP, reverse direction (-R) and parallel streams.",
+  "Features: TCP tests (throughput, window, retransmits), UDP (bitrate, jitter, loss, out-of-order), reverse direction (-R), parallel streams (-P), duration/bytes (-t/-n), reporting interval (-i), window (-w), bind to interface/address, JSON output (-J), server mode (-s, -D daemon), RSA authentication/encryption with OpenSSL (this release is dynamic-auth: OpenSSL RSA auth + DLLs); the archive holds iperf3.exe (server/client in one exe) and needed DLLs (cygwin/OpenSSL) — unpack and run from the folder.",
+  "iperf3 Win Builds are free (iperf3 — BSD-3-Clause, builds — open source), Windows archive iperf-3.22.2-win64-dynamic-auth.zip (3.22.2, 3.08 MB, Windows 10/11 x64 — unpack; other variants — without OpenSSL and x86 — exist in releases). Useful for sysadmins, network installers, Wi-Fi/VPN/ISP testers: real speed between PC, router, NAS, server; Wi-Fi loss measurement; before/after equipment changes. Needs two devices on the network, port 5201 (default) open on the server firewall (and client with -R), admin rights for the firewall rule, a command line (no GUI); never expose the server online without OpenSSL auth keys; Wi-Fi interference affects results; no internet needed (LAN only)."
+ ],
+ "eg": [
+  "Download iperf-3.22.2-win64-dynamic-auth.zip from GitHub releases (ar51an/iperf3-win-builds) and unpack (e.g. C:\\Tools\\iperf3); open a terminal there and run iperf3.exe --version.",
+  "On one device (server: PC/NAS/Linux) start the server: iperf3.exe -s (port 5201 by default); allow port 5201 in Windows Firewall for Private network.",
+  "On the second device (client) run the TCP test: iperf3.exe -c SERVER_IP -t 10 -P 4 (10 seconds, 4 streams); read the total Bitrate (Mbits/sec).",
+  "Check the reverse direction: iperf3.exe -c SERVER_IP -R -t 10 (data flows server→client — measures the server's upload).",
+  "Check UDP: iperf3.exe -c SERVER_IP -u -b 500M -t 10 — see jitter and loss (lost/total); tune -b to find the limit.",
+  "For long tests/multiple clients: server iperf3.exe -s -D (daemon) or -1 (one session then exit); JSON output: add -J for parsing.",
+  "For authentication generate keys (openssl) and use --authorized-users/--rsa-private-key on server/client (see iperf3 README); never expose the server online without keys; stop the server with Ctrl+C; no internet needed (LAN)."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; x86-сборка в релизах; также Linux/macOS)",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "64 МБ (рекомендуется 128 МБ при больших окнах)",
+  "disk": "10 МБ свободного места",
+  "extra": "Два устройства в сети; порт 5201 в брандмауэре (права администратора для правила); интерфейс командной строки; интернет не требуется (LAN); не выставляйте сервер в интернет без ключей",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "64 MB (128 MB recommended for large windows)",
+  "diskEn": "10 MB free space",
+  "extraEn": "Two devices on the network; port 5201 in the firewall (admin rights for the rule); CLI only; no internet needed (LAN); never expose the server online without keys"
+ },
+ "shot": {"action": "keep"}
+},
+"691": {
+ "s": "FRP Manager (frpmgr): графический менеджер для frp (fast reverse proxy) — конфигурации клиента/сервера, трей, автозапуск службой, логи и мониторинг состояния",
+ "f": [
+  "FRP Manager (koho/frpmgr) — бесплатная программа с открытым кодом (Apache-2.0) для Windows: «FRP Manager is a desktop app for managing frp client and server, such as configuring proxy, starting or stopping frp service, viewing logs and monitoring status» — графическая оболочка для frp (fast reverse proxy от fatedier): проброс портов и туннели из локальной сети наружу через сервер с публичным IP (удалённый рабочий стол, SSH, веб-сайты, игры, NAS — без белого IP).",
+  "Возможности: редактирование конфигураций frpc (клиент) и frps (сервер) через формы (common + proxy-правила: tcp/udp/http/https/stcp/xtcp и др. — по возможностям frp), список профилей/конфигураций, запуск/остановка/перезапуск frpc/frps, установка как службы Windows (сервис) с автозапуском, работа из системного трея, просмотр логов в реальном времени (и журнал), мониторинг статуса подключения/ошибок, импорт существующих ini-конфигураций frp, встроенные бинарники frp (скачиваются/поставляются), тёмная тема; интерфейс на английском и китайском.",
+  "FRP Manager бесплатен (Apache-2.0), Windows-сборка frpmgr-1.28.0-setup-x64.exe (1.28.0, 6,9 МБ, Windows 10/11 x64; также x86-установщик в релизах). Полезен домашним пользователям (доступ к ПК/NAS извне без белого IP) и системным администраторам (публикация внутренних сервисов через frps). Требует Windows 10/11, прав администратора (установка службы, брандмауэр); сервер frps с публичным IP или готовый провайдер (уточняйте легальность/условия; frps можно арендовать на VPS и настроить самостоятельно — конфигурация сервера задаётся в frpmgr); интернет между клиентом и сервером (по умолчанию порт 7000 и порты проброса — по конфигурации); БЕЗОПАСНОСТЬ: НЕ открывайте наружу RDP/SSH/SMB без пароля/ключа/аутентификации — используйте token/шифрование frp (tls, tokenAuth) и сильные пароли; проброс портов может нарушать условия провайдера/правила сети — используйте на своей инфраструктуре; не публикуйте в интернет внутренние сервисы без необходимости; frp обновляется — обновляйте и менеджер, и бинарники."
+ ],
+ "g": [
+  "Скачайте frpmgr-1.28.0-setup-x64.exe со страницы релизов GitHub (koho/frpmgr) и установите; запустите FRP Manager.",
+  "Создайте конфигурацию: «New Configuration» — укажите имя; на вкладке Common задайте адрес сервера frps (ServerAddr), порт (ServerPort, по умолчанию 7000), токен аутентификации (Auth token) и при необходимости TLS.",
+  "Добавьте правило проброса (Add Proxy): тип (tcp/http/https/udp и т.д.), имя, локальный IP (127.0.0.1), локальный порт (например, 3389 для RDP или 22 для SSH), удалённый порт или домен — по вашему плану.",
+  "Настройте сервер frps (публичный VPS): в FRP Manager есть режим сервера (frps) — задайте bindPort и token, совпадающие с клиентом; либо используйте существующий сервер.",
+  "Проверьте конфигурацию кнопкой проверки/сохранения; нажмите «Start» (временно) — статус должен стать Running; посмотрите лог на ошибки подключения.",
+  "Установите как службу Windows (Install Service / кнопка «Service» + автозапуск) — frpc будет работать в фоне без входа в систему; проверьте доступ: с внешнего адреса подключитесь к удалённому порту/домену.",
+  "Просмотрите логи и статус в трее; при ошибках проверьте брандмауэр сервера (порты 7000 и удалённые), токен, TLS; не публикуйте RDP/SSH без пароля — настройте ключи/сильные пароли; обновляйте FRP Manager/frp через релизы."
+ ],
+ "es": "FRP Manager (frpmgr): a GUI manager for frp (fast reverse proxy) — client/server configs, tray, run as a service, logs and status monitoring",
+ "ef": [
+  "FRP Manager (koho/frpmgr) is a free open-source (Apache-2.0) Windows app: FRP Manager is a desktop app for managing frp client and server, such as configuring proxy, starting or stopping frp service, viewing logs and monitoring status — a GUI for frp (fast reverse proxy by fatedier): exposing ports and tunnels from a LAN via a public-IP server (remote desktop, SSH, websites, games, NAS — without a white IP).",
+  "Features: editing frpc (client) and frps (server) configs with forms (common + proxy rules: tcp/udp/http/https/stcp/xtcp etc.), profiles/config list, start/stop/restart frpc/frps, installing as a Windows service with autostart, tray operation, live logs (and journal), connection/error status monitoring, importing existing ini configs, bundled/downloaded frp binaries, dark theme; UI in English and Chinese.",
+  "FRP Manager is free (Apache-2.0), Windows build frpmgr-1.28.0-setup-x64.exe (1.28.0, 6.9 MB, Windows 10/11 x64; x86 installer in releases). Useful for home users (access PC/NAS without a white IP) and sysadmins (publishing internal services via frps). Needs Windows 10/11, admin rights (service, firewall); an frps server with a public IP (VPS; legality/terms of your provider — check); internet between client and server (port 7000 and proxy ports per config); SECURITY: NEVER expose RDP/SSH/SMB without a password/key — use frp token/TLS and strong auth; port forwarding may violate ISP terms — use on your own infrastructure; do not publish internal services unnecessarily; update both the manager and frp binaries."
+ ],
+ "eg": [
+  "Download frpmgr-1.28.0-setup-x64.exe from GitHub releases (koho/frpmgr), install and launch FRP Manager.",
+  "Create a configuration: New Configuration — name; on Common set the frps address (ServerAddr), port (ServerPort, default 7000), auth token and TLS if needed.",
+  "Add a proxy rule: type (tcp/http/https/udp etc.), name, local IP (127.0.0.1), local port (e.g. 3389 for RDP or 22 for SSH), remote port or domain per your plan.",
+  "Set up frps (public VPS): FRP Manager has a server mode (frps) — set bindPort and token matching the client; or use an existing server.",
+  "Validate/save the config; press Start (temporarily) — status should become Running; check the log for connection errors.",
+  "Install as a Windows service (Install Service + autostart) — frpc runs in the background without login; verify access from outside to the remote port/domain.",
+  "Review logs and tray status; on errors check the server firewall (port 7000 and remote ports), token, TLS; never publish RDP/SSH without a password — use keys/strong passwords; update FRP Manager/frp via releases."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64/x86)",
+  "bit": "x64/x86",
+  "cpu": "Любой x86-совместимый",
+  "ram": "100 МБ (рекомендуется 200 МБ)",
+  "disk": "50 МБ свободного места",
+  "extra": "Права администратора (установка службы, брандмауэр); сервер frps с публичным IP (VPS); интернет между клиентом и сервером; токен/TLS и сильные пароли для публикуемых сервисов; интерфейс англоязычный/китайский",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "100 MB (200 MB recommended)",
+  "diskEn": "50 MB free space",
+  "extraEn": "Admin rights (service, firewall); an frps server with a public IP (VPS); internet between client and server; token/TLS and strong auth for published services; English/Chinese UI"
+ },
+ "shot": {"action": "keep"}
+},
+"692": {
+ "s": "sleek: минималистичный менеджер задач на основе todo.txt — повторяющиеся задачи, заметки, приоритеты, тёмная тема; ваш список хранится в обычном текстовом файле",
+ "f": [
+  "sleek (ransome1/sleek) — бесплатный менеджер задач и заметок с открытым кодом (MIT) для Windows/macOS/Linux: «sleek — a todo manager based on the todo.txt format» — он использует открытый текстовый формат todo.txt: каждая задача — строка в файле, а sleek добавляет удобный интерфейс: приоритеты, проекты/контексты (#теги/@контексты), сроки, повторяющиеся задачи, заметки, поиск и фильтры.",
+  "Возможности: список задач с фильтрами/поиском/сортировкой (по сроку, приоритету, алфавиту), добавление/редактирование/завершение задач, приоритеты (A–Z) и сроки (due:), повторяющиеся задачи (по дням/неделям/интервалу/месяцам — автосоздание следующей при завершении), проекты (#) и контексты (@), заметки к задачам/отдельные заметки, тёмная/светлая темы, настраиваемые шрифты/размер, вкладки/focus-режим, напоминания/уведомления (по версии), архив/выполненные, хранение в одном или нескольких todo.txt-файлах (можно синхронизировать сторонними средствами — Dropbox/Syncthing/Git), портативный режим.",
+  "sleek бесплатен (MIT), Windows-сборка sleek-2.3.0-win-x64-Setup.exe (2.3.0, 124 МБ, Windows 10/11 x64 — Electron). Полезен тем, кто ценит открытый формат todo.txt (данные не заперты в приложении) и лёгкий минималистичный интерфейс. Требует Windows 10/11 x64, прав администратора для установки (или портативной версии в релизах); интернет не требуется (кроме загрузки/обновлений); синхронизация — только через файл todo.txt (укажите путь в настройках и синхронизируйте папку Syncthing/Dropbox/OneDrive); при одновременном редактировании на нескольких ПК возможны конфликты файлов — синхронизируйте аккуратно; делайте резервные копии файла; обновляйтесь через релизы."
+ ],
+ "g": [
+  "Скачайте sleek-2.3.0-win-x64-Setup.exe со страницы релизов GitHub (ransome1/sleek) и установите; запустите sleek.",
+  "В настройках (Settings) укажите файл todo.txt (он создастся) и, при желании, папку синхронизации (Dropbox/OneDrive/Syncthing) и тему (тёмная/светлая).",
+  "Добавьте первую задачу: название + приоритет (A/B/C), срок (due) и теги проекта/контекста (#work @home — по синтаксису todo.txt); сохраните.",
+  "Проверьте список и фильтры: поиск по тексту, фильтр по тегам/приоритету/сроку, сортировка (по сроку/алфавиту) — найдите свою задачу.",
+  "Создайте повторяющуюся задачу (repeat: daily/weekly/interval — по настройкам) и отметьте её выполненной — sleek создаст следующую.",
+  "Добавьте заметку/подробности к задаче и отдельную заметку (Notes — по версии); проверьте focus-режим/уведомления (если доступны).",
+  "Откройте файл todo.txt в блокноте — убедитесь, что задачи хранятся в открытом формате; сделайте резервную копию; обновляйтесь через релизы."
+ ],
+ "es": "sleek: a minimalist todo.txt-based task manager — recurring tasks, notes, priorities, dark theme; your list lives in a plain text file",
+ "ef": [
+  "sleek (ransome1/sleek) is a free open-source (MIT) task and note manager for Windows/macOS/Linux: sleek — a todo manager based on the todo.txt format — it uses the open plain-text todo.txt format: every task is a line in a file, and sleek adds a nice UI: priorities, projects/contexts (#tags/@contexts), due dates, recurring tasks, notes, search and filters.",
+  "Features: task list with filters/search/sorting (due, priority, alphabet), add/edit/complete tasks, priorities (A–Z) and due dates, recurring tasks (days/weeks/interval/months — the next one is created on completion), projects (#) and contexts (@), task notes and separate notes, dark/light themes, adjustable fonts/size, tabs/focus mode, reminders/notifications (per version), archive/completed, storage in one or several todo.txt files (syncable via third-party tools — Dropbox/Syncthing/Git), portable mode.",
+  "sleek is free (MIT), Windows build sleek-2.3.0-win-x64-Setup.exe (2.3.0, 124 MB, Windows 10/11 x64 — Electron). Useful for those who value the open todo.txt format (data is not locked in) and a light minimalist UI. Needs Windows 10/11 x64, admin rights for setup (or portable build); no internet (except download/updates); sync only via the todo.txt file (set the path and sync the folder with Syncthing/Dropbox/OneDrive); concurrent edits on several PCs may conflict — sync carefully; back up the file; update via releases."
+ ],
+ "eg": [
+  "Download sleek-2.3.0-win-x64-Setup.exe from GitHub releases (ransome1/sleek), install and launch sleek.",
+  "In Settings set the todo.txt file path (it is created) and optionally a sync folder (Dropbox/OneDrive/Syncthing) and the theme.",
+  "Add the first task: title + priority (A/B/C), due date and project/context tags (#work @home per todo.txt syntax); save.",
+  "Check the list and filters: text search, tag/priority/due filters, sorting — find your task.",
+  "Create a recurring task (repeat: daily/weekly/interval per settings) and complete it — sleek creates the next one.",
+  "Add a note/details to a task and a separate note (Notes per version); try focus mode/notifications if available.",
+  "Open todo.txt in Notepad — tasks are stored in the open format; back up the file; update via releases."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также macOS/Linux)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "200 МБ (рекомендуется 400 МБ; Electron)",
+  "disk": "300 МБ свободного места",
+  "extra": "Права администратора для установки (или портативно); данные — обычный todo.txt-файл (синхронизация сторонними средствами); резервные копии файла; интернет не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "200 MB (400 MB recommended; Electron)",
+  "diskEn": "300 MB free space",
+  "extraEn": "Admin rights for setup (or portable); data is a plain todo.txt file (sync via third-party tools); back up the file; no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"693": {
+ "s": "SuperPuTTY: менеджер вкладок и сессий для PuTTY — все SSH/Telnet/Serial-подключения в одном окне со вкладками, сохранение сессий, отправка команд во все сессии",
+ "f": [
+  "SuperPuTTY (jimradford/superputty) — бесплатная программа с открытым кодом (MIT) для Windows: «SuperPuTTY is a Windows-based GUI wrapper for PuTTY» — графическая надстройка над PuTTY: она запускает сессии PuTTY (или KiTTY) во вкладках одного окна и добавляет менеджер сессий, дерево сохранённых подключений, горячие клавиши и отправку команд сразу в несколько сессий.",
+  "Возможности: вкладки для SSH/Telnet/Rlogin/Raw/Serial-сессий PuTTY (эмулятор терминала — сам PuTTY, со всеми настройками), панель Sessions с деревом папок/сессий (импорт сессий из PuTTY/реестра), сохранение и переиспользование сессий, Quick Connect, перетаскивание вкладок/группировка, отправка одной команды во все или выбранные вкладки (Multi-Exec — удобно для настройки нескольких серверов), предупреждение о закрытии активных сессий, поиск/подсветка (в окне PuTTY), настройки шрифтов/цветов через PuTTY, тёмная тема интерфейса; портативный режим (zip-сборка в релизах).",
+  "SuperPuTTY бесплатна (MIT), Windows-установщик SuperPuttySetup-1.5.0.1.msi (1.5.0.1, 2,13 МБ, Windows 10/11 x64; также portable zip). Полезен сисадминам и разработчикам, которые держат много SSH-соединений: вместо десятка окон PuTTY — одно окно со вкладками и деревом сессий. Требует Windows 10/11, .NET Framework 4.x (установщик проверяет/поставит), установленного PuTTY (скачайте putty.exe с putty.org — укажите путь в SuperPuTTY Settings → PuTTY Location; для KiTTY — аналогично), прав администратора для установки MSI (портативно — без); интерфейс англоязычный; проект давно не обновляется (1.5.0.1, ~2021 г.) — возможны проблемы на новых системах, альтернативы: MobaXterm, WindTerm, Tabby, Windows Terminal+ssh; сохраняйте пароли/ключи безопасно (ключи PuTTY — Pageant/файлы .ppk); интернет не требуется (кроме загрузки)."
+ ],
+ "g": [
+  "Скачайте PuTTY (putty.exe с putty.org или из репозитория SuperPuTTY) и SuperPuttySetup-1.5.0.1.msi со страницы релизов GitHub (jimradford/superputty); установите SuperPuTTY (MSI, права администратора).",
+  "Запустите SuperPuTTY; откройте Tools → Settings → PuTTY (или аналогичный раздел) и укажите путь к putty.exe (если не найден автоматически); при использовании KiTTY — путь к kitty.exe.",
+  "Импортируйте существующие сессии PuTTY (Tools → Import Sessions) или создайте новую: меню Sessions → Add (Name, Host, Port, Protocol SSH, при необходимости ключ .ppk — через настройки PuTTY).",
+  "Откройте сессию двойным кликом — откроется вкладка с терминалом PuTTY; при первом подключении подтвердите ключ хоста и введите логин/ключ.",
+  "Создайте папки сессий (правый клик в дереве Sessions → New Folder) и разложите подключения; проверьте Quick Connect и поиск.",
+  "Проверьте Multi-Exec: откройте 2–3 тестовые сессии, включите режим отправки во все вкладки (или выделите вкладки) и отправьте безопасную команду (например, uptime) — проверьте результат на всех.",
+  "Настройте шрифт/цвета/размер вкладок (Settings), при желании — портативный режим; храните ключи .ppk в защищённой папке; обновлений проекта не ждите (1.5.0.1, ~2021) — при проблемах смотрите альтернативы (MobaXterm/WindTerm/Tabby)."
+ ],
+ "es": "SuperPuTTY: a tab and session manager for PuTTY — all SSH/Telnet/Serial connections in one tabbed window, saved sessions, multi-exec commands",
+ "ef": [
+  "SuperPuTTY (jimradford/superputty) is a free open-source (MIT) Windows program: SuperPuTTY is a Windows-based GUI wrapper for PuTTY — it runs PuTTY (or KiTTY) sessions in tabs of one window and adds a session manager, a tree of saved connections, hotkeys and sending commands to several sessions at once.",
+  "Features: tabs for SSH/Telnet/Rlogin/Raw/Serial PuTTY sessions (the terminal is PuTTY itself with all settings), a Sessions panel with a folder/session tree (import from PuTTY/registry), saving/reusing sessions, Quick Connect, tab drag/grouping, Multi-Exec (send one command to all or selected tabs), warning on closing active sessions, font/colour via PuTTY, dark UI theme; portable mode (zip build in releases).",
+  "SuperPuTTY is free (MIT), Windows installer SuperPuttySetup-1.5.0.1.msi (1.5.0.1, 2.13 MB, Windows 10/11 x64; portable zip too). Useful for sysadmins/developers holding many SSH connections: one tabbed window with a session tree instead of many PuTTY windows. Needs Windows 10/11, .NET Framework 4.x, installed PuTTY (putty.exe from putty.org — set the path in Settings → PuTTY Location; KiTTY likewise), admin rights for MSI (portable — none); English UI; the project is dormant (1.5.0.1, ~2021) — problems on new systems possible; alternatives: MobaXterm, WindTerm, Tabby, Windows Terminal+ssh; protect keys (.ppk/Pageant); no internet (except download)."
+ ],
+ "eg": [
+  "Get PuTTY (putty.exe from putty.org) and SuperPuttySetup-1.5.0.1.msi from GitHub releases (jimradford/superputty); install SuperPuTTY (MSI, admin rights).",
+  "Launch SuperPuTTY; open Tools → Settings → PuTTY (or similar) and set the path to putty.exe (if not auto-detected); for KiTTY set kitty.exe.",
+  "Import existing PuTTY sessions (Tools → Import Sessions) or add a new one: Sessions → Add (Name, Host, Port, Protocol SSH, .ppk key via PuTTY settings).",
+  "Double-click the session — a PuTTY tab opens; accept the host key on first connect and log in.",
+  "Create session folders (right-click in the Sessions tree → New Folder) and organise connections; try Quick Connect and search.",
+  "Test Multi-Exec: open 2–3 test sessions, enable send-to-all (or select tabs) and run a safe command (e.g. uptime) — check all outputs.",
+  "Tune font/colours/tab size in Settings; keep .ppk keys safe; expect no project updates (1.5.0.1, ~2021) — try MobaXterm/WindTerm/Tabby on problems."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "100 МБ (рекомендуется 200 МБ)",
+  "disk": "20 МБ свободного места",
+  "extra": ".NET Framework 4.x; установленный PuTTY (путь в Settings); права администратора для установки MSI (портативно — без); проект не обновляется с ~2021 г.; храните ключи .ppk безопасно; интернет не требуется",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "100 MB (200 MB recommended)",
+  "diskEn": "20 MB free space",
+  "extraEn": ".NET Framework 4.x; installed PuTTY (path in Settings); admin rights for MSI (portable — none); project dormant since ~2021; keep .ppk keys safe; no internet needed"
+ },
+ "shot": {"action": "keep"}
+},
+"694": {
+ "s": "OpenTodo: self-hosted список задач local-first — один Go-бинарник с веб-приложением (SQLite), планирование дня, Pomodoro-фокус, заметки, привычки, шеринг, E2EE, MCP/CalDAV",
+ "f": [
+  "OpenTodo (OpenTodoApp/OpenTodo) — бесплатный сервер задач и заметок с открытым кодом (AGPL-3.0): «Local-first. Every phone and computer keeps a full copy of your tasks. The app reads and writes that copy, so it is fast and works with no connection; changes sync when one is back. Self-hosted. One Go binary or one container, one SQLite file, no other service to run. It needs no configuration and idles at about 20 MB of memory» — self-hosted приложение: один Go-бинарник (или контейнер) + один файл SQLite; веб-приложение (PWA) работает локально, мобильные приложения подключаются к вашему серверу.",
+  "Возможности (по README): быстрый ввод задач фразой («Call Sarah next Wed 3pm #work p1» — дата, время, проект, приоритет) и голосом/диктовкой, Today (что на сегодня и просрочено), планирование дня (time blocking — перетаскивание на календарь дня/недели с оценками), Focus (Pomodoro/Flowtime/таймер с записью времени в задачу), совместная работа (шеринг проектов: viewer/editor/admin, назначения, комментарии, офлайн-правки), заметки (Stream, голосовые, совместные страницы, ссылки/граф заметок), привычки и цели (серии, напоминания), импорт из Todoist/TickTick/Things/Super Productivity/Microsoft To Do/Apple Reminders с предпросмотром и отменой, E2EE (сервер хранит только шифротекст), бэкапы (диск/S3/WebDAV, шифрованные), «свой ИИ» (ассистент в приложении или MCP-подключение, по умолчанию выключен), CLI ot, CalDAV, REST API, плагин Obsidian; без телеметрии и платных тарифов.",
+  "OpenTodo бесплатен (AGPL-3.0), Windows-файл opentodo-windows-amd64.exe (1.29.0, 58,2 МБ, Windows 10/11 x64 — серверный бинарник: запускает локальный веб-сервер с приложением; также Docker/Linux/macOS-сборки). Полезен тем, кто хочет свой «To-Do сервер» с веб-интерфейсом и мобильными приложениями без облака и подписок (альтернатива Todoist/TickTick на своём железе). Требует запуск сервера (порт по умолчанию — см. консоль/README), открытый порт в брандмауэре (для доступа с других устройств — по сети/за HTTPS-реверс-прокси), интернет не обязателен (только для синхронизации между устройствами/бэкапов в облако); права администратора не требуются; для доступа из интернета обязательно HTTPS (реверс-прокси) и включённое шифрование E2EE; делайте резервные копии (бэкапы встроены); проект молодой (1.29.0) — часть функций (OpenTodo Family/Read) ранняя; проверяйте README для первого запуска."
+ ],
+ "g": [
+  "Скачайте opentodo-windows-amd64.exe со страницы релизов GitHub (OpenTodoApp/OpenTodo) и запустите в терминале (в постоянной папке — рядом создастся файл SQLite); посмотрите вывод консоли с адресом/портом веб-приложения.",
+  "Откройте веб-приложение в браузере (http://localhost:порт из консоли) — установите его как PWA (Chrome/Edge: «Установить приложение») для работы «как настольное».",
+  "Создайте первую задачу фразой: «Позвонить Анне завтра в 15:00 #work p1» — приложение разберёт дату/время/проект/приоритет; проверьте запись.",
+  "Попробуйте Today и планирование: дайте задаче оценку времени и перетащите её на календарь дня/недели (time blocking); запустите Focus с Pomodoro/таймером — время запишется в задачу.",
+  "Создайте проект, заметку и привычку (Habits/Goals); при желании пригласите второго пользователя в проект (viewer/editor/admin) и проверьте комментарии/назначения.",
+  "Для доступа с телефона: установите мобильное приложение OpenTodo и подключите к вашему серверу; в настройках включите E2EE и настройте бэкапы (диск/S3/WebDAV); по возможности закройте сервер HTTPS-реверс-прокси.",
+  "Не открывайте сервер в интернет без HTTPS/E2EE; делайте резервные копии файла SQLite; при желании подключите ИИ-ассистента/MCP (по умолчанию выключен); обновляйтесь через релизы."
+ ],
+ "es": "OpenTodo: a self-hosted local-first task app — one Go binary with a web app (SQLite), day planning, Pomodoro focus, notes, habits, sharing, E2EE, MCP/CalDAV",
+ "ef": [
+  "OpenTodo (OpenTodoApp/OpenTodo) is a free open-source (AGPL-3.0) task and note server: Local-first. Every phone and computer keeps a full copy of your tasks... Self-hosted. One Go binary or one container, one SQLite file, no other service to run. It needs no configuration and idles at about 20 MB of memory — one Go binary (or container) + one SQLite file; a web app (PWA) plus mobile apps connecting to your server.",
+  "Features (per README): quick task capture by phrase («Call Sarah next Wed 3pm #work p1») and dictation, Today, time blocking (drag tasks to Day/Week calendar with estimates), Focus (Pomodoro/Flowtime/countdown logging time to the task), sharing projects (viewer/editor/admin, assignments, comments, offline edits), notes (Stream, voice, shared pages, links/graph), habits and goals (streaks, reminders), import from Todoist/TickTick/Things/Super Productivity/Microsoft To Do/Apple Reminders with preview and undo, E2EE (server keeps ciphertext), backups (disk/S3/WebDAV, encrypted), bring-your-own AI (in-app assistant or MCP, off by default), ot CLI, CalDAV, REST API, Obsidian plugin; no telemetry or paid tiers.",
+  "OpenTodo is free (AGPL-3.0), Windows file opentodo-windows-amd64.exe (1.29.0, 58.2 MB, Windows 10/11 x64 — the server binary: starts a local web server; Docker/Linux/macOS available). Useful for your own «To-Do server» with a web UI and mobile apps without cloud/subscriptions. Needs to be run (default port per console/README), a firewall allowance (for other devices — via LAN or an HTTPS reverse proxy); internet not required (only for device sync/cloud backups); no admin rights; for internet exposure use HTTPS reverse proxy + E2EE; keep backups (built-in); young (1.29.0); see README for first start."
+ ],
+ "eg": [
+  "Download opentodo-windows-amd64.exe from GitHub releases (OpenTodoApp/OpenTodo) and run it in a terminal (in a permanent folder — the SQLite file is created next to it); note the web app URL/port in the console.",
+  "Open the web app in a browser (http://localhost:port from the console) — install it as a PWA (Chrome/Edge: Install app) for a desktop-like experience.",
+  "Create the first task by phrase: «Call Anna tomorrow at 3pm #work p1» — date/time/project/priority are parsed; verify.",
+  "Try Today and planning: estimate a task and drag it onto the Day/Week calendar (time blocking); run Focus with Pomodoro/timer — time is logged to the task.",
+  "Create a project, a note and a habit (Habits/Goals); optionally invite a user to a project (viewer/editor/admin) and test comments/assignments.",
+  "For phone access: install the OpenTodo mobile app and connect it to your server; enable E2EE and configure backups (disk/S3/WebDAV); put the server behind an HTTPS reverse proxy if needed.",
+  "Never expose the server online without HTTPS/E2EE; back up the SQLite file; optionally enable the AI assistant/MCP (off by default); update via releases."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также Linux/macOS/Docker)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "100 МБ (сервер в простое ~20 МБ)",
+  "disk": "80 МБ + база (SQLite) и бэкапы",
+  "extra": "Запуск сервера из терминала и открытый порт/брандмауэр; для доступа извне — HTTPS-реверс-прокси, E2EE и резервные копии; права администратора не требуются; интернет не обязателен (для синхронизации/бэкапов в облако)",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "100 MB (server idles at ~20 MB)",
+  "diskEn": "80 MB + SQLite DB and backups",
+  "extraEn": "Run the server from a terminal and open port/firewall; for external access — HTTPS reverse proxy, E2EE and backups; no admin rights; internet optional (sync/cloud backups)"
+ },
+ "shot": {"action": "keep"}
+},
+"695": {
+ "s": "JadeAI: ИИ-конструктор резюме для рабочего стола (Windows x64) — шаблоны, генерация и разбор резюме ИИ, оптимизация под вакансию (JD Match), проверка грамматики, экспорт PDF/DOCX/HTML и ссылка-поделиться",
+ "f": [
+  "JadeAI (LingyiChen-AI/JadeAI) — бесплатное приложение с открытым кодом (Apache-2.0): «AI resume builder» — конструктор резюме с ИИ: шаблоны, генерация резюме из описания/фото (парсинг изображения резюме), ИИ-оптимизация текста, проверка и автоправка грамматики, анализ соответствия вакансии (JD Match Analysis), «отчёт по интервью», экспорт в PDF/HTML/DOCX и ссылка-поделиться; есть десктоп-клиент для Windows x64 и macOS и веб/Docker-версия.",
+  "Возможности (по README): галерея шаблонов резюме и редактор (предпросмотр + правка), ИИ-генерация резюме (из промпта/данных), ИИ-разбор резюме по фото/картинке, оптимизация под вакансию и JD Match Analysis (что подтянуть), проверка грамматики и автоправка, «интервью-репорт» (вопросы/замечания — по версии), темы/бренд-цвета (Mint/Blue/Pink) и редактор темы, экспорт PDF/DOCX/HTML, публикация по ссылке (share) и общий просмотр, ИИ-фото (профессиональное фото — по версии); в 0.5.0 добавлен десктоп-клиент: «zero config, no account, data stays local» — без аккаунта, данные локально, встроенное уведомление об обновлениях.",
+  "JadeAI бесплатен (Apache-2.0), Windows-установщик JadeAI-0.8.2-win-x64-setup.exe (0.8.2, 207 МБ, Windows 10/11 x64 — десктоп-клиент; также веб-версия/Docker). Полезен соискателям: быстро собрать резюме под вакансию из шаблона и проверить текст. Требует Windows 10/11 x64, прав администратора для установки; ИИ-функции (генерация/оптимизация/JD match) требуют настроенного LLM-провайдера (API-ключ OpenAI/Anthropic/DeepSeek и т.п. — по настройкам приложения) и интернета (для ИИ); без ключа доступны шаблоны/ручное редактирование и экспорт; данные резюме хранятся локально (но при генерации текст уходит в выбранного провайдера ИИ — не вставляйте лишние персональные данные: паспорт, номера карт); версия 0.8.2 молодая — проверяйте результат ИИ (факты, даты, опыт) перед отправкой; не указывайте в резюме заведомо ложные сведения; интерфейс англоязычный/с китайскими элементами (по настройкам); обновляйтесь через релизы."
+ ],
+ "g": [
+  "Скачайте JadeAI-0.8.2-win-x64-setup.exe со страницы релизов GitHub (LingyiChen-AI/JadeAI) и установите; запустите JadeAI (при первом запуске предложит настройку ИИ-провайдера).",
+  "Настройте ИИ: в настройках укажите провайдера и API-ключ (OpenAI/Anthropic/DeepSeek и др. — по списку) и модель; проверьте тестовым запросом (если ИИ не настраивать — работайте с шаблонами вручную).",
+  "Создайте резюме из шаблона: Template Gallery → выберите шаблон → заполните разделы (контакты, опыт, образование, навыки) в редакторе; при желании сгенерируйте черновик ИИ (AI Resume Generation) и поправьте факты.",
+  "Загрузите фото/картинку существующего резюме (AI Resume Parsing Image) — ИИ разберёт текст в поля; проверьте каждое поле.",
+  "Вставьте текст вакансии и запустите JD Match Analysis/ИИ-оптимизацию — посмотрите рекомендации и примените к резюме; проверьте грамматику и автоправку.",
+  "Настройте оформление: бренд-цвета/тему, шрифт/размеры; экспортируйте в PDF (и DOCX/HTML при необходимости) — проверьте PDF (страницы, переносы, читаемость).",
+  "При желании создайте ссылку-поделиться (Share) — учтите, что ссылка доступна; не публикуйте лишние данные; не вставляйте в ИИ паспорт/карты; обновляйтесь через релизы (0.8.x — молодая версия)."
+ ],
+ "es": "JadeAI: an AI resume builder desktop app (Windows x64) — templates, AI generation and parsing, job-match optimisation (JD Match), grammar checks, PDF/DOCX/HTML export and a share link",
+ "ef": [
+  "JadeAI (LingyiChen-AI/JadeAI) is a free open-source (Apache-2.0) app: an AI resume builder — templates, AI resume generation and parsing from a photo, AI optimisation, grammar check/auto-fix, JD Match Analysis against a vacancy, an interview report, export to PDF/HTML/DOCX and a share link; a Windows x64/macOS desktop client plus a web/Docker version.",
+  "Features (per README): resume template gallery and editor (preview + edit), AI resume generation, AI parsing of a resume image, job-description optimisation and JD Match Analysis, grammar check and auto-fix, interview report (per version), brand colours/themes (Mint/Blue/Pink) and theme editor, PDF/DOCX/HTML export, share link page, AI professional photo per version; 0.5.0 added the desktop client: zero config, no account, data stays local.",
+  "JadeAI is free (Apache-2.0), Windows installer JadeAI-0.8.2-win-x64-setup.exe (0.8.2, 207 MB, Windows 10/11 x64 — desktop client; web/Docker too). Useful for job seekers: assemble a targeted resume from a template and check the text. Needs Windows 10/11 x64, admin rights; AI features need a configured LLM provider (API key for OpenAI/Anthropic/DeepSeek etc. per settings) and internet; without a key templates/manual editing/export work; resume data is local (AI text goes to your provider — do not paste passport/card numbers); 0.8.2 is young — verify AI facts before sending; no false claims; English/Chinese UI; update via releases."
+ ],
+ "eg": [
+  "Download JadeAI-0.8.2-win-x64-setup.exe from GitHub releases (LingyiChen-AI/JadeAI), install and launch JadeAI (first run offers AI provider setup).",
+  "Configure AI: in settings add the provider and API key (OpenAI/Anthropic/DeepSeek etc.) and model; test a request (or work manually with templates without AI).",
+  "Create a resume from a template: Template Gallery → pick → fill sections (contacts, experience, education, skills); optionally generate a draft with AI (AI Resume Generation) and fix facts.",
+  "Upload a photo/image of your existing resume (AI Resume Parsing Image) — AI extracts text into fields; verify each field.",
+  "Paste the vacancy text and run JD Match Analysis/AI optimisation — review suggestions and apply; run grammar check/auto-fix.",
+  "Set branding/theme, font/sizes; export to PDF (and DOCX/HTML if needed) — check the PDF (pages, line breaks, readability).",
+  "Optionally create a share link — remember it is accessible; do not publish extra data; no passport/cards in AI prompts; update via releases (0.8.x is young)."
+ ],
+ "spec": {
+  "os": "Windows 10 / 11 (x64; также macOS; веб/Docker-версия)",
+  "bit": "x64",
+  "cpu": "Любой x86-совместимый",
+  "ram": "400 МБ (рекомендуется 1 ГБ)",
+  "disk": "500 МБ свободного места",
+  "extra": "Права администратора для установки; API-ключ LLM-провайдера и интернет для ИИ-функций (без ключа — шаблоны вручную); не вставлять лишние персональные данные в ИИ; проверять факты после ИИ; версия 0.8.2 молодая",
+  "cpuEn": "Any x86-compatible",
+  "ramEn": "400 MB (1 GB recommended)",
+  "diskEn": "500 MB free space",
+  "extraEn": "Admin rights for setup; an LLM provider API key and internet for AI features (without a key — manual templates); no extra personal data in AI prompts; verify AI facts; 0.8.2 is young"
+ },
+ "shot": {"action": "keep"}
+}
+}
