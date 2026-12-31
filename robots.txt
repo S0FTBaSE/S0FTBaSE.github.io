@@ -2,4 +2,3 @@ User-agent: *
 Allow: /
 
 Sitemap: https://s0ftbase.github.io/sitemap.xml
-Sitemap: https://s0ftbase.github.io/sitemap-main.xml
