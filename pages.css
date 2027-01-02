@@ -1,5 +1,6 @@
 *{box-sizing:border-box;margin:0;padding:0}
 html{-webkit-text-size-adjust:100%}
+html,body{max-width:100%}body{overflow-x:hidden;overflow-x:clip}
 body{font-family:'Segoe UI',Arial,sans-serif;background:#f3f5f8;color:#1a1f2c;min-height:100vh;display:flex;flex-direction:column;line-height:1.45}
 a{color:#1a68f0}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;padding:0;margin:-1px}
@@ -28,6 +29,12 @@ header{background:#0f172a;border-bottom:1px solid #1e293b;padding:8px 20px;posit
 .langs a{padding:6px 9px;border-radius:6px;background:#1e293b;text-decoration:none;color:#cbd5e1;font-weight:600;font-size:12.5px;white-space:nowrap}
 .langs a:hover{background:#334155;color:#fff}
 .langs a.cur{background:#15803d;color:#fff}
+.search-wrap{position:relative;flex:1;max-width:420px;min-width:0;display:flex}
+.search-wrap input{flex:1;width:100%;min-width:0;padding:8px 14px;border:1px solid #334155;border-radius:8px;font-size:14px;font-family:inherit;background:#1e293b;color:#e2e8f0}
+.search-wrap input::placeholder{color:#94a3b8}
+.search-wrap input:focus{border-color:#15803d;outline:none}
+.lang-sel{flex:none;display:inline-flex;align-items:center;padding:6px 9px;border-radius:6px;background:#1e293b;color:#cbd5e1;font-weight:600;font-size:12.5px;text-decoration:none;white-space:nowrap}
+.lang-sel:hover{background:#334155;color:#fff}
 .wrap{max-width:1440px;width:100%;margin:20px auto;padding:0 20px;display:grid;grid-template-columns:250px minmax(0,1fr) 300px;gap:18px;flex:1;align-items:start}
 .wrap>*{min-width:0}
 main{min-width:0}
@@ -139,8 +146,11 @@ header.hdr-mini{box-shadow:0 4px 16px rgba(2,6,23,.3)}
 .to-top.on{opacity:1;visibility:visible;transform:translateY(0)}
 .to-top:hover{background:#0f52c9}
 @media(max-width:800px){
-  header{padding:7px 10px}
-  header .head{gap:6px 8px;justify-content:flex-start}
+  header{display:block;padding:7px 10px}
+  header .head{gap:6px 8px;justify-content:flex-start;flex-wrap:wrap;width:100%;max-width:100%;min-width:0}
+  header .head>*{min-width:0}
+  header .search-wrap{order:4;flex:1 1 100%;max-width:none;min-width:0}
+  header .lang-sel{order:3}
   header .logo{font-size:20px;order:1}
   header .auth-btn{order:2;margin-left:auto;padding:6px 10px;font-size:12px}
   header .langs{order:3}
@@ -153,7 +163,7 @@ header.hdr-mini{box-shadow:0 4px 16px rgba(2,6,23,.3)}
 @media(prefers-reduced-motion:reduce){.to-top{transition:none}header{transition:none}}
 
 /* === v3: ad slots hidden until filled, cookie hidden by default, spec chips, guide/ECU pages === */
-.adw{display:block!important}
+.adw{display:block!important;max-width:100%;overflow:hidden}.adw iframe{max-width:100%}
 .adw.ad-side,.adw.ad-banner,.adw.ad-sq,.adw.ad-rail{display:flex!important;flex-direction:column;align-items:center;justify-content:center}
 .adw>div{max-width:100%}
 .adw.adw-btn{display:block!important}
@@ -322,3 +332,21 @@ a.glink{text-decoration:none}
 .smart-btn{display:block;background:#1a68f0;color:#fff;font-weight:700;font-size:13px;line-height:1.35;text-decoration:none;border-radius:8px;padding:10px 12px;box-sizing:border-box}
 .smart-btn:hover{background:#1559c7}
 .smart-txt{display:block}
+/* === mobile 480: header/tabs/fuse panels === */
+@media(max-width:480px){header{padding:7px 8px}header .logo{font-size:18px}header .tabs .tab{padding:6px 9px;font-size:12px}.wrap{padding:0 12px}.fbrandnav a{padding:7px 11px;font-size:12.5px}.fuses-search input,.fq-wrap{min-width:0}.ftable{font-size:12.5px}.fcar-photo{max-width:100%}.adw iframe{max-width:100%}}
+/* === v4: search on the first row, sections on the second === */
+@media(min-width:801px){
+header{display:block;height:auto;min-height:0;padding:10px 20px}
+header .head{flex-wrap:wrap;gap:9px 14px;justify-content:flex-start;width:100%}
+header .logo{order:1}
+header .search-wrap,header .sf{order:2;flex:1 1 320px;max-width:none;min-width:0}
+header .search-wrap input,header .sf input[type=search]{width:100%;max-width:none;padding:10px 38px 10px 14px;font-size:15px}
+header .auth-btn{order:3}
+header .lang-sel,header .langs{order:4}
+header .tabs{order:5;flex:0 0 100%;min-width:0;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+header .tabs::-webkit-scrollbar{display:none}
+header .tabs .tab{flex:none;white-space:nowrap}
+.side,.rail{top:116px;max-height:calc(100vh - 132px)}
+}
+/* phone: language buttons stay in the first row, long fuse tables do not widen the page */
+@media(max-width:480px){header .head{gap:7px 6px}header .logo{font-size:16px}header .logo b{font-size:12px;padding:2px 6px}header .auth-btn{font-size:11px;padding:8px 7px}header .langs{gap:3px;margin:0}header .langs a,header .langs span,header .langs b{font-size:11px;padding:7px 6px}.ftable{table-layout:fixed}.ftable th,.ftable td{padding:7px 6px;overflow-wrap:anywhere}}
