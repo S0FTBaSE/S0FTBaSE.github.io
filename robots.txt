@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://s0ftbase.github.io/sitemap-all.txt
+Sitemap: https://s0ftbase.github.io/sitemap.xml
