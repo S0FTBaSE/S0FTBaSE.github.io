@@ -292,7 +292,7 @@ function searchCross(q){
   var fs=(typeof FUSES_SEARCH!=="undefined"&&FUSES_SEARCH)?FUSES_SEARCH:[];
   for(var fi=0;fi<fs.length;fi++){
     var fe0=fs[fi];if(fe0[6]&&fe0[6]!==LANG)continue;
-    var hayF=normQ((fe0[0]||'')+' '+(fe0[2]||'')+' '+(fe0[4]||'')+' '+(fe0[5]||''));
+    var hayF=fe0.hay||(fe0.hay=normQ((fe0[0]||'')+' '+(fe0[2]||'')+' '+(fe0[4]||'')+' '+(fe0[5]||'')));
     var okF=true;
     for(var fk=0;fk<parts.length;fk++){ if(hayF.indexOf(parts[fk])===-1){ okF=false; break; } }
     if(okF) fuses.push(fe0);
